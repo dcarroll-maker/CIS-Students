@@ -4,3 +4,6 @@ Geography opens on Lessons. The hierarchy uses existing g56-data units, catalog 
 
 ## Lesson naming convention
 Use the teacher-assigned curriculum number followed by the title (for example, `1.5 The Demographic Transition Model`). Do not add generic prefixes such as `Lesson 1:`, `Lesson 2 –`, or `Lesson –`. Retain existing curriculum numbers exactly. Leave source titles without an assigned curriculum number unnumbered until the teacher specifies one. Apply this convention to all future Geography and ESS project lessons.
+
+## Primary student navigation
+Lessons → Data Resources → Extended Essay (EE) → Internal Assessment (IA), followed by supplementary learning tools. EE/IA sections are separate resource hubs; add only approved guidance, templates and exemplars. Data Resources uses the existing Visual Data Atlas and provider catalogue. Preserve existing student permissions and never publish confidential student work.
