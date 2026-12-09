@@ -39,7 +39,7 @@ def parse(raw,source,hosts):
         title=' '.join(field(n,('title',)).split())
         url=field(n,('link',))
         d=date(field(n,('pubDate','published','updated','date')))
-        if not title or len(title)>300 or not host_ok(url,hosts) or not d or d>NOW+dt.timedelta(hours=12) or d<NOW-dt.timedelta(days=60): continue
+        if not title or len(title)>300 or not host_ok(url,hosts) or not d or d>NOW+dt.timedelta(hours=12) or d<NOW-dt.timedelta(days=180): continue
         if re.search(r'\b(obituary|crossword|quiz|horoscope|cartoon|letter to the editor)\b',title,re.I): continue
         matches=tags(title)
         if not matches: continue
@@ -65,11 +65,11 @@ def main(out):
     merged={}
     for a in prev.get('articles',[]):
         d=date(a.get('date',''))
-        if d and d>=NOW-dt.timedelta(days=60) and host_ok(a.get('url',''),allowed.get(a.get('source'),[])):
+        if d and d>=NOW-dt.timedelta(days=180) and host_ok(a.get('url',''),allowed.get(a.get('source'),[])):
             merged[a['url']]=a
     for _,_,rows,_ in good:
         for a in rows: merged[a['url']]=a
-    articles=sorted(merged.values(),key=lambda a:a['date'],reverse=True)[:500]
+    articles=sorted(merged.values(),key=lambda a:a['date'],reverse=True)[:2000]
     result={'schema':1,'updated':NOW.isoformat(),'sources':[{'name':s,'feed':u,'ok':ok,'count':len(rows)} for s,u,rows,ok in results],'articles':articles}
     out.parent.mkdir(parents=True,exist_ok=True)
     out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')

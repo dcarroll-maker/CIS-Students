@@ -1,0 +1,62 @@
+"use strict";
+(function(root){
+const sources={
+ "BBC News":["bbc.com","bbc.co.uk"],
+ "The Guardian":["theguardian.com"],
+ "UN News":["news.un.org"],
+ "NASA Earth Observatory":["nasa.gov"],
+ "Reuters":["reuters.com"],
+ "Associated Press":["apnews.com"],
+ "Al Jazeera":["aljazeera.com"],
+ "The Conversation":["theconversation.com"],
+ "WHO":["who.int"],
+ "World Bank":["worldbank.org"],
+ "IPCC":["ipcc.ch"],
+ "USGS":["usgs.gov"],
+ "UNEP":["unep.org"],
+ "FAO":["fao.org"]
+};
+const presets={
+ "g-pop":["population ageing","migration and refugees","fertility decline","demographic transition"],
+ "g-climate":["climate adaptation","heatwaves","climate vulnerability","sea level rise"],
+ "g-res":["energy security","critical minerals","food security","water scarcity"],
+ "g-a":["river flooding","groundwater depletion","water management","dam construction"],
+ "g-b":["coastal erosion","ocean acidification","sea level rise","sustainable fisheries"],
+ "g-c":["Arctic sea ice","permafrost thaw","desertification","mountain glaciers"],
+ "g-d":["earthquake preparedness","volcanic eruptions","tsunami risk","landslides"],
+ "g-e":["overtourism","sustainable tourism","sport tourism","cruise tourism"],
+ "g-f":["food insecurity","malnutrition","health inequalities","infectious disease"],
+ "g-g":["urban heat islands","housing affordability","sustainable transport","urban flooding"],
+ "g-power":["global supply chains","trade tariffs","foreign investment","digital divide"],
+ "g-dev":["gender inequality","development aid","poverty reduction","indigenous rights"],
+ "g-risk":["disaster resilience","supply chain disruption","climate risk","pandemic preparedness"],
+ "e-1":["planetary boundaries","circular economy","environmental justice","ecological footprint"],
+ "e-2":["ecosystem restoration","invasive species","pollinator decline","algal blooms"],
+ "e-3":["biodiversity loss","species conservation","deforestation","protected areas"],
+ "e-4":["water pollution","water scarcity","eutrophication","desalination"],
+ "e-5":["soil degradation","sustainable agriculture","pesticides","desertification"],
+ "e-6":["greenhouse gases","methane emissions","climate feedbacks","air pollution"],
+ "e-7":["renewable energy","plastic pollution","critical minerals","recycling"],
+ "e-8":["population growth","urban sustainability","urban heat","wastewater"],
+ "e-law":["climate litigation","environmental regulation","conservation law","international environmental treaties"],
+ "e-econ":["carbon pricing","ecosystem services","environmental externalities","fossil fuel subsidies"],
+ "e-eth":["climate justice","indigenous rights","rights of nature","animal welfare"]
+};
+function terms(q){return (String(q||"").toLowerCase().match(/"[^"]+"|[^\s"]+/g)||[]).map(x=>x.replace(/^"|"$/g,"")).filter(Boolean)}
+function matches(a,q,place){const t=(a.title+" "+(a.keywords||[]).join(" ")).toLowerCase();return [...terms(q),...terms(place)].every(w=>t.includes(w))}
+function filter(articles,topics,options,now=Date.now()){
+ const ids=new Set(topics.filter(t=>!options.subject||t.subject===options.subject).map(t=>t.id)),days=Number(options.days)||0;
+ return articles.filter(a=>a.topics.some(id=>ids.has(id))&&(!options.topic||a.topics.includes(options.topic))&&(!options.source||a.source===options.source)&&matches(a,options.query,options.place)&&(!days||Date.parse(a.date)>=now-days*86400000)).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+}
+function searchURL(q,place,topic,subject,group,days,now=new Date()){
+ const domainGroups={journalism:["BBC News","The Guardian","Reuters","Associated Press","Al Jazeera","The Conversation"],evidence:["UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO"]};
+ const groups=domainGroups[group]||[group];const domains=[...new Set(groups.flatMap(x=>sources[x]||[]))];if(!domains.length)return "";
+ const clean=s=>String(s||"").replace(/[\r\n]/g," ").replace(/(?:^|\s)(?:site|after|before|inurl|intitle|filetype):[^\s]+/gi," ").trim().slice(0,160);
+ const query=clean(q),location=clean(place),fallback=presets[topic]?.[0]||(subject==="ess"?"environment sustainability":subject==="geography"?"geography population climate resources":"environment global development");
+ const topicContext=topic&&query&&presets[topic]? " ("+presets[topic].slice(0,3).map(x=>'"'+x+'"').join(" OR ")+")":"";
+ const scope="("+domains.map(d=>"site:"+d).join(" OR ")+")";
+ const date=Number(days)>0?" after:"+new Date(now.getTime()-Number(days)*86400000).toISOString().slice(0,10):"";
+ const u=new URL("https://www.google.com/search");u.searchParams.set("q",[query||fallback,location,topicContext,scope].filter(Boolean).join(" ")+date);if(group==="journalism")u.searchParams.set("tbm","n");return u.href;
+}
+const api={sources,presets,terms,matches,filter,searchURL};if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.CISNewsResearch=api;
+})(typeof globalThis!=="undefined"?globalThis:this);

@@ -7,6 +7,10 @@ on:
     branches: [main]
     paths:
       - 'tools/news/refresh.py'
+      - 'tools/news/research.js'
+      - 'tools/news/research.test.cjs'
+      - 'tools/news/news.js'
+      - 'tools/news/index.html'
       - 'tools/news/topics.json'
       - 'tools/news/feeds.json'
       - '.github/workflows/news.yml'
@@ -28,6 +32,8 @@ jobs:
         with:
           ref: news-feed
           path: news-output
+      - name: Test news research and archive filters
+        run: node --test tools/news/research.test.cjs
       - name: Refresh news link index
         run: python3 tools/news/refresh.py news-output/tools/news/news-data.json
       - name: Publish data only
