@@ -1,0 +1,313 @@
+{
+  "indicators": [
+    {
+      "code": "SP.POP.TOTL",
+      "label": "Total population",
+      "unit": "People",
+      "topic": "Population and urban systems"
+    },
+    {
+      "code": "SP.POP.GROW",
+      "label": "Population growth",
+      "unit": "% per year",
+      "topic": "Population and urban systems"
+    },
+    {
+      "code": "SP.DYN.TFRT.IN",
+      "label": "Total fertility rate",
+      "unit": "Births per woman",
+      "topic": "Population and urban systems"
+    },
+    {
+      "code": "SP.POP.65UP.TO.ZS",
+      "label": "Population aged 65 and above",
+      "unit": "% of total population",
+      "topic": "Population and urban systems"
+    },
+    {
+      "code": "SP.URB.TOTL.IN.ZS",
+      "label": "Urban population",
+      "unit": "% of total population",
+      "topic": "Population and urban systems"
+    },
+    {
+      "code": "NY.GDP.PCAP.CD",
+      "label": "GDP per capita",
+      "unit": "Current US$ per person",
+      "topic": "Development"
+    },
+    {
+      "code": "SP.DYN.LE00.IN",
+      "label": "Life expectancy at birth",
+      "unit": "Years",
+      "topic": "Development and health"
+    },
+    {
+      "code": "SH.DYN.MORT",
+      "label": "Under-five mortality rate",
+      "unit": "Per 1,000 live births",
+      "topic": "Development and health"
+    },
+    {
+      "code": "EG.ELC.ACCS.ZS",
+      "label": "Access to electricity",
+      "unit": "% of population",
+      "topic": "Resources and energy"
+    },
+    {
+      "code": "EG.FEC.RNEW.ZS",
+      "label": "Renewable energy consumption",
+      "unit": "% of total final energy consumption",
+      "topic": "Resources and energy"
+    },
+    {
+      "code": "AG.LND.FRST.ZS",
+      "label": "Forest area",
+      "unit": "% of land area",
+      "topic": "Biodiversity and land"
+    },
+    {
+      "code": "AG.LND.AGRI.ZS",
+      "label": "Agricultural land",
+      "unit": "% of land area",
+      "topic": "Biodiversity and land"
+    },
+    {
+      "code": "SH.H2O.BASW.ZS",
+      "label": "People using at least basic drinking water services",
+      "unit": "% of population",
+      "topic": "Water"
+    },
+    {
+      "code": "SH.STA.BASS.ZS",
+      "label": "People using at least basic sanitation services",
+      "unit": "% of population",
+      "topic": "Water"
+    },
+    {
+      "code": "IT.NET.USER.ZS",
+      "label": "Individuals using the internet",
+      "unit": "% of population",
+      "topic": "Global interactions"
+    }
+  ],
+  "countries": [
+    {
+      "code": "HKG",
+      "label": "Hong Kong SAR, China"
+    },
+    {
+      "code": "CHN",
+      "label": "China"
+    },
+    {
+      "code": "IND",
+      "label": "India"
+    },
+    {
+      "code": "BGD",
+      "label": "Bangladesh"
+    },
+    {
+      "code": "IDN",
+      "label": "Indonesia"
+    },
+    {
+      "code": "PHL",
+      "label": "Philippines"
+    },
+    {
+      "code": "VNM",
+      "label": "Viet Nam"
+    },
+    {
+      "code": "SGP",
+      "label": "Singapore"
+    },
+    {
+      "code": "JPN",
+      "label": "Japan"
+    },
+    {
+      "code": "KOR",
+      "label": "Republic of Korea"
+    },
+    {
+      "code": "PAK",
+      "label": "Pakistan"
+    },
+    {
+      "code": "ETH",
+      "label": "Ethiopia"
+    },
+    {
+      "code": "KEN",
+      "label": "Kenya"
+    },
+    {
+      "code": "NGA",
+      "label": "Nigeria"
+    },
+    {
+      "code": "ZAF",
+      "label": "South Africa"
+    },
+    {
+      "code": "EGY",
+      "label": "Egypt"
+    },
+    {
+      "code": "BRA",
+      "label": "Brazil"
+    },
+    {
+      "code": "COL",
+      "label": "Colombia"
+    },
+    {
+      "code": "MEX",
+      "label": "Mexico"
+    },
+    {
+      "code": "USA",
+      "label": "United States"
+    },
+    {
+      "code": "CAN",
+      "label": "Canada"
+    },
+    {
+      "code": "IRL",
+      "label": "Ireland"
+    },
+    {
+      "code": "GBR",
+      "label": "United Kingdom"
+    },
+    {
+      "code": "FRA",
+      "label": "France"
+    },
+    {
+      "code": "DEU",
+      "label": "Germany"
+    },
+    {
+      "code": "ALB",
+      "label": "Albania"
+    },
+    {
+      "code": "AUS",
+      "label": "Australia"
+    },
+    {
+      "code": "NZL",
+      "label": "New Zealand"
+    },
+    {
+      "code": "NLD",
+      "label": "Netherlands"
+    },
+    {
+      "code": "NOR",
+      "label": "Norway"
+    },
+    {
+      "code": "SAU",
+      "label": "Saudi Arabia"
+    },
+    {
+      "code": "ARE",
+      "label": "United Arab Emirates"
+    },
+    {
+      "code": "CHL",
+      "label": "Chile"
+    },
+    {
+      "code": "PER",
+      "label": "Peru"
+    },
+    {
+      "code": "NPL",
+      "label": "Nepal"
+    },
+    {
+      "code": "MNG",
+      "label": "Mongolia"
+    },
+    {
+      "code": "MDV",
+      "label": "Maldives"
+    },
+    {
+      "code": "FJI",
+      "label": "Fiji"
+    },
+    {
+      "code": "HTI",
+      "label": "Haiti"
+    },
+    {
+      "code": "UKR",
+      "label": "Ukraine"
+    }
+  ],
+  "sources": [
+    [
+      "World Bank Data",
+      "https://data.worldbank.org/",
+      "Comparable national development, population and environmental indicators."
+    ],
+    [
+      "Our World in Data",
+      "https://ourworldindata.org/",
+      "Country comparisons, charts and downloadable data; inspect each underlying source."
+    ],
+    [
+      "UN Population Division",
+      "https://population.un.org/wpp/",
+      "Population estimates and projections; distinguish projections from observed data."
+    ],
+    [
+      "UN SDG Data",
+      "https://unstats.un.org/sdgs/dataportal",
+      "Official SDG indicator data and metadata."
+    ],
+    [
+      "NASA Earth Observatory",
+      "https://science.nasa.gov/earth/earth-observatory/",
+      "Satellite observations and geographical evidence."
+    ],
+    [
+      "Global Forest Watch",
+      "https://www.globalforestwatch.org/",
+      "Forest change maps and datasets; distinguish tree-cover loss from deforestation."
+    ],
+    [
+      "FAOSTAT",
+      "https://www.fao.org/faostat/en/",
+      "Agriculture, food supply and land-use statistics."
+    ],
+    [
+      "WHO Global Health Observatory",
+      "https://www.who.int/data/gho",
+      "Health indicators and methods."
+    ],
+    [
+      "USGS Earthquake Catalog",
+      "https://earthquake.usgs.gov/earthquakes/search/",
+      "Earthquake event records and downloadable data."
+    ],
+    [
+      "IEA Data and Statistics",
+      "https://www.iea.org/data-and-statistics",
+      "Energy statistics; access varies by dataset."
+    ],
+    [
+      "Copernicus Climate Data Store",
+      "https://cds.climate.copernicus.eu/",
+      "Climate and atmospheric datasets; some downloads require registration."
+    ]
+  ]
+}
