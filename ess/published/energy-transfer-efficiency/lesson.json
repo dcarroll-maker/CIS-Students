@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "id": "energy-transfer-efficiency",
+  "subject": "ess",
+  "title": "Energy transfer and ecological efficiency",
+  "level": "SL/HL",
+  "syllabus": "Topic 2.2 – Energy and biomass in ecosystems",
+  "sections": {
+    "background": "Learning objective: By the end of this lesson, you will be able to calculate ecological efficiency and explain why available energy decreases between trophic levels.\n\nInquiry questions: Why are food chains generally short? How does a productivity pyramid differ from a biomass pyramid? Is feeding at lower trophic levels always more sustainable?\n\nKey terms: trophic level – feeding position in a food chain; GPP – rate of energy fixed by producers; NPP – GPP minus producer respiration; biomass – mass of living organic matter; ecological efficiency – percentage of production transferred between adjacent trophic levels.\n\nConcepts: systems, perspectives, sustainability. ATL: numeracy, collaboration and evidence evaluation. SDG 12: evaluate environmental consequences of food choices. CAS: consider investigating school food waste. TOK: when is a simplified scientific model useful despite its limitations?",
+    "notes": "1. Energy enters ecosystems\n\nMost ecosystems depend on solar energy captured by producers through photosynthesis. Energy is stored in chemical bonds in organic matter. Consumers obtain energy by feeding on organisms or their remains. Decomposers obtain energy from dead organic matter and waste. Energy flows through ecosystems while nutrients cycle.\n\n2. Trophic levels and productivity\n\nA trophic level is a feeding position in a food chain. Producers form the first trophic level, primary consumers the second, and secondary consumers the third. Gross primary productivity (GPP) is the rate of energy fixed by producers. Net primary productivity (NPP) is GPP minus autotrophic respiration: NPP = GPP − R. Rates can be expressed as kJ m⁻² yr⁻¹. Biomass is the mass of living organic material at a specified time; it is a store rather than a rate.\n\n3. Energy transfer efficiency\n\nEcological efficiency between adjacent trophic levels = production of the higher level ÷ production of the lower level × 100. Energy transferred is reduced by respiration (heat dissipated), uneaten material, egestion and excretion. Some energy in dead matter and waste enters detrital pathways. Energy is conserved; less remains available to the next feeding level. The second law of thermodynamics explains why useful energy is dispersed during transformations. Ten per cent is a rough rule of thumb, not a universal value.\n\n4. Ecological pyramids\n\nA pyramid of productivity shows the rate of energy production at successive trophic levels and cannot be inverted for a defined food chain under consistent boundaries and time periods. Pyramids of biomass can be inverted in aquatic ecosystems where phytoplankton have low standing biomass but high turnover. A pyramid of numbers counts individuals and may also be inverted.\n\n5. Worked example\n\nIf producers fix 20,000 kJ m⁻² yr⁻¹ and respire 8,000, NPP is 12,000 kJ m⁻² yr⁻¹. If primary consumers produce 1,200 kJ m⁻² yr⁻¹, transfer efficiency is 10%. A secondary consumer level producing 180 kJ m⁻² yr⁻¹ has an efficiency of 15% relative to the primary consumer level. These are illustrative data, not observations.\n\n6. Application and limitations\n\nLower trophic-level food production may require less primary production per unit of food output, but sustainability also depends on water, land, feed source, nutritional value and local livelihoods. Food webs are more realistic than simple chains because organisms may feed at several trophic levels. When estimating productivity, consider sampling error, seasonal differences and system boundaries.\n\nFurther reading\n\nNOAA — Aquatic food webs: https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs",
+    "starter": "5 minutes | Imagine a pond with algae, zooplankton and fish. Predict which trophic level has the greatest annual productivity. Draw arrows to show energy flow. Explain what happens to energy that is not transferred.",
+    "acquire": "15 minutes | Read the notes and download the model ecosystem dataset. GPP = 14,000 and producer respiration = 6,000 kJ m⁻² yr⁻¹. Primary consumer production = 960; secondary consumer production = 120 in the same units. Calculate NPP and both transfer efficiencies. Draw a pyramid of productivity with correctly labelled units. Explain two reasons why each successive level has less productivity. Compare your graph with the supplied diagram.",
+    "apply": "20 minutes | In pairs, compare two hypothetical food systems, A and B. Each receives 8,000 units of producer NPP. A uses edible producer biomass directly; B converts 12% of this production into consumer biomass. Calculate the modelled production available in B and explain why this is not a complete comparison of edible calories or actual food systems. Identify two environmental or social factors that could change a sustainability judgement. Read NOAA's aquatic food-web resource and explain why a simple chain may be less realistic than a web.\n\nHL extension: discuss one economic externality of a food production system and evaluate whether a policy that prices that externality could change decisions. Success criteria: correct NPP and efficiencies with units; scientific account of respiration and waste; distinction between biomass and productivity; qualified judgement based on evidence.",
+    "plenary": "5 minutes | Explain in two sentences why energy flows but nutrients cycle, and correct the statement '90% of energy is destroyed at every trophic level'. State a limitation of the 10% rule. Use the remaining five minutes for one examination question.",
+    "homework": "20–30 minutes | Select a named aquatic food web using NOAA or another credible source. Draw and label at least five organisms with arrows in the direction of energy transfer. Explain two pathways through the web, discuss why standing producer biomass may be low, and evaluate one human influence. Cite your source and distinguish real data from the classroom model.",
+    "further": "Read NOAA's aquatic food webs and watch Khan Academy's trophic-level clip as a retrieval review. Then consult your lesson notes: explain how the IB ESS concepts of systems, perspectives and sustainability apply to food choices. For HL, identify a question about an environmental externality."
+  },
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "command": "Define",
+      "marks": 2,
+      "prompt": "Define net primary productivity (NPP).",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 2",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Producer NPP is 8,000 and primary consumer production is 960 kJ m⁻² yr⁻¹. Calculate transfer efficiency. Show your working.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 2",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain why productivity decreases between successive trophic levels.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 2",
+      "command": "Suggest",
+      "marks": 2,
+      "prompt": "Suggest one reason why a pyramid of biomass may be inverted in an aquatic ecosystem.",
+      "level": "SL/HL"
+    }
+  ],
+  "resources": [
+    {
+      "id": "e-diagram",
+      "title": "Model productivity pyramid",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/energy-transfer-efficiency/pyramid.svg",
+      "section": "acquire",
+      "source": "Original teaching diagram",
+      "licence": "Original classroom material",
+      "alt": "Three bars show producer, primary consumer and secondary consumer productivity on a consistent scale.",
+      "approved": true
+    },
+    {
+      "id": "e-csv",
+      "title": "Illustrative ecosystem dataset (CSV)",
+      "type": "data",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/energy-transfer-efficiency/energy.csv",
+      "section": "acquire",
+      "source": "Original hypothetical model",
+      "licence": "Original classroom material",
+      "alt": "",
+      "approved": true
+    },
+    {
+      "id": "e-noaa",
+      "title": "Aquatic food webs",
+      "type": "reading",
+      "url": "https://www.noaa.gov/education/resource-collections/marine-life/aquatic-food-webs",
+      "section": "apply",
+      "source": "NOAA",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true
+    },
+    {
+      "id": "e-video",
+      "title": "Trophic levels – retrieval review",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=WlyT5gjPC1k",
+      "section": "further",
+      "source": "Khan Academy",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

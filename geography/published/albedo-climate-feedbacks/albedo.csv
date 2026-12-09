@@ -1,0 +1,4 @@
+surface,incident_W_m2,albedo
+Snow,200,0.70
+Melting ice,200,0.40
+Open water,200,0.10
