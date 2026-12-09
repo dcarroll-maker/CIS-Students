@@ -1,0 +1,61 @@
+[
+  [
+    "BBC News",
+    "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
+    [
+      "bbc.co.uk",
+      "bbc.com"
+    ]
+  ],
+  [
+    "BBC News",
+    "https://feeds.bbci.co.uk/news/world/rss.xml",
+    [
+      "bbc.co.uk",
+      "bbc.com"
+    ]
+  ],
+  [
+    "BBC News",
+    "https://feeds.bbci.co.uk/news/business/rss.xml",
+    [
+      "bbc.co.uk",
+      "bbc.com"
+    ]
+  ],
+  [
+    "The Guardian",
+    "https://www.theguardian.com/environment/rss",
+    [
+      "theguardian.com"
+    ]
+  ],
+  [
+    "The Guardian",
+    "https://www.theguardian.com/global-development/rss",
+    [
+      "theguardian.com"
+    ]
+  ],
+  [
+    "The Guardian",
+    "https://www.theguardian.com/world/rss",
+    [
+      "theguardian.com"
+    ]
+  ],
+  [
+    "UN News",
+    "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+    [
+      "news.un.org"
+    ]
+  ],
+  [
+    "NASA Earth Observatory",
+    "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
+    [
+      "nasa.gov"
+    ]
+  ]
+]

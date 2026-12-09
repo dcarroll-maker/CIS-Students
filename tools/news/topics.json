@@ -1,0 +1,170 @@
+[
+  {
+    "id": "g-pop",
+    "subject": "geography",
+    "label": "Paper 2 · Changing population",
+    "pattern": "migration|migrant|refugee|population|demographic|fertility|birth rate|ageing|aging population|displacement",
+    "prompt": "How do population changes vary between places and groups?"
+  },
+  {
+    "id": "g-climate",
+    "subject": "geography",
+    "label": "Paper 2 · Global climate",
+    "pattern": "climate|warming|heatwave|sea level|carbon emission|greenhouse|extreme weather|el niño|el nino|wildfire|drought|flood",
+    "prompt": "Explain the links between physical processes, vulnerability and resilience."
+  },
+  {
+    "id": "g-res",
+    "subject": "geography",
+    "label": "Paper 2 · Global resource consumption and security",
+    "pattern": "energy security|renewable|oil|gas supply|food security|water scarcity|critical mineral|mining|resource|electricity|solar power|wind power",
+    "prompt": "Who controls access to resources and who is vulnerable?"
+  },
+  {
+    "id": "g-a",
+    "subject": "geography",
+    "label": "Option A · Freshwater",
+    "pattern": "river|freshwater|groundwater|aquifer|flood|drought|reservoir|water scarcity|water supply|water pollution|dam",
+    "prompt": "Evaluate how water management affects different stakeholders."
+  },
+  {
+    "id": "g-b",
+    "subject": "geography",
+    "label": "Option B · Oceans and coastal margins",
+    "pattern": "ocean|marine|coast|coral|sea level|fisheries|overfishing|tsunami|mangrove|sea ice",
+    "prompt": "How do physical and human processes interact at the coast?"
+  },
+  {
+    "id": "g-c",
+    "subject": "geography",
+    "label": "Option C · Extreme environments",
+    "pattern": "arctic|antarctic|desert|polar|glacier|permafrost|tundra|high mountain|himalaya",
+    "prompt": "Assess the opportunities and challenges of living in this environment."
+  },
+  {
+    "id": "g-d",
+    "subject": "geography",
+    "label": "Option D · Geophysical hazards",
+    "pattern": "earthquake|volcano|volcanic|eruption|tsunami|landslide|seismic",
+    "prompt": "Explain how exposure, vulnerability and preparedness shape risk."
+  },
+  {
+    "id": "g-e",
+    "subject": "geography",
+    "label": "Option E · Leisure, tourism and sport",
+    "pattern": "tourism|tourist|overtourism|olympic|sport tourism|cruise ship|ski resort",
+    "prompt": "Evaluate the social, environmental and economic impacts of tourism or leisure."
+  },
+  {
+    "id": "g-f",
+    "subject": "geography",
+    "label": "Option F · Food and health",
+    "pattern": "food security|food price|hunger|famine|malnutrition|disease|healthcare|public health|epidemic|nutrition|crop failure",
+    "prompt": "Explain inequalities in food or health outcomes."
+  },
+  {
+    "id": "g-g",
+    "subject": "geography",
+    "label": "Option G · Urban environments",
+    "pattern": "urban|cities|city planning|housing|slum|megacity|public transport|urban heat|air pollution|infrastructure",
+    "prompt": "Evaluate the sustainability of urban management."
+  },
+  {
+    "id": "g-power",
+    "subject": "geography",
+    "label": "Paper 3 HL · Power, places and networks",
+    "pattern": "global trade|trade tariff|supply chain|globalisation|globalization|multinational|geopolitic|shipping route|digital divide|foreign investment|trade war",
+    "prompt": "How do flows and networks change the distribution of power?"
+  },
+  {
+    "id": "g-dev",
+    "subject": "geography",
+    "label": "Paper 3 HL · Human development and diversity",
+    "pattern": "inequality|poverty|indigenous|gender equality|development aid|human rights|cultural diversity|migration|education access",
+    "prompt": "Evaluate how development outcomes vary across groups and scales."
+  },
+  {
+    "id": "g-risk",
+    "subject": "geography",
+    "label": "Paper 3 HL · Global risks and resilience",
+    "pattern": "resilience|disaster risk|climate risk|pandemic|cybersecurity|food security|water security|supply chain|disaster preparedness",
+    "prompt": "Assess the capacity of communities and institutions to respond to risk."
+  },
+  {
+    "id": "e-1",
+    "subject": "ess",
+    "label": "Topic 1 · Foundation",
+    "pattern": "sustainab|environmental policy|circular economy|ecological footprint|planetary boundar|environmental justice|climate policy",
+    "prompt": "Compare environmental perspectives and identify system boundaries."
+  },
+  {
+    "id": "e-2",
+    "subject": "ess",
+    "label": "Topic 2 · Ecology",
+    "pattern": "ecosystem|food web|food chain|habitat|species|invasive|algal bloom|pollinat|nutrient|ecology|biome|wetland",
+    "prompt": "Identify ecological relationships, flows and possible feedbacks."
+  },
+  {
+    "id": "e-3",
+    "subject": "ess",
+    "label": "Topic 3 · Biodiversity and conservation",
+    "pattern": "biodiversity|conservation|extinction|endangered|wildlife|protected area|deforestation|rewilding|coral reef|habitat loss",
+    "prompt": "Evaluate a conservation strategy using ecological and stakeholder evidence."
+  },
+  {
+    "id": "e-4",
+    "subject": "ess",
+    "label": "Topic 4 · Water",
+    "pattern": "water supply|freshwater|river|aquifer|groundwater|drought|flood|water pollution|sewage|ocean|fisheries|algal bloom|desalination",
+    "prompt": "Identify water-system inputs, outputs and pressures."
+  },
+  {
+    "id": "e-5",
+    "subject": "ess",
+    "label": "Topic 5 · Land",
+    "pattern": "soil|agriculture|farming|crop|land degradation|deforestation|desertification|food production|pesticide|fertiliser|fertilizer|land use",
+    "prompt": "Assess trade-offs in land and food management."
+  },
+  {
+    "id": "e-6",
+    "subject": "ess",
+    "label": "Topic 6 · Atmosphere and climate change",
+    "pattern": "climate|warming|heatwave|greenhouse|carbon emission|air pollution|methane|ozone|sea level|glacier|el niño|el nino|wildfire",
+    "prompt": "Explain the mechanism and evaluate the strength of the evidence."
+  },
+  {
+    "id": "e-7",
+    "subject": "ess",
+    "label": "Topic 7 · Natural resources",
+    "pattern": "renewable|energy|mining|critical mineral|waste|recycl|plastic|resource depletion|fossil fuel|circular economy",
+    "prompt": "Evaluate resource use against environmental, social and economic criteria."
+  },
+  {
+    "id": "e-8",
+    "subject": "ess",
+    "label": "Topic 8 · Human populations and urban systems",
+    "pattern": "population|demographic|fertility|migration|urban|cities|housing|public transport|urban heat|wastewater",
+    "prompt": "Analyse the impacts of population and urban systems on sustainability."
+  },
+  {
+    "id": "e-law",
+    "subject": "ess",
+    "label": "HL lens · Environmental law",
+    "pattern": "environmental law|court ruling|climate litigation|environmental regulation|treaty|environmental ban|legal protection|conservation law",
+    "prompt": "Evaluate how laws and enforcement influence environmental outcomes."
+  },
+  {
+    "id": "e-econ",
+    "subject": "ess",
+    "label": "HL lens · Environmental and ecological economics",
+    "pattern": "carbon tax|carbon price|subsid|externalit|ecosystem service|natural capital|circular economy|green finance|polluter pays|carbon market",
+    "prompt": "Identify economic incentives and environmental externalities."
+  },
+  {
+    "id": "e-eth",
+    "subject": "ess",
+    "label": "HL lens · Environmental ethics",
+    "pattern": "environmental justice|indigenous rights|animal welfare|climate justice|intergenerational|rights of nature|ethical|environmental racism",
+    "prompt": "Compare the ethical assumptions behind competing viewpoints."
+  }
+]
