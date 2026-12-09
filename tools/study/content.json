@@ -1,0 +1,1282 @@
+{
+  "schema": 1,
+  "units": [
+    {
+      "id": "g-pop",
+      "subject": "geography",
+      "label": "Paper 2 · Changing population",
+      "pattern": "migration|migrant|refugee|population|demographic|fertility|birth rate|ageing|aging population|displacement",
+      "prompt": "How do population changes vary between places and groups?",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Population ageing",
+          "definition": "An increase in the proportion of older people in a population."
+        },
+        {
+          "term": "Dependency ratio",
+          "definition": "The number of people in dependent age groups relative to the working-age population, usually expressed per 100."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-pop-1",
+          "topic": "g-pop",
+          "subject": "geography",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define population ageing.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-pop-2",
+          "topic": "g-pop",
+          "subject": "geography",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two consequences of population ageing for a named country.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-pop-3",
+          "topic": "g-pop",
+          "subject": "geography",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate the effectiveness of policies designed to manage population change.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-climate",
+      "subject": "geography",
+      "label": "Paper 2 · Global climate",
+      "pattern": "climate|warming|heatwave|sea level|carbon emission|greenhouse|extreme weather|el niño|el nino|wildfire|drought|flood",
+      "prompt": "Explain the links between physical processes, vulnerability and resilience.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Albedo",
+          "definition": "The proportion of incoming shortwave radiation reflected by a surface."
+        },
+        {
+          "term": "Climate resilience",
+          "definition": "The capacity of a system or community to cope with climate-related disturbances, adapt and maintain essential functions."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-climate-1",
+          "topic": "g-climate",
+          "subject": "geography",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define albedo.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-climate-2",
+          "topic": "g-climate",
+          "subject": "geography",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how two factors influence vulnerability to climate change.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-climate-3",
+          "topic": "g-climate",
+          "subject": "geography",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate the effectiveness of strategies designed to increase resilience to climate-related hazards.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-res",
+      "subject": "geography",
+      "label": "Paper 2 · Global resource consumption and security",
+      "pattern": "energy security|renewable|oil|gas supply|food security|water scarcity|critical mineral|mining|resource|electricity|solar power|wind power",
+      "prompt": "Who controls access to resources and who is vulnerable?",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Resource security",
+          "definition": "Reliable access to sufficient, affordable and sustainable resources to meet needs."
+        },
+        {
+          "term": "Water footprint",
+          "definition": "The volume of freshwater used directly and indirectly to produce goods and services."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-res-1",
+          "topic": "g-res",
+          "subject": "geography",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define resource security.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-res-2",
+          "topic": "g-res",
+          "subject": "geography",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two factors influencing a country's energy security.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-res-3",
+          "topic": "g-res",
+          "subject": "geography",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate strategies for achieving more sustainable resource consumption.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-a",
+      "subject": "geography",
+      "label": "Option A · Freshwater",
+      "pattern": "river|freshwater|groundwater|aquifer|flood|drought|reservoir|water scarcity|water supply|water pollution|dam",
+      "prompt": "Evaluate how water management affects different stakeholders.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Drainage basin",
+          "definition": "The area of land drained by a river and its tributaries."
+        },
+        {
+          "term": "Discharge",
+          "definition": "The volume of water passing a point in a river per unit time."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-a-1",
+          "topic": "g-a",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define drainage basin.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-a-2",
+          "topic": "g-a",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two factors influencing peak river discharge.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-a-3",
+          "topic": "g-a",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate the effectiveness of contrasting flood management strategies.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-b",
+      "subject": "geography",
+      "label": "Option B · Oceans and coastal margins",
+      "pattern": "ocean|marine|coast|coral|sea level|fisheries|overfishing|tsunami|mangrove|sea ice",
+      "prompt": "How do physical and human processes interact at the coast?",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Longshore drift",
+          "definition": "The movement of sediment along a coast caused by waves approaching obliquely."
+        },
+        {
+          "term": "Storm surge",
+          "definition": "An abnormal rise in sea level caused mainly by storm winds and low atmospheric pressure."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-b-1",
+          "topic": "g-b",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define longshore drift.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-b-2",
+          "topic": "g-b",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two factors influencing coastal erosion.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-b-3",
+          "topic": "g-b",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate the effectiveness of coastal management strategies in contrasting locations.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-c",
+      "subject": "geography",
+      "label": "Option C · Extreme environments",
+      "pattern": "arctic|antarctic|desert|polar|glacier|permafrost|tundra|high mountain|himalaya",
+      "prompt": "Assess the opportunities and challenges of living in this environment.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Permafrost",
+          "definition": "Ground that remains at or below 0°C for at least two consecutive years."
+        },
+        {
+          "term": "Desertification",
+          "definition": "Land degradation in drylands resulting from climatic variations and human activities."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-c-1",
+          "topic": "g-c",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define permafrost.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-c-2",
+          "topic": "g-c",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two constraints on human activity in extreme environments.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-c-3",
+          "topic": "g-c",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate strategies for managing the environmental impacts of economic activity in extreme environments.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-d",
+      "subject": "geography",
+      "label": "Option D · Geophysical hazards",
+      "pattern": "earthquake|volcano|volcanic|eruption|tsunami|landslide|seismic",
+      "prompt": "Explain how exposure, vulnerability and preparedness shape risk.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Hazard vulnerability",
+          "definition": "The susceptibility of people, property or systems to harm from a hazard."
+        },
+        {
+          "term": "Hazard exposure",
+          "definition": "The presence of people, assets or systems in locations where hazards may occur."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-d-1",
+          "topic": "g-d",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define hazard vulnerability.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-d-2",
+          "topic": "g-d",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two factors influencing the impacts of an earthquake.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-d-3",
+          "topic": "g-d",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate the effectiveness of strategies for reducing geophysical hazard risk.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-e",
+      "subject": "geography",
+      "label": "Option E · Leisure, tourism and sport",
+      "pattern": "tourism|tourist|overtourism|olympic|sport tourism|cruise ship|ski resort",
+      "prompt": "Evaluate the social, environmental and economic impacts of tourism or leisure.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Ecotourism",
+          "definition": "Responsible travel to natural areas that aims to conserve the environment and benefit local communities."
+        },
+        {
+          "term": "Carrying capacity",
+          "definition": "The level of use that a destination can sustain without unacceptable environmental or social deterioration."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-e-1",
+          "topic": "g-e",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define ecotourism.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-e-2",
+          "topic": "g-e",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two factors influencing the growth of tourism in a named location.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-e-3",
+          "topic": "g-e",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate the sustainability of tourism management strategies.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-f",
+      "subject": "geography",
+      "label": "Option F · Food and health",
+      "pattern": "food security|food price|hunger|famine|malnutrition|disease|healthcare|public health|epidemic|nutrition|crop failure",
+      "prompt": "Explain inequalities in food or health outcomes.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Food security",
+          "definition": "Reliable physical, social and economic access to sufficient, safe and nutritious food."
+        },
+        {
+          "term": "Epidemiological transition",
+          "definition": "A long-term change in dominant causes of illness and death, often from infectious to chronic diseases."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-f-1",
+          "topic": "g-f",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define food security.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-f-2",
+          "topic": "g-f",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two factors contributing to spatial inequalities in food security.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-f-3",
+          "topic": "g-f",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate strategies designed to improve food security or health outcomes.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-g",
+      "subject": "geography",
+      "label": "Option G · Urban environments",
+      "pattern": "urban|cities|city planning|housing|slum|megacity|public transport|urban heat|air pollution|infrastructure",
+      "prompt": "Evaluate the sustainability of urban management.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Urban heat island",
+          "definition": "The condition in which an urban area is warmer than its surrounding rural areas."
+        },
+        {
+          "term": "Urbanisation",
+          "definition": "An increase in the proportion of a population living in urban areas."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-g-1",
+          "topic": "g-g",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define urban heat island.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-g-2",
+          "topic": "g-g",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two factors contributing to the urban heat island effect.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-g-3",
+          "topic": "g-g",
+          "subject": "geography",
+          "paper": "Paper 1",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate strategies for improving urban environmental sustainability.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-power",
+      "subject": "geography",
+      "label": "Paper 3 HL · Power, places and networks",
+      "pattern": "global trade|trade tariff|supply chain|globalisation|globalization|multinational|geopolitic|shipping route|digital divide|foreign investment|trade war",
+      "prompt": "How do flows and networks change the distribution of power?",
+      "level": "HL",
+      "terms": [
+        {
+          "term": "Globalisation",
+          "definition": "Increasing interconnectedness between places through flows of people, goods, capital, information and ideas."
+        },
+        {
+          "term": "Transnational corporation",
+          "definition": "A company that owns or controls operations in more than one country."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-power-1",
+          "topic": "g-power",
+          "subject": "geography",
+          "paper": "Paper 3",
+          "level": "HL",
+          "command": "Analyse",
+          "marks": 12,
+          "prompt": "Analyse the ways in which global networks influence the distribution of economic power.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-power-2",
+          "topic": "g-power",
+          "subject": "geography",
+          "paper": "Paper 3",
+          "level": "HL",
+          "command": "Discuss",
+          "marks": 16,
+          "prompt": "Discuss the extent to which global interactions increase inequalities between places.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-dev",
+      "subject": "geography",
+      "label": "Paper 3 HL · Human development and diversity",
+      "pattern": "inequality|poverty|indigenous|gender equality|development aid|human rights|cultural diversity|migration|education access",
+      "prompt": "Evaluate how development outcomes vary across groups and scales.",
+      "level": "HL",
+      "terms": [
+        {
+          "term": "Human development",
+          "definition": "The expansion of people's capabilities, choices and opportunities to lead valued lives."
+        },
+        {
+          "term": "Gender inequality",
+          "definition": "Unequal access to opportunities, resources or rights on the basis of gender."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-dev-1",
+          "topic": "g-dev",
+          "subject": "geography",
+          "paper": "Paper 3",
+          "level": "HL",
+          "command": "Analyse",
+          "marks": 12,
+          "prompt": "Analyse factors contributing to spatial variation in human development.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-dev-2",
+          "topic": "g-dev",
+          "subject": "geography",
+          "paper": "Paper 3",
+          "level": "HL",
+          "command": "Discuss",
+          "marks": 16,
+          "prompt": "Discuss the extent to which development strategies can reduce inequalities while protecting cultural diversity.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "g-risk",
+      "subject": "geography",
+      "label": "Paper 3 HL · Global risks and resilience",
+      "pattern": "resilience|disaster risk|climate risk|pandemic|cybersecurity|food security|water security|supply chain|disaster preparedness",
+      "prompt": "Assess the capacity of communities and institutions to respond to risk.",
+      "level": "HL",
+      "terms": [
+        {
+          "term": "Resilience",
+          "definition": "The capacity to cope with disturbance, adapt and maintain or recover essential functions."
+        },
+        {
+          "term": "Systemic risk",
+          "definition": "Risk arising from interconnected systems in which disruption can spread between components."
+        }
+      ],
+      "questions": [
+        {
+          "id": "g-risk-1",
+          "topic": "g-risk",
+          "subject": "geography",
+          "paper": "Paper 3",
+          "level": "HL",
+          "command": "Analyse",
+          "marks": 12,
+          "prompt": "Analyse how global interactions can increase exposure to interconnected risks.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "g-risk-2",
+          "topic": "g-risk",
+          "subject": "geography",
+          "paper": "Paper 3",
+          "level": "HL",
+          "command": "Discuss",
+          "marks": 16,
+          "prompt": "Discuss the extent to which responses at different scales can reduce global risks.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-1",
+      "subject": "ess",
+      "label": "Topic 1 · Foundation",
+      "pattern": "sustainab|environmental policy|circular economy|ecological footprint|planetary boundar|environmental justice|climate policy",
+      "prompt": "Compare environmental perspectives and identify system boundaries.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "System",
+          "definition": "A set of interacting components organised within a defined boundary."
+        },
+        {
+          "term": "Sustainability",
+          "definition": "Meeting present needs while maintaining the ecological and social conditions needed by future generations."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-1-1",
+          "topic": "e-1",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define system.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-1-2",
+          "topic": "e-1",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how a positive feedback can amplify a change in an environmental system.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-1-3",
+          "topic": "e-1",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate the usefulness of systems thinking when considering sustainability.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-2",
+      "subject": "ess",
+      "label": "Topic 2 · Ecology",
+      "pattern": "ecosystem|food web|food chain|habitat|species|invasive|algal bloom|pollinat|nutrient|ecology|biome|wetland",
+      "prompt": "Identify ecological relationships, flows and possible feedbacks.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Net primary productivity",
+          "definition": "The rate at which producers accumulate energy or biomass after their own respiration losses."
+        },
+        {
+          "term": "Trophic level",
+          "definition": "A feeding position in a food chain or food web."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-2-1",
+          "topic": "e-2",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define net primary productivity.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-2-2",
+          "topic": "e-2",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two reasons why energy available to successive trophic levels decreases.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-2-3",
+          "topic": "e-2",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate the usefulness and limitations of ecological pyramids.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-3",
+      "subject": "ess",
+      "label": "Topic 3 · Biodiversity and conservation",
+      "pattern": "biodiversity|conservation|extinction|endangered|wildlife|protected area|deforestation|rewilding|coral reef|habitat loss",
+      "prompt": "Evaluate a conservation strategy using ecological and stakeholder evidence.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Biodiversity",
+          "definition": "Variation in living organisms at genetic, species and ecosystem levels."
+        },
+        {
+          "term": "In situ conservation",
+          "definition": "Conserving species and genetic diversity within their natural habitats."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-3-1",
+          "topic": "e-3",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define biodiversity.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-3-2",
+          "topic": "e-3",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two ways habitat fragmentation can reduce biodiversity.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-3-3",
+          "topic": "e-3",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate in situ and ex situ conservation approaches.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-4",
+      "subject": "ess",
+      "label": "Topic 4 · Water",
+      "pattern": "water supply|freshwater|river|aquifer|groundwater|drought|flood|water pollution|sewage|ocean|fisheries|algal bloom|desalination",
+      "prompt": "Identify water-system inputs, outputs and pressures.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Eutrophication",
+          "definition": "Nutrient enrichment of water that may stimulate excessive primary production and subsequent oxygen depletion."
+        },
+        {
+          "term": "Water scarcity",
+          "definition": "Insufficient available water of suitable quality to meet demand."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-4-1",
+          "topic": "e-4",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define eutrophication.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-4-2",
+          "topic": "e-4",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how nutrient enrichment can lead to reduced dissolved oxygen in a freshwater ecosystem.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-4-3",
+          "topic": "e-4",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate strategies for reducing freshwater pollution.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-5",
+      "subject": "ess",
+      "label": "Topic 5 · Land",
+      "pattern": "soil|agriculture|farming|crop|land degradation|deforestation|desertification|food production|pesticide|fertiliser|fertilizer|land use",
+      "prompt": "Assess trade-offs in land and food management.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Soil erosion",
+          "definition": "Removal and transport of soil by agents such as water or wind."
+        },
+        {
+          "term": "Monoculture",
+          "definition": "Cultivation of a single crop species across a given area."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-5-1",
+          "topic": "e-5",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define soil erosion.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-5-2",
+          "topic": "e-5",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two processes through which agricultural practices may degrade soils.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-5-3",
+          "topic": "e-5",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate strategies for increasing the sustainability of food production.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-6",
+      "subject": "ess",
+      "label": "Topic 6 · Atmosphere and climate change",
+      "pattern": "climate|warming|heatwave|greenhouse|carbon emission|air pollution|methane|ozone|sea level|glacier|el niño|el nino|wildfire",
+      "prompt": "Explain the mechanism and evaluate the strength of the evidence.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Greenhouse effect",
+          "definition": "Warming associated with greenhouse gases absorbing and re-emitting outgoing longwave radiation."
+        },
+        {
+          "term": "Positive feedback",
+          "definition": "A feedback process that amplifies an initial change in a system."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-6-1",
+          "topic": "e-6",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define greenhouse effect.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-6-2",
+          "topic": "e-6",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how changes in surface albedo may amplify climate warming.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-6-3",
+          "topic": "e-6",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate contrasting approaches to mitigating climate change.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-7",
+      "subject": "ess",
+      "label": "Topic 7 · Natural resources",
+      "pattern": "renewable|energy|mining|critical mineral|waste|recycl|plastic|resource depletion|fossil fuel|circular economy",
+      "prompt": "Evaluate resource use against environmental, social and economic criteria.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Renewable resource",
+          "definition": "A resource replenished naturally on a timescale relevant to human use, provided use does not exceed replenishment."
+        },
+        {
+          "term": "Circular economy",
+          "definition": "An approach that seeks to keep products and materials in use and reduce waste and resource extraction."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-7-1",
+          "topic": "e-7",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define renewable resource.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-7-2",
+          "topic": "e-7",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two environmental advantages or limitations of renewable energy production.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-7-3",
+          "topic": "e-7",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate strategies for reducing the environmental impacts of resource consumption.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-8",
+      "subject": "ess",
+      "label": "Topic 8 · Human populations and urban systems",
+      "pattern": "population|demographic|fertility|migration|urban|cities|housing|public transport|urban heat|wastewater",
+      "prompt": "Analyse the impacts of population and urban systems on sustainability.",
+      "level": "SL/HL",
+      "terms": [
+        {
+          "term": "Ecological footprint",
+          "definition": "The biologically productive area required to support consumption and assimilate associated wastes under specified assumptions."
+        },
+        {
+          "term": "Urban metabolism",
+          "definition": "The flows of materials, energy, water and wastes through an urban system."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-8-1",
+          "topic": "e-8",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define ecological footprint.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-8-2",
+          "topic": "e-8",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two ways urban growth can affect resource consumption or waste generation.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-8-3",
+          "topic": "e-8",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "SL/HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate approaches to increasing urban sustainability.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-law",
+      "subject": "ess",
+      "label": "HL lens · Environmental law",
+      "pattern": "environmental law|court ruling|climate litigation|environmental regulation|treaty|environmental ban|legal protection|conservation law",
+      "prompt": "Evaluate how laws and enforcement influence environmental outcomes.",
+      "level": "HL",
+      "terms": [
+        {
+          "term": "Environmental legislation",
+          "definition": "Laws and regulations intended to manage human impacts on the environment."
+        },
+        {
+          "term": "Compliance",
+          "definition": "Conformity with the requirements of a law, regulation or agreement."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-law-1",
+          "topic": "e-law",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define environmental legislation.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-law-2",
+          "topic": "e-law",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two factors that influence the effectiveness of environmental legislation.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-law-3",
+          "topic": "e-law",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate the role of environmental law in achieving sustainability.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-econ",
+      "subject": "ess",
+      "label": "HL lens · Environmental and ecological economics",
+      "pattern": "carbon tax|carbon price|subsid|externalit|ecosystem service|natural capital|circular economy|green finance|polluter pays|carbon market",
+      "prompt": "Identify economic incentives and environmental externalities.",
+      "level": "HL",
+      "terms": [
+        {
+          "term": "Negative externality",
+          "definition": "A cost imposed on others that is not fully reflected in the market price of an activity."
+        },
+        {
+          "term": "Natural capital",
+          "definition": "Stocks of natural assets that generate benefits or ecosystem services."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-econ-1",
+          "topic": "e-econ",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define negative externality.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-econ-2",
+          "topic": "e-econ",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how a tax can internalise a negative environmental externality.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-econ-3",
+          "topic": "e-econ",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate economic instruments for reducing environmental degradation.",
+          "origin": "Original practice"
+        }
+      ]
+    },
+    {
+      "id": "e-eth",
+      "subject": "ess",
+      "label": "HL lens · Environmental ethics",
+      "pattern": "environmental justice|indigenous rights|animal welfare|climate justice|intergenerational|rights of nature|ethical|environmental racism",
+      "prompt": "Compare the ethical assumptions behind competing viewpoints.",
+      "level": "HL",
+      "terms": [
+        {
+          "term": "Anthropocentrism",
+          "definition": "An ethical perspective that places human interests at the centre of environmental decisions."
+        },
+        {
+          "term": "Ecocentrism",
+          "definition": "An ethical perspective assigning intrinsic value to ecosystems and their components."
+        }
+      ],
+      "questions": [
+        {
+          "id": "e-eth-1",
+          "topic": "e-eth",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "HL",
+          "command": "Define",
+          "marks": 2,
+          "prompt": "Define anthropocentrism.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-eth-2",
+          "topic": "e-eth",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "HL",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how two contrasting environmental ethical perspectives may influence a conservation decision.",
+          "origin": "Original practice"
+        },
+        {
+          "id": "e-eth-3",
+          "topic": "e-eth",
+          "subject": "ess",
+          "paper": "Paper 2",
+          "level": "HL",
+          "command": "Evaluate",
+          "marks": null,
+          "prompt": "Evaluate how ethical considerations can shape decisions about resource use.",
+          "origin": "Original practice"
+        }
+      ]
+    }
+  ],
+  "dataQuestions": [
+    {
+      "id": "e-4-data-1",
+      "topic": "e-4",
+      "subject": "ess",
+      "paper": "Paper 1",
+      "level": "SL/HL",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Calculate the difference in nitrate concentration between sites A and B. Show your working.",
+      "stimulus": "Illustrative model of a freshwater lake, not observed data. Site A (upstream): nitrate 1.2 mg/L; dissolved oxygen 8.1 mg/L. Site B (downstream): nitrate 5.8 mg/L; dissolved oxygen 4.2 mg/L. Samples taken on the same day.",
+      "origin": "Original illustrative data practice"
+    },
+    {
+      "id": "e-4-data-2",
+      "topic": "e-4",
+      "subject": "ess",
+      "paper": "Paper 1",
+      "level": "SL/HL",
+      "command": "Describe",
+      "marks": 2,
+      "prompt": "Describe the relationship between nitrate concentration and dissolved oxygen in the two samples.",
+      "stimulus": "Illustrative model of a freshwater lake, not observed data. Site A (upstream): nitrate 1.2 mg/L; dissolved oxygen 8.1 mg/L. Site B (downstream): nitrate 5.8 mg/L; dissolved oxygen 4.2 mg/L. Samples taken on the same day.",
+      "origin": "Original illustrative data practice"
+    },
+    {
+      "id": "e-4-data-3",
+      "topic": "e-4",
+      "subject": "ess",
+      "paper": "Paper 1",
+      "level": "SL/HL",
+      "command": "Suggest",
+      "marks": 2,
+      "prompt": "Suggest one limitation of using these samples to establish a causal relationship.",
+      "stimulus": "Illustrative model of a freshwater lake, not observed data. Site A (upstream): nitrate 1.2 mg/L; dissolved oxygen 8.1 mg/L. Site B (downstream): nitrate 5.8 mg/L; dissolved oxygen 4.2 mg/L. Samples taken on the same day.",
+      "origin": "Original illustrative data practice"
+    }
+  ]
+}
