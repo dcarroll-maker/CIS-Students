@@ -1,0 +1,40 @@
+name: Student study tools checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/study/**'
+      - 'tools/lessons/catalogue*'
+      - '.github/workflows/study.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Native regression checks
+        run: |
+          for f in tools/study/*.js tools/study/*.cjs; do node --check "$f"; done
+          node --test tools/study/*.test.cjs
+      - name: Install browser test dependency
+        run: npm install --prefix "$RUNNER_TEMP/study-browser" --no-save --ignore-scripts playwright@1.51.1
+      - name: Desktop and mobile browser checks
+        env:
+          NODE_PATH: ${{ runner.temp }}/study-browser/node_modules
+        run: |
+          export CIS_CHROME="$(command -v google-chrome || command -v chromium || true)"
+          if [ -z "$CIS_CHROME" ]; then "$RUNNER_TEMP/study-browser/node_modules/.bin/playwright" install chromium; fi
+          node tools/study/browser-smoke.cjs
+      - name: Live World Bank provider probe
+        continue-on-error: true
+        run: |
+          curl --fail --max-time 25 --silent --show-error 'https://api.worldbank.org/v2/country/CHN;HKG/indicator/SP.URB.TOTL.IN.ZS?format=json&source=2&date=2000:2025&per_page=500' -o "$RUNNER_TEMP/wb.json"
+          node -e 'const d=require("./tools/study/data-core.js");const p=d.parse(JSON.parse(require("fs").readFileSync(process.argv[1])),["CHN","HKG"],"SP.URB.TOTL.IN.ZS",2000,2025);if(!p.rows.some(r=>r.value!==null))throw Error("No observations");console.log(p.rows.filter(r=>r.value!==null).length+" real observations; source update "+p.updated)' "$RUNNER_TEMP/wb.json"
