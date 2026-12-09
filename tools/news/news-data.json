@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T10:10:04.481525+00:00",
+  "updated": "2026-12-09T10:14:56.683302+00:00",
   "sources": [
     {
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     {
       "name": "BBC News",
@@ -24,19 +24,19 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 15
+      "count": 16
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/global-development/rss",
       "ok": true,
-      "count": 5
+      "count": 6
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/world/rss",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "name": "UN News",
@@ -52,6 +52,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Supreme court to hear case over Trump’s policy of deporting migrants to third countries",
+      "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
+      "source": "The Guardian",
+      "date": "2026-12-09T10:00:06+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
     {
       "title": "Louise Minchin had toes amputated after suffering frostbite in Arctic",
       "url": "https://www.theguardian.com/tv-and-radio/2026/dec/09/louise-minchin-toes-amputated-frostbite-arctic-charity-bike-race",
@@ -502,6 +511,35 @@
       "date": "2026-10-26T14:54:40+00:00",
       "topics": [
         "g-c"
+      ]
+    },
+    {
+      "title": "How cleaning up the air is speeding up global warming - and revealing a bigger problem",
+      "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o",
+      "source": "BBC News",
+      "date": "2026-09-08T23:11:52+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Samira’s story: the Sudanese refugee who has known no peace since she was 10",
+      "url": "https://www.theguardian.com/global-development/2026/aug/18/sudanese-refugee-samira-war-injury",
+      "source": "The Guardian",
+      "date": "2026-08-18T10:00:42+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
+      "title": "‘Huge wave’ of carbon storage projects causes alarm in small-town USA as oil firms eye billions in subsidies",
+      "url": "https://www.theguardian.com/us-news/2026/jul/12/carbon-sequestration-projects-oil-companies-subsidies",
+      "source": "The Guardian",
+      "date": "2026-07-12T12:00:18+00:00",
+      "topics": [
+        "g-res",
+        "e-econ"
       ]
     }
   ]
