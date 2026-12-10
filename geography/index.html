@@ -1305,7 +1305,7 @@ function focusLessons(){
  const site=window.CIS_ATLAS_SITE||'geo-teacher';
  try{
  if(site==='geo-teacher'&&!location.hash){location.hash='#/lessons'}
- else if(site==='geo-student'){let b=document.querySelector('nav[aria-label="Student navigation"] [data-tab="lessons"]');if(b)b.click()}
+ else if(site==='geo-student'&&new URLSearchParams(location.search).get('section')!=='notes'){let b=document.querySelector('nav[aria-label="Student navigation"] [data-tab="lessons"]');if(b)b.click()}
  else if(site==='ess-teacher'){let b=document.querySelector('#v15Nav [data-v15-go="learn"]');if(b)b.click()}
  }catch(e){console.warn('Lesson focus navigation unavailable',e)}
 }
