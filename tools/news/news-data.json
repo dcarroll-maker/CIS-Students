@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "updated": "2026-12-09T10:34:17.729108+00:00",
+  "updated": "2026-12-10T05:31:34.932822+00:00",
   "sources": [
     {
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 12
+      "count": 13
     },
     {
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "BBC News",
@@ -30,19 +30,19 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/global-development/rss",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/world/rss",
       "ok": true,
-      "count": 7
+      "count": 3
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "ok": true,
-      "count": 8
+      "count": 6
     },
     {
       "name": "NASA Earth Observatory",
@@ -52,6 +52,122 @@
     }
   ],
   "articles": [
+    {
+      "title": "‘Doll’s heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
+      "source": "The Guardian",
+      "date": "2026-12-10T05:00:18+00:00",
+      "topics": [
+        "g-b",
+        "e-7"
+      ]
+    },
+    {
+      "title": "NSW firefighter dies after ‘driving car full of accelerants’ into Gold Coast unit block in domestic violence attack",
+      "url": "https://www.theguardian.com/society/2026/dec/10/firefighter-dead-car-domestic-violence-fire-gold-coast-tugun-ntwnfb",
+      "source": "The Guardian",
+      "date": "2026-12-10T02:28:40+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
+      "source": "BBC News",
+      "date": "2026-12-10T00:27:23+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Fiji and Papua New Guinea droughts caused by El Niño, say scientists",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/fiji-papua-new-guinea-droughts-el-nino-climate-change",
+      "source": "The Guardian",
+      "date": "2026-12-10T00:01:12+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4",
+        "e-6"
+      ]
+    },
+    {
+      "title": "More teetotallers, more trade wars - the woes facing California's wine industry",
+      "url": "https://www.bbc.co.uk/news/articles/crx20e1vw5gno",
+      "source": "BBC News",
+      "date": "2026-12-10T00:00:10+00:00",
+      "topics": [
+        "g-power"
+      ]
+    },
+    {
+      "title": "'Apocalypse creature': Brazilian octopuses found living in plastic bottles – video",
+      "url": "https://www.theguardian.com/environment/video/2026/dec/09/apocalypse-creature-brazilian-octopuses-found-living-in-plastic-bottles-video",
+      "source": "The Guardian",
+      "date": "2026-12-09T18:56:35+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "John Healey promises to put ‘cheap energy first’ in 10-year plan",
+      "url": "https://www.theguardian.com/money/2026/dec/09/john-healey-promises-to-put-cheap-energy-first-in-10-year-plan",
+      "source": "The Guardian",
+      "date": "2026-12-09T18:00:04+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "Watch: Rare twin tropical cyclones in the Indian Ocean",
+      "url": "https://www.bbc.co.uk/weather/videos/c65y1eem8r75o",
+      "source": "BBC News",
+      "date": "2026-12-09T13:41:24+00:00",
+      "topics": [
+        "g-b",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Iran shuts government offices and businesses to save fuel as war strains energy supplies",
+      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
+      "source": "The Guardian",
+      "date": "2026-12-09T12:32:30+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "World News in Brief: $2 billion appeal for Myanmar, Blue Nile displacement doubles in Sudan, pregnant women at risk in Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168971",
+      "source": "UN News",
+      "date": "2026-12-09T12:00:00+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
+      "title": "‘I saw myself in this kid’: Matt Damon joins UN push to finance water from the bottom up",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168964",
+      "source": "UN News",
+      "date": "2026-12-09T12:00:00+00:00",
+      "topics": [
+        "g-a"
+      ]
+    },
+    {
+      "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+      "url": "https://www.theguardian.com/environment/2026/dec/09/carbon-emissions-hit-record-high-2025-coal-gas",
+      "source": "The Guardian",
+      "date": "2026-12-09T10:00:38+00:00",
+      "topics": [
+        "g-climate",
+        "e-6",
+        "e-7"
+      ]
+    },
     {
       "title": "Supreme court to hear case over Trump’s policy of deporting migrants to third countries",
       "url": "https://www.theguardian.com/us-news/2026/dec/09/supreme-court-trump-third-country-deportations",
@@ -78,15 +194,6 @@
       "topics": [
         "g-g",
         "e-8"
-      ]
-    },
-    {
-      "title": "Iran shuts government offices and businesses to conserve fuel as war strains energy supplies",
-      "url": "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies",
-      "source": "The Guardian",
-      "date": "2026-12-09T08:59:19+00:00",
-      "topics": [
-        "e-7"
       ]
     },
     {
