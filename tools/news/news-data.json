@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T05:31:34.932822+00:00",
+  "updated": "2026-12-10T10:32:25.591491+00:00",
   "sources": [
     {
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 13
+      "count": 12
     },
     {
       "name": "BBC News",
@@ -18,13 +18,13 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 16
+      "count": 13
     },
     {
       "name": "The Guardian",
@@ -36,7 +36,7 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/world/rss",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "UN News",
