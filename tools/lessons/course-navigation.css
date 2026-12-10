@@ -23,3 +23,6 @@ nav[aria-label="Student navigation"] .cis-study-divider,#v75-app .v75-sidebar>.v
 #v75-app .cis-section-links a,#v75-app .cis-section-links button{color:#762a43;background:#fdf8fa;border-color:#e7d6dc}
 #v75-app .cis-section-links a:hover,#v75-app .cis-section-links button:hover{background:#f7e8ed}
 @media(max-width:700px){.cis-section-links{gap:6px;padding:10px}.cis-section-links a,.cis-section-links button{padding:8px 10px}}
+
+/* Older Geography overlays still create launchers. Keep their existing handlers, but place navigation in the relevant page. */
+nav[aria-label="Student navigation"]>[data-g57-open],nav[aria-label="Student navigation"]>[data-gp-launch],nav[aria-label="Student navigation"]>#geo65-student-nav,nav[aria-label="Student navigation"]>[data-g66="launch"]{display:none!important}
