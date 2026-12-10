@@ -59,3 +59,18 @@ test("publication completion detects changes to approved notes",()=>{
  assert.equal(P.status(entry,manifest,records),"Completed");assert.equal(P.status(entry,{...manifest,sections:{notes:"Revised"}},records),"Lesson updated — revisit");
  assert.equal(P.status(entry,manifest,{}),"Not completed");
 });
+
+test("144 additional academy questions are valid, distinct, syllabus linked and marked",()=>{
+ const A=require("./academy-core.js"),b=require("./academy-questions.json").questions;assert.equal(b.length,144);assert.equal(new Set(b.map(x=>x.id)).size,144);assert.ok(b.every(q=>A.valid(q)&&u.some(t=>t.id===q.topic&&t.subject===q.subject)&&q.difficulty));
+ for(const subject of ["geography","ess"])for(const level of ["SL","HL"]){const p=A.assemble(b,{subject,level,topics:[]},20);assert.equal(p.reduce((n,q)=>n+q.marks,0),20);assert.equal(new Set(p.map(q=>q.id)).size,p.length);assert.ok(p.every(q=>q.subject===subject&&(q.level===level||q.level==="SL/HL")))}
+ assert.throws(()=>A.assemble(b,{subject:"ess",level:"SL",paper:"Paper 3"},20));
+});
+test("skill diagnostic records are bounded, separate missing evidence and replace question results",()=>{
+ const A=require("./academy-core.js"),q=require("./academy-questions.json").questions[0],data={},storage={getItem:k=>data[k],setItem:(k,v)=>data[k]=v};
+ A.record(storage,"question:"+q.id,q,1);A.record(storage,"question:"+q.id,q,2);assert.equal(Object.keys(A.read(storage)).length,1);assert.equal(A.profile(A.read(storage),q.subject,"SL")[0].rate,1);assert.ok(A.profile(A.read(storage),q.subject,"SL").some(x=>x.rate===null));assert.throws(()=>A.record(storage,"question:"+q.id,q,q.marks+1));
+});
+test("mock recovery retains deadline, validates paper fingerprint and ends expired exams",()=>{
+ const M=require("./mock-core.js"),d=require("./mock-papers.json"),s=M.spec(d,"ess","SL","Paper 1"),p=M.build(s,{},{}),start=1700000000000;
+ const x={schema:1,attemptId:"mock-fixture",subject:"ess",level:"SL",paper:"Paper 1",chosen:{},essays:{},mode:"exam",started:start,deadline:start+3600000,fingerprint:M.fingerprint(p),answers:{[p.questions[0].id]:"Saved answer"},scores:{},flags:{},finished:false};
+ assert.equal(M.restore(d,x,start+1000).answers[p.questions[0].id],"Saved answer");assert.equal(M.restore(d,x,start+3600001).finished,true);assert.throws(()=>M.restore(d,{...x,deadline:start+7200000},start+1000));assert.throws(()=>M.restore(d,{...x,fingerprint:"different"},start+1000));assert.equal(M.restore(d,{...x,mode:"practice"},start+7200000).finished,false);
+});
