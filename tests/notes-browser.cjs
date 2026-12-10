@@ -9,16 +9,21 @@ for(const subject of ["geography","ess"]){
  const page=await browser.newPage({viewport:{width:1440,height:950}});await page.route("**/*",r=>r.request().url().startsWith(base)?r.continue():r.abort());
  const selector=subject==="geography"?'nav[aria-label="Student navigation"] > button, nav[aria-label="Student navigation"] > a':"#v75-app .v75-sidebar > .v75-nav-item";
  await page.goto(base+subject+"/",{waitUntil:"domcontentloaded"});await page.locator(selector).first().waitFor({state:"visible"});
- const labels=await page.locator(selector).evaluateAll(nodes=>nodes.slice(0,7).map(x=>x.textContent.trim().replace(/^[^A-Za-z]+/,"").trim()));
- assert.deepEqual(labels,expected,subject+" navigation order");
+ const labels=await page.locator(selector).evaluateAll(nodes=>nodes.filter(x=>getComputedStyle(x).display!=="none").map(x=>x.textContent.trim().replace(/^[^A-Za-z]+/,"").trim()));
+ assert.deepEqual(labels,[...expected,"Assessment & Exams","Revision","My Learning",...(subject==="ess"?["Skills & Resources"]:[])],subject+" consolidated navigation order");
+ await page.locator(selector).nth(7).click();await page.getByRole("link",{name:"Full mock examinations",exact:true}).waitFor();assert.equal(await page.getByRole("link",{name:"Exam question bank",exact:true}).count(),1);
+ await page.locator(selector).nth(8).click();await page.getByRole("link",{name:"Revision centre · retrieval and topic checklists",exact:true}).waitFor();
+ await page.locator(selector).nth(9).click();await page.getByRole("link",{name:"Assessment progress",exact:true}).waitFor();
+ await page.locator(selector).nth(1).click();await page.getByRole("link",{name:"Data explorer · compare countries and indicators",exact:true}).waitFor();
+ if(subject==="ess"){await page.locator(selector).nth(10).click();await page.getByRole("button",{name:"Systems thinking",exact:true}).click();await page.getByRole("heading",{name:"Systems thinking",exact:true}).first().waitFor();}
  await page.locator(selector).nth(5).click();const library=page.locator("#cis-notes-root");await library.getByRole("heading",{name:"Lesson Notes",exact:true}).waitFor();
- assert.equal(await library.locator(".cn-card").count(),entries.length);
- await library.locator(".cn-card").filter({has:page.getByRole("heading",{name:first.title,exact:true})}).getByRole("button",{name:"Read notes"}).click();
+ assert.equal(await library.locator("article.cn-card").count(),entries.length);
+ await library.locator("article.cn-card").filter({has:page.getByRole("heading",{name:first.title,exact:true})}).getByRole("button",{name:"Read notes"}).click();
  const reader=library.locator("[data-cn-reader]");await reader.getByRole("heading",{name:first.title,exact:true}).waitFor();
  const actual=await reader.locator(":scope > p").allTextContents();assert.deepEqual(actual,manifest.sections.notes.split(/\n\s*\n/).filter(x=>x.trim()));
  const download=page.waitForEvent("download");await reader.getByRole("button",{name:"Download notes (.txt)"}).click();const file=await download;assert.equal(file.suggestedFilename(),first.id+"-notes.txt");
  await page.locator(selector).nth(0).click();assert.equal(await page.locator("#cis-notes-root").count(),0);
- await page.goto(base+subject+"/?section=notes",{waitUntil:"domcontentloaded"});await page.locator("#cis-notes-root .cn-card").first().waitFor({state:"visible"});
+ await page.goto(base+subject+"/?section=notes",{waitUntil:"domcontentloaded"});await page.locator("#cis-notes-root article.cn-card").first().waitFor({state:"visible"});
  // A new approved lesson is recognised from the existing planner catalogue without a second notes index.
  const extra={...first,id:"notes-test-fixture",title:"Synthetic new notes fixture"};
  await page.route("**/tools/lessons/catalogue-data.js",r=>r.fulfill({contentType:"text/javascript",body:"window.CISPublishedCatalogue="+JSON.stringify([...cat,extra])+";"}));
