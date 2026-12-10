@@ -26,3 +26,6 @@ nav[aria-label="Student navigation"] .cis-study-divider,#v75-app .v75-sidebar>.v
 
 /* Older Geography overlays still create launchers. Keep their existing handlers, but place navigation in the relevant page. */
 nav[aria-label="Student navigation"]>[data-g57-open],nav[aria-label="Student navigation"]>[data-gp-launch],nav[aria-label="Student navigation"]>#geo65-student-nav,nav[aria-label="Student navigation"]>[data-g66="launch"]{display:none!important}
+
+/* Text-only course sidebar */
+nav[aria-label="Student navigation"] .cis-nav-icon,#v75-app .v75-sidebar>.v75-nav-item .v75-ico{display:none!important}nav[aria-label="Student navigation"]>button,nav[aria-label="Student navigation"]>a,#v75-app .v75-sidebar>.v75-nav-item{gap:0!important}
