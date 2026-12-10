@@ -44,8 +44,8 @@ const proposal=[
 ];
 const checks=geo?['My question has a clear spatial dimension.','I have defined a manageable place and time scale.','I can apply geographical concepts or theory.','I have checked access to suitable evidence.','My methods support analysis rather than description.','My design is ethical, safe and distinct from my IA.','I can evaluate alternative explanations and answer within 4,000 words.']:['My question connects an environmental system with human society.','I have defined my system boundary and time scale.','My environmental outcome and societal factor are specific.','I have checked access to suitable evidence.','My methods support analysis rather than description.','My design is ethical, safe and distinct from my IA.','I can evaluate uncertainty, trade-offs and answer within 4,000 words.'];
 const milestones=['Explore and shortlist topics','Read the current guide and initial literature','Check data availability and trial methods','Discuss the proposal with your supervisor','Complete approved research and organise evidence','Analyse evidence and evaluate limitations','Write and review the draft','Prepare final reflection and viva voce with your supervisor'];
-const blank=()=>({fields:{},proposal:{},saved:[],sources:[],checks:[],milestones:[],advanced:EEAdvanced.blank(),research:EEResearch.blank()});
-let advancedUI=null,researchUI=null;
+const blank=()=>({fields:{},proposal:{},saved:[],sources:[],checks:[],milestones:[],advanced:EEAdvanced.blank(),research:EEResearch.blank(),connected:EEConnected.blank()});
+let advancedUI=null,researchUI=null,connectedUI=null,statsUI=null;
 let state=blank(), storageOK=true;
 function clean(o){
  if(!o||typeof o!=='object'||Array.isArray(o))throw Error('Invalid workspace');
@@ -55,10 +55,11 @@ function clean(o){
  for(const [k,arr] of [['checks',checks],['milestones',milestones]])if(Array.isArray(o[k]))z[k]=arr.map((_,i)=>o[k][i]===true);
  z.advanced=EEAdvanced.clean(o.advanced);
  z.research=EEResearch.clean(o.research);
+ z.connected=EEConnected.clean(o.connected);
  return z;
 }
 try{const raw=localStorage.getItem(key);if(raw)state=clean(JSON.parse(raw));}catch(e){storageOK=false;}
-function save(){try{localStorage.setItem(key,JSON.stringify(state));storageOK=true;}catch(e){storageOK=false;}$('saveStatus').textContent=storageOK?'Saved in this browser. Export a backup before switching devices.':'Browser storage unavailable or full. Export a backup now.';}
+function save(){if(connectedUI)connectedUI.portfolio();try{localStorage.setItem(key,JSON.stringify(state));storageOK=true;}catch(e){storageOK=false;}$('saveStatus').textContent=storageOK?'Saved in this browser. Export a backup before switching devices.':'Browser storage unavailable or full. Export a backup now.';}
 function el(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;}
 function button(text,fn){const b=el('button',text);b.type='button';b.addEventListener('click',fn);return b;}
 function link(text,url){const a=el('a',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
@@ -76,9 +77,9 @@ function renderSaved(){const root=$('saved');root.replaceChildren();if(!state.sa
 function renderSources(){const root=$('sources');root.replaceChildren();if(!state.sources.length)root.append(el('p','No sources logged yet.'));state.sources.forEach((v,i)=>{const c=card(v.text,v.note||'No evaluation recorded.');c.append(button('Remove source',()=>{if(confirm('Remove this source?')){state.sources.splice(i,1);save();renderSources();}}));root.append(c);});}
 function progress(){const done=checks.filter((_,i)=>state.checks[i]).length;$('checkStatus').textContent=done+' / '+checks.length+' feasibility checks completed. '+(done===checks.length?'Discuss your evidence and question with your supervisor.':'Investigate the remaining checks before committing.');}
 function renderCheck(id,arr,k){$(id).replaceChildren(...arr.map((s,i)=>{const l=el('label'),c=el('input');c.type='checkbox';c.checked=!!state[k][i];c.addEventListener('change',()=>{state[k][i]=c.checked;save();progress();});l.append(c,el('span',s));return l;}));}
-function loadUI(){for(const id of fieldIds)$(id).value=state.fields[id]||'';for(const [id] of proposal)$('p-'+id).value=state.proposal[id]||'';renderSaved();renderSources();renderCheck('checks',checks,'checks');renderCheck('milestones',milestones,'milestones');progress();$('results').replaceChildren();$('genStatus').textContent='';$('draftStatus').textContent='';if(advancedUI)advancedUI.refresh();if(researchUI)researchUI.refresh();save();}
+function loadUI(){for(const id of fieldIds)$(id).value=state.fields[id]||'';for(const [id] of proposal)$('p-'+id).value=state.proposal[id]||'';renderSaved();renderSources();renderCheck('checks',checks,'checks');renderCheck('milestones',milestones,'milestones');progress();$('results').replaceChildren();$('genStatus').textContent='';$('draftStatus').textContent='';if(advancedUI)advancedUI.refresh();if(researchUI)researchUI.refresh();if(connectedUI)connectedUI.refresh();if(statsUI)statsUI.refresh();save();}
 function download(filename,body,type){const a=el('a');a.href=URL.createObjectURL(new Blob([body],{type}));a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
-function exportText(){const lines=[name+' Extended Essay · supervisor discussion notes','Student planning notes — not an approved research proposal','',...proposal.flatMap(([id,title])=>[title+':',state.proposal[id]||'(not completed)','']),'Question shortlist:',...state.saved.flatMap((v,i)=>[(i+1)+'. '+v.text,'Notes: '+v.note]),'','Feasibility:',...checks.map((s,i)=>(state.checks[i]?'[x] ':'[ ] ')+s),'','Source log:',...state.sources.flatMap(v=>[v.text,v.note]),'','Milestones:',...milestones.map((s,i)=>(state.milestones[i]?'[x] ':'[ ] ')+s),'','Reflection journal:',state.fields.journal||''];if(advancedUI)lines.push(...advancedUI.exportLines());if(researchUI)lines.push(...researchUI.exportLines());download(subject+'-ee-proposal.txt',lines.join('\n'),'text/plain;charset=utf-8');}
+function exportText(){const lines=[name+' Extended Essay · supervisor discussion notes','Student planning notes — not an approved research proposal','',...proposal.flatMap(([id,title])=>[title+':',state.proposal[id]||'(not completed)','']),'Question shortlist:',...state.saved.flatMap((v,i)=>[(i+1)+'. '+v.text,'Notes: '+v.note]),'','Feasibility:',...checks.map((s,i)=>(state.checks[i]?'[x] ':'[ ] ')+s),'','Source log:',...state.sources.flatMap(v=>[v.text,v.note]),'','Milestones:',...milestones.map((s,i)=>(state.milestones[i]?'[x] ':'[ ] ')+s),'','Reflection journal:',state.fields.journal||''];if(advancedUI)lines.push(...advancedUI.exportLines());if(researchUI)lines.push(...researchUI.exportLines());if(connectedUI)lines.push(...connectedUI.exportLines());download(subject+'-ee-proposal.txt',lines.join('\n'),'text/plain;charset=utf-8');}
 document.body.dataset.subject=subject;document.title=name+' Extended Essay Centre · CIS';$('heading').textContent=name+' Extended Essay Centre';$('intro').textContent=geo?'Investigate how places, processes and spatial patterns connect. Build a focused, evidence-based geographical research question.':'Investigate the relationship between environmental systems and human societies. Build a focused, evidence-based research question.';
 for(const id of ['exam','data','explore'])$(id).href+=( $(id).href.includes('?')?'&':'?')+'subject='+subject;
 const g=$('subjectGuide');g.textContent=geo?'Geography: a clear spatial focus, geographical theory and a reasoned argument are essential. Primary or secondary data may be used; fieldwork is not compulsory. Read the individuals and societies guidance in the EE guide.':'ESS: integrate natural environmental processes and societal choices, using both scientific and social evidence where appropriate. Secondary-only studies may be suitable. ESS belongs to the subject-focused pathway, not the two-subject interdisciplinary pathway. ';
@@ -101,5 +102,7 @@ $('restore').addEventListener('change',async()=>{const file=$('restore').files[0
 $('reset').addEventListener('click',()=>{if(confirm('Delete all saved planning for this subject on this browser? Export a backup first.')){state=blank();loadUI();}});
 advancedUI=EEAdvanced.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
 researchUI=EEResearch.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
+connectedUI=EEConnected.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
+statsUI=EEStats.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
 loadUI();
 })();
