@@ -1894,7 +1894,7 @@ const GROUPS=[
  {id:8,title:'Human populations and urban systems',short:'Population and sustainable cities',icon:'⌂',description:'Study population change, cities and urban pollution.'}
 ];
 const NAV=[['lessons','▦','Lessons'],['data','▥','Data Resources'],['gis','◉','GIS'],['ee','◇','EE'],['ia','✎','IA'],['notes','▤','Notes'],['news','▤','NEWS'],['assessment','✎','Assessment & Exams'],['revision','◎','Revision'],['home','⌂','My Learning'],['resources','☷','Skills & Resources']];
-let page=new URLSearchParams(location.search).get('section')==='notes'?'notes':'lessons',unit=0,selected=null,query='',lastViewed='',focusMode=false,showPinned=false;
+let page=['notes','ee'].includes(new URLSearchParams(location.search).get('section'))?new URLSearchParams(location.search).get('section'):'lessons',unit=0,selected=null,query='',lastViewed='',focusMode=false,showPinned=false;
 const readList=k=>{try{const value=JSON.parse(localStorage.getItem(k)||'[]');return Array.isArray(value)?value.filter(x=>typeof x==='string').slice(0,12):[]}catch{return[]}};
 const persist=(key,v)=>{try{localStorage.setItem(key,JSON.stringify(v))}catch{}};
 let pinned=readList('cis-ess-v76-pinned'),recent=readList('cis-ess-v76-recent');
