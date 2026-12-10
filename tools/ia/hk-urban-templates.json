@@ -1,0 +1,185 @@
+{
+  "schema": 1,
+  "templates": [
+    {
+      "filename": "site-register.csv",
+      "title": "Site register",
+      "description": "Unique sites, coordinates, setting and selection rationale",
+      "headers": [
+        "site_id",
+        "site_type",
+        "street_or_location",
+        "latitude_wgs84",
+        "longitude_wgs84",
+        "dominant_land_use",
+        "road_name",
+        "kerb_offset_m",
+        "street_width_m",
+        "street_orientation_deg",
+        "selection_rationale",
+        "notes"
+      ]
+    },
+    {
+      "filename": "primary-observations.csv",
+      "title": "Primary observation log",
+      "description": "One row per timed observation window; preserve raw values and instrument metadata",
+      "headers": [
+        "site_id",
+        "date_hkt",
+        "start_hkt",
+        "end_hkt",
+        "duration_min",
+        "repeat_id",
+        "pm25_ug_m3",
+        "pm10_ug_m3",
+        "no2_ug_m3",
+        "air_metric",
+        "air_instrument_id",
+        "air_height_m",
+        "noise_laeq_dba",
+        "noise_duration_s",
+        "noise_instrument_id",
+        "noise_height_m",
+        "noise_spot_dba",
+        "cars_taxis",
+        "buses",
+        "goods_vehicles",
+        "motorcycles",
+        "other_motor_vehicles",
+        "count_direction",
+        "temperature_c",
+        "relative_humidity_pct",
+        "wind_speed_m_s",
+        "wind_direction_deg",
+        "rain",
+        "traffic_conditions",
+        "construction_or_other_sources",
+        "notes"
+      ]
+    },
+    {
+      "filename": "building-survey.csv",
+      "title": "Building and street survey",
+      "description": "Consistent building sample and height method",
+      "headers": [
+        "site_id",
+        "building_id",
+        "survey_segment_or_buffer",
+        "height_method",
+        "storeys",
+        "horizontal_distance_m",
+        "top_angle_deg",
+        "base_angle_deg",
+        "estimated_height_m",
+        "official_height_m",
+        "height_source_or_date",
+        "street_width_m",
+        "notes"
+      ]
+    },
+    {
+      "filename": "age-observations.csv",
+      "title": "Optional anonymous apparent-age tally",
+      "description": "Only if teacher-approved; aggregate counts, no personal identifiers",
+      "headers": [
+        "site_id",
+        "date_hkt",
+        "start_hkt",
+        "duration_min",
+        "apparent_0_14",
+        "apparent_15_64",
+        "apparent_65_plus",
+        "unsure",
+        "total_observed",
+        "notes"
+      ]
+    },
+    {
+      "filename": "environmental-quality.csv",
+      "title": "Environmental quality survey",
+      "description": "Use the agreed 0–2 descriptors, not invented precision",
+      "headers": [
+        "site_id",
+        "date_hkt",
+        "survey_segment_m",
+        "litter_0_2",
+        "vegetation_0_2",
+        "footway_0_2",
+        "comfort_0_2",
+        "total_0_8",
+        "observer_code",
+        "notes"
+      ]
+    },
+    {
+      "filename": "secondary-source-log.csv",
+      "title": "Secondary evidence and matching log",
+      "description": "Source, date, units, coverage and site match",
+      "headers": [
+        "site_id",
+        "provider",
+        "dataset_title",
+        "url",
+        "reference_date_or_year",
+        "access_date",
+        "variable",
+        "value",
+        "units",
+        "averaging_period",
+        "spatial_unit_or_station",
+        "match_method",
+        "distance_to_station_m",
+        "limitations",
+        "figure_or_citation"
+      ]
+    },
+    {
+      "filename": "census-join.csv",
+      "title": "Census age-profile join",
+      "description": "Resident age counts for actual census groups; keep matching geography",
+      "headers": [
+        "site_id",
+        "census_year",
+        "census_geography",
+        "census_group_id",
+        "total_residents",
+        "age_0_14",
+        "age_15_64",
+        "age_65_plus",
+        "pct_0_14",
+        "pct_15_64",
+        "pct_65_plus",
+        "source_url",
+        "notes"
+      ]
+    },
+    {
+      "filename": "site-summary.csv",
+      "title": "Site-level summary / analysis input",
+      "description": "One unique site per row; compatible with the scatterplot tool",
+      "headers": [
+        "site_id",
+        "traffic_per_min",
+        "pm25_ug_m3",
+        "noise_laeq_dba",
+        "height_width_ratio",
+        "age65_pct"
+      ]
+    },
+    {
+      "filename": "risk-and-quality.csv",
+      "title": "Risk and quality-control log",
+      "description": "School-approved precautions, pilot checks and limitations",
+      "headers": [
+        "site_id",
+        "hazard_or_quality_issue",
+        "likely_effect",
+        "agreed_control",
+        "action_taken",
+        "remaining_limitation",
+        "review_date"
+      ]
+    }
+  ]
+}
