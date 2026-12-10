@@ -93,7 +93,8 @@
       "source": "YouTube",
       "licence": "Link to provider",
       "alt": "",
-      "approved": true
+      "approved": true,
+      "afterBlock": 4
     },
     {
       "id": "pathways",
@@ -116,7 +117,8 @@
       "source": "Original model and Journal of Applied Ecology 2024",
       "licence": "Original classroom graphs; published data credited",
       "alt": "Three productivity curves and two Hong Kong bar charts",
-      "approved": true
+      "approved": true,
+      "afterBlock": 14
     },
     {
       "id": "sim",
@@ -127,7 +129,8 @@
       "source": "Original classroom model",
       "licence": "Original classroom material",
       "alt": "",
-      "approved": true
+      "approved": true,
+      "afterBlock": 19
     },
     {
       "id": "graph-notes",
@@ -173,7 +176,8 @@
       "source": "Original classroom diagram",
       "licence": "Original classroom material",
       "alt": "Feedback loop illustrating fire susceptibility",
-      "approved": true
+      "approved": true,
+      "afterBlock": 7
     },
     {
       "id": "study",
@@ -251,6 +255,318 @@
       "licence": "Link to provider",
       "alt": "",
       "approved": true
+    },
+    {
+      "id": "photo-01-landscape-recovery",
+      "title": "Mount St Helens – landscape recovery, 1980–1994",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/01-landscape-recovery.jpg",
+      "section": "starter",
+      "source": "Eos, Lessons from a Post-Eruption Landscape",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Four dated photographs show a barren disturbed slope becoming vegetated.",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "photo-02-vegetation-recovery",
+      "title": "Mount St Helens – vegetation recovery, 1983–2014",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/02-vegetation-recovery.jpg",
+      "section": "starter",
+      "source": "Eos, Lessons from a Post-Eruption Landscape",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Two dated photographs show fallen trees in 1983 and recovering vegetation in 2014.",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "photo-03-lupines",
+      "title": "Site A – Lupines on volcanic deposits",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/03-lupines.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Purple flowering plants and a researcher on volcanic deposits.",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "photo-04-damaged-forest",
+      "title": "Site B – Recovering damaged forest",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/04-damaged-forest.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Young trees growing among fallen logs on a hillside.",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "photo-05-waterlogged-woodland",
+      "title": "Site C – Waterlogged woodland",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/05-waterlogged-woodland.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Standing water surrounds trees and fallen wood.",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "photo-06-fire-damaged-hillside",
+      "title": "Site D – Fire-damaged hillside",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/06-fire-damaged-hillside.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Charred ground and burned shrubs on a hillside.",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "photo-07-drought",
+      "title": "Climate – Drought and water availability",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/07-drought.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Dry cracked soil beside stressed vegetation.",
+      "approved": true,
+      "afterBlock": 5
+    },
+    {
+      "id": "photo-08-bedrock-soil",
+      "title": "Bedrock and soil – Sparse vegetation",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/08-bedrock-soil.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Open rocky ground with sparse vegetation surrounded by trees.",
+      "approved": true,
+      "afterBlock": 5
+    },
+    {
+      "id": "photo-09-slope-erosion",
+      "title": "Slope gradient and soil erosion",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/09-slope-erosion.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Steep exposed slope with limited vegetation.",
+      "approved": true,
+      "afterBlock": 5
+    },
+    {
+      "id": "photo-10-waterlogged-grassland",
+      "title": "Drainage – Waterlogged grassland",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/10-waterlogged-grassland.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Emergent vegetation growing in standing water.",
+      "approved": true,
+      "afterBlock": 5
+    },
+    {
+      "id": "photo-11-storm-damage",
+      "title": "Extreme weather – Disturbed woodland",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/11-storm-damage.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Broken and fallen trees in a disturbed forest.",
+      "approved": true,
+      "afterBlock": 5
+    },
+    {
+      "id": "photo-12-elephant-browsing",
+      "title": "Biotic interactions – Elephant browsing",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/12-elephant-browsing.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Elephant feeding on woody vegetation.",
+      "approved": true,
+      "afterBlock": 5
+    },
+    {
+      "id": "photo-13-wolf",
+      "title": "HL top-down influences – Grey wolf",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/13-wolf.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Grey wolf with tracking collar in snow.",
+      "approved": true,
+      "afterBlock": 9
+    },
+    {
+      "id": "photo-14-elk",
+      "title": "HL top-down influences – Elk and herbivory",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/14-elk.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Elk grazing near a river.",
+      "approved": true,
+      "afterBlock": 9
+    },
+    {
+      "id": "photo-15-pioneer-lichens",
+      "title": "Pioneer stage – Lichens on rock",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/15-pioneer-lichens.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Lichens colonising bare rock.",
+      "approved": true,
+      "afterBlock": 11
+    },
+    {
+      "id": "photo-16-intermediate-vegetation",
+      "title": "Intermediate stage – Developing vegetation",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/16-intermediate-vegetation.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Grasses, shrubs and young trees.",
+      "approved": true,
+      "afterBlock": 11
+    },
+    {
+      "id": "photo-17-mature-forest",
+      "title": "Mature stage – Forest canopy",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/17-mature-forest.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Tall trees forming a mature forest canopy.",
+      "approved": true,
+      "afterBlock": 11
+    },
+    {
+      "id": "photo-18-old-growth-forest",
+      "title": "Challenge – Old-growth forest and biomass storage",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/18-old-growth-forest.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Large tree trunks and ferns in an old-growth forest.",
+      "approved": true,
+      "afterBlock": 19
+    },
+    {
+      "id": "photo-19-kadoorie-recovery",
+      "title": "Kadoorie Farm – Before and after restoration",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/19-kadoorie-recovery.jpg",
+      "section": "apply",
+      "source": "Kadoorie Farm and Botanic Garden (case-study image supplied by teacher)",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Comparison of a previously open hillside and restored woody vegetation.",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "photo-20-restoration-plots",
+      "title": "Kadoorie Farm – Experimental restoration plots",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/20-restoration-plots.jpg",
+      "section": "apply",
+      "source": "Kadoorie Farm and Botanic Garden (case-study image supplied by teacher)",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Tree guards on a grassy Hong Kong hillside.",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "photo-21-natural-regeneration",
+      "title": "Strategy A – Natural regeneration",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/21-natural-regeneration.jpg",
+      "section": "apply",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Hillside with a mosaic of woodland and open vegetation.",
+      "approved": true,
+      "afterBlock": 9
+    },
+    {
+      "id": "photo-22-active-restoration",
+      "title": "Strategy B – Active restoration",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/22-active-restoration.jpg",
+      "section": "apply",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "People establishing trees in hillside restoration plots.",
+      "approved": true,
+      "afterBlock": 9
+    },
+    {
+      "id": "photo-23-mount-st-helens",
+      "title": "International-mindedness – Mount St Helens natural recovery",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/23-mount-st-helens.jpg",
+      "section": "background",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Volcanic landscape with recovering vegetation.",
+      "approved": true,
+      "afterBlock": 7
+    },
+    {
+      "id": "photo-24-hong-kong-forest",
+      "title": "International-mindedness – Hong Kong forest landscape",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/24-hong-kong-forest.jpg",
+      "section": "background",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Forested hills and distant urban landscape.",
+      "approved": true,
+      "afterBlock": 7
+    },
+    {
+      "id": "photo-12-elephant-browsing-hl",
+      "title": "HL top-down influence – Elephant browsing",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/12-elephant-browsing.jpg",
+      "section": "acquire",
+      "source": "Teacher-supplied screenshot; original photographer not identified",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Elephant feeding on woody vegetation.",
+      "approved": true,
+      "afterBlock": 9
+    },
+    {
+      "id": "photo-20-restoration-plots-homework",
+      "title": "Homework – Forest restoration plots",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/20-restoration-plots.jpg",
+      "section": "homework",
+      "source": "Kadoorie Farm and Botanic Garden (case-study image supplied by teacher)",
+      "licence": "Teacher-supplied classroom resource; original rights retained; reuse permission not independently verified",
+      "alt": "Tree guards on a grassy Hong Kong hillside.",
+      "approved": true,
+      "afterBlock": 1
     }
   ],
   "approved": true
