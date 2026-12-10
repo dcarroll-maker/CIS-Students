@@ -44,3 +44,18 @@ test("approved lesson revision retains exact notes and parses explicit teacher v
  const l={schema:1,id:"example",subject:"ess",approved:true,title:"Test",level:"SL/HL",syllabus:"Topic 2.2",sections:{notes:"First paragraph.\n\nSecond paragraph.",background:"Learning objective: Explain energy.\n\nKey terms: energy – capacity to do work; biomass – living material.\n\nConcepts: systems."},questions:[{prompt:"Explain energy transfer.",marks:4,paper:"Paper 2",level:"SL/HL"}]};
  const x=R.lesson(l,entry);assert.equal(x.notes,l.sections.notes);assert.equal(x.terms.length,2);assert.equal(x.terms[1].definition,"living material");assert.equal(x.questions.length,1);assert.throws(()=>R.lesson({...l,approved:false},entry));assert.throws(()=>R.lesson({...l,subject:"geography"},entry));
 });
+
+test("detailed revision records align with each knowledge point",()=>{
+ const source=require("./strand-questions.json").questions,details=require("./strand-revision.json").items;
+ assert.equal(details.length,79);assert.deepEqual(new Set(details.map(d=>d.id)),new Set(source.map(d=>d.id)));
+ for(const d of details){const q=source.find(q=>q.id===d.id);assert.equal(d.topic,q.topic);assert.equal(d.level,q.level);assert.ok(d.term&&d.definition&&d.misconception&&d.caseTask&&d.chain.length>=2)}
+});
+test("publication completion detects changes to approved notes",()=>{
+ const P=require("../lessons/publication-core.js"),entry={subject:"geography",id:"sample",title:"Lesson",level:"SL/HL",syllabus:"Unit 2"},manifest={...entry,schema:1,approved:true,sections:{notes:"Original"},questions:[],resources:[]};
+ assert.equal(P.cleanCatalogue([entry,entry]).length,1);
+ assert.throws(()=>P.check(entry,{...manifest,approved:false}));
+ assert.throws(()=>P.check(entry,{...manifest,title:"Mismatch"}));
+ const records={"geography/sample":{signature:P.signature(manifest),done:true,updated:"2026-12-10T00:00:00Z"}};
+ assert.equal(P.status(entry,manifest,records),"Completed");assert.equal(P.status(entry,{...manifest,sections:{notes:"Revised"}},records),"Lesson updated — revisit");
+ assert.equal(P.status(entry,manifest,{}),"Not completed");
+});
