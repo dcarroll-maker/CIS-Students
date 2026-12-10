@@ -8,4 +8,10 @@
 #lesson > #homework > h2 {background:#79551c}
 #lesson > #further > h2 {background:#36576a}
 @media print {#lesson > .lesson-section{box-shadow:none;break-inside:auto}#lesson > .lesson-section > h2,#lesson > .lesson-section > h3{background:none;color:#173b3a;border-bottom:2px solid #27665b;break-after:avoid}}
+
+/* Clean student-facing captions; source and licence metadata remain in lesson.json. */
+#lesson .resource:has(> a[href*="/hl-succession-pathways-productivity/photos/"]) > small {display:none}
+#lesson > #notes > p, #lesson > #notes > .resource > small, #lesson > #notes > .resource > button, #lesson > #notes > .resource > iframe {display:none}
+#lesson > #notes > .resource {margin:0;background:transparent;border:0;padding:0}
+#lesson > #notes > .resource > a {display:inline-block;padding:10px 16px;border:1px solid #b8d0c5;border-radius:7px;background:#f2f8f5;font-weight:650;text-underline-offset:3px}
 </style></head><body><main><nav><a href="../../">Return to course</a><a href="../../../tools/lessons/">Lesson library</a><a href="../../../tools/gis/">CIS-GIS</a></nav><article id="lesson" aria-live="polite">Loading lesson…</article></main><script src="../../../tools/lessons/lesson-core.js"></script><script src="../../../tools/lessons/view.js"></script></body></html>
