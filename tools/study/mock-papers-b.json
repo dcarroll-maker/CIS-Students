@@ -1,0 +1,1163 @@
+{
+  "schema": 1,
+  "geography": {
+    "paper1": [
+      {
+        "id": "b-option-g-a",
+        "title": "A · Freshwater",
+        "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nPeak discharge (m³/s) | 25 | 55",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-option-g-a-calc",
+            "marks": 2,
+            "prompt": "Calculate the absolute difference between observations A and B in peak discharge.",
+            "guidance": "|55 − 25| = 30 m³/s. Award 1 for correct working, 1 for correct value with appropriate units.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-option-g-a-ex",
+            "marks": 4,
+            "prompt": "Explain two reasons why peak discharge varies between catchments.",
+            "guidance": "Steep slopes can accelerate runoff, concentrating flow more rapidly (2); impermeable land cover reduces infiltration, increasing rapid runoff (2). Accept other accurate developed mechanisms; no double credit.",
+            "command": "Explain"
+          },
+          {
+            "id": "b-option-g-a-lim",
+            "marks": 4,
+            "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+            "guidance": "Discharge differs, but catchment area and rainfall event characteristics are unknown. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+            "command": "Explain"
+          }
+        ],
+        "choices": [
+          {
+            "id": "b-option-g-a-essay1",
+            "marks": 10,
+            "prompt": "Evaluate integrated catchment management as a response to flooding.",
+            "guidance": "Compare upstream storage, wetland restoration, floodplain zoning and engineered protection; consider downstream impacts and governance. Assess overall quality, accurate concepts, developed argument and relevant evidence; for evaluation/discussion require a justified judgement. Original formative best-fit guidance, not an official IB markband.",
+            "command": "Evaluate"
+          },
+          {
+            "id": "b-option-g-a-essay2",
+            "marks": 10,
+            "prompt": "Discuss the relative importance of physical and human factors in explaining differences in river discharge.",
+            "guidance": "Use named catchments; compare rainfall, geology, basin form, land use, storage and timescale. Use original best-fit extended response guidance: accurate knowledge, developed analysis, relevant evidence and a justified judgement.",
+            "command": "Discuss"
+          }
+        ]
+      },
+      {
+        "id": "b-option-g-b",
+        "title": "B · Oceans and coastal margins",
+        "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nCliff retreat (m/year) | 0.4 | 1.6",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-option-g-b-calc",
+            "marks": 2,
+            "prompt": "Calculate the absolute difference between observations A and B in cliff retreat.",
+            "guidance": "|1.6 − 0.4| = 1.2 m/year. Award 1 for correct working, 1 for correct value with appropriate units.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-option-g-b-ex",
+            "marks": 4,
+            "prompt": "Explain two reasons why cliff retreat rates differ between coastal sites.",
+            "guidance": "More resistant lithology can withstand erosion longer (2); greater wave energy or limited protective beach sediment increases erosive attack (2). Accept other accurate developed mechanisms; no double credit.",
+            "command": "Explain"
+          },
+          {
+            "id": "b-option-g-b-lim",
+            "marks": 4,
+            "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+            "guidance": "Retreat varies, but lithology, wave exposure and measurement period are missing. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+            "command": "Explain"
+          }
+        ],
+        "choices": [
+          {
+            "id": "b-option-g-b-essay1",
+            "marks": 10,
+            "prompt": "Evaluate the sustainability of maintaining hard coastal defences.",
+            "guidance": "Compare protection, sediment redistribution, maintenance, costs and alternatives; use named coastal contexts. Assess overall quality, accurate concepts, developed argument and relevant evidence; for evaluation/discussion require a justified judgement. Original formative best-fit guidance, not an official IB markband.",
+            "command": "Evaluate"
+          },
+          {
+            "id": "b-option-g-b-essay2",
+            "marks": 10,
+            "prompt": "Discuss the extent to which coastal risks can be managed without transferring them elsewhere.",
+            "guidance": "Use named coastal systems; compare sediment budgets, hard protection, adaptation and retreat. Use original best-fit extended response guidance: accurate knowledge, developed analysis, relevant evidence and a justified judgement.",
+            "command": "Discuss"
+          }
+        ]
+      },
+      {
+        "id": "b-option-g-c",
+        "title": "C · Extreme environments",
+        "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nAnnual precipitation (mm) | 110 | 190",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-option-g-c-calc",
+            "marks": 2,
+            "prompt": "Calculate the absolute difference between observations A and B in annual precipitation.",
+            "guidance": "|190 − 110| = 80 mm. Award 1 for correct working, 1 for correct value with appropriate units.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-option-g-c-ex",
+            "marks": 4,
+            "prompt": "Explain two challenges for settlement in arid environments.",
+            "guidance": "Limited reliable water restricts household and agricultural supply (2); extreme heat increases cooling demand and health risks, affecting infrastructure and work (2). Accept other accurate developed mechanisms; no double credit.",
+            "command": "Explain"
+          },
+          {
+            "id": "b-option-g-c-lim",
+            "marks": 4,
+            "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+            "guidance": "More precipitation need not mean greater water availability; evaporation, variability and storage matter. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+            "command": "Explain"
+          }
+        ],
+        "choices": [
+          {
+            "id": "b-option-g-c-essay1",
+            "marks": 10,
+            "prompt": "Evaluate opportunities for sustainable tourism in extreme environments.",
+            "guidance": "Compare livelihoods and revenue with fragile ecosystems, access costs and climate risks; assess management and local participation. Assess overall quality, accurate concepts, developed argument and relevant evidence; for evaluation/discussion require a justified judgement. Original formative best-fit guidance, not an official IB markband.",
+            "command": "Evaluate"
+          },
+          {
+            "id": "b-option-g-c-essay2",
+            "marks": 10,
+            "prompt": "Discuss how technological change can alter opportunities in extreme environments.",
+            "guidance": "Compare contrasting hot/cold places, infrastructure, resource development, ecosystem constraints and equity. Use original best-fit extended response guidance: accurate knowledge, developed analysis, relevant evidence and a justified judgement.",
+            "command": "Discuss"
+          }
+        ]
+      },
+      {
+        "id": "b-option-g-d",
+        "title": "D · Geophysical hazards",
+        "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nBuildings meeting a seismic code (%) | 40 | 75",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-option-g-d-calc",
+            "marks": 2,
+            "prompt": "Calculate the absolute difference between observations A and B in buildings meeting a seismic code.",
+            "guidance": "|75 − 40| = 35 percentage points. Award 1 for correct working, 1 for correct value with appropriate units.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-option-g-d-ex",
+            "marks": 4,
+            "prompt": "Explain two factors influencing earthquake vulnerability.",
+            "guidance": "Poorly reinforced buildings can fail during shaking, increasing injury or losses (2); weak emergency access or preparedness can delay rescue and recovery (2). Accept other accurate developed mechanisms; no double credit.",
+            "command": "Explain"
+          },
+          {
+            "id": "b-option-g-d-lim",
+            "marks": 4,
+            "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+            "guidance": "Higher compliance suggests lower structural vulnerability but code quality, inspections and shaking intensity are unknown. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+            "command": "Explain"
+          }
+        ],
+        "choices": [
+          {
+            "id": "b-option-g-d-essay1",
+            "marks": 10,
+            "prompt": "Evaluate the relative effectiveness of preparedness and engineering in reducing geophysical hazard risk.",
+            "guidance": "Use named contexts; compare construction, retrofitting, warning, drills, costs and physical limits. Assess overall quality, accurate concepts, developed argument and relevant evidence; for evaluation/discussion require a justified judgement. Original formative best-fit guidance, not an official IB markband.",
+            "command": "Evaluate"
+          },
+          {
+            "id": "b-option-g-d-essay2",
+            "marks": 10,
+            "prompt": "Discuss why similar physical hazard events can produce different levels of disaster loss.",
+            "guidance": "Distinguish hazard intensity, exposure, vulnerability, preparedness and capacity; use named comparisons. Use original best-fit extended response guidance: accurate knowledge, developed analysis, relevant evidence and a justified judgement.",
+            "command": "Discuss"
+          }
+        ]
+      },
+      {
+        "id": "b-option-g-e",
+        "title": "E · Leisure, tourism and sport",
+        "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nVisitor nights (thousands) | 80 | 140",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-option-g-e-calc",
+            "marks": 2,
+            "prompt": "Calculate the absolute difference between observations A and B in visitor nights.",
+            "guidance": "|140 − 80| = 60 thousand visitor nights. Award 1 for correct working, 1 for correct value with appropriate units.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-option-g-e-ex",
+            "marks": 4,
+            "prompt": "Explain two environmental consequences of seasonal visitor peaks.",
+            "guidance": "Demand for water and energy can exceed local supply, intensifying resource pressure (2); concentrated visitor use can damage habitats or overwhelm waste services (2). Accept other accurate developed mechanisms; no double credit.",
+            "command": "Explain"
+          },
+          {
+            "id": "b-option-g-e-lim",
+            "marks": 4,
+            "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+            "guidance": "Growth in visitor nights does not establish local income retention or ecological carrying capacity. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+            "command": "Explain"
+          }
+        ],
+        "choices": [
+          {
+            "id": "b-option-g-e-essay1",
+            "marks": 10,
+            "prompt": "Evaluate strategies intended to improve local benefits from tourism.",
+            "guidance": "Assess local ownership, procurement, regulation and visitor management against economic leakage, equity and ecological pressure. Assess overall quality, accurate concepts, developed argument and relevant evidence; for evaluation/discussion require a justified judgement. Original formative best-fit guidance, not an official IB markband.",
+            "command": "Evaluate"
+          },
+          {
+            "id": "b-option-g-e-essay2",
+            "marks": 10,
+            "prompt": "Discuss whether tourism development can reduce spatial inequalities.",
+            "guidance": "Consider jobs, infrastructure, seasonality, leakage, land prices, ownership and local participation. Use original best-fit extended response guidance: accurate knowledge, developed analysis, relevant evidence and a justified judgement.",
+            "command": "Discuss"
+          }
+        ]
+      },
+      {
+        "id": "b-option-g-f",
+        "title": "F · Food and health",
+        "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nUndernourished population (%) | 24 | 15",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-option-g-f-calc",
+            "marks": 2,
+            "prompt": "Calculate the absolute difference between observations A and B in undernourished population.",
+            "guidance": "|15 − 24| = 9 percentage points. Award 1 for correct working, 1 for correct value with appropriate units.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-option-g-f-ex",
+            "marks": 4,
+            "prompt": "Explain two ways climate variability may affect food security.",
+            "guidance": "Drought can reduce yields and supply, raising food prices (2); flooding can damage crops and transport routes, restricting access (2). Accept other accurate developed mechanisms; no double credit.",
+            "command": "Explain"
+          },
+          {
+            "id": "b-option-g-f-lim",
+            "marks": 4,
+            "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+            "guidance": "A lower share suggests improvement but dietary quality, unequal access and population size are missing. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+            "command": "Explain"
+          }
+        ],
+        "choices": [
+          {
+            "id": "b-option-g-f-essay1",
+            "marks": 10,
+            "prompt": "Evaluate strategies for improving food security under climate change.",
+            "guidance": "Compare irrigation, crop diversification, storage, trade and safety nets; assess costs, environmental impacts and equity. Assess overall quality, accurate concepts, developed argument and relevant evidence; for evaluation/discussion require a justified judgement. Original formative best-fit guidance, not an official IB markband.",
+            "command": "Evaluate"
+          },
+          {
+            "id": "b-option-g-f-essay2",
+            "marks": 10,
+            "prompt": "Discuss the relative importance of physical and socioeconomic factors in explaining food insecurity.",
+            "guidance": "Use contrasting named examples; consider climate, land, prices, poverty, conflict and governance. Use original best-fit extended response guidance: accurate knowledge, developed analysis, relevant evidence and a justified judgement.",
+            "command": "Discuss"
+          }
+        ]
+      },
+      {
+        "id": "b-option-g-g",
+        "title": "G · Urban environments",
+        "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nPublic transport modal share (%) | 28 | 46",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-option-g-g-calc",
+            "marks": 2,
+            "prompt": "Calculate the absolute difference between observations A and B in public transport modal share.",
+            "guidance": "|46 − 28| = 18 percentage points. Award 1 for correct working, 1 for correct value with appropriate units.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-option-g-g-ex",
+            "marks": 4,
+            "prompt": "Explain two ways urban planning may reduce transport emissions.",
+            "guidance": "Mixed land use can shorten trips and enable walking or cycling (2); accessible public transport can replace car journeys, reducing emissions per passenger (2). Accept other accurate developed mechanisms; no double credit.",
+            "command": "Explain"
+          },
+          {
+            "id": "b-option-g-g-lim",
+            "marks": 4,
+            "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+            "guidance": "Modal share changes, but distance travelled, occupancy and energy source are not given. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+            "command": "Explain"
+          }
+        ],
+        "choices": [
+          {
+            "id": "b-option-g-g-essay1",
+            "marks": 10,
+            "prompt": "Evaluate the effectiveness of urban green infrastructure for reducing environmental inequality.",
+            "guidance": "Use named examples; compare shade, drainage, access, displacement risks and maintenance; judge distribution as well as total benefits. Assess overall quality, accurate concepts, developed argument and relevant evidence; for evaluation/discussion require a justified judgement. Original formative best-fit guidance, not an official IB markband.",
+            "command": "Evaluate"
+          },
+          {
+            "id": "b-option-g-g-essay2",
+            "marks": 10,
+            "prompt": "Discuss the extent to which transport planning can improve urban sustainability.",
+            "guidance": "Compare mode choice, land use, emissions, affordability, access, rebound and differing city contexts. Use original best-fit extended response guidance: accurate knowledge, developed analysis, relevant evidence and a justified judgement.",
+            "command": "Discuss"
+          }
+        ]
+      }
+    ],
+    "paper2": {
+      "core": [
+        {
+          "id": "b-core-g-pop",
+          "title": "Section A · Changing population",
+          "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nPopulation aged 65+ (%) | 12 | 21",
+          "headers": [],
+          "rows": [],
+          "questions": [
+            {
+              "id": "b-core-g-pop-calc",
+              "marks": 2,
+              "prompt": "Calculate the absolute difference between observations A and B in population aged 65+.",
+              "guidance": "|21 − 12| = 9 percentage points. Award 1 for correct working, 1 for correct value with appropriate units.",
+              "command": "Calculate"
+            },
+            {
+              "id": "b-core-g-pop-ex",
+              "marks": 4,
+              "prompt": "Explain how population ageing can influence public expenditure.",
+              "guidance": "A larger older population can increase demand for healthcare and long-term care (1+1); pension obligations may rise relative to the tax-paying workforce (1+1). Accept other accurate developed mechanisms; no double credit.",
+              "command": "Explain"
+            },
+            {
+              "id": "b-core-g-pop-lim",
+              "marks": 4,
+              "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+              "guidance": "A rising older share can result from improved survival or smaller younger cohorts; the data alone do not measure the number of older people. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+              "command": "Explain"
+            }
+          ]
+        },
+        {
+          "id": "b-core-g-climate",
+          "title": "Section A · Global climate",
+          "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nHouseholds protected by flood defences (%) | 35 | 70",
+          "headers": [],
+          "rows": [],
+          "questions": [
+            {
+              "id": "b-core-g-climate-calc",
+              "marks": 2,
+              "prompt": "Calculate the absolute difference between observations A and B in households protected by flood defences.",
+              "guidance": "|70 − 35| = 35 percentage points. Award 1 for correct working, 1 for correct value with appropriate units.",
+              "command": "Calculate"
+            },
+            {
+              "id": "b-core-g-climate-ex",
+              "marks": 4,
+              "prompt": "Explain two mechanisms by which climate change can affect coastal communities.",
+              "guidance": "Thermal expansion and land-ice loss raise sea level, increasing inundation (2); warmer conditions can affect extreme rainfall or storm-related flooding, damaging infrastructure and livelihoods (2). Accept other accurate developed mechanisms; no double credit.",
+              "command": "Explain"
+            },
+            {
+              "id": "b-core-g-climate-lim",
+              "marks": 4,
+              "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+              "guidance": "Coverage rises, but defence standard, residual risk and household exposure are not recorded. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+              "command": "Explain"
+            }
+          ]
+        },
+        {
+          "id": "b-core-g-res",
+          "title": "Section A · Resource consumption and security",
+          "stimulus": "Synthetic practice data (fictional values; not real case-study evidence).\nIndicator | Observation A | Observation B\nElectricity from imported fuels (%) | 65 | 40",
+          "headers": [],
+          "rows": [],
+          "questions": [
+            {
+              "id": "b-core-g-res-calc",
+              "marks": 2,
+              "prompt": "Calculate the absolute difference between observations A and B in electricity from imported fuels.",
+              "guidance": "|40 − 65| = 25 percentage points. Award 1 for correct working, 1 for correct value with appropriate units.",
+              "command": "Calculate"
+            },
+            {
+              "id": "b-core-g-res-ex",
+              "marks": 4,
+              "prompt": "Explain two ways energy insecurity may affect food security.",
+              "guidance": "Higher fuel prices raise farming and transport costs, reducing affordability (2); unreliable electricity can interrupt irrigation or cold storage, reducing production or increasing spoilage (2). Accept other accurate developed mechanisms; no double credit.",
+              "command": "Explain"
+            },
+            {
+              "id": "b-core-g-res-lim",
+              "marks": 4,
+              "prompt": "Explain one limitation of using these observations to judge the effectiveness of management and suggest one way of improving the evidence.",
+              "guidance": "A lower share may reduce import dependence, but total demand, supplier diversity and reliability are missing. Award up to 2 for a developed limitation. Award up to 2 for a relevant additional measurement or comparison and an explanation of how it would improve inference. Accept other valid contextual responses.",
+              "command": "Explain"
+            }
+          ]
+        }
+      ],
+      "visual": {
+        "id": "b-core-visual",
+        "title": "Section B · Visual stimulus",
+        "stimulus": "Synthetic observations of household access to safe water. Use the chart and table.",
+        "headers": [
+          "Year",
+          "Region A",
+          "Region B"
+        ],
+        "rows": [
+          [
+            2010,
+            65,
+            40
+          ],
+          [
+            2015,
+            72,
+            48
+          ],
+          [
+            2020,
+            80,
+            55
+          ],
+          [
+            2025,
+            90,
+            62
+          ]
+        ],
+        "questions": [
+          {
+            "id": "b-core-visual-1",
+            "marks": 2,
+            "prompt": "Calculate the difference in access between A and B in 2025.",
+            "guidance": "90 − 62 = 28 percentage points; working and correct unit.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-core-visual-2",
+            "marks": 4,
+            "prompt": "Explain two possible reasons why access has increased in both regions.",
+            "guidance": "Investment in distribution infrastructure can reach more households (2); water treatment or household affordability improvements can increase reliable access (2). Accept developed alternatives.",
+            "command": "Explain"
+          },
+          {
+            "id": "b-core-visual-3",
+            "marks": 4,
+            "prompt": "Suggest two limitations of the data for assessing water security.",
+            "guidance": "Access figures do not show continuity or affordability (2); regional averages conceal unequal distribution or reliability (2). Develop two distinct limitations.",
+            "command": "Suggest"
+          }
+        ],
+        "chart": true,
+        "chartMeta": {
+          "title": "Households with access to safe water (%)",
+          "min": 0,
+          "max": 100,
+          "unit": "%",
+          "description": "Synthetic safe-water access in regions A and B increases between 2010 and 2025."
+        }
+      },
+      "essays": [
+        {
+          "id": "b-core-essay1",
+          "marks": 10,
+          "prompt": "Evaluate the extent to which resource consumption is influenced by socioeconomic development.",
+          "guidance": "Use contrasting places; compare income, population, culture, prices, technology, institutions and environmental policy. Reach a reasoned judgement.",
+          "command": "Evaluate"
+        },
+        {
+          "id": "b-core-essay2",
+          "marks": 10,
+          "prompt": "Discuss how global climate change may alter patterns of population movement.",
+          "guidance": "Use named evidence; compare hazards, livelihoods, adaptation, governance and migration barriers. Avoid deterministic conclusions.",
+          "command": "Discuss"
+        }
+      ]
+    },
+    "paper3": [
+      {
+        "id": "b-hl-power",
+        "title": "Power, places and networks",
+        "stimulus": "Use verified named examples.",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-hl-power-1",
+            "marks": 12,
+            "prompt": "Analyse how transport and communication networks can influence the location of economic activity.",
+            "guidance": "Analyse accessibility, market links, investment, skills, physical constraints and cumulative advantage; integrate named evidence.",
+            "command": "Analyse"
+          },
+          {
+            "id": "b-hl-power-2",
+            "marks": 16,
+            "prompt": "Discuss the extent to which national governments can influence global economic networks.",
+            "guidance": "Compare trade policy, infrastructure, regulation, taxation and education with corporate power, global markets and international agreements. Judge variation by place and scale.",
+            "command": "Discuss"
+          }
+        ]
+      },
+      {
+        "id": "b-hl-dev",
+        "title": "Human development and diversity",
+        "stimulus": "Use verified named examples.",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-hl-dev-1",
+            "marks": 12,
+            "prompt": "Analyse how international migration can influence cultural and socioeconomic change in different places.",
+            "guidance": "Analyse remittances, labour, skills, hybridisation, identity and uneven outcomes in origins and destinations.",
+            "command": "Analyse"
+          },
+          {
+            "id": "b-hl-dev-2",
+            "marks": 16,
+            "prompt": "Discuss the extent to which technological change improves equality of development opportunities.",
+            "guidance": "Consider connectivity, services, employment, skills, affordability, exclusion and governance. Assess contrasting scales and contexts.",
+            "command": "Discuss"
+          }
+        ]
+      },
+      {
+        "id": "b-hl-risk",
+        "title": "Global risks and resilience",
+        "stimulus": "Use verified named examples.",
+        "headers": [],
+        "rows": [],
+        "questions": [
+          {
+            "id": "b-hl-risk-1",
+            "marks": 12,
+            "prompt": "Analyse how economic integration can change the spatial distribution of environmental risks.",
+            "guidance": "Explain embodied impacts, investment, supply chains, production standards and unequal vulnerability using named evidence.",
+            "command": "Analyse"
+          },
+          {
+            "id": "b-hl-risk-2",
+            "marks": 16,
+            "prompt": "Discuss the relative importance of international cooperation and local action in building resilience.",
+            "guidance": "Compare cross-border coordination and finance with local adaptation, institutions, participation and differing capacities. Make a conditional judgement.",
+            "command": "Discuss"
+          }
+        ]
+      }
+    ]
+  },
+  "ess": {
+    "paper1": [
+      {
+        "id": "b-ess-r1",
+        "title": "Resource A · River Maren catchment",
+        "stimulus": "The fictional River Maren catchment includes a forest, a cultivated area and a town. Three sites were sampled in one dry-season survey. All figures are synthetic.",
+        "headers": [
+          "Site",
+          "Turbidity (NTU)",
+          "Dissolved oxygen (mg/L)",
+          "Species richness"
+        ],
+        "rows": [
+          [
+            "Forest",
+            4,
+            8.8,
+            19
+          ],
+          [
+            "Farm",
+            24,
+            6.2,
+            12
+          ],
+          [
+            "Town",
+            38,
+            4,
+            8
+          ]
+        ],
+        "questions": [
+          {
+            "id": "b-ess-r1-1",
+            "marks": 2,
+            "prompt": "Calculate the difference in turbidity between the forest and town.",
+            "guidance": "38 − 4 = 34 NTU; method and unit.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-ess-r1-2",
+            "marks": 3,
+            "prompt": "Describe the changes in the three measured variables along the river.",
+            "guidance": "Turbidity rises; oxygen falls; richness falls (1 each).",
+            "command": "Describe"
+          },
+          {
+            "id": "b-ess-r1-3",
+            "marks": 4,
+            "prompt": "Explain two mechanisms by which agricultural land use may alter river conditions.",
+            "guidance": "Soil erosion carries suspended sediment, raising turbidity (2); nutrient/organic loading can increase decomposition and oxygen demand (2).",
+            "command": "Explain"
+          },
+          {
+            "id": "b-ess-r1-4",
+            "marks": 3,
+            "prompt": "Suggest three variables to control or record when repeating this survey.",
+            "guidance": "Any three relevant: sampling depth, time, temperature, flow, instrument calibration, equivalent sampling effort.",
+            "command": "Suggest"
+          },
+          {
+            "id": "b-ess-r1-5",
+            "marks": 3,
+            "prompt": "Explain one reason why species richness alone cannot determine biodiversity.",
+            "guidance": "Richness counts species but omits evenness; sites with same richness may have different relative abundances. Credit three linked points or valid alternative.",
+            "command": "Explain"
+          }
+        ]
+      },
+      {
+        "id": "b-ess-r2",
+        "title": "Resource B · Food and land use",
+        "stimulus": "The town compares two farming practices on equivalent plot areas. Synthetic annual averages.",
+        "headers": [
+          "Practice",
+          "Yield (t/ha)",
+          "Soil loss (t/ha/year)"
+        ],
+        "rows": [
+          [
+            "Conventional",
+            5,
+            10
+          ],
+          [
+            "Cover crops",
+            4.8,
+            4
+          ]
+        ],
+        "questions": [
+          {
+            "id": "b-ess-r2-1",
+            "marks": 2,
+            "prompt": "Calculate the percentage reduction in soil loss under cover crops.",
+            "guidance": "(10 − 4)/10 ×100 = 60%.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-ess-r2-2",
+            "marks": 4,
+            "prompt": "Explain two processes by which cover crops may reduce soil loss.",
+            "guidance": "Vegetation intercepts rainfall, reducing detachment (2); roots bind soil or cover slows runoff, reducing transport (2).",
+            "command": "Explain"
+          },
+          {
+            "id": "b-ess-r2-3",
+            "marks": 4,
+            "prompt": "Evaluate the evidence for adopting cover crops.",
+            "guidance": "Reduced soil loss (benefit), slightly lower yield (trade-off), missing variability/costs/seasonal conditions and a conditional conclusion. Up to 4.",
+            "command": "Evaluate"
+          }
+        ]
+      },
+      {
+        "id": "b-ess-r3",
+        "title": "Resource C · Water demand",
+        "stimulus": "The town's population has grown while per-person water demand has fallen. Synthetic daily values.",
+        "headers": [
+          "Year",
+          "Population",
+          "Water/person (L/day)"
+        ],
+        "rows": [
+          [
+            2015,
+            20000,
+            160
+          ],
+          [
+            2025,
+            25000,
+            140
+          ]
+        ],
+        "questions": [
+          {
+            "id": "b-ess-r3-1",
+            "marks": 2,
+            "prompt": "Calculate total daily water demand in 2025.",
+            "guidance": "25,000 × 140 = 3,500,000 L/day.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-ess-r3-2",
+            "marks": 3,
+            "prompt": "Explain why total demand may increase even when per-person demand falls.",
+            "guidance": "Initial 3.2 million L/day; final 3.5 million; population growth outweighs per-person reduction.",
+            "command": "Explain"
+          },
+          {
+            "id": "b-ess-r3-3",
+            "marks": 5,
+            "prompt": "Evaluate the use of water pricing and leakage reduction to manage demand in the town.",
+            "guidance": "Pricing may encourage conservation but raises equity concerns; leakage reduction saves water without requiring household changes but costs capital; judge complementarity and evidence needed. Up to 5.",
+            "command": "Evaluate"
+          }
+        ]
+      },
+      {
+        "id": "b-ess-r4",
+        "title": "Resource D · Regulation",
+        "stimulus": "HL: a discharge-monitoring programme starts in 2022. Synthetic monitoring data.",
+        "headers": [
+          "Year",
+          "Facilities inspected",
+          "Compliance (%)",
+          "Mean turbidity (NTU)"
+        ],
+        "rows": [
+          [
+            2021,
+            10,
+            52,
+            36
+          ],
+          [
+            2023,
+            25,
+            72,
+            30
+          ],
+          [
+            2025,
+            40,
+            85,
+            22
+          ]
+        ],
+        "questions": [
+          {
+            "id": "b-ess-r4-1",
+            "marks": 2,
+            "prompt": "Calculate the percentage-point increase in compliance from 2021 to 2025.",
+            "guidance": "85 − 52 = 33 percentage points.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-ess-r4-2",
+            "marks": 4,
+            "prompt": "Explain two ways monitoring can improve environmental compliance.",
+            "guidance": "Greater detection risk may deter non-compliance (2); monitoring identifies problems and supports corrective action/enforcement (2).",
+            "command": "Explain"
+          },
+          {
+            "id": "b-ess-r4-3",
+            "marks": 4,
+            "prompt": "Evaluate the evidence that the programme reduced turbidity.",
+            "guidance": "Timing and association support a possible effect; rainfall, erosion, land-use change or measurement coverage may confound; need control or baseline; qualified judgement.",
+            "command": "Evaluate"
+          },
+          {
+            "id": "b-ess-r4-4",
+            "marks": 5,
+            "prompt": "Discuss how procedural justice could affect regulation in this catchment.",
+            "guidance": "Consider access to information, participation of residents/farmers, representation of vulnerable groups, decision influence and trade-offs. Justified interpretation.",
+            "command": "Discuss"
+          }
+        ]
+      },
+      {
+        "id": "b-ess-r5",
+        "title": "Resource E · Economics",
+        "stimulus": "HL: hypothetical annual treatment options.",
+        "headers": [
+          "Option",
+          "Annual cost ($)",
+          "Sediment removed (tonnes)"
+        ],
+        "rows": [
+          [
+            "Wetland",
+            50000,
+            100
+          ],
+          [
+            "Treatment plant",
+            90000,
+            300
+          ]
+        ],
+        "questions": [
+          {
+            "id": "b-ess-r5-1",
+            "marks": 2,
+            "prompt": "Calculate the treatment plant's cost per tonne removed.",
+            "guidance": "90,000 / 300 = $300 per tonne.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-ess-r5-2",
+            "marks": 3,
+            "prompt": "Compare both options in terms of cost and sediment removal.",
+            "guidance": "Plant costs more in total, removes more sediment, and costs less per tonne ($300 vs $500).",
+            "command": "Compare"
+          },
+          {
+            "id": "b-ess-r5-3",
+            "marks": 5,
+            "prompt": "Evaluate using cost per tonne removed as the sole decision criterion.",
+            "guidance": "Useful efficiency measure but ignores biodiversity, carbon, seasonal reliability, maintenance, equity and uncertainty; conditional judgement.",
+            "command": "Evaluate"
+          }
+        ]
+      },
+      {
+        "id": "b-ess-r6",
+        "title": "Resource F · Energy transition",
+        "stimulus": "HL: the town models electricity demand and renewable share. Synthetic figures.",
+        "headers": [
+          "Year",
+          "Total generation (GWh)",
+          "Renewable share (%)"
+        ],
+        "rows": [
+          [
+            2015,
+            100,
+            20
+          ],
+          [
+            2025,
+            160,
+            35
+          ]
+        ],
+        "questions": [
+          {
+            "id": "b-ess-r6-1",
+            "marks": 2,
+            "prompt": "Calculate renewable electricity generation in 2025.",
+            "guidance": "160 × 0.35 = 56 GWh.",
+            "command": "Calculate"
+          },
+          {
+            "id": "b-ess-r6-2",
+            "marks": 4,
+            "prompt": "Explain why a greater renewable share does not necessarily imply lower fossil-fuel generation.",
+            "guidance": "Non-renewable share falls but total grows; non-renewable generation is 80 GWh initially and 104 GWh later; fossil fuel output depends on composition of non-renewable sources (which may include nuclear).",
+            "command": "Explain"
+          },
+          {
+            "id": "b-ess-r6-3",
+            "marks": 4,
+            "prompt": "Evaluate two ways of reducing environmental impacts from electricity use.",
+            "guidance": "Compare demand efficiency and clean supply or storage; assess benefits, rebound, cost, reliability or material trade-offs. Up to 4.",
+            "command": "Evaluate"
+          }
+        ]
+      }
+    ],
+    "paper2": {
+      "A": [
+        {
+          "id": "b-ess-a1",
+          "title": "Section A · Ecosystem energy",
+          "stimulus": "Synthetic energy flows for a meadow.",
+          "headers": [
+            "Trophic level",
+            "Production (kJ/m²/year)"
+          ],
+          "rows": [
+            [
+              "Producers",
+              10000
+            ],
+            [
+              "Primary consumers",
+              1200
+            ],
+            [
+              "Secondary consumers",
+              120
+            ]
+          ],
+          "questions": [
+            {
+              "id": "b-ess-a1-1",
+              "marks": 2,
+              "prompt": "Calculate trophic transfer efficiency from producers to primary consumers.",
+              "guidance": "1200/10000 ×100 = 12%.",
+              "command": "Calculate"
+            },
+            {
+              "id": "b-ess-a1-2",
+              "marks": 4,
+              "prompt": "Explain two reasons why energy transfer is inefficient.",
+              "guidance": "Respiration/heat (2); uneaten or unassimilated material (2).",
+              "command": "Explain"
+            },
+            {
+              "id": "b-ess-a1-3",
+              "marks": 4,
+              "prompt": "Suggest two limitations of these values for assessing ecosystem stability.",
+              "guidance": "No temporal variation or disturbance information (2); production does not describe diversity or feedback/resilience (2).",
+              "command": "Suggest"
+            }
+          ]
+        },
+        {
+          "id": "b-ess-a2",
+          "title": "Section A · Biodiversity sampling",
+          "stimulus": "Synthetic quadrat counts for two species.",
+          "headers": [
+            "Site",
+            "Species X",
+            "Species Y"
+          ],
+          "rows": [
+            [
+              "A",
+              10,
+              10
+            ],
+            [
+              "B",
+              18,
+              2
+            ]
+          ],
+          "questions": [
+            {
+              "id": "b-ess-a2-1",
+              "marks": 2,
+              "prompt": "Calculate the proportion of species X at site B.",
+              "guidance": "18/20 = 0.9 or 90%.",
+              "command": "Calculate"
+            },
+            {
+              "id": "b-ess-a2-2",
+              "marks": 4,
+              "prompt": "Compare biodiversity at the sites using richness and evenness.",
+              "guidance": "Both have richness 2 (1); site A is equally distributed (1); B dominated by X (1); A has greater evenness (1).",
+              "command": "Compare"
+            },
+            {
+              "id": "b-ess-a2-3",
+              "marks": 4,
+              "prompt": "Explain two ways to improve reliability of the field investigation.",
+              "guidance": "Replicate quadrats across representative area (2); standardise area, method or time to reduce measurement variation (2).",
+              "command": "Explain"
+            }
+          ]
+        },
+        {
+          "id": "b-ess-a3",
+          "title": "Section A · Climate",
+          "stimulus": "Synthetic surface energy data.",
+          "headers": [
+            "Surface",
+            "Incident radiation (W/m²)",
+            "Albedo"
+          ],
+          "rows": [
+            [
+              "Ice",
+              400,
+              0.6
+            ],
+            [
+              "Water",
+              400,
+              0.1
+            ]
+          ],
+          "questions": [
+            {
+              "id": "b-ess-a3-1",
+              "marks": 2,
+              "prompt": "Calculate the difference in absorbed shortwave radiation.",
+              "guidance": "Water 360; ice 160; difference 200 W/m². Award working and result.",
+              "command": "Calculate"
+            },
+            {
+              "id": "b-ess-a3-2",
+              "marks": 4,
+              "prompt": "Explain how ice loss can amplify warming.",
+              "guidance": "Less ice lowers albedo; absorbed shortwave rises; warming increases; further melting (1 each).",
+              "command": "Explain"
+            },
+            {
+              "id": "b-ess-a3-3",
+              "marks": 4,
+              "prompt": "Explain two limitations of applying these measurements to the global energy balance.",
+              "guidance": "Clouds, atmosphere or seasonal radiation vary (2); outgoing longwave, heat transport and changing surface area omitted (2).",
+              "command": "Explain"
+            }
+          ]
+        },
+        {
+          "id": "b-ess-a4",
+          "title": "Section A · Waste and systems",
+          "stimulus": "Synthetic annual waste figures for a community.",
+          "headers": [
+            "Year",
+            "Total waste (tonnes)",
+            "Recycled (%)"
+          ],
+          "rows": [
+            [
+              2015,
+              1000,
+              20
+            ],
+            [
+              2025,
+              1400,
+              40
+            ]
+          ],
+          "questions": [
+            {
+              "id": "b-ess-a4-1",
+              "marks": 2,
+              "prompt": "Calculate the mass recycled in 2025.",
+              "guidance": "1400 × 0.40 = 560 tonnes.",
+              "command": "Calculate"
+            },
+            {
+              "id": "b-ess-a4-2",
+              "marks": 4,
+              "prompt": "Explain why a higher recycling rate may not reduce total residual waste substantially.",
+              "guidance": "Residual waste initially 800 t and later 840 t; total waste increased enough to offset improved recycling; prevention needed. Up to 4.",
+              "command": "Explain"
+            },
+            {
+              "id": "b-ess-a4-3",
+              "marks": 4,
+              "prompt": "Evaluate two strategies for reducing residual waste.",
+              "guidance": "Compare prevention/reuse and improved recycling or composting; benefits, constraints and a supported judgement.",
+              "command": "Evaluate"
+            }
+          ]
+        }
+      ],
+      "B": [
+        {
+          "id": "b-ess-b1",
+          "title": "Structured essay · Land",
+          "stimulus": "Use verified examples.",
+          "headers": [],
+          "rows": [],
+          "questions": [
+            {
+              "id": "b-ess-b1-1",
+              "marks": 4,
+              "prompt": "Outline two causes of soil degradation and a consequence of each.",
+              "guidance": "Erosion removes topsoil and nutrients (2); salinisation reduces water uptake or crop growth (2). Accept equivalent pairs.",
+              "command": "Outline"
+            },
+            {
+              "id": "b-ess-b1-2",
+              "marks": 7,
+              "prompt": "Explain how agricultural management can alter nutrient cycling and soil productivity.",
+              "guidance": "Credit up to 7 distinct linked points: fertiliser inputs, plant uptake, crop removal, organic returns, microbial mineralisation, leaching, erosion, soil structure, crop rotation. No double credit.",
+              "command": "Explain"
+            },
+            {
+              "id": "b-ess-b1-3",
+              "marks": 9,
+              "prompt": "Evaluate the effectiveness of sustainable agricultural practices in reducing soil degradation.",
+              "guidance": "Compare cover, rotations, reduced disturbance, irrigation/drainage and organic matter; assess yield, costs, context and evidence. Justified conclusion.",
+              "command": "Evaluate"
+            }
+          ]
+        },
+        {
+          "id": "b-ess-b2",
+          "title": "Structured essay · Water and sustainability",
+          "stimulus": "Use verified examples.",
+          "headers": [],
+          "rows": [],
+          "questions": [
+            {
+              "id": "b-ess-b2-1",
+              "marks": 4,
+              "prompt": "Outline two ways water scarcity can affect human wellbeing.",
+              "guidance": "Reduced clean water access increases disease risk (2); constrained irrigation reduces food production/income (2).",
+              "command": "Outline"
+            },
+            {
+              "id": "b-ess-b2-2",
+              "marks": 7,
+              "prompt": "Explain how population growth and economic development may increase pressure on freshwater systems.",
+              "guidance": "Credit up to 7 distinct linked points: household demand, sanitation, agriculture, industry, energy, abstraction, pollution, infrastructure capacity, unequal access; distinguish demand and supply.",
+              "command": "Explain"
+            },
+            {
+              "id": "b-ess-b2-3",
+              "marks": 9,
+              "prompt": "Evaluate strategies for achieving sustainable freshwater use in contrasting places.",
+              "guidance": "Compare demand reduction, reuse, storage, catchment management and governance; weigh access, cost, ecological effects and equity.",
+              "command": "Evaluate"
+            }
+          ]
+        },
+        {
+          "id": "b-ess-b3",
+          "title": "HL structured essay · Environmental ethics",
+          "stimulus": "Use relevant examples and perspectives.",
+          "headers": [],
+          "rows": [],
+          "questions": [
+            {
+              "id": "b-ess-b3-1",
+              "marks": 4,
+              "prompt": "Outline two contrasting ethical approaches to conservation.",
+              "guidance": "Anthropocentric: human interests and ecosystem benefits (2); biocentric: intrinsic value of living organisms independent of human use (2).",
+              "command": "Outline"
+            },
+            {
+              "id": "b-ess-b3-2",
+              "marks": 7,
+              "prompt": "Explain how environmental justice considerations may influence conservation policy.",
+              "guidance": "Credit up to 7 developed points: distribution of costs/benefits, participation, recognition, land rights, access, compensation, future generations, evidence and monitoring. Link each to decisions.",
+              "command": "Explain"
+            },
+            {
+              "id": "b-ess-b3-3",
+              "marks": 9,
+              "prompt": "Evaluate the extent to which ethical perspectives should determine decisions about environmental management.",
+              "guidance": "Compare perspectives, scientific evidence, rights, economic trade-offs, ecological thresholds and implementation. Justified conditional judgement.",
+              "command": "Evaluate"
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
