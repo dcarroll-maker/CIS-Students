@@ -180,9 +180,9 @@
         {
           "id": "practice-3-3",
           "marks": 4,
-          "prompt": "Suggest two reasons why the table cannot determine total population change.",
-          "guidance": "Net migration is omitted (1), and immigration/emigration may offset natural decrease (1); rates are for one year (1), and change over time or actual population size is unknown when estimating absolute long-term changes (1).",
-          "command": "Suggest"
+          "prompt": "Explain two reasons why the table cannot determine the absolute population change in country B during that year.",
+          "guidance": "Net migration is omitted (1), so the total rate of population change cannot be calculated (1). The total population size is missing (1), so rates per 1,000 cannot be converted to absolute numbers of people (1).",
+          "command": "Explain"
         }
       ]
     },
