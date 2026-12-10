@@ -1,0 +1,149 @@
+{
+  "schema": 1,
+  "examples": [
+    {
+      "id": "model-1",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2 · 4 marks",
+      "question": "Explain two ways in which climate change may affect water security.",
+      "versions": [
+        {
+          "name": "Limited response",
+          "response": "Hotter weather causes drought. Floods also happen.",
+          "annotation": "Names potential hazards but does not explain how either affects access to reliable safe water."
+        },
+        {
+          "name": "Developing response",
+          "response": "Higher temperatures increase evaporation from reservoirs, reducing stored water available for supply. Intense rainfall may contaminate drinking-water sources through runoff, increasing treatment requirements.",
+          "annotation": "Two distinct causal mechanisms, each linking a physical change to water security. More specific local evidence could strengthen a longer response."
+        },
+        {
+          "name": "More developed response",
+          "response": "Higher temperatures can increase evaporative losses from reservoirs, reducing dependable supply where inflow does not compensate. Intense rainfall can wash pollutants into surface-water intakes, making existing supplies unsafe until treated.",
+          "annotation": "Both mechanisms are explicit and conditionally framed; the second shows why abundance does not necessarily imply security. For a short response, no unnecessary essay is needed."
+        }
+      ]
+    },
+    {
+      "id": "model-2",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1 · 10 marks",
+      "question": "Evaluate the effectiveness of urban greening in reducing heat risk.",
+      "versions": [
+        {
+          "name": "Limited response",
+          "response": "Trees provide shade and make cities cooler. Greening is a good solution.",
+          "annotation": "Identifies a benefit but does not evaluate effectiveness, inequality or context."
+        },
+        {
+          "name": "Developing response",
+          "response": "Trees reduce radiant heat through shading and may lower air temperature through evapotranspiration. Benefits vary with canopy density and whether vulnerable residents have access. Greening requires land and water.",
+          "annotation": "Develops mechanisms and limitations; named evidence and comparison with alternatives are missing."
+        },
+        {
+          "name": "More developed response",
+          "response": "Urban greening reduces exposure where canopy shades pedestrians, and evapotranspiration may reduce local air temperatures. In Singapore, the extensive park-connector network illustrates the potential to distribute green infrastructure, but benefits depend on neighbourhood canopy and accessibility, not just total green area. In water-limited cities, irrigation demand and maintenance constrain effectiveness. Cool roofs and heat-warning systems can complement greening, particularly for indoor exposure and extreme events. Greening is most effective where investment targets vulnerable residents and suitable species are maintained; it cannot alone eliminate heat risk.",
+          "annotation": "This is a more developed illustrative paragraph sequence: named context, mechanism, distribution, limits and conditional judgement. A full answer needs verified evidence and developed comparisons; no official mark assigned."
+        }
+      ]
+    },
+    {
+      "id": "model-3",
+      "subject": "geography",
+      "level": "HL",
+      "paper": "Paper 3 · 16 marks",
+      "question": "Discuss the extent to which global networks increase spatial inequality.",
+      "versions": [
+        {
+          "name": "Limited response",
+          "response": "Global networks make rich countries richer and poor countries poorer.",
+          "annotation": "Overgeneralises and gives no mechanism, scale or counterargument."
+        },
+        {
+          "name": "Developing response",
+          "response": "Global production networks may concentrate decision-making in headquarters while manufacturing employment benefits lower-income regions. Some places gain skills and infrastructure, but profits can leave producing regions.",
+          "annotation": "Contrasting mechanisms appear; spatial scale, examples and judgement remain underdeveloped."
+        },
+        {
+          "name": "More developed response",
+          "response": "Global production networks can widen inequalities when firms controlling design, intellectual property and distribution capture a larger share of value than assembly sites. Yet participation may also support employment, supplier capabilities and industrial upgrading, as illustrated by the evolution of manufacturing in China. The gains differ within countries: well-connected coastal regions can attract more investment than peripheral regions. Domestic education, infrastructure and bargaining capacity mediate outcomes. Networks therefore create uneven opportunities rather than inevitably increasing all inequalities; effects depend on which places control value creation and on the scale and period of comparison.",
+          "annotation": "Uses multi-scale analysis, a counterargument and a conditional judgement. Expand with specific substantiated examples and evidence for a complete 16-mark response."
+        }
+      ]
+    },
+    {
+      "id": "model-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 1 · 4 marks",
+      "question": "Explain how nutrient enrichment can decrease dissolved oxygen in a lake.",
+      "versions": [
+        {
+          "name": "Limited response",
+          "response": "Fertiliser pollutes the water and kills fish.",
+          "annotation": "A consequence is named without the ecological sequence linking nutrient enrichment to oxygen."
+        },
+        {
+          "name": "Developing response",
+          "response": "Nitrates encourage algae to grow. When algae die, bacteria decompose them and use oxygen.",
+          "annotation": "Several correct mechanisms; make aerobic respiration and oxygen depletion explicit."
+        },
+        {
+          "name": "More developed response",
+          "response": "Increased nitrate and phosphate availability can stimulate algal production. As algae die, organic material becomes available to aerobic decomposers. Their respiration consumes dissolved oxygen, so oxygen concentration declines when consumption exceeds replenishment.",
+          "annotation": "Clear causal sequence; no claim that fertiliser directly removes oxygen. Distinguish this mechanism from light limitation or toxic blooms."
+        }
+      ]
+    },
+    {
+      "id": "model-5",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2 · 9 marks",
+      "question": "Evaluate the use of protected areas and corridors to conserve biodiversity.",
+      "versions": [
+        {
+          "name": "Limited response",
+          "response": "Protected areas stop hunting and corridors allow animals to move. Both are useful.",
+          "annotation": "Lists advantages without limits or a justified evaluation."
+        },
+        {
+          "name": "Developing response",
+          "response": "Protected areas may preserve habitat and reduce exploitation, but enforcement can be costly. Corridors connect fragmented habitats and may increase gene flow; they can also spread disease or invasive species.",
+          "annotation": "Balanced comparison with mechanisms; use named evidence and judge circumstances."
+        },
+        {
+          "name": "More developed response",
+          "response": "Protected areas can reduce direct habitat destruction and exploitation if boundaries cover ecologically important habitat and rules are enforced. However, isolated reserves may not sustain wide-ranging species or allow movement under shifting climate conditions. Corridors can facilitate dispersal and gene flow between reserves, although narrow corridors may be unsuitable for some species and can transmit disturbance or disease. Yellowstone-to-Yukon conservation illustrates connectivity across jurisdictions, where cooperation and land use are important. The approaches are complementary: protection of viable core habitat is fundamental, while corridor design should respond to species-specific movement needs and monitoring. Effectiveness is conditional on governance and landscape context.",
+          "annotation": "More developed evaluation includes mechanisms, evidence context, limitations, comparison and a justified conditional conclusion. A full response should substantiate the example and address relevant perspectives."
+        }
+      ]
+    },
+    {
+      "id": "model-6",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2 · 9 marks",
+      "question": "Evaluate the extent to which carbon pricing alone can achieve environmental sustainability.",
+      "versions": [
+        {
+          "name": "Limited response",
+          "response": "Carbon taxes make firms pay for pollution. They are effective.",
+          "annotation": "Only one argument; no externality mechanism, distribution or limits."
+        },
+        {
+          "name": "Developing response",
+          "response": "A carbon tax increases the cost of emitting greenhouse gases, encouraging cleaner processes. Its effectiveness depends on the price and available alternatives. It may burden low-income households.",
+          "annotation": "Relevant economic mechanism and equity limitation; distinguish climate mitigation from wider sustainability."
+        },
+        {
+          "name": "More developed response",
+          "response": "Carbon pricing internalises some climate-related external costs by making emissions more expensive, creating incentives for efficiency and low-carbon substitution. Effectiveness depends on price, coverage, monitoring and the elasticity of demand: consumers without transport or heating alternatives may bear costs without reducing emissions much. Revenue recycling and investment in public transport can improve fairness and alternatives. Carbon pricing does not directly protect biodiversity, prevent all toxic pollution or address non-market ecological values. It is therefore a potentially important climate instrument, but environmental sustainability requires complementary regulation, infrastructure and conservation.",
+          "annotation": "Integrates economics, systems and equity, and limits the judgement to the actual scope of carbon pricing. Named policy evidence and comparison would strengthen a complete essay."
+        }
+      ]
+    }
+  ]
+}
