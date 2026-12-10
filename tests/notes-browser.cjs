@@ -9,7 +9,7 @@ for(const subject of ["geography","ess"]){
  const page=await browser.newPage({viewport:{width:1440,height:950}});await page.route("**/*",r=>r.request().url().startsWith(base)?r.continue():r.abort());
  const selector=subject==="geography"?'nav[aria-label="Student navigation"] > button, nav[aria-label="Student navigation"] > a':"#v75-app .v75-sidebar > .v75-nav-item";
  await page.goto(base+subject+"/",{waitUntil:"domcontentloaded"});await page.locator(selector).first().waitFor({state:"visible"});
- const labels=await page.locator(selector).evaluateAll(nodes=>nodes.filter(x=>getComputedStyle(x).display!=="none").map(x=>x.textContent.trim().replace(/^[^A-Za-z]+/,"").trim()));
+ const labels=await page.locator(selector).evaluateAll(nodes=>nodes.filter(x=>getComputedStyle(x).display!=="none").map(x=>x.textContent.trim()));
  assert.deepEqual(labels,[...expected,"Assessment & Exams","Revision","My Learning",...(subject==="ess"?["Skills & Resources"]:[])],subject+" consolidated navigation order");
  await page.locator(selector).nth(7).click();await page.getByRole("link",{name:"Full mock examinations",exact:true}).waitFor();assert.equal(await page.getByRole("link",{name:"Exam question bank",exact:true}).count(),1);
  await page.locator(selector).nth(8).click();await page.getByRole("link",{name:"Revision centre · retrieval and topic checklists",exact:true}).waitFor();
