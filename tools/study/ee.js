@@ -4,7 +4,9 @@
 const $=id=>document.getElementById(id);
 const subject=new URLSearchParams(location.search).get('subject')==='ess'?'ess':'geography';
 const geo=subject==='geography', name=geo?'Geography':'Environmental Systems and Societies (ESS)';
-const key='cis-ee-v1:'+subject;
+const unavailable={getItem(){throw Error('Storage unavailable')},setItem(){throw Error('Storage unavailable')}};
+const storage=(()=>{try{return localStorage;}catch{return unavailable;}})(), session=(()=>{try{return sessionStorage;}catch{return unavailable;}})();
+const profileId=EEClassroom.active(storage,session),key=EEClassroom.storageKey(subject,profileId);
 const bank={
 geography:[
 ['Urban environments','Urban heat islands','tree canopy cover','land surface temperature','selected neighbourhoods of Kowloon','summer 2025','urban microclimate and spatial variation','Landsat surface temperature, canopy mapping; match dates and cloud conditions','https://earthdata.nasa.gov/'],
@@ -45,9 +47,9 @@ const proposal=[
 ];
 const checks=geo?['My question has a clear spatial dimension.','I have defined a manageable place and time scale.','I can apply geographical concepts or theory.','I have checked access to suitable evidence.','My methods support analysis rather than description.','My design is ethical, safe and distinct from my IA.','I can evaluate alternative explanations and answer within 4,000 words.']:['My question connects an environmental system with human society.','I have defined my system boundary and time scale.','My environmental outcome and societal factor are specific.','I have checked access to suitable evidence.','My methods support analysis rather than description.','My design is ethical, safe and distinct from my IA.','I can evaluate uncertainty, trade-offs and answer within 4,000 words.'];
 const milestones=['Explore and shortlist topics','Read the current guide and initial literature','Check data availability and trial methods','Discuss the proposal with your supervisor','Complete approved research and organise evidence','Analyse evidence and evaluate limitations','Write and review the draft','Prepare final reflection and viva voce with your supervisor'];
-const blank=()=>({fields:{},proposal:{},saved:[],sources:[],checks:[],milestones:[],advanced:EEAdvanced.blank(),research:EEResearch.blank(),connected:EEConnected.blank(),planning:EEPlanning.blank(),coaching:EECoaching.blank(subject)});
-let advancedUI=null,researchUI=null,connectedUI=null,statsUI=null,planningUI=null,coachingUI=null;
-let state=blank(), storageOK=true;
+const blank=()=>({fields:{},proposal:{},saved:[],sources:[],checks:[],milestones:[],advanced:EEAdvanced.blank(),research:EEResearch.blank(),connected:EEConnected.blank(),planning:EEPlanning.blank(),coaching:EECoaching.blank(subject),classroom:EEClassroom.blank(subject)});
+let advancedUI=null,researchUI=null,connectedUI=null,statsUI=null,planningUI=null,coachingUI=null,classroomUI=null;
+let state=blank(), storageOK=true,lastStored=null,loadedSafely=true;
 function clean(o){
  if(!o||typeof o!=='object'||Array.isArray(o))throw Error('Invalid workspace');
  const z=blank();
@@ -59,10 +61,11 @@ function clean(o){
  z.connected=EEConnected.clean(o.connected);
  z.planning=EEPlanning.clean(o.planning);
  z.coaching=EECoaching.clean(o.coaching,subject);
+ z.classroom=EEClassroom.clean(o.classroom,subject);
  return z;
 }
-try{const raw=localStorage.getItem(key);if(raw)state=clean(JSON.parse(raw));}catch(e){storageOK=false;}
-function save(skipPortfolio=false){if(connectedUI&&!skipPortfolio)connectedUI.portfolio();try{localStorage.setItem(key,JSON.stringify(state));storageOK=true;}catch(e){storageOK=false;}$('saveStatus').textContent=storageOK?'Saved in this browser. Export a backup before switching devices.':'Browser storage unavailable or full. Export a backup now.';}
+try{lastStored=storage.getItem(key);if(lastStored)state=clean(JSON.parse(lastStored));}catch(e){storageOK=false;loadedSafely=false;}
+function save(skipPortfolio=false){if(connectedUI&&!skipPortfolio)connectedUI.portfolio();try{if(!loadedSafely)throw Error('Original storage could not be read safely');if(storage.getItem(key)!==lastStored)throw Error('Another tab changed this workspace. Export your current work and reload');const next=JSON.stringify(state);storage.setItem(key,next);lastStored=next;storageOK=true;$('saveStatus').textContent='Saved in this browser. Export a backup before switching devices.';}catch(e){storageOK=false;$('saveStatus').textContent='Not saved: '+e.message+'. Export a backup now.';}}
 function el(tag,text,cls){const n=document.createElement(tag);if(text!=null)n.textContent=text;if(cls)n.className=cls;return n;}
 function button(text,fn){const b=el('button',text);b.type='button';b.addEventListener('click',fn);return b;}
 function link(text,url){const a=el('a',text);a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a;}
@@ -80,9 +83,9 @@ function renderSaved(){const root=$('saved');root.replaceChildren();if(!state.sa
 function renderSources(){const root=$('sources');root.replaceChildren();if(!state.sources.length)root.append(el('p','No sources logged yet.'));state.sources.forEach((v,i)=>{const c=card(v.text,v.note||'No evaluation recorded.');c.append(button('Remove source',()=>{if(confirm('Remove this source?')){state.sources.splice(i,1);save();renderSources();}}));root.append(c);});}
 function progress(){const done=checks.filter((_,i)=>state.checks[i]).length;$('checkStatus').textContent=done+' / '+checks.length+' feasibility checks completed. '+(done===checks.length?'Discuss your evidence and question with your supervisor.':'Investigate the remaining checks before committing.');}
 function renderCheck(id,arr,k){$(id).replaceChildren(...arr.map((s,i)=>{const l=el('label'),c=el('input');c.type='checkbox';c.checked=!!state[k][i];c.addEventListener('change',()=>{state[k][i]=c.checked;save();progress();});l.append(c,el('span',s));return l;}));}
-function loadUI(){for(const id of fieldIds)$(id).value=state.fields[id]||'';for(const [id] of proposal)$('p-'+id).value=state.proposal[id]||'';renderSaved();renderSources();renderCheck('checks',checks,'checks');renderCheck('milestones',milestones,'milestones');progress();$('results').replaceChildren();$('genStatus').textContent='';$('draftStatus').textContent='';if(advancedUI)advancedUI.refresh();if(researchUI)researchUI.refresh();if(connectedUI)connectedUI.refresh();if(statsUI)statsUI.refresh();if(planningUI)planningUI.refresh();if(coachingUI)coachingUI.refresh();save();}
+function loadUI(){for(const id of fieldIds)$(id).value=state.fields[id]||'';for(const [id] of proposal)$('p-'+id).value=state.proposal[id]||'';renderSaved();renderSources();renderCheck('checks',checks,'checks');renderCheck('milestones',milestones,'milestones');progress();$('results').replaceChildren();$('genStatus').textContent='';$('draftStatus').textContent='';if(advancedUI)advancedUI.refresh();if(researchUI)researchUI.refresh();if(connectedUI)connectedUI.refresh();if(statsUI)statsUI.refresh();if(planningUI)planningUI.refresh();if(coachingUI)coachingUI.refresh();if(classroomUI)classroomUI.refresh();save();}
 function download(filename,body,type){const a=el('a');a.href=URL.createObjectURL(new Blob([body],{type}));a.download=filename;document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(a.href),1000);}
-function exportText(){const lines=[name+' Extended Essay · supervisor discussion notes','Student planning notes — not an approved research proposal','',...proposal.flatMap(([id,title])=>[title+':',state.proposal[id]||'(not completed)','']),'Question shortlist:',...state.saved.flatMap((v,i)=>[(i+1)+'. '+v.text,'Notes: '+v.note]),'','Feasibility:',...checks.map((s,i)=>(state.checks[i]?'[x] ':'[ ] ')+s),'','Source log:',...state.sources.flatMap(v=>[v.text,v.note]),'','Milestones:',...milestones.map((s,i)=>(state.milestones[i]?'[x] ':'[ ] ')+s),'','Reflection journal:',state.fields.journal||''];if(advancedUI)lines.push(...advancedUI.exportLines());if(researchUI)lines.push(...researchUI.exportLines());if(connectedUI)lines.push(...connectedUI.exportLines());if(planningUI)lines.push(...planningUI.exportLines());if(coachingUI)lines.push(...coachingUI.exportLines());download(subject+'-ee-proposal.txt',lines.join('\n'),'text/plain;charset=utf-8');}
+function exportText(){const lines=[name+' Extended Essay · supervisor discussion notes','Student planning notes — not an approved research proposal','',...proposal.flatMap(([id,title])=>[title+':',state.proposal[id]||'(not completed)','']),'Question shortlist:',...state.saved.flatMap((v,i)=>[(i+1)+'. '+v.text,'Notes: '+v.note]),'','Feasibility:',...checks.map((s,i)=>(state.checks[i]?'[x] ':'[ ] ')+s),'','Source log:',...state.sources.flatMap(v=>[v.text,v.note]),'','Milestones:',...milestones.map((s,i)=>(state.milestones[i]?'[x] ':'[ ] ')+s),'','Reflection journal:',state.fields.journal||''];if(advancedUI)lines.push(...advancedUI.exportLines());if(researchUI)lines.push(...researchUI.exportLines());if(connectedUI)lines.push(...connectedUI.exportLines());if(planningUI)lines.push(...planningUI.exportLines());if(coachingUI)lines.push(...coachingUI.exportLines());if(classroomUI)lines.push(...classroomUI.exportLines());download(subject+'-ee-proposal.txt',lines.join('\n'),'text/plain;charset=utf-8');}
 document.body.dataset.subject=subject;document.title=name+' Extended Essay Centre · CIS';$('heading').textContent=name+' Extended Essay Centre';$('intro').textContent=geo?'Investigate how places, processes and spatial patterns connect. Build a focused, evidence-based geographical research question.':'Investigate the relationship between environmental systems and human societies. Build a focused, evidence-based research question.';
 for(const id of ['exam','data','explore'])$(id).href+=( $(id).href.includes('?')?'&':'?')+'subject='+subject;
 const g=$('subjectGuide');g.textContent=geo?'Geography: a clear spatial focus, geographical theory and a reasoned argument are essential. Primary or secondary data may be used; fieldwork is not compulsory. Read the individuals and societies guidance in the EE guide.':'ESS: integrate natural environmental processes and societal choices, using both scientific and social evidence where appropriate. Secondary-only studies may be suitable. ESS belongs to the subject-focused pathway, not the two-subject interdisciplinary pathway. ';
@@ -102,12 +105,13 @@ for(const m of methodCards)$('methodsContent').append(card(m[0],m[1]));
 $('methodsContent').append(card('Ethics and safety','Obtain school and supervisor approval before collecting data. Use informed consent where required, avoid personally identifying data, follow site rules and avoid hazardous fieldwork. Never fabricate evidence.'),card('Analysis and writing','Begin with a literature review. Present methods, findings and a reasoned argument; evaluate limitations and cite all sources consistently. Explain why each figure or table matters.'));
 $('exportText').addEventListener('click',exportText);$('exportJson').addEventListener('click',()=>download(subject+'-ee-backup.json',JSON.stringify({version:1,subject,workspace:state},null,2),'application/json'));
 $('restore').addEventListener('change',async()=>{const file=$('restore').files[0];if(!file)return;try{if(file.size>5000000)throw Error('Backup is too large');const b=JSON.parse(await file.text());if(b.version!==1||b.subject!==subject)throw Error('Choose a version 1 backup for this subject');const z=clean(b.workspace);if(confirm('Replace current '+name+' workspace with this backup?')){state=z;loadUI();}}catch(e){alert('Could not restore: '+e.message);}finally{$('restore').value='';}});
-$('reset').addEventListener('click',()=>{if(confirm('Delete all saved planning for this subject on this browser? Export a backup first.')){state=blank();loadUI();}});
+$('reset').addEventListener('click',()=>{if(confirm('Delete saved planning for the active local workspace and this subject? Export a backup first.')){state=blank();loadUI();}});
 advancedUI=EEAdvanced.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
 researchUI=EEResearch.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
 connectedUI=EEConnected.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
 statsUI=EEStats.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
 planningUI=EEPlanning.mount({$,el,button,card,link,save,download,subject,name,state:()=>state,bank,applyTopic});
 coachingUI=EECoaching.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
+classroomUI=EEClassroom.mount({$,el,button,card,link,save,download,subject,name,state:()=>state,profileId,storage,session});
 loadUI();
 })();
