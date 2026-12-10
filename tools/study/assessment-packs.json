@@ -1,0 +1,656 @@
+{
+  "schema": 1,
+  "packs": [
+    {
+      "id": "practice-1",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "title": "Freshwater: flood risk",
+      "syllabus": "Option A · Freshwater",
+      "stimulus": "A hypothetical drainage basin has three sub-catchments.",
+      "headers": [
+        "Catchment",
+        "Impermeable cover (%)",
+        "Peak discharge (m³/s)",
+        "Lag time (hours)"
+      ],
+      "rows": [
+        [
+          "Upper",
+          12,
+          24,
+          8
+        ],
+        [
+          "Middle",
+          38,
+          47,
+          5
+        ],
+        [
+          "Lower",
+          72,
+          82,
+          2
+        ]
+      ],
+      "questions": [
+        {
+          "id": "practice-1-1",
+          "marks": 2,
+          "prompt": "Calculate the difference in peak discharge between the upper and lower catchments.",
+          "guidance": "58 m³/s (82 − 24). Award 1 for correct working and 1 for answer with unit.",
+          "command": "Calculate"
+        },
+        {
+          "id": "practice-1-2",
+          "marks": 4,
+          "prompt": "Explain two reasons why increasing impermeable cover may shorten lag time.",
+          "guidance": "Reduced infiltration (1) increases rapid overland flow (1); storm drains or sealed surfaces route water quickly (1), so runoff reaches channel earlier (1). Accept distinct developed mechanisms.",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-1-3",
+          "marks": 4,
+          "prompt": "Suggest two limitations of using this table to establish the cause of differences in peak discharge.",
+          "guidance": "Other controls, e.g. catchment area (1), affect volume/discharge (1); rainfall intensity, soil, slope or antecedent moisture not controlled (1), so observed association cannot isolate urbanisation (1).",
+          "command": "Suggest"
+        },
+        {
+          "id": "practice-1-4",
+          "marks": 10,
+          "prompt": "Evaluate the relative effectiveness of hard and soft engineering for managing flood risk in named places.",
+          "guidance": "Use relevant named evidence, explain flood walls/dams and floodplain restoration or SuDS, assess costs, downstream impacts, maintenance, event magnitude and exposure. Reach a conditional judgement comparing timescale and context; use official best-fit extended-response guidance.",
+          "command": "Evaluate"
+        }
+      ]
+    },
+    {
+      "id": "practice-2",
+      "topic": "g-g",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "title": "Urban environments: heat and inequality",
+      "syllabus": "Option G · Urban environments",
+      "stimulus": "Synthetic midday observations on the same clear day.",
+      "headers": [
+        "Site",
+        "Tree canopy (%)",
+        "Air temperature (°C)",
+        "Impermeable cover (%)"
+      ],
+      "rows": [
+        [
+          "Park",
+          75,
+          29,
+          12
+        ],
+        [
+          "Residential",
+          30,
+          32,
+          55
+        ],
+        [
+          "Commercial",
+          5,
+          35.5,
+          92
+        ]
+      ],
+      "questions": [
+        {
+          "id": "practice-2-1",
+          "marks": 2,
+          "prompt": "Calculate the temperature range across the three sites.",
+          "guidance": "35.5 − 29.0 = 6.5 °C. 1 for working, 1 for correct value with unit.",
+          "command": "Calculate"
+        },
+        {
+          "id": "practice-2-2",
+          "marks": 4,
+          "prompt": "Explain two processes that could account for the observed relationship.",
+          "guidance": "Canopy shades surfaces (1), reducing absorbed solar energy and sensible heating (1); evapotranspiration uses energy as latent heat (1), reducing sensible warming (1). Accept other developed mechanisms.",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-2-3",
+          "marks": 4,
+          "prompt": "Suggest two reasons why the dataset is insufficient to measure heat vulnerability.",
+          "guidance": "Temperature represents hazard not exposure or sensitivity (1); need population age, health, housing or outdoor exposure evidence (1). One midday snapshot (1) misses night-time heat or duration (1).",
+          "command": "Suggest"
+        },
+        {
+          "id": "practice-2-4",
+          "marks": 10,
+          "prompt": "Evaluate strategies that reduce the unequal impacts of urban heat in contrasting cities.",
+          "guidance": "Consider tree canopy, cool roofs, cooling access, early warning and housing adaptation; assess who benefits, water and maintenance costs, land availability, and displacement risks. Use named places and a justified comparative judgement.",
+          "command": "Evaluate"
+        }
+      ]
+    },
+    {
+      "id": "practice-3",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "title": "Changing population: demographic transition",
+      "syllabus": "Core · Changing population",
+      "stimulus": "Synthetic data for two countries in one year.",
+      "headers": [
+        "Country",
+        "Birth rate (per 1,000)",
+        "Death rate (per 1,000)",
+        "Population aged 65+ (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          31,
+          9,
+          5
+        ],
+        [
+          "B",
+          9,
+          12,
+          24
+        ]
+      ],
+      "questions": [
+        {
+          "id": "practice-3-1",
+          "marks": 2,
+          "prompt": "Calculate the natural increase rate in country A as a percentage.",
+          "guidance": "31 − 9 = 22 per 1,000 (1); 2.2% (1).",
+          "command": "Calculate"
+        },
+        {
+          "id": "practice-3-2",
+          "marks": 4,
+          "prompt": "Explain two possible consequences of the demographic structure of country B.",
+          "guidance": "High older share may increase demand for health/care (1), increasing expenditure or workforce needs (1); smaller working-age share may increase old-age dependency (1), affecting tax base or pensions (1). Accept developed alternatives.",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-3-3",
+          "marks": 4,
+          "prompt": "Suggest two reasons why the table cannot determine total population change.",
+          "guidance": "Net migration is omitted (1), and immigration/emigration may offset natural decrease (1); rates are for one year (1), and change over time or actual population size is unknown when estimating absolute long-term changes (1).",
+          "command": "Suggest"
+        }
+      ]
+    },
+    {
+      "id": "practice-4",
+      "topic": "g-climate",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "title": "Global climate: hazard and resilience",
+      "syllabus": "Core · Global climate",
+      "stimulus": "Synthetic comparison of two coastal districts.",
+      "headers": [
+        "District",
+        "People exposed to flooding",
+        "Protected by defences (%)",
+        "Median household income (index)"
+      ],
+      "rows": [
+        [
+          "A",
+          24000,
+          70,
+          100
+        ],
+        [
+          "B",
+          18000,
+          20,
+          55
+        ]
+      ],
+      "questions": [
+        {
+          "id": "practice-4-1",
+          "marks": 2,
+          "prompt": "Calculate the number of exposed people in district B not protected by defences, assuming the percentage applies to exposed people.",
+          "guidance": "18,000 × 0.80 (1) = 14,400 (1).",
+          "command": "Calculate"
+        },
+        {
+          "id": "practice-4-2",
+          "marks": 4,
+          "prompt": "Explain two reasons why district B may have higher flood vulnerability despite fewer exposed people.",
+          "guidance": "Lower protection coverage increases chance of harm (1) because floodwater reaches more exposed households (1); lower income can constrain insurance, relocation or recovery (1), increasing sensitivity or reducing adaptive capacity (1).",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-4-3",
+          "marks": 4,
+          "prompt": "Suggest two limitations of this comparison.",
+          "guidance": "Defence coverage does not indicate effectiveness or design standard (1), so protection may fail during extreme events (1); income median hides inequalities (1), so individual vulnerability is not established (1). Accept other distinct developed limitations.",
+          "command": "Suggest"
+        }
+      ]
+    },
+    {
+      "id": "practice-5",
+      "topic": "g-res",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "title": "Resource security: energy trade-offs",
+      "syllabus": "Core · Global resource consumption and security",
+      "stimulus": "Synthetic electricity mix for a country; percentages sum to 100.",
+      "headers": [
+        "Source",
+        "2010 (%)",
+        "2025 (%)"
+      ],
+      "rows": [
+        [
+          "Coal",
+          65,
+          35
+        ],
+        [
+          "Gas",
+          20,
+          25
+        ],
+        [
+          "Renewables",
+          10,
+          35
+        ],
+        [
+          "Nuclear",
+          5,
+          5
+        ]
+      ],
+      "questions": [
+        {
+          "id": "practice-5-1",
+          "marks": 2,
+          "prompt": "Calculate the percentage-point change in renewable electricity share.",
+          "guidance": "35 − 10 (1) = +25 percentage points (1).",
+          "command": "Calculate"
+        },
+        {
+          "id": "practice-5-2",
+          "marks": 4,
+          "prompt": "Explain two possible benefits of the changing energy mix for energy security.",
+          "guidance": "Domestic renewables can reduce imported fossil fuel dependence (1), reducing exposure to supply disruptions (1); diversification reduces dependence on one fuel (1), improving resilience to price or supply shocks (1). Accept conditional alternatives.",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-5-3",
+          "marks": 4,
+          "prompt": "Suggest two limitations of using electricity shares alone to assess sustainability.",
+          "guidance": "Total electricity generation may rise (1), so lower coal share need not mean lower coal output/emissions (1); lifecycle impacts, land or water requirements omitted (1), so impacts beyond operation are unknown (1).",
+          "command": "Suggest"
+        }
+      ]
+    },
+    {
+      "id": "practice-6",
+      "topic": "g-power",
+      "subject": "geography",
+      "level": "HL",
+      "paper": "Paper 3",
+      "title": "Global interactions: networks and inequalities",
+      "syllabus": "HL · Power, places and networks",
+      "stimulus": "Practice essay pair; use your own verified named examples.",
+      "headers": [],
+      "rows": [],
+      "questions": [
+        {
+          "id": "practice-6-1",
+          "marks": 12,
+          "prompt": "Analyse how global production networks influence economic power in different places.",
+          "guidance": "Explain value-chain control, investment, labour costs, knowledge/technology, infrastructure and state policy. Use contrasting named examples to analyse who captures value and why; organise around linked mechanisms rather than listing firms.",
+          "command": "Analyse"
+        },
+        {
+          "id": "practice-6-2",
+          "marks": 16,
+          "prompt": "Discuss the extent to which global economic integration reduces inequalities between places.",
+          "guidance": "Explore investment, jobs and technology diffusion alongside unequal bargaining power, profit repatriation, uneven connectivity and regulatory capacity. Distinguish within-country from between-country inequalities and short from long term. Use evidence and reach a nuanced judgement.",
+          "command": "Discuss"
+        }
+      ]
+    },
+    {
+      "id": "practice-7",
+      "topic": "g-risk",
+      "subject": "geography",
+      "level": "HL",
+      "paper": "Paper 3",
+      "title": "Global risks and resilience",
+      "syllabus": "HL · Global risks and resilience",
+      "stimulus": "Practice essay pair; use your own verified named examples.",
+      "headers": [],
+      "rows": [],
+      "questions": [
+        {
+          "id": "practice-7-1",
+          "marks": 12,
+          "prompt": "Analyse how global networks can transmit environmental and economic risks between places.",
+          "guidance": "Develop mechanisms through trade, finance, infrastructure and climate-linked supply disruptions. Use named examples and analyse interdependence, concentration and uneven vulnerability.",
+          "command": "Analyse"
+        },
+        {
+          "id": "practice-7-2",
+          "marks": 16,
+          "prompt": "Discuss the extent to which localisation can increase resilience to global risks.",
+          "guidance": "Consider diversified local supply, redundancy and community capacity against economies of scale, regional shocks, unequal resource availability and international cooperation. Judge which risk, scale and conditions matter.",
+          "command": "Discuss"
+        }
+      ]
+    },
+    {
+      "id": "practice-8",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "title": "Unseen case study: lake ecosystem",
+      "syllabus": "Topic 2/4 · Ecology and water",
+      "stimulus": "Lake Alder is fictional. Two sampling sites are monitored during one summer. Site B is near agricultural drainage. All data are synthetic.",
+      "headers": [
+        "Site",
+        "Nitrate (mg/L)",
+        "Algal biomass (mg/L)",
+        "Dissolved oxygen (mg/L)"
+      ],
+      "rows": [
+        [
+          "A",
+          1.2,
+          4,
+          8.4
+        ],
+        [
+          "B",
+          5.8,
+          22,
+          3.1
+        ]
+      ],
+      "questions": [
+        {
+          "id": "practice-8-1",
+          "marks": 2,
+          "prompt": "Calculate the difference in dissolved oxygen between the sites.",
+          "guidance": "8.4 − 3.1 (1) = 5.3 mg/L (1).",
+          "command": "Calculate"
+        },
+        {
+          "id": "practice-8-2",
+          "marks": 2,
+          "prompt": "Describe the relationship between nitrate and algal biomass.",
+          "guidance": "Higher nitrate at B (1) coincides with higher algal biomass (1); quantified comparison accepted.",
+          "command": "Describe"
+        },
+        {
+          "id": "practice-8-3",
+          "marks": 4,
+          "prompt": "Explain how nutrient enrichment may cause the observed oxygen difference.",
+          "guidance": "Nutrients stimulate algal growth (1); algae die and organic matter increases (1); aerobic decomposers respire (1), consuming dissolved oxygen (1).",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-8-4",
+          "marks": 4,
+          "prompt": "Evaluate the evidence that agricultural drainage caused the oxygen difference.",
+          "guidance": "Evidence: site B proximity and higher nitrate/algae/lower oxygen consistent with mechanism (up to 2); only two sites/one time, other nutrient sources or temperature confound (up to 2). Do not claim causal proof.",
+          "command": "Evaluate"
+        }
+      ]
+    },
+    {
+      "id": "practice-9",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "title": "Unseen case study: urban climate",
+      "syllabus": "Topic 6/8 · Atmosphere and urban systems",
+      "stimulus": "The fictional city of Merrow measures surface temperature at three locations at noon. Synthetic data.",
+      "headers": [
+        "Land cover",
+        "Albedo",
+        "Surface temperature (°C)",
+        "Shade (%)"
+      ],
+      "rows": [
+        [
+          "Dark asphalt",
+          0.08,
+          53,
+          2
+        ],
+        [
+          "Light paving",
+          0.42,
+          39,
+          3
+        ],
+        [
+          "Park",
+          0.2,
+          32,
+          75
+        ]
+      ],
+      "questions": [
+        {
+          "id": "practice-9-1",
+          "marks": 2,
+          "prompt": "Calculate the difference in surface temperature between dark asphalt and light paving.",
+          "guidance": "53 − 39 (1) = 14 °C (1).",
+          "command": "Calculate"
+        },
+        {
+          "id": "practice-9-2",
+          "marks": 3,
+          "prompt": "Explain why the park may be cooler despite lower albedo than light paving.",
+          "guidance": "Shading reduces incident radiation (1); evaporation/transpiration uses latent heat (1); less energy available for surface heating (1).",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-9-3",
+          "marks": 3,
+          "prompt": "Suggest three additional measurements needed to compare human heat exposure.",
+          "guidance": "Any three relevant measures, e.g. air temperature, humidity, wind, mean radiant temperature, exposure duration, population distribution (1 each).",
+          "command": "Suggest"
+        },
+        {
+          "id": "practice-9-4",
+          "marks": 4,
+          "prompt": "Evaluate replacing dark asphalt with light paving as a strategy to reduce urban heat exposure.",
+          "guidance": "Potential lower absorbed radiation and surface temperature (up to 2); limitations such as reflected radiation reaching pedestrians, glare, maintenance, limited shade/air temperature evidence (up to 2).",
+          "command": "Evaluate"
+        }
+      ]
+    },
+    {
+      "id": "practice-10",
+      "topic": "e-law",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 1",
+      "title": "HL lens: environmental regulation and water",
+      "syllabus": "HL · Environmental law/economics",
+      "stimulus": "Fictional estuary; a new discharge limit was introduced in 2022. Synthetic observations.",
+      "headers": [
+        "Year",
+        "Mean nitrate (mg/L)",
+        "Inspections",
+        "Compliance (%)"
+      ],
+      "rows": [
+        [
+          2021,
+          8,
+          20,
+          65
+        ],
+        [
+          2023,
+          6.4,
+          60,
+          82
+        ],
+        [
+          2025,
+          5.2,
+          55,
+          90
+        ]
+      ],
+      "questions": [
+        {
+          "id": "practice-10-1",
+          "marks": 2,
+          "prompt": "Calculate the percentage decrease in nitrate between 2021 and 2025.",
+          "guidance": "(8.0 − 5.2) / 8.0 × 100 (1) = 35% (1).",
+          "command": "Calculate"
+        },
+        {
+          "id": "practice-10-2",
+          "marks": 4,
+          "prompt": "Explain two mechanisms by which environmental regulation may reduce discharges.",
+          "guidance": "Mandatory limit with sanctions changes incentives (1) leading to treatment or lower discharge (1); monitoring raises probability of detecting violations (1), increasing compliance (1).",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-10-3",
+          "marks": 4,
+          "prompt": "Explain two limitations of inferring policy effectiveness from the table.",
+          "guidance": "Other policies/land-use or rainfall changes (1) could alter nitrate independently (1); no comparison estuary/baseline trend (1) means counterfactual not established (1).",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-10-4",
+          "marks": 4,
+          "prompt": "Evaluate a pollution charge as a complementary strategy.",
+          "guidance": "Internalises external costs and incentivises reductions (up to 2); charge level, monitoring, distributional effects, enforcement or risk of continued discharges if cheap (up to 2).",
+          "command": "Evaluate"
+        }
+      ]
+    },
+    {
+      "id": "practice-11",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "title": "Structured essay: freshwater pollution",
+      "syllabus": "Topic 4 · Water",
+      "stimulus": "One complete 20-mark structured essay practice. Use verified examples.",
+      "headers": [],
+      "rows": [],
+      "questions": [
+        {
+          "id": "practice-11-1",
+          "marks": 4,
+          "prompt": "Outline two sources of freshwater pollution and their environmental effects.",
+          "guidance": "One source and linked effect per pair: e.g. fertiliser runoff (1) → eutrophication (1); untreated sewage (1) → oxygen depletion or pathogens (1). Other accurate pairs accepted.",
+          "command": "Outline"
+        },
+        {
+          "id": "practice-11-2",
+          "marks": 7,
+          "prompt": "Explain how nutrient enrichment alters the structure and functioning of a freshwater ecosystem.",
+          "guidance": "Credit distinct developed steps up to 7: nitrogen/phosphorus loading; increased primary production; algal blooms; shading; plant death; decomposer respiration/BOD; oxygen depletion; sensitive species loss; altered food webs. Link causes and consequences, no double credit.",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-11-3",
+          "marks": 9,
+          "prompt": "Evaluate strategies for reducing freshwater pollution at contrasting spatial scales.",
+          "guidance": "Evaluate prevention (fertiliser control), pathway interception (buffer strips/wetlands) and treatment (wastewater plants). Compare effectiveness, cost, enforceability, long-term maintenance and local versus catchment context. Use relevant examples, balance and justified judgement; use best-fit 9-mark guidance.",
+          "command": "Evaluate"
+        }
+      ]
+    },
+    {
+      "id": "practice-12",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "title": "Structured essay: energy and biodiversity",
+      "syllabus": "Topic 2/3 · Ecology and biodiversity",
+      "stimulus": "One complete 20-mark structured essay practice.",
+      "headers": [],
+      "rows": [],
+      "questions": [
+        {
+          "id": "practice-12-1",
+          "marks": 4,
+          "prompt": "Outline two reasons why energy transfer between trophic levels is inefficient.",
+          "guidance": "Respiration releases energy as heat (1), reducing energy stored in biomass (1); uneaten or egested material (1) is unavailable directly to the next trophic level (1).",
+          "command": "Outline"
+        },
+        {
+          "id": "practice-12-2",
+          "marks": 7,
+          "prompt": "Explain how habitat fragmentation may affect biodiversity in a forest ecosystem.",
+          "guidance": "Credit distinct linked points up to 7: smaller patches; reduced population size; higher extinction risk; isolation limits gene flow; inbreeding; edge effects change microclimate; movement barriers; increased invasive access; trophic relationships disrupted. No repeated points.",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-12-3",
+          "marks": 9,
+          "prompt": "Evaluate the use of protected areas and ecological corridors for conserving biodiversity.",
+          "guidance": "Compare habitat protection and connectivity, effectiveness for different species, land-use conflicts, enforcement, edge effects and climate shifts. Use examples and weigh evidence to reach a reasoned judgement.",
+          "command": "Evaluate"
+        }
+      ]
+    },
+    {
+      "id": "practice-13",
+      "topic": "e-econ",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2",
+      "title": "HL structured essay: economic instruments",
+      "syllabus": "HL · Environmental and ecological economics",
+      "stimulus": "One complete 20-mark structured essay practice applying the economics lens.",
+      "headers": [],
+      "rows": [],
+      "questions": [
+        {
+          "id": "practice-13-1",
+          "marks": 4,
+          "prompt": "Outline two ways environmental externalities may arise from energy production.",
+          "guidance": "Two accurate activity–external cost pairs: e.g. coal combustion (1) → health costs from air pollution borne by others (1); greenhouse gas emissions (1) → climate damages not included in market price (1).",
+          "command": "Outline"
+        },
+        {
+          "id": "practice-13-2",
+          "marks": 7,
+          "prompt": "Explain how a carbon tax and an emissions trading scheme can change producer behaviour.",
+          "guidance": "Credit up to 7 distinct connected points: tax per unit emission raises marginal cost; cleaner technologies become relatively cheaper; incentives depend on tax rate; trading sets aggregate cap; permits scarce; trading creates carbon price; firms with low abatement costs reduce emissions/sell permits; cap and monitoring affect effectiveness.",
+          "command": "Explain"
+        },
+        {
+          "id": "practice-13-3",
+          "marks": 9,
+          "prompt": "Evaluate the extent to which economic instruments alone can achieve environmental sustainability.",
+          "guidance": "Compare price/cap instruments with regulation, technological investment and behaviour change. Assess externality valuation, distributional consequences, enforcement, rebound and non-market ecological values. Use examples and a qualified judgement.",
+          "command": "Evaluate"
+        }
+      ]
+    }
+  ]
+}
