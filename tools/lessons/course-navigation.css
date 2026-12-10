@@ -27,5 +27,10 @@ nav[aria-label="Student navigation"] .cis-study-divider,#v75-app .v75-sidebar>.v
 /* Older Geography overlays still create launchers. Keep their existing handlers, but place navigation in the relevant page. */
 nav[aria-label="Student navigation"]>[data-g57-open],nav[aria-label="Student navigation"]>[data-gp-launch],nav[aria-label="Student navigation"]>#geo65-student-nav,nav[aria-label="Student navigation"]>[data-g66="launch"]{display:none!important}
 
-/* Text-only course sidebar */
-nav[aria-label="Student navigation"] .cis-nav-icon,#v75-app .v75-sidebar>.v75-nav-item .v75-ico{display:none!important}nav[aria-label="Student navigation"]>button,nav[aria-label="Student navigation"]>a,#v75-app .v75-sidebar>.v75-nav-item{gap:0!important}
+/* Text-only course navigation: a single left-aligned row per item, including mobile. */
+nav[aria-label="Student navigation"]{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:3px!important}
+#v75-app .v75-sidebar{flex-direction:column!important;align-items:stretch!important}
+nav[aria-label="Student navigation"] .cis-nav-icon,#v75-app .v75-sidebar>.v75-nav-item .v75-ico{display:none!important}
+nav[aria-label="Student navigation"]>button[data-tab],nav[aria-label="Student navigation"]>a,#v75-app .v75-sidebar>.v75-nav-item{display:block!important;box-sizing:border-box!important;width:100%!important;min-width:0;gap:0!important;padding:9px 12px!important;text-align:left!important;white-space:normal!important;line-height:1.4!important}
+nav[aria-label="Student navigation"]>button[data-tab]::before,nav[aria-label="Student navigation"]>button[data-tab]::after,nav[aria-label="Student navigation"]>a::before,nav[aria-label="Student navigation"]>a::after,#v75-app .v75-sidebar>.v75-nav-item::before,#v75-app .v75-sidebar>.v75-nav-item::after{content:none!important;display:none!important}
+#v75-app .v75-sidebar>.v78-sidebar-portfolio{display:none!important}
