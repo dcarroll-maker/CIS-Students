@@ -1,0 +1,33 @@
+name: Notes and navigation checks
+on:
+  push:
+    paths:
+      - 'geography/index.html'
+      - 'ess/index.html'
+      - 'geography/published/**'
+      - 'ess/published/**'
+      - 'tools/lessons/**'
+      - 'tests/notes-browser.cjs'
+      - '.github/workflows/notes-checks.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --prefix "$RUNNER_TEMP/cis-browser" --no-save --ignore-scripts playwright@1.51.1
+      - name: Verify both student sites in Chromium
+        env:
+          NODE_PATH: ${{ runner.temp }}/cis-browser/node_modules
+        run: |
+          export CIS_CHROME="$(command -v google-chrome || command -v chromium || true)"
+          if [ -z "$CIS_CHROME" ]; then "$RUNNER_TEMP/cis-browser/node_modules/.bin/playwright" install chromium; fi
+          node tests/notes-browser.cjs
