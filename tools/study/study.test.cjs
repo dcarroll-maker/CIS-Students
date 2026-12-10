@@ -85,3 +85,12 @@ test("alternate full mock collection matches every paper and possible option sel
   }
  }
 });
+
+test("Hong Kong urban IA lab rejects duplicate site IDs and handles missing data, ties and sound-energy averaging",()=>{
+ const C=require("../ia/hk-urban-core.js"),h=C.columns.join(","),csv=h+"\nS1,1,10,60,0.5,15\nS2,2,20,65,1,20\nS3,3,20,70,1.5,25\nS4,4,,75,2,30";
+ const rows=C.parseCSV(csv),r=C.analyse(rows,"traffic_per_min","pm25_ug_m3");assert.equal(r.n,3);assert.equal(r.excluded,1);assert.ok(Math.abs(r.spearman-Math.sqrt(3)/2)<1e-10);assert.deepEqual(C.ranks([3,1,1]),[3,1.5,1.5]);
+ assert.throws(()=>C.parseCSV(csv+"\nS1,1,10,60,0.5,15"));assert.throws(()=>C.parseCSV(h+"\nS1,1,10,60,0.5,101"));
+ assert.ok(Math.abs(C.energyMean([60,70],[300,300])-67.40362689494243)<1e-8);
+ const sources=require("../ia/hk-urban-sources.json").sources,templates=require("../ia/hk-urban-templates.json").templates;
+ assert.equal(sources.length,18);assert.ok(sources.every(s=>s.url.startsWith("https://")&&s.download&&s.limit));assert.equal(templates.length,9);assert.deepEqual(templates.find(t=>t.filename==="site-summary.csv").headers,C.columns);
+});
