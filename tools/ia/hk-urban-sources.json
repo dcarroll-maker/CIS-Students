@@ -1,0 +1,186 @@
+{
+  "schema": 1,
+  "checked": "2026-12-10",
+  "sources": [
+    {
+      "id": "air",
+      "category": "Air pollution",
+      "provider": "Environmental Protection Department (EPD)",
+      "title": "Historical air-quality monitoring data",
+      "url": "https://cd.epic.epd.gov.hk/EPICDI/air/station/?lang=_en",
+      "download": "Select station(s), matching dates, hourly averaging and pollutant (PM₂.₅, PM₁₀, NO₂ where available). Download/display the data and record station type, location, units and dates.",
+      "use": "Compare your same-pollutant site readings with a nearby roadside or general station over a comparable time window. Use hourly or daily context to explore weather or temporal differences.",
+      "limit": "Station data are not a street-level prediction. Match roadside/general setting and measurement height; a handheld reading is not directly equivalent to a regulatory hourly mean. Validated data may lag."
+    },
+    {
+      "id": "air-live",
+      "category": "Air pollution",
+      "provider": "EPD",
+      "title": "Current AQHI and pollutant concentrations",
+      "url": "https://www.aqhi.gov.hk/en/",
+      "download": "Check time-stamped station pollutant concentrations and AQHI around fieldwork. Record the actual measurement time and station.",
+      "use": "Record regional context on the day; identify pollution episodes or differences between station types.",
+      "limit": "AQHI is a health-risk index, not µg/m³. Do not correlate raw AQHI with concentration as though they are the same variable."
+    },
+    {
+      "id": "traffic",
+      "category": "Traffic",
+      "provider": "Transport Department",
+      "title": "Traffic Flow Census (GIS and annual traffic data)",
+      "url": "https://data.gov.hk/en-data/dataset/hk-td-tis_7-traffic-flow-census",
+      "download": "Download annual station/road-link traffic data and station line files. Read the data specification; identify the matching road, station number, direction and census year.",
+      "use": "Compare traffic volumes with your counts; map major roads and examine traffic and noise or pollution relationships.",
+      "limit": "Annual average daily traffic (AADT) is vehicles/day, not a 5-minute count. Do not multiply a short count by 288 and treat it as measured AADT."
+    },
+    {
+      "id": "traffic-report",
+      "category": "Traffic",
+      "provider": "Transport Department",
+      "title": "Annual Traffic Census reports",
+      "url": "https://www.td.gov.hk/en/publications_and_press_releases/publications/free_publications/atci2/index.html",
+      "download": "Choose the relevant year, station or road and available traffic statistics. Record table, year and units.",
+      "use": "Explain major traffic corridors and differences in urban accessibility.",
+      "limit": "Census coverage and estimation methods vary. A nearby road may not be the same road as your count."
+    },
+    {
+      "id": "noise",
+      "category": "Noise",
+      "provider": "EPD",
+      "title": "2020 modelled road-traffic noise: L10 (1 hour), 4 m",
+      "url": "https://data.gov.hk/en-data/dataset/hk-epd-angteam-2020-l10/resource/32c5795b-c2f0-48f2-b54d-69f7793f7a50",
+      "download": "Download the spatial layer and inspect its metadata. Locate sites and identify the modelled peak-hour value at 4 m where available.",
+      "use": "Compare modelled traffic-noise spatial patterns with observed street conditions; identify mismatches.",
+      "limit": "L10 is the level exceeded for 10% of the period. This historical model at 4 m is not a current short LAeq reading at pedestrian height."
+    },
+    {
+      "id": "noise-policy",
+      "category": "Noise",
+      "provider": "EPD",
+      "title": "Environmental noise: problems, solutions and statistics",
+      "url": "https://www.epd.gov.hk/epd/english/environmentinhk/noise/noise_maincontent.html",
+      "download": "Explore noise exposure and mitigation measures; record report year and metric.",
+      "use": "Explain barriers, low-noise surfaces, building design and environmental management.",
+      "limit": "Territory-wide figures are contextual, not observations at your sites."
+    },
+    {
+      "id": "noise-surface",
+      "category": "Noise",
+      "provider": "EPD",
+      "title": "Low Noise Road Surface",
+      "url": "https://data.gov.hk/en-data/dataset/hk-epd-angteam-noise-lnrs",
+      "download": "Inspect road segments identified in noise mapping; record data date and coverage.",
+      "use": "Test whether mitigation or road-surface differences might explain anomalies.",
+      "limit": "Coverage reflects the dataset's purpose and date, not guaranteed current road condition."
+    },
+    {
+      "id": "buildings",
+      "category": "Urban form",
+      "provider": "Lands Department",
+      "title": "Building footprints and attributes",
+      "url": "https://data.gov.hk/en-data/dataset/hk-landsd-openmap-landsd-building",
+      "download": "Download building polygons through the linked CSDI resource. Check actual height field, definition, units, missing values and date. Filter to your site buffer.",
+      "use": "Compare mean/median building height, building coverage and street-canyon context. Retain matching sample definition.",
+      "limit": "A footprint, building height and roof elevation are different. Check datum, podium/tower treatment and duplicate polygons; never assume storey count equals height."
+    },
+    {
+      "id": "3d",
+      "category": "Urban form",
+      "provider": "Lands Department",
+      "title": "3D Spatial Data / mapping",
+      "url": "https://www.landsd.gov.hk/en/spatial-data/open-data.html",
+      "download": "Find the 3D spatial data and topographic map links, selecting tiles relevant to your sites.",
+      "use": "Use 3D visual context to investigate height, enclosure, podiums and street width.",
+      "limit": "Model date, geometry and height reference may differ from observations; avoid downloading territory-wide models unnecessarily."
+    },
+    {
+      "id": "map",
+      "category": "GIS",
+      "provider": "Lands Department",
+      "title": "GeoInfo Map",
+      "url": "https://www.map.gov.hk/gm/",
+      "download": "Locate actual sampling points, street names and coordinates; inspect base and aerial map layers.",
+      "use": "Produce annotated location maps and check access/land-use context.",
+      "limit": "A map image is not a quantitative data source unless its scale and attributes support the measurement."
+    },
+    {
+      "id": "census",
+      "category": "Population",
+      "provider": "Census and Statistics Department",
+      "title": "2021 Census: Small Tertiary Planning Unit Groups",
+      "url": "https://data.gov.hk/en-data/dataset/hk-censtatd-census_geo-2021-population-census-by-stpu",
+      "download": "Download CSV/Excel tables and corresponding boundary data. Find age-by-group fields and population totals. Use the group identifier, not a guessed district name.",
+      "use": "Calculate percentage aged 0–14, 15–64 and 65+ for the actual containing census group where data allow; compare resident age structures.",
+      "limit": "2021 resident population, not current street users. Spatial groups may cover several neighbourhoods; sites sharing one group have the same contextual estimate."
+    },
+    {
+      "id": "census-large",
+      "category": "Population",
+      "provider": "Census and Statistics Department",
+      "title": "2021 Census: Large Tertiary Planning Unit Groups",
+      "url": "https://data.gov.hk/en-data/dataset/hk-censtatd-census_geo-2021-population-census-by-ltpu",
+      "download": "Use if small-group variables are unavailable; download tables and boundaries for the same geography.",
+      "use": "Contextual comparison of resident demographic and socioeconomic characteristics.",
+      "limit": "Larger areas mask intra-area variation. Avoid mixing small and large unit groups as equivalent observations."
+    },
+    {
+      "id": "census-excel",
+      "category": "Population",
+      "provider": "Census and Statistics Department",
+      "title": "Small TPU group census Excel tables",
+      "url": "https://data.gov.hk/en-data/dataset/hk-censtatd-census_geo-2021-population-census-by-stpu/resource/c691ee5a-1709-45cf-9d04-60b9533ca1ed",
+      "download": "Use table titles, age bands, codes, totals and footnotes. Aggregate age bands only where boundaries align exactly.",
+      "use": "Create population pyramids or proportional bar charts for each relevant census group.",
+      "limit": "Check suppressed cells, rounding, sex/age categories, and denominator. Do not fill missing cells with zero."
+    },
+    {
+      "id": "land",
+      "category": "Land use",
+      "provider": "Planning Department",
+      "title": "Raster grids on land utilisation",
+      "url": "https://data.gov.hk/en-data/dataset/hk-pland-pland1-land-utilization-in-hong-kong-raster-grid",
+      "download": "Choose a dated layer and review definitions. Inspect broad residential, commercial, transport, open-space and other land-use classes.",
+      "use": "Compare broad land-use context around the selected sites and use it to explain field observations.",
+      "limit": "Provider describes this as broad-brush, not intended for detailed calculation; use field surveys for parcel/street-level percentages."
+    },
+    {
+      "id": "weather",
+      "category": "Weather",
+      "provider": "Hong Kong Observatory",
+      "title": "Past weather observations",
+      "url": "https://www.hko.gov.hk/en/wxinfo/pastwx/past.htm",
+      "download": "Find daily summaries and available observation extracts. Match date, station and time where available.",
+      "use": "Contextualise wind, rainfall, humidity and temperature when comparing sites.",
+      "limit": "Regional station weather may differ from canyon microclimate; do not invent missing site wind values."
+    },
+    {
+      "id": "weather-daily",
+      "category": "Weather",
+      "provider": "Hong Kong Observatory",
+      "title": "Daily climate data download",
+      "url": "https://www.hko.gov.hk/en/cis/downloadpage.htm",
+      "download": "Select the relevant element and station; download dated daily records and check units.",
+      "use": "Provide fieldwork-day weather and longer-term seasonal context.",
+      "limit": "Daily means do not represent exact sampling minutes."
+    },
+    {
+      "id": "weather-open",
+      "category": "Weather",
+      "provider": "Hong Kong Observatory",
+      "title": "Open data directory",
+      "url": "https://www.hko.gov.hk/en/abouthko/opendata_intro.htm",
+      "download": "Explore regional wind speed/direction and temperature products; distinguish current provisional records from historical series.",
+      "use": "Explain potential ventilation and dilution differences; save observations with timestamps.",
+      "limit": "Check station, measurement height and data status. Wind at a remote station is not the wind within your street canyon."
+    },
+    {
+      "id": "csdi",
+      "category": "GIS",
+      "provider": "HKSAR Government",
+      "title": "Common Spatial Data Infrastructure portal",
+      "url": "https://portal.csdi.gov.hk/",
+      "download": "Search the named official building, road, census boundary and noise datasets; read metadata and download compatible spatial formats.",
+      "use": "Build a consistent GIS project with separate layers and a source record for each.",
+      "limit": "Check licence, coordinate reference system, coverage and update dates; not all layers contain point-level measurements."
+    }
+  ]
+}
