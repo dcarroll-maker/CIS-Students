@@ -14,4 +14,34 @@
 #lesson > #notes > p, #lesson > #notes > .resource > small, #lesson > #notes > .resource > button, #lesson > #notes > .resource > iframe {display:none}
 #lesson > #notes > .resource {margin:0;background:transparent;border:0;padding:0}
 #lesson > #notes > .resource > a {display:inline-block;padding:10px 16px;border:1px solid #b8d0c5;border-radius:7px;background:#f2f8f5;font-weight:650;text-underline-offset:3px}
-</style></head><body><main><nav><a href="../../">Return to course</a><a href="../../../tools/lessons/">Lesson library</a><a href="../../../tools/gis/">CIS-GIS</a></nav><article id="lesson" aria-live="polite">Loading lesson…</article></main><script src="../../../tools/lessons/lesson-core.js"></script><script src="../../../tools/lessons/view.js"></script></body></html>
+
+/* Responsive lesson layout: meaningful image comparisons, uncluttered tasks. */
+main {max-width:1140px}
+#lesson .lesson-section {scroll-margin-top:18px}
+#lesson .lesson-jump{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 30px}
+#lesson .lesson-jump a{padding:6px 11px;border:1px solid #b8d0c5;border-radius:6px;background:white;font-size:14px;font-weight:650;text-decoration:none}
+#lesson .photo-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0 24px;align-items:start}
+#lesson .photo-grid-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+#lesson .photo-grid-single{grid-template-columns:minmax(0,660px);justify-content:center}
+#lesson .photo-card,#lesson .diagram-card{min-width:0;margin:0;padding:0;border:1px solid #d6e3dd;border-radius:9px;overflow:hidden;background:#f6faf8}
+#lesson .visual-image-link{display:flex;align-items:center;justify-content:center;background:#edf3f0}
+#lesson .photo-card img{width:100%;height:clamp(220px,29vw,340px);object-fit:contain;margin:0}
+#lesson .photo-grid-three img{height:clamp(220px,29vw,350px)}
+#lesson .photo-grid-single img{width:auto;max-width:100%;height:auto;max-height:400px}
+#lesson .visual-caption{display:block;padding:10px 13px;color:#173b3a;font-weight:650;line-height:1.4;text-decoration:none;overflow-wrap:anywhere}
+#lesson .visual-caption:hover{text-decoration:underline}
+#lesson .diagram-card{max-width:900px;margin:18px auto 24px}
+#lesson .diagram-card .visual-image-link{background:white}
+#lesson .diagram-card img{width:100%;height:auto;margin:0;object-fit:contain}
+#lesson .diagram-card .visual-credit{padding:0 13px 10px}
+#lesson .stage-heading{margin-top:40px!important;padding:13px 15px!important;border-left:5px solid #17675f!important;background:#dcece5!important;font-size:clamp(20px,2.5vw,24px)!important}
+#lesson .lesson-section h2+.stage-heading{margin-top:0!important}
+#lesson .lesson-section p:has(>strong:first-child){line-height:1.65}
+#lesson .lesson-section ol li,#lesson .lesson-section ul li{margin:7px 0;padding-left:4px}
+#lesson .notes-button,#lesson .activity-link{display:inline-block;background:#17675f;color:white;padding:12px 18px;border-radius:7px;font-weight:650;text-decoration:none}
+#lesson .sim-card{margin:14px 0;background:#e8f2ee}
+#lesson .lesson-table td:empty{min-width:100px;height:45px}
+@media(max-width:900px){#lesson .photo-grid-three{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:620px){main{padding:12px}#lesson .photo-grid,#lesson .photo-grid-three{grid-template-columns:minmax(0,1fr);gap:12px}#lesson .photo-card img{height:auto;max-height:400px}#lesson .lesson-section{margin:24px 0;padding:14px}}
+@media print{#lesson .photo-card img{height:220px}#lesson .photo-grid{break-inside:avoid}#lesson .lesson-jump{display:none}}
+</style></head><body><main><nav><a href="../../">Return to course</a><a href="../../../tools/lessons/">Lesson library</a><a href="../../../tools/gis/">CIS-GIS</a></nav><article id="lesson" aria-live="polite">Loading lesson…</article></main><script src="../../../tools/lessons/lesson-core.js"></script><script src="lesson-layout.js"></script><script src="../../../tools/lessons/view.js"></script></body></html>

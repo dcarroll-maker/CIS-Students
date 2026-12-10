@@ -6,14 +6,14 @@
   "level": "HL",
   "syllabus": "Topic 2.5 – Zonation, succession and change in ecosystems | HL 2.5.9–2.5.10",
   "sections": {
-    "background": "Higher Level only. Key concepts: systems, change, equilibrium and resilience. Case studies: Mount St Helens, USA; Hong Kong forest succession.\n\n**Learning objective:** By the end of this lesson, you will be able to explain how environmental factors influence the direction of ecological succession and analyse changes in ecosystem productivity over time.\n\n## Inquiry questions\n- Explain why ecosystems undergoing succession may develop into different communities.\n- Analyse how gross productivity, respiration and net productivity change during succession.\n- Evaluate the effectiveness of human intervention in restoring disturbed ecosystems.\n\n## Key terms\n| Term | Definition |\n| --- | --- |\n| Succession | Replacement of ecological communities over time as conditions change. |\n| Seral stage | Intermediate stage in succession. |\n| Gross productivity (GP) | Total rate of production of organic matter or chemical energy. |\n| Net community productivity (NCP) | Gross primary productivity minus total community respiration. |\n| Climax community | Relatively stable late-successional community under prevailing conditions. |\n\nATL: thinking (data interpretation and causal explanations); self-management (independent investigation). TOK: How reliably can simplified models predict ecosystem development? CAS: Explore native tree planting, habitat restoration or ecological monitoring opportunities in Hong Kong. International-mindedness: compare natural recovery in the USA with active restoration in Hong Kong, including environmental, economic and stakeholder perspectives.",
+    "background": "Higher Level only • Topic 2.5.9–2.5.10\n**Key concepts:** Systems, change, equilibrium and resilience.\n\n**Learning objective:** By the end of this lesson, you will be able to explain how environmental factors influence the direction of ecological succession and analyse changes in ecosystem productivity over time.\n\n## Inquiry questions\n\n- Explain why ecosystems undergoing succession may develop into different communities.\n- Analyse how gross productivity, respiration and net community productivity change during succession.\n- Evaluate the effectiveness of human intervention in restoring disturbed ecosystems.\n\n## Key terms\n\n| Term | Definition |\n| --- | --- |\n| Succession | Replacement of ecological communities over time as conditions change. |\n| Seral stage | Intermediate stage in succession. |\n| Gross productivity (GP) | Total rate of production of organic matter or chemical energy. |\n| Net community productivity (NCP) | Gross primary productivity minus total community respiration. |\n| Climax community | Relatively stable late-successional community under prevailing conditions. |\n\n**ATL:** Thinking (interpret data and explain causal relationships); self-management (complete independent investigations).\n**TOK:** How reliably can simplified models predict ecosystem development?\n**CAS:** Explore opportunities for habitat restoration or ecological monitoring in Hong Kong.",
     "notes": "Open the student revision notes using the Google Docs link.",
-    "starter": "## Engage — Mount St Helens\nOn 18 May 1980 Mount St Helens erupted, disturbing surrounding ecosystems. Recovery differed across the landscape. Compare the linked USGS/NASA before-and-after images and explore the USGS account of recovering vegetation.\n\n1. Identify three visible changes in the landscape.\n2. Suggest how plants recolonised the disturbed environment.\n3. Explain why some areas may recover more rapidly.\n4. Predict whether the ecosystem will eventually return to its original state.\n\nWatch the Mount St Helens video; identify two factors that enabled organisms to return. Big question: Is succession predictable?",
-    "acquire": "## Explore — Individual investigation\nStudy the four contrasting environments. Site A: nutrient-poor volcanic deposits with limited soil development (lupines may colonise). Site B: damaged forest where soil, seeds, surviving vegetation and organic matter remain. Site C: waterlogged ground with limited soil oxygen. Site D: a fire-damaged hillside where repeated disturbance can prevent establishment of woody vegetation.\n\n| Environment | Main limiting factor | Effect on succession | Predicted vegetation |\n| --- | --- | --- | --- |\n| A – Volcanic deposits |  |  |  |\n| B – Damaged forest |  |  |  |\n| C – Waterlogged ground |  |  |  |\n| D – Fire-damaged hillside |  |  |  |\n\n## Factors influencing succession\n| Factor | Influence |\n| --- | --- |\n| Climate | Temperature and rainfall affect photosynthesis, decomposition and water availability. |\n| Bedrock and soil | Mineral composition, pH and nutrient availability determine establishment. |\n| Slope | Erosion can restrict soil development. |\n| Drainage | Waterlogging limits oxygen and favours tolerant species. |\n| Extreme weather | Storms, floods and drought can remove vegetation or change conditions. |\n| Biotic interactions | Herbivory, predation, seed dispersal and competition affect establishment. |\n\n1. Explain why Site B may recover more rapidly than Site A.\n2. Explain why Site C may develop a different community.\n3. Suggest how repeated fire could prevent Site D becoming woodland.\n\nStudy the alternative pathways diagram. Succession need not lead to forest.\n\n## HL top-down influences\nAfrican elephants browse and damage woody vegetation, potentially maintaining open savannah. Yellowstone wolves can affect elk abundance and behaviour, changing herbivory and opportunities for plant establishment. Other factors also influence the outcome. Explain how higher trophic levels may influence the community that develops.\n\n## Explain — Ecosystem productivity\nPioneer stages have low biomass and productivity. Intermediate stages often show rising plant cover and productivity. Mature communities may contain large biomass and high respiration.\n\nGPP = gross primary productivity; NPP = GPP − producer respiration; NCP = GPP − total community respiration (producers, consumers and decomposers). Biomass is a store; productivity is a flow.\n\n| Stage | GPP | Community respiration | NCP |\n| --- | --- | --- | --- |\n| Pioneer | 20 | 5 | 15 |\n| Early | 45 | 15 | 30 |\n| Intermediate | 80 | 35 | 45 |\n| Developing | 95 | 75 | 20 |\n| Mature | 100 | 98 | 2 |\n\nIllustrative relative productivity units, not field observations.\n\n## Activity 2 — graph interpretation\n1. Describe how gross productivity changes.\n2. Explain why community respiration increases.\n3. Identify the stage with highest NCP in this model.\n4. Explain why NCP approaches zero in the mature community.\n5. Distinguish biomass from productivity.\n\n## Activity 3 — interactive model\nCalculate NCP, then check with the simulator.\n\n| Community | GPP | Respiration | NCP |\n| --- | --- | --- | --- |\n| Pioneer | 20 | 5 | ? |\n| Developing | 80 | 35 | ? |\n| Mature | 100 | 98 | ? |\n| Recently disturbed | 30 | 60 | ? |\n\nChallenge: Explain why a mature forest may contain enormous biomass while its net community productivity is near zero. Real mature forests may remain net carbon sinks; the model assumes negligible other organic matter inputs and exports.",
-    "apply": "## Elaborate — Hong Kong's ecological fire trap\nExamine the Kadoorie Farm forest restoration photographs. Historical forest clearance and repeated fire can restrict secondary succession. A 2024 Journal of Applied Ecology study used long-term satellite observations to investigate vegetation recovery in Hong Kong.\n\n| Vegetation | Median recovery to forest after fire | Relative fire occurrence (forest = 1) |\n| --- | --- | --- |\n| Forest | — | 1 |\n| Shrubland | 19.2 years | 16.9 |\n| Grassland | 40 years | 44.5 |\n\nSource: Fire traps in the wet subtropics: New perspectives from Hong Kong, doi:10.1111/1365-2664.14575. Comparable topographic settings.\n\n## Activity 4 — IB-style data analysis [8]\n1. Calculate the difference between median recovery times. [1]\n2. Calculate the percentage reduction in shrubland recovery time compared with grassland. [2]\n3. Suggest two reasons for faster shrubland recovery. [2]\n4. Explain how repeated fires could prevent the development of mature woodland. [3]\n\nStudy the reinforcing fire-trap model: hill fire → loss of woody vegetation → persistence of fire-prone vegetation → higher susceptibility to fire → further hill fire. The study reports associations; consider ignition sources, topography and dispersal as additional factors.\n\n## Activity 5 — environmental management decision\nChoose between natural regeneration (prevent further disturbance and allow natural processes) and active restoration (plant native species and address barriers to recovery).\n\n| Consideration | Natural regeneration | Active restoration |\n| --- | --- | --- |\n| Cost |  |  |\n| Time |  |  |\n| Species diversity |  |  |\n| Fire risk |  |  |\n| Long-term resilience |  |  |\n\nWrite a three-sentence recommendation: choice, rationale and supporting evidence. HL economics link: consider ecosystem services and immediate financial costs. Not every naturally open habitat should become forest.",
-    "plenary": "## Evaluate — Check your understanding\nAnswer the three 8-mark exam questions below independently. Exit question: Why is it incorrect to assume that all ecosystems undergoing succession will develop into the same climax community?\n\n## Success criteria\n- Explain abiotic influences on succession.\n- Explain top-down biotic influences.\n- Distinguish biomass from productivity.\n- Explain changes in GP and NP during succession.\n- Apply positive feedback to the Hong Kong fire-trap example.",
-    "homework": "## Ecological restoration in Hong Kong\nRead Kadoorie Farm's Forest Restoration Site, watch Amoeba Sisters' ecological succession video and review the notes. Discuss the extent to which human intervention can improve the recovery and resilience of ecosystems undergoing succession. [9 marks] Write 300–400 words, covering natural succession, limiting factors, productivity and biomass, repeated disturbances, restoration strategies, evidence from Hong Kong or Mount St Helens, and a justified conclusion.",
-    "further": "## Optional — no written response\nExplore the USGS account of natural recovery, Hong Kong forest succession research, the original fire-trap study and Kadoorie Farm's restoration work. Additional HL video: IB ESSential Science, Topic 2.5."
+    "starter": "## Starter — Can nature repair itself?\n\nOn 18 May 1980 Mount St Helens erupted, disturbing surrounding ecosystems. Recovery differed across the landscape. Study the two dated photographic comparisons below.\n\n**Your task:** Answer questions 1–4 independently in your notebook. Use visible evidence from both sets of photographs.\n\n1. Identify three visible changes in the landscape between the earlier and later photographs.\n2. Suggest how plants recolonised the disturbed environment.\n3. Explain one reason why some areas may recover more rapidly than others.\n4. Predict whether the ecosystem will return to its original state. Justify your prediction.\n\n## Watch and observe\n\nWatch the Mount St Helens video below. Write down two factors that helped organisms return. Be ready to share one observation.\n\n**Big question:** Is succession predictable?\n\n## Additional evidence\n\nCompare the satellite views if you need further evidence of landscape-scale change.",
+    "acquire": "## Activity 1 — Why do succession pathways differ?\n\n**Your task:** Work independently. Examine Sites A–D below. Copy the comparison table and complete all four rows using evidence from the photographs and the factor guide.\n\nSite A has nutrient-poor volcanic deposits and limited soil development. Site B retains soil, seeds, surviving vegetation and organic matter. Site C has waterlogged ground. Site D has been disturbed by fire.\n\n| Environment | Main limiting factor | Effect on succession | Predicted vegetation |\n| --- | --- | --- | --- |\n| A – Volcanic deposits |  |  |  |\n| B – Damaged forest |  |  |  |\n| C – Waterlogged ground |  |  |  |\n| D – Fire-damaged hillside |  |  |  |\n\n## Factor guide\n\nUse these six examples to support the comparison table. Consider how each factor changes which species can establish and survive.\n\n| Factor | Influence |\n| --- | --- |\n| Climate | Temperature and rainfall affect photosynthesis, decomposition and water availability. |\n| Bedrock and soil | Mineral composition, pH and nutrients influence establishment. |\n| Slope | Erosion can restrict soil development. |\n| Drainage | Waterlogging limits oxygen and favours tolerant species. |\n| Extreme weather | Storms, floods and drought can remove vegetation or alter conditions. |\n| Biotic interactions | Herbivory, predation, seed dispersal and competition affect establishment. |\n\n**Apply:** Write a two- or three-sentence explanation for each question below. Use a cause-and-effect chain, not just the name of a factor.\n\n1. Explain why succession may progress more rapidly at Site B than at Site A.\n2. Explain why Site C may develop a different ecological community.\n3. Suggest how repeated fires could prevent Site D from developing into woodland.\n\n## Alternative succession pathways\n\nStudy the diagram. In one sentence, explain why succession does not always lead to woodland. Use at least two of the pathways in your answer.\n\n## HL extension — Top-down influences\n\nAfrican elephants browse and damage woody vegetation, potentially maintaining open savannah. Yellowstone wolves can affect elk abundance and behaviour, changing herbivory and opportunities for plant establishment. Other environmental factors also influence the outcome.\n\n**Your task:** Draw a four-step causal chain showing how an increase in wolves could affect elk grazing and tree establishment. Label the changes with arrows. Then explain in one sentence how elephant browsing could maintain open vegetation.\n\n## Explain — Ecosystem productivity\n\nCompare the three stages of ecosystem development shown below. Pioneer communities have low biomass and productivity. Intermediate communities often show rising plant cover and productivity. Mature communities may contain large biomass and high respiration.\n\n**Key equations**\nGPP = gross primary productivity (energy fixed by producers).\nNPP = GPP − producer respiration.\nNCP = GPP − total community respiration (producers, consumers and decomposers).\n\nRemember: biomass is a store; productivity is a rate. High biomass does not necessarily mean high net productivity.\n\n## Activity 2 — Interpret the productivity graph\n\n**Your task:** Use the graph and the data table below to answer questions 1–5 in your notebook. Quote figures from the model to support your answers where possible.\n\n| Stage | GPP | Community respiration | NCP |\n| --- | --- | --- | --- |\n| Pioneer | 20 | 5 | 15 |\n| Early | 45 | 15 | 30 |\n| Intermediate | 80 | 35 | 45 |\n| Developing | 95 | 75 | 20 |\n| Mature | 100 | 98 | 2 |\n\nThese are illustrative relative productivity units, not field observations.\n\n1. Describe the change in gross productivity during succession.\n2. Explain why community respiration increases.\n3. Identify the stage with the highest NCP and state its value.\n4. Explain why NCP approaches zero in the mature community.\n5. Distinguish biomass from productivity.\n\n## Activity 3 — Investigate ecosystem energy balance\n\n**Your task:** Copy the table, calculate the four missing NCP values using NCP = GPP − community respiration, and show your working. Then open the simulator and use the four presets to check your answers.\n\n| Community | GPP | Respiration | NCP |\n| --- | --- | --- | --- |\n| Pioneer | 20 | 5 | ? |\n| Developing | 80 | 35 | ? |\n| Mature | 100 | 98 | ? |\n| Recently disturbed | 30 | 60 | ? |\n\nUse the sliders to create a fifth scenario in which respiration exceeds GPP. Record your two inputs and the resulting NCP. Explain what a negative NCP means.\n\n## Challenge — High biomass, low net productivity\n\nStudy the old-growth forest photograph. In two or three sentences, explain how this forest could contain enormous biomass even when its NCP is close to zero. Distinguish a storage from a flow.\n\nReal mature forests may remain net carbon sinks. The model assumes other organic matter inputs and exports are negligible.",
+    "apply": "## Case study — Hong Kong's ecological fire trap\n\nHistorical forest clearance and repeated fire can restrict secondary succession. Examine the Kadoorie Farm photographs below. Identify one visible change in vegetation and one example of active restoration.\n\nA 2024 Journal of Applied Ecology study used long-term satellite observations to investigate vegetation recovery in Hong Kong. Compare the two graphs and the table.\n\n| Vegetation | Median recovery to forest after fire | Relative fire occurrence (forest = 1) |\n| --- | --- | --- |\n| Forest | — | 1 |\n| Shrubland | 19.2 years | 16.9 |\n| Grassland | 40 years | 44.5 |\n\nSource: Fire traps in the wet subtropics: New perspectives from Hong Kong, doi:10.1111/1365-2664.14575. Comparable topographic settings.\n\n## Activity 4 — IB-style data analysis [8 marks]\n\n**Your task:** Answer all four questions independently. Show the calculation and units for (a), and the substitution and percentage for (b). Use the data to support your explanations.\n\n1. Calculate the difference between the median recovery times of grassland and shrubland. [1]\n2. Calculate the percentage reduction in shrubland recovery time compared with grassland. Use grassland as the starting value. [2]\n3. Suggest two reasons why shrubland may recover more rapidly. [2]\n4. Explain how repeated fires could prevent the development of mature woodland. [3]\n\n## The fire trap — Reinforcing feedback\n\nStudy the feedback diagram. Use it to check and improve your answer to question 4. The study reports associations; ignition sources, topography and seed dispersal also influence recovery.\n\n## Activity 5 — Environmental management decision\n\nImagine you manage a degraded Hong Kong hillside. Strategy A: natural regeneration, protecting the site from further disturbance. Strategy B: active restoration, planting native species and addressing barriers to recovery.\n\n**Your task:** Copy and complete the table for both strategies. For each row, write a brief comparison rather than simply choosing one strategy.\n\n| Consideration | Natural regeneration | Active restoration |\n| --- | --- | --- |\n| Financial cost |  |  |\n| Time required |  |  |\n| Species diversity |  |  |\n| Risk of further fires |  |  |\n| Long-term resilience |  |  |\n\nWrite a three-sentence recommendation: state your preferred strategy (or a combination); explain why it is appropriate; support it with at least one numerical figure from the Hong Kong study.\n\n**HL economics:** Consider ecosystem services and immediate financial costs. Not every naturally open habitat should become forest.\n\n## International-mindedness\n\nCompare the natural recovery at Mount St Helens with managed restoration in Hong Kong. Identify one environmental difference and one stakeholder consideration that could influence the choice of management strategy.",
+    "plenary": "## Check your understanding\n\nComplete the three questions in DP Exam Practice independently, without using your notes. Total: 8 marks. Use causal explanations for the two Explain questions.\n\n**Exit question:** Why is it incorrect to assume that all ecosystems undergoing succession will develop into the same climax community? Write a two-sentence response.\n\n## Success criteria\n\n- I can explain abiotic influences on succession.\n- I can explain top-down biotic influences.\n- I can distinguish biomass from productivity.\n- I can explain changes in GPP and NCP during succession.\n- I can apply positive feedback to the Hong Kong fire-trap example.",
+    "homework": "## Ecological restoration in Hong Kong\n\nRead the Kadoorie Farm resource and watch the Amoeba Sisters video below. Review the student notes.\n\n**Paper 2 practice [9 marks]:** Discuss the extent to which human intervention can improve the recovery and resilience of ecosystems undergoing succession.\n\nWrite 300–400 words. Explain the ecological processes involved, consider arguments for natural regeneration and active restoration, and use evidence from Hong Kong or Mount St Helens. End with a justified conclusion.\n\nInclude: natural succession, factors restricting recovery, productivity and biomass, repeated disturbances, and restoration strategies.",
+    "further": "Optional further reading and viewing. No written response is required."
   },
   "questions": [
     {
@@ -48,202 +48,8 @@
       "source": "CIS student notes",
       "licence": "School sign-in; existing permissions",
       "alt": "",
-      "approved": true
-    },
-    {
-      "id": "nasa",
-      "title": "Mount St Helens satellite comparison, 1984 and 2013",
-      "type": "image",
-      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/medium/public/thumbnails/image/2%20NASA%20satelite%20comparison.JPG?itok=WZuBDvSn",
-      "section": "starter",
-      "source": "NASA via USGS",
-      "licence": "Public domain",
-      "alt": "Satellite comparison of the eruption region in 1984 and 2013",
       "approved": true,
-      "afterBlock": 2
-    },
-    {
-      "id": "usgs-photo",
-      "title": "USGS photograph: wildlife returning in 1995",
-      "type": "reading",
-      "url": "https://www.usgs.gov/media/images/wildlife-returning-zone-devastation-summer-1995",
-      "section": "starter",
-      "source": "USGS",
-      "licence": "Public-domain photograph at source",
-      "alt": "",
-      "approved": true
-    },
-    {
-      "id": "usgs",
-      "title": "Ecology of Mount St Helens — images and case study",
-      "type": "reading",
-      "url": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-mount-st-helens-national-monument",
-      "section": "starter",
-      "source": "USGS",
-      "licence": "Link to provider",
-      "alt": "",
-      "approved": true
-    },
-    {
-      "id": "video1",
-      "title": "Mount St Helens rebuilds",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=mpXkBWNa6XA",
-      "section": "starter",
-      "source": "YouTube",
-      "licence": "Link to provider",
-      "alt": "",
-      "approved": true,
-      "afterBlock": 4
-    },
-    {
-      "id": "pathways",
-      "title": "Alternative succession pathways and fire feedback",
-      "type": "diagram",
-      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/pathways.svg",
-      "section": "acquire",
-      "source": "Original teaching diagrams",
-      "licence": "Original classroom material",
-      "alt": "Branching succession pathways and reinforcing feedback loop",
-      "approved": true,
-      "afterBlock": 7
-    },
-    {
-      "id": "graph",
-      "title": "Productivity and Hong Kong research graphs",
-      "type": "graph",
-      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/graphs.svg",
-      "section": "acquire",
-      "source": "Original model and Journal of Applied Ecology 2024",
-      "licence": "Original classroom graphs; published data credited",
-      "alt": "Three productivity curves and two Hong Kong bar charts",
-      "approved": true,
-      "afterBlock": 14
-    },
-    {
-      "id": "sim",
-      "title": "Interactive ecosystem productivity simulator",
-      "type": "interactive",
-      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/simulator.html",
-      "section": "acquire",
-      "source": "Original classroom model",
-      "licence": "Original classroom material",
-      "alt": "",
-      "approved": true,
-      "afterBlock": 19
-    },
-    {
-      "id": "kfb",
-      "title": "Kadoorie Farm restoration photographs (2004, 2013, 2025)",
-      "type": "reading",
-      "url": "https://www.kfbg.org/en/exploring-our-hillside/Forest-Restoration-Site",
-      "section": "apply",
-      "source": "Kadoorie Farm and Botanic Garden",
-      "licence": "Link to original photographs",
-      "alt": "",
-      "approved": true,
-      "afterBlock": 2
-    },
-    {
-      "id": "hkgraph",
-      "title": "Hong Kong fire-trap data charts",
-      "type": "graph",
-      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/graphs.svg",
-      "section": "apply",
-      "source": "Journal of Applied Ecology 2024",
-      "licence": "Original classroom charts from published data",
-      "alt": "Median recovery time and relative fire occurrence",
-      "approved": true,
-      "afterBlock": 4
-    },
-    {
-      "id": "feedback",
-      "title": "Reinforcing fire-trap feedback diagram",
-      "type": "diagram",
-      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/pathways.svg",
-      "section": "apply",
-      "source": "Original classroom diagram",
-      "licence": "Original classroom material",
-      "alt": "Feedback loop illustrating fire susceptibility",
-      "approved": true,
-      "afterBlock": 7
-    },
-    {
-      "id": "study",
-      "title": "Fire traps in the wet subtropics: New perspectives from Hong Kong",
-      "type": "reading",
-      "url": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.14575",
-      "section": "apply",
-      "source": "Journal of Applied Ecology",
-      "licence": "Link to provider",
-      "alt": "",
-      "approved": true
-    },
-    {
-      "id": "hw-reading",
-      "title": "Forest Restoration Site",
-      "type": "reading",
-      "url": "https://www.kfbg.org/en/exploring-our-hillside/Forest-Restoration-Site",
-      "section": "homework",
-      "source": "KFBG",
-      "licence": "Link to provider",
-      "alt": "",
-      "approved": true
-    },
-    {
-      "id": "hw-video",
-      "title": "Ecological Succession — Amoeba Sisters",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=uqEUzgVAF6g",
-      "section": "homework",
-      "source": "Amoeba Sisters",
-      "licence": "Link to provider",
-      "alt": "",
-      "approved": true
-    },
-    {
-      "id": "f-usgs",
-      "title": "Ecology of Mount St Helens",
-      "type": "reading",
-      "url": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-mount-st-helens-national-monument",
-      "section": "further",
-      "source": "USGS",
-      "licence": "Link to provider",
-      "alt": "",
-      "approved": true
-    },
-    {
-      "id": "f-fire",
-      "title": "Impact of Fire on Secondary Forest Succession",
-      "type": "reading",
-      "url": "https://www.mdpi.com/1999-4907/14/5/865",
-      "section": "further",
-      "source": "Forests",
-      "licence": "Link to provider",
-      "alt": "",
-      "approved": true
-    },
-    {
-      "id": "f-study",
-      "title": "Fire traps in the wet subtropics",
-      "type": "reading",
-      "url": "https://www.repository.cam.ac.uk/items/0ad694a3-485e-4730-aa80-01e9e48ee6bb",
-      "section": "further",
-      "source": "University of Cambridge repository",
-      "licence": "Link to provider",
-      "alt": "",
-      "approved": true
-    },
-    {
-      "id": "f-hl",
-      "title": "Additional HL Topic 2.5 video",
-      "type": "video",
-      "url": "https://www.youtube.com/watch?v=jifuIQg2UQA",
-      "section": "further",
-      "source": "IB ESSential Science",
-      "licence": "Link to provider",
-      "alt": "",
-      "approved": true
+      "afterBlock": 1
     },
     {
       "id": "photo-01-landscape-recovery",
@@ -270,6 +76,54 @@
       "afterBlock": 2
     },
     {
+      "id": "video1",
+      "title": "Mount St Helens rebuilds",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=mpXkBWNa6XA",
+      "section": "starter",
+      "source": "YouTube",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 6
+    },
+    {
+      "id": "nasa",
+      "title": "Mount St Helens satellite comparison, 1984 and 2013",
+      "type": "image",
+      "url": "https://d9-wret.s3.us-west-2.amazonaws.com/assets/palladium/production/s3fs-public/styles/medium/public/thumbnails/image/2%20NASA%20satelite%20comparison.JPG?itok=WZuBDvSn",
+      "section": "starter",
+      "source": "NASA via USGS",
+      "licence": "Public domain",
+      "alt": "Satellite comparison of the eruption region in 1984 and 2013",
+      "approved": true,
+      "afterBlock": 9
+    },
+    {
+      "id": "usgs-photo",
+      "title": "USGS photograph: wildlife returning in 1995",
+      "type": "reading",
+      "url": "https://www.usgs.gov/media/images/wildlife-returning-zone-devastation-summer-1995",
+      "section": "starter",
+      "source": "USGS",
+      "licence": "Public-domain photograph at source",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 9
+    },
+    {
+      "id": "usgs",
+      "title": "Ecology of Mount St Helens — images and case study",
+      "type": "reading",
+      "url": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-mount-st-helens-national-monument",
+      "section": "starter",
+      "source": "USGS",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 9
+    },
+    {
       "id": "photo-03-lupines",
       "title": "Site A – Lupines on volcanic deposits",
       "type": "image",
@@ -279,7 +133,7 @@
       "licence": "Unverified",
       "alt": "Purple flowering plants and a researcher on volcanic deposits.",
       "approved": true,
-      "afterBlock": 2
+      "afterBlock": 3
     },
     {
       "id": "photo-04-damaged-forest",
@@ -291,7 +145,7 @@
       "licence": "Unverified",
       "alt": "Young trees growing among fallen logs on a hillside.",
       "approved": true,
-      "afterBlock": 2
+      "afterBlock": 3
     },
     {
       "id": "photo-05-waterlogged-woodland",
@@ -303,7 +157,7 @@
       "licence": "Unverified",
       "alt": "Standing water surrounds trees and fallen wood.",
       "approved": true,
-      "afterBlock": 2
+      "afterBlock": 3
     },
     {
       "id": "photo-06-fire-damaged-hillside",
@@ -315,7 +169,7 @@
       "licence": "Unverified",
       "alt": "Charred ground and burned shrubs on a hillside.",
       "approved": true,
-      "afterBlock": 2
+      "afterBlock": 3
     },
     {
       "id": "photo-07-drought",
@@ -327,7 +181,7 @@
       "licence": "Unverified",
       "alt": "Dry cracked soil beside stressed vegetation.",
       "approved": true,
-      "afterBlock": 5
+      "afterBlock": 6
     },
     {
       "id": "photo-08-bedrock-soil",
@@ -339,7 +193,7 @@
       "licence": "Unverified",
       "alt": "Open rocky ground with sparse vegetation surrounded by trees.",
       "approved": true,
-      "afterBlock": 5
+      "afterBlock": 6
     },
     {
       "id": "photo-09-slope-erosion",
@@ -351,7 +205,7 @@
       "licence": "Unverified",
       "alt": "Steep exposed slope with limited vegetation.",
       "approved": true,
-      "afterBlock": 5
+      "afterBlock": 6
     },
     {
       "id": "photo-10-waterlogged-grassland",
@@ -363,7 +217,7 @@
       "licence": "Unverified",
       "alt": "Emergent vegetation growing in standing water.",
       "approved": true,
-      "afterBlock": 5
+      "afterBlock": 6
     },
     {
       "id": "photo-11-storm-damage",
@@ -375,7 +229,7 @@
       "licence": "Unverified",
       "alt": "Broken and fallen trees in a disturbed forest.",
       "approved": true,
-      "afterBlock": 5
+      "afterBlock": 6
     },
     {
       "id": "photo-12-elephant-browsing",
@@ -387,7 +241,19 @@
       "licence": "Unverified",
       "alt": "Elephant feeding on woody vegetation.",
       "approved": true,
-      "afterBlock": 5
+      "afterBlock": 6
+    },
+    {
+      "id": "pathways",
+      "title": "Alternative succession pathways",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/succession-pathways.svg",
+      "section": "acquire",
+      "source": "Original teaching diagrams",
+      "licence": "Original classroom material",
+      "alt": "Branching diagram showing possible woodland, wetland and grassland outcomes.",
+      "approved": true,
+      "afterBlock": 11
     },
     {
       "id": "photo-13-wolf",
@@ -399,7 +265,7 @@
       "licence": "Unverified",
       "alt": "Grey wolf with tracking collar in snow.",
       "approved": true,
-      "afterBlock": 9
+      "afterBlock": 13
     },
     {
       "id": "photo-14-elk",
@@ -411,7 +277,7 @@
       "licence": "Unverified",
       "alt": "Elk grazing near a river.",
       "approved": true,
-      "afterBlock": 9
+      "afterBlock": 13
     },
     {
       "id": "photo-15-pioneer-lichens",
@@ -423,7 +289,7 @@
       "licence": "Unverified",
       "alt": "Lichens colonising bare rock.",
       "approved": true,
-      "afterBlock": 11
+      "afterBlock": 16
     },
     {
       "id": "photo-16-intermediate-vegetation",
@@ -435,7 +301,7 @@
       "licence": "Unverified",
       "alt": "Grasses, shrubs and young trees.",
       "approved": true,
-      "afterBlock": 11
+      "afterBlock": 16
     },
     {
       "id": "photo-17-mature-forest",
@@ -447,7 +313,31 @@
       "licence": "Unverified",
       "alt": "Tall trees forming a mature forest canopy.",
       "approved": true,
-      "afterBlock": 11
+      "afterBlock": 16
+    },
+    {
+      "id": "graph",
+      "title": "Productivity during succession",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/productivity-graph.svg",
+      "section": "acquire",
+      "source": "Original model and Journal of Applied Ecology 2024",
+      "licence": "Original classroom graphs; published data credited",
+      "alt": "Line graph of gross productivity, community respiration and net community productivity through five stages.",
+      "approved": true,
+      "afterBlock": 20
+    },
+    {
+      "id": "sim",
+      "title": "Interactive ecosystem productivity simulator",
+      "type": "interactive",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/simulator.html",
+      "section": "acquire",
+      "source": "Original classroom model",
+      "licence": "Original classroom material",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 26
     },
     {
       "id": "photo-18-old-growth-forest",
@@ -459,7 +349,7 @@
       "licence": "Unverified",
       "alt": "Large tree trunks and ferns in an old-growth forest.",
       "approved": true,
-      "afterBlock": 19
+      "afterBlock": 28
     },
     {
       "id": "photo-19-kadoorie-recovery",
@@ -486,6 +376,54 @@
       "afterBlock": 2
     },
     {
+      "id": "kfb",
+      "title": "Kadoorie Farm restoration photographs (2004, 2013, 2025)",
+      "type": "reading",
+      "url": "https://www.kfbg.org/en/exploring-our-hillside/Forest-Restoration-Site",
+      "section": "apply",
+      "source": "Kadoorie Farm and Botanic Garden",
+      "licence": "Link to original photographs",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "hkgraph",
+      "title": "Hong Kong fire-trap evidence",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/hong-kong-fire-graphs.svg",
+      "section": "apply",
+      "source": "Journal of Applied Ecology 2024",
+      "licence": "Original classroom charts from published data",
+      "alt": "Bar charts of median recovery time and relative fire occurrence.",
+      "approved": true,
+      "afterBlock": 3
+    },
+    {
+      "id": "study",
+      "title": "Fire traps in the wet subtropics: New perspectives from Hong Kong",
+      "type": "reading",
+      "url": "https://besjournals.onlinelibrary.wiley.com/doi/full/10.1111/1365-2664.14575",
+      "section": "apply",
+      "source": "Journal of Applied Ecology",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 5
+    },
+    {
+      "id": "feedback",
+      "title": "Reinforcing fire-trap feedback",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/fire-trap-feedback.svg",
+      "section": "apply",
+      "source": "Original classroom diagram",
+      "licence": "Original classroom material",
+      "alt": "Positive feedback loop connecting fire, loss of woody vegetation and greater fire susceptibility.",
+      "approved": true,
+      "afterBlock": 10
+    },
+    {
       "id": "photo-21-natural-regeneration",
       "title": "Strategy A – Natural regeneration",
       "type": "image",
@@ -495,7 +433,7 @@
       "licence": "Unverified",
       "alt": "Hillside with a mosaic of woodland and open vegetation.",
       "approved": true,
-      "afterBlock": 9
+      "afterBlock": 12
     },
     {
       "id": "photo-22-active-restoration",
@@ -507,53 +445,101 @@
       "licence": "Unverified",
       "alt": "People establishing trees in hillside restoration plots.",
       "approved": true,
-      "afterBlock": 9
+      "afterBlock": 12
     },
     {
       "id": "photo-23-mount-st-helens",
       "title": "International-mindedness – Mount St Helens natural recovery",
       "type": "image",
       "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/23-mount-st-helens.jpg",
-      "section": "background",
+      "section": "apply",
       "source": "Classroom illustration",
       "licence": "Unverified",
       "alt": "Volcanic landscape with recovering vegetation.",
       "approved": true,
-      "afterBlock": 7
+      "afterBlock": 18
     },
     {
       "id": "photo-24-hong-kong-forest",
       "title": "International-mindedness – Hong Kong forest landscape",
       "type": "image",
       "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/24-hong-kong-forest.jpg",
-      "section": "background",
+      "section": "apply",
       "source": "Classroom illustration",
       "licence": "Unverified",
       "alt": "Forested hills and distant urban landscape.",
       "approved": true,
-      "afterBlock": 7
+      "afterBlock": 18
     },
     {
-      "id": "photo-12-elephant-browsing-hl",
-      "title": "HL top-down influence – Elephant browsing",
-      "type": "image",
-      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/12-elephant-browsing.jpg",
-      "section": "acquire",
-      "source": "Classroom illustration",
-      "licence": "Unverified",
-      "alt": "Elephant feeding on woody vegetation.",
-      "approved": true,
-      "afterBlock": 9
-    },
-    {
-      "id": "photo-20-restoration-plots-homework",
-      "title": "Homework – Forest restoration plots",
-      "type": "image",
-      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-succession-pathways-productivity/photos/20-restoration-plots.jpg",
+      "id": "hw-reading",
+      "title": "Forest Restoration Site",
+      "type": "reading",
+      "url": "https://www.kfbg.org/en/exploring-our-hillside/Forest-Restoration-Site",
       "section": "homework",
-      "source": "Kadoorie Farm and Botanic Garden",
-      "licence": "Unverified",
-      "alt": "Tree guards on a grassy Hong Kong hillside.",
+      "source": "KFBG",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "hw-video",
+      "title": "Ecological Succession — Amoeba Sisters",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=uqEUzgVAF6g",
+      "section": "homework",
+      "source": "Amoeba Sisters",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 2
+    },
+    {
+      "id": "f-usgs",
+      "title": "Ecology of Mount St Helens",
+      "type": "reading",
+      "url": "https://www.usgs.gov/geology-and-ecology-of-national-parks/ecology-mount-st-helens-national-monument",
+      "section": "further",
+      "source": "USGS",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 1
+    },
+    {
+      "id": "f-fire",
+      "title": "Impact of Fire on Secondary Forest Succession",
+      "type": "reading",
+      "url": "https://www.mdpi.com/1999-4907/14/5/865",
+      "section": "further",
+      "source": "Forests",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 1
+    },
+    {
+      "id": "f-study",
+      "title": "Fire traps in the wet subtropics",
+      "type": "reading",
+      "url": "https://www.repository.cam.ac.uk/items/0ad694a3-485e-4730-aa80-01e9e48ee6bb",
+      "section": "further",
+      "source": "University of Cambridge repository",
+      "licence": "Link to provider",
+      "alt": "",
+      "approved": true,
+      "afterBlock": 1
+    },
+    {
+      "id": "f-hl",
+      "title": "Additional HL Topic 2.5 video",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=jifuIQg2UQA",
+      "section": "further",
+      "source": "IB ESSential Science",
+      "licence": "Link to provider",
+      "alt": "",
       "approved": true,
       "afterBlock": 1
     }
