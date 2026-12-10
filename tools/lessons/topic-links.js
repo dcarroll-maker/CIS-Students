@@ -4,3 +4,5 @@
 
 /* Shared notes catalogue; the native Notes route supplies the mount point. */
 (()=>{if(document.querySelector("script[data-cis-notes-module]"))return;const script=document.createElement("script");script.dataset.cisNotesModule="1";script.src=new URL("notes.js",document.currentScript.src).href;script.addEventListener("error",()=>{const host=document.querySelector("#cis-notes-root");if(host)host.textContent="Lesson Notes could not load. Refresh or use the Published Lesson Library."});document.head.append(script)})();
+
+(()=>{if(document.querySelector("script[data-cis-published-data]"))return;const script=document.createElement("script");script.dataset.cisPublishedData="1";script.src=new URL("published-data.js",document.currentScript.src).href;document.head.append(script)})();
