@@ -12,3 +12,17 @@ test("original assessment sets have unique questions, valid topics, papers and m
  const packs=require("./assessment-packs.json").packs, ids=new Set(q.map(x=>x.id));assert.equal(packs.length,13);assert.equal(packs.flatMap(p=>p.questions).length,42);
  for(const p of packs){assert.ok(u.some(t=>t.id===p.topic&&t.subject===p.subject));assert.ok(p.questions.length);assert.ok(p.rows.every(r=>r.length===p.headers.length));if(p.paper==="Paper 3")assert.equal(p.level,"HL");if(p.subject==="ess")assert.notEqual(p.paper,"Paper 3");for(const x of p.questions){assert.ok(!ids.has(x.id));ids.add(x.id);assert.ok(Number.isInteger(x.marks)&&x.marks>0);assert.ok(typeof x.guidance==="string"&&x.guidance.trim().length>0);assert.ok(C.commands[x.command],x.command)}const marks=p.questions.map(q=>q.marks);if(p.subject==="ess"&&p.paper==="Paper 2")assert.deepEqual(marks,[4,7,9]);if(p.paper==="Paper 3")assert.deepEqual(marks,[12,16]);if(p.subject==="geography"&&p.paper==="Paper 1")assert.equal(marks.reduce((a,b)=>a+b,0),20)}
 });
+
+test("full-length mock totals match every subject, level and paper, including all possible option choices",()=>{
+ const M=require("./mock-core.js"),data=require("./mock-papers.json");
+ const combinations=(a,n)=>n===0?[[]]:a.flatMap((v,i)=>combinations(a.slice(i+1),n-1).map(r=>[v,...r]));
+ for(const subject of Object.keys(M.formats))for(const level of Object.keys(M.formats[subject]))for(const paper of Object.keys(M.formats[subject][level])){
+  const s=M.spec(data,subject,level,paper),c=s.choices[0];
+  const selections=c?combinations(c.options,c.count):[[]];
+  for(const options of selections){const ids=c?{[c.id]:options.map(o=>o.id)}:{},essays=Object.fromEntries(options.filter(o=>o.choices).map(o=>[o.id,o.choices[0].id]));const p=M.build(s,ids,essays);assert.equal(p.questions.reduce((n,q)=>n+q.marks,0),s.marks);assert.equal(p.minutes,M.formats[subject][level][paper][0]);if(c)assert.throws(()=>M.build(s,{},{}));if(options.some(o=>o.choices)){const other=Object.fromEntries(options.filter(o=>o.choices).map(o=>[o.id,o.choices[1].id]));assert.equal(M.build(s,ids,other).marks,s.marks)}}
+ }
+});
+test("79 original strand questions cover all 24 categories and preserve subject/level filters",()=>{
+ const b=require("./strand-questions.json").questions;assert.equal(b.length,79);assert.equal(new Set(b.map(q=>q.id)).size,b.length);assert.equal(new Set(b.map(q=>q.topic)).size,24);assert.ok(b.every(q=>u.some(t=>t.id===q.topic&&t.subject===q.subject)&&q.practiceGuidance.trim()));assert.ok(C.filter(b,{subject:"geography",level:"SL"}).every(q=>q.paper!=="Paper 3"));assert.ok(C.filter(b,{q:"biogeochemical"}).some(q=>q.topic==="e-2"));
+});
+test("annotated examples have three distinct response levels and both subjects",()=>{const m=require("./model-answers.json").examples;assert.equal(m.length,6);assert.ok(m.every(x=>x.versions.length===3&&x.versions.every(v=>v.response&&v.annotation)));assert.equal(new Set(m.map(x=>x.subject)).size,2)});
