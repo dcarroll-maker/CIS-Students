@@ -26,3 +26,21 @@ test("79 original strand questions cover all 24 categories and preserve subject/
  const b=require("./strand-questions.json").questions;assert.equal(b.length,79);assert.equal(new Set(b.map(q=>q.id)).size,b.length);assert.equal(new Set(b.map(q=>q.topic)).size,24);assert.ok(b.every(q=>u.some(t=>t.id===q.topic&&t.subject===q.subject)&&q.practiceGuidance.trim()));assert.ok(C.filter(b,{subject:"geography",level:"SL"}).every(q=>q.paper!=="Paper 3"));assert.ok(C.filter(b,{q:"biogeochemical"}).some(q=>q.topic==="e-2"));
 });
 test("annotated examples have three distinct response levels and both subjects",()=>{const m=require("./model-answers.json").examples;assert.equal(m.length,6);assert.ok(m.every(x=>x.versions.length===3&&x.versions.every(v=>v.response&&v.annotation)));assert.equal(new Set(m.map(x=>x.subject)).size,2)});
+
+test("expanded revision content covers all 24 units with 120 total baseline terms and 48 misconception checks",()=>{
+ const a=require("./revision-content.json").topics;assert.equal(a.length,24);assert.deepEqual(new Set(a.map(t=>t.id)),new Set(u.map(t=>t.id)));assert.equal(a.flatMap(t=>t.terms).length+u.flatMap(t=>t.terms).length,120);assert.equal(a.flatMap(t=>t.checks).length,48);assert.equal(new Set(a.flatMap(t=>t.checks).map(c=>c.id)).size,48);assert.ok(a.every(t=>t.summary&&t.application&&t.map.length>=3&&t.checks.some(c=>c.answer)&&t.checks.some(c=>!c.answer)));
+});
+test("revision scheduling, validation and due-card ordering",()=>{
+ const R=require("./revision-core.js"),now=1700000000000,day=86400000;
+ const first=R.schedule(null,true,now);assert.equal(first.due,now+day);assert.equal(first.interval,1);
+ const second=R.schedule(first,true,now+day);assert.equal(second.interval,2);
+ const missed=R.schedule(second,false,now+day);assert.equal(missed.due,now+day);assert.equal(missed.interval,0);
+ assert.deepEqual(R.order([{id:"a"},{id:"b"}],{a:first},now,true).map(c=>c.id),["b"]);
+ assert.deepEqual(R.clean({skills:{good:3,bad:4},checks:{a:{correct:true,attempts:1}},cards:{invalid:{due:"x",interval:2}}}).skills,{good:3});
+ const p=R.priority({id:"g-pop"},{cards:[{topic:"g-pop",id:"x"}],checks:[{topic:"g-pop",id:"m"}],skills:[{topic:"g-pop",id:"s"}]},R.clean({checks:{m:{correct:false,attempts:1}}}),{"g-pop":.4},now);assert.equal(p.weight,8);
+});
+test("approved lesson revision retains exact notes and parses explicit teacher vocabulary only",()=>{
+ const R=require("./revision-core.js"),entry={id:"example",subject:"ess"};
+ const l={schema:1,id:"example",subject:"ess",approved:true,title:"Test",level:"SL/HL",syllabus:"Topic 2.2",sections:{notes:"First paragraph.\n\nSecond paragraph.",background:"Learning objective: Explain energy.\n\nKey terms: energy – capacity to do work; biomass – living material.\n\nConcepts: systems."},questions:[{prompt:"Explain energy transfer.",marks:4,paper:"Paper 2",level:"SL/HL"}]};
+ const x=R.lesson(l,entry);assert.equal(x.notes,l.sections.notes);assert.equal(x.terms.length,2);assert.equal(x.terms[1].definition,"living material");assert.equal(x.questions.length,1);assert.throws(()=>R.lesson({...l,approved:false},entry));assert.throws(()=>R.lesson({...l,subject:"geography"},entry));
+});
