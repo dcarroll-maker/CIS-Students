@@ -13,7 +13,7 @@ for(const subject of ["geography","ess"]){
  assert.deepEqual(labels,expected,subject+" navigation order");
  await page.locator(selector).nth(5).click();const library=page.locator("#cis-notes-root");await library.getByRole("heading",{name:"Lesson Notes",exact:true}).waitFor();
  assert.equal(await library.locator(".cn-card").count(),entries.length);
- await library.locator(".cn-card").filter({has:library.getByRole("heading",{name:first.title,exact:true})}).getByRole("button",{name:"Read notes"}).click();
+ await library.locator(".cn-card").filter({has:page.getByRole("heading",{name:first.title,exact:true})}).getByRole("button",{name:"Read notes"}).click();
  const reader=library.locator("[data-cn-reader]");await reader.getByRole("heading",{name:first.title,exact:true}).waitFor();
  const actual=await reader.locator(":scope > p").allTextContents();assert.deepEqual(actual,manifest.sections.notes.split(/\n\s*\n/).filter(x=>x.trim()));
  const download=page.waitForEvent("download");await reader.getByRole("button",{name:"Download notes (.txt)"}).click();const file=await download;assert.equal(file.suggestedFilename(),first.id+"-notes.txt");
