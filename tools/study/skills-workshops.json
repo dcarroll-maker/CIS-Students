@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "workshops": [
+    {
+      "id": "skill-1",
+      "title": "Graph interpretation",
+      "stimulus": "A hypothetical city's mean annual temperature is 24.0°C in 2000, 24.4°C in 2010 and 25.1°C in 2020.",
+      "prompt": "Describe the trend in temperature. [2]",
+      "limited": "Temperatures go up.",
+      "developed": "Mean annual temperature increased from 24.0°C to 25.1°C between 2000 and 2020, a rise of 1.1°C.",
+      "guidance": "Direction (1), quantified comparison with units/time (1). Do not infer causation from the trend."
+    },
+    {
+      "id": "skill-2",
+      "title": "Map analysis",
+      "stimulus": "A schematic grid has north at the top and each cell represents 1 km × 1 km. The river follows column B. Site A is in A2; Site C is in D2.",
+      "prompt": "Compare the locations of A and C in relation to the river. [2]",
+      "limited": "A is close to water.",
+      "developed": "A is one cell west of the river; C is two cells east of the river, so A is closer.",
+      "guidance": "One valid comparative distance (1), correct relative direction (1). Grid distances are schematic. A real map may have a scale, projection and symbols."
+    },
+    {
+      "id": "skill-3",
+      "title": "Calculations and units",
+      "stimulus": "A population rises from 40,000 to 50,000.",
+      "prompt": "Calculate percentage increase. [2]",
+      "limited": "10,000 people.",
+      "developed": "(50,000 − 40,000) / 40,000 × 100 = 25%.",
+      "guidance": "Correct method (1), answer with % (1). Divide by the original value, not the final value."
+    },
+    {
+      "id": "skill-4",
+      "title": "Correlation and causation",
+      "stimulus": "Synthetic paired observations: canopy cover (%) 10, 30, 50, 70; air temperature (°C) 34, 32, 30, 28.",
+      "prompt": "Explain one limitation of concluding that canopy alone causes the temperature pattern. [2]",
+      "limited": "There are not many numbers.",
+      "developed": "Other factors such as building shade or wind may vary between sites, so the observed association does not isolate canopy's effect.",
+      "guidance": "Relevant confounder (1), explanation of how it limits causal inference (1). A negative association is not proof of causation."
+    },
+    {
+      "id": "skill-5",
+      "title": "Statistical analysis",
+      "stimulus": "Synthetic quadrat counts: 2, 3, 3, 4, 18 individuals.",
+      "prompt": "Compare the mean and median and suggest which is more representative of a typical quadrat. [3]",
+      "limited": "The mean is better.",
+      "developed": "Mean = 6; median = 3. The median better represents most counts because the high count of 18 pulls the mean upward.",
+      "guidance": "Mean (1), median (1), justified choice (1). A high count is not automatically an error."
+    },
+    {
+      "id": "skill-6",
+      "title": "Unseen stimulus",
+      "stimulus": "A wetland trial removes 40% of incoming nitrate at low flow and 15% at high flow.",
+      "prompt": "Evaluate the evidence for using wetlands as a pollution-control strategy. [4]",
+      "limited": "Wetlands work and should be used.",
+      "developed": "Both flow conditions show removal, but performance declines by 25 percentage points at high flow. The trial supports potential benefit, not guaranteed catchment-wide performance; replication and seasonal data are needed.",
+      "guidance": "Credit accurate comparison, benefit, developed limitation and conditional judgement, up to 4."
+    },
+    {
+      "id": "skill-7",
+      "title": "Annotated diagrams",
+      "stimulus": "A vegetated slope is replaced with impermeable paving.",
+      "prompt": "Construct an annotated process chain explaining the effect on runoff. [3]",
+      "limited": "Paving → flood.",
+      "developed": "Paving → reduced infiltration (less water enters soil) → more rapid surface runoff → increased peak discharge if other factors are similar.",
+      "guidance": "Credit three connected accurate process links. Label arrows with mechanisms; avoid treating increased risk as inevitable damage."
+    },
+    {
+      "id": "skill-8",
+      "title": "Evidence and evaluation",
+      "stimulus": "A city introduces a public transport subsidy. Car mode share decreases from 50% to 42% over two years. Fuel prices also rise.",
+      "prompt": "Evaluate the claim that the subsidy caused the decrease. [4]",
+      "limited": "The subsidy worked because car use fell.",
+      "developed": "Car mode share fell by eight percentage points after the subsidy, consistent with substitution towards transit. Fuel price rises could independently reduce driving. Without a comparison or baseline trend, the subsidy cannot be isolated; evidence supports a possible contribution rather than proof.",
+      "guidance": "Credit quantified evidence, plausible mechanism, confounder and qualified conclusion."
+    },
+    {
+      "id": "skill-9",
+      "title": "Essay planning",
+      "stimulus": "Practice prompt: Evaluate the effectiveness of a strategy to reduce environmental risk.",
+      "prompt": "Plan three analytical paragraphs and a justified conclusion.",
+      "limited": "List three advantages.",
+      "developed": "Define the risk and strategy; paragraph 1 explains mechanism and evidence, paragraph 2 compares limitations and affected stakeholders, paragraph 3 contrasts an alternative or context. Conclude which circumstances determine effectiveness.",
+      "guidance": "This is a planning exercise, not a scored essay. Develop each claim, support it with verified evidence, explain limitations and make a conditional judgement."
+    }
+  ]
+}
