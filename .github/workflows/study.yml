@@ -1,9 +1,15 @@
 name: Student study tools checks
 on:
   push:
-    branches: [main]
+    branches: [main, 'integration-quality-*']
     paths:
       - 'tools/study/**'
+      - 'tools/lessons/catalogue*'
+      - '.github/workflows/study.yml'
+  pull_request:
+    paths:
+      - 'tools/study/**'
+      - 'tools/ia/class-config.json'
       - 'tools/lessons/catalogue*'
       - '.github/workflows/study.yml'
   workflow_dispatch:

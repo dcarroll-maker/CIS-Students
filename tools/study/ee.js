@@ -4,6 +4,7 @@
 const $=id=>document.getElementById(id);
 const subject=new URLSearchParams(location.search).get('subject')==='ess'?'ess':'geography';
 const geo=subject==='geography', name=geo?'Geography':'Environmental Systems and Societies (ESS)';
+$('authenticEEExemplars').href='ee-exemplars-'+subject+'.html';
 const unavailable={getItem(){throw Error('Storage unavailable')},setItem(){throw Error('Storage unavailable')}};
 const storage=(()=>{try{return localStorage;}catch{return unavailable;}})(), session=(()=>{try{return sessionStorage;}catch{return unavailable;}})();
 const profileId=EEClassroom.active(storage,session),key=EEClassroom.storageKey(subject,profileId);
