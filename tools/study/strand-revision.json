@@ -1,0 +1,1288 @@
+{
+  "schema": 1,
+  "items": [
+    {
+      "id": "strand-g-pop-1",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "term": "Infant mortality",
+      "definition": "Deaths of children under age one per 1,000 live births.",
+      "chain": [
+        "Improved child survival",
+        "lower desired family size",
+        "possible fertility decline"
+      ],
+      "caseTask": "Bangladesh: investigate fertility and child survival trends.",
+      "misconception": "Fertility decline is not an automatic consequence of lower infant mortality.",
+      "summary": "Lower infant mortality may reduce desired births as more children survive; education and contraception affect the response.",
+      "question": "Explain how changes in infant mortality can influence fertility rates."
+    },
+    {
+      "id": "strand-g-pop-2",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "term": "Age-selective migration",
+      "definition": "Migration in which some age groups are disproportionately represented.",
+      "chain": [
+        "Young adults leave",
+        "working-age share falls",
+        "dependency may rise"
+      ],
+      "caseTask": "China: compare rural and urban age structures.",
+      "misconception": "Migration changes both sending and receiving places.",
+      "summary": "Working-age adults often move, increasing the relative share of dependants left behind.",
+      "question": "Explain how rural–urban migration can change the age structure of sending regions."
+    },
+    {
+      "id": "strand-g-pop-3",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "term": "Pronatalism",
+      "definition": "Policies intended to encourage births.",
+      "chain": [
+        "Childcare support",
+        "lower cost of parenting",
+        "potential fertility response"
+      ],
+      "caseTask": "Singapore: assess family-support measures.",
+      "misconception": "Financial incentives do not necessarily overcome housing and career pressures.",
+      "summary": "High housing/childcare costs or delayed family formation can outweigh incentives.",
+      "question": "Explain one way a pronatalist policy may have limited success."
+    },
+    {
+      "id": "strand-g-climate-1",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "term": "Ice–albedo feedback",
+      "definition": "Amplification of warming through loss of reflective snow and ice.",
+      "chain": [
+        "Warming",
+        "ice melts",
+        "lower reflectivity",
+        "greater absorption",
+        "warming"
+      ],
+      "caseTask": "Arctic sea ice: compare seasonal extent and reflectivity.",
+      "misconception": "Melting floating sea ice does not directly cause large sea-level rise.",
+      "summary": "Lower albedo increases absorbed shortwave radiation, reinforcing warming and further melt.",
+      "question": "Explain how a decrease in ice cover creates an amplifying feedback."
+    },
+    {
+      "id": "strand-g-climate-2",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "term": "Saltwater intrusion",
+      "definition": "Movement of saline water into freshwater aquifers or rivers.",
+      "chain": [
+        "Sea level rises or groundwater head falls",
+        "saline water moves inland",
+        "freshwater quality declines"
+      ],
+      "caseTask": "Mekong Delta: investigate salinity and water use.",
+      "misconception": "Sea-level rise is not the only cause; groundwater extraction and river flow matter.",
+      "summary": "Higher marine water pressure and groundwater extraction can move saline water inland, affecting freshwater supply.",
+      "question": "Explain how rising sea levels can increase saltwater intrusion."
+    },
+    {
+      "id": "strand-g-climate-3",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "term": "Adaptive capacity",
+      "definition": "Ability to adjust to actual or expected climate impacts.",
+      "chain": [
+        "Resources and institutions",
+        "protective measures",
+        "lower vulnerability"
+      ],
+      "caseTask": "Netherlands and Bangladesh: compare flood adaptation contexts.",
+      "misconception": "Adaptation cannot eliminate all residual risk.",
+      "summary": "Finance, institutions, hazard exposure and infrastructure affect ability to design and maintain adaptation.",
+      "question": "Explain why adaptation effectiveness varies between places."
+    },
+    {
+      "id": "strand-g-res-1",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "term": "Consumption transition",
+      "definition": "Change in the mix and quantity of goods consumed as incomes change.",
+      "chain": [
+        "Rising income",
+        "changed diets and mobility",
+        "altered resource demand"
+      ],
+      "caseTask": "China: investigate changing diets and energy use.",
+      "misconception": "Income does not determine consumption independently of prices, policy and culture.",
+      "summary": "Greater purchasing power increases energy, manufactured goods and meat demand; patterns depend on technology and lifestyles.",
+      "question": "Explain how rising incomes may change the composition of resource consumption."
+    },
+    {
+      "id": "strand-g-res-2",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "term": "Resource nexus",
+      "definition": "Interconnections between water, food and energy production and use.",
+      "chain": [
+        "Irrigation demand rises",
+        "pumping energy rises",
+        "competition for resources"
+      ],
+      "caseTask": "Colorado River basin: investigate water allocation and hydropower.",
+      "misconception": "An intervention that improves one resource outcome can worsen another.",
+      "summary": "Irrigation and energy generation require water; pumping/treatment requires energy; competition affects food supply.",
+      "question": "Explain how water–energy–food interactions may create trade-offs."
+    },
+    {
+      "id": "strand-g-res-3",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "term": "Material circularity",
+      "definition": "Keeping products and materials in productive use for longer.",
+      "chain": [
+        "Repair and reuse",
+        "fewer replacements",
+        "potentially lower virgin extraction"
+      ],
+      "caseTask": "European Union: investigate circular-economy policy.",
+      "misconception": "Recycling is not equivalent to zero environmental impact.",
+      "summary": "Repair, reuse and recycling retain materials in use, reducing extraction if they displace virgin inputs.",
+      "question": "Explain how a circular economy can reduce demand for primary materials."
+    },
+    {
+      "id": "strand-g-a-1",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "term": "Antecedent moisture",
+      "definition": "Water already present in a catchment before a rainfall event.",
+      "chain": [
+        "Wet soil",
+        "less available storage",
+        "quicker runoff",
+        "greater discharge"
+      ],
+      "caseTask": "Hong Kong: compare storm hydrographs after contrasting antecedent conditions.",
+      "misconception": "Rainfall intensity alone does not determine peak discharge.",
+      "summary": "Saturated soils have less infiltration capacity, increasing runoff and peak discharge.",
+      "question": "Explain how antecedent soil moisture affects storm hydrographs."
+    },
+    {
+      "id": "strand-g-a-2",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "term": "Floodplain zoning",
+      "definition": "Land-use regulation based on flood hazard and exposure.",
+      "chain": [
+        "Development restrictions",
+        "fewer assets exposed",
+        "lower potential losses"
+      ],
+      "caseTask": "Netherlands: investigate spatial flood planning.",
+      "misconception": "Zoning reduces exposure, not necessarily the physical flood magnitude.",
+      "summary": "Limits new exposure by restricting vulnerable development in flood-prone areas.",
+      "question": "Explain why floodplain zoning can lower flood losses."
+    },
+    {
+      "id": "strand-g-a-3",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "term": "Eutrophication",
+      "definition": "Nutrient enrichment that can stimulate excess production and oxygen depletion.",
+      "chain": [
+        "Nutrient runoff",
+        "algal growth",
+        "decomposition",
+        "oxygen declines"
+      ],
+      "caseTask": "Lake Erie: investigate agricultural nutrient inputs.",
+      "misconception": "Nutrients do not directly consume oxygen in the same way as aerobic respiration.",
+      "summary": "Nutrient loading stimulates algal growth and decomposition, reducing oxygen.",
+      "question": "Explain how agricultural runoff can impair water quality."
+    },
+    {
+      "id": "strand-g-a-4",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "term": "Integrated basin management",
+      "definition": "Coordinated management of water and land across an entire drainage basin.",
+      "chain": [
+        "Shared monitoring",
+        "informed allocation",
+        "reduced uncertainty",
+        "cooperation"
+      ],
+      "caseTask": "Nile Basin: compare stakeholder water claims.",
+      "misconception": "An agreement alone does not guarantee compliance.",
+      "summary": "Coordinated allocations and information-sharing can reduce uncertainty and competing withdrawals.",
+      "question": "Explain how transboundary river management can reduce conflict."
+    },
+    {
+      "id": "strand-g-b-1",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "term": "Ocean heat transport",
+      "definition": "Redistribution of thermal energy by ocean circulation.",
+      "chain": [
+        "Solar energy absorbed",
+        "ocean circulation transports heat",
+        "regional climates affected"
+      ],
+      "caseTask": "North Atlantic: investigate ocean–atmosphere heat exchange.",
+      "misconception": "Ocean circulation is not a uniform conveyor with one constant speed.",
+      "summary": "Surface circulation moves warm water poleward and cooler water equatorward, affecting climate.",
+      "question": "Explain how ocean currents redistribute heat."
+    },
+    {
+      "id": "strand-g-b-2",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "term": "Wave refraction",
+      "definition": "Change in wave direction as parts of a wave travel at different speeds.",
+      "chain": [
+        "Shallow water slows wave fronts",
+        "energy focuses on headlands",
+        "differential erosion"
+      ],
+      "caseTask": "Dorset coast: compare headlands and bays.",
+      "misconception": "Rock resistance and wave climate also shape coastal form.",
+      "summary": "Wave energy converges on headlands and disperses in bays, causing differential erosion.",
+      "question": "Explain how wave refraction can influence erosion."
+    },
+    {
+      "id": "strand-g-b-3",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "term": "Downdrift erosion",
+      "definition": "Sediment loss on the coast in the direction of net sediment transport.",
+      "chain": [
+        "Groyne traps sediment",
+        "downdrift supply falls",
+        "erosion may increase"
+      ],
+      "caseTask": "Holderness coast: investigate sediment transfers.",
+      "misconception": "Protecting one coastal site may transfer risk elsewhere.",
+      "summary": "Sediment trapped updrift can reduce sediment supply downdrift and accelerate erosion.",
+      "question": "Explain one disadvantage of groynes."
+    },
+    {
+      "id": "strand-g-b-4",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "term": "Marine protected area",
+      "definition": "Designated marine space managed for conservation objectives.",
+      "chain": [
+        "Restrictions on extraction",
+        "lower fishing mortality",
+        "recovery may occur"
+      ],
+      "caseTask": "Great Barrier Reef: investigate zoning and monitoring.",
+      "misconception": "Designation does not guarantee effective protection.",
+      "summary": "Restrictions reduce fishing mortality and allow breeding and potential spillover.",
+      "question": "Explain how marine protected areas can support fish stocks."
+    },
+    {
+      "id": "strand-g-c-1",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "term": "Growing season",
+      "definition": "Period in which environmental conditions permit plant growth.",
+      "chain": [
+        "Low temperature",
+        "short growing season",
+        "limited photosynthesis",
+        "low productivity"
+      ],
+      "caseTask": "Arctic tundra: compare seasonal plant growth.",
+      "misconception": "Cold environments still support diverse specialised organisms.",
+      "summary": "Short growing seasons and low temperatures restrict photosynthesis and nutrient cycling.",
+      "question": "Explain why cold environments have limited biological productivity."
+    },
+    {
+      "id": "strand-g-c-2",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "term": "Frost weathering",
+      "definition": "Rock breakdown associated with freezing water and ice growth.",
+      "chain": [
+        "Water enters fractures",
+        "freezing and pressure",
+        "repeated fracture enlargement"
+      ],
+      "caseTask": "Alps: investigate rock breakdown and slope processes.",
+      "misconception": "Freeze–thaw needs suitable moisture and temperature conditions.",
+      "summary": "Water freezes in cracks, expands and repeated cycles widen cracks.",
+      "question": "Explain how freeze–thaw weathering breaks rock."
+    },
+    {
+      "id": "strand-g-c-3",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "term": "Thaw settlement",
+      "definition": "Ground subsidence caused by melting ground ice.",
+      "chain": [
+        "Warming",
+        "ground ice melts",
+        "volume and strength decline",
+        "deformation"
+      ],
+      "caseTask": "Alaska: investigate infrastructure on permafrost.",
+      "misconception": "Not all permafrost contains the same amount of ground ice.",
+      "summary": "Thawing ice-rich ground loses volume and bearing capacity, causing subsidence.",
+      "question": "Explain why infrastructure in permafrost regions is vulnerable to warming."
+    },
+    {
+      "id": "strand-g-c-4",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "term": "Biological soil crust",
+      "definition": "Living surface community that binds soil in many drylands.",
+      "chain": [
+        "Trampling damages crust",
+        "soil exposed",
+        "wind and water erosion rise"
+      ],
+      "caseTask": "Utah drylands: investigate visitor management.",
+      "misconception": "Concentrating visitors can create local hotspots of damage.",
+      "summary": "Designated routes concentrate trampling and reduce damage to fragile crusts.",
+      "question": "Explain how managed access may reduce desert tourism impacts."
+    },
+    {
+      "id": "strand-g-d-1",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "term": "Subduction",
+      "definition": "Descent of one tectonic plate beneath another.",
+      "chain": [
+        "Water enters mantle wedge",
+        "melting promoted",
+        "magma rises",
+        "gas-rich eruption possible"
+      ],
+      "caseTask": "Japan: compare volcanic settings.",
+      "misconception": "Not every subduction eruption is explosive.",
+      "summary": "Water lowers melting point; viscous gas-rich magma builds pressure.",
+      "question": "Explain why subduction zones can generate explosive volcanism."
+    },
+    {
+      "id": "strand-g-d-2",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "term": "Seismic vulnerability",
+      "definition": "Susceptibility of exposed people and assets to earthquake damage.",
+      "chain": [
+        "Shaking",
+        "structural response",
+        "damage shaped by construction and exposure"
+      ],
+      "caseTask": "Compare Japan and Türkiye earthquake preparedness.",
+      "misconception": "Magnitude measures event size, not casualties or vulnerability.",
+      "summary": "Exposure, depth, ground conditions, building standards and preparedness vary.",
+      "question": "Explain why similar magnitude earthquakes can produce different losses."
+    },
+    {
+      "id": "strand-g-d-3",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "term": "Coping capacity",
+      "definition": "Ability to respond to and manage adverse hazard impacts.",
+      "chain": [
+        "Limited services and insecure housing",
+        "greater vulnerability",
+        "harder recovery"
+      ],
+      "caseTask": "Istanbul: investigate differences in building vulnerability.",
+      "misconception": "Income alone does not determine risk.",
+      "summary": "Poor construction and limited services increase exposure and reduce coping capacity.",
+      "question": "Explain why informal settlements may be particularly vulnerable."
+    },
+    {
+      "id": "strand-g-d-4",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "term": "Early warning",
+      "definition": "Timely information enabling protective action before a hazard impact.",
+      "chain": [
+        "Detection",
+        "warning",
+        "communication",
+        "evacuation or protective action"
+      ],
+      "caseTask": "Indian Ocean tsunami warning system: examine coverage and lead time.",
+      "misconception": "Warnings are useful only if people can receive and act on them.",
+      "summary": "Timely alerts enable evacuation before waves arrive where lead time and access permit.",
+      "question": "Explain how early warning reduces tsunami risk."
+    },
+    {
+      "id": "strand-g-e-1",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "term": "Accessibility",
+      "definition": "Ease of reaching a place or service.",
+      "chain": [
+        "Lower travel costs",
+        "larger visitor catchment",
+        "rising tourism demand"
+      ],
+      "caseTask": "Hong Kong: investigate air and rail access for tourism.",
+      "misconception": "Improved access does not guarantee tourism demand.",
+      "summary": "Lower travel time/cost expands the potential visitor market.",
+      "question": "Explain how increased accessibility can stimulate tourism."
+    },
+    {
+      "id": "strand-g-e-2",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "term": "Leakage",
+      "definition": "Loss of tourism income from the local economy.",
+      "chain": [
+        "Visitor spending",
+        "imported goods or external ownership",
+        "income leaves place"
+      ],
+      "caseTask": "Maldives: investigate local retention of resort revenue.",
+      "misconception": "Gross tourism receipts do not equal local benefits.",
+      "summary": "Foreign ownership and imported inputs transfer spending outside the destination.",
+      "question": "Explain how tourism may cause economic leakage."
+    },
+    {
+      "id": "strand-g-e-3",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "term": "Visitor management",
+      "definition": "Measures to influence visitor numbers, behaviour and timing.",
+      "chain": [
+        "Visitor cap",
+        "reduced peak use",
+        "lower pressure if enforced"
+      ],
+      "caseTask": "Galápagos: investigate visitor controls.",
+      "misconception": "A cap can displace pressure to other sites.",
+      "summary": "Limits crowding and resource use at peak times, subject to enforcement.",
+      "question": "Explain how visitor caps can reduce environmental pressure."
+    },
+    {
+      "id": "strand-g-e-4",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "term": "Community participation",
+      "definition": "Meaningful involvement of local people in decisions and benefits.",
+      "chain": [
+        "Local ownership",
+        "retained revenue",
+        "potential reinvestment and agency"
+      ],
+      "caseTask": "Costa Rica: investigate community tourism models.",
+      "misconception": "Local ownership does not guarantee equal benefit distribution.",
+      "summary": "Local ownership retains income and may strengthen community decision-making.",
+      "question": "Explain how community-based tourism can change distribution of benefits."
+    },
+    {
+      "id": "strand-g-f-1",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "term": "Food access",
+      "definition": "Ability to obtain adequate food through physical and economic means.",
+      "chain": [
+        "Low income or high prices",
+        "reduced purchasing power",
+        "food insecurity"
+      ],
+      "caseTask": "Compare urban and rural food access in India.",
+      "misconception": "National food supply can mask household insecurity.",
+      "summary": "Affordability and physical access constrain household consumption even with sufficient supply.",
+      "question": "Explain why food availability does not guarantee food security."
+    },
+    {
+      "id": "strand-g-f-2",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "term": "Salinisation",
+      "definition": "Build-up of soluble salts in soil.",
+      "chain": [
+        "Irrigation",
+        "evaporation",
+        "salts accumulate when drainage is poor"
+      ],
+      "caseTask": "Indus Basin: investigate irrigation and soil salinity.",
+      "misconception": "Irrigation can also leach salts when drainage is adequate.",
+      "summary": "Evaporation leaves dissolved salts behind if drainage is inadequate.",
+      "question": "Explain how irrigation may increase soil salinity."
+    },
+    {
+      "id": "strand-g-f-3",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "term": "Disease exposure",
+      "definition": "Contact with a pathogen or hazardous condition.",
+      "chain": [
+        "Poor sanitation",
+        "contaminated water",
+        "greater pathogen exposure"
+      ],
+      "caseTask": "Dhaka: investigate sanitation and health inequalities.",
+      "misconception": "Crowding alone does not explain transmission of every disease.",
+      "summary": "Safe sanitation reduces pathogen exposure; crowding and poor services can increase risk.",
+      "question": "Explain how urban infrastructure can influence disease transmission."
+    },
+    {
+      "id": "strand-g-f-4",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "term": "Fortification",
+      "definition": "Adding micronutrients to commonly consumed foods.",
+      "chain": [
+        "Fortified staple",
+        "higher micronutrient intake",
+        "possible lower deficiency"
+      ],
+      "caseTask": "Investigate iodised salt programmes.",
+      "misconception": "Fortification does not replace access to a varied diet.",
+      "summary": "Adding nutrients to commonly consumed food raises intake if access is widespread.",
+      "question": "Explain how food fortification may reduce micronutrient deficiency."
+    },
+    {
+      "id": "strand-g-g-1",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "term": "Agglomeration economies",
+      "definition": "Benefits arising from spatial concentration of economic activity.",
+      "chain": [
+        "Firms cluster",
+        "shared services and labour",
+        "lower costs",
+        "attraction of more firms"
+      ],
+      "caseTask": "Shenzhen: investigate industrial clustering.",
+      "misconception": "Congestion and high land costs can offset clustering benefits.",
+      "summary": "Shared labour markets, suppliers and services attract firms and workers.",
+      "question": "Explain how agglomeration can encourage urban growth."
+    },
+    {
+      "id": "strand-g-g-2",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "term": "Bid rent",
+      "definition": "Amount a land user is willing to pay for a location.",
+      "chain": [
+        "Accessibility improves",
+        "travel cost falls",
+        "competition for land rises"
+      ],
+      "caseTask": "Hong Kong: examine rail accessibility and land values.",
+      "misconception": "Planning, amenities and expectations also affect prices.",
+      "summary": "Accessible locations reduce travel costs and attract competing users, raising rents.",
+      "question": "Explain why transport accessibility influences land value."
+    },
+    {
+      "id": "strand-g-g-3",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "term": "Urban runoff",
+      "definition": "Surface water flow in built-up areas.",
+      "chain": [
+        "Impermeability increases",
+        "infiltration declines",
+        "runoff rises",
+        "drainage pressure"
+      ],
+      "caseTask": "Hong Kong: investigate urban flood management.",
+      "misconception": "Paving alone does not determine flood damage.",
+      "summary": "Reduced infiltration increases rapid surface runoff and drainage demand.",
+      "question": "Explain how impermeable surfaces increase urban flood risk."
+    },
+    {
+      "id": "strand-g-g-4",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "term": "Mixed land use",
+      "definition": "Co-location of different activities such as housing, work and retail.",
+      "chain": [
+        "Nearby destinations",
+        "shorter trips",
+        "greater potential for walking or transit"
+      ],
+      "caseTask": "Singapore: investigate transit-oriented development.",
+      "misconception": "Proximity does not guarantee people change travel mode.",
+      "summary": "Nearby services and homes shorten trips and make walking/transit more feasible.",
+      "question": "Explain how mixed-use development can reduce car dependence."
+    },
+    {
+      "id": "strand-g-power-1",
+      "topic": "g-power",
+      "level": "HL",
+      "term": "Trade integration",
+      "definition": "Reduction of barriers to exchange between economies.",
+      "chain": [
+        "Lower trade barriers",
+        "altered market access",
+        "investment location choices"
+      ],
+      "caseTask": "European Union: investigate cross-border production networks.",
+      "misconception": "Trade agreements do not distribute investment evenly.",
+      "summary": "Reduced barriers can attract production into member states and change market access.",
+      "question": "Explain how trade agreements can alter spatial patterns of investment."
+    },
+    {
+      "id": "strand-g-power-2",
+      "topic": "g-power",
+      "level": "HL",
+      "term": "Digital divide",
+      "definition": "Unequal access to digital connectivity and capabilities.",
+      "chain": [
+        "Network investment",
+        "improved connectivity",
+        "firms locate there",
+        "cumulative advantage"
+      ],
+      "caseTask": "Compare digital access across regions of India.",
+      "misconception": "Infrastructure alone does not remove skills or affordability barriers.",
+      "summary": "High-capacity links attract network-dependent firms; poorly connected areas face higher costs.",
+      "question": "Explain how communication infrastructure can reinforce uneven connectivity."
+    },
+    {
+      "id": "strand-g-power-3",
+      "topic": "g-power",
+      "level": "HL",
+      "term": "Friction of distance",
+      "definition": "Constraint imposed by travel time, cost and physical separation.",
+      "chain": [
+        "Remoteness and barriers",
+        "higher logistics costs",
+        "selective network links"
+      ],
+      "caseTask": "Landlocked Central Asia: investigate transport corridors.",
+      "misconception": "Technology reduces some distance costs but not all.",
+      "summary": "Mountain ranges, remoteness or ice increase infrastructure and transport costs.",
+      "question": "Explain how physical geography can constrain global network connectivity."
+    },
+    {
+      "id": "strand-g-dev-1",
+      "topic": "g-dev",
+      "level": "HL",
+      "term": "Multidimensional development",
+      "definition": "Improvement in capabilities, opportunities and quality of life.",
+      "chain": [
+        "Income growth",
+        "potential services and choices",
+        "outcomes mediated by distribution"
+      ],
+      "caseTask": "Compare HDI and income indicators for two countries.",
+      "misconception": "HDI is also selective and does not measure every dimension of wellbeing.",
+      "summary": "It excludes distribution, health, education and freedoms.",
+      "question": "Explain why income alone is an incomplete measure of development."
+    },
+    {
+      "id": "strand-g-dev-2",
+      "topic": "g-dev",
+      "level": "HL",
+      "term": "Cultural hybridity",
+      "definition": "Combination and adaptation of cultural elements through interaction.",
+      "chain": [
+        "Migration",
+        "cultural contact",
+        "exchange and adaptation",
+        "hybrid identities"
+      ],
+      "caseTask": "Hong Kong: examine cultural landscapes and migration.",
+      "misconception": "Cultural change is not necessarily cultural loss.",
+      "summary": "Interaction combines practices, languages and identities across places.",
+      "question": "Explain how migration may influence cultural hybridisation."
+    },
+    {
+      "id": "strand-g-dev-3",
+      "topic": "g-dev",
+      "level": "HL",
+      "term": "Local agency",
+      "definition": "Capacity of local actors to shape decisions and responses.",
+      "chain": [
+        "Global influence",
+        "local interpretation",
+        "acceptance, adaptation or resistance"
+      ],
+      "caseTask": "Investigate a local sourcing campaign.",
+      "misconception": "Communities are not homogeneous actors.",
+      "summary": "Institutions, livelihoods and cultural values shape adaptation or resistance.",
+      "question": "Explain why local responses to globalisation vary."
+    },
+    {
+      "id": "strand-g-risk-1",
+      "topic": "g-risk",
+      "level": "HL",
+      "term": "Concentration risk",
+      "definition": "Vulnerability arising from dependence on few suppliers or locations.",
+      "chain": [
+        "Single supplier disrupted",
+        "inputs unavailable",
+        "downstream production affected"
+      ],
+      "caseTask": "Investigate semiconductor supply-chain concentration.",
+      "misconception": "Multiple suppliers may still depend on the same upstream source.",
+      "summary": "A disruption affects many downstream users without substitutes.",
+      "question": "Explain how dependence on a single supplier increases systemic risk."
+    },
+    {
+      "id": "strand-g-risk-2",
+      "topic": "g-risk",
+      "level": "HL",
+      "term": "Embodied emissions",
+      "definition": "Emissions associated with producing and transporting consumed goods.",
+      "chain": [
+        "Demand in importing place",
+        "production elsewhere",
+        "emissions in producing place"
+      ],
+      "caseTask": "Compare territorial and consumption-based emissions.",
+      "misconception": "Trade does not always increase global emissions.",
+      "summary": "Consumption in importing states can drive extraction and emissions in exporting states.",
+      "question": "Explain how global trade can displace environmental impacts."
+    },
+    {
+      "id": "strand-g-risk-3",
+      "topic": "g-risk",
+      "level": "HL",
+      "term": "Diversification",
+      "definition": "Spreading dependencies across alternatives.",
+      "chain": [
+        "Alternative suppliers or routes",
+        "substitute capacity",
+        "reduced disruption"
+      ],
+      "caseTask": "Investigate European energy supply diversification.",
+      "misconception": "Redundancy has costs and cannot remove correlated risks.",
+      "summary": "Alternative suppliers/routes maintain function if one fails, though they add costs.",
+      "question": "Explain how redundancy can increase network resilience."
+    },
+    {
+      "id": "strand-e-1-1",
+      "topic": "e-1",
+      "level": "SL/HL",
+      "term": "Environmental perspective",
+      "definition": "Worldview shaping environmental priorities and decisions.",
+      "chain": [
+        "Values and experience",
+        "interpretation of evidence",
+        "preferred strategy"
+      ],
+      "caseTask": "Compare stakeholders in a Hong Kong conservation issue.",
+      "misconception": "A perspective is not a substitute for scientific evidence.",
+      "summary": "Value placed on ecosystems, livelihoods and technology shapes preferences and trade-offs.",
+      "question": "Explain how contrasting environmental perspectives can lead to different conservation choices."
+    },
+    {
+      "id": "strand-e-1-2",
+      "topic": "e-1",
+      "level": "SL/HL",
+      "term": "Balancing feedback",
+      "definition": "Feedback that counteracts an initial change.",
+      "chain": [
+        "Change",
+        "system response",
+        "original change opposed"
+      ],
+      "caseTask": "Model a population limited by resources.",
+      "misconception": "Negative feedback is not necessarily harmful.",
+      "summary": "A change triggers a response that counteracts the original change.",
+      "question": "Explain how negative feedback can stabilise a system."
+    },
+    {
+      "id": "strand-e-1-3",
+      "topic": "e-1",
+      "level": "SL/HL",
+      "term": "Biocapacity",
+      "definition": "Capacity of biologically productive areas to regenerate resources and absorb specified wastes.",
+      "chain": [
+        "Consumption demand compared with regenerative capacity",
+        "possible overshoot"
+      ],
+      "caseTask": "Compare footprint and biocapacity estimates for two countries.",
+      "misconception": "A footprint is an indicator with assumptions, not a complete sustainability measure.",
+      "summary": "Demand above regenerative capacity indicates ecological overshoot under the model.",
+      "question": "Explain why ecological footprint and biocapacity should be compared."
+    },
+    {
+      "id": "strand-e-2-1",
+      "topic": "e-2",
+      "level": "SL/HL",
+      "term": "Density dependence",
+      "definition": "Effect that varies with population density.",
+      "chain": [
+        "Density increases",
+        "competition or disease rises",
+        "growth slows"
+      ],
+      "caseTask": "Investigate population regulation in a local habitat.",
+      "misconception": "Density-independent events can also limit populations.",
+      "summary": "Competition or disease increases with density, reducing survival or reproduction.",
+      "question": "Explain how density-dependent factors regulate population growth."
+    },
+    {
+      "id": "strand-e-2-2",
+      "topic": "e-2",
+      "level": "SL/HL",
+      "term": "Biomass turnover",
+      "definition": "Rate at which standing biomass is replaced.",
+      "chain": [
+        "Rapid producer growth and consumption",
+        "small standing biomass",
+        "high production possible"
+      ],
+      "caseTask": "Investigate phytoplankton in aquatic food webs.",
+      "misconception": "An inverted biomass pyramid does not imply inverted energy flow.",
+      "summary": "Producers with rapid turnover maintain low standing biomass despite high productivity.",
+      "question": "Explain why biomass pyramids may be inverted in aquatic ecosystems."
+    },
+    {
+      "id": "strand-e-2-3",
+      "topic": "e-2",
+      "level": "SL/HL",
+      "term": "Methanogenesis",
+      "definition": "Microbial production of methane under suitable anaerobic conditions.",
+      "chain": [
+        "Organic matter in oxygen-poor conditions",
+        "microbial metabolism",
+        "methane released"
+      ],
+      "caseTask": "Investigate methane processes in wetlands or rice paddies.",
+      "misconception": "Not every anaerobic pathway produces methane.",
+      "summary": "Microbial decomposition without oxygen can produce methane, transferring carbon to atmosphere.",
+      "question": "Explain how anaerobic decomposition can release methane."
+    },
+    {
+      "id": "strand-e-2-4",
+      "topic": "e-2",
+      "level": "SL/HL",
+      "term": "Biome",
+      "definition": "Large ecological region characterised by climate and typical vegetation.",
+      "chain": [
+        "Temperature and precipitation",
+        "growing conditions",
+        "vegetation patterns"
+      ],
+      "caseTask": "Compare tropical rainforest and tundra climates.",
+      "misconception": "Climate is a major control, but soils and disturbance also matter.",
+      "summary": "They constrain plant growth and water availability, determining vegetation structure.",
+      "question": "Explain how temperature and precipitation affect biome distribution."
+    },
+    {
+      "id": "strand-e-2-5",
+      "topic": "e-2",
+      "level": "SL/HL",
+      "term": "Primary succession",
+      "definition": "Community development on substrate lacking developed soil.",
+      "chain": [
+        "Pioneer colonisation",
+        "organic matter and weathering",
+        "soil development",
+        "further colonisation"
+      ],
+      "caseTask": "Investigate succession on Icelandic volcanic substrates.",
+      "misconception": "Succession need not follow a single fixed pathway.",
+      "summary": "Little soil or organic matter restricts colonisation; pioneer species build substrate.",
+      "question": "Explain why primary succession is initially slow."
+    },
+    {
+      "id": "strand-e-3-1",
+      "topic": "e-3",
+      "level": "SL/HL",
+      "term": "Genetic variation",
+      "definition": "Differences in inherited characteristics within a population.",
+      "chain": [
+        "Genetic variation",
+        "differential survival under change",
+        "reproduction",
+        "potential adaptation"
+      ],
+      "caseTask": "Investigate genetic diversity in a threatened species.",
+      "misconception": "Individuals do not evolve adaptive genes simply because they need them.",
+      "summary": "Variation increases probability some individuals tolerate changing conditions and reproduce.",
+      "question": "Explain how genetic diversity can improve population resilience."
+    },
+    {
+      "id": "strand-e-3-2",
+      "topic": "e-3",
+      "level": "SL/HL",
+      "term": "Gene flow",
+      "definition": "Movement of alleles between populations through reproduction and migration.",
+      "chain": [
+        "Habitat fragmentation",
+        "reduced movement",
+        "less gene flow",
+        "potential inbreeding"
+      ],
+      "caseTask": "Investigate fragmented habitats in Borneo.",
+      "misconception": "Fragmentation effects depend on species and landscape permeability.",
+      "summary": "Isolated populations exchange fewer individuals, increasing inbreeding risk.",
+      "question": "Explain how habitat fragmentation affects gene flow."
+    },
+    {
+      "id": "strand-e-3-3",
+      "topic": "e-3",
+      "level": "SL/HL",
+      "term": "Habitat corridor",
+      "definition": "Connection between habitat patches that may facilitate movement.",
+      "chain": [
+        "Connected habitat",
+        "movement",
+        "gene flow and recolonisation"
+      ],
+      "caseTask": "Yellowstone to Yukon: investigate conservation connectivity.",
+      "misconception": "Corridors may also facilitate disturbance or disease.",
+      "summary": "Connectivity enables movement and gene flow, but suitability varies by species.",
+      "question": "Explain why ecological corridors may aid conservation."
+    },
+    {
+      "id": "strand-e-4-1",
+      "topic": "e-4",
+      "level": "SL/HL",
+      "term": "Impermeable cover",
+      "definition": "Surface cover that substantially restricts infiltration.",
+      "chain": [
+        "Sealing of surface",
+        "reduced infiltration",
+        "faster runoff"
+      ],
+      "caseTask": "Compare urban and vegetated plots in Hong Kong.",
+      "misconception": "Drainage design also influences stormwater behaviour.",
+      "summary": "Impermeable surfaces reduce infiltration and increase runoff.",
+      "question": "Explain how urbanisation changes the water cycle."
+    },
+    {
+      "id": "strand-e-4-2",
+      "topic": "e-4",
+      "level": "SL/HL",
+      "term": "Groundwater recharge",
+      "definition": "Movement of water into groundwater stores.",
+      "chain": [
+        "Abstraction exceeds recharge",
+        "groundwater storage declines",
+        "water table falls"
+      ],
+      "caseTask": "Investigate groundwater use in the North China Plain.",
+      "misconception": "Recharge rates are variable, not constant.",
+      "summary": "Withdrawals exceeding recharge reduce storage and water-table height.",
+      "question": "Explain why groundwater abstraction can cause depletion."
+    },
+    {
+      "id": "strand-e-4-3",
+      "topic": "e-4",
+      "level": "SL/HL",
+      "term": "Aquaculture",
+      "definition": "Farming of aquatic organisms.",
+      "chain": [
+        "Feed and excreta",
+        "nutrient and organic loading",
+        "oxygen demand rises"
+      ],
+      "caseTask": "Investigate marine fish farms in Hong Kong.",
+      "misconception": "Impacts depend on species, feed, density and water exchange.",
+      "summary": "Waste feed/faeces increase nutrient loading and oxygen demand.",
+      "question": "Explain how intensive aquaculture can affect nearby ecosystems."
+    },
+    {
+      "id": "strand-e-4-4",
+      "topic": "e-4",
+      "level": "SL/HL",
+      "term": "Biochemical oxygen demand",
+      "definition": "Oxygen consumed by microorganisms decomposing organic matter under specified test conditions.",
+      "chain": [
+        "Organic load",
+        "microbial respiration",
+        "oxygen demand",
+        "possible oxygen depletion"
+      ],
+      "caseTask": "Compare upstream and downstream river monitoring.",
+      "misconception": "BOD and measured dissolved oxygen are related but not identical.",
+      "summary": "Microbes consume oxygen while breaking down organic material; higher demand can lower dissolved oxygen.",
+      "question": "Explain how biochemical oxygen demand relates to organic pollution."
+    },
+    {
+      "id": "strand-e-5-1",
+      "topic": "e-5",
+      "level": "SL/HL",
+      "term": "Soil fertility",
+      "definition": "Capacity of soil to support plant growth through nutrient supply and suitable conditions.",
+      "chain": [
+        "Organic matter",
+        "improved structure and nutrient retention",
+        "plant growth supported"
+      ],
+      "caseTask": "Investigate compost additions in a school garden.",
+      "misconception": "Fertility also depends on pH, water and limiting nutrients.",
+      "summary": "It supplies nutrients and improves structure, water retention and cation exchange.",
+      "question": "Explain how organic matter affects soil fertility."
+    },
+    {
+      "id": "strand-e-5-2",
+      "topic": "e-5",
+      "level": "SL/HL",
+      "term": "Monoculture",
+      "definition": "Cultivation of one crop species over a defined area.",
+      "chain": [
+        "Low crop diversity",
+        "concentrated host availability",
+        "pests may spread"
+      ],
+      "caseTask": "Investigate banana production and crop disease.",
+      "misconception": "Monoculture does not mean every field has identical genetic material.",
+      "summary": "Low diversity allows host-specific pests to spread and reduces ecological regulation.",
+      "question": "Explain how monoculture can increase pest vulnerability."
+    },
+    {
+      "id": "strand-e-6-1",
+      "topic": "e-6",
+      "level": "SL/HL",
+      "term": "Latent heat transfer",
+      "definition": "Energy transferred during changes of state without a temperature change at the phase transition.",
+      "chain": [
+        "Evaporation",
+        "water vapour transports energy",
+        "condensation releases heat"
+      ],
+      "caseTask": "Investigate tropical convection and rainfall.",
+      "misconception": "Atmospheric energy transport is not only sensible heat.",
+      "summary": "Convection and circulation transport sensible and latent heat across regions.",
+      "question": "Explain how the atmosphere redistributes energy."
+    },
+    {
+      "id": "strand-e-6-2",
+      "topic": "e-6",
+      "level": "SL/HL",
+      "term": "Enhanced greenhouse effect",
+      "definition": "Additional warming associated with increased greenhouse gas concentrations.",
+      "chain": [
+        "More greenhouse gases",
+        "reduced outgoing energy at a given temperature",
+        "warming until balance adjusts"
+      ],
+      "caseTask": "Investigate atmospheric CO₂ and temperature records.",
+      "misconception": "Greenhouse gases do not primarily warm Earth by blocking incoming sunlight.",
+      "summary": "Absorb/re-emit infrared radiation, reducing outgoing energy at a given temperature.",
+      "question": "Explain how greenhouse gases change the energy balance."
+    },
+    {
+      "id": "strand-e-6-3",
+      "topic": "e-6",
+      "level": "SL/HL",
+      "term": "Climate adaptation",
+      "definition": "Adjustment to expected or actual climate impacts.",
+      "chain": [
+        "Hazard assessed",
+        "adaptation lowers exposure or vulnerability",
+        "residual risk remains"
+      ],
+      "caseTask": "Investigate Hong Kong flood or heat adaptation.",
+      "misconception": "Adaptation does not substitute for reducing emissions.",
+      "summary": "Mitigation limits future warming; adaptation reduces vulnerability to unavoidable impacts.",
+      "question": "Explain why mitigation and adaptation are complementary."
+    },
+    {
+      "id": "strand-e-6-4",
+      "topic": "e-6",
+      "level": "SL/HL",
+      "term": "UV absorption",
+      "definition": "Absorption of ultraviolet radiation by substances such as stratospheric ozone.",
+      "chain": [
+        "Ozone absorbs UV",
+        "less harmful UV reaches surface",
+        "reduced biological damage"
+      ],
+      "caseTask": "Investigate Montreal Protocol and ozone monitoring.",
+      "misconception": "Ozone depletion is distinct from enhanced greenhouse warming.",
+      "summary": "Absorbs harmful UV radiation, reducing DNA damage.",
+      "question": "Explain how stratospheric ozone protects organisms."
+    },
+    {
+      "id": "strand-e-7-1",
+      "topic": "e-7",
+      "level": "SL/HL",
+      "term": "Sustainable yield",
+      "definition": "Harvest compatible with resource replenishment over time.",
+      "chain": [
+        "Harvest exceeds renewal",
+        "stock declines",
+        "future harvest potential falls"
+      ],
+      "caseTask": "Investigate fishery stock management.",
+      "misconception": "A theoretical maximum yield is uncertain and may ignore ecosystem effects.",
+      "summary": "Harvest must remain within replenishment rates; uncertainty and ecosystem effects matter.",
+      "question": "Explain how maximum sustainable yield depends on resource renewal."
+    },
+    {
+      "id": "strand-e-7-2",
+      "topic": "e-7",
+      "level": "SL/HL",
+      "term": "Intermittency",
+      "definition": "Variation in energy supply over time, such as weather-dependent generation.",
+      "chain": [
+        "Variable generation",
+        "mismatch with demand",
+        "flexibility or storage needed"
+      ],
+      "caseTask": "Investigate Denmark's electricity system.",
+      "misconception": "Intermittency does not mean renewables are unusable.",
+      "summary": "Supply varies with weather/time and may not match demand.",
+      "question": "Explain why intermittent energy sources may require storage or grid flexibility."
+    },
+    {
+      "id": "strand-e-7-3",
+      "topic": "e-7",
+      "level": "SL/HL",
+      "term": "Waste prevention",
+      "definition": "Avoiding waste generation before it occurs.",
+      "chain": [
+        "Reduced purchases or longer product life",
+        "less material extraction",
+        "less waste"
+      ],
+      "caseTask": "Investigate Hong Kong waste-reduction strategies.",
+      "misconception": "Recycling still uses collection and processing resources.",
+      "summary": "Avoids production and material use, while recycling still requires collection and processing.",
+      "question": "Explain why waste prevention generally precedes recycling."
+    },
+    {
+      "id": "strand-e-8-1",
+      "topic": "e-8",
+      "level": "SL/HL",
+      "term": "Population momentum",
+      "definition": "Growth or decline continuing because of the age structure even after fertility changes.",
+      "chain": [
+        "Large reproductive-age cohort",
+        "many births",
+        "continued growth possible"
+      ],
+      "caseTask": "Compare age pyramids for Nigeria and Japan.",
+      "misconception": "Replacement fertility does not instantly stabilise population.",
+      "summary": "Large cohorts entering reproductive age can sustain growth despite falling fertility.",
+      "question": "Explain why population growth depends on both fertility and age structure."
+    },
+    {
+      "id": "strand-e-8-2",
+      "topic": "e-8",
+      "level": "SL/HL",
+      "term": "Urban ecosystem services",
+      "definition": "Benefits provided by urban ecosystems.",
+      "chain": [
+        "Green infrastructure",
+        "shade, infiltration and habitat",
+        "multiple benefits"
+      ],
+      "caseTask": "Investigate Singapore green infrastructure.",
+      "misconception": "Benefits depend on location, design and access.",
+      "summary": "Trees and permeable vegetation reduce heat/runoff and provide habitats.",
+      "question": "Explain how green infrastructure can improve urban sustainability."
+    },
+    {
+      "id": "strand-e-8-3",
+      "topic": "e-8",
+      "level": "SL/HL",
+      "term": "Atmospheric inversion",
+      "definition": "Layer in which air temperature increases with height.",
+      "chain": [
+        "Warm air above cool surface air",
+        "restricted mixing",
+        "pollutants accumulate"
+      ],
+      "caseTask": "Investigate winter air pollution in a basin city.",
+      "misconception": "An inversion does not create pollutants; it can trap existing emissions.",
+      "summary": "Stable warm air above cooler air suppresses vertical mixing, trapping pollutants.",
+      "question": "Explain how temperature inversions can worsen air pollution."
+    },
+    {
+      "id": "strand-e-law-1",
+      "topic": "e-law",
+      "level": "HL",
+      "term": "Environmental compliance",
+      "definition": "Meeting legal environmental requirements.",
+      "chain": [
+        "Monitoring",
+        "detection",
+        "credible sanction",
+        "incentive to comply"
+      ],
+      "caseTask": "Investigate enforcement of Hong Kong water pollution legislation.",
+      "misconception": "Passing a law is not evidence of compliance.",
+      "summary": "Monitoring and credible sanctions increase compliance; rules without enforcement may not change behaviour.",
+      "question": "Explain why enforcement is important to environmental legislation."
+    },
+    {
+      "id": "strand-e-law-2",
+      "topic": "e-law",
+      "level": "HL",
+      "term": "Treaty implementation",
+      "definition": "Actions by parties to put an international agreement into effect.",
+      "chain": [
+        "Agreement",
+        "national rules and funding",
+        "monitoring",
+        "outcome"
+      ],
+      "caseTask": "Investigate the Montreal Protocol.",
+      "misconception": "Treaties differ in binding obligations and enforcement.",
+      "summary": "Different national interests, capacity and enforcement arrangements limit collective action.",
+      "question": "Explain why international environmental agreements may be hard to implement."
+    },
+    {
+      "id": "strand-e-econ-1",
+      "topic": "e-econ",
+      "level": "HL",
+      "term": "Pigouvian tax",
+      "definition": "Tax designed to reflect an external cost.",
+      "chain": [
+        "Pollution taxed",
+        "private cost rises",
+        "abatement becomes more attractive"
+      ],
+      "caseTask": "Investigate a carbon pricing system.",
+      "misconception": "The optimal tax is difficult to estimate and distribution matters.",
+      "summary": "Adds pollution-related cost to production, changing relative prices and incentives.",
+      "question": "Explain how a pollution tax can internalise an external cost."
+    },
+    {
+      "id": "strand-e-econ-2",
+      "topic": "e-econ",
+      "level": "HL",
+      "term": "Non-market value",
+      "definition": "Value not directly expressed through market transactions.",
+      "chain": [
+        "Ecosystem supports wellbeing",
+        "benefits may be unpriced",
+        "decisions risk undercounting them"
+      ],
+      "caseTask": "Investigate valuation of mangrove services.",
+      "misconception": "Not all ecological values can be represented adequately in money.",
+      "summary": "Non-market and intrinsic values are difficult to monetise; distributional and ethical assumptions matter.",
+      "question": "Explain why valuing ecosystem services in money can be controversial."
+    },
+    {
+      "id": "strand-e-eth-1",
+      "topic": "e-eth",
+      "level": "HL",
+      "term": "Intrinsic value",
+      "definition": "Value attributed to something independently of its usefulness to others.",
+      "chain": [
+        "Ethical values",
+        "weight assigned to species or human benefits",
+        "differing decisions"
+      ],
+      "caseTask": "Investigate a protected-area conflict.",
+      "misconception": "Anthropocentrism can still support strong conservation.",
+      "summary": "Biocentric reasoning recognises intrinsic value of living things; anthropocentric prioritises human interests.",
+      "question": "Explain how biocentric and anthropocentric reasoning may differ."
+    },
+    {
+      "id": "strand-e-eth-2",
+      "topic": "e-eth",
+      "level": "HL",
+      "term": "Procedural justice",
+      "definition": "Fairness in access to and influence over decision-making.",
+      "chain": [
+        "Affected people participate",
+        "perspectives enter decisions",
+        "legitimacy may improve"
+      ],
+      "caseTask": "Investigate environmental decision-making in a local community.",
+      "misconception": "Participation alone does not guarantee fair distribution.",
+      "summary": "Burden and benefits may be unequal; participation can influence whose interests are represented.",
+      "question": "Explain why environmental justice considers distribution and participation."
+    }
+  ],
+  "scope": "Original subtopic study prompts aligned to existing course categories; not a complete official statement-by-statement syllabus. Named contexts are research prompts, not verified case-study evidence."
+}
