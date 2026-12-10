@@ -1,0 +1,941 @@
+{
+  "schema": 1,
+  "topics": [
+    {
+      "id": "g-pop",
+      "summary": "Population structures change through fertility, mortality and migration. Age composition affects dependency, labour supply and demand for services. Policy effectiveness depends on costs, rights, culture and time lags.",
+      "map": [
+        "Fertility and mortality change",
+        "Age structure changes",
+        "Demand for services shifts"
+      ],
+      "terms": [
+        {
+          "term": "Natural increase",
+          "definition": "Births minus deaths, excluding migration."
+        },
+        {
+          "term": "Demographic momentum",
+          "definition": "Continued growth due to a large cohort entering reproductive ages."
+        },
+        {
+          "term": "Net migration",
+          "definition": "Immigration minus emigration."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-pop-mis-1",
+          "claim": "A falling fertility rate immediately means population decline.",
+          "answer": false,
+          "explanation": "Population momentum, mortality and migration also influence growth."
+        },
+        {
+          "id": "g-pop-mis-2",
+          "claim": "Dependency ratios describe age groups, not actual employment.",
+          "answer": true,
+          "explanation": "Age-based ratios are proxies; not all working-age people work."
+        }
+      ],
+      "application": "Compare age structures in two countries; explain why their population policies differ."
+    },
+    {
+      "id": "g-climate",
+      "summary": "The global energy balance controls warming and cooling. Feedbacks modify initial changes. Risk varies with hazard, exposure and vulnerability; mitigation addresses causes, adaptation reduces impacts.",
+      "map": [
+        "Initial warming",
+        "Ice and snow melt",
+        "Lower albedo",
+        "Greater absorption",
+        "Further warming"
+      ],
+      "terms": [
+        {
+          "term": "Mitigation",
+          "definition": "Action to reduce greenhouse gas emissions or enhance sinks."
+        },
+        {
+          "term": "Adaptation",
+          "definition": "Adjustment to actual or expected climate impacts."
+        },
+        {
+          "term": "Radiative forcing",
+          "definition": "Change in net radiative energy balance caused by a perturbation."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-climate-mis-1",
+          "claim": "Positive feedback always has beneficial consequences.",
+          "answer": false,
+          "explanation": "Positive means amplifying, not desirable."
+        },
+        {
+          "id": "g-climate-mis-2",
+          "claim": "Adaptation can reduce losses without reducing the global temperature.",
+          "answer": true,
+          "explanation": "Adaptation addresses vulnerability and exposure to impacts."
+        }
+      ],
+      "application": "Compare adaptation in two places facing similar hazards; investigate why outcomes differ."
+    },
+    {
+      "id": "g-res",
+      "summary": "Resource demand changes with population, consumption, technology and development. Security depends on access, affordability and reliability. Water, food and energy systems are interconnected; interventions create trade-offs.",
+      "map": [
+        "Demand increases",
+        "Extraction intensifies",
+        "Environmental costs rise",
+        "Efficiency and substitution"
+      ],
+      "terms": [
+        {
+          "term": "Resource nexus",
+          "definition": "Interdependence of water, energy and food systems."
+        },
+        {
+          "term": "Virtual water",
+          "definition": "Water used to produce traded goods."
+        },
+        {
+          "term": "Resource stewardship",
+          "definition": "Responsible management of resources over time."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-res-mis-1",
+          "claim": "A country with abundant resources necessarily has resource security.",
+          "answer": false,
+          "explanation": "Access, infrastructure, governance and affordability also matter."
+        },
+        {
+          "id": "g-res-mis-2",
+          "claim": "Efficiency gains can be offset by increased total consumption.",
+          "answer": true,
+          "explanation": "Rebound effects and growth can reduce expected savings."
+        }
+      ],
+      "application": "Compare a water-saving policy and its energy implications in two places."
+    },
+    {
+      "id": "g-a",
+      "summary": "Drainage basins are open systems with inputs, stores, transfers and outputs. Runoff and discharge depend on rainfall, infiltration, soils and land use. Flood risk and water security require integrated basin management.",
+      "map": [
+        "Intense rainfall",
+        "Infiltration capacity exceeded",
+        "Surface runoff rises",
+        "River discharge rises"
+      ],
+      "terms": [
+        {
+          "term": "Infiltration",
+          "definition": "Movement of water from the surface into soil."
+        },
+        {
+          "term": "Lag time",
+          "definition": "Time between peak rainfall and peak discharge."
+        },
+        {
+          "term": "Hydrograph",
+          "definition": "Graph showing river discharge over time."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-a-mis-1",
+          "claim": "Impermeable urban surfaces usually lengthen storm lag time.",
+          "answer": false,
+          "explanation": "They favour rapid runoff, often shortening lag time."
+        },
+        {
+          "id": "g-a-mis-2",
+          "claim": "Flood risk depends on both physical hazard and human exposure.",
+          "answer": true,
+          "explanation": "Flood losses depend on who and what is exposed and vulnerable."
+        }
+      ],
+      "application": "Compare a hard-engineering and a nature-based flood response in named places."
+    },
+    {
+      "id": "g-b",
+      "summary": "Oceans redistribute heat and support ecosystems and livelihoods. Waves, tides and sediment budgets shape coastal landforms. Management can shift risk along a coast; marine conservation requires coordination across scales.",
+      "map": [
+        "Oblique wave approach",
+        "Swash moves sediment alongshore",
+        "Backwash returns downslope",
+        "Net sediment transport"
+      ],
+      "terms": [
+        {
+          "term": "Sediment budget",
+          "definition": "Balance between sediment inputs, transfers and outputs."
+        },
+        {
+          "term": "Wave refraction",
+          "definition": "Bending of waves as wave speed changes in shallower water."
+        },
+        {
+          "term": "Managed retreat",
+          "definition": "Planned relocation or realignment away from coastal risk."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-b-mis-1",
+          "claim": "Groynes always reduce erosion everywhere along a coast.",
+          "answer": false,
+          "explanation": "Trapping sediment can starve downdrift beaches."
+        },
+        {
+          "id": "g-b-mis-2",
+          "claim": "Storm surge and astronomical tide are distinct processes.",
+          "answer": true,
+          "explanation": "Surge is meteorological; tides arise from gravitational interactions."
+        }
+      ],
+      "application": "Evaluate a coastal management scheme using its sediment budget and affected stakeholders."
+    },
+    {
+      "id": "g-c",
+      "summary": "Cold and arid environments impose constraints on ecosystems and people. Physical processes and climate change shape landforms and opportunities. Development creates environmental, economic and social trade-offs.",
+      "map": [
+        "Ground warming",
+        "Permafrost thaws",
+        "Ground stability declines",
+        "Infrastructure damage"
+      ],
+      "terms": [
+        {
+          "term": "Active layer",
+          "definition": "Surface layer above permafrost that thaws seasonally."
+        },
+        {
+          "term": "Aridity",
+          "definition": "Long-term shortage of precipitation relative to potential water demand."
+        },
+        {
+          "term": "Freeze–thaw weathering",
+          "definition": "Rock breakdown caused by repeated freezing and thawing of water in cracks."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-c-mis-1",
+          "claim": "Desertification means every dryland becomes a desert.",
+          "answer": false,
+          "explanation": "It is land degradation in drylands, with variable severity."
+        },
+        {
+          "id": "g-c-mis-2",
+          "claim": "Permafrost can exist without permanent snow cover.",
+          "answer": true,
+          "explanation": "Its definition concerns ground temperature, not surface snow."
+        }
+      ],
+      "application": "Compare development constraints and responses in a hot and a cold extreme environment."
+    },
+    {
+      "id": "g-d",
+      "summary": "Tectonic processes generate earthquakes, volcanoes and related hazards. Disaster risk arises from hazard, exposure and vulnerability. Preparedness, engineering, governance and recovery capacity change outcomes.",
+      "map": [
+        "Hazard event",
+        "Exposed assets and people",
+        "Vulnerability shapes damage",
+        "Response and recovery"
+      ],
+      "terms": [
+        {
+          "term": "Magnitude",
+          "definition": "Measure of the size of a seismic event."
+        },
+        {
+          "term": "Risk",
+          "definition": "Potential for adverse consequences arising from hazard, exposure and vulnerability."
+        },
+        {
+          "term": "Preparedness",
+          "definition": "Actions taken before hazards to improve response capability."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-d-mis-1",
+          "claim": "A higher-magnitude earthquake always causes greater losses.",
+          "answer": false,
+          "explanation": "Depth, exposure, construction and preparedness can outweigh magnitude."
+        },
+        {
+          "id": "g-d-mis-2",
+          "claim": "Early warning cannot prevent tectonic processes but can reduce exposure.",
+          "answer": true,
+          "explanation": "Warnings may allow evacuation or protective action."
+        }
+      ],
+      "application": "Compare two earthquakes using exposure, building standards and preparedness."
+    },
+    {
+      "id": "g-e",
+      "summary": "Tourism, leisure and sport are shaped by accessibility, income, culture and investment. Benefits and costs vary by place and stakeholder. Management must consider environmental limits, leakage and community participation.",
+      "map": [
+        "Accessibility improves",
+        "Visitor numbers rise",
+        "Local spending increases",
+        "Pressure on services and ecosystems"
+      ],
+      "terms": [
+        {
+          "term": "Economic leakage",
+          "definition": "Tourism revenue leaving the destination economy."
+        },
+        {
+          "term": "Seasonality",
+          "definition": "Recurring variation in demand across the year."
+        },
+        {
+          "term": "Community-based tourism",
+          "definition": "Tourism involving meaningful local participation and benefits."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-e-mis-1",
+          "claim": "Higher visitor numbers always increase local welfare.",
+          "answer": false,
+          "explanation": "Leakage, crowding, housing costs and uneven benefits may outweigh gains."
+        },
+        {
+          "id": "g-e-mis-2",
+          "claim": "Visitor caps can reduce pressure if enforced.",
+          "answer": true,
+          "explanation": "Limits can reduce use, but displacement and monitoring matter."
+        }
+      ],
+      "application": "Assess the costs and benefits of tourism in two contrasting destinations."
+    },
+    {
+      "id": "g-f",
+      "summary": "Food and health outcomes vary spatially because availability, access, affordability and infrastructure are unequal. Agricultural systems and disease risks interact with development and environmental change.",
+      "map": [
+        "Income and prices",
+        "Household food access",
+        "Diet quality",
+        "Health outcomes"
+      ],
+      "terms": [
+        {
+          "term": "Food availability",
+          "definition": "Physical supply of food from production, imports or stocks."
+        },
+        {
+          "term": "Malnutrition",
+          "definition": "Deficiency, excess or imbalance in energy or nutrient intake."
+        },
+        {
+          "term": "Food accessibility",
+          "definition": "Ability to obtain food physically and economically."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-f-mis-1",
+          "claim": "Adequate national food supply ensures every household is food secure.",
+          "answer": false,
+          "explanation": "Income, access, stability and distribution affect household security."
+        },
+        {
+          "id": "g-f-mis-2",
+          "claim": "Health inequalities can reflect environmental and social conditions.",
+          "answer": true,
+          "explanation": "Housing, water, education and care access shape exposure and vulnerability."
+        }
+      ],
+      "application": "Compare food security or health strategies in two places, including who benefits."
+    },
+    {
+      "id": "g-g",
+      "summary": "Urban growth and land use reflect demographic change, economic activity and planning. Transport, housing, infrastructure and green space influence spatial inequality and environmental quality.",
+      "map": [
+        "Impermeable surfaces",
+        "Reduced infiltration",
+        "Rapid runoff",
+        "Higher flood risk"
+      ],
+      "terms": [
+        {
+          "term": "Agglomeration",
+          "definition": "Concentration of economic activities that can generate shared benefits."
+        },
+        {
+          "term": "Urban sprawl",
+          "definition": "Outward expansion of low-density urban development."
+        },
+        {
+          "term": "Gentrification",
+          "definition": "Neighbourhood change involving reinvestment and rising socioeconomic status, often risking displacement."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-g-mis-1",
+          "claim": "Urban growth and urbanisation mean exactly the same thing.",
+          "answer": false,
+          "explanation": "Urban growth is an increase in urban population or extent; urbanisation is an increasing urban share."
+        },
+        {
+          "id": "g-g-mis-2",
+          "claim": "Tree canopy may reduce heat exposure through shade and evapotranspiration.",
+          "answer": true,
+          "explanation": "Effectiveness depends on local conditions, canopy and access."
+        }
+      ],
+      "application": "Compare urban transport, housing or heat-management policies in two cities."
+    },
+    {
+      "id": "g-power",
+      "summary": "Global interactions link places through flows of people, capital, goods, information and ideas. Power is unevenly distributed across states, firms and institutions. Networks can reinforce or alter inequalities.",
+      "map": [
+        "Improved connectivity",
+        "Investment and flows",
+        "Uneven value capture",
+        "Changing spatial power"
+      ],
+      "terms": [
+        {
+          "term": "Global production network",
+          "definition": "Interconnected activities producing and distributing goods across places."
+        },
+        {
+          "term": "Foreign direct investment",
+          "definition": "Cross-border investment establishing lasting influence over an enterprise."
+        },
+        {
+          "term": "Soft power",
+          "definition": "Influence through attraction rather than coercion or payment."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-power-mis-1",
+          "claim": "Globalisation benefits all connected places equally.",
+          "answer": false,
+          "explanation": "Value capture depends on bargaining power, skills and network position."
+        },
+        {
+          "id": "g-power-mis-2",
+          "claim": "Physical geography can shape global network connectivity.",
+          "answer": true,
+          "explanation": "Remoteness, terrain and climate affect infrastructure and costs."
+        }
+      ],
+      "application": "Trace a product supply chain and assess which places capture most value."
+    },
+    {
+      "id": "g-dev",
+      "summary": "Human development includes capabilities, health, education, choice and opportunities. Global interactions can change cultural identities and social inequalities. Responses vary with governance, agency and place.",
+      "map": [
+        "Global flows",
+        "Changing opportunities and identities",
+        "Uneven outcomes",
+        "Local responses"
+      ],
+      "terms": [
+        {
+          "term": "Cultural hybridisation",
+          "definition": "Combination of cultural practices or identities through interaction."
+        },
+        {
+          "term": "Remittances",
+          "definition": "Money or goods sent by migrants to people in their origin communities."
+        },
+        {
+          "term": "Human development index",
+          "definition": "Composite indicator based on health, education and income dimensions."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-dev-mis-1",
+          "claim": "A high national income proves all citizens have high human development.",
+          "answer": false,
+          "explanation": "Income distribution, services and freedoms are not captured by income alone."
+        },
+        {
+          "id": "g-dev-mis-2",
+          "claim": "Cultural interaction can produce both homogenisation and new hybrid identities.",
+          "answer": true,
+          "explanation": "Outcomes depend on local agency and context."
+        }
+      ],
+      "application": "Compare how global interactions affect development and cultural diversity in two places."
+    },
+    {
+      "id": "g-risk",
+      "summary": "Interconnected systems transmit environmental, geopolitical and economic risks. Resilience involves redundancy, adaptability, institutions and cooperation. Localisation may reduce some dependencies while introducing others.",
+      "map": [
+        "Concentrated supply",
+        "External disruption",
+        "Cascading shortages",
+        "Diversification and recovery"
+      ],
+      "terms": [
+        {
+          "term": "Redundancy",
+          "definition": "Alternative capacity available when a system component fails."
+        },
+        {
+          "term": "Supply-chain vulnerability",
+          "definition": "Susceptibility of interconnected suppliers and logistics to disruption."
+        },
+        {
+          "term": "Risk transfer",
+          "definition": "Redistribution of risk from one actor or place to another."
+        }
+      ],
+      "checks": [
+        {
+          "id": "g-risk-mis-1",
+          "claim": "Localisation removes all global risks.",
+          "answer": false,
+          "explanation": "Local shocks, resource shortages and interdependence remain."
+        },
+        {
+          "id": "g-risk-mis-2",
+          "claim": "Supplier diversification can improve resilience but increase costs.",
+          "answer": true,
+          "explanation": "Additional options may reduce concentration risk at an economic cost."
+        }
+      ],
+      "application": "Compare responses to a supply-chain disruption at local, national and international scales."
+    },
+    {
+      "id": "e-1",
+      "summary": "ESS studies environmental systems through relationships, perspectives and sustainability. Systems have boundaries, storages, flows and feedbacks. Environmental decisions depend on values, evidence and consequences across time and scale.",
+      "map": [
+        "Human activity changes a system",
+        "Feedback modifies change",
+        "Impacts affect stakeholders",
+        "Responses alter system"
+      ],
+      "terms": [
+        {
+          "term": "Open system",
+          "definition": "System exchanging both matter and energy with its surroundings."
+        },
+        {
+          "term": "Negative feedback",
+          "definition": "Feedback that counteracts an initial change."
+        },
+        {
+          "term": "Environmental value system",
+          "definition": "Worldview shaping how environmental issues are perceived and addressed."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-1-mis-1",
+          "claim": "Negative feedback means a harmful process.",
+          "answer": false,
+          "explanation": "Negative describes counteraction, not moral value."
+        },
+        {
+          "id": "e-1-mis-2",
+          "claim": "A model can be useful despite simplification.",
+          "answer": true,
+          "explanation": "Its value depends on purpose, assumptions and limitations."
+        }
+      ],
+      "application": "Construct a system diagram for school waste; compare two stakeholder perspectives."
+    },
+    {
+      "id": "e-2",
+      "summary": "Ecology studies interactions among organisms and their environment. Energy flows through trophic levels while matter cycles. Population dynamics, climate, succession and disturbance shape ecosystem structure and function.",
+      "map": [
+        "Solar radiation",
+        "Producer productivity",
+        "Consumer production",
+        "Respiration and detrital pathways"
+      ],
+      "terms": [
+        {
+          "term": "Gross primary productivity",
+          "definition": "Rate at which producers fix energy in organic matter."
+        },
+        {
+          "term": "Carrying capacity",
+          "definition": "Population size that available resources can support over time under given conditions."
+        },
+        {
+          "term": "Succession",
+          "definition": "Change in community composition over time following colonisation or disturbance."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-2-mis-1",
+          "claim": "Energy cycles through ecosystems in the same way as nutrients.",
+          "answer": false,
+          "explanation": "Energy flows and dissipates; matter is recycled."
+        },
+        {
+          "id": "e-2-mis-2",
+          "claim": "Biomass and productivity measure different properties.",
+          "answer": true,
+          "explanation": "Biomass is a store; productivity is a rate."
+        }
+      ],
+      "application": "Explain a trophic transfer calculation and distinguish energy, biomass and productivity."
+    },
+    {
+      "id": "e-3",
+      "summary": "Biodiversity operates at genetic, species and ecosystem levels. Evolution and ecological processes shape diversity; habitat loss, exploitation, pollution and climate change can reduce it. Conservation requires choices about species, habitats and human needs.",
+      "map": [
+        "Habitat fragmentation",
+        "Smaller isolated populations",
+        "Reduced gene flow",
+        "Higher extinction risk"
+      ],
+      "terms": [
+        {
+          "term": "Genetic diversity",
+          "definition": "Variation in genes or alleles within or among populations."
+        },
+        {
+          "term": "Species richness",
+          "definition": "Number of different species in a defined area."
+        },
+        {
+          "term": "Ex situ conservation",
+          "definition": "Conservation of organisms outside their natural habitats."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-3-mis-1",
+          "claim": "Species richness alone measures every dimension of biodiversity.",
+          "answer": false,
+          "explanation": "Evenness, genetic variation and ecosystem diversity also matter."
+        },
+        {
+          "id": "e-3-mis-2",
+          "claim": "Ecological corridors can improve connectivity but may have drawbacks.",
+          "answer": true,
+          "explanation": "They can facilitate movement yet also spread disturbance or disease."
+        }
+      ],
+      "application": "Compare in situ and ex situ strategies for a named threatened species."
+    },
+    {
+      "id": "e-4",
+      "summary": "Water cycles through stores and transfers. Human withdrawals, land-use change and pollution alter water quantity and quality. Sustainable freshwater and aquatic food systems require managing demand, catchments and ecosystems.",
+      "map": [
+        "Nutrient loading",
+        "Algal production rises",
+        "Decomposition increases",
+        "Dissolved oxygen declines"
+      ],
+      "terms": [
+        {
+          "term": "Biochemical oxygen demand",
+          "definition": "Oxygen consumed by microorganisms decomposing organic matter under specified conditions."
+        },
+        {
+          "term": "Aquifer",
+          "definition": "Permeable geological formation storing and transmitting groundwater."
+        },
+        {
+          "term": "Water treatment",
+          "definition": "Processes used to remove contaminants and improve water quality."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-4-mis-1",
+          "claim": "Nitrate directly consumes dissolved oxygen in eutrophication.",
+          "answer": false,
+          "explanation": "Aerobic decomposition of organic matter is a key oxygen-consuming process."
+        },
+        {
+          "id": "e-4-mis-2",
+          "claim": "Groundwater use can exceed natural recharge.",
+          "answer": true,
+          "explanation": "Persistent imbalance reduces groundwater storage."
+        }
+      ],
+      "application": "Evaluate a catchment intervention using water-quality evidence and stakeholder impacts."
+    },
+    {
+      "id": "e-5",
+      "summary": "Soils are dynamic systems involving mineral matter, organic matter, air, water and organisms. Farming modifies nutrient cycling, soil structure and erosion. Sustainable food production balances yields with ecological and social consequences.",
+      "map": [
+        "Vegetation removal",
+        "Rainfall impact and runoff",
+        "Topsoil erosion",
+        "Declining fertility"
+      ],
+      "terms": [
+        {
+          "term": "Soil organic matter",
+          "definition": "Organic material in soil from living and decomposing organisms."
+        },
+        {
+          "term": "Salinisation",
+          "definition": "Accumulation of soluble salts in soil."
+        },
+        {
+          "term": "Crop rotation",
+          "definition": "Growing different crops sequentially on the same land."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-5-mis-1",
+          "claim": "High crop yield always indicates sustainable agriculture.",
+          "answer": false,
+          "explanation": "Yield alone ignores soil degradation, pollution, water use and long-term viability."
+        },
+        {
+          "id": "e-5-mis-2",
+          "claim": "Vegetation cover can reduce soil erosion.",
+          "answer": true,
+          "explanation": "Cover intercepts rainfall, binds soil and slows runoff."
+        }
+      ],
+      "application": "Compare agricultural practices using yield, erosion and water demand."
+    },
+    {
+      "id": "e-6",
+      "summary": "Atmospheric circulation redistributes energy. Greenhouse gases affect the outgoing longwave energy balance. Feedbacks, mitigation and adaptation influence climate outcomes; ozone depletion is a distinct atmospheric issue.",
+      "map": [
+        "Greenhouse gas increase",
+        "Outgoing energy initially decreases",
+        "Warming",
+        "Climate impacts and feedbacks"
+      ],
+      "terms": [
+        {
+          "term": "Albedo",
+          "definition": "Fraction of incoming shortwave radiation reflected by a surface."
+        },
+        {
+          "term": "Stratospheric ozone",
+          "definition": "Ozone in the stratosphere that absorbs harmful ultraviolet radiation."
+        },
+        {
+          "term": "Carbon sink",
+          "definition": "Reservoir or process absorbing more carbon than it releases over a specified period."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-6-mis-1",
+          "claim": "The ozone hole is the main cause of global warming.",
+          "answer": false,
+          "explanation": "Ozone depletion and enhanced greenhouse warming involve different mechanisms."
+        },
+        {
+          "id": "e-6-mis-2",
+          "claim": "Melting snow may amplify warming by lowering albedo.",
+          "answer": true,
+          "explanation": "Darker surfaces generally absorb more incident shortwave radiation."
+        }
+      ],
+      "application": "Compare mitigation and adaptation for a named place and explain their limits."
+    },
+    {
+      "id": "e-7",
+      "summary": "Natural resources may be renewable or non-renewable depending on replenishment rates. Energy and waste strategies involve lifecycle impacts, access and trade-offs. Consumption can exceed regenerative capacity.",
+      "map": [
+        "Resource extraction",
+        "Production and consumption",
+        "Waste and emissions",
+        "Prevention, reuse and recycling"
+      ],
+      "terms": [
+        {
+          "term": "Non-renewable resource",
+          "definition": "Resource not replenished on a timescale relevant to human use."
+        },
+        {
+          "term": "Life-cycle assessment",
+          "definition": "Evaluation of impacts across a product's life stages."
+        },
+        {
+          "term": "Recycling",
+          "definition": "Processing used materials into new materials or products."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-7-mis-1",
+          "claim": "Renewable resources cannot be depleted.",
+          "answer": false,
+          "explanation": "Harvest or use can exceed renewal."
+        },
+        {
+          "id": "e-7-mis-2",
+          "claim": "Waste prevention generally avoids impacts that recycling still incurs.",
+          "answer": true,
+          "explanation": "Prevention can avoid production, collection and processing."
+        }
+      ],
+      "application": "Compare two energy or waste strategies using lifecycle and social criteria."
+    },
+    {
+      "id": "e-8",
+      "summary": "Population change and urban systems alter resource flows, pollution and land use. Urban planning can reduce some impacts and improve wellbeing, but environmental burdens and benefits are unevenly distributed.",
+      "map": [
+        "Population and consumption grow",
+        "Urban material and energy flows rise",
+        "Waste and pollution increase",
+        "Planning and demand management"
+      ],
+      "terms": [
+        {
+          "term": "Population growth rate",
+          "definition": "Rate of population change over a specified period."
+        },
+        {
+          "term": "Temperature inversion",
+          "definition": "Atmospheric condition where temperature increases with height over a layer."
+        },
+        {
+          "term": "Green infrastructure",
+          "definition": "Network of vegetation and natural features providing ecosystem services."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-8-mis-1",
+          "claim": "Lower waste per person always reduces total municipal waste.",
+          "answer": false,
+          "explanation": "Population growth can offset per-capita improvements."
+        },
+        {
+          "id": "e-8-mis-2",
+          "claim": "Temperature inversions can trap pollutants near the surface.",
+          "answer": true,
+          "explanation": "Stable layering reduces vertical mixing."
+        }
+      ],
+      "application": "Compare urban sustainability strategies using total and per-capita resource indicators."
+    },
+    {
+      "id": "e-law",
+      "summary": "Environmental law establishes duties, limits and rights through domestic and international instruments. Effectiveness depends on monitoring, enforcement, institutional capacity and stakeholder cooperation.",
+      "map": [
+        "Law establishes obligations",
+        "Monitoring detects non-compliance",
+        "Enforcement changes incentives",
+        "Behaviour and impacts may change"
+      ],
+      "terms": [
+        {
+          "term": "Polluter pays principle",
+          "definition": "Principle that polluters should bear the costs of pollution prevention or control."
+        },
+        {
+          "term": "Enforcement",
+          "definition": "Actions ensuring compliance with legal obligations."
+        },
+        {
+          "term": "Precautionary principle",
+          "definition": "Approach supporting protective action despite scientific uncertainty where serious harm is plausible."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-law-mis-1",
+          "claim": "Passing a law guarantees environmental improvement.",
+          "answer": false,
+          "explanation": "Implementation, enforcement, incentives and external factors matter."
+        },
+        {
+          "id": "e-law-mis-2",
+          "claim": "International agreements may depend on domestic implementation.",
+          "answer": true,
+          "explanation": "Legal obligations and enforcement vary across governance systems."
+        }
+      ],
+      "application": "Evaluate a named environmental law using evidence of implementation and outcomes."
+    },
+    {
+      "id": "e-econ",
+      "summary": "Environmental and ecological economics examine costs, incentives, ecosystem services and limits to growth. Pricing can alter behaviour, but non-market values, distribution and ecological thresholds matter.",
+      "map": [
+        "Unpriced pollution",
+        "External costs imposed",
+        "Tax or cap changes incentives",
+        "Behaviour may reduce emissions"
+      ],
+      "terms": [
+        {
+          "term": "Internalisation",
+          "definition": "Incorporating external costs or benefits into decision-making."
+        },
+        {
+          "term": "Ecosystem services",
+          "definition": "Benefits people obtain from ecosystems."
+        },
+        {
+          "term": "Opportunity cost",
+          "definition": "Value of the best alternative forgone."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-econ-mis-1",
+          "claim": "A pollution tax guarantees pollution falls to a sustainable level.",
+          "answer": false,
+          "explanation": "Effectiveness depends on tax level, behaviour, alternatives and enforcement."
+        },
+        {
+          "id": "e-econ-mis-2",
+          "claim": "Market prices may omit ecological and social costs.",
+          "answer": true,
+          "explanation": "Externalities and non-market values can remain unpriced."
+        }
+      ],
+      "application": "Compare an economic instrument and regulation, considering equity and ecological limits."
+    },
+    {
+      "id": "e-eth",
+      "summary": "Environmental ethics examines moral relationships between people, other living organisms and ecosystems. Decisions involve competing values, justice, rights and responsibilities across generations.",
+      "map": [
+        "Environmental decision",
+        "Stakeholder values and rights",
+        "Trade-offs and distribution",
+        "Ethically justified response"
+      ],
+      "terms": [
+        {
+          "term": "Biocentrism",
+          "definition": "Ethical view recognising intrinsic value in living organisms."
+        },
+        {
+          "term": "Environmental justice",
+          "definition": "Fair distribution of environmental benefits and burdens, and meaningful participation."
+        },
+        {
+          "term": "Intergenerational equity",
+          "definition": "Fairness in opportunities and environmental conditions across generations."
+        }
+      ],
+      "checks": [
+        {
+          "id": "e-eth-mis-1",
+          "claim": "Anthropocentrism necessarily rejects all conservation.",
+          "answer": false,
+          "explanation": "Human-centred reasoning can support conservation for human benefits."
+        },
+        {
+          "id": "e-eth-mis-2",
+          "claim": "Environmental justice includes participation as well as distribution.",
+          "answer": true,
+          "explanation": "Procedural fairness concerns who has influence over decisions."
+        }
+      ],
+      "application": "Evaluate a conservation conflict from contrasting ethical perspectives."
+    }
+  ]
+}
