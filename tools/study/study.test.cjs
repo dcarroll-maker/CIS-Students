@@ -74,3 +74,14 @@ test("mock recovery retains deadline, validates paper fingerprint and ends expir
  const x={schema:1,attemptId:"mock-fixture",subject:"ess",level:"SL",paper:"Paper 1",chosen:{},essays:{},mode:"exam",started:start,deadline:start+3600000,fingerprint:M.fingerprint(p),answers:{[p.questions[0].id]:"Saved answer"},scores:{},flags:{},finished:false};
  assert.equal(M.restore(d,x,start+1000).answers[p.questions[0].id],"Saved answer");assert.equal(M.restore(d,x,start+3600001).finished,true);assert.throws(()=>M.restore(d,{...x,deadline:start+7200000},start+1000));assert.throws(()=>M.restore(d,{...x,fingerprint:"different"},start+1000));assert.equal(M.restore(d,{...x,mode:"practice"},start+7200000).finished,false);
 });
+
+test("alternate full mock collection matches every paper and possible option selection",()=>{
+ const M=require("./mock-core.js"),data=require("./mock-papers-b.json");
+ const combos=(a,n)=>n===0?[[]]:a.flatMap((v,i)=>combos(a.slice(i+1),n-1).map(r=>[v,...r]));
+ for(const subject of Object.keys(M.formats))for(const level of Object.keys(M.formats[subject]))for(const paper of Object.keys(M.formats[subject][level])){
+  const s=M.spec(data,subject,level,paper),c=s.choices[0];
+  for(const options of c?combos(c.options,c.count):[[]])for(let variant=0;variant<2;variant++){
+   const chosen=c?{[c.id]:options.map(o=>o.id)}:{},essays=Object.fromEntries(options.filter(o=>o.choices).map(o=>[o.id,o.choices[variant].id]));assert.equal(M.build(s,chosen,essays).marks,s.marks)
+  }
+ }
+});
