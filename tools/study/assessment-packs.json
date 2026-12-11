@@ -965,6 +965,211 @@
           "guidance": "Evaluate mitigation's global and delayed benefits, adaptation's local and near-term protection, costs, limits and maladaptation; apply specific examples and conclude on complementary roles. Holistic practice guidance, not official markband."
         }
       ]
+    },
+    {
+      "id": "geo-practice-heat",
+      "topic": "g-climate",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "title": "Urban heat and vulnerability",
+      "syllabus": "g-climate",
+      "stimulus": "Fictional case study and synthetic data for practice. Three neighbourhoods in a fictional city were surveyed on a single clear summer afternoon. Surface temperature is measured by satellite; it is not air temperature.",
+      "headers": [
+        "Neighbourhood",
+        "Tree canopy (%)",
+        "Surface temperature (°C)",
+        "Residents aged 65+ (%)"
+      ],
+      "rows": [
+        [
+          "A",
+          12,
+          41,
+          24
+        ],
+        [
+          "B",
+          30,
+          36,
+          14
+        ],
+        [
+          "C",
+          48,
+          32,
+          19
+        ]
+      ],
+      "questions": [
+        {
+          "id": "geo-practice-heat-1",
+          "command": "Calculate",
+          "marks": 2,
+          "prompt": "Calculate the difference in surface temperature between neighbourhoods A and C.",
+          "guidance": "41 − 32 = 9°C; award 1 for working and 1 for answer."
+        },
+        {
+          "id": "geo-practice-heat-2",
+          "command": "Describe",
+          "marks": 2,
+          "prompt": "Describe the relationship between canopy cover and surface temperature.",
+          "guidance": "Negative association (1), with a quantified comparison such as 12% and 41°C versus 48% and 32°C (1)."
+        },
+        {
+          "id": "geo-practice-heat-3",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two reasons why older residents may be more vulnerable during extreme heat events.",
+          "guidance": "Credit two developed mechanisms, e.g. reduced physiological thermoregulation increases risk; mobility limitations or isolation may restrict access to cooling or assistance. Do not assume all older people are equally vulnerable."
+        }
+      ]
+    },
+    {
+      "id": "geo-practice-mobility",
+      "topic": "g-g",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "title": "Urban transport accessibility",
+      "syllabus": "g-g",
+      "stimulus": "Fictional case study and synthetic data for practice. Comparable fictional neighbourhoods have different public transport provision. Surveyed households report typical travel times.",
+      "headers": [
+        "Neighbourhood",
+        "Distance to rail station (km)",
+        "Median commute (min)",
+        "Public transport share (%)"
+      ],
+      "rows": [
+        [
+          "P",
+          0.4,
+          24,
+          72
+        ],
+        [
+          "Q",
+          1.5,
+          36,
+          56
+        ],
+        [
+          "R",
+          3.1,
+          51,
+          39
+        ]
+      ],
+      "questions": [
+        {
+          "id": "geo-practice-mobility-1",
+          "command": "Describe",
+          "marks": 2,
+          "prompt": "Describe the spatial relationship between distance to rail and commute time.",
+          "guidance": "Positive association; use a paired numerical comparison."
+        },
+        {
+          "id": "geo-practice-mobility-2",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two reasons why distance alone may not determine accessibility.",
+          "guidance": "Service frequency or interchange quality affects total travel time; terrain, walking network, affordability or disability may affect actual access. Two linked explanations."
+        },
+        {
+          "id": "geo-practice-mobility-3",
+          "command": "Evaluate",
+          "marks": 10,
+          "prompt": "Evaluate the effectiveness of transport-oriented development in reducing urban inequalities.",
+          "guidance": "Original extended practice: assess housing and transport access, affordability, displacement, land-use concentration and environmental effects. Use named relevant examples and a reasoned judgement. Treat synthetic data as context only; no official IB markband is implied."
+        }
+      ]
+    },
+    {
+      "id": "ess-practice-soil",
+      "topic": "e-5",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "title": "Soil cover and erosion",
+      "syllabus": "e-5",
+      "stimulus": "Fictional case study and synthetic data for practice. Equal-area experimental plots receive the same amount of simulated rainfall. Soil mass is measured after drying.",
+      "headers": [
+        "Plot",
+        "Ground cover (%)",
+        "Runoff (L)",
+        "Dry sediment (g)"
+      ],
+      "rows": [
+        [
+          "Bare",
+          0,
+          8,
+          320
+        ],
+        [
+          "Partial",
+          50,
+          5,
+          140
+        ],
+        [
+          "Dense",
+          90,
+          2,
+          25
+        ]
+      ],
+      "questions": [
+        {
+          "id": "ess-practice-soil-1",
+          "command": "Calculate",
+          "marks": 2,
+          "prompt": "Calculate the percentage reduction in sediment mass from the bare to the dense plot.",
+          "guidance": "(320 − 25)/320 × 100 = 92.1875%, approximately 92.2%; method and answer."
+        },
+        {
+          "id": "ess-practice-soil-2",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how vegetation cover may reduce soil erosion.",
+          "guidance": "Canopy/litter reduces raindrop impact and detachment; roots bind soil or infiltration reduces runoff and transport. Credit two developed causal explanations."
+        },
+        {
+          "id": "ess-practice-soil-3",
+          "command": "Evaluate",
+          "marks": 4,
+          "prompt": "Evaluate the validity of using these results to recommend a regional farming strategy.",
+          "guidance": "Controls strengthen the comparison; no replication or variation in soil, slope, rainfall and management limits external validity; weigh practical costs and recommend further trials."
+        }
+      ]
+    },
+    {
+      "id": "ess-practice-urban-water",
+      "topic": "e-8",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2",
+      "title": "Urban water demand and ecological economics",
+      "syllabus": "e-8",
+      "stimulus": "Fictional case study and synthetic data for practice. A fictional city is considering progressive tariffs and subsidies for water-saving equipment.",
+      "headers": [],
+      "rows": [],
+      "questions": [
+        {
+          "id": "ess-practice-urban-water-1",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how a progressive water tariff could influence household demand and address resource scarcity.",
+          "guidance": "Higher marginal price at high consumption encourages conservation; lower demand reduces abstraction or infrastructure pressure; response depends on elasticity, metering and alternatives. Credit linked mechanisms."
+        },
+        {
+          "id": "ess-practice-urban-water-2",
+          "command": "Discuss",
+          "marks": 9,
+          "prompt": "Discuss the environmental, economic and ethical implications of using water prices to manage urban demand.",
+          "guidance": "Consider scarcity and external costs, affordability of basic needs, unequal capacity to invest, revenue for conservation and complementary measures. Use appropriate ESS concepts, examples and a supported conclusion; original holistic practice guidance."
+        }
+      ]
     }
   ]
 }
