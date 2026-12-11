@@ -1,59 +1,190 @@
 {
   "schema": 1,
-  "updated": "2026-12-10T10:32:25.591491+00:00",
+  "updated": "2026-12-11T06:53:55.910407+00:00",
   "sources": [
     {
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 12
+      "count": 13
     },
     {
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "ok": true,
-      "count": 4
+      "count": 1
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 13
+      "count": 17
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/global-development/rss",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/world/rss",
       "ok": true,
-      "count": 2
+      "count": 6
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "count": 0
     },
     {
       "name": "NASA Earth Observatory",
       "feed": "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
       "ok": false,
       "count": 0
+    },
+    {
+      "name": "The Guardian",
+      "feed": "https://www.theguardian.com/travel/rss",
+      "ok": true,
+      "count": 3
+    },
+    {
+      "name": "The Guardian",
+      "feed": "https://www.theguardian.com/world/earthquakes/rss",
+      "ok": true,
+      "count": 16
+    },
+    {
+      "name": "The Guardian",
+      "feed": "https://www.theguardian.com/environment/conservation/rss",
+      "ok": true,
+      "count": 7
     }
   ],
   "articles": [
     {
-      "title": "‘Doll’s heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
+      "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
+      "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "source": "The Guardian",
+      "date": "2026-12-11T06:16:00+00:00",
+      "topics": [
+        "g-b",
+        "g-d"
+      ]
+    },
+    {
+      "title": "Figs and night-time gardening in vogue as climate heats up, says RHS",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/figs-night-time-gardening-climate-heats-royal-horticultural-society",
+      "source": "The Guardian",
+      "date": "2026-12-11T05:01:47+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Fossil fuel industry banned from recruitment fairs at one in eight UK universities",
+      "url": "https://www.theguardian.com/education/2026/dec/11/fossil-fuel-industry-recruitment-fairs-uk-universities",
+      "source": "The Guardian",
+      "date": "2026-12-11T05:00:50+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+      "url": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o",
+      "source": "BBC News",
+      "date": "2026-12-11T04:17:38+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "India-Bangladesh water treaty set to expire with no deal in sight",
+      "url": "https://www.bbc.co.uk/news/articles/cm62p1xjx365o",
+      "source": "BBC News",
+      "date": "2026-12-11T00:42:04+00:00",
+      "topics": [
+        "e-law"
+      ]
+    },
+    {
+      "title": "This nut could survive anything. Why are its crops coming up empty in California?",
+      "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/09/pistachio-trees-struggling-california",
+      "source": "The Guardian",
+      "date": "2026-12-10T15:00:31+00:00",
+      "topics": [
+        "e-5"
+      ]
+    },
+    {
+      "title": "Trump administration suspends funding to California coastal commission amid SpaceX dispute",
+      "url": "https://www.theguardian.com/us-news/2026/dec/10/trump-california-coastal-commission-funding",
+      "source": "The Guardian",
+      "date": "2026-12-10T13:30:28+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "The future of weed killing features AI, lasers and maybe a huge reduction in pesticides",
+      "url": "https://www.theguardian.com/environment/2026/dec/10/ai-lasers-robots-weed-killing-pesticides",
+      "source": "The Guardian",
+      "date": "2026-12-10T13:00:28+00:00",
+      "topics": [
+        "e-5"
+      ]
+    },
+    {
+      "title": "Mining the holy mountain: Ecuadorians fight to save their sacred lands",
+      "url": "https://www.theguardian.com/global-development/2026/dec/10/mining-the-holy-mountain-ecuadorians-fight-to-save-their-sacred-lands",
+      "source": "The Guardian",
+      "date": "2026-12-10T13:00:27+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Weaponisation of hunger in Sudan war is ‘affront to humanity’, says UK minister",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "source": "The Guardian",
+      "date": "2026-12-10T12:00:27+00:00",
+      "topics": [
+        "g-f"
+      ]
+    },
+    {
+      "title": "Tax rebates to help councils clear up illegal waste sites",
+      "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo",
+      "source": "BBC News",
+      "date": "2026-12-10T11:10:54+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "Chileans turn on far-right president who took power after election landslide",
+      "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
+      "source": "The Guardian",
+      "date": "2026-12-10T11:00:26+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "‘Dolls’ heads are weirdly common’: the man who spent seven years touring Portugal’s coast picking up plastic",
       "url": "https://www.theguardian.com/environment/2026/dec/10/walked-portugal-coastline-plastic-andreas-noe-trash-traveller",
       "source": "The Guardian",
       "date": "2026-12-10T05:00:18+00:00",
@@ -314,6 +445,15 @@
       ]
     },
     {
+      "title": "Wales drops green power target as part of new energy strategy",
+      "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no",
+      "source": "BBC News",
+      "date": "2026-12-08T15:38:14+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
       "title": "World News in Brief: First UN youth townhall, Security Council adopts tool to protect healthcare in wars, condemns terrorist attacks in Pakistan",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168955",
       "source": "UN News",
@@ -378,6 +518,15 @@
         "g-climate",
         "g-a",
         "e-4"
+      ]
+    },
+    {
+      "title": "Salmon-farming firms in Scotland accused of using legal ‘bullyboy tactics’",
+      "url": "https://www.theguardian.com/environment/2026/dec/07/salmon-fish-farming-multinationals-scotland-accused-using-legal-bullyboy-tactics",
+      "source": "The Guardian",
+      "date": "2026-12-07T15:00:26+00:00",
+      "topics": [
+        "e-5"
       ]
     },
     {
@@ -497,6 +646,15 @@
       ]
     },
     {
+      "title": "World’s largest wildlife bridge opens in Los Angeles – video",
+      "url": "https://www.theguardian.com/us-news/video/2026/dec/03/worlds-largest-wildlife-bridge-opens-in-los-angeles-video",
+      "source": "The Guardian",
+      "date": "2026-12-03T18:09:06+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
       "title": "The project mapping out NI's coastlines for future generations",
       "url": "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo",
       "source": "BBC News",
@@ -521,6 +679,24 @@
       "url": "https://www.theguardian.com/environment/2026/dec/03/why-norways-retailers-are-picking-up-the-tab-for-coastal-cleanups-in-one-of-the-most-remote-places-in-the-world",
       "source": "The Guardian",
       "date": "2026-12-03T10:00:47+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "Australian outback land to become vast wildlife sanctuary after UK-based family’s donation",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/02/australian-outback-wooleen-station-wildlife-sanctuary-donation",
+      "source": "The Guardian",
+      "date": "2026-12-02T19:00:28+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Scenic California coastal road to be pushed inland before it’s swallowed by rising Pacific",
+      "url": "https://www.theguardian.com/us-news/2026/dec/02/california-coastal-road-santa-cruz-pacific",
+      "source": "The Guardian",
+      "date": "2026-12-02T13:00:31+00:00",
       "topics": [
         "g-b"
       ]
@@ -566,6 +742,24 @@
       ]
     },
     {
+      "title": "Magnitude 5 earthquake hits LA area and triggers more than 40 aftershocks",
+      "url": "https://www.theguardian.com/us-news/2026/nov/28/los-angeles-earthquake",
+      "source": "The Guardian",
+      "date": "2026-11-29T00:12:00+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Walking the Wirral Way: winter birdwatching and coastal history on the Dee estuary",
+      "url": "https://www.theguardian.com/travel/2026/nov/28/walking-wirral-way-winter-birdwatching-dee-estuary",
+      "source": "The Guardian",
+      "date": "2026-11-28T07:00:34+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
       "title": "How datacentres are driving an illegal mining rush in the Amazon ‘more devastating than gold’",
       "url": "https://www.theguardian.com/global-development/2026/nov/25/tin-cassiterite-brazil-amazon-illegal-mining-datacentres-evs",
       "source": "The Guardian",
@@ -582,6 +776,16 @@
       "date": "2026-11-23T06:00:49+00:00",
       "topics": [
         "g-res"
+      ]
+    },
+    {
+      "title": "Delhi devotees brave river pollution as Chhath festival celebrated across India - in pictures",
+      "url": "https://www.theguardian.com/world/gallery/2026/nov/18/chhath-festival-india-nepal-photos",
+      "source": "The Guardian",
+      "date": "2026-11-18T02:09:02+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
       ]
     },
     {
@@ -603,6 +807,15 @@
       ]
     },
     {
+      "title": "Trekking in Brazil’s Atlantic rainforests: ‘the day unfolds in a blaze of biodiversity’",
+      "url": "https://www.theguardian.com/travel/2026/nov/09/trekking-holiday-brazil-atlantic-rainforests-minas-gerais",
+      "source": "The Guardian",
+      "date": "2026-11-09T07:00:02+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
       "title": "‘Every day, someone loses a hand or a leg’: the brutal reality of India’s textile recycling industry",
       "url": "https://www.theguardian.com/global-development/2026/nov/06/india-textile-recycling-industry-workers-factories-accidents-safety-amputations",
       "source": "The Guardian",
@@ -621,6 +834,51 @@
       ]
     },
     {
+      "title": "People evacuate building in Tibet as powerful earthquake strikes – video",
+      "url": "https://www.theguardian.com/world/video/2026/oct/23/people-evacuate-building-in-tibet-as-powerful-earthquake-strikes-video",
+      "source": "The Guardian",
+      "date": "2026-10-23T10:29:30+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Magnitude-7 earthquake hits Tibet, killing at least 16 and destroying hundreds of homes",
+      "url": "https://www.theguardian.com/world/2026/oct/23/magnitude-7-earthquake-hits-china-tibet",
+      "source": "The Guardian",
+      "date": "2026-10-23T07:53:58+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Indonesia looks to mosque loudspeakers to double as earthquake warning systems",
+      "url": "https://www.theguardian.com/world/2026/oct/12/indonesia-earthquake-mosque-warning-systems-loundspeakers",
+      "source": "The Guardian",
+      "date": "2026-10-12T00:29:31+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Powerful 7.7-magnitude earthquake strikes Panama and triggers panic in capital",
+      "url": "https://www.theguardian.com/world/2026/oct/09/panama-earthquake",
+      "source": "The Guardian",
+      "date": "2026-10-10T00:13:15+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Magnitude 4.8 earthquake hits Victoria with tremors felt across Melbourne",
+      "url": "https://www.theguardian.com/world/2026/oct/02/magnitude-48-earthquake-hits-victoria-with-tremors-felt-across-melbourne",
+      "source": "The Guardian",
+      "date": "2026-10-03T00:23:49+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
       "title": "How cleaning up the air is speeding up global warming - and revealing a bigger problem",
       "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o",
       "source": "BBC News",
@@ -631,12 +889,104 @@
       ]
     },
     {
+      "title": "The Nepal and Tibet flood is a warning: melting snow and ice will bring more disasters around the world | Bill McGuire",
+      "url": "https://www.theguardian.com/commentisfree/2026/sep/01/nepal-tibet-flood-alaska-himalayas-andes-greenland-alps",
+      "source": "The Guardian",
+      "date": "2026-09-01T05:00:45+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Anger over slow pace of reconstruction in Italian town devastated by earthquake in 2016",
+      "url": "https://www.theguardian.com/world/2026/aug/23/italian-town-amatrice-marks-10-years-since-devastating-earthquake",
+      "source": "The Guardian",
+      "date": "2026-08-23T07:00:26+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
       "title": "Samira’s story: the Sudanese refugee who has known no peace since she was 10",
       "url": "https://www.theguardian.com/global-development/2026/aug/18/sudanese-refugee-samira-war-injury",
       "source": "The Guardian",
       "date": "2026-08-18T10:00:42+00:00",
       "topics": [
         "g-pop"
+      ]
+    },
+    {
+      "title": "Rescue teams search for survivors in Indonesia after powerful earthquake",
+      "url": "https://www.theguardian.com/world/2026/aug/16/rescue-teams-search-for-survivors-in-indonesia-after-powerful-earthquake",
+      "source": "The Guardian",
+      "date": "2026-08-16T03:57:34+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Powerful earthquake kills dozens in eastern Indonesia",
+      "url": "https://www.theguardian.com/world/2026/aug/15/indonesia-earthquake",
+      "source": "The Guardian",
+      "date": "2026-08-15T15:34:38+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "‘Every minute counts’ as rescuers race to find survivors after deadly Colombia earthquake",
+      "url": "https://www.theguardian.com/world/2026/aug/11/colombia-earthquake-dead-amid-hunt-for-survivors",
+      "source": "The Guardian",
+      "date": "2026-08-11T15:31:40+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Scores dead in Colombia after powerful earthquake strikes west of country",
+      "url": "https://www.theguardian.com/world/2026/aug/10/colombia-earthquake-cali-pereira-choco",
+      "source": "The Guardian",
+      "date": "2026-08-11T10:14:01+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "People flee as building collapses during earthquake in Colombia – video",
+      "url": "https://www.theguardian.com/world/video/2026/aug/10/people-flee-building-collapses-earthquake-colombia-city-video",
+      "source": "The Guardian",
+      "date": "2026-08-10T17:00:10+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Japan’s prime minister tours earthquake-hit sites as recovery efforts hampered by soaring temperatures",
+      "url": "https://www.theguardian.com/world/2026/aug/04/japan-earthquake-prime-minister-visit-recovery-heat-sanae-takaichi",
+      "source": "The Guardian",
+      "date": "2026-08-04T00:59:38+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Rockfall hits Italian city after earthquake in Naples – video",
+      "url": "https://www.theguardian.com/world/video/2026/aug/01/rockfall-hits-italian-city-after-earthquake-in-naples-video",
+      "source": "The Guardian",
+      "date": "2026-08-01T16:21:55+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "Dozens injured as earthquake hits near Naples in seismic swarm",
+      "url": "https://www.theguardian.com/world/2026/aug/01/scores-injured-as-earthquake-hits-near-naples-in-seismic-swarm",
+      "source": "The Guardian",
+      "date": "2026-08-01T13:49:15+00:00",
+      "topics": [
+        "g-d"
       ]
     },
     {
