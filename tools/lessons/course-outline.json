@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "revision": 0,
+  "courses": {
+    "year11": [
+      {
+        "title": "Population and resources",
+        "lessons": [
+          {
+            "id": "malthus-boserup",
+            "title": "Malthus vs Boserup",
+            "href": "geography/year-11/malthus-boserup/"
+          }
+        ]
+      }
+    ],
+    "geography": [],
+    "ess": []
+  }
+}
