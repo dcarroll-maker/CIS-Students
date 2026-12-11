@@ -4,7 +4,11 @@ on:
   push:
     branches: [main]
     paths:
-      - 'tools/lessons/usability*'
+      - 'tools/lessons/**'
+      - 'geography/**'
+      - 'ess/**'
+      - 'tools/gis/**'
+      - 'index.html'
       - 'tools/lessons/course-actions.js'
       - 'tools/news/**'
       - 'tools/study/**'
@@ -21,6 +25,8 @@ jobs:
     timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - name: Validate shared search index and internal destinations
+        run: node --test tools/lessons/search.test.cjs
       - name: Install browser test dependency
         run: npm install --prefix "$RUNNER_TEMP/cis-browser" --no-save --ignore-scripts playwright@1.51.1
       - name: Test learning-centre workflows
