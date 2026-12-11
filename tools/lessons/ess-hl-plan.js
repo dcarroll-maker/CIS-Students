@@ -1,4 +1,4 @@
-/* CIS ESS HL lesson planning directory — original teaching titles, not textbook text. */
+/* CIS ESS curriculum planning directory — original teaching titles, not textbook text. */
 (function(g){const plan={
   "schema": 1,
   "sourceNote": "Original flexible lesson bank aligned to the publicly available IB ESS guide (first assessment 2026). Number references are candidate alignments, not confirmation of every detailed understanding or application; review the current authorised guide and the exact textbook edition. Chapter labels use syllabus codes, not verified page numbers. The 90-hour HL increment includes 17 hours of lenses; integrate lenses into topic teaching and combine slots rather than teaching every slot separately.",
@@ -20,12 +20,18 @@
               "id": "ess-hl-1-3-01",
               "title": "Quantifying planetary boundaries and interpreting uncertainty",
               "syllabus": "Topic 1 · 1.3 · Quantifying planetary boundaries and interpreting uncertainty",
-              "kind": "Optional HL application of shared content",
-              "references": [],
+              "kind": "HL quantitative detail within shared statement",
+              "references": [
+                "1.3.19"
+              ],
               "minutes": 50,
               "textbookChapter": "1.3",
-              "mappingStatus": "Enrichment, not a separate required HL understanding",
-              "lensLinks": []
+              "mappingStatus": "Guide-number alignment — teacher review required",
+              "lensLinks": [
+                "a",
+                "b",
+                "c"
+              ]
             }
           ],
           "guideRange": null,
@@ -237,7 +243,7 @@
             {
               "id": "ess-hl-2-3-02",
               "title": "Limestone, shell formation and long-term carbon storage",
-              "syllabus": "Topic 2 · 2.3 · Carbonate chemistry and ocean carbon storage",
+              "syllabus": "Topic 2 · 2.3 · Limestone, shell formation and long-term carbon storage",
               "kind": "HL extension",
               "references": [
                 "2.3.13"
@@ -457,7 +463,7 @@
               ],
               "minutes": 50,
               "textbookChapter": "2.5",
-              "mappingStatus": "Guide-number alignment — teacher review required",
+              "mappingStatus": "Optional consolidation; 2.5.10 already included in the existing succession lesson",
               "lensLinks": [
                 "c"
               ]
@@ -795,7 +801,7 @@
             {
               "id": "ess-hl-4-1-01",
               "title": "Water properties, ocean carbon uptake and acidification",
-              "syllabus": "Topic 4 · 4.1 · Ocean water properties and carbon uptake",
+              "syllabus": "Topic 4 · 4.1 · Water properties, ocean carbon uptake and acidification",
               "kind": "HL extension",
               "references": [
                 "4.1.7",
@@ -1338,7 +1344,7 @@
             {
               "id": "ess-hl-5-2-01",
               "title": "Contrasting agriculture, soils and climate",
-              "syllabus": "Topic 5 · 5.2 · Sustainable agriculture and soil protection",
+              "syllabus": "Topic 5 · 5.2 · Contrasting agriculture, soils and climate",
               "kind": "HL extension",
               "references": [
                 "5.2.13"
@@ -1514,8 +1520,7 @@
               "syllabus": "Topic 6 · 6.2 · Climate observations, proxies and evidence",
               "kind": "HL extension",
               "references": [
-                "6.2.10",
-                "6.2.11"
+                "6.2.10"
               ],
               "minutes": 50,
               "textbookChapter": "6.2",
@@ -1532,6 +1537,7 @@
               "syllabus": "Topic 6 · 6.2 · Climate models and uncertainty",
               "kind": "HL extension",
               "references": [
+                "6.2.11",
                 "6.2.12"
               ],
               "minutes": 50,
@@ -2277,7 +2283,7 @@
             {
               "id": "ess-hl-hl-a-04",
               "title": "International courts, legal personhood and accountability",
-              "syllabus": "HL.a · Environmental impact assessment and legal accountability",
+              "syllabus": "HL.a · International courts, legal personhood and accountability",
               "kind": "HL extension",
               "references": [
                 "HL.a.10",
@@ -2337,7 +2343,7 @@
             {
               "id": "ess-hl-hl-b-02",
               "title": "Market failure, polluter pays and greenwashing",
-              "syllabus": "HL.b · Natural capital, ecosystem services and externalities",
+              "syllabus": "HL.b · Market failure, polluter pays and greenwashing",
               "kind": "HL extension",
               "references": [
                 "HL.b.3",
@@ -2408,7 +2414,7 @@
             {
               "id": "ess-hl-hl-b-07",
               "title": "Ecological economics, ecosystem valuation, degrowth and circular models",
-              "syllabus": "HL.b · Ecological economics, circular economy and alternative indicators",
+              "syllabus": "HL.b · Ecological economics, ecosystem valuation, degrowth and circular models",
               "kind": "HL extension",
               "references": [
                 "HL.b.9",
@@ -2532,5 +2538,401 @@
   ],
   "recommendedExtraHours": 90,
   "recommendedLensHours": 17,
-  "mappingReview": "Guide-number alignment draft; confirm current authorised guide, teaching depth and textbook pages."
+  "mappingReview": "Guide-number alignment draft; confirm current authorised guide, teaching depth and textbook pages.",
+  "sharedGroups": [
+    {
+      "group": "1",
+      "title": "Foundation",
+      "units": [
+        {
+          "code": "1.1",
+          "title": "Perspectives",
+          "sharedRange": [
+            1,
+            10
+          ],
+          "hlDetails": [],
+          "separateHL": null
+        },
+        {
+          "code": "1.2",
+          "title": "Systems",
+          "sharedRange": [
+            1,
+            18
+          ],
+          "hlDetails": [],
+          "separateHL": null
+        },
+        {
+          "code": "1.3",
+          "title": "Sustainability",
+          "sharedRange": [
+            1,
+            21
+          ],
+          "hlDetails": [
+            "1.3.19 quantitative analysis"
+          ],
+          "separateHL": null
+        }
+      ]
+    },
+    {
+      "group": "2",
+      "title": "Ecology",
+      "units": [
+        {
+          "code": "2.1",
+          "title": "Individuals, populations, communities and ecosystems",
+          "sharedRange": [
+            1,
+            25
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            26,
+            30
+          ]
+        },
+        {
+          "code": "2.2",
+          "title": "Energy and biomass in ecosystems",
+          "sharedRange": [
+            1,
+            20
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            21,
+            29
+          ]
+        },
+        {
+          "code": "2.3",
+          "title": "Biogeochemical cycles",
+          "sharedRange": [
+            1,
+            11
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            12,
+            25
+          ]
+        },
+        {
+          "code": "2.4",
+          "title": "Climate and biomes",
+          "sharedRange": [
+            1,
+            7
+          ],
+          "hlDetails": [
+            "2.4.6 thermohaline detail"
+          ],
+          "separateHL": [
+            8,
+            13
+          ]
+        },
+        {
+          "code": "2.5",
+          "title": "Zonation, succession and change in ecosystems",
+          "sharedRange": [
+            1,
+            8
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            9,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "group": "3",
+      "title": "Biodiversity and conservation",
+      "units": [
+        {
+          "code": "3.1",
+          "title": "Biodiversity and evolution",
+          "sharedRange": [
+            1,
+            9
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            10,
+            19
+          ]
+        },
+        {
+          "code": "3.2",
+          "title": "Human impact on biodiversity",
+          "sharedRange": [
+            1,
+            7
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            8,
+            13
+          ]
+        },
+        {
+          "code": "3.3",
+          "title": "Conservation and regeneration",
+          "sharedRange": [
+            1,
+            9
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            10,
+            14
+          ]
+        }
+      ]
+    },
+    {
+      "group": "4",
+      "title": "Water",
+      "units": [
+        {
+          "code": "4.1",
+          "title": "Water systems",
+          "sharedRange": [
+            1,
+            6
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            7,
+            14
+          ]
+        },
+        {
+          "code": "4.2",
+          "title": "Water access, use and security",
+          "sharedRange": [
+            1,
+            8
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            9,
+            19
+          ]
+        },
+        {
+          "code": "4.3",
+          "title": "Aquatic food production systems",
+          "sharedRange": [
+            1,
+            10
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            11,
+            16
+          ]
+        },
+        {
+          "code": "4.4",
+          "title": "Water pollution",
+          "sharedRange": [
+            1,
+            8
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            9,
+            17
+          ]
+        }
+      ]
+    },
+    {
+      "group": "5",
+      "title": "Land",
+      "units": [
+        {
+          "code": "5.1",
+          "title": "Soil",
+          "sharedRange": [
+            1,
+            14
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            15,
+            21
+          ]
+        },
+        {
+          "code": "5.2",
+          "title": "Agriculture and food",
+          "sharedRange": [
+            1,
+            12
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            13,
+            20
+          ]
+        }
+      ]
+    },
+    {
+      "group": "6",
+      "title": "Atmosphere and climate change",
+      "units": [
+        {
+          "code": "6.1",
+          "title": "Introduction to the atmosphere",
+          "sharedRange": [
+            1,
+            4
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            5,
+            9
+          ]
+        },
+        {
+          "code": "6.2",
+          "title": "Climate change: causes and impact",
+          "sharedRange": [
+            1,
+            9
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            10,
+            15
+          ]
+        },
+        {
+          "code": "6.3",
+          "title": "Climate change: mitigation and adaptation",
+          "sharedRange": [
+            1,
+            5
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            6,
+            14
+          ]
+        },
+        {
+          "code": "6.4",
+          "title": "Stratospheric ozone",
+          "sharedRange": [
+            1,
+            9
+          ],
+          "hlDetails": [
+            "6.4.6 ozone equations"
+          ],
+          "separateHL": [
+            10,
+            13
+          ]
+        }
+      ]
+    },
+    {
+      "group": "7",
+      "title": "Natural resources",
+      "units": [
+        {
+          "code": "7.1",
+          "title": "Natural resources: uses and management",
+          "sharedRange": [
+            1,
+            11
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            12,
+            21
+          ]
+        },
+        {
+          "code": "7.2",
+          "title": "Energy sources: uses and management",
+          "sharedRange": [
+            1,
+            6
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            7,
+            10
+          ]
+        },
+        {
+          "code": "7.3",
+          "title": "Solid waste",
+          "sharedRange": [
+            1,
+            9
+          ],
+          "hlDetails": [],
+          "separateHL": null
+        }
+      ]
+    },
+    {
+      "group": "8",
+      "title": "Human populations and urban systems",
+      "units": [
+        {
+          "code": "8.1",
+          "title": "Human populations",
+          "sharedRange": [
+            1,
+            8
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            9,
+            12
+          ]
+        },
+        {
+          "code": "8.2",
+          "title": "Urban systems and urban planning",
+          "sharedRange": [
+            1,
+            10
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            11,
+            13
+          ]
+        },
+        {
+          "code": "8.3",
+          "title": "Urban air pollution",
+          "sharedRange": [
+            1,
+            7
+          ],
+          "hlDetails": [],
+          "separateHL": [
+            8,
+            11
+          ]
+        }
+      ]
+    }
+  ],
+  "sharedScopeNote": "Shared reference ranges and HL-only ranges are based on the publicly accessible first-assessment-2026 guide. Existing legacy materials need content-by-content review before a strand is marked taught or fully covered. HL-only details inside shared statements must be separated in teaching."
 };if(typeof module!=="undefined"&&module.exports)module.exports=plan;else g.CISHLPlan=plan;})(typeof globalThis!=="undefined"?globalThis:this);
