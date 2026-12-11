@@ -6,3 +6,14 @@
 (()=>{if(document.querySelector("script[data-cis-notes-module]"))return;const script=document.createElement("script");script.dataset.cisNotesModule="1";script.src=new URL("notes.js",document.currentScript.src).href;script.addEventListener("error",()=>{const host=document.querySelector("#cis-notes-root");if(host)host.textContent="Lesson Notes could not load. Refresh or use the Published Lesson Library."});document.head.append(script)})();
 
 (()=>{if(document.querySelector("script[data-cis-published-data]"))return;const script=document.createElement("script");script.dataset.cisPublishedData="1";script.src=new URL("published-data.js",document.currentScript.src).href;document.head.append(script)})();
+
+/* Keep syllabus expansion stable across native rerenders, without overriding search. */
+(()=>{"use strict";
+const subject=location.pathname.split("/").includes("ess")?"ess":"geography", key="cis:curriculum-open:v1:"+subject;
+let state={};try{state=JSON.parse(localStorage.getItem(key)||"{}")||{}}catch{}
+const seen=new WeakSet();
+function id(el){const labels=[];for(let p=el;p&&p.matches("details");p=p.parentElement?.closest(".cis-curriculum details")){const s=p.querySelector(":scope > summary");if(!s)break;const copy=s.cloneNode(true);copy.querySelectorAll(".cis-count").forEach(n=>n.remove());labels.unshift(copy.textContent.trim().replace(/\s+/g," "))}return labels.join(" / ")}
+function searching(){return [...document.querySelectorAll('input[type="search"]')].some(e=>e.getClientRects().length&&e.value.trim())}
+function apply(){for(const el of document.querySelectorAll(".cis-curriculum details")){if(seen.has(el))continue;seen.add(el);const k=id(el);if(!k)continue;let restoring=false;if(!searching()&&Object.hasOwn(state,k)&&el.open!==state[k]){restoring=true;el.open=state[k]}el.addEventListener("toggle",()=>{if(restoring){restoring=false;return}if(!el.isConnected||searching())return;state[k]=el.open;try{localStorage.setItem(key,JSON.stringify(state))}catch{}})}}
+apply();let pending=false;new MutationObserver(records=>{if(pending||!records.some(r=>r.addedNodes.length))return;pending=true;queueMicrotask(()=>{pending=false;apply()})}).observe(document.body,{childList:true,subtree:true});
+})();
