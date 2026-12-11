@@ -651,6 +651,320 @@
           "command": "Evaluate"
         }
       ]
+    },
+    {
+      "id": "ess-practice-wetland",
+      "topic": "e-3",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "title": "Urban wetland restoration",
+      "syllabus": "e-3",
+      "stimulus": "Fictional case study and synthetic data for practice. Three comparable plots were surveyed using equal effort.",
+      "headers": [
+        "Plot",
+        "Restored area (%)",
+        "Bird species richness",
+        "Nitrate (mg/L)"
+      ],
+      "rows": [
+        [
+          "A",
+          10,
+          8,
+          6
+        ],
+        [
+          "B",
+          45,
+          15,
+          4
+        ],
+        [
+          "C",
+          80,
+          23,
+          2
+        ]
+      ],
+      "questions": [
+        {
+          "id": "ess-practice-wetland-1",
+          "command": "Calculate",
+          "marks": 2,
+          "prompt": "Calculate the percentage increase in bird species richness from plot A to C.",
+          "guidance": "(23−8)/8 × 100 = 187.5%; one mark for correct working, one for answer."
+        },
+        {
+          "id": "ess-practice-wetland-2",
+          "command": "Describe",
+          "marks": 2,
+          "prompt": "Describe the relationship between restored area and nitrate concentration.",
+          "guidance": "Negative association; compare 10% and 6 mg/L with 80% and 2 mg/L."
+        },
+        {
+          "id": "ess-practice-wetland-3",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two ways restoration might increase species richness.",
+          "guidance": "Greater habitat diversity provides more niches; improved water quality reduces stress or supports prey. Award one mark for each mechanism and one for linked explanation."
+        },
+        {
+          "id": "ess-practice-wetland-4",
+          "command": "Evaluate",
+          "marks": 4,
+          "prompt": "Evaluate whether the evidence establishes restoration as the cause of higher richness.",
+          "guidance": "Consistent association and equal effort support hypothesis; only three plots, baseline absent, other variables uncontrolled. Credit supported judgement."
+        }
+      ]
+    },
+    {
+      "id": "ess-practice-energy",
+      "topic": "e-7",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "title": "Island electricity transition",
+      "syllabus": "e-7",
+      "stimulus": "Fictional case study and synthetic data for practice. Electricity supply remains 1,000 GWh annually. Emissions are from generation only.",
+      "headers": [
+        "Year",
+        "Renewable share (%)",
+        "Generation emissions (kt CO2)"
+      ],
+      "rows": [
+        [
+          2020,
+          20,
+          600
+        ],
+        [
+          2022,
+          35,
+          480
+        ],
+        [
+          2024,
+          50,
+          360
+        ],
+        [
+          2026,
+          65,
+          240
+        ]
+      ],
+      "questions": [
+        {
+          "id": "ess-practice-energy-1",
+          "command": "Calculate",
+          "marks": 2,
+          "prompt": "Calculate the percentage reduction in generation emissions between 2020 and 2026.",
+          "guidance": "(600−240)/600 ×100 =60%; method and answer."
+        },
+        {
+          "id": "ess-practice-energy-2",
+          "command": "Describe",
+          "marks": 2,
+          "prompt": "Describe the trend in renewable share.",
+          "guidance": "Increasing over time; 20% to 65%, an increase of 45 percentage points."
+        },
+        {
+          "id": "ess-practice-energy-3",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain two challenges of increasing variable renewable electricity supply.",
+          "guidance": "Intermittency creates mismatch with demand, requiring storage/flexible demand or backup; grid capacity or land/material demands can constrain expansion. Two developed points."
+        },
+        {
+          "id": "ess-practice-energy-4",
+          "command": "Evaluate",
+          "marks": 4,
+          "prompt": "Evaluate whether the data demonstrate that the transition is environmentally sustainable.",
+          "guidance": "Emissions decrease; but generation-only accounting omits lifecycle impacts, biodiversity, material extraction and waste. Consider trade-offs and reasoned judgement."
+        }
+      ]
+    },
+    {
+      "id": "ess-practice-law",
+      "topic": "e-law",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 1",
+      "title": "River basin regulation",
+      "syllabus": "e-law",
+      "stimulus": "Fictional case study and synthetic data for practice. A fictional basin introduces discharge permits and inspections in 2023. Sampling occurs annually at the same station.",
+      "headers": [
+        "Year",
+        "Inspections",
+        "Permit breaches",
+        "Mean phosphate (mg/L)"
+      ],
+      "rows": [
+        [
+          2022,
+          10,
+          8,
+          0.18
+        ],
+        [
+          2023,
+          25,
+          12,
+          0.17
+        ],
+        [
+          2024,
+          40,
+          10,
+          0.12
+        ],
+        [
+          2025,
+          50,
+          6,
+          0.08
+        ]
+      ],
+      "questions": [
+        {
+          "id": "ess-practice-law-1",
+          "command": "Calculate",
+          "marks": 2,
+          "prompt": "Calculate the percentage reduction in mean phosphate between 2022 and 2025.",
+          "guidance": "(0.18−0.08)/0.18 ×100 ≈55.6%; method and answer."
+        },
+        {
+          "id": "ess-practice-law-2",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain why recorded breaches might initially rise when enforcement increases.",
+          "guidance": "More inspections detect previously unnoticed breaches; reporting effort changes rather than necessarily more unlawful discharge. Also implementation lag or unequal compliance; credit developed explanation."
+        },
+        {
+          "id": "ess-practice-law-3",
+          "command": "Evaluate",
+          "marks": 6,
+          "prompt": "Evaluate the effectiveness of permits and enforcement in improving river quality.",
+          "guidance": "Consider declining phosphate and breaches after increased inspections; distinguish detection from actual compliance; assess agriculture, rainfall, other pollutants, enforcement capacity and baseline. Credit evidence, mechanisms, limits and justified judgement."
+        }
+      ]
+    },
+    {
+      "id": "ess-practice-econ",
+      "topic": "e-econ",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 1",
+      "title": "Waste charging and externalities",
+      "syllabus": "e-econ",
+      "stimulus": "Fictional case study and synthetic data for practice. Two fictional districts use different charging approaches. Districts have equal populations; illegal dumping reports may reflect reporting effort.",
+      "headers": [
+        "District",
+        "Residual waste kg/person/year",
+        "Recycling kg/person/year",
+        "Dumping reports"
+      ],
+      "rows": [
+        [
+          "A: flat fee",
+          180,
+          42,
+          25
+        ],
+        [
+          "B: pay by weight",
+          130,
+          70,
+          44
+        ]
+      ],
+      "questions": [
+        {
+          "id": "ess-practice-econ-1",
+          "command": "Calculate",
+          "marks": 2,
+          "prompt": "Calculate the difference in residual waste per person per year.",
+          "guidance": "180−130 = 50 kg/person/year; working and units."
+        },
+        {
+          "id": "ess-practice-econ-2",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how pay-by-weight charges may internalise a negative externality.",
+          "guidance": "Waste disposal creates external environmental costs; charge increases private cost and incentivises reduction or separation; price may not equal full social cost. Credit linked mechanism."
+        },
+        {
+          "id": "ess-practice-econ-3",
+          "command": "Discuss",
+          "marks": 6,
+          "prompt": "Discuss whether pay-by-weight charging is preferable to a flat fee.",
+          "guidance": "Use lower residual waste and higher recycling; increased reported dumping, equity and affordability, monitoring/admin costs and alternative explanations. Reach a conditional judgement."
+        }
+      ]
+    },
+    {
+      "id": "ess-practice-ethics",
+      "topic": "e-eth",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2",
+      "title": "Conservation and environmental ethics",
+      "syllabus": "e-eth",
+      "stimulus": "Fictional case study and synthetic data for practice. A fictional reserve considers a visitor cap to protect breeding habitat while local households depend on tourism.",
+      "headers": [],
+      "rows": [],
+      "questions": [
+        {
+          "id": "ess-practice-ethics-1",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how ecocentric and anthropocentric perspectives might lead to different views of a visitor cap.",
+          "guidance": "Ecocentric reasoning prioritises intrinsic value and ecosystem integrity; anthropocentric reasoning prioritises human welfare including livelihoods or ecosystem services. Credit two linked explanations; neither necessarily determines one policy."
+        },
+        {
+          "id": "ess-practice-ethics-2",
+          "command": "Discuss",
+          "marks": 9,
+          "prompt": "Discuss the ethical justification for restricting access to protect biodiversity in a protected area.",
+          "guidance": "Consider intrinsic value, welfare, distributional justice, local participation and intergenerational responsibility; weigh costs and benefits and alternatives such as zoning or seasonal restrictions. Holistic practice guidance: relevant concepts, supported argument and reasoned conclusion."
+        }
+      ]
+    },
+    {
+      "id": "ess-practice-climate",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "title": "Climate responses and feedback",
+      "syllabus": "e-6",
+      "stimulus": "Fictional case study and synthetic data for practice. An illustrative coastal community faces rising flood exposure and seeks lower greenhouse gas emissions.",
+      "headers": [],
+      "rows": [],
+      "questions": [
+        {
+          "id": "ess-practice-climate-1",
+          "command": "Explain",
+          "marks": 4,
+          "prompt": "Explain how a positive feedback involving ice and albedo can amplify warming.",
+          "guidance": "Warming reduces ice extent (1); darker surface exposed (1); lower albedo increases absorbed shortwave radiation (1); further warming amplifies initial change (1)."
+        },
+        {
+          "id": "ess-practice-climate-2",
+          "command": "Compare",
+          "marks": 4,
+          "prompt": "Compare mitigation and adaptation as responses to climate change.",
+          "guidance": "Both address climate risk and may require investment; mitigation reduces emissions or enhances sinks, adaptation reduces vulnerability to impacts. Award relevant paired similarities/differences as requested; accept appropriate examples."
+        },
+        {
+          "id": "ess-practice-climate-3",
+          "command": "Evaluate",
+          "marks": 9,
+          "prompt": "Evaluate the effectiveness of mitigation and adaptation in reducing climate-related risks.",
+          "guidance": "Evaluate mitigation's global and delayed benefits, adaptation's local and near-term protection, costs, limits and maladaptation; apply specific examples and conclude on complementary roles. Holistic practice guidance, not official markband."
+        }
+      ]
     }
   ]
 }
