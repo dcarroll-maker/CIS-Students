@@ -904,6 +904,111 @@
       ],
       "summary": "Compare satellite observations of post-eruption vegetation and consider how ecosystems recover following disturbance.",
       "curated": true
+    },
+    {
+      "source": "Dialogue Earth",
+      "url": "https://dialogue.earth/en/climate/chinas-south-south-climate-cooperation-came-to-the-fore-at-cop31/",
+      "date": "2026-11-23",
+      "title": "China and South–South climate cooperation",
+      "topics": [
+        "g-climate",
+        "g-power",
+        "g-dev",
+        "e-6",
+        "e-law"
+      ],
+      "place": "China and Global South",
+      "keywords": [
+        "climate diplomacy",
+        "COP31",
+        "international cooperation"
+      ],
+      "summary": "Examine how climate cooperation can alter the distribution of influence and resources between countries.",
+      "curated": true
+    },
+    {
+      "source": "Inside Climate News",
+      "url": "https://insideclimatenews.org/news/04122026/illinois-power-act-stalls/",
+      "date": "2026-12-04",
+      "title": "Illinois debates the water and energy impacts of data centres",
+      "topics": [
+        "g-res",
+        "g-g",
+        "e-4",
+        "e-7",
+        "e-law",
+        "e-econ"
+      ],
+      "place": "Illinois, United States",
+      "keywords": [
+        "data centres",
+        "energy security",
+        "water demand",
+        "regulation"
+      ],
+      "summary": "Evaluate a proposed regulatory response to resource demands and identify the competing stakeholders.",
+      "curated": true
+    },
+    {
+      "source": "Inside Climate News",
+      "url": "https://insideclimatenews.org/news/03122026/el-nino-weather-extremes/",
+      "date": "2026-12-03",
+      "title": "El Niño and global weather risks",
+      "topics": [
+        "g-climate",
+        "g-risk",
+        "e-6"
+      ],
+      "place": "Global",
+      "keywords": [
+        "El Niño",
+        "extreme weather",
+        "climate variability"
+      ],
+      "summary": "Distinguish a climate projection from an observation; compare the report with the original WMO evidence.",
+      "curated": true
+    },
+    {
+      "source": "Inside Climate News",
+      "url": "https://insideclimatenews.org/news/03122026/inside-clean-energy-thermal-batteries-data-centers/",
+      "date": "2026-12-03",
+      "title": "Thermal batteries and energy demand from data centres",
+      "topics": [
+        "g-res",
+        "g-power",
+        "e-7",
+        "e-6"
+      ],
+      "place": "United States",
+      "keywords": [
+        "energy storage",
+        "data centres",
+        "thermal batteries"
+      ],
+      "summary": "Consider the potential and constraints of energy storage in reducing fossil fuel dependence.",
+      "curated": true
+    },
+    {
+      "source": "Yale Environment 360",
+      "url": "https://e360.yale.edu/features/ethiopia-green-legacy-initiative",
+      "date": "2026-10-01",
+      "title": "Ethiopia's forest restoration programme",
+      "topics": [
+        "g-dev",
+        "e-2",
+        "e-3",
+        "e-5",
+        "e-6"
+      ],
+      "place": "Ethiopia",
+      "keywords": [
+        "reforestation",
+        "restoration",
+        "soil erosion",
+        "forest cover"
+      ],
+      "summary": "Compare planting targets with evidence of ecosystem recovery and consider how community participation affects outcomes.",
+      "curated": true
     }
   ]
 }
