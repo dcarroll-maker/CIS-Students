@@ -61,3 +61,11 @@ html body .sidebar nav[aria-label="Student navigation"]>button[data-tab],html bo
 
 /* Override the last legacy ESS selected-state rule, not just its text. */
 html body #v75-app #cis-ess-course-menu.v75-sidebar button.v75-nav-item:is(.active,[aria-current=page],[aria-current=true]){background:var(--cis-menu-accent)!important;color:white!important;font-weight:600!important}
+
+/* Research hub: topic and question choices first, supporting tools below. */
+html body .cis-research-first,html body #v75-app .cis-research-first{border:2px solid #702438!important;background:#faf5f7!important;padding:clamp(16px,3vw,26px)!important;border-radius:10px}
+html body .cis-research-first h2,html body #v75-app .cis-research-first h2{color:#702438!important;font:700 clamp(22px,3vw,30px)/1.25 system-ui,sans-serif}
+html body .cis-research-first .cis-research-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
+html body .cis-research-first article{background:white;border:1px solid #e6dce0;border-radius:8px;padding:16px;min-width:0}
+html body .cis-research-first .cis-research-btn,html body #v75-app .cis-research-first .cis-research-btn{display:block;background:#702438!important;color:white!important;text-decoration:none!important;padding:12px;border-radius:6px;font:600 14px/1.45 system-ui,sans-serif;text-align:center}
+html body .cis-research details>summary{cursor:pointer;color:#702438;font-weight:600}
