@@ -75,5 +75,40 @@
     "link": "Thus emissions regulation can reduce acid deposition, while recovery requires separate ecological evidence.",
     "source": "https://www.epa.gov/acidrain/acid-rain-program",
     "place": "United States · historical comparison"
+  },
+  {
+    "id": "hk-heat",
+    "title": "Hong Kong's annual temperature",
+    "anchor": "hk-annual-temperature",
+    "place": "Hong Kong · 2024 and 2025",
+    "evidence": "HKO reports an annual mean of 24.8°C in 2024 (1.3°C above the 1991–2020 normal) and 24.3°C in 2025 (0.8°C above normal).",
+    "limit": "Two annual values do not establish a long-term trend or isolate urban heat island effects. Use the full HKO time series and compare locations and seasons.",
+    "reasoning": "Warmer background conditions can increase heat exposure; urban surfaces and ventilation can modify local conditions. Exposure and vulnerability vary by housing, occupation and access to cooling.",
+    "link": "Thus adaptation to heat requires both climate evidence and local vulnerability assessments, rather than treating the annual mean as a measure of every resident's experience.",
+    "source": "https://www.hko.gov.hk/en/wxinfo/pastwx/2024/ywx2024.htm",
+    "secondary": "https://www.hko.gov.hk/en/wxinfo/pastwx/2025/ywx2025.htm"
+  },
+  {
+    "id": "hk-transport",
+    "title": "Hong Kong public transport",
+    "anchor": "hk-public-transport",
+    "place": "Hong Kong · 2025",
+    "evidence": "The Transport Department's Annual Transport Digest 2026 reports about 11.7 million public transport passenger journeys per day in 2025, broadly unchanged from 2024.",
+    "limit": "Passenger journeys are not unique passengers, modal share or avoided car trips. The total alone cannot establish an emissions reduction or equitable accessibility.",
+    "reasoning": "High-capacity rail and connected bus services can carry many travellers within a dense urban network. Accessibility, occupancy and energy sources influence the environmental effects.",
+    "link": "Thus accessible public transport can support urban sustainability, but patronage must be interpreted alongside mode share, emissions and distribution of access.",
+    "source": "https://www.td.gov.hk/mini_site/atd/2026/en/section5-1.html"
+  },
+  {
+    "id": "london-charge",
+    "title": "London congestion charging",
+    "anchor": "london-congestion-charge",
+    "place": "Central London · initial effect after February 2003",
+    "evidence": "London City Hall reports an initial 15% fall in circulating traffic and a 30% fall in congestion within the charging zone.",
+    "limit": "These refer to different indicators and the initial scheme effect, not present-day levels. Later traffic and delay depend on road capacity, demand and other policies.",
+    "reasoning": "Pricing road use increases the cost of car travel and can encourage changes in route, time, destination or mode. Alternatives and exemptions affect behavioural responses.",
+    "link": "Thus charging can reduce congestion where viable alternatives and appropriate design exist, but long-term effectiveness requires repeated monitoring and equity assessment.",
+    "source": "https://www.london.gov.uk/decisions/md2648-temporary-changes-congestion-charge",
+    "secondary": "https://www.london.gov.uk/decisions/md2397-amendments-congestion-charge-and-ultra-low-emission-zone"
   }
 ]
