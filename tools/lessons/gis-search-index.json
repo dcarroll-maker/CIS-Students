@@ -1,0 +1,909 @@
+[
+  {
+    "id": "SP.POP.TOTL",
+    "name": "Total population",
+    "unit": "people",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "opt-urban"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.POP.GROW",
+    "name": "Annual population growth",
+    "unit": "%",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "opt-urban"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EN.POP.DNST",
+    "name": "Population density",
+    "unit": "people/km²",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "opt-urban"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.DYN.TFRT.IN",
+    "name": "Total fertility rate",
+    "unit": "births per woman",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.DYN.CBRT.IN",
+    "name": "Crude birth rate",
+    "unit": "births per 1,000",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.DYN.CDRT.IN",
+    "name": "Crude death rate",
+    "unit": "deaths per 1,000",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.DYN.LE00.IN",
+    "name": "Life expectancy",
+    "unit": "years",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "opt-food",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.DYN.IMRT.IN",
+    "name": "Infant mortality",
+    "unit": "per 1,000 live births",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "opt-food",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.POP.0014.TO.ZS",
+    "name": "Population aged 0–14",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.POP.1564.TO.ZS",
+    "name": "Population aged 15–64",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.POP.65UP.TO.ZS",
+    "name": "Population aged 65+",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.POP.DPND",
+    "name": "Age dependency ratio",
+    "unit": "per 100 working-age people",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SM.POP.NETM",
+    "name": "Net migration",
+    "unit": "people",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SM.POP.RHCR.EA",
+    "name": "Refugees under the mandate of UNHCR · asylum country",
+    "unit": "people",
+    "source": "World Bank WDI · UNHCR mandate-only refugee statistics (definition differs from retired broader series)",
+    "topics": [
+      "core-pop",
+      "hl-risks"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SM.POP.RHCR.EO",
+    "name": "Refugees under the mandate of UNHCR · origin country",
+    "unit": "people",
+    "source": "World Bank WDI · UNHCR mandate-only refugee statistics (definition differs from retired broader series)",
+    "topics": [
+      "core-pop",
+      "hl-risks"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.URB.TOTL.IN.ZS",
+    "name": "Urban population share",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "opt-urban"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.URB.GROW",
+    "name": "Urban population growth",
+    "unit": "% per year",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "opt-urban"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SP.RUR.TOTL.ZS",
+    "name": "Rural population share",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-pop",
+      "opt-urban"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EN.GHG.CO2.PC.CE.AR5",
+    "name": "CO₂ emissions per capita (excluding LULUCF)",
+    "unit": "t CO₂e/person",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-climate",
+      "core-resources",
+      "hl-risks"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EN.GHG.CO2.MT.CE.AR5",
+    "name": "Total CO₂ emissions (excluding LULUCF)",
+    "unit": "Mt CO₂e",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-climate",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "AG.LND.FRST.ZS",
+    "name": "Forest area",
+    "unit": "% of land",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-climate",
+      "core-resources",
+      "opt-extreme"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "AG.LND.FRST.K2",
+    "name": "Forest area",
+    "unit": "km²",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-climate",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EG.FEC.RNEW.ZS",
+    "name": "Renewable energy in final consumption",
+    "unit": "%",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-climate",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EG.ELC.RNEW.ZS",
+    "name": "Renewable electricity output",
+    "unit": "%",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-climate",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EG.ELC.ACCS.ZS",
+    "name": "Access to electricity",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-resources",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EG.USE.PCAP.KG.OE",
+    "name": "Energy use per capita",
+    "unit": "kg oil equivalent/person",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EG.IMP.CONS.ZS",
+    "name": "Energy imports (net)",
+    "unit": "% of energy use",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-resources",
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "AG.LND.AGRI.ZS",
+    "name": "Agricultural land share",
+    "unit": "% of land",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-resources",
+      "opt-food"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "AG.LND.ARBL.ZS",
+    "name": "Arable land share",
+    "unit": "% of land",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "core-resources",
+      "opt-food"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "ER.H2O.FWTL.ZS",
+    "name": "Annual freshwater withdrawals",
+    "unit": "% of internal resources",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-water",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "ER.H2O.FWTL.K3",
+    "name": "Annual freshwater withdrawals",
+    "unit": "billion m³",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-water",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "ER.H2O.INTR.PC",
+    "name": "Renewable internal freshwater per capita",
+    "unit": "m³ per person",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-water",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SH.H2O.BASW.ZS",
+    "name": "At least basic drinking water services",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-water",
+      "opt-food",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SH.STA.BASS.ZS",
+    "name": "At least basic sanitation",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-water",
+      "opt-food",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "AG.PRD.FOOD.XD",
+    "name": "Food production index",
+    "unit": "index",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-food",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SN.ITK.DEFC.ZS",
+    "name": "Prevalence of undernourishment",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-food",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SH.STA.MALN.ZS",
+    "name": "Child malnutrition: underweight",
+    "unit": "% of children",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-food"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SH.STA.STNT.ZS",
+    "name": "Child stunting",
+    "unit": "% of children",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-food"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SH.DYN.MORT",
+    "name": "Under-5 mortality",
+    "unit": "per 1,000 live births",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-food",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SH.TBS.INCD",
+    "name": "Tuberculosis incidence",
+    "unit": "per 100,000 people",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-food"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SH.XPD.CHEX.GD.ZS",
+    "name": "Health spending",
+    "unit": "% of GDP",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-food",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "owid:share-of-adults-defined-as-obese",
+    "name": "Adult obesity prevalence · OWID / WHO",
+    "unit": "% of adults 18+",
+    "source": "Our World in Data · WHO Global Health Observatory (sexes combined, crude estimate)",
+    "topics": [
+      "opt-food",
+      "hl-development"
+    ],
+    "kind": "owid"
+  },
+  {
+    "id": "ST.INT.ARVL",
+    "name": "International tourist arrivals",
+    "unit": "arrivals",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-tourism",
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "ST.INT.RCPT.CD",
+    "name": "International tourism receipts",
+    "unit": "current US$",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-tourism",
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "ST.INT.XPND.CD",
+    "name": "International tourism expenditures",
+    "unit": "current US$",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-tourism",
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "NY.GDP.PCAP.CD",
+    "name": "GDP per capita",
+    "unit": "current US$",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-development",
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "NY.GDP.PCAP.PP.CD",
+    "name": "GDP per capita (PPP)",
+    "unit": "current international $",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-development",
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "NY.GDP.MKTP.CD",
+    "name": "Gross domestic product",
+    "unit": "current US$",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-power",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "NY.GDP.MKTP.KD.ZG",
+    "name": "GDP growth",
+    "unit": "% per year",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-power",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SI.POV.GINI",
+    "name": "Gini inequality index",
+    "unit": "index",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-development",
+      "hl-risks"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SI.POV.DDAY",
+    "name": "Extreme poverty rate · under $3/day (2021 PPP)",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-development",
+      "opt-food"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SL.UEM.TOTL.ZS",
+    "name": "Unemployment",
+    "unit": "% of labour force",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-development",
+      "opt-urban"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SE.ADT.LITR.ZS",
+    "name": "Adult literacy rate",
+    "unit": "% aged 15+",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SE.PRM.ENRR",
+    "name": "Primary school enrollment",
+    "unit": "% gross",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "SE.XPD.TOTL.GD.ZS",
+    "name": "Government education spending",
+    "unit": "% of GDP",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "IT.NET.USER.ZS",
+    "name": "Internet users",
+    "unit": "% of population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-power",
+      "hl-development",
+      "opt-urban"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "IT.CEL.SETS.P2",
+    "name": "Mobile cellular subscriptions",
+    "unit": "per 100 people",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-power",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "BX.KLT.DINV.CD.WD",
+    "name": "Foreign direct investment inflows",
+    "unit": "current US$",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "NE.TRD.GNFS.ZS",
+    "name": "Trade in goods and services",
+    "unit": "% of GDP",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-power",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "TX.VAL.MRCH.CD.WT",
+    "name": "Merchandise exports",
+    "unit": "current US$",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "TM.VAL.MRCH.CD.WT",
+    "name": "Merchandise imports",
+    "unit": "current US$",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-power"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "BX.TRF.PWKR.CD.DT",
+    "name": "Personal remittances received",
+    "unit": "current US$",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "hl-power",
+      "core-pop"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EN.POP.SLUM.UR.ZS",
+    "name": "Urban population in slums",
+    "unit": "% of urban population",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-urban",
+      "hl-development"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "EN.ATM.PM25.MC.M3",
+    "name": "PM2.5 exposure",
+    "unit": "µg/m³",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-urban",
+      "opt-food",
+      "hl-risks"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "ER.PTD.TOTL.ZS",
+    "name": "Protected terrestrial and marine areas",
+    "unit": "% of total area",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-oceans",
+      "opt-extreme",
+      "core-resources"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "ER.MRN.PTMR.ZS",
+    "name": "Marine protected areas",
+    "unit": "% of territorial waters",
+    "source": "World Bank · World Development Indicators",
+    "topics": [
+      "opt-oceans",
+      "hl-risks"
+    ],
+    "kind": "worldbank"
+  },
+  {
+    "id": "owid:life-expectancy",
+    "name": "Life expectancy · OWID",
+    "unit": "years",
+    "source": "Our World in Data · Grapher (underlying source varies)",
+    "topics": [
+      "core-pop",
+      "opt-food",
+      "hl-development"
+    ],
+    "kind": "owid"
+  },
+  {
+    "id": "owid:population-density",
+    "name": "Population density · OWID",
+    "unit": "people/km²",
+    "source": "Our World in Data · Grapher (underlying source varies)",
+    "topics": [
+      "core-pop",
+      "opt-urban"
+    ],
+    "kind": "owid"
+  },
+  {
+    "id": "owid:consumption-co2-per-capita",
+    "name": "Consumption-based CO₂ per capita",
+    "unit": "tonnes/person",
+    "source": "Our World in Data · Grapher (underlying source varies)",
+    "topics": [
+      "core-climate",
+      "core-resources",
+      "hl-power"
+    ],
+    "kind": "owid"
+  },
+  {
+    "id": "owid:co2-per-capita",
+    "name": "Production-based CO₂ per capita · OWID",
+    "unit": "tonnes/person",
+    "source": "Our World in Data · Grapher (underlying source varies)",
+    "topics": [
+      "core-climate",
+      "core-resources"
+    ],
+    "kind": "owid"
+  },
+  {
+    "id": "owid:annual-co2-emissions",
+    "name": "Annual fossil CO₂ emissions · OWID",
+    "unit": "tonnes",
+    "source": "Our World in Data · Grapher (underlying source varies)",
+    "topics": [
+      "core-climate",
+      "core-resources"
+    ],
+    "kind": "owid"
+  },
+  {
+    "id": "owid:earthquake-deaths",
+    "name": "Deaths from earthquakes · OWID",
+    "unit": "people",
+    "source": "Our World in Data · Grapher (underlying source varies)",
+    "topics": [
+      "opt-hazards",
+      "hl-risks"
+    ],
+    "kind": "owid"
+  },
+  {
+    "id": "owid:natural-disasters-deaths",
+    "name": "Reported natural-disaster deaths · EM-DAT / OWID",
+    "unit": "people",
+    "source": "Our World in Data · EM-DAT/CRED (reported events; observation coverage depends on reporting)",
+    "topics": [
+      "opt-hazards",
+      "hl-risks",
+      "core-climate"
+    ],
+    "kind": "owid"
+  },
+  {
+    "id": "owid:deaths-and-missing-persons-due-to-natural-disasters",
+    "name": "Deaths and missing persons from disasters · OWID",
+    "unit": "per 100,000",
+    "source": "Our World in Data · Grapher (underlying source varies)",
+    "topics": [
+      "opt-hazards",
+      "hl-risks",
+      "core-climate"
+    ],
+    "kind": "owid"
+  },
+  {
+    "id": "un:SP_ACS_BSRVH2O",
+    "name": "Basic drinking water services · UN SDG (not safely managed)",
+    "unit": "% of population",
+    "source": "UN Statistics Division · SDG API",
+    "topics": [
+      "opt-water",
+      "hl-development"
+    ],
+    "kind": "un"
+  },
+  {
+    "id": "un:SP_ACS_BSRVSAN",
+    "name": "Basic sanitation services · UN SDG (not safely managed)",
+    "unit": "% of population",
+    "source": "UN Statistics Division · SDG API",
+    "topics": [
+      "opt-water",
+      "opt-food"
+    ],
+    "kind": "un"
+  },
+  {
+    "id": "un:SN_ITK_DEFC",
+    "name": "Prevalence of undernourishment · UN SDG",
+    "unit": "% of population",
+    "source": "UN Statistics Division · SDG API",
+    "topics": [
+      "opt-food",
+      "core-resources"
+    ],
+    "kind": "un"
+  },
+  {
+    "id": "un:AG_LND_FRST",
+    "name": "Forest area share · UN SDG",
+    "unit": "%",
+    "source": "UN Statistics Division · SDG API",
+    "topics": [
+      "core-climate",
+      "core-resources"
+    ],
+    "kind": "un"
+  },
+  {
+    "id": "un:ER_H2O_WUEYST",
+    "name": "Water-use efficiency · UN SDG",
+    "unit": "US$/m³",
+    "source": "UN Statistics Division · SDG API",
+    "topics": [
+      "opt-water",
+      "core-resources"
+    ],
+    "kind": "un"
+  },
+  {
+    "id": "ne_pop",
+    "name": "Population · historical (~2017)",
+    "unit": "people",
+    "source": "Natural Earth historical sample, not current UN data",
+    "topics": [
+      "core-pop"
+    ],
+    "kind": "offline"
+  },
+  {
+    "id": "ne_density",
+    "name": "Population density · historical (~2017)",
+    "unit": "people/km²",
+    "source": "Derived from Natural Earth sample estimates",
+    "topics": [
+      "core-pop",
+      "opt-urban"
+    ],
+    "kind": "offline"
+  },
+  {
+    "id": "ne_gdp",
+    "name": "GDP · historical (~2017)",
+    "unit": "US$",
+    "source": "Natural Earth historical sample estimate",
+    "topics": [
+      "hl-development"
+    ],
+    "kind": "offline"
+  },
+  {
+    "id": "ne_gdppc",
+    "name": "GDP per capita · historical (~2017)",
+    "unit": "US$",
+    "source": "Derived from Natural Earth sample estimate",
+    "topics": [
+      "hl-development"
+    ],
+    "kind": "offline"
+  }
+]
