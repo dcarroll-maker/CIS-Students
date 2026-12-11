@@ -28,7 +28,10 @@ def tags(title):
     return [a['id'] for a in TOPICS if re.search(r'\b(?:'+a['pattern']+r')',t,re.I)]
 def canonical(url):
     p=urllib.parse.urlsplit(url)
-    return urllib.parse.urlunsplit((p.scheme,p.netloc,p.path,'',''))
+    # Keep meaningful query parameters (some publishers use them as article IDs).
+    pairs=urllib.parse.parse_qsl(p.query,keep_blank_values=True)
+    pairs=[(k,v) for k,v in pairs if not k.lower().startswith('utm_') and k.lower() not in ('fbclid','gclid','mc_cid','mc_eid','cmpid','trk')]
+    return urllib.parse.urlunsplit((p.scheme,p.netloc,p.path,urllib.parse.urlencode(pairs),''))
 def parse(raw,source,hosts):
     if b'<!DOCTYPE' in raw.upper() or b'<!ENTITY' in raw.upper(): raise ValueError('Unsafe XML')
     root=ET.fromstring(raw)
@@ -38,7 +41,7 @@ def parse(raw,source,hosts):
         if local(n) not in ('item','entry'): continue
         title=' '.join(field(n,('title',)).split())
         url=field(n,('link',))
-        d=date(field(n,('pubDate','published','updated','date')))
+        d=date(field(n,('pubDate','published','date')) or field(n,('updated',)))
         if not title or len(title)>300 or not host_ok(url,hosts) or not d or d>NOW+dt.timedelta(hours=12) or d<NOW-dt.timedelta(days=180): continue
         if re.search(r'\b(obituary|crossword|quiz|horoscope|cartoon|letter to the editor|celebrity gossip)\b',title,re.I): continue
         matches=tags(title)
@@ -62,17 +65,20 @@ def main(out):
     results=list(concurrent.futures.ThreadPoolExecutor(max_workers=5).map(collect,FEEDS))
     good=[r for r in results if r[3]]
     if not good: raise SystemExit('No feed retrieved; previous snapshot preserved')
-    allowed={s:hs for s,_,hs in FEEDS}
+    allowed={}
+    for s,_,hs in FEEDS: allowed.setdefault(s,set()).update(hs)
     merged={}
     for a in prev.get('articles',[]):
         d=date(a.get('date',''))
-        if d and d>=NOW-dt.timedelta(days=180) and host_ok(a.get('url',''),allowed.get(a.get('source'),[])):
-            merged[a['url']]=a
+        if d and NOW-dt.timedelta(days=180)<=d<=NOW+dt.timedelta(hours=12) and host_ok(a.get('url',''),allowed.get(a.get('source'),[])):
+            merged[canonical(a['url'])]={**a,'url':canonical(a['url'])}
     for _,_,rows,_ in good:
         for a in rows: merged[a['url']]=a
     articles=sorted(merged.values(),key=lambda a:a['date'],reverse=True)[:2000]
     result={'schema':1,'updated':NOW.isoformat(),'sources':[{'name':s,'feed':u,'ok':ok,'count':len(rows)} for s,u,rows,ok in results],'articles':articles}
     out.parent.mkdir(parents=True,exist_ok=True)
-    out.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+    tmp=out.with_suffix(out.suffix+'.tmp')
+    tmp.write_text(json.dumps(result,ensure_ascii=False,indent=2)+'\n')
+    tmp.replace(out)
     print(f'{len(good)}/{len(results)} feeds retrieved; {len(articles)} matched links')
 if __name__=='__main__': main(pathlib.Path(sys.argv[1]))
