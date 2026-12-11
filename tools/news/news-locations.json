@@ -1,0 +1,55 @@
+{
+  "schema": 1,
+  "locations": [
+    {
+      "url": "https://news.mongabay.com/2026/09/illegal-mines-threaten-biodiversity-and-drinking-water-in-ghanas-atewa-forest/",
+      "place": "Atewa Range Forest Reserve, Ghana",
+      "lat": 6.17,
+      "lon": -0.6,
+      "scale": "Protected-area reference point",
+      "evidence": "https://www.keybiodiversityareas.org/en/site/factsheet/6312",
+      "theme": "mining, biodiversity and water security",
+      "checked": "2026-12-11"
+    },
+    {
+      "url": "https://news.mongabay.com/2026/09/dhakas-waste-to-energy-project-faces-opposition-from-pollution-weary-residents/",
+      "place": "Dhaka, Bangladesh",
+      "lat": 23.803978,
+      "lon": 90.43634,
+      "scale": "City reference point, not the plant site",
+      "evidence": "https://ungegn.un.org/dashboard/cities/details?crM49=50&id=103",
+      "theme": "urban waste and environmental justice",
+      "checked": "2026-12-11"
+    },
+    {
+      "url": "https://www.aljazeera.com/amp/news/2025/6/29/cannes-becomes-the-latest-famous-destination-to-crack-down-on-mass-tourism",
+      "place": "Cannes, France",
+      "lat": 43.55135,
+      "lon": 7.01275,
+      "scale": "City reference point",
+      "evidence": "https://www.geonames.org/3028808",
+      "theme": "tourism management",
+      "checked": "2026-12-11"
+    },
+    {
+      "url": "https://www.aljazeera.com/news/2023/11/24/venice-to-trial-admission-fee-visitor-limit-from-april-2024",
+      "place": "Venice, Italy",
+      "lat": 45.43713,
+      "lon": 12.33265,
+      "scale": "City reference point",
+      "evidence": "https://www.geonames.org/3164603/venice.html",
+      "theme": "tourism management",
+      "checked": "2026-12-11"
+    },
+    {
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "place": "Anatahan, Northern Mariana Islands",
+      "lat": 16.35,
+      "lon": 145.67,
+      "scale": "Volcano reference point",
+      "evidence": "https://volcano.si.edu/volcano.cfm?vn=284200",
+      "theme": "volcanic landscapes and succession",
+      "checked": "2026-12-11"
+    }
+  ]
+}
