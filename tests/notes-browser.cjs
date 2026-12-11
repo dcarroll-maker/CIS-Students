@@ -35,7 +35,7 @@ for(const subject of ["geography","ess"]){
  console.log(subject+": navigation, Notes route, source fidelity, download, direct link and newly published catalogue entry passed");
  await page.close();
 }
-const y=await browser.newPage({viewport:{width:390,height:844}});await y.route("**/*",r=>r.request().url().startsWith(base)?r.continue():r.abort());await y.goto(base+"geography/year-11/");await y.getByRole("link",{name:"Open lesson",exact:true}).click();assert.equal(await y.locator('iframe[src*="LSBcWSK3dyE"]').count(),1);await y.getByRole("button",{name:"Classroom mode",exact:true}).click();assert.equal(await y.locator("main#main > section:visible").count(),1);for(let n=0;n<3;n++)await y.getByRole("button",{name:"Next",exact:true}).click();await y.getByRole("button",{name:"Enlarge visual",exact:true}).click();await y.locator("dialog.cis-visual-dialog").waitFor({state:"visible"});assert.ok(await y.locator("dialog img").evaluate(async im=>{await im.decode();return im.naturalWidth>0}));await y.getByRole("button",{name:"Close enlarged visual",exact:true}).click();await y.getByRole("button",{name:"Start timer",exact:true}).click();assert.match(await y.locator("[data-classroom-toolbar] output").innerText(),/[45]:[0-5][0-9]/);await y.getByRole("button",{name:"Exit classroom mode",exact:true}).click();assert.equal(await y.locator("main#main > section:visible").count(),8);await y.close();console.log("Year 11 classroom navigation, original graph enlargement and timer verified.");
+const y=await browser.newPage({viewport:{width:390,height:844}});await y.route("**/*",r=>r.request().url().startsWith(base)?r.continue():r.abort());await y.goto(base+"geography/year-11/");await y.getByRole("link",{name:"Open lesson",exact:true}).click();assert.equal(await y.locator('iframe[src*="LSBcWSK3dyE"]').count(),1);await y.getByRole("button",{name:"Classroom mode",exact:true}).click();assert.equal(await y.locator("main#main > section:visible").count(),1);for(let n=0;n<3;n++)await y.getByRole("button",{name:"Next",exact:true}).click();await y.getByRole("button",{name:"Enlarge visual",exact:true}).click();await y.locator("dialog.cis-visual-dialog").waitFor({state:"visible"});assert.ok(await y.locator("dialog img").evaluate(async im=>{await im.decode();return im.naturalWidth>0}));await y.getByRole("button",{name:"Close enlarged visual",exact:true}).click();await y.getByRole("button",{name:"Start timer",exact:true}).click();assert.match(await y.locator("[data-classroom-toolbar] output").innerText(),/[45]:[0-5][0-9]/);await y.getByRole("button",{name:"Exit classroom mode",exact:true}).click();assert.equal(await y.locator("main#main > section:visible").count(),13);await y.close();console.log("Year 11 classroom navigation, original graph enlargement and timer verified.");
 
 for(const subject of ["geography","ess"]){
  const e=await browser.newPage({viewport:{width:390,height:844}});
@@ -45,7 +45,7 @@ for(const subject of ["geography","ess"]){
  await e.goto(base+"tools/exemplars/"+subject+"/");
  assert.equal(await e.getByRole("link",{name:"Study exemplar →",exact:true}).count(),8);
  const links=await e.getByRole("link",{name:"Study exemplar →",exact:true}).evaluateAll(as=>as.map(a=>a.href));
- assert.equal(new Set(links).size,8);
+ assert.equal(new Set(links).size,13);
  for(const href of links){
    const response=await e.goto(href);
    assert.equal(response.status(),200);
@@ -68,8 +68,9 @@ for(const subject of ["geography","ess"]){
    const local=await e.locator('a[href]:not([href^="http"]):not([href^="#"])').evaluateAll(as=>[...new Set(as.map(a=>a.href.split("#")[0]))]);
    for(const url of local){if(!url.startsWith(base))throw Error("Exemplar link outside site");const response=await e.request.get(url);assert.ok(response.ok(),"Broken exemplar link "+url)}
  }
+ for(const guide of ["cer-guide.html","command-terms.html"]){const response=await e.goto(base+"tools/exemplars/"+subject+"/"+guide);assert.equal(response.status(),200);assert.equal(await e.locator("h1").count(),1);if(guide==="cer-guide.html"){assert.equal(await e.locator(".guide-step").count(),4);assert.equal(await e.locator(".link-back").count(),1);await e.getByText("Reveal the suggested answer",{exact:true}).click();assert.equal(await e.locator("details[open]").count(),1)}else{assert.equal(await e.locator(".command-card").count(),20);await e.getByText("Show suggested response or approach",{exact:true}).first().click();assert.equal(await e.locator("details[open]").count(),1)}}
  assert.deepEqual(missing,[]);
  await e.close();
- console.log(subject+": all eight exemplar pages, mobile layout, internal links and CER comparisons verified.");
+ console.log(subject+": all thirteen exemplar pages, mobile layout, internal links and CER comparisons verified.");
 }
 }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}})().catch(e=>{console.error(e);process.exitCode=1});
