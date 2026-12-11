@@ -17,6 +17,8 @@ on:
       - 'tools/news/case-*'
       - 'tools/news/topics.json'
       - 'tools/news/feeds.json'
+      - 'tools/news/studio*'
+      - 'tools/news/news-locations.json'
       - '.github/workflows/news.yml'
 permissions:
   contents: write
