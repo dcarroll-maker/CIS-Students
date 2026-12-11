@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T13:59:04.400976+00:00",
+  "updated": "2026-12-11T14:08:42.586794+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 16
+      "count": 17
     },
     {
       "name": "The Conversation",
@@ -71,8 +71,8 @@
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Investigators deploy AI and covert teams to outsmart wildlife syndicates in Brazil",
+      "url": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/",
+      "source": "Mongabay",
+      "date": "2026-12-11T13:52:24+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
     {
       "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
       "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
