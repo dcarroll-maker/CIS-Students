@@ -846,6 +846,64 @@
       ],
       "summary": "Distinguish a short-term temperature anomaly from sustained warming and examine vulnerability.",
       "curated": true
+    },
+    {
+      "source": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/science-research/earth-science/climate-science/sea-ice/arctic-sea-ice-2026-min/",
+      "date": "2026-09-23",
+      "title": "Arctic sea ice reaches its 2026 minimum",
+      "topics": [
+        "g-c",
+        "g-climate",
+        "e-6"
+      ],
+      "place": "Arctic Ocean",
+      "keywords": [
+        "sea ice",
+        "cryosphere",
+        "albedo",
+        "polar regions"
+      ],
+      "summary": "Use satellite evidence to distinguish seasonal ice changes from longer-term trends and connect these to polar environments.",
+      "curated": true
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/8/16/indonesias-magnitude-7-7-quake-kills-at-least-51-displaces-thousands",
+      "date": "2026-08-16",
+      "title": "Earthquake impacts and displacement on Flores Island",
+      "topics": [
+        "g-d",
+        "g-risk"
+      ],
+      "place": "Flores Island, Indonesia",
+      "keywords": [
+        "earthquake",
+        "geophysical hazard",
+        "displacement",
+        "response"
+      ],
+      "summary": "Distinguish physical hazard magnitude from vulnerability and evaluate the challenges of emergency response.",
+      "curated": true
+    },
+    {
+      "source": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "date": "2026-12-07",
+      "title": "Anatahan volcano: landscape recovery after an eruption",
+      "topics": [
+        "g-d",
+        "e-2"
+      ],
+      "place": "Anatahan, Northern Mariana Islands",
+      "keywords": [
+        "volcano",
+        "succession",
+        "satellite imagery",
+        "recovery"
+      ],
+      "summary": "Compare satellite observations of post-eruption vegetation and consider how ecosystems recover following disturbance.",
+      "curated": true
     }
   ]
 }
