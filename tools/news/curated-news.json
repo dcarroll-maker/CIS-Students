@@ -544,6 +544,308 @@
       ],
       "summary": "Compare examples of wildlife recovery with broader patterns of biodiversity loss.",
       "curated": true
+    },
+    {
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/scanning-forest-canopy-offers-insights-into-gaps-in-peruvian-bird-conservation/",
+      "date": "2026-12-09",
+      "title": "Remote sensing and bird conservation in Peru",
+      "topics": [
+        "e-2",
+        "e-3"
+      ],
+      "place": "Peru",
+      "keywords": [
+        "remote sensing",
+        "biodiversity",
+        "forest canopy"
+      ],
+      "summary": "Explore how mapping canopy characteristics can help target conservation and identify habitat gaps.",
+      "curated": true
+    },
+    {
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
+      "date": "2026-12-01",
+      "title": "Mangroves, fisheries and women's livelihoods in Cameroon",
+      "topics": [
+        "g-b",
+        "g-dev",
+        "g-f",
+        "e-2",
+        "e-eth"
+      ],
+      "place": "Cameroon",
+      "keywords": [
+        "mangroves",
+        "fisheries",
+        "gender",
+        "livelihoods"
+      ],
+      "summary": "Investigate the relationship between coastal ecosystem services, food security and livelihoods.",
+      "curated": true
+    },
+    {
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/",
+      "date": "2026-12-03",
+      "title": "Sacred forests and the global 30×30 conservation target",
+      "topics": [
+        "e-1",
+        "e-3",
+        "e-eth",
+        "g-dev"
+      ],
+      "place": "Global",
+      "keywords": [
+        "conservation",
+        "sacred forests",
+        "indigenous knowledge"
+      ],
+      "summary": "Compare community-led protection with formal protected areas and consider ethical questions about ownership.",
+      "curated": true
+    },
+    {
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/11/mediterranean-fisheries-commission-adopts-species-management-plans-but-punts-on-deep-sea-protections/",
+      "date": "2026-11-06",
+      "title": "Mediterranean fisheries management and deep-sea protection",
+      "topics": [
+        "g-b",
+        "e-2",
+        "e-3",
+        "e-law"
+      ],
+      "place": "Mediterranean Sea",
+      "keywords": [
+        "fisheries",
+        "marine conservation",
+        "regulation"
+      ],
+      "summary": "Evaluate fisheries management and the limits of international cooperation.",
+      "curated": true
+    },
+    {
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/09/illegal-mines-threaten-biodiversity-and-drinking-water-in-ghanas-atewa-forest/",
+      "date": "2026-09-21",
+      "title": "Mining, biodiversity and drinking water in Ghana",
+      "topics": [
+        "g-a",
+        "g-res",
+        "e-3",
+        "e-4",
+        "e-eth"
+      ],
+      "place": "Ghana",
+      "keywords": [
+        "mining",
+        "water pollution",
+        "forest"
+      ],
+      "summary": "Consider trade-offs between mineral extraction, water security and conservation.",
+      "curated": true
+    },
+    {
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/09/dhakas-waste-to-energy-project-faces-opposition-from-pollution-weary-residents/",
+      "date": "2026-09-15",
+      "title": "Dhaka's waste-to-energy project and environmental justice",
+      "topics": [
+        "g-g",
+        "g-f",
+        "e-6",
+        "e-7",
+        "e-8",
+        "e-eth"
+      ],
+      "place": "Dhaka, Bangladesh",
+      "keywords": [
+        "urban waste",
+        "air pollution",
+        "energy",
+        "environmental justice"
+      ],
+      "summary": "Evaluate waste management options from the perspectives of residents, planners and energy producers.",
+      "curated": true
+    },
+    {
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/short-article/2026/08/eus-deforestation-rule-could-derail-liberias-cocoa-trade/",
+      "date": "2026-08-25",
+      "title": "Liberian cocoa exports and EU deforestation regulation",
+      "topics": [
+        "g-power",
+        "g-res",
+        "g-dev",
+        "e-5",
+        "e-law",
+        "e-econ"
+      ],
+      "place": "Liberia and European Union",
+      "keywords": [
+        "cocoa",
+        "trade",
+        "deforestation",
+        "law"
+      ],
+      "summary": "Explore how environmental rules affect agricultural supply chains and small producers.",
+      "curated": true
+    },
+    {
+      "source": "Mongabay",
+      "url": "https://news.mongabay.com/2026/11/kenya-launches-160-million-conservation-initiative-to-support-communities-and-biodiversity/amp/",
+      "date": "2026-11-06",
+      "title": "Kenya's conservation financing initiative",
+      "topics": [
+        "g-dev",
+        "e-3",
+        "e-econ"
+      ],
+      "place": "Kenya",
+      "keywords": [
+        "conservation finance",
+        "community",
+        "biodiversity"
+      ],
+      "summary": "Assess how financing and stakeholder cooperation might influence biodiversity outcomes.",
+      "curated": true
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2026/11/15/record-number-of-migrants-arrive-in-spains-canary-islands",
+      "date": "2026-11-15",
+      "title": "Migration to Spain's Canary Islands",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "g-risk"
+      ],
+      "place": "Canary Islands, Spain",
+      "keywords": [
+        "migration",
+        "border policy",
+        "Atlantic route"
+      ],
+      "summary": "Examine migration flows, risks and the role of border policies.",
+      "curated": true
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2023/11/24/venice-to-trial-admission-fee-visitor-limit-from-april-2024",
+      "date": "2023-11-24",
+      "title": "Venice visitor fees: an earlier tourism management case",
+      "topics": [
+        "g-e",
+        "g-g"
+      ],
+      "place": "Venice, Italy",
+      "keywords": [
+        "tourism",
+        "visitor management",
+        "overtourism"
+      ],
+      "summary": "Use this historical policy announcement to compare intended outcomes with newer evidence.",
+      "curated": true
+    },
+    {
+      "source": "Al Jazeera",
+      "url": "https://www.aljazeera.com/amp/news/2025/6/29/cannes-becomes-the-latest-famous-destination-to-crack-down-on-mass-tourism",
+      "date": "2025-06-29",
+      "title": "Cannes and restrictions on mass cruise tourism",
+      "topics": [
+        "g-e",
+        "g-g",
+        "g-b"
+      ],
+      "place": "Cannes, France",
+      "keywords": [
+        "cruise tourism",
+        "overtourism",
+        "visitor limits"
+      ],
+      "summary": "Compare management of tourism pressures in coastal destinations.",
+      "curated": true
+    },
+    {
+      "source": "The New Humanitarian",
+      "url": "https://www.thenewhumanitarian.org/news/2026/12/04/yemen-catastrophe-warnings-israel-unrwa-hitlist-unrest-papua-cheat-sheet",
+      "date": "2026-12-04",
+      "title": "Humanitarian briefing: food insecurity and displacement",
+      "topics": [
+        "g-f",
+        "g-pop",
+        "g-risk",
+        "g-dev"
+      ],
+      "place": "Yemen, Gaza and Papua",
+      "keywords": [
+        "food insecurity",
+        "displacement",
+        "humanitarian aid"
+      ],
+      "summary": "Investigate connections among conflict, food insecurity, displacement and aid capacity.",
+      "curated": true
+    },
+    {
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/cited-8-december-2026-ipcc-avoids-budget-precipice-atolls-at-risk-climate-monitoring-at-cop31",
+      "date": "2026-12-08",
+      "title": "Research briefing: climate monitoring and atoll risks",
+      "topics": [
+        "g-climate",
+        "g-b",
+        "e-6",
+        "g-risk"
+      ],
+      "place": "Global and low-lying islands",
+      "keywords": [
+        "climate monitoring",
+        "atolls",
+        "adaptation"
+      ],
+      "summary": "Compare scientific research on climate vulnerability and the governance of climate knowledge.",
+      "curated": true
+    },
+    {
+      "source": "Carbon Brief",
+      "url": "https://www.carbonbrief.org/daily-briefing-ets-hurdle-cleared-el-nino-cost-shanghai-heat-record",
+      "date": "2026-12-08",
+      "title": "Climate news briefing: emissions trading and extreme heat",
+      "topics": [
+        "g-climate",
+        "g-res",
+        "e-6",
+        "e-econ",
+        "e-law"
+      ],
+      "place": "European Union and Shanghai, China",
+      "keywords": [
+        "emissions trading",
+        "El Niño",
+        "heat"
+      ],
+      "summary": "Connect climate risks to economic instruments; use linked primary research where available.",
+      "curated": true
+    },
+    {
+      "source": "Grist",
+      "url": "https://grist.org/extreme-weather/world-climate-2c-warming-el-nino-november/",
+      "date": "2026-12-09",
+      "title": "Temporary global warming above 2°C and El Niño",
+      "topics": [
+        "g-climate",
+        "e-6",
+        "g-risk"
+      ],
+      "place": "Global",
+      "keywords": [
+        "El Niño",
+        "temperature anomaly",
+        "warming"
+      ],
+      "summary": "Distinguish a short-term temperature anomaly from sustained warming and examine vulnerability.",
+      "curated": true
     }
   ]
 }
