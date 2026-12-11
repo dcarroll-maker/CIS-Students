@@ -7,6 +7,8 @@ on:
       - 'geography/published/**'
       - 'ess/published/**'
       - 'tools/lessons/**'
+      - 'tools/exemplars/**'
+      - 'tools/study/ee-exemplars-*.html'
       - 'tests/notes-browser.cjs'
       - '.github/workflows/notes-checks.yml'
   workflow_dispatch:
