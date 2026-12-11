@@ -55,3 +55,6 @@ html body .cis-curriculum .cis-open,html body #v75-app .cis-curriculum .cis-open
 html body :is(.cis-section-links,.cis-curriculum,.cis-paper-nav,nav[aria-label="Student navigation"],.v75-sidebar) :is(a,button,summary):focus-visible{outline:2px solid var(--cis-menu-accent)!important;outline-offset:2px}
 @media(min-width:1051px){html body .layout:has(> .sidebar nav[aria-label="Student navigation"]),html body #v75-app{grid-template-columns:var(--cis-menu-width) minmax(0,1fr)!important}html body #v75-app .v75-sidebar{width:var(--cis-menu-width)!important}}
 @media(max-width:700px){html body .cis-section-links,html body #v75-app .cis-section-links{grid-template-columns:1fr!important}}
+
+/* Supersede the older data-tab-specific padding rule, including the native lesson links. */
+html body .sidebar nav[aria-label="Student navigation"]>button[data-tab],html body .sidebar nav[aria-label="Student navigation"]>a,html body #v75-app .v75-sidebar>.v75-nav-item{padding:11px 12px!important;font-size:14px!important;line-height:1.45!important;border-radius:6px!important}
