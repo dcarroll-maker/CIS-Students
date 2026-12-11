@@ -1,0 +1,277 @@
+[
+  {
+    "subject": "geography",
+    "title": "1.1.1 Global Population Distribution",
+    "topic": "g-pop",
+    "level": "SL/HL",
+    "href": "geography/lessons/global-population-distribution/",
+    "text": "1.1 Population and economic development"
+  },
+  {
+    "subject": "geography",
+    "title": "1.2 Global patterns and classifications of economic development",
+    "topic": "g-pop",
+    "level": "SL/HL",
+    "href": "geography/lessons/global-economic-development/",
+    "text": "1.1 Population and economic development"
+  },
+  {
+    "subject": "geography",
+    "title": "1.3 Population Distribution and Internal Migration — Ethiopia and China",
+    "topic": "g-pop",
+    "level": "SL/HL",
+    "href": "geography/lessons/internal-migration-ethiopia-china/",
+    "text": "1.1 Population and economic development"
+  },
+  {
+    "subject": "geography",
+    "title": "2.4 Disparities in Climate Change Risk and Vulnerability",
+    "topic": "g-climate",
+    "level": "SL/HL",
+    "href": "geography/lessons/climate-risk-vulnerability/",
+    "text": "2.3 Responses to global climate change"
+  },
+  {
+    "subject": "ess",
+    "title": "1.1 Perspectives",
+    "topic": "e-1",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=1.1",
+    "text": "Compare environmental worldviews and explain how values, experiences and knowledge influence decisions. · Why do people interpret the same environmental evidence differently?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "1.2 Systems",
+    "topic": "e-1",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=1.2",
+    "text": "Represent an environmental system using stores, flows, feedback and boundaries. · How can a small change cause large consequences?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "1.3 Sustainability",
+    "topic": "e-1",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=1.3",
+    "text": "Use ecological, social and economic criteria to evaluate a proposed strategy. · What makes an environmental strategy sustainable?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "2.1 Individuals, populations, communities and ecosystems",
+    "topic": "e-2",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=2.1",
+    "text": "Distinguish levels of ecological organisation and interpret factors controlling population growth. · How do populations respond when resources are limited?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "2.2 Energy and biomass",
+    "topic": "e-2",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=2.2",
+    "text": "Explain energy flow through ecosystems and calculate trophic transfer efficiency. · Why does so little energy reach top consumers?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "2.3 Cycling of matter",
+    "topic": "e-2",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=2.3",
+    "text": "Trace carbon or nitrogen between stores and explain the processes moving matter. · Why can matter cycle while energy flows through?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "2.4 Climate and biomes",
+    "topic": "e-2",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=2.4",
+    "text": "Relate climate patterns to the distribution and productivity of terrestrial biomes. · How do climate patterns shape ecosystems?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "2.5 Zonation and succession",
+    "topic": "e-2",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=2.5",
+    "text": "Explain zonation and succession using abiotic conditions, species interactions and disturbance. · How does ecological community structure change across space and time?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "3.1 Biodiversity and evolution",
+    "topic": "e-3",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=3.1",
+    "text": "Interpret biodiversity at genetic, species and habitat levels and use suitable measurements. · How do we measure and explain differences in biodiversity?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "3.2 Human impacts on biodiversity",
+    "topic": "e-3",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=3.2",
+    "text": "Analyse interacting drivers of biodiversity loss and assess evidence of change. · Why can biodiversity decline even where habitat remains?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "3.3 Conservation and regeneration",
+    "topic": "e-3",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=3.3",
+    "text": "Evaluate in situ, ex situ and restoration approaches using evidence and stakeholder outcomes. · Can biodiversity protection also support communities?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "4.1 Water systems",
+    "topic": "e-4",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=4.1",
+    "text": "Trace water through transfers and stores and evaluate catchment changes. · Why does water availability vary in space and time?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "4.2 Water access, use and security",
+    "topic": "e-4",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=4.2",
+    "text": "Explain physical and economic factors affecting freshwater access and management. · What causes water insecurity beyond physical scarcity?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "4.3 Aquatic food production systems",
+    "topic": "e-4",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=4.3",
+    "text": "Explain environmental pressures associated with capture fisheries and aquaculture. · How can seafood be produced without undermining aquatic ecosystems?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "4.4 Water pollution",
+    "topic": "e-4",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=4.4",
+    "text": "Interpret indicators of water quality and link pollutants to ecological effects. · How can data reveal pollution stress in aquatic environments?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "5.1 Soil",
+    "topic": "e-5",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=5.1",
+    "text": "Describe soil formation, properties and ecological functions. · Why is soil a living system rather than only a growing medium?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "5.2 Terrestrial food production systems",
+    "topic": "e-5",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=5.2",
+    "text": "Compare agricultural production choices and their environmental consequences. · How can farms increase food security while protecting soils?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "6.1 Introduction to the atmosphere",
+    "topic": "e-6",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=6.1",
+    "text": "Describe atmospheric structure and energy exchanges relevant to climate and air quality. · How does the atmosphere regulate conditions for life?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "6.2 Climate change—causes and impacts",
+    "topic": "e-6",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=6.2",
+    "text": "Explain climate forcing and evaluate observed impacts and attribution evidence. · How do we distinguish climate trends from natural variability?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "6.3 Climate change—mitigation and adaptation",
+    "topic": "e-6",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=6.3",
+    "text": "Differentiate emission reductions from adaptation and evaluate response strategies. · Which climate response is most effective, and for whom?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "6.4 Stratospheric ozone depletion",
+    "topic": "e-6",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=6.4",
+    "text": "Explain ozone depletion mechanisms and assess management success. · What does ozone recovery teach us about global environmental agreements?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "7.1 Natural resources—uses and management",
+    "topic": "e-7",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=7.1",
+    "text": "Classify resource types and compare management strategies over time. · When does a resource become depleted or contested?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "7.2 Energy sources—uses and management",
+    "topic": "e-7",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=7.2",
+    "text": "Evaluate energy sources using lifecycle impacts, reliability and social consequences. · How should we compare energy options fairly?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "7.3 Solid domestic waste",
+    "topic": "e-7",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=7.3",
+    "text": "Explain waste streams and assess prevention, recovery and disposal strategies. · Where does household waste go, and what can be recovered?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "8.1 Human populations",
+    "topic": "e-8",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=8.1",
+    "text": "Analyse changes in birth, death, migration and age structure. · How do population dynamics shape environmental demand?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "8.2 Urban systems and urban planning",
+    "topic": "e-8",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=8.2",
+    "text": "Analyse urban inputs, outputs, planning interventions and liveability. · Can cities become regenerative systems?",
+    "type": "Topic review"
+  },
+  {
+    "subject": "ess",
+    "title": "8.3 Urban air pollution",
+    "topic": "e-8",
+    "level": "SL/HL",
+    "href": "ess/?topicCode=8.3",
+    "text": "Distinguish sources, pollutants and impacts of urban air pollution. · What makes urban air pollution vary by place and time?",
+    "type": "Topic review"
+  }
+]
