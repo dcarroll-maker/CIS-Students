@@ -1,0 +1,20 @@
+/* Shared, scoped usability layer for standalone learning centres. */
+.cis-ux .cis-quicknav{position:sticky;top:0;z-index:20;display:flex;align-items:center;gap:8px;flex-wrap:wrap;background:#fff;border:1px solid #e0d5da;border-radius:9px;padding:8px 10px;margin:12px 0;box-shadow:0 2px 6px #0000000c}
+.cis-ux .cis-quicknav label{display:flex;align-items:center;gap:8px;margin:0;min-width:0;flex:1}
+.cis-ux .cis-quicknav select{min-width:0;max-width:100%;width:100%;font:inherit}
+.cis-ux .cis-quicknav button,.cis-ux .cis-actionbar button,.cis-ux .cis-search-tools button{font:600 14px/1.35 system-ui,sans-serif;min-height:44px;padding:9px 13px;margin:0;border:1px solid #702438;border-radius:7px;background:#702438;color:white;cursor:pointer;white-space:normal}
+.cis-ux .cis-quicknav button:disabled,.cis-ux .cis-actionbar button:disabled,.cis-ux .cis-search-tools button:disabled{opacity:.48;cursor:not-allowed}
+.cis-ux .cis-quicknav button.cis-secondary,.cis-ux .cis-actionbar button.cis-secondary,.cis-ux .cis-search-tools button.cis-secondary{background:#fff;color:#702438}
+.cis-ux .cis-actionbar,.cis-ux .cis-search-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:10px 0;padding:10px;background:#faf6f7;border:1px solid #e6dce0;border-radius:8px}
+.cis-ux .cis-actionbar strong,.cis-ux .cis-search-tools small{color:#51303e}
+.cis-ux .cis-actionbar[hidden],.cis-ux .cis-quicknav[hidden],.cis-ux .cis-actionbar button[hidden]{display:none!important}
+.cis-ux main :is(section,[data-cis-jump-target]){scroll-margin-top:100px}
+.cis-ux :is(input,textarea,select,button,a,summary):focus-visible{outline:3px solid #b98b44;outline-offset:3px}
+.cis-ux main input[type=search]{min-height:42px}
+.cis-ux main :is(button,input,select,textarea){max-width:100%;box-sizing:border-box}
+.cis-ux .cis-ux-primary{background:#702438!important;color:#fff!important;min-height:44px;border:1px solid #702438!important;font-weight:650!important}
+.cis-ux .cis-ux-primary:disabled{opacity:.5;cursor:not-allowed}
+.cis-ux .cis-search-note{font-size:13px;color:#526064}
+.cis-ux .cis-ux-status{font-size:13px;color:#526064}
+@media(max-width:600px){.cis-ux .cis-quicknav{padding:7px;gap:5px}.cis-ux .cis-quicknav label{flex-basis:100%}.cis-ux .cis-quicknav button{min-height:38px;padding:7px 10px}.cis-ux main :is(section,[data-cis-jump-target]){scroll-margin-top:138px}.cis-ux .cis-actionbar,.cis-ux .cis-search-tools{padding:8px}.cis-ux .cis-actionbar button,.cis-ux .cis-search-tools button{flex:1 1 130px}}
+@media print{.cis-ux .cis-quicknav,.cis-ux .cis-actionbar,.cis-ux .cis-search-tools{display:none!important}}
