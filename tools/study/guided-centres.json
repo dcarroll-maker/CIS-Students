@@ -1,0 +1,198 @@
+{
+  "geography": {
+    "exam": [
+      [
+        "paper1",
+        "Paper 1 · Explain a geographical process",
+        "Freshwater (Option A) · 4 marks · 8 minutes",
+        "Two otherwise similar drainage basins experience 30 mm of rainfall. Basin A has 65% impermeable surface and a peak discharge of 48 m³/s; B has 10% impermeable surface and a peak of 19 m³/s. Illustrative data.",
+        "Explain two ways in which urbanisation may increase flood risk. [4]",
+        "Two distinct mechanisms with developed causal links: impermeable surfaces reduce infiltration and increase overland flow; storm drains move water rapidly into channels, shortening lag time and increasing peak discharge. Do not claim urbanisation is the only cause.",
+        "Two mechanisms; each contains a linked cause and effect; geographical terminology is accurate."
+      ],
+      [
+        "paper2-data",
+        "Paper 2 · Interpret unfamiliar data",
+        "Core Unit 2 · 4 marks · 8 minutes",
+        "Synthetic climate data: 1990 ice extent 7.0 million km², 2010 4.8, 2020 4.0. Assume comparable September observations.",
+        "Calculate the percentage decrease from 1990 to 2020. [2] Explain one feedback that could contribute to further decline. [2]",
+        "(7.0−4.0)/7.0 ×100 = 42.9%. Less reflective ice exposes darker ocean; more solar energy is absorbed, increasing warming and further melting. The data alone do not establish the cause.",
+        "Correct denominator and units; complete feedback loop rather than a one-way chain."
+      ],
+      [
+        "paper2-essay",
+        "Paper 2 · Develop a balanced essay",
+        "Core Unit 2 · Section C · 10 marks · 18 minutes",
+        "Consider contrasting levels of wealth, location and capacity to adapt. Use your own verified case-study evidence.",
+        "Discuss the relative importance of physical and human factors in determining vulnerability to climate change. [10]",
+        "Plan a position: exposure and physical processes matter, but income, infrastructure, governance and social differences shape losses and recovery. Compare two societies, explain interactions and qualify the judgement by hazard and scale. Avoid treating national income as the only predictor.",
+        "Named evidence; explicit comparison; reasons for relative importance; balanced conclusion."
+      ],
+      [
+        "paper3",
+        "Paper 3 · HL argument and evaluation",
+        "HL only · Global interactions · 16 marks · 34 minutes",
+        "A transnational company diversifies suppliers after a disruption. Consider workers, firms, states and consumers at different scales.",
+        "To what extent do global interactions reduce the resilience of places? [16]",
+        "Examine both vulnerability (dependence, disruption, uneven power) and resilience (diversification, access to finance, information and cooperation). Connect different HL strands, distinguish scales, and explain why effects vary over time. Use verified examples, not invented statistics.",
+        "Relevant cross-unit synthesis; multiple perspectives; justified judgement; HL only."
+      ]
+    ],
+    "ia": [
+      [
+        "question",
+        "A · Make the question geographical",
+        "Fieldwork question and context",
+        "A student proposes: ‘Does green space improve Hong Kong?’ They can safely visit six sites within one neighbourhood.",
+        "Rewrite the question with a measurable geographical relationship, precise spatial boundary and an appropriate primary measurement. List what the location map must show.",
+        "A stronger direction compares measured air temperature with canopy cover along a defined accessible transect, with a specified time window. A map needs sites, scale, north, key, source and relevant context. Verify access and avoid treating this suggestion as an approved question.",
+        "Focused local question; primary field measurements; geographical process; map conventions."
+      ],
+      [
+        "methods",
+        "B/C · Design a defensible method",
+        "Method and quality/treatment of information",
+        "Pilot temperatures (°C): site A 30.1, 30.4, 30.2; B 28.1, 28.4, 28.2; C 31.1, 30.7, 31.0. A was sampled at noon, B at 09:00, C at 14:00. Illustrative data only.",
+        "Calculate the three means, identify the most important confounder and redesign the collection. Choose a graph or map and justify it.",
+        "Means ≈30.2, 28.2, 30.9°C. Sampling time confounds site comparisons; use the same time window or repeated matched time blocks, fixed instrument height, shade protocol and comparable conditions. Map site means and/or scatter against a measured predictor if appropriate.",
+        "Correct processing; repeatable protocol; sampling and controls; figure justified."
+      ],
+      [
+        "analysis",
+        "D/E/F · Move from pattern to evaluation",
+        "Written analysis, conclusion and evaluation",
+        "Illustrative pedestrian counts per five minutes at distances 0, 50, 100, 150 and 200 m from a station: 84, 61, 40, 57 and 20. The 150 m site is beside a supermarket.",
+        "Write a short analysis including a numerical trend, an anomaly, a possible explanation and a specific limitation. State a cautious conclusion and one feasible improvement.",
+        "Counts fall by 64 overall; 150 m is an exception relative to 100 m, possibly due to supermarket footfall. A single time window cannot represent daily variation. Repeat at matched times across different days; the evidence supports a local association, not a universal distance law.",
+        "Quantified trend; anomaly explained cautiously; conclusion answers question; improvement linked to uncertainty."
+      ]
+    ],
+    "ee": [
+      [
+        "question",
+        "Frame a geographical EE",
+        "A · Framework; B · Knowledge",
+        "Proposed topic: ‘Climate change and cities’. A student has access to published land-cover, surface temperature and planning data for two districts over a defined period.",
+        "Develop a focused question, identify its spatial and temporal scope, and explain why the data might answer it. What would make the question too broad?",
+        "A feasible direction compares land-cover change and summer surface-temperature patterns in two specified districts and years. Confirm resolution, comparability and geographical theory. A city-wide causal claim from two snapshots would be too strong. An EE is not an enlarged IA.",
+        "Clear spatial relationship; manageable scope; credible sources; theory and limits."
+      ],
+      [
+        "sources",
+        "Evaluate and synthesise sources",
+        "B/C · Knowledge and analysis",
+        "Source A: municipal land-cover dataset with 10 m resolution; Source B: satellite temperature at 100 m resolution on two cloud-free days; Source C: resident interviews about perceived heat (small volunteer sample). All descriptions are fictional.",
+        "Explain how each source could contribute, identify limitations, and propose how to triangulate without conflating surface temperature with air temperature or perception.",
+        "A maps land cover; B estimates surface temperature at a different spatial scale and limited dates; C gives perceptions but has selection bias. Align spatial units and dates, state uncertainties, use complementary observations where available, and distinguish what each measure represents.",
+        "Purpose and limitations for each; evidence integration; scale and construct validity."
+      ],
+      [
+        "argument",
+        "Build and test an argument",
+        "C/D/E · Analysis, discussion and reflection",
+        "A fictional study finds greener districts have lower daytime surface temperatures, but one coastal district has little vegetation and relatively low temperatures.",
+        "Outline a claim, supporting evidence, alternative explanation and qualified conclusion. Write a separate reflection prompt about how you would change your research after this finding.",
+        "Green cover may be associated with lower surface temperature, but coastal proximity, wind, building form or measurement time could explain exceptions. Compare matched sites, test plausible confounders and avoid overstating causal inference. Reflection should evaluate a specific research decision and learning, not repeat results.",
+        "Reasoned argument; counter-evidence; evaluated uncertainty; specific reflection on learning."
+      ]
+    ]
+  },
+  "ess": {
+    "exam": [
+      [
+        "paper1",
+        "Paper 1 · Unseen data and evidence",
+        "SL/HL · 4 marks · 7 minutes",
+        "Illustrative river monitoring: upstream nitrate 1.2 mg/L and dissolved oxygen 8.6 mg/L; downstream nitrate 6.0 mg/L and dissolved oxygen 4.1 mg/L.",
+        "Calculate the increase in nitrate concentration. [1] Explain a possible process linking the two changes. [3]",
+        "Increase = 4.8 mg/L. Nutrient enrichment can stimulate algal growth; decomposition increases microbial oxygen demand and reduces dissolved oxygen. Other pollutants, temperature and flow could also influence oxygen.",
+        "Correct units; linked environmental process; cautious interpretation."
+      ],
+      [
+        "paper2",
+        "Paper 2 · Explain a systems process",
+        "SL/HL · 4 marks · 8 minutes",
+        "A grassland producer community stores 12,000 kJ m⁻² yr⁻¹ as net primary production. Herbivores incorporate 1,200 kJ m⁻² yr⁻¹ into biomass. Illustrative data.",
+        "Calculate the transfer efficiency. [2] Explain two reasons why not all energy reaches the next trophic level. [2]",
+        "1,200/12,000 × 100 = 10%. Some biomass is not eaten or assimilated; organisms use energy in respiration, with heat dissipated. Do not confuse energy flow with nutrient cycling.",
+        "Formula, percentage and two distinct energy-loss pathways."
+      ],
+      [
+        "paper2-eval",
+        "Paper 2 · Evaluate a strategy",
+        "SL/HL · extended-response planning · 15 minutes",
+        "A city proposes a deposit-return scheme for plastic bottles. Retailers expect handling costs; environmental groups expect lower litter and improved collection.",
+        "Evaluate the likely effectiveness of the scheme in reducing environmental impacts. Use environmental and societal perspectives.",
+        "Compare likely benefits and drawbacks, implementation cost, access, collection coverage, actual recycling markets and possible substitution effects. Establish a baseline and measurable indicators such as return rates and litter counts. Reach a conditional judgement.",
+        "Specific strategy; environmental and societal consequences; evidence needed; reasoned judgement."
+      ],
+      [
+        "hl-lenses",
+        "HL · Apply lenses to a decision",
+        "HL extension · open planning · 15 minutes",
+        "A wetland restoration programme restricts development on privately owned land. It benefits flood protection and biodiversity but imposes opportunity costs.",
+        "Compare how environmental economics and environmental ethics might inform the decision. Explain how environmental law could support implementation.",
+        "Economics examines costs, benefits, externalities and compensation; ethics asks about intrinsic value, justice and duties; law can establish enforceable protection, subject to jurisdiction and enforcement. Discuss conflicts and avoid assuming all monetary valuation captures ecological value.",
+        "Distinct lenses; explicit tension; context-dependent conclusion."
+      ]
+    ],
+    "ia": [
+      [
+        "question-strategy",
+        "A/B · Connect inquiry to a real strategy",
+        "Research question and inquiry; strategy",
+        "A student wants to study plant species richness near footpaths. A park considers restricting access to sensitive habitats, while visitors value access. This is a hypothetical strategy scenario for practice.",
+        "Propose a focused measurable question and explain a tension between two perspectives. Specify evidence you would need to establish an actual strategy.",
+        "Measure richness in equal-area quadrats at defined distances, with consistent effort and replication. Conservation goals may conflict with access or recreation; investigate a real documented policy and stakeholder evidence in your own IA rather than claiming this fictional proposal exists.",
+        "Focused environmental issue; variables; real strategy research; tension explained."
+      ],
+      [
+        "method-data",
+        "C/D · Make data collection reproducible",
+        "Method and treatment of data",
+        "Illustrative nitrate readings (mg/L) at three sites: upstream 1.0, 1.2, 1.1; middle 2.0, 2.5, 2.1; downstream 4.4, 4.8, 4.6.",
+        "Calculate means, select a visual and describe how to make the sampling comparable and reproducible.",
+        "Means 1.1, 2.2, 4.6 mg/L. Plot site means with raw points or a stated spread measure. Standardise instrument calibration, sampling depth/time and locations; independent site or time replication may be needed. Follow safety and permissions.",
+        "Correct processing; raw vs processed data; repeatable method; uncertainty represented."
+      ],
+      [
+        "conclusion-evaluation",
+        "E/F · Explain what results really mean",
+        "Analysis and conclusion; evaluation",
+        "Illustrative data: at 0, 5, 10 and 15 m from a footpath, mean plant richness is 3, 5, 4 and 8 species per quadrat. Light intensity differs across sites.",
+        "Explain the trend and exception, give a supported conclusion, and identify a limitation, its effect, an improvement and a remaining question.",
+        "Richness generally increases by five species per quadrat, but 10 m is lower than 5 m. Disturbance may matter, but light differences confound inference. Record light and sample replicated comparable habitat strata; investigate whether the pattern persists after accounting for light.",
+        "Quantitative pattern; measured limits; realistic improvement; meaningful unresolved question."
+      ]
+    ],
+    "ee": [
+      [
+        "question",
+        "Develop a focused ESS EE",
+        "A/B · Framework and knowledge",
+        "Topic: ‘Renewable energy is good’. Candidate evidence includes annual electricity generation mix, grid emissions intensity and demand over 15 years in one country.",
+        "Narrow the question to a measurable relationship. Explain environmental and societal relevance, and identify two confounders.",
+        "A feasible direction investigates the association between renewable electricity share and grid emissions intensity in a defined country and period. Consider demand, fossil generation mix, imports, policy and data definitions. Include systems and societal dimensions, not only a technical correlation.",
+        "Focused scope; environmental context; societal relevance; feasible sources."
+      ],
+      [
+        "sources",
+        "Compare evidence and methods",
+        "B/C · Knowledge and analysis",
+        "Fictional sources: national electricity statistics (annual generation by fuel), an independent lifecycle study (emissions per kWh) and a policy report (subsidies and household costs).",
+        "Explain how to combine these sources while preserving differences between operational and lifecycle emissions and checking bias or comparability.",
+        "National data establish trends; lifecycle estimates have different boundaries; policy report helps interpret societal drivers and costs. Harmonise time, units and system boundaries, cite methodology and distinguish causal explanations from association.",
+        "Clear boundaries; critical source comparison; justified methodological choice."
+      ],
+      [
+        "argument",
+        "Evaluate a systems argument",
+        "C/D/E · Analysis, discussion and reflection",
+        "A fictional dataset shows renewable share increasing from 20% to 45%, and operational grid intensity falling from 500 to 300 g CO₂/kWh, while electricity demand rises.",
+        "Draft a line of argument with a numerical comparison, alternative explanation, limitation and qualified conclusion. Identify what you would reflect on after discovering demand growth.",
+        "Renewable share rose 25 percentage points; intensity fell 40%. Total emissions also depend on electricity generated, so intensity decline does not establish total reduction. Consider fossil displacement, imports and demand; evaluate missing information. Reflect on how changing system boundaries affected the inquiry.",
+        "Correct units; systems thinking; critical evaluation; reflection on a specific decision."
+      ]
+    ]
+  }
+}
