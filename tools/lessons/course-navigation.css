@@ -58,3 +58,6 @@ html body :is(.cis-section-links,.cis-curriculum,.cis-paper-nav,nav[aria-label="
 
 /* Supersede the older data-tab-specific padding rule, including the native lesson links. */
 html body .sidebar nav[aria-label="Student navigation"]>button[data-tab],html body .sidebar nav[aria-label="Student navigation"]>a,html body #v75-app .v75-sidebar>.v75-nav-item{padding:11px 12px!important;font-size:14px!important;line-height:1.45!important;border-radius:6px!important}
+
+/* Override the last legacy ESS selected-state rule, not just its text. */
+html body #v75-app #cis-ess-course-menu.v75-sidebar button.v75-nav-item:is(.active,[aria-current=page],[aria-current=true]){background:var(--cis-menu-accent)!important;color:white!important;font-weight:600!important}
