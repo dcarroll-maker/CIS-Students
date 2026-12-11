@@ -1,0 +1,238 @@
+{
+  "geography": {
+    "ia": [
+      {
+        "title": "Research question and context",
+        "guidance": "State a spatially focused fieldwork question, geographical process and hypothesis. Plan a genuine location map.",
+        "example": "Example: specify walking distance from a station, pedestrian counts, sampling area and observation period.",
+        "pitfall": "Too broad: 'How does climate change affect the world?' Narrow place, time, variables and process.",
+        "prompt": "Draft your question and explain why the scope is feasible."
+      },
+      {
+        "title": "Methodology and ethics",
+        "guidance": "Select a justified primary fieldwork sampling design; standardise procedures, document site choice, access, timing and ethics.",
+        "example": "Use systematic sampling along a measured transect and simultaneous counts to minimise time-of-day bias.",
+        "pitfall": "Listing instructions without justifying why the method measures the variable. Connect each key choice to validity.",
+        "prompt": "Describe your method, independent units, controls and ethical safeguards."
+      },
+      {
+        "title": "Data presentation",
+        "guidance": "Keep raw observations or traceable source records, then show worked processing, units and uncertainty. Select charts or maps that fit the variable types; label axes, units, figures and sources.",
+        "example": "Plot walking distance against pedestrian flow; include a real location map with scale and source.",
+        "pitfall": "A graph with no units or source cannot be interpreted reliably. Use consistent labels and make raw data traceable.",
+        "prompt": "Plan the table, map or graph and explain why each is useful."
+      },
+      {
+        "title": "Analysis and interpretation",
+        "guidance": "Quantify patterns, exceptions and relationships. Apply appropriate subject concepts; distinguish observed association from causation. Select statistics suitable for data and sample design.",
+        "example": "A fall from 80 to 20 counts is a 75% decline; examine anomalous sites and competing land-use explanations.",
+        "pitfall": "Restating every table value or asserting causation from correlation. Select the important pattern and explain plausible mechanisms.",
+        "prompt": "Identify the expected pattern, possible anomaly and an alternative explanation."
+      },
+      {
+        "title": "Discussion and argument",
+        "guidance": "Interpret results in relation to the question and relevant concepts; consider conflicting evidence and the scope of the investigation.",
+        "example": "A before–after traffic decline may reflect policy and changes in transport alternatives. Compare sources and alternative explanations.",
+        "pitfall": "A source summary is not analysis. Explain what evidence establishes and what it cannot establish.",
+        "prompt": "State the main argument and one alternative interpretation."
+      },
+      {
+        "title": "Conclusion",
+        "guidance": "Answer the research question directly using the strongest evidence. State direction, magnitude, conditions and limits. Avoid introducing new unsupported evidence.",
+        "example": "Within the sampled street and time window, counts generally decline with distance; local attractors may modify the pattern.",
+        "pitfall": "Claiming the hypothesis is proven. State the extent to which evidence supports it and the limits of generalisation.",
+        "prompt": "Write a conditional conclusion linked to your research question."
+      },
+      {
+        "title": "Evaluation and improvements",
+        "guidance": "Prioritise weaknesses by their effect on interpretation. Explain how each improvement would reduce bias or uncertainty and whether it is feasible. Identify an appropriate unresolved question.",
+        "example": "Increase independent sites, match land-use characteristics and repeat sampling at different times.",
+        "pitfall": "'Human error' or 'do more repeats' without a consequence or practical improvement. Specify error source, effect and fix.",
+        "prompt": "Identify two limitations, their likely effects and realistic improvements."
+      },
+      {
+        "title": "Academic integrity and reflection",
+        "guidance": "Cite all external sources, retain original raw data and document the research process. Check assessment-specific requirements and teacher guidance.",
+        "example": "Explain a genuine methodological decision you changed after reviewing evidence; include why the decision improved your investigation.",
+        "pitfall": "Copying a model, inventing data or writing a generic personal reflection. Models are for learning technique only.",
+        "prompt": "Record an actual research decision and how you will cite and verify your evidence."
+      }
+    ],
+    "ee": [
+      {
+        "title": "Research question and context",
+        "guidance": "Define a narrow subject-focused research question, scope, concepts and feasible evidence. Check the applicable EE framework and supervisor guidance.",
+        "example": "Example: specify walking distance from a station, pedestrian counts, sampling area and observation period.",
+        "pitfall": "Too broad: 'How does climate change affect the world?' Narrow place, time, variables and process.",
+        "prompt": "Draft your question and explain why the scope is feasible."
+      },
+      {
+        "title": "Methodology and ethics",
+        "guidance": "Select primary or secondary methods appropriate to the discipline; explain source selection, data comparability, ethics and how the method answers the research question.",
+        "example": "Use systematic sampling along a measured transect and simultaneous counts to minimise time-of-day bias.",
+        "pitfall": "Listing instructions without justifying why the method measures the variable. Connect each key choice to validity.",
+        "prompt": "Describe your method, independent units, controls and ethical safeguards."
+      },
+      {
+        "title": "Data presentation",
+        "guidance": "Keep raw observations or traceable source records, then show worked processing, units and uncertainty. Select charts or maps that fit the variable types; label axes, units, figures and sources.",
+        "example": "Plot walking distance against pedestrian flow; include a real location map with scale and source.",
+        "pitfall": "A graph with no units or source cannot be interpreted reliably. Use consistent labels and make raw data traceable.",
+        "prompt": "Plan the table, map or graph and explain why each is useful."
+      },
+      {
+        "title": "Analysis and interpretation",
+        "guidance": "Quantify patterns, exceptions and relationships. Apply appropriate subject concepts; distinguish observed association from causation. Select statistics suitable for data and sample design.",
+        "example": "A fall from 80 to 20 counts is a 75% decline; examine anomalous sites and competing land-use explanations.",
+        "pitfall": "Restating every table value or asserting causation from correlation. Select the important pattern and explain plausible mechanisms.",
+        "prompt": "Identify the expected pattern, possible anomaly and an alternative explanation."
+      },
+      {
+        "title": "Discussion and argument",
+        "guidance": "Build a sustained line of argument across sections, comparing evidence quality and alternative explanations. Use CER + Link to develop paragraphs; synthesise rather than list sources.",
+        "example": "A before–after traffic decline may reflect policy and changes in transport alternatives. Compare sources and alternative explanations.",
+        "pitfall": "A source summary is not analysis. Explain what evidence establishes and what it cannot establish.",
+        "prompt": "State the main argument and one alternative interpretation."
+      },
+      {
+        "title": "Conclusion",
+        "guidance": "Answer the research question directly using the strongest evidence. State direction, magnitude, conditions and limits. Avoid introducing new unsupported evidence.",
+        "example": "Within the sampled street and time window, counts generally decline with distance; local attractors may modify the pattern.",
+        "pitfall": "Claiming the hypothesis is proven. State the extent to which evidence supports it and the limits of generalisation.",
+        "prompt": "Write a conditional conclusion linked to your research question."
+      },
+      {
+        "title": "Evaluation and improvements",
+        "guidance": "Prioritise weaknesses by their effect on interpretation. Explain how each improvement would reduce bias or uncertainty and whether it is feasible. Identify an appropriate unresolved question.",
+        "example": "Increase independent sites, match land-use characteristics and repeat sampling at different times.",
+        "pitfall": "'Human error' or 'do more repeats' without a consequence or practical improvement. Specify error source, effect and fix.",
+        "prompt": "Identify two limitations, their likely effects and realistic improvements."
+      },
+      {
+        "title": "Academic integrity and reflection",
+        "guidance": "Maintain a research log, cite data and ideas consistently, and reflect authentically on changes in research choices. Follow the framework for your examination session (2027 onward differs from earlier sessions).",
+        "example": "Explain a genuine methodological decision you changed after reviewing evidence; include why the decision improved your investigation.",
+        "pitfall": "Copying a model, inventing data or writing a generic personal reflection. Models are for learning technique only.",
+        "prompt": "Record an actual research decision and how you will cite and verify your evidence."
+      }
+    ]
+  },
+  "ess": {
+    "ia": [
+      {
+        "title": "Research question and context",
+        "guidance": "Identify a focused environmental issue and a measurable relationship between variables. Explain why the issue matters environmentally and socially.",
+        "example": "Example: specify salt concentration, species, germination endpoint and controlled conditions rather than asking how pollution affects plants.",
+        "pitfall": "Too broad: 'How does climate change affect the world?' Narrow place, time, variables and process.",
+        "prompt": "Draft your question and explain why the scope is feasible."
+      },
+      {
+        "title": "Methodology and ethics",
+        "guidance": "Identify independent and dependent variables, controls, independent replication, safety and environmental impact. Explain the strategy and a tension between stakeholder perspectives separately.",
+        "example": "Use independent replicate dishes, not individual seeds sharing a dish as independent replicates.",
+        "pitfall": "Listing instructions without justifying why the method measures the variable. Connect each key choice to validity.",
+        "prompt": "Describe your method, independent units, controls and ethical safeguards."
+      },
+      {
+        "title": "Data presentation",
+        "guidance": "Keep raw observations or traceable source records, then show worked processing, units and uncertainty. Select charts or maps that fit the variable types; label axes, units, figures and sources.",
+        "example": "Compare germination percentages by treatment using a scatter plot of concentration and mean response, with replicate variability.",
+        "pitfall": "A graph with no units or source cannot be interpreted reliably. Use consistent labels and make raw data traceable.",
+        "prompt": "Plan the table, map or graph and explain why each is useful."
+      },
+      {
+        "title": "Analysis and interpretation",
+        "guidance": "Quantify patterns, exceptions and relationships. Apply appropriate subject concepts; distinguish observed association from causation. Select statistics suitable for data and sample design.",
+        "example": "A fall from 94% to 18% is 76 percentage points; explain osmotic stress, but acknowledge that the mechanism was not independently tested.",
+        "pitfall": "Restating every table value or asserting causation from correlation. Select the important pattern and explain plausible mechanisms.",
+        "prompt": "Identify the expected pattern, possible anomaly and an alternative explanation."
+      },
+      {
+        "title": "Discussion and argument",
+        "guidance": "Interpret results in relation to the question and relevant concepts; consider conflicting evidence and the scope of the investigation.",
+        "example": "A policy phase-out may reduce environmental pressure without proving full ecosystem recovery. Distinguish stocks, flows and time lags.",
+        "pitfall": "A source summary is not analysis. Explain what evidence establishes and what it cannot establish.",
+        "prompt": "State the main argument and one alternative interpretation."
+      },
+      {
+        "title": "Conclusion",
+        "guidance": "Answer the research question directly using the strongest evidence. State direction, magnitude, conditions and limits. Avoid introducing new unsupported evidence.",
+        "example": "Under the simulated conditions, salinity is associated with lower germination; the results do not establish farm-scale crop yield.",
+        "pitfall": "Claiming the hypothesis is proven. State the extent to which evidence supports it and the limits of generalisation.",
+        "prompt": "Write a conditional conclusion linked to your research question."
+      },
+      {
+        "title": "Evaluation and improvements",
+        "guidance": "Prioritise weaknesses by their effect on interpretation. Explain how each improvement would reduce bias or uncertainty and whether it is feasible. Identify an appropriate unresolved question.",
+        "example": "Measure PAR rather than lux if investigating photosynthesis; repeat with independent samples and control temperature.",
+        "pitfall": "'Human error' or 'do more repeats' without a consequence or practical improvement. Specify error source, effect and fix.",
+        "prompt": "Identify two limitations, their likely effects and realistic improvements."
+      },
+      {
+        "title": "Academic integrity and reflection",
+        "guidance": "Cite all external sources, retain original raw data and document the research process. Check assessment-specific requirements and teacher guidance.",
+        "example": "Explain a genuine methodological decision you changed after reviewing evidence; include why the decision improved your investigation.",
+        "pitfall": "Copying a model, inventing data or writing a generic personal reflection. Models are for learning technique only.",
+        "prompt": "Record an actual research decision and how you will cite and verify your evidence."
+      }
+    ],
+    "ee": [
+      {
+        "title": "Research question and context",
+        "guidance": "Define a narrow subject-focused research question, scope, concepts and feasible evidence. Check the applicable EE framework and supervisor guidance.",
+        "example": "Example: specify salt concentration, species, germination endpoint and controlled conditions rather than asking how pollution affects plants.",
+        "pitfall": "Too broad: 'How does climate change affect the world?' Narrow place, time, variables and process.",
+        "prompt": "Draft your question and explain why the scope is feasible."
+      },
+      {
+        "title": "Methodology and ethics",
+        "guidance": "Select primary or secondary methods appropriate to the discipline; explain source selection, data comparability, ethics and how the method answers the research question.",
+        "example": "Use independent replicate dishes, not individual seeds sharing a dish as independent replicates.",
+        "pitfall": "Listing instructions without justifying why the method measures the variable. Connect each key choice to validity.",
+        "prompt": "Describe your method, independent units, controls and ethical safeguards."
+      },
+      {
+        "title": "Data presentation",
+        "guidance": "Keep raw observations or traceable source records, then show worked processing, units and uncertainty. Select charts or maps that fit the variable types; label axes, units, figures and sources.",
+        "example": "Compare germination percentages by treatment using a scatter plot of concentration and mean response, with replicate variability.",
+        "pitfall": "A graph with no units or source cannot be interpreted reliably. Use consistent labels and make raw data traceable.",
+        "prompt": "Plan the table, map or graph and explain why each is useful."
+      },
+      {
+        "title": "Analysis and interpretation",
+        "guidance": "Quantify patterns, exceptions and relationships. Apply appropriate subject concepts; distinguish observed association from causation. Select statistics suitable for data and sample design.",
+        "example": "A fall from 94% to 18% is 76 percentage points; explain osmotic stress, but acknowledge that the mechanism was not independently tested.",
+        "pitfall": "Restating every table value or asserting causation from correlation. Select the important pattern and explain plausible mechanisms.",
+        "prompt": "Identify the expected pattern, possible anomaly and an alternative explanation."
+      },
+      {
+        "title": "Discussion and argument",
+        "guidance": "Build a sustained line of argument across sections, comparing evidence quality and alternative explanations. Use CER + Link to develop paragraphs; synthesise rather than list sources.",
+        "example": "A policy phase-out may reduce environmental pressure without proving full ecosystem recovery. Distinguish stocks, flows and time lags.",
+        "pitfall": "A source summary is not analysis. Explain what evidence establishes and what it cannot establish.",
+        "prompt": "State the main argument and one alternative interpretation."
+      },
+      {
+        "title": "Conclusion",
+        "guidance": "Answer the research question directly using the strongest evidence. State direction, magnitude, conditions and limits. Avoid introducing new unsupported evidence.",
+        "example": "Under the simulated conditions, salinity is associated with lower germination; the results do not establish farm-scale crop yield.",
+        "pitfall": "Claiming the hypothesis is proven. State the extent to which evidence supports it and the limits of generalisation.",
+        "prompt": "Write a conditional conclusion linked to your research question."
+      },
+      {
+        "title": "Evaluation and improvements",
+        "guidance": "Prioritise weaknesses by their effect on interpretation. Explain how each improvement would reduce bias or uncertainty and whether it is feasible. Identify an appropriate unresolved question.",
+        "example": "Measure PAR rather than lux if investigating photosynthesis; repeat with independent samples and control temperature.",
+        "pitfall": "'Human error' or 'do more repeats' without a consequence or practical improvement. Specify error source, effect and fix.",
+        "prompt": "Identify two limitations, their likely effects and realistic improvements."
+      },
+      {
+        "title": "Academic integrity and reflection",
+        "guidance": "Maintain a research log, cite data and ideas consistently, and reflect authentically on changes in research choices. Follow the framework for your examination session (2027 onward differs from earlier sessions).",
+        "example": "Explain a genuine methodological decision you changed after reviewing evidence; include why the decision improved your investigation.",
+        "pitfall": "Copying a model, inventing data or writing a generic personal reflection. Models are for learning technique only.",
+        "prompt": "Record an actual research decision and how you will cite and verify your evidence."
+      }
+    ]
+  }
+}
