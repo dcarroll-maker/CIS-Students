@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T11:38:41.760044+00:00",
+  "updated": "2026-12-11T13:45:18.643992+00:00",
   "sources": [
     {
       "name": "BBC News",
@@ -12,13 +12,13 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/world/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/business/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "The Guardian",
@@ -70,6 +70,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+      "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o",
+      "source": "BBC News",
+      "date": "2026-12-11T13:18:58+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+      "source": "The Guardian",
+      "date": "2026-12-11T11:48:18+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
     {
       "title": "AI is about to bestow income inequality we’ve never seen before",
       "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
