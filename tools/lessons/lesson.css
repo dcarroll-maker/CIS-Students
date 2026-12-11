@@ -13,3 +13,30 @@
 .cis-lesson-journey a:hover,.cis-lesson-sequence a:hover{background:#f6edf0;text-decoration:underline}
 .cis-lesson-sequence span{width:100%}
 @media print{.cis-lesson-journey,.cis-lesson-sequence{display:none}}
+
+/* CIS structured lesson design v2 — identical in private preview and student renderer. */
+:root{--cis-lesson-text:#303030;--cis-lesson-accent:#702438;--cis-lesson-muted:#675c63;--cis-lesson-border:#e6dce0;--cis-lesson-tint:#faf5f7;--cis-lesson-font:system-ui,-apple-system,"Segoe UI",sans-serif}
+:is(#lesson,#preview,#releasePreview,#classroomContent){font-family:var(--cis-lesson-font);color:var(--cis-lesson-text);line-height:1.65;min-width:0;overflow-wrap:anywhere}
+:is(#lesson,#preview,#releasePreview,#classroomContent)>h1{font:700 clamp(26px,3vw,38px)/1.2 var(--cis-lesson-font);color:var(--cis-lesson-accent);letter-spacing:-.025em;margin:12px 0 22px}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .eyebrow{color:var(--cis-lesson-muted);font:600 12px/1.5 var(--cis-lesson-font)}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section{background:#fff;border:1px solid var(--cis-lesson-border);border-radius:10px;padding:clamp(14px,2.4vw,24px);margin:14px 0;min-width:0}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section h2{font:650 22px/1.3 var(--cis-lesson-font);color:var(--cis-lesson-accent);margin:0 0 14px}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section h3{font:600 17px/1.4 var(--cis-lesson-font);margin:20px 0 8px}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section p{margin:0 0 12px;line-height:1.65}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-table-wrap{max-width:100%;overflow:auto}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-table{font-size:14px;line-height:1.5}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-table :is(th,td){border-color:var(--cis-lesson-border);padding:10px}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-table th{background:#f3e7ec;color:var(--cis-lesson-accent)}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-table tbody tr:nth-child(even){background:#faf7f8}
+:is(#lesson,#preview,#releasePreview,#classroomContent) :is(.resource,.question,.lesson-answer){background:var(--cis-lesson-tint);border-color:var(--cis-lesson-border);border-left:3px solid var(--cis-lesson-accent);border-radius:6px;padding:14px;min-width:0}
+:is(#lesson,#preview,#releasePreview,#classroomContent) :is(.resource-link,.visual-full,.lesson-answer>summary){color:var(--cis-lesson-accent)}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .resource img{max-width:100%;height:auto;object-fit:contain;margin-inline:auto}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .resource-frame{width:100%;border-color:var(--cis-lesson-border);border-radius:6px}
+:is(#lesson,#preview,#releasePreview,#classroomContent) .resource-frame[src*="youtube-nocookie.com/embed/"]{height:auto;aspect-ratio:16/9}
+:is(#lesson,#preview,#releasePreview,#classroomContent) :is(button,.visual-full){font:500 14px/1.45 var(--cis-lesson-font);border-radius:6px;min-height:40px}
+:is(#lesson,#preview,#releasePreview,#classroomContent) button{background:var(--cis-lesson-accent);color:#fff}
+:is(#lesson,#preview,#releasePreview,#classroomContent) :is(button,a,summary):focus-visible{outline:2px solid var(--cis-lesson-accent);outline-offset:2px}
+.cis-inline-editor{padding:12px;margin:10px 0;border:1px solid var(--cis-lesson-border);background:#fff;border-radius:6px}
+.cis-inline-editor button{margin-right:6px}
+@media(max-width:480px){:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section{padding:12px}:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section h2{font-size:20px}}
+@media print{:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section{box-shadow:none}:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-table-wrap{overflow:visible}}
