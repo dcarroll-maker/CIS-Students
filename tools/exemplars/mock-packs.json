@@ -1,0 +1,449 @@
+[
+  {
+    "id": "geo-hl-p3",
+    "title": "Geography HL · Paper 3 mock",
+    "subject": "geography",
+    "level": "HL",
+    "minutes": 60,
+    "total": 28,
+    "intro": "Answer BOTH parts of ONE of the three options. Use located examples and a structured argument. Original practice questions follow the 12 + 16 mark allocation; suggested guidance is not the official IB markbands.",
+    "resources": [],
+    "groups": [
+      {
+        "title": "Option 1 · Power, places and networks",
+        "questions": [
+          {
+            "q": "Explain how transport and communication networks can reinforce spatial inequalities.",
+            "m": 12,
+            "points": [
+              "Develop at least two contrasting mechanisms: reduced access costs and cumulative investment at hubs; barriers to entry or weak connectivity in peripheral places.",
+              "Use relevant located examples and distinguish between and within places.",
+              "Explain spatial inequalities, rather than simply describing network density.",
+              "A stronger response integrates scales, develops causal chains and addresses the precise question."
+            ],
+            "skill": "Reasoning"
+          },
+          {
+            "q": "Evaluate the extent to which global economic networks benefit less-connected places.",
+            "m": 16,
+            "points": [
+              "Develop an argument about investment, employment, market access and knowledge flows, using specific examples.",
+              "Consider leakage, unequal bargaining power, digital divides and dependency.",
+              "Compare conditions under which connections benefit local communities, such as skills, infrastructure, regulation and diversification.",
+              "Make a substantiated judgement about the extent of benefit; use examples throughout and evaluate alternative explanations."
+            ],
+            "skill": "Evaluation"
+          }
+        ]
+      },
+      {
+        "title": "Option 2 · Human development and diversity",
+        "questions": [
+          {
+            "q": "Explain how cultural globalisation may produce both homogenisation and hybridisation.",
+            "m": 12,
+            "points": [
+              "Define both outcomes and explain the role of media, brands, migration or cultural flows.",
+              "Use contrasting named examples and explain the role of local adaptation.",
+              "Show how convergence and hybridisation can coexist at different scales.",
+              "Develop mechanisms rather than merely listing global influences."
+            ],
+            "skill": "Reasoning"
+          },
+          {
+            "q": "Evaluate the extent to which international migration contributes to human development in origin and destination communities.",
+            "m": 16,
+            "points": [
+              "Assess remittances, skills, labour supply and household opportunities with examples.",
+              "Examine uneven impacts, brain drain, working conditions and access to services.",
+              "Compare origin and destination communities, considering policy and individual agency.",
+              "Reach a supported judgement about circumstances and distribution of benefits."
+            ],
+            "skill": "Evaluation"
+          }
+        ]
+      },
+      {
+        "title": "Option 3 · Global risks and resilience",
+        "questions": [
+          {
+            "q": "Explain how the geographical concentration of supply chains can transmit a local disruption across global networks.",
+            "m": 12,
+            "points": [
+              "Explain concentration, dependency and limited substitutes.",
+              "Develop the mechanism by which input shortages propagate downstream.",
+              "Use located examples and distinguish direct and indirect impacts.",
+              "Explain how buffering, inventories and network structure influence transmission."
+            ],
+            "skill": "Reasoning"
+          },
+          {
+            "q": "Evaluate the extent to which greater global connectivity increases risks rather than resilience.",
+            "m": 16,
+            "points": [
+              "Develop the case for risk amplification through concentrated supply chains, finance or mobility.",
+              "Develop the counterargument: alternative suppliers, shared information and coordinated assistance.",
+              "Use located evidence and assess differences by scale, exposure and institutional capacity.",
+              "Judge how concentration, redundancy and governance affect the balance of risk and resilience."
+            ],
+            "skill": "Evaluation"
+          }
+        ]
+      }
+    ],
+    "choice": true
+  },
+  {
+    "id": "ess-sl-p1",
+    "title": "ESS SL · Paper 1 mock: coastal catchment",
+    "subject": "ess",
+    "level": "SL",
+    "minutes": 60,
+    "total": 35,
+    "intro": "Answer all questions, using the source booklet. All locations, values and stakeholder statements are fictional teaching material. This is an original 35-mark case-study paper, not an official IB examination.",
+    "resources": [
+      {
+        "title": "Figure 1 · Catchment land use",
+        "text": "The fictional Luma Bay catchment contains an upstream forest, agricultural slopes, a growing settlement and a shallow coastal lagoon. Rainfall drains through a stream into the lagoon. The agricultural area has expanded, and the settlement discharges treated wastewater.",
+        "headers": [
+          "Land use",
+          "2015 (%)",
+          "2025 (%)"
+        ],
+        "rows": [
+          [
+            "Forest",
+            55,
+            42
+          ],
+          [
+            "Agriculture",
+            25,
+            32
+          ],
+          [
+            "Settlement",
+            10,
+            18
+          ],
+          [
+            "Other",
+            10,
+            8
+          ]
+        ]
+      },
+      {
+        "title": "Figure 2 · Lagoon monitoring",
+        "text": "Measurements are annual means from a single monitoring site. They do not isolate the effects of any individual activity.",
+        "headers": [
+          "Year",
+          "Nitrate (mg/L)",
+          "Dissolved oxygen (mg/L)",
+          "Algal biomass (relative units)"
+        ],
+        "rows": [
+          [
+            2015,
+            1.2,
+            8,
+            10
+          ],
+          [
+            2020,
+            2.5,
+            6.5,
+            18
+          ],
+          [
+            2025,
+            4.8,
+            4,
+            32
+          ]
+        ]
+      },
+      {
+        "title": "Figure 3 · Proposed management",
+        "text": "Farmers propose vegetated buffer strips but request compensation for lost productive land. Residents support improved wastewater treatment but are concerned about higher charges. Fishers report reduced catches and favour limiting nutrient inputs. Conservation groups advocate wetland restoration."
+      }
+    ],
+    "groups": [
+      {
+        "title": "Compulsory questions",
+        "questions": [
+          {
+            "q": "Calculate the percentage-point decline in forest cover from 2015 to 2025.",
+            "m": 1,
+            "points": [
+              "55 − 42 = 13 percentage points."
+            ],
+            "skill": "Data interpretation"
+          },
+          {
+            "q": "Calculate the percentage increase in nitrate concentration from 2015 to 2025.",
+            "m": 2,
+            "points": [
+              "(4.8 − 1.2) ÷ 1.2 × 100 [1].",
+              "300% increase [1]."
+            ],
+            "skill": "Data interpretation"
+          },
+          {
+            "q": "Describe the relationship between algal biomass and dissolved oxygen shown in Figure 2.",
+            "m": 2,
+            "points": [
+              "Algal biomass rises as dissolved oxygen falls [1].",
+              "Use paired quantitative evidence: biomass 10 to 32; dissolved oxygen 8.0 to 4.0 mg/L [1]."
+            ],
+            "skill": "Evidence selection"
+          },
+          {
+            "q": "Explain how agricultural expansion could contribute to the observed oxygen decline.",
+            "m": 4,
+            "points": [
+              "Greater nutrient input through runoff [1].",
+              "Nutrient enrichment increases algal production [1].",
+              "Dead organic matter is decomposed and microbes respire [1].",
+              "Respiration consumes oxygen, reducing dissolved oxygen [1]."
+            ],
+            "skill": "Reasoning"
+          },
+          {
+            "q": "Explain two ways reduced forest cover may affect the catchment's water flows.",
+            "m": 4,
+            "points": [
+              "Reduced interception or infiltration can increase surface runoff [1]; explain faster channel transfer or higher peak flow [1].",
+              "Reduced transpiration can alter water returned to the atmosphere or reduced root stability can increase sediment transfer [1]; develop a distinct causal link to the water system [1]. Credit valid alternatives."
+            ],
+            "skill": "Reasoning"
+          },
+          {
+            "q": "Suggest two limitations of the monitoring data for identifying the cause of declining oxygen, and explain their effects.",
+            "m": 4,
+            "points": [
+              "Single site may not represent spatial variation; upstream and downstream sites would help separate sources [2].",
+              "Annual averages conceal seasonal patterns and events, or other drivers such as temperature may confound attribution [2]."
+            ],
+            "skill": "Evaluation"
+          },
+          {
+            "q": "Explain how wetland restoration could help reduce nutrient inputs to the lagoon.",
+            "m": 3,
+            "points": [
+              "Wetland vegetation slows flow and increases retention [1].",
+              "Plants and microbes can take up or transform nutrients, for example denitrification [1].",
+              "Less nutrient mass may reach the lagoon, reducing eutrophication pressure [1]."
+            ],
+            "skill": "Reasoning"
+          },
+          {
+            "q": "Outline one tension between two stakeholder groups over management of the catchment.",
+            "m": 3,
+            "points": [
+              "Identify two relevant stakeholder groups [1].",
+              "Explain one group's priority or cost [1].",
+              "Contrast with the other group's competing priority [1]."
+            ],
+            "skill": "Evidence selection"
+          },
+          {
+            "q": "Suggest an investigation to compare nutrient concentrations upstream and downstream of agricultural land.",
+            "m": 4,
+            "points": [
+              "Sample comparable upstream and downstream sites [1].",
+              "Standardise sampling time, depth, method and units [1].",
+              "Repeat at independent sites or times and record rainfall [1].",
+              "Compare concentrations and recognise other inputs or flow differences [1]."
+            ],
+            "skill": "Data interpretation"
+          },
+          {
+            "q": "Evaluate a combined strategy for improving lagoon water quality while addressing stakeholder concerns.",
+            "m": 8,
+            "points": [
+              "Assess buffer strips: reduce runoff and sediment, but land and compensation costs.",
+              "Assess improved treatment: reduce point-source nutrients but infrastructure and affordability costs.",
+              "Consider wetlands or complementary prevention, implementation and monitoring.",
+              "Use source evidence and stakeholder views, distinguish environmental outcomes from policy implementation, and reach a justified conditional judgement. Apply holistic best fit across 0–8 for this original question; do not add the bullets mechanically."
+            ],
+            "skill": "Evaluation"
+          }
+        ]
+      }
+    ],
+    "choice": false
+  },
+  {
+    "id": "geo-option-a",
+    "title": "Geography · Paper 1 freshwater option module",
+    "subject": "geography",
+    "level": "SL/HL",
+    "minutes": 45,
+    "total": 20,
+    "intro": "Answer all structured questions (10 marks) and ONE of the two extended responses (10 marks). One complete option module; combine with other options only when appropriate to your course.",
+    "resources": [
+      {
+        "title": "Figure 1 · Simulated storm hydrographs",
+        "headers": [
+          "Hours after storm peak",
+          "Catchment A discharge (m³/s)",
+          "Catchment B discharge (m³/s)"
+        ],
+        "rows": [
+          [
+            0,
+            10,
+            10
+          ],
+          [
+            1,
+            35,
+            15
+          ],
+          [
+            2,
+            60,
+            22
+          ],
+          [
+            3,
+            40,
+            35
+          ],
+          [
+            4,
+            20,
+            45
+          ],
+          [
+            5,
+            12,
+            30
+          ]
+        ],
+        "text": "A has extensive sealed surfaces; B contains more woodland. Other catchment characteristics are not given."
+      }
+    ],
+    "groups": [
+      {
+        "title": "Compulsory structured questions",
+        "questions": [
+          {
+            "q": "Identify the peak discharge in catchment A.",
+            "m": 1,
+            "points": [
+              "60 m³/s."
+            ],
+            "skill": "Data interpretation"
+          },
+          {
+            "q": "Calculate the difference in lag time.",
+            "m": 2,
+            "points": [
+              "A: 2 h; B: 4 h [1].",
+              "Difference: 2 h [1]."
+            ],
+            "skill": "Data interpretation"
+          },
+          {
+            "q": "Compare the hydrographs.",
+            "m": 3,
+            "points": [
+              "A peaks earlier than B [1].",
+              "A has a higher peak, 60 compared with 45 m³/s [1].",
+              "A recedes more quickly after its peak, supported by values [1]."
+            ],
+            "skill": "Evidence selection"
+          },
+          {
+            "q": "Explain how land cover may account for the differences.",
+            "m": 4,
+            "points": [
+              "Sealed surfaces reduce infiltration [1].",
+              "More runoff and rapid drainage increase transfer speed [1].",
+              "Woodland interception and soil storage delay transfer [1].",
+              "Link to A's shorter lag and greater peak; other factors may also matter [1]."
+            ],
+            "skill": "Reasoning"
+          }
+        ]
+      },
+      {
+        "title": "Choose ONE extended response",
+        "chooseOne": true,
+        "questions": [
+          {
+            "q": "Evaluate the relative effectiveness of structural and non-structural flood management strategies.",
+            "m": 10,
+            "points": [
+              "Compare engineering with land-use planning, warnings and catchment approaches.",
+              "Use named examples and evaluate effectiveness, residual risk, cost and downstream impacts.",
+              "Reach a conditional judgement; assess quality holistically rather than counting bullet points."
+            ],
+            "skill": "Evaluation"
+          },
+          {
+            "q": "Evaluate the extent to which human activities modify the hydrological cycle within drainage basins.",
+            "m": 10,
+            "points": [
+              "Explain urbanisation, land-cover changes, abstraction or reservoirs with specific examples.",
+              "Compare impacts on storages, flows, timing and water availability.",
+              "Evaluate climatic and physical controls and variation by scale; reach a supported judgement."
+            ],
+            "skill": "Evaluation"
+          }
+        ]
+      }
+    ],
+    "choice": false
+  },
+  {
+    "id": "ess-p2-essay",
+    "title": "ESS · Paper 2 extended-response module",
+    "subject": "ess",
+    "level": "SL/HL",
+    "minutes": 40,
+    "total": 20,
+    "intro": "Complete all three parts of this original essay-style practice module. This is a single 20-mark module, not a full Paper 2.",
+    "resources": [],
+    "groups": [
+      {
+        "title": "Resource use and sustainability",
+        "questions": [
+          {
+            "q": "Outline two ways in which recycling may reduce environmental pressures.",
+            "m": 4,
+            "points": [
+              "Reduced demand for extraction; explain reduced habitat disturbance or resource depletion [2].",
+              "Reduced residual waste; explain reduced disposal pressure or associated impacts [2]."
+            ],
+            "skill": "Reasoning"
+          },
+          {
+            "q": "Explain how changing consumption patterns can affect material flows in an urban system.",
+            "m": 7,
+            "points": [
+              "Describe increased or reduced material inputs and waste outputs.",
+              "Explain links to resource extraction, recovery, reuse and disposal; apply storages and flows accurately.",
+              "Develop consequences, feedback or trade-offs and a relevant example. Suggested allocation: up to 7 for distinct, relevant developed points."
+            ],
+            "skill": "Reasoning"
+          },
+          {
+            "q": "Evaluate the extent to which recycling alone can make urban resource use sustainable.",
+            "m": 9,
+            "points": [
+              "Assess potential to displace virgin material and reduce waste using named evidence.",
+              "Evaluate energy, contamination, market demand, material losses and rising consumption.",
+              "Compare prevention, reuse and recycling; acknowledge environmental and social conditions.",
+              "Reach a justified overall judgement. Use a holistic practice judgement, not a claim of official IB marks."
+            ],
+            "skill": "Evaluation"
+          }
+        ]
+      }
+    ],
+    "choice": false
+  }
+]
