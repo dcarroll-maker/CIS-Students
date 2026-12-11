@@ -305,7 +305,17 @@
           "why": "Explain energy losses, not nutrient disappearance."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "x": 0,
+          "y": 1,
+          "caption": "Production (kJ/m²/yr) by Trophic level",
+          "alt": "Graph of the simulated values in the accompanying table: Production (kJ/m²/yr) by Trophic level",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "data-oxygen",
@@ -357,7 +367,17 @@
           "why": "Mechanism and link; correlation alone does not prove causation."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "x": 0,
+          "y": 2,
+          "caption": "Dissolved oxygen (mg/L) by Site",
+          "alt": "Graph of the simulated values in the accompanying table: Dissolved oxygen (mg/L) by Site",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "data-soil",
@@ -400,7 +420,17 @@
           "why": "Control plus reason."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "x": 0,
+          "y": 1,
+          "caption": "Sediment (g) by Cover",
+          "alt": "Graph of the simulated values in the accompanying table: Sediment (g) by Cover",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "data-carbon",
@@ -443,7 +473,17 @@
           "why": "Distinguish flow and storage."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "x": 0,
+          "y": 1,
+          "caption": "Gt C/year by Flow",
+          "alt": "Graph of the simulated values in the accompanying table: Gt C/year by Flow",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "data-waste",
@@ -485,7 +525,17 @@
           "why": "Distinguish rates from absolute totals and qualify assumptions."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "line",
+          "x": 0,
+          "y": 2,
+          "caption": "Recovered (t) by Year",
+          "alt": "Graph of the simulated values in the accompanying table: Recovered (t) by Year",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "essay-feedback",
@@ -1156,7 +1206,17 @@
           "why": "Combine migration and natural change."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "x": 0,
+          "y": 1,
+          "caption": "Arrivals by Area",
+          "alt": "Graph of the simulated values in the accompanying table: Arrivals by Area",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "data-hydrograph",
@@ -1218,7 +1278,25 @@
           "why": "A plausible mechanism, not a confirmed cause."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "line",
+          "x": 0,
+          "y": 1,
+          "caption": "Discharge A (m³/s) by Hours after storm peak",
+          "alt": "Graph of the simulated values in the accompanying table: Discharge A (m³/s) by Hours after storm peak",
+          "source": "Original simulated practice data"
+        },
+        {
+          "kind": "line",
+          "x": 0,
+          "y": 2,
+          "caption": "Catchment B discharge by time",
+          "alt": "Simulated catchment B discharge plotted against hours after storm peak.",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "data-tourism",
@@ -1260,7 +1338,17 @@
           "why": "Use both data and economic mechanism."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "x": 0,
+          "y": 2,
+          "caption": "Leakage ($m) by Destination",
+          "alt": "Graph of the simulated values in the accompanying table: Leakage ($m) by Destination",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "data-heat",
@@ -1312,7 +1400,17 @@
           "why": "Distinguish mechanism, confounders and improvement."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "x": 0,
+          "y": 1,
+          "caption": "Tree cover (%) by Site",
+          "alt": "Graph of the simulated values in the accompanying table: Tree cover (%) by Site",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "data-security",
@@ -1359,7 +1457,17 @@
           "why": "Link economic capacity to water access and qualify."
         }
       ],
-      "stimulus": "Simulated practice data; not real-world measurements."
+      "stimulus": "Simulated practice data; not real-world measurements.",
+      "visuals": [
+        {
+          "kind": "bar",
+          "x": 0,
+          "y": 1,
+          "caption": "Reliable access (%) by Area",
+          "alt": "Graph of the simulated values in the accompanying table: Reliable access (%) by Area",
+          "source": "Original simulated practice data"
+        }
+      ]
     },
     {
       "id": "essay-coastal",
