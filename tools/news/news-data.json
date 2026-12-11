@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T06:53:55.910407+00:00",
+  "updated": "2026-12-11T11:38:41.760044+00:00",
   "sources": [
     {
       "name": "BBC News",
@@ -24,7 +24,7 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 17
+      "count": 16
     },
     {
       "name": "The Guardian",
@@ -36,13 +36,13 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/world/rss",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 8
     },
     {
       "name": "NASA Earth Observatory",
@@ -54,7 +54,7 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/travel/rss",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "The Guardian",
@@ -70,6 +70,63 @@
     }
   ],
   "articles": [
+    {
+      "title": "AI is about to bestow income inequality we’ve never seen before",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+      "source": "The Guardian",
+      "date": "2026-12-11T11:00:04+00:00",
+      "topics": [
+        "g-dev"
+      ]
+    },
+    {
+      "title": "Tropical cyclone in Indian Ocean makes meteorological history",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/tropical-cyclone-bertrand-meteorological-history",
+      "source": "The Guardian",
+      "date": "2026-12-11T09:37:53+00:00",
+      "topics": [
+        "g-b",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+      "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno",
+      "source": "BBC News",
+      "date": "2026-12-11T09:28:48+00:00",
+      "topics": [
+        "g-a",
+        "e-2",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Week in wildlife: a swooping squirrel, a bison rescue and the world’s oldest gopher tortoise",
+      "url": "https://www.theguardian.com/environment/gallery/2026/dec/11/week-in-wildlife-swooping-squirrel-bison-rescue-oldest-gopher-tortoise",
+      "source": "The Guardian",
+      "date": "2026-12-11T08:00:08+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "UK economy stalled in October as consumers faced higher energy costs",
+      "url": "https://www.theguardian.com/business/2026/dec/11/uk-economy-stalled-october-higher-energy-costs",
+      "source": "The Guardian",
+      "date": "2026-12-11T07:01:21+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "‘The damage to Israel is huge’: Ehud Olmert on Netanyahu’s legacy and hopes for Eisenkot",
+      "url": "https://www.theguardian.com/world/2026/dec/11/friday-briefing-will-israels-new-coalition-deliver-real-change",
+      "source": "The Guardian",
+      "date": "2026-12-11T06:44:48+00:00",
+      "topics": [
+        "g-a"
+      ]
+    },
     {
       "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
       "url": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
@@ -163,6 +220,38 @@
       "date": "2026-12-10T12:00:27+00:00",
       "topics": [
         "g-f"
+      ]
+    },
+    {
+      "title": "World News in Brief: Deadly floods in Gaza, human rights under attack, famine risk in Yemen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168981",
+      "source": "UN News",
+      "date": "2026-12-10T12:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "g-f",
+        "g-dev",
+        "e-4"
+      ]
+    },
+    {
+      "title": "South Sudan: Record 8.7 million face severe hunger as famine risk looms in five counties",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168980",
+      "source": "UN News",
+      "date": "2026-12-10T12:00:00+00:00",
+      "topics": [
+        "g-f"
+      ]
+    },
+    {
+      "title": "Myanmar: Families turn to opium cultivation as poverty and displacement deepen",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168973",
+      "source": "UN News",
+      "date": "2026-12-10T12:00:00+00:00",
+      "topics": [
+        "g-pop",
+        "g-dev"
       ]
     },
     {
