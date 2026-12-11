@@ -6,3 +6,10 @@
 .lesson-table-wrap{overflow-x:auto;max-width:100%;margin:12px 0}.lesson-table{border-collapse:collapse;width:100%;font-size:.94em}.lesson-table th,.lesson-table td{border:1px solid #cddbd5;text-align:left;vertical-align:top;padding:9px;overflow-wrap:anywhere}.lesson-table th{background:#e8f1ed;color:#173b3a}.lesson-table tbody tr:nth-child(even){background:#f6faf8}@media print{.lesson-table-wrap{overflow:visible}.lesson-table tr{break-inside:avoid}}
 
 .lesson-answer{border:1px solid #bdd4cb;border-radius:9px;background:#f2f8f5;padding:12px 16px;margin:16px 0}.lesson-answer>summary{font-weight:700;color:#155b50;cursor:pointer}.lesson-answer>p{white-space:pre-wrap;margin:12px 0 0}.lesson-answer>summary:focus-visible{outline:3px solid #cfaa60}
+
+/* Shared published lesson navigation. */
+.cis-lesson-journey,.cis-lesson-sequence{display:flex;align-items:center;gap:8px;flex-wrap:wrap;font:500 14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif;color:#303030;overflow-wrap:anywhere}
+.cis-lesson-journey a,.cis-lesson-sequence a{display:inline-block;color:#702438;border:1px solid #e6dce0;border-radius:6px;padding:10px 12px;background:white;text-decoration:none}
+.cis-lesson-journey a:hover,.cis-lesson-sequence a:hover{background:#f6edf0;text-decoration:underline}
+.cis-lesson-sequence span{width:100%}
+@media print{.cis-lesson-journey,.cis-lesson-sequence{display:none}}
