@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T13:50:53.341563+00:00",
+  "updated": "2026-12-11T13:51:15.769859+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -150,6 +150,15 @@
       ]
     },
     {
+      "title": "Russian strikes kill at least 16, target key infrastructure across Ukraine",
+      "url": "https://www.aljazeera.com/news/2026/12/11/russian-strikes-kill-six-target-key-infrastructure-across-ukraine?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-11T10:26:24+00:00",
+      "topics": [
+        "g-g"
+      ]
+    },
+    {
       "title": "El Niños Can Trigger Disease Outbreaks. Can Surveillance Get Ahead of It?",
       "url": "https://insideclimatenews.org/news/11122026/el-nino-disease-outbreaks/",
       "source": "Inside Climate News",
@@ -183,6 +192,17 @@
     {
       "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
       "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno",
+      "source": "BBC News",
+      "date": "2026-12-11T09:28:48+00:00",
+      "topics": [
+        "g-a",
+        "e-2",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Riverbank hero finds pulling up invasive plants 'extremely satisfying'",
+      "url": "https://www.bbc.co.uk/news/articles/c38x028kqwvno?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "date": "2026-12-11T09:28:48+00:00",
       "topics": [
@@ -241,6 +261,15 @@
     {
       "title": "Thousands of migrant children were detained in Europe, some alone",
       "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe",
+      "source": "Al Jazeera",
+      "date": "2026-12-11T06:33:16+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
+      "title": "Thousands of migrant children were detained in Europe, some alone",
+      "url": "https://www.aljazeera.com/news/2026/12/11/migrant-children-detained-in-europe?traffic_source=rss",
       "source": "Al Jazeera",
       "date": "2026-12-11T06:33:16+00:00",
       "topics": [
@@ -499,6 +528,15 @@
       ]
     },
     {
+      "title": "Tax rebates to help councils clear up illegal waste sites",
+      "url": "https://www.bbc.co.uk/news/articles/c3174ye7p5ryo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-10T11:10:54+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
       "title": "Chileans turn on far-right president who took power after election landslide",
       "url": "https://www.theguardian.com/world/2026/dec/10/chileans-turn-on-rightwing-president-after-election-landslide-jose-antonio-kast",
       "source": "The Guardian",
@@ -588,6 +626,16 @@
     {
       "title": "Why this super El Niño is raising new questions about our changing climate",
       "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po",
+      "source": "BBC News",
+      "date": "2026-12-10T00:27:23+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Why this super El Niño is raising new questions about our changing climate",
+      "url": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "date": "2026-12-10T00:27:23+00:00",
       "topics": [
@@ -759,6 +807,17 @@
       ]
     },
     {
+      "title": "Scotland's climate risk outpacing preparedness, advisors warn",
+      "url": "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-09T06:04:41+00:00",
+      "topics": [
+        "g-climate",
+        "g-risk",
+        "e-6"
+      ]
+    },
+    {
       "title": "Collapse of vital Atlantic current is ‘existential threat’, says Iceland’s climate minister",
       "url": "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate",
       "source": "The Guardian",
@@ -798,6 +857,16 @@
       ]
     },
     {
+      "title": "E.coli levels cast doubt on River Thames super sewer's clean-up claims",
+      "url": "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-09T01:21:51+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
       "title": "A CSIRO report is being used to claim renewable energy will increase power bills. What does it really say? | Temperature Check",
       "url": "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained",
       "source": "The Guardian",
@@ -828,8 +897,27 @@
       ]
     },
     {
+      "title": "Huge clouds of river foam 'occurred naturally'",
+      "url": "https://www.bbc.co.uk/news/articles/cqx2x1ng03zlo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-08T16:16:32+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
       "title": "Wales drops green power target as part of new energy strategy",
       "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no",
+      "source": "BBC News",
+      "date": "2026-12-08T15:38:14+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "Wales drops green power target as part of new energy strategy",
+      "url": "https://www.bbc.co.uk/news/articles/c3ly7xk0x49no?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "date": "2026-12-08T15:38:14+00:00",
       "topics": [
@@ -1063,6 +1151,15 @@
     {
       "title": "Dolphin sightings hit record levels off west coast of Scotland",
       "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo",
+      "source": "BBC News",
+      "date": "2026-12-04T11:36:23+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "Dolphin sightings hit record levels off west coast of Scotland",
+      "url": "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "date": "2026-12-04T11:36:23+00:00",
       "topics": [
@@ -1386,6 +1483,15 @@
       ]
     },
     {
+      "title": "The superpower battle over energy – and what it means for your bills",
+      "url": "https://www.bbc.co.uk/news/articles/cw62y2z53pg1o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-11-10T00:08:28+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
       "title": "Trekking in Brazil’s Atlantic rainforests: ‘the day unfolds in a blaze of biodiversity’",
       "url": "https://www.theguardian.com/travel/2026/nov/09/trekking-holiday-brazil-atlantic-rainforests-minas-gerais",
       "source": "The Guardian",
@@ -1470,6 +1576,16 @@
     {
       "title": "How cleaning up the air is speeding up global warming - and revealing a bigger problem",
       "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o",
+      "source": "BBC News",
+      "date": "2026-09-08T23:11:52+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "How cleaning up the air is speeding up global warming - and revealing a bigger problem",
+      "url": "https://www.bbc.co.uk/news/articles/c20917w25n4o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "date": "2026-09-08T23:11:52+00:00",
       "topics": [
