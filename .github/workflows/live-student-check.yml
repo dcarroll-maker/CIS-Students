@@ -1,0 +1,46 @@
+name: Live student deployment smoke check
+on:
+  workflow_dispatch:
+  deployment_status:
+  schedule:
+    - cron: '20 2 * * 1'
+permissions:
+  contents: read
+jobs:
+  live:
+    if: github.event_name != 'deployment_status' || (github.event.deployment_status.state == 'success' && github.event.deployment.environment == 'github-pages')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check public website routes and deployed search assets
+        env:
+          BASE: https://dcarroll-maker.github.io/CIS-Students/
+        run: |
+          python - <<'PY'
+          import os, urllib.request, concurrent.futures
+          base = os.environ["BASE"]
+          routes = {
+            "": "Geography &amp; ESS",
+            "geography/": "course-actions.js",
+            "ess/": "course-actions.js",
+            "tools/lessons/search.html": "Find and learn",
+            "tools/lessons/search-core.js": "CISSearch",
+            "tools/lessons/search.js": "CISPublication",
+            "tools/lessons/gis-search-index.json": "SP.POP.TOTL",
+            "tools/study/assessment.html": "Assessment",
+            "tools/news/": "News",
+            "tools/news/studio.html": "Generate current reading pack",
+            "tools/study/exam-technique.html": "Exam technique masterclass",
+            "tools/gis/app.html": "cisV13Primary"
+          }
+          def check(item):
+            route, marker = item
+            req = urllib.request.Request(base + route, headers={"User-Agent": "CIS-student-deployment-check", "Cache-Control":"no-cache"})
+            with urllib.request.urlopen(req, timeout=20) as r:
+              text = r.read(6000000).decode("utf-8", "replace")
+              if r.status != 200 or marker not in text:
+                raise RuntimeError(f"Missing expected deployed content at {route or '/'}")
+              print("PASS", route or "/")
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            list(pool.map(check, routes.items()))
+          PY
