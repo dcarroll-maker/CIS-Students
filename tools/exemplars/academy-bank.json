@@ -486,6 +486,175 @@
         }
       ],
       "stimulus": "Simulated practice data; not real-world measurements."
+    },
+    {
+      "id": "essay-feedback",
+      "topic": "1 Foundation",
+      "title": "Sustainability and systems management",
+      "question": "Evaluate the usefulness of systems models for managing environmental problems.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 9,
+      "level": "SL/HL",
+      "paragraphs": [
+        {
+          "text": "Systems models simplify complex environmental and social interactions by representing storages, flows and feedbacks. Their usefulness depends on whether the chosen boundary, variables and assumptions reflect the management problem.",
+          "why": "Defines the criteria for judging models."
+        },
+        {
+          "text": "A water-loop model can show how treated wastewater becomes a resource instead of an output lost from the usable supply. Singapore introduced NEWater in 2003, according to PUB. The model helps decision-makers identify how reuse can reduce dependence on freshwater inputs and where treatment is needed.",
+          "why": "Named evidence and systems mechanism."
+        },
+        {
+          "text": "However, a simple flow model may omit energy demand, costs and public acceptance. If these factors constrain treatment, a technically feasible recycling flow may not be sustainable. Models also depend on assumptions about demand growth and water quality, which change over time.",
+          "why": "Evaluates omitted variables and uncertainty."
+        },
+        {
+          "text": "Systems models are therefore valuable for identifying intervention points and trade-offs, but are most useful when updated with monitoring and tested against alternative boundaries. They support decisions rather than replace evidence or stakeholder judgement.",
+          "why": "Qualified conclusion answering usefulness."
+        }
+      ],
+      "limited": "Models help us understand things.",
+      "developing": "Systems diagrams show how water moves and may help decide where to recycle it.",
+      "caseIds": [
+        "water"
+      ],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-land-management",
+      "topic": "5 Land",
+      "title": "Sustainable soil management",
+      "question": "Evaluate strategies for reducing soil degradation in agricultural systems.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 9,
+      "level": "SL/HL",
+      "paragraphs": [
+        {
+          "text": "Soil degradation reduces soil's ability to support production and ecosystem processes. Strategies should be judged by erosion reduction, nutrient retention, cost and adoption by farmers.",
+          "why": "Sets evaluation criteria."
+        },
+        {
+          "text": "Cover crops and mulch reduce raindrop impact and slow surface runoff. Roots can improve soil structure and add organic matter. These processes can reduce sediment and nutrient loss, but cover crops require suitable species, timing and sometimes additional water.",
+          "why": "Mechanism, benefit and conditional limitation."
+        },
+        {
+          "text": "Reduced tillage can maintain soil structure and reduce disturbance, yet outcomes depend on soil type and management. Some systems require alternative weed control; farmers may face transition costs. Contour farming and vegetated buffer strips can complement these measures, especially on slopes.",
+          "why": "Compares additional measures and trade-offs."
+        },
+        {
+          "text": "Overall, strategies that maintain cover and limit disruptive cultivation are likely to reduce degradation where erosion is the main problem. No single technique addresses salinisation, compaction and nutrient depletion equally. The most effective approach is site-specific, monitored and economically feasible.",
+          "why": "Links judgement to type of degradation."
+        }
+      ],
+      "limited": "Farmers should stop ploughing.",
+      "developing": "Cover crops protect soil and reduce runoff, but farmers have to manage them.",
+      "caseIds": [],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-resource-policy",
+      "topic": "7 Natural resources",
+      "title": "Waste management and the circular economy",
+      "question": "Evaluate the extent to which recycling can improve the sustainability of resource use.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 9,
+      "level": "SL/HL",
+      "paragraphs": [
+        {
+          "text": "Recycling returns some discarded materials to productive use. Sustainability improves when secondary material displaces virgin extraction and reduces environmental impacts, but recycling itself uses resources.",
+          "why": "Defines success, not just diversion."
+        },
+        {
+          "text": "Hong Kong EPD reports a decline in per-person municipal waste disposal from 1.44 kg/day in 2023 to 1.40 in 2024. This is consistent with progress on disposal pressure, though it does not prove recycling caused the decline. Recycling can reduce the demand for primary materials where collection and processing create usable secondary resources.",
+          "why": "Uses dated evidence without causal overclaim."
+        },
+        {
+          "text": "However, contamination, transport, energy demand and losses reduce recovery efficiency. Consumption growth may offset improvements in recycling rates. Reduction and reuse prevent some waste before it needs processing, while residual disposal still requires management.",
+          "why": "Weighs limits and alternative strategies."
+        },
+        {
+          "text": "Recycling makes an important contribution when it demonstrably substitutes for virgin resources, but it is not a substitute for reducing total consumption. A hierarchy prioritising prevention and reuse alongside effective recovery is more likely to reduce system-wide resource pressure.",
+          "why": "Returns to sustainability and gives a conditional judgement."
+        }
+      ],
+      "limited": "Recycle everything and the problem will be solved.",
+      "developing": "Recycling saves materials, but it takes energy.",
+      "caseIds": [
+        "waste"
+      ],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-urban-management",
+      "topic": "8 Human populations and urban systems",
+      "title": "Managing urban environmental pressures",
+      "question": "Evaluate the effectiveness of technological and behavioural strategies for improving urban sustainability.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 9,
+      "level": "SL/HL",
+      "paragraphs": [
+        {
+          "text": "Urban sustainability depends on resource inputs, waste outputs, environmental quality and access to services. Technology and behavioural changes can reduce different pressures, so effectiveness should be judged across the whole urban system.",
+          "why": "Defines system boundary and evaluation."
+        },
+        {
+          "text": "Singapore's NEWater scheme, introduced in 2003, demonstrates technological reuse of a waste flow. Treatment can diversify water supply and reduce exposure to rainfall variability. However, infrastructure, energy and quality control impose costs, and the supply benefit depends on replacement of other sources.",
+          "why": "Uses a named example and assesses trade-offs."
+        },
+        {
+          "text": "Behavioural measures such as waste prevention and reduced car dependence can lower demand before new infrastructure is needed. Adoption depends on access, convenience and affordability; asking people to use public transport is less effective where services are limited.",
+          "why": "Evaluates the social conditions of behavioural change."
+        },
+        {
+          "text": "Technology and behavioural measures are most effective when coordinated: reliable alternatives allow people to change practices, while lower demand reduces pressure on treatment and supply systems. The priority depends on the city's dominant pressures and available resources.",
+          "why": "Synthesises both strategies."
+        }
+      ],
+      "limited": "Cities need more green technology.",
+      "developing": "Recycling and public transport help reduce pollution.",
+      "caseIds": [
+        "water",
+        "waste"
+      ],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-hl-law",
+      "topic": "HL lens · Environmental law",
+      "title": "International environmental law and compliance",
+      "question": "Evaluate the effectiveness of legal agreements in addressing transboundary environmental problems.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 9,
+      "level": "HL",
+      "paragraphs": [
+        {
+          "text": "Transboundary pollution creates incentives for coordinated rules because emissions and impacts cross national boundaries. Effectiveness depends on coverage, compliance, monitoring and environmental outcomes.",
+          "why": "Sets legal and ecological criteria."
+        },
+        {
+          "text": "The Montreal Protocol, adopted in 1987, controls ozone-depleting substances. The Ozone Secretariat reports a 99% phase-out of controlled substances. Coordinated restrictions and substitution can reduce pollution pressure more effectively than isolated national policies.",
+          "why": "Named evidence and legal mechanism."
+        },
+        {
+          "text": "Nevertheless, a phase-out is not proof of complete atmospheric recovery. Long-lived chemicals persist, illegal production can undermine compliance and poorer states may require financial and technological support. Agreements on fossil fuels also face different economic incentives from those on a narrower group of chemicals.",
+          "why": "Evaluates compliance, equity and transferability."
+        },
+        {
+          "text": "Legal agreements can be highly effective when rules are measurable, substitutes are available and implementation is supported. Their environmental success must be judged through both compliance and long-term monitoring, rather than legal adoption alone.",
+          "why": "Qualified judgement."
+        }
+      ],
+      "limited": "International laws are effective because countries agree.",
+      "developing": "The Montreal Protocol reduced ozone-depleting substances, but monitoring is needed.",
+      "caseIds": [
+        "ozone"
+      ],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
     }
   ],
   "geography": [
@@ -1051,6 +1220,171 @@
         }
       ],
       "stimulus": "Simulated practice data; not real-world measurements."
+    },
+    {
+      "id": "essay-coastal",
+      "topic": "Option B · Oceans and coastal margins",
+      "title": "Managing coastal environmental pressures",
+      "question": "Evaluate the effectiveness of protected areas in managing coastal and marine environments.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 10,
+      "level": "SL/HL",
+      "paragraphs": [
+        {
+          "text": "Protected areas seek to regulate uses that damage habitats and biodiversity. Their effectiveness depends on ecological outcomes, enforcement, spatial scale and the distribution of costs and benefits.",
+          "why": "Defines criteria."
+        },
+        {
+          "text": "The Great Barrier Reef World Heritage property covers about 348,000 km². Zoning and management can regulate fishing and other activities across a large marine area, reducing some local pressures and protecting habitats. However, designation alone does not demonstrate improvement in coral health.",
+          "why": "Uses scale evidence without mistaking designation for ecological outcome."
+        },
+        {
+          "text": "Marine heatwaves driven by global climate change can damage coral even in well-managed areas. Tourism operators, fishers and conservation managers may also have competing priorities; enforcement and consultation are important for legitimacy.",
+          "why": "Evaluates external pressures and stakeholder perspectives."
+        },
+        {
+          "text": "Protected areas can substantially reduce local pressures where boundaries and regulations match ecological needs. Their effectiveness against global stress is limited unless complemented by wider climate mitigation and monitoring of coral condition. Success is therefore conditional rather than guaranteed.",
+          "why": "Judges at local and global scales."
+        }
+      ],
+      "limited": "Protected areas stop people destroying the sea.",
+      "developing": "Marine parks reduce fishing but climate change still harms coral.",
+      "caseIds": [
+        "reef"
+      ],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-extremes",
+      "topic": "Option C · Extreme environments",
+      "title": "Development in cold environments",
+      "question": "Evaluate the challenges of sustainable economic development in cold environments.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 10,
+      "level": "SL/HL",
+      "paragraphs": [
+        {
+          "text": "Cold environments can offer mineral, energy and tourism opportunities, but low temperatures and fragile ecosystems constrain development. Sustainability requires benefits to be weighed against environmental change, costs and the rights of local communities.",
+          "why": "Defines criteria and balances opportunities against constraints."
+        },
+        {
+          "text": "Permafrost can support infrastructure when frozen but thawing ice-rich ground may settle unevenly, damaging buildings and roads. Engineering adaptations such as elevated foundations or insulation can reduce risk, yet they increase construction and maintenance costs and depend on future ground conditions.",
+          "why": "Explains a physical constraint and evaluates adaptation."
+        },
+        {
+          "text": "Remote locations may face costly transport and limited services. Resource extraction can generate income and employment, but spill response and restoration are difficult in sensitive environments. Local communities may have different priorities for livelihoods, land use and cultural continuity; meaningful consultation is necessary.",
+          "why": "Integrates economic, environmental and social perspectives."
+        },
+        {
+          "text": "Development may be viable where long-term revenue supports appropriate infrastructure and where ecological and community limits are respected. However, projects that assume stable historical climatic conditions are especially vulnerable. A precautionary, locally negotiated approach is more sustainable than judging success only by output.",
+          "why": "Conditional judgement; a full exam answer needs a named case with verified local evidence."
+        }
+      ],
+      "limited": "Cold places are too cold to develop.",
+      "developing": "Thawing permafrost damages roads, so building is expensive.",
+      "caseIds": [],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-hazards",
+      "topic": "Option D · Geophysical hazards",
+      "title": "Managing earthquake vulnerability",
+      "question": "Evaluate the relative importance of structural and non-structural strategies in reducing earthquake risk.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 10,
+      "level": "SL/HL",
+      "paragraphs": [
+        {
+          "text": "Earthquake risk reflects hazard, exposure and vulnerability. Structural measures aim to reduce physical damage; non-structural measures reduce exposure and improve preparedness. Effectiveness is determined by lives protected, costs and implementation.",
+          "why": "Frames relative importance."
+        },
+        {
+          "text": "Engineering approaches such as ductile frames and retrofitting can reduce collapse during shaking. They are especially important in densely populated areas with vulnerable buildings, but compliance and maintenance vary. Retrofitting existing stock can be costly, and no design removes all risk.",
+          "why": "Explains mechanism and limits."
+        },
+        {
+          "text": "Non-structural measures include land-use planning, drills and emergency planning. They can reduce exposure and improve response, especially when building upgrades take time. However, warnings may be short and preparedness cannot compensate for severely unsafe buildings.",
+          "why": "Compares complementary mechanisms."
+        },
+        {
+          "text": "Structural measures are particularly important for reducing collapse risk, while planning and preparedness reduce residual risk and improve recovery. Their relative importance depends on existing building quality, governance and resources; an integrated strategy is usually more resilient. A stronger answer would compare named earthquake-prone settings using verified evidence.",
+          "why": "Reasoned judgement and transparent evidence gap."
+        }
+      ],
+      "limited": "Earthquake-proof buildings are best.",
+      "developing": "Building codes help prevent collapse, while drills teach people what to do.",
+      "caseIds": [],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-tourism",
+      "topic": "Option E · Leisure, tourism and sport",
+      "title": "Tourism and host communities",
+      "question": "Evaluate the extent to which nature-based tourism can contribute to sustainable development.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 10,
+      "level": "SL/HL",
+      "paragraphs": [
+        {
+          "text": "Nature-based tourism may generate income while creating incentives to conserve landscapes and wildlife. Sustainability depends on retained local benefits, ecosystem impacts and participation in decisions.",
+          "why": "Sets assessment criteria."
+        },
+        {
+          "text": "The Great Barrier Reef demonstrates the scale of a major marine conservation setting. Tourism can create economic incentives to protect reefs and finance management where revenue is reinvested. Visitor impacts, infrastructure demand and unequal distribution of income can undermine these benefits.",
+          "why": "Named setting with mechanism; no invented revenue statistic."
+        },
+        {
+          "text": "Yellowstone wolf restoration illustrates how conservation can affect wildlife viewing opportunities and stakeholder interests. The restoration of 31 wolves in 1995–1996 does not itself quantify tourism revenue. Local livelihoods, including livestock interests, may face different costs and benefits.",
+          "why": "Evaluates a second named case without unsupported attribution."
+        },
+        {
+          "text": "Nature-based tourism can contribute to development when visitation is managed, income is retained locally and ecological limits are respected. It cannot be assumed sustainable simply because the attraction is natural. Monitoring ecological condition and local distribution of benefits is essential.",
+          "why": "Conditional comparison and judgement."
+        }
+      ],
+      "limited": "Tourism brings money and protects nature.",
+      "developing": "Tourism creates jobs, but visitors can damage ecosystems.",
+      "caseIds": [
+        "reef",
+        "wolves"
+      ],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-foodhealth",
+      "topic": "Option F · Food and health",
+      "title": "Food security and access",
+      "question": "Evaluate the effectiveness of increasing food production as a strategy for improving food security.",
+      "type": "essay",
+      "command": "Evaluate",
+      "marks": 10,
+      "level": "SL/HL",
+      "paragraphs": [
+        {
+          "text": "Food security requires availability, economic and physical access, nutritional utilisation and stability. Increasing production may address shortages but cannot solve all dimensions of insecurity.",
+          "why": "Defines multiple dimensions."
+        },
+        {
+          "text": "Agricultural intensification can raise yields through improved varieties, irrigation and management. Greater supply may reduce prices and vulnerability to imports, but depends on water, fertiliser and access to technology. Soil degradation and water stress may reduce long-term benefits.",
+          "why": "Mechanism with environmental limits."
+        },
+        {
+          "text": "Where households cannot afford food, income support, transport and storage improvements may be more effective than raising aggregate output. Nutritional security also depends on dietary diversity, sanitation and healthcare; producing more staple crops does not necessarily improve diet quality.",
+          "why": "Evaluates alternative strategies and scale."
+        },
+        {
+          "text": "Increased production is essential where physical supply is the main constraint, but access-focused measures may be more important where sufficient food already exists. An integrated strategy should address the binding constraint without degrading the resource base. Named country evidence is needed to strengthen this model in an exam.",
+          "why": "Directly answers the extent question with evidence limitations."
+        }
+      ],
+      "limited": "Grow more food to end hunger.",
+      "developing": "Higher yields increase food availability, but poor people may still not afford it.",
+      "caseIds": [],
+      "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
     }
   ]
 }

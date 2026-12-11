@@ -1,0 +1,79 @@
+[
+  {
+    "id": "climate",
+    "title": "Global climate change",
+    "anchor": "global-climate-ar6",
+    "evidence": "Global mean surface temperature was about 1.1°C above the 1850–1900 baseline in 2011–2020.",
+    "limit": "The IPCC AR6 synthesis report uses this historical comparison; global means conceal regional variation.",
+    "reasoning": "Greenhouse gas emissions change the radiative balance, increasing energy stored in the climate system.",
+    "link": "Thus the warming evidence supports mitigation of human greenhouse gas emissions, but cannot quantify the risk at a particular location.",
+    "source": "https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements/",
+    "place": "Global · 2011–2020"
+  },
+  {
+    "id": "wolves",
+    "title": "Yellowstone wolf restoration",
+    "anchor": "yellowstone-wolves",
+    "evidence": "31 grey wolves were relocated in 1995–1996.",
+    "limit": "The NPS documents the restoration; the number released does not measure ecosystem recovery.",
+    "reasoning": "Predator restoration can change prey behaviour and abundance, affecting grazing and vegetation; other drivers may contribute.",
+    "link": "Thus predator restoration can support ecosystem functioning, but its effect must be evaluated using monitoring data and stakeholder perspectives.",
+    "source": "https://www.nps.gov/yell/learn/historyculture/wolf-management.htm",
+    "place": "United States · 1995–1996"
+  },
+  {
+    "id": "water",
+    "title": "Singapore NEWater",
+    "anchor": "singapore-newater",
+    "evidence": "NEWater was introduced in 2003 following a two-year study.",
+    "limit": "PUB describes the reuse scheme; its introduction date does not establish the present share of supply.",
+    "reasoning": "Membrane treatment and disinfection enable used water to return to the supply system, reducing dependence on rainfall-sensitive sources.",
+    "link": "Thus water reuse can diversify urban supply, subject to treatment reliability, energy costs and public acceptance.",
+    "source": "https://www.pub.gov.sg/Public/WaterLoop/Water-Quality/NEWater",
+    "place": "Singapore · 2003"
+  },
+  {
+    "id": "waste",
+    "title": "Hong Kong municipal solid waste",
+    "anchor": "hk-waste-2024",
+    "evidence": "Daily MSW disposal per person fell from 1.44 kg in 2023 to 1.40 kg in 2024.",
+    "limit": "The EPD reports disposal rather than total waste generation; this two-year change cannot establish one policy's effect.",
+    "reasoning": "Waste prevention, reuse and material recovery can reduce the amount directed to disposal, depending on generation and collection patterns.",
+    "link": "Thus the decline is evidence of reduced per-person disposal, but wider sustainability requires evidence on total waste flows and recovery.",
+    "source": "https://www.info.gov.hk/gia/general/202512/22/P2025122200312.htm",
+    "place": "Hong Kong · 2023–2024"
+  },
+  {
+    "id": "reef",
+    "title": "Great Barrier Reef",
+    "anchor": "great-barrier-reef",
+    "evidence": "The World Heritage property covers approximately 348,000 km² and was inscribed in 1981.",
+    "limit": "UNESCO describes the designation and area; neither is a direct measurement of coral recovery.",
+    "reasoning": "Marine zoning can reduce local pressures, but warming and marine heatwaves cross protected-area boundaries.",
+    "link": "Thus protected-area management can support conservation but cannot alone remove global climate stress.",
+    "source": "https://whc.unesco.org/en/list/154/",
+    "place": "Australia · 1981 designation"
+  },
+  {
+    "id": "ozone",
+    "title": "Montreal Protocol",
+    "anchor": "montreal-protocol",
+    "evidence": "The UNEP Ozone Secretariat reports a global phase-out of 99% of controlled ozone-depleting substances.",
+    "limit": "Phase-out measures reduced production and consumption of controlled substances; it is not equivalent to full ozone recovery.",
+    "reasoning": "Restricting ozone-depleting chemicals reduces the input of reactive halogens to the stratosphere, though atmospheric lifetimes delay recovery.",
+    "link": "Thus coordinated regulation can reduce ozone-depletion pressure; long-term monitoring is required to evaluate recovery.",
+    "source": "https://ozone.unep.org/facts-and-figures-ozone-protection",
+    "place": "Global · treaty adopted 1987"
+  },
+  {
+    "id": "acid",
+    "title": "United States Acid Rain Program",
+    "anchor": "us-acid-rain",
+    "evidence": "EPA reports a fall of more than 70% in wet sulphate deposition between 1989–1991 and 2020–2022.",
+    "limit": "A deposition trend measures an environmental pressure; it does not establish that every acidified ecosystem has recovered.",
+    "reasoning": "Reducing sulphur dioxide emissions can reduce sulphate deposition and acid inputs to soils and water bodies; recovery depends on buffering and past damage.",
+    "link": "Thus emissions regulation can reduce acid deposition, while recovery requires separate ecological evidence.",
+    "source": "https://www.epa.gov/acidrain/acid-rain-program",
+    "place": "United States · historical comparison"
+  }
+]
