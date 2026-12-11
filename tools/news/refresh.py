@@ -40,9 +40,10 @@ def parse(raw,source,hosts):
         url=field(n,('link',))
         d=date(field(n,('pubDate','published','updated','date')))
         if not title or len(title)>300 or not host_ok(url,hosts) or not d or d>NOW+dt.timedelta(hours=12) or d<NOW-dt.timedelta(days=180): continue
-        if re.search(r'\b(obituary|crossword|quiz|horoscope|cartoon|letter to the editor)\b',title,re.I): continue
+        if re.search(r'\b(obituary|crossword|quiz|horoscope|cartoon|letter to the editor|celebrity gossip)\b',title,re.I): continue
         matches=tags(title)
         if not matches: continue
+        if re.search(r'/(?:tv-and-radio|film|music|books|fashion|artanddesign)/',urllib.parse.urlsplit(url).path): continue
         rows.append(dict(title=title,url=canonical(url),source=source,date=d.isoformat(),topics=matches))
     return rows
 def collect(f):

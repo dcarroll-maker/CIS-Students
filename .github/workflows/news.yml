@@ -10,6 +10,9 @@ on:
       - 'tools/news/research.js'
       - 'tools/news/research.test.cjs'
       - 'tools/news/news.js'
+      - 'tools/news/news.css'
+      - 'tools/news/curated-news.json'
+      - 'tools/news/news-browser.cjs'
       - 'tools/news/index.html'
       - 'tools/news/case-*'
       - 'tools/news/topics.json'
@@ -35,6 +38,15 @@ jobs:
           path: news-output
       - name: Test news research and archive filters
         run: node --test tools/news/*.test.cjs
+      - name: Install browser test dependency
+        run: npm install --prefix "$RUNNER_TEMP/news-browser" --no-save --ignore-scripts playwright@1.51.1
+      - name: Test news search and mobile navigation
+        env:
+          NODE_PATH: ${{ runner.temp }}/news-browser/node_modules
+        run: |
+          export CIS_CHROME="$(command -v google-chrome || command -v chromium || true)"
+          if [ -z "$CIS_CHROME" ]; then "$RUNNER_TEMP/news-browser/node_modules/.bin/playwright" install chromium; fi
+          node tools/news/news-browser.cjs
       - name: Refresh news link index
         run: python3 tools/news/refresh.py news-output/tools/news/news-data.json
       - name: Publish data only

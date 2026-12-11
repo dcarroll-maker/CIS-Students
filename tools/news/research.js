@@ -43,7 +43,7 @@ const presets={
  "e-eth":["climate justice","indigenous rights","rights of nature","animal welfare"]
 };
 function terms(q){return (String(q||"").toLowerCase().match(/"[^"]+"|[^\s"]+/g)||[]).map(x=>x.replace(/^"|"$/g,"")).filter(Boolean)}
-function matches(a,q,place){const t=(a.title+" "+(a.keywords||[]).join(" ")).toLowerCase();return [...terms(q),...terms(place)].every(w=>t.includes(w))}
+function matches(a,q,place){const t=[a.title,a.place,a.summary,a.source,...(Array.isArray(a.keywords)?a.keywords:[])].filter(Boolean).join(" ").toLowerCase();return [...terms(q),...terms(place)].every(w=>t.includes(w))}
 function filter(articles,topics,options,now=Date.now()){
  const ids=new Set(topics.filter(t=>!options.subject||t.subject===options.subject).map(t=>t.id)),days=Number(options.days)||0;
  return articles.filter(a=>a.topics.some(id=>ids.has(id))&&(!options.topic||a.topics.includes(options.topic))&&(!options.source||a.source===options.source)&&matches(a,options.query,options.place)&&(!days||Date.parse(a.date)>=now-days*86400000)).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
@@ -58,5 +58,7 @@ function searchURL(q,place,topic,subject,group,days,now=new Date()){
  const date=Number(days)>0?" after:"+new Date(now.getTime()-Number(days)*86400000).toISOString().slice(0,10):"";
  const u=new URL("https://www.google.com/search");u.searchParams.set("q",[query||fallback,location,topicContext,scope].filter(Boolean).join(" ")+date);if(group==="journalism")u.searchParams.set("tbm","n");return u.href;
 }
-const api={sources,presets,terms,matches,filter,searchURL};if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.CISNewsResearch=api;
+function safe(a,topics){try{const u=new URL(a.url),hosts=sources[a.source];return u.protocol==="https:"&&!u.username&&!u.password&&(!u.port||u.port==="443")&&hosts?.some(h=>u.hostname===h||u.hostname.endsWith("."+h))&&typeof a.title==="string"&&a.title.length>0&&a.title.length<=300&&Number.isFinite(Date.parse(a.date))&&Array.isArray(a.topics)&&a.topics.some(id=>topics.some(t=>t.id===id))}catch{return false}}
+function collection(curated,feed,mode){if(mode==="curated")return curated;if(mode==="latest")return feed;const map=new Map();for(const a of [...feed,...curated])if(a&&typeof a.url==="string"){const old=map.get(a.url);map.set(a.url,old?{...old,...a,topics:[...new Set([...(old.topics||[]),...(a.topics||[])])]}:a)}return [...map.values()]}
+const api={sources,presets,terms,matches,filter,searchURL,safe,collection};if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.CISNewsResearch=api;
 })(typeof globalThis!=="undefined"?globalThis:this);

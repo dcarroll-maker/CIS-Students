@@ -57,5 +57,26 @@
     [
       "nasa.gov"
     ]
+  ],
+  [
+    "The Guardian",
+    "https://www.theguardian.com/travel/rss",
+    [
+      "theguardian.com"
+    ]
+  ],
+  [
+    "The Guardian",
+    "https://www.theguardian.com/world/earthquakes/rss",
+    [
+      "theguardian.com"
+    ]
+  ],
+  [
+    "The Guardian",
+    "https://www.theguardian.com/environment/conservation/rss",
+    [
+      "theguardian.com"
+    ]
   ]
 ]

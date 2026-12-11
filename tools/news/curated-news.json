@@ -1,0 +1,549 @@
+{
+  "schema": 1,
+  "updated": "2026-12-11",
+  "articles": [
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",
+      "date": "2026-12-09",
+      "title": "New Zealand court rejects inadequate emissions plan",
+      "topics": [
+        "e-law",
+        "e-6",
+        "g-climate"
+      ],
+      "place": "New Zealand",
+      "keywords": [
+        "climate litigation",
+        "net zero",
+        "environmental regulation",
+        "mitigation"
+      ],
+      "summary": "Examine how judicial review can influence the credibility and implementation of national climate targets.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global-development/2026/dec/09/nicaragua-indigenous-people-flee-violence-mining-logging-daniel-ortega",
+      "date": "2026-12-09",
+      "title": "Mining, displacement and Indigenous rights in Nicaragua",
+      "topics": [
+        "g-dev",
+        "g-pop",
+        "g-res",
+        "e-5",
+        "e-eth"
+      ],
+      "place": "Nicaragua",
+      "keywords": [
+        "mining",
+        "displacement",
+        "forests",
+        "indigenous rights",
+        "environmental justice"
+      ],
+      "summary": "Investigate conflicts between resource extraction, territorial rights and environmental protection.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/dec/10/starvation-used-as-a-weapon-of-war-in-sudan-investigators",
+      "date": "2026-12-10",
+      "title": "Conflict and acute food insecurity in Sudan",
+      "topics": [
+        "g-f",
+        "g-risk",
+        "g-dev"
+      ],
+      "place": "Sudan",
+      "keywords": [
+        "famine",
+        "food security",
+        "humanitarian access",
+        "inequality"
+      ],
+      "summary": "Explore how conflict and restricted humanitarian access influence food security and vulnerability.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/dec/06/wular-lake-kashmir-ecological-collapse-lotus-flowers-oxygen-starved-aoe",
+      "date": "2026-12-06",
+      "title": "Ecological change and restoration in Wular Lake",
+      "topics": [
+        "e-2",
+        "e-3",
+        "e-4",
+        "g-a"
+      ],
+      "place": "Kashmir, India",
+      "keywords": [
+        "wetlands",
+        "oxygen",
+        "habitats",
+        "restoration",
+        "ecosystems",
+        "water quality"
+      ],
+      "summary": "Consider why the recovery of one species does not necessarily indicate recovery of an entire ecosystem.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/nov/15/return-of-the-wild-oyster-conservationists-bring-shellfish-back-from-local-extinction-off-scottish-coast",
+      "date": "2026-11-15",
+      "title": "Restoring native oysters on the Scottish coast",
+      "topics": [
+        "g-b",
+        "e-2",
+        "e-3",
+        "e-4"
+      ],
+      "place": "Scotland, United Kingdom",
+      "keywords": [
+        "marine conservation",
+        "oysters",
+        "ecosystem engineers",
+        "filter feeding",
+        "biodiversity"
+      ],
+      "summary": "Connect habitat restoration, ecosystem engineers and water quality.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/oct/19/tap-water-no-longer-drinkable-norwegian-town-climate-related-thawing-heavy-metals-arctic-longyearbyen-svalbard",
+      "date": "2026-10-19",
+      "title": "Thawing permafrost threatens Arctic drinking water",
+      "topics": [
+        "g-c",
+        "g-a",
+        "g-climate",
+        "e-4",
+        "e-6"
+      ],
+      "place": "Longyearbyen, Svalbard, Norway",
+      "keywords": [
+        "permafrost",
+        "water pollution",
+        "Arctic",
+        "heavy metals",
+        "climate adaptation"
+      ],
+      "summary": "Explore how a changing cryosphere can affect water supply and settlement.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/oct/21/norway-svalbard-environment-longyearbyen-climate-heating-glacier-permafrost",
+      "date": "2026-10-21",
+      "title": "Adapting to rapid warming in Svalbard",
+      "topics": [
+        "g-c",
+        "g-climate",
+        "g-risk",
+        "e-6"
+      ],
+      "place": "Longyearbyen, Svalbard, Norway",
+      "keywords": [
+        "glaciers",
+        "permafrost",
+        "landslides",
+        "Arctic",
+        "resilience"
+      ],
+      "summary": "Compare challenges posed by thawing ground with possible adaptations for buildings and communities.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/aug/04/guatemala-volcano-eruption-prompts-evacuation-of-hundreds-of-people",
+      "date": "2026-08-04",
+      "title": "Volcanic eruption prompts evacuation in Guatemala",
+      "topics": [
+        "g-d",
+        "g-risk"
+      ],
+      "place": "Guatemala",
+      "keywords": [
+        "volcano",
+        "eruption",
+        "evacuation",
+        "preparedness",
+        "geophysical hazard"
+      ],
+      "summary": "Use the report to distinguish hazard, exposure, vulnerability and risk reduction.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/aug/01/scores-injured-as-earthquake-hits-near-naples-in-seismic-swarm",
+      "date": "2026-08-01",
+      "title": "Seismic swarm and earthquake risk near Naples",
+      "topics": [
+        "g-d"
+      ],
+      "place": "Naples, Italy",
+      "keywords": [
+        "earthquake",
+        "seismicity",
+        "volcanic region",
+        "urban exposure"
+      ],
+      "summary": "Examine how an earthquake in a populated region creates different challenges from the physical event alone.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/jun/19/venice-entry-fee-rise-day-trippers-new-mayor-simone-venturini",
+      "date": "2026-06-19",
+      "title": "Venice considers increasing its day-visitor fee",
+      "topics": [
+        "g-e",
+        "g-g",
+        "e-econ"
+      ],
+      "place": "Venice, Italy",
+      "keywords": [
+        "overtourism",
+        "tourist tax",
+        "visitor management",
+        "pricing"
+      ],
+      "summary": "Evaluate a pricing strategy for visitor pressure using evidence on visitor numbers and revenue.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/world/2026/sep/10/europe-tourist-tax-italian-hotspots-england",
+      "date": "2026-09-10",
+      "title": "Tourist taxes and destination management in Europe",
+      "topics": [
+        "g-e",
+        "e-econ"
+      ],
+      "place": "Italy, Europe",
+      "keywords": [
+        "tourism",
+        "visitor levy",
+        "public services",
+        "externalities"
+      ],
+      "summary": "Compare the aims of visitor taxes and the evidence needed to judge their effectiveness.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/sep/21/planetary-boundaries-breached-scientists-warn-climate-crisis",
+      "date": "2026-09-21",
+      "title": "Scientists assess pressures on planetary boundaries",
+      "topics": [
+        "e-1",
+        "e-6"
+      ],
+      "place": "Global",
+      "keywords": [
+        "planetary boundaries",
+        "sustainability",
+        "systems",
+        "thresholds",
+        "feedback"
+      ],
+      "summary": "Consider how interconnected Earth systems challenge the idea of separate environmental problems.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/global-development/2026/sep/14/bolivia-amazon-environment-climate-carbon-credit-market-indigenous-rights-hecker",
+      "date": "2026-09-14",
+      "title": "Carbon markets and Indigenous rights in Bolivia",
+      "topics": [
+        "e-econ",
+        "e-eth",
+        "e-law",
+        "e-1",
+        "g-dev"
+      ],
+      "place": "Bolivian Amazon",
+      "keywords": [
+        "carbon credits",
+        "ecosystem services",
+        "indigenous rights",
+        "climate justice",
+        "environmental economics"
+      ],
+      "summary": "Compare economic incentives for conservation with concerns about rights, participation and ownership.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/sep/16/soil-microplastics-trojan-horse-toxins",
+      "date": "2026-09-16",
+      "title": "Microplastic contamination of agricultural soils",
+      "topics": [
+        "e-5",
+        "e-7",
+        "e-2"
+      ],
+      "place": "Europe",
+      "keywords": [
+        "soil degradation",
+        "microplastics",
+        "agriculture",
+        "pollution",
+        "plant growth"
+      ],
+      "summary": "Investigate how persistent contaminants enter soils and how they may influence organisms.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/sep/29/un-warns-of-narrowing-window-to-restore-worlds-forests",
+      "date": "2026-09-29",
+      "title": "UN warns of a shrinking opportunity to restore forests",
+      "topics": [
+        "e-3",
+        "e-5",
+        "e-6",
+        "e-1"
+      ],
+      "place": "Global",
+      "keywords": [
+        "forest restoration",
+        "carbon storage",
+        "biodiversity",
+        "land degradation"
+      ],
+      "summary": "Connect forest cover to ecosystem services, carbon storage and competing land demands.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/sep/08/cities-great-britain-most-vulnerable-extreme-heat-revealed",
+      "date": "2026-09-07",
+      "title": "Mapping urban vulnerability to extreme heat in Britain",
+      "topics": [
+        "g-g",
+        "g-climate",
+        "e-8",
+        "g-risk"
+      ],
+      "place": "Great Britain, United Kingdom",
+      "keywords": [
+        "urban heat island",
+        "heat risk",
+        "housing",
+        "inequality",
+        "adaptation"
+      ],
+      "summary": "Analyse spatial differences in urban heat risk and why vulnerability varies among neighbourhoods.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/jul/23/climate-crisis-heat-sucking-soils-dry-extreme-drought-europe-analysis",
+      "date": "2026-07-23",
+      "title": "Extreme drought, heat and dry soils across Europe",
+      "topics": [
+        "g-a",
+        "g-res",
+        "g-f",
+        "e-4",
+        "e-5",
+        "e-6"
+      ],
+      "place": "Europe",
+      "keywords": [
+        "drought",
+        "soil moisture",
+        "food production",
+        "water security"
+      ],
+      "summary": "Trace relationships between atmospheric conditions, soil moisture, agriculture and water demand.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/sep/11/migratory-birds-species-threatened-extinction-decline-global-report",
+      "date": "2026-09-11",
+      "title": "Migratory birds face habitat and conservation pressures",
+      "topics": [
+        "e-2",
+        "e-3"
+      ],
+      "place": "Global",
+      "keywords": [
+        "migratory birds",
+        "habitat loss",
+        "flyways",
+        "conservation"
+      ],
+      "summary": "Evaluate why conservation across borders is important for migratory species.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/jul/16/community-sauna-food-waste-r-urban-poplar",
+      "date": "2026-07-16",
+      "title": "A London community project puts food waste to use",
+      "topics": [
+        "e-1",
+        "e-7",
+        "e-8",
+        "g-g"
+      ],
+      "place": "Poplar, London, United Kingdom",
+      "keywords": [
+        "circular economy",
+        "urban sustainability",
+        "food waste",
+        "energy"
+      ],
+      "summary": "Identify system inputs, outputs and opportunities for waste reduction in an urban community.",
+      "curated": true
+    },
+    {
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/1843fb400da08a60aa6a9082279c04cf",
+      "date": "2026-09-27",
+      "title": "Sea-level rise threatens homes and rail infrastructure in California",
+      "topics": [
+        "g-b",
+        "g-climate",
+        "g-risk",
+        "e-6"
+      ],
+      "place": "San Clemente, California, United States",
+      "keywords": [
+        "coastal erosion",
+        "sea level rise",
+        "transport",
+        "adaptation"
+      ],
+      "summary": "Assess how coastal processes and infrastructure exposure combine to create risk.",
+      "curated": true
+    },
+    {
+      "source": "Associated Press",
+      "url": "https://apnews.com/article/677778a1fc03913fb5b070824358bf9b",
+      "date": "2026-12-10",
+      "title": "India and UK negotiate trade access and tariffs",
+      "topics": [
+        "g-power",
+        "g-res"
+      ],
+      "place": "India, United Kingdom",
+      "keywords": [
+        "global trade",
+        "tariffs",
+        "trade agreement",
+        "critical minerals",
+        "flows"
+      ],
+      "summary": "Use this example to consider how trade agreements and barriers shape economic networks.",
+      "curated": true
+    },
+    {
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/media-telecom/australia-warns-risks-ageing-population-falling-birth-rates-2026-09-21/",
+      "date": "2026-09-21",
+      "title": "Australia assesses ageing and falling birth rates",
+      "topics": [
+        "g-pop",
+        "e-8"
+      ],
+      "place": "Australia",
+      "keywords": [
+        "fertility",
+        "ageing population",
+        "migration",
+        "demographic transition"
+      ],
+      "summary": "Connect changing age structures to service provision and population policy.",
+      "curated": true
+    },
+    {
+      "source": "Reuters",
+      "url": "https://www.reuters.com/world/italys-population-shrink-by-4-million-by-2050-stats-agency-says-2026-08-31/",
+      "date": "2026-08-31",
+      "title": "Italy projects population decline and regional differences",
+      "topics": [
+        "g-pop",
+        "e-8",
+        "g-dev"
+      ],
+      "place": "Italy",
+      "keywords": [
+        "population decline",
+        "ageing",
+        "regional inequality",
+        "demographic projections"
+      ],
+      "summary": "Compare regional demographic changes and their implications for welfare and economic activity.",
+      "curated": true
+    },
+    {
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/healthcare-pharmaceuticals/china-aims-stabilise-number-new-births-with-policy-support-2026-10-23/",
+      "date": "2026-10-23",
+      "title": "China considers further support for families and births",
+      "topics": [
+        "g-pop",
+        "e-8"
+      ],
+      "place": "China",
+      "keywords": [
+        "fertility",
+        "pro-natalist policy",
+        "population ageing",
+        "housing"
+      ],
+      "summary": "Evaluate the potential and limitations of policies intended to increase fertility.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/mar/27/africa-water-fund-farmers-protect-kenya-river-tana",
+      "date": "2026-03-27",
+      "title": "Kenyan water fund supports farmers and river protection",
+      "topics": [
+        "g-a",
+        "g-res",
+        "e-4",
+        "e-5",
+        "e-econ"
+      ],
+      "place": "Tana River, Kenya",
+      "keywords": [
+        "water fund",
+        "soil erosion",
+        "ecosystem services",
+        "agriculture",
+        "watershed"
+      ],
+      "summary": "Explore links between land management, water quality, farmer livelihoods and financing.",
+      "curated": true
+    },
+    {
+      "source": "The Guardian",
+      "url": "https://www.theguardian.com/environment/2026/oct/08/world-must-change-food-avoid-biodiversity-collapse-wwf",
+      "date": "2026-10-07",
+      "title": "Wildlife recovery demonstrates potential for conservation",
+      "topics": [
+        "e-3",
+        "e-2",
+        "g-b"
+      ],
+      "place": "Global",
+      "keywords": [
+        "conservation",
+        "sea turtles",
+        "tuna",
+        "tigers",
+        "ecosystem services"
+      ],
+      "summary": "Compare examples of wildlife recovery with broader patterns of biodiversity loss.",
+      "curated": true
+    }
+  ]
+}
