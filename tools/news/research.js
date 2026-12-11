@@ -14,8 +14,21 @@ const sources={
  "IPCC":["ipcc.ch"],
  "USGS":["usgs.gov"],
  "UNEP":["unep.org"],
- "FAO":["fao.org"]
+ "FAO":["fao.org"],
+ "Mongabay":["mongabay.com"],
+ "Carbon Brief":["carbonbrief.org"],
+ "Grist":["grist.org"],
+ "Inside Climate News":["insideclimatenews.org"],
+ "Yale Environment 360":["e360.yale.edu"],
+ "The New Humanitarian":["thenewhumanitarian.org"],
+ "Dialogue Earth":["dialogue.earth"],
+ "ScienceDaily":["sciencedaily.com"],
+ "Our World in Data":["ourworldindata.org"],
+ "NPR":["npr.org"]
 };
+const preferred=["Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","ScienceDaily","Our World in Data","The Conversation","Al Jazeera","Associated Press","NPR","UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO"];
+const access=s=>preferred.includes(s)?"preferred":"variable";
+const accessLabel=s=>access(s)==="preferred"?"Normally free to read":"Access may vary / reading limits";
 const presets={
  "g-pop":["population ageing","migration and refugees","fertility decline","demographic transition"],
  "g-climate":["climate adaptation","heatwaves","climate vulnerability","sea level rise"],
@@ -46,10 +59,10 @@ function terms(q){return (String(q||"").toLowerCase().match(/"[^"]+"|[^\s"]+/g)|
 function matches(a,q,place){const t=[a.title,a.place,a.summary,a.source,...(Array.isArray(a.keywords)?a.keywords:[])].filter(Boolean).join(" ").toLowerCase();return [...terms(q),...terms(place)].every(w=>t.includes(w))}
 function filter(articles,topics,options,now=Date.now()){
  const ids=new Set(topics.filter(t=>!options.subject||t.subject===options.subject).map(t=>t.id)),days=Number(options.days)||0;
- return articles.filter(a=>a.topics.some(id=>ids.has(id))&&(!options.topic||a.topics.includes(options.topic))&&(!options.source||a.source===options.source)&&matches(a,options.query,options.place)&&(!days||Date.parse(a.date)>=now-days*86400000)).sort((a,b)=>Date.parse(b.date)-Date.parse(a.date));
+ return articles.filter(a=>a.topics.some(id=>ids.has(id))&&(!options.topic||a.topics.includes(options.topic))&&(!options.source||a.source===options.source)&&(!options.access||options.access!=="open"||access(a.source)==="preferred")&&matches(a,options.query,options.place)&&(!days||Date.parse(a.date)>=now-days*86400000)).sort((a,b)=>(options.access==="priority"&&!options.source?Number(access(b.source)==="preferred")-Number(access(a.source)==="preferred"):0)||Date.parse(b.date)-Date.parse(a.date));
 }
 function searchURL(q,place,topic,subject,group,days,now=new Date()){
- const domainGroups={journalism:["BBC News","The Guardian","Reuters","Associated Press","Al Jazeera","The Conversation"],evidence:["UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO"]};
+ const domainGroups={journalism:["Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","Associated Press","Al Jazeera","The Conversation","NPR"],alljournalism:["BBC News","The Guardian","Reuters","Associated Press","Al Jazeera","The Conversation","Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","NPR"],evidence:["UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO","Our World in Data","ScienceDaily"]};
  const groups=domainGroups[group]||[group];const domains=[...new Set(groups.flatMap(x=>sources[x]||[]))];if(!domains.length)return "";
  const clean=s=>String(s||"").replace(/[\r\n]/g," ").replace(/(?:^|\s)(?:site|after|before|inurl|intitle|filetype):[^\s]+/gi," ").trim().slice(0,160);
  const query=clean(q),location=clean(place),fallback=presets[topic]?.[0]||(subject==="ess"?"environment sustainability":subject==="geography"?"geography population climate resources":"environment global development");
@@ -60,5 +73,5 @@ function searchURL(q,place,topic,subject,group,days,now=new Date()){
 }
 function safe(a,topics){try{const u=new URL(a.url),hosts=sources[a.source];return u.protocol==="https:"&&!u.username&&!u.password&&(!u.port||u.port==="443")&&hosts?.some(h=>u.hostname===h||u.hostname.endsWith("."+h))&&typeof a.title==="string"&&a.title.length>0&&a.title.length<=300&&Number.isFinite(Date.parse(a.date))&&Array.isArray(a.topics)&&a.topics.some(id=>topics.some(t=>t.id===id))}catch{return false}}
 function collection(curated,feed,mode){if(mode==="curated")return curated;if(mode==="latest")return feed;const map=new Map();for(const a of [...feed,...curated])if(a&&typeof a.url==="string"){const old=map.get(a.url);map.set(a.url,old?{...old,...a,topics:[...new Set([...(old.topics||[]),...(a.topics||[])])]}:a)}return [...map.values()]}
-const api={sources,presets,terms,matches,filter,searchURL,safe,collection};if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.CISNewsResearch=api;
+const api={sources,preferred,access,accessLabel,presets,terms,matches,filter,searchURL,safe,collection};if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.CISNewsResearch=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
