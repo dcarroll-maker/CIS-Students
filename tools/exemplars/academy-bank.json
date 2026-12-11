@@ -655,6 +655,146 @@
         "ozone"
       ],
       "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-hl-economics",
+      "topic": "HL lens · Environmental economics",
+      "level": "HL",
+      "type": "essay",
+      "marks": 9,
+      "command": "Evaluate",
+      "title": "the use of market-based instruments to reduce environmental externalities",
+      "question": "Evaluate the use of market-based instruments to reduce environmental externalities.",
+      "paragraphs": [
+        {
+          "text": "An externality occurs when an activity imposes costs or benefits on others that are not fully reflected in private decisions. Pollution taxes and tradable permits can change incentives, but effectiveness depends on monitoring and the policy design.",
+          "why": "Defines the economic lens and evaluation criteria."
+        },
+        {
+          "text": "A pollution charge increases the marginal private cost of emissions. Where abatement costs less than paying the charge, firms have an incentive to reduce emissions or change technology. However, if the charge is too low or demand is inelastic, emissions may decline little.",
+          "why": "Explains mechanism and limit."
+        },
+        {
+          "text": "The US Acid Rain Program uses emissions regulation and allowance trading. EPA reports wet sulphate deposition fell by more than 70% between 1989–1991 and 2020–2022. The trend supports reduced pressure, although other regulations and changes in energy production may also contribute; deposition is not a direct measure of ecosystem recovery.",
+          "why": "Uses historical evidence and evaluates attribution."
+        },
+        {
+          "text": "Market-based instruments can be effective when caps or charges are stringent, compliance is measured and vulnerable groups are protected. Standards may be preferable where local exposure must not exceed a threshold. Overall, economic instruments should complement monitoring and direct regulation rather than replace them.",
+          "why": "Balances policy choices and returns to the question."
+        }
+      ],
+      "limited": "Taxes stop pollution.",
+      "developing": "Charges make pollution expensive so firms may reduce emissions.",
+      "caseIds": [
+        "acid"
+      ],
+      "commentary": "This is an original teaching model, not an IB-marked answer. Compare the development of the mechanism, evidence, geographical or environmental concepts and the final link; for evaluative prompts assess the quality of the judgement."
+    },
+    {
+      "id": "essay-hl-ethics",
+      "topic": "HL lens · Environmental ethics",
+      "level": "HL",
+      "type": "essay",
+      "marks": 9,
+      "command": "Evaluate",
+      "title": "how environmental ethical perspectives may influence biodiversity conservation decisions",
+      "question": "Evaluate how environmental ethical perspectives may influence biodiversity conservation decisions.",
+      "paragraphs": [
+        {
+          "text": "Environmental ethics considers what has moral value and what responsibilities humans owe to other species, ecosystems and future generations. Different perspectives can influence both the objectives and acceptable costs of conservation.",
+          "why": "Frames the ethical lens."
+        },
+        {
+          "text": "An ecocentric approach may emphasise ecosystem integrity and intrinsic value, supporting habitat protection even when direct human benefits are difficult to quantify. The Great Barrier Reef's World Heritage designation provides a context for protecting ecological values, although designation alone cannot prove ecological recovery.",
+          "why": "Connects values to a named management context."
+        },
+        {
+          "text": "An anthropocentric approach may justify conservation through ecosystem services and livelihoods, including tourism and fisheries. This can build political support, but species without obvious economic value may receive less attention. Technological interventions may reduce threats or support restoration, yet cannot substitute for all ecological processes.",
+          "why": "Explores alternatives and limitations without treating perspectives as rigid categories."
+        },
+        {
+          "text": "Ethical perspectives therefore matter because they shape what counts as success and which costs are acceptable. Durable conservation is likely to require ecological evidence and negotiation of human and non-human interests, rather than relying exclusively on one valuation framework.",
+          "why": "Explicit evaluative conclusion."
+        }
+      ],
+      "limited": "Everyone has different opinions.",
+      "developing": "Ecocentric people protect nature, while others consider human benefits.",
+      "caseIds": [
+        "reef"
+      ],
+      "commentary": "This is an original teaching model, not an IB-marked answer. Compare the development of the mechanism, evidence, geographical or environmental concepts and the final link; for evaluative prompts assess the quality of the judgement."
+    },
+    {
+      "id": "short-population-feedback",
+      "topic": "8 Human populations and urban systems",
+      "level": "SL/HL",
+      "type": "short",
+      "marks": 4,
+      "command": "Explain",
+      "title": "why a population may overshoot carrying capacity",
+      "question": "Explain why a population may overshoot carrying capacity.",
+      "stimulus": "Illustrative population: food supply declines after a drought, but population remains high for several months.",
+      "claim": "Population can temporarily exceed the resources available to sustain it.",
+      "evidence": "The drought reduces supply before population size adjusts.",
+      "reasoning": "Births and deaths respond with a time lag; competition increases when demand exceeds supply, which may increase mortality or reduce reproduction.",
+      "link": "Thus delayed negative feedback can produce overshoot and subsequent decline.",
+      "limited": "Population gets too big.",
+      "developing": "Resource shortages can reduce population growth.",
+      "commentary": "The strong model connects a relevant claim and evidence to a developed causal mechanism and explicit link. Credit valid alternatives; the link is not automatically a separate mark.",
+      "points": [
+        "Relevant claim",
+        "Specific evidence or context",
+        "Developed causal explanation",
+        "Connection to the outcome asked about"
+      ]
+    },
+    {
+      "id": "short-species-area",
+      "topic": "3 Biodiversity and conservation",
+      "level": "SL/HL",
+      "type": "short",
+      "marks": 4,
+      "command": "Explain",
+      "title": "why habitat fragmentation may reduce species richness",
+      "question": "Explain why habitat fragmentation may reduce species richness.",
+      "stimulus": "Illustrative woodland divided into small isolated patches.",
+      "claim": "Fragmentation can reduce viable habitat and population connectivity.",
+      "evidence": "The original woodland becomes isolated smaller patches.",
+      "reasoning": "Smaller populations face greater demographic risk and edge effects; isolation can limit recolonisation and gene flow.",
+      "link": "Thus fragmentation can increase local extinction risk and reduce species richness.",
+      "limited": "Animals lose homes.",
+      "developing": "Smaller patches may support fewer individuals.",
+      "commentary": "The strong model connects a relevant claim and evidence to a developed causal mechanism and explicit link. Credit valid alternatives; the link is not automatically a separate mark.",
+      "points": [
+        "Relevant claim",
+        "Specific evidence or context",
+        "Developed causal explanation",
+        "Connection to the outcome asked about"
+      ]
+    },
+    {
+      "id": "short-hl-restoration",
+      "topic": "HL lens · Environmental law",
+      "level": "HL",
+      "type": "short",
+      "marks": 4,
+      "command": "Explain",
+      "title": "why compliance monitoring is important in international conservation agreements",
+      "question": "Explain why compliance monitoring is important in international conservation agreements.",
+      "stimulus": "Illustrative treaty prohibits trade in a listed species, but national enforcement varies.",
+      "claim": "Compliance monitoring helps translate agreements into conservation outcomes.",
+      "evidence": "The prohibition is common to parties but enforcement varies.",
+      "reasoning": "Reporting and inspections can identify illegal trade and guide enforcement or assistance; without them incentives to evade restrictions remain.",
+      "link": "Thus monitoring can improve the effectiveness of legal protection, subject to enforcement capacity.",
+      "limited": "Laws need policing.",
+      "developing": "Monitoring detects illegal trade.",
+      "commentary": "The strong model connects a relevant claim and evidence to a developed causal mechanism and explicit link. Credit valid alternatives; the link is not automatically a separate mark.",
+      "points": [
+        "Relevant claim",
+        "Specific evidence or context",
+        "Developed causal explanation",
+        "Connection to the outcome asked about"
+      ]
     }
   ],
   "geography": [
@@ -1385,6 +1525,180 @@
       "developing": "Higher yields increase food availability, but poor people may still not afford it.",
       "caseIds": [],
       "commentary": "The limited response asserts a view. The developing response introduces relevant processes but needs stronger evidence and evaluation. The full model develops an argument, weighs conditions and returns to the question. These are teaching comparisons, not awarded marks."
+    },
+    {
+      "id": "essay-hl-networks",
+      "topic": "HL · Power, places and networks",
+      "level": "HL",
+      "type": "essay",
+      "marks": 12,
+      "command": "Explain",
+      "title": "how global transport and communication networks can reinforce spatial inequalities",
+      "question": "Explain how global transport and communication networks can reinforce spatial inequalities.",
+      "paragraphs": [
+        {
+          "text": "Global networks connect selected nodes more intensively than others. Their uneven distribution changes the costs of moving goods, capital, people and information, helping explain why economic activities concentrate in particular places.",
+          "why": "Establishes a geographical mechanism and a spatial focus."
+        },
+        {
+          "text": "Singapore illustrates a highly connected node at the junction of major shipping routes. Trans-shipment, logistics services and reliable communications can make it attractive to firms coordinating regional activity. As more firms use a hub, supporting services may improve, further increasing its attractiveness.",
+          "why": "Named context and cumulative causal chain; no invented traffic figures."
+        },
+        {
+          "text": "Peripheral areas may lack comparable links or reliable digital infrastructure. Higher transport costs and weaker market access can discourage investment, limiting employment and tax revenues. However, a peripheral location is not inevitably disadvantaged if targeted infrastructure, digital services or regional markets improve connectivity.",
+          "why": "Explains a contrasting spatial outcome and acknowledges variation."
+        },
+        {
+          "text": "Networks therefore reinforce inequality when investment and services accumulate in connected nodes while less-connected places face higher access costs. Unequal access within hubs also matters: proximity to a global node does not guarantee that every household can benefit.",
+          "why": "Connects the processes directly to spatial inequality."
+        }
+      ],
+      "limited": "Networks make some places rich.",
+      "developing": "Better transport attracts companies to hubs, while isolated regions may have fewer jobs.",
+      "caseIds": [],
+      "commentary": "This is an original teaching model, not an IB-marked answer. Compare the development of the mechanism, evidence, geographical or environmental concepts and the final link; for evaluative prompts assess the quality of the judgement."
+    },
+    {
+      "id": "essay-hl-risk",
+      "topic": "HL · Global risks and resilience",
+      "level": "HL",
+      "type": "essay",
+      "marks": 16,
+      "command": "Evaluate",
+      "title": "the extent to which greater global connectivity increases risks rather than resilience",
+      "question": "Evaluate the extent to which greater global connectivity increases risks rather than resilience.",
+      "paragraphs": [
+        {
+          "text": "Connectivity allows shocks to travel through trade, finance, communications and mobility networks, but it also allows information, finance and assistance to reach affected places. The balance depends on network structure, redundancy and institutions.",
+          "why": "Frames a qualified comparison."
+        },
+        {
+          "text": "Geographically concentrated supply chains can transmit a local shock across many downstream firms. A factory interruption may delay inputs elsewhere when substitutes are unavailable. Just-in-time inventories lower routine costs but may reduce buffers, so interconnected efficiency can come at the expense of resilience.",
+          "why": "Explains the network mechanism at multiple scales."
+        },
+        {
+          "text": "Conversely, diverse suppliers and alternative transport routes can distribute risk. Digital communication can coordinate responses to disruption, while international cooperation provides resources not available to an isolated community. Connectivity increases resilience when networks offer alternatives rather than a single critical dependency.",
+          "why": "Develops the counterargument and identifies a condition."
+        },
+        {
+          "text": "Climate-related pressures illustrate the need for cooperation beyond national boundaries. IPCC AR6 reports global warming of about 1.1°C for 2011–2020 relative to 1850–1900. Shared monitoring and finance can support adaptation, although exposure and adaptive capacity remain uneven; cooperation does not remove the underlying hazard.",
+          "why": "Links named evidence to a second dimension of connectivity without claiming causal proof."
+        },
+        {
+          "text": "Overall, greater connectivity does not inherently increase risk or resilience. Concentration, limited substitution and unequal access amplify shocks, whereas diversified links and effective institutions can improve adaptation. The quality and governance of networks matter more than the number of links alone.",
+          "why": "Synthesises the competing arguments into a defensible judgement."
+        }
+      ],
+      "limited": "Globalisation spreads problems.",
+      "developing": "Global supply chains spread disruptions but can also provide alternatives.",
+      "caseIds": [
+        "climate"
+      ],
+      "commentary": "This is an original teaching model, not an IB-marked answer. Compare the development of the mechanism, evidence, geographical or environmental concepts and the final link; for evaluative prompts assess the quality of the judgement."
+    },
+    {
+      "id": "essay-hl-diversity",
+      "topic": "HL · Human development and diversity",
+      "level": "HL",
+      "type": "essay",
+      "marks": 12,
+      "command": "Explain",
+      "title": "how global cultural flows can produce both cultural homogenisation and hybridisation",
+      "question": "Explain how global cultural flows can produce both cultural homogenisation and hybridisation.",
+      "paragraphs": [
+        {
+          "text": "Cultural flows move ideas, language, food and media between places. Their impacts can include convergence in consumption and new combinations of local and global practices.",
+          "why": "Defines both outcomes."
+        },
+        {
+          "text": "International brands distribute standardised products and imagery through retail and digital networks. Repeated exposure and economies of scale may increase the prominence of similar consumer practices in different cities, although local purchasing power and regulation influence adoption.",
+          "why": "Explains homogenisation through a causal chain."
+        },
+        {
+          "text": "Local producers and consumers may adapt external influences rather than adopt them unchanged. In Hong Kong, cha chaan teng food culture illustrates the blending of Chinese and Western culinary influences into distinctive local practices. This shows that interaction can generate a new cultural form rather than simply replacing existing traditions.",
+          "why": "Uses a named qualitative example and explains hybridisation."
+        },
+        {
+          "text": "The two processes can coexist: similar global platforms may circulate content while local users reinterpret it. Cultural outcomes depend on the agency of communities and the unequal power of actors controlling flows.",
+          "why": "Links the contrast to the question."
+        }
+      ],
+      "limited": "Globalisation makes cultures similar.",
+      "developing": "Global brands spread similar products but local people adapt them.",
+      "caseIds": [],
+      "commentary": "This is an original teaching model, not an IB-marked answer. Compare the development of the mechanism, evidence, geographical or environmental concepts and the final link; for evaluative prompts assess the quality of the judgement."
+    },
+    {
+      "id": "short-hl-digital",
+      "topic": "HL · Power, places and networks",
+      "level": "HL",
+      "type": "short",
+      "marks": 4,
+      "command": "Explain",
+      "title": "how unequal digital access can affect participation in global networks",
+      "question": "Explain how unequal digital access can affect participation in global networks.",
+      "stimulus": "Illustrative regions have internet access of 90% and 40%.",
+      "claim": "Digital inequality can limit participation in global economic and social networks.",
+      "evidence": "Access differs by 50 percentage points.",
+      "reasoning": "People without reliable connections face barriers to information, online services and remote work; firms may face higher coordination costs.",
+      "link": "Thus unequal connectivity can reinforce uneven access to global opportunities.",
+      "limited": "Some people have no internet.",
+      "developing": "Poor connections make online work harder.",
+      "commentary": "The strong model connects a relevant claim and evidence to a developed causal mechanism and explicit link. Credit valid alternatives; the link is not automatically a separate mark.",
+      "points": [
+        "Relevant claim",
+        "Specific evidence or context",
+        "Developed causal explanation",
+        "Connection to the outcome asked about"
+      ]
+    },
+    {
+      "id": "short-hl-remittances",
+      "topic": "HL · Human development and diversity",
+      "level": "HL",
+      "type": "short",
+      "marks": 4,
+      "command": "Explain",
+      "title": "how remittances may change development opportunities in migrant-origin communities",
+      "question": "Explain how remittances may change development opportunities in migrant-origin communities.",
+      "stimulus": "Illustrative household receives regular transfers from a family member abroad.",
+      "claim": "Remittances can expand household access to resources.",
+      "evidence": "The household receives a recurring income transfer.",
+      "reasoning": "Additional income may fund education, healthcare or enterprise, although benefits depend on distribution, costs and use.",
+      "link": "Thus remittances may improve development opportunities without necessarily removing structural inequalities.",
+      "limited": "Migrants send money.",
+      "developing": "Money from abroad can pay for school.",
+      "commentary": "The strong model connects a relevant claim and evidence to a developed causal mechanism and explicit link. Credit valid alternatives; the link is not automatically a separate mark.",
+      "points": [
+        "Relevant claim",
+        "Specific evidence or context",
+        "Developed causal explanation",
+        "Connection to the outcome asked about"
+      ]
+    },
+    {
+      "id": "short-hl-redundancy",
+      "topic": "HL · Global risks and resilience",
+      "level": "HL",
+      "type": "short",
+      "marks": 4,
+      "command": "Explain",
+      "title": "how diversification of suppliers can improve resilience to disruption",
+      "question": "Explain how diversification of suppliers can improve resilience to disruption.",
+      "stimulus": "Illustrative firm changes from one supplier to three independent suppliers in different regions.",
+      "claim": "Diversification can reduce dependence on a single supply node.",
+      "evidence": "The firm now sources inputs from three separate regions.",
+      "reasoning": "If disruption affects one supplier, alternatives may maintain production, provided capacity and transport are available.",
+      "link": "Thus geographically diversified sourcing can reduce the propagation of local shocks.",
+      "limited": "More suppliers is better.",
+      "developing": "Other suppliers can provide goods if one fails.",
+      "commentary": "The strong model connects a relevant claim and evidence to a developed causal mechanism and explicit link. Credit valid alternatives; the link is not automatically a separate mark.",
+      "points": [
+        "Relevant claim",
+        "Specific evidence or context",
+        "Developed causal explanation",
+        "Connection to the outcome asked about"
+      ]
     }
   ]
 }

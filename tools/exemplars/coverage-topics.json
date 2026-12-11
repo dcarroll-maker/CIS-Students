@@ -1,0 +1,30 @@
+{
+  "geography": [
+    "Core · Changing population",
+    "Core · Global climate",
+    "Core · Global resource consumption and security",
+    "Option A · Freshwater",
+    "Option B · Oceans and coastal margins",
+    "Option C · Extreme environments",
+    "Option D · Geophysical hazards",
+    "Option E · Leisure, tourism and sport",
+    "Option F · Food and health",
+    "Option G · Urban environments",
+    "HL · Power, places and networks",
+    "HL · Human development and diversity",
+    "HL · Global risks and resilience"
+  ],
+  "ess": [
+    "1 Foundation",
+    "2 Ecology",
+    "3 Biodiversity and conservation",
+    "4 Water",
+    "5 Land",
+    "6 Atmosphere and climate change",
+    "7 Natural resources",
+    "8 Human populations and urban systems",
+    "HL lens · Environmental law",
+    "HL lens · Environmental economics",
+    "HL lens · Environmental ethics"
+  ]
+}
