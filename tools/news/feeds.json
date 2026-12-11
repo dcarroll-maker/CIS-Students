@@ -1,5 +1,68 @@
 [
   [
+    "Mongabay",
+    "https://news.mongabay.com/feed/",
+    [
+      "mongabay.com"
+    ]
+  ],
+  [
+    "The Conversation",
+    "https://theconversation.com/global/articles.atom",
+    [
+      "theconversation.com"
+    ]
+  ],
+  [
+    "Carbon Brief",
+    "https://www.carbonbrief.org/feed/",
+    [
+      "carbonbrief.org"
+    ]
+  ],
+  [
+    "Grist",
+    "https://grist.org/feed/",
+    [
+      "grist.org"
+    ]
+  ],
+  [
+    "Inside Climate News",
+    "https://insideclimatenews.org/feed/",
+    [
+      "insideclimatenews.org"
+    ]
+  ],
+  [
+    "Al Jazeera",
+    "https://www.aljazeera.com/xml/rss/all.xml",
+    [
+      "aljazeera.com"
+    ]
+  ],
+  [
+    "The New Humanitarian",
+    "https://www.thenewhumanitarian.org/rss/all.xml",
+    [
+      "thenewhumanitarian.org"
+    ]
+  ],
+  [
+    "NPR",
+    "https://feeds.npr.org/1004/rss.xml",
+    [
+      "npr.org"
+    ]
+  ],
+  [
+    "WHO",
+    "https://www.who.int/rss-feeds/news-english.xml",
+    [
+      "who.int"
+    ]
+  ],
+  [
     "BBC News",
     "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
     [
@@ -8,38 +71,8 @@
     ]
   ],
   [
-    "BBC News",
-    "https://feeds.bbci.co.uk/news/world/rss.xml",
-    [
-      "bbc.co.uk",
-      "bbc.com"
-    ]
-  ],
-  [
-    "BBC News",
-    "https://feeds.bbci.co.uk/news/business/rss.xml",
-    [
-      "bbc.co.uk",
-      "bbc.com"
-    ]
-  ],
-  [
     "The Guardian",
     "https://www.theguardian.com/environment/rss",
-    [
-      "theguardian.com"
-    ]
-  ],
-  [
-    "The Guardian",
-    "https://www.theguardian.com/global-development/rss",
-    [
-      "theguardian.com"
-    ]
-  ],
-  [
-    "The Guardian",
-    "https://www.theguardian.com/world/rss",
     [
       "theguardian.com"
     ]
@@ -56,27 +89,6 @@
     "https://earthobservatory.nasa.gov/feeds/earth-observatory.rss",
     [
       "nasa.gov"
-    ]
-  ],
-  [
-    "The Guardian",
-    "https://www.theguardian.com/travel/rss",
-    [
-      "theguardian.com"
-    ]
-  ],
-  [
-    "The Guardian",
-    "https://www.theguardian.com/world/earthquakes/rss",
-    [
-      "theguardian.com"
-    ]
-  ],
-  [
-    "The Guardian",
-    "https://www.theguardian.com/environment/conservation/rss",
-    [
-      "theguardian.com"
     ]
   ]
 ]
