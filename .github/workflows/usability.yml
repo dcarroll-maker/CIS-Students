@@ -1,0 +1,32 @@
+name: Student platform usability checks
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/lessons/usability*'
+      - 'tools/lessons/course-actions.js'
+      - 'tools/news/**'
+      - 'tools/study/**'
+      - 'tools/exemplars/**'
+      - '.github/workflows/usability.yml'
+permissions:
+  contents: read
+concurrency:
+  group: student-usability-checks
+  cancel-in-progress: true
+jobs:
+  browser:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install browser test dependency
+        run: npm install --prefix "$RUNNER_TEMP/cis-browser" --no-save --ignore-scripts playwright@1.51.1
+      - name: Test learning-centre workflows
+        env:
+          NODE_PATH: ${{ runner.temp }}/cis-browser/node_modules
+        run: |
+          export CIS_CHROME="$(command -v google-chrome || command -v chromium || true)"
+          if [ -z "$CIS_CHROME" ]; then "$RUNNER_TEMP/cis-browser/node_modules/.bin/playwright" install chromium; fi
+          node tools/lessons/usability-browser.cjs
