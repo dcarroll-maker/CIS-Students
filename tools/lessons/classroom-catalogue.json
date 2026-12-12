@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "source": "IB Geography guide (first assessment 2019), pp. 28–51. ESS subtopic titles are from the existing site catalogue; official statement-level ESS verification is outstanding.",
+  "source": "Geography: IB Geography guide (first assessment 2019), pp. 28–51. ESS: checked the 2026 guide's course and assessment structure; individual numbered understandings, practical skills and HL extensions still require teacher review.",
   "strands": [
     {
       "id": "g-a-1",
@@ -731,5 +731,17 @@
       "topic": "e-1",
       "title": "Feedback and equilibrium"
     }
-  ]
+  ],
+  "academicReview": {
+    "essGuide": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf",
+    "essScope": "2026 course and assessment structure checked; not certification of statement-level content coverage.",
+    "geoScope": "2019 guide: prescribed evidence requirements indexed; review case suitability and selected options.",
+    "checks": [
+      "Match each lesson to the exact numbered understanding or Geography strand.",
+      "Review SL/HL distinctions, including within shared ESS subtopics.",
+      "Record geographical, fieldwork or scientific practical skills with evidence of teaching.",
+      "Check command term, mark allocation, paper and syllabus alignment.",
+      "Use the school's official session and component grade boundaries; secondary historical reports are not authenticated IB records."
+    ]
+  }
 }
