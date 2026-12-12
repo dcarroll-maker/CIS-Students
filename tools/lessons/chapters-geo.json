@@ -1,0 +1,549 @@
+[
+  {
+    "id": "g-a-1",
+    "detail": "Rainfall intensity can exceed infiltration capacity even before saturation. Groundwater contributes baseflow between storms; vegetation intercepts water and roots create pathways into soil. Water balance over a specified period is P = Q + ET + change in storage.",
+    "flow": [
+      "Rainfall intensity rises",
+      "infiltration capacity exceeded",
+      "overland flow increases",
+      "channel discharge rises"
+    ],
+    "misconception": "Infiltration and percolation are not identical: the former crosses the surface, the latter moves through soil.",
+    "extension": "Compare two catchments with equal rainfall but different soil permeability. Explain why comparing peak discharge without basin area can mislead."
+  },
+  {
+    "id": "g-a-2",
+    "detail": "Peak discharge describes the maximum flow rate, not total runoff volume. A steep rising limb reflects rapid delivery. Flood risk combines the probability of flooding with the people and assets exposed; upstream storage can delay a peak.",
+    "flow": [
+      "Urban surfaces expand",
+      "surface storage decreases",
+      "runoff reaches channel faster",
+      "peak discharge rises"
+    ],
+    "misconception": "A shorter lag time does not necessarily mean a larger storm total.",
+    "extension": "Evaluate hard engineering alongside upstream storage using flood probability, maintenance, equity and downstream risk."
+  },
+  {
+    "id": "g-a-3",
+    "detail": "Physical water scarcity can be seasonal even where annual rainfall is high. Economic scarcity reflects infrastructure, affordability or governance barriers. Water quality standards vary with intended use; contaminated water may be usable for some industrial tasks but unsafe to drink.",
+    "flow": [
+      "Demand rises",
+      "abstraction exceeds recharge",
+      "water table falls",
+      "pumping costs rise"
+    ],
+    "misconception": "Renewable water is not an unlimited local stock.",
+    "extension": "Compare water scarcity using withdrawal-to-availability ratios, access indicators and seasonal data."
+  },
+  {
+    "id": "g-a-4",
+    "detail": "A basin links upstream decisions to downstream consequences. Environmental flows maintain channel habitat and sediment transport. Allocation rules may prioritise domestic supply, irrigation or ecosystems; enforcement requires measurements and coordination.",
+    "flow": [
+      "Reservoir operations change",
+      "downstream flow regime changes",
+      "habitats and users respond"
+    ],
+    "misconception": "A dam does not automatically improve water security for all users.",
+    "extension": "Assess integrated management using reliability, ecosystem flows and distribution of costs."
+  },
+  {
+    "id": "g-b-1",
+    "detail": "Trade winds drive equatorial surface currents; wind-driven divergence allows deep nutrient-rich water to rise. During El Niño weakened trade winds can suppress eastern Pacific upwelling and alter rainfall far beyond the Pacific.",
+    "flow": [
+      "Trade winds weaken",
+      "eastern Pacific upwelling weakens",
+      "surface water warms",
+      "food webs and rainfall respond"
+    ],
+    "misconception": "El Niño is not the same as long-term global warming.",
+    "extension": "Explain why fisheries and rainfall may respond differently in two locations during the same ENSO event."
+  },
+  {
+    "id": "g-b-2",
+    "detail": "Constructive waves may deliver sediment to a beach; energetic waves can remove it. Refraction concentrates wave energy on headlands and disperses it in bays. Sediment cells connect sources, transfers and sinks.",
+    "flow": [
+      "Oblique swash",
+      "downslope backwash",
+      "net alongshore transport",
+      "sediment accumulates or is lost"
+    ],
+    "misconception": "Erosion and deposition can occur in the same sediment cell.",
+    "extension": "Use a sediment budget to explain a change at an updrift and downdrift site."
+  },
+  {
+    "id": "g-b-3",
+    "detail": "Groynes intercept alongshore transport, often widening the updrift beach. Seawalls defend fixed assets but do not add sediment. Beach nourishment increases sediment stock; managed realignment can create intertidal habitats.",
+    "flow": [
+      "Groyne intercepts drift",
+      "updrift deposition",
+      "downdrift supply falls",
+      "erosion risk increases"
+    ],
+    "misconception": "Local protection can redistribute rather than remove risk.",
+    "extension": "Compare two management approaches over short and long time scales, including maintenance costs."
+  },
+  {
+    "id": "g-b-4",
+    "detail": "Fish move across jurisdictional boundaries, so protected areas may need connected networks and shared enforcement. No-take zones can protect breeding stocks, while fishing displacement may increase pressure elsewhere.",
+    "flow": [
+      "Fishing mortality falls",
+      "more adults survive",
+      "reproductive potential rises",
+      "possible stock recovery"
+    ],
+    "misconception": "Area designated as protected is not proof of effective conservation.",
+    "extension": "Assess a marine reserve using biomass, compliance, livelihood and displacement data."
+  },
+  {
+    "id": "g-c-1",
+    "detail": "Cold environments have short growing seasons; deserts have low precipitation relative to evaporative demand. Access depends on infrastructure, water and seasonal conditions, not temperature alone.",
+    "flow": [
+      "Low water availability",
+      "plant productivity limited",
+      "sparse vegetation",
+      "limited food and soil protection"
+    ],
+    "misconception": "Deserts need not be hot; polar deserts can be extremely dry.",
+    "extension": "Compare seasonal accessibility and water constraints in a hot desert and a cold environment."
+  },
+  {
+    "id": "g-c-2",
+    "detail": "Water freezing in fractures can widen them over repeated cycles. Permafrost is defined by temperature, not ice content; thaw of ice-rich ground can cause subsidence. Flash floods transport substantial sediment in otherwise dry regions.",
+    "flow": [
+      "Ground warms",
+      "ice-rich permafrost thaws",
+      "volume and support decrease",
+      "ground settles"
+    ],
+    "misconception": "Seasonal active-layer thaw does not itself mean the underlying permafrost has disappeared.",
+    "extension": "Distinguish a thermokarst process from freeze–thaw weathering and explain infrastructure consequences."
+  },
+  {
+    "id": "g-c-3",
+    "detail": "A project can bring jobs and roads while disturbing slow-growing vegetation. Water extraction or contamination may affect users far beyond the site. Evaluate opportunity costs, rehabilitation and who controls project decisions.",
+    "flow": [
+      "New access road",
+      "extraction expands",
+      "jobs and disturbance increase",
+      "competing claims emerge"
+    ],
+    "misconception": "Low population density does not mean low ecological or cultural value.",
+    "extension": "Compare short-term income with long-term rehabilitation costs and community rights."
+  },
+  {
+    "id": "g-c-4",
+    "detail": "Changing snow cover and ice affect surface reflectivity, water timing and transport. Infrastructure designed for historic conditions may fail as ground temperature changes. Adaptation can include monitoring, flexible design and relocation.",
+    "flow": [
+      "Warmer conditions",
+      "thaw and runoff patterns change",
+      "infrastructure reliability falls",
+      "adaptation costs increase"
+    ],
+    "misconception": "Adaptation reduces some impacts; it does not reverse every climate driver.",
+    "extension": "Evaluate relocation versus engineering using costs, local consent and future uncertainty."
+  },
+  {
+    "id": "g-d-1",
+    "detail": "At convergent margins, the plate interface may lock and accumulate elastic strain. Fault rupture releases energy as seismic waves; volcanic hazards depend on magma properties and eruption processes. Landslides also depend on slope stability.",
+    "flow": [
+      "Plate motion",
+      "stress accumulates",
+      "fault rupture",
+      "seismic waves"
+    ],
+    "misconception": "Earthquakes are not exclusively associated with plate boundaries.",
+    "extension": "Explain why two earthquakes of similar magnitude can produce different local shaking."
+  },
+  {
+    "id": "g-d-2",
+    "detail": "Magnitude estimates energy release, whereas intensity describes effects at a location. Distance, depth, geology and site response influence shaking. Exposure and vulnerability turn a physical event into a disaster.",
+    "flow": [
+      "Hazard occurs",
+      "people and assets exposed",
+      "vulnerability shapes damage",
+      "recovery varies"
+    ],
+    "misconception": "Magnitude alone does not measure disaster severity.",
+    "extension": "Compare magnitude, exposure and vulnerability using compatible spatial scales."
+  },
+  {
+    "id": "g-d-3",
+    "detail": "Unequal housing quality, access to transport, insurance and information influence coping capacity. Vulnerability changes over time as households recover or exhaust savings. Social networks can compensate for some resource shortages.",
+    "flow": [
+      "Limited resources",
+      "weaker preparedness",
+      "larger relative losses",
+      "slower recovery"
+    ],
+    "misconception": "A wealthy city can still contain highly vulnerable groups.",
+    "extension": "Explain how a hazard can widen pre-existing inequality and identify a measure of recovery."
+  },
+  {
+    "id": "g-d-4",
+    "detail": "Building standards reduce collapse risk when implemented and enforced. Early warnings provide time to act where detection is possible; drills help translate information into action. Recovery plans can reduce future exposure.",
+    "flow": [
+      "Monitoring detects event",
+      "warning communicated",
+      "people take action",
+      "some exposure reduced"
+    ],
+    "misconception": "Earthquake early warning is not long-term earthquake prediction.",
+    "extension": "Evaluate preparedness with coverage, enforcement, lead time and accessibility."
+  },
+  {
+    "id": "g-e-1",
+    "detail": "Leisure participation depends on disposable income, available time and distance. Accessibility includes physical barriers and travel costs. Tourist demand can fluctuate by season or perceived risk.",
+    "flow": [
+      "Travel costs fall",
+      "destination access improves",
+      "potential visitors increase",
+      "demand may rise"
+    ],
+    "misconception": "Visitor numbers do not measure equal access to leisure.",
+    "extension": "Compare access to a leisure facility for different social groups using travel time and cost."
+  },
+  {
+    "id": "g-e-2",
+    "detail": "Tourist spending may circulate through local wages and suppliers or leak through imports and repatriated profits. Employment quality and seasonal instability affect benefits. Visitor pressure may raise rents or demand for services.",
+    "flow": [
+      "Visitor spending",
+      "local firms purchase inputs",
+      "wages and further spending",
+      "multiplier effects"
+    ],
+    "misconception": "Gross visitor expenditure is not the same as locally retained income.",
+    "extension": "Evaluate tourism using local employment, retained income, environmental pressure and housing costs."
+  },
+  {
+    "id": "g-e-3",
+    "detail": "Transport hubs and digital booking platforms connect destinations to distant consumers. Mega-events may accelerate redevelopment, but demand projections and post-event use determine long-term outcomes.",
+    "flow": [
+      "Global media and routes",
+      "destination visibility rises",
+      "investment and visitors increase",
+      "local impacts change"
+    ],
+    "misconception": "A new stadium is not proof of lasting economic growth.",
+    "extension": "Assess event legacies using counterfactual costs and post-event utilisation."
+  },
+  {
+    "id": "g-e-4",
+    "detail": "Caps limit numbers; pricing shifts demand according to willingness to pay. Timed entry redistributes arrivals and zoning separates conflicting uses. Management requires monitoring of environmental and social thresholds.",
+    "flow": [
+      "Visitor pressure increases",
+      "congestion and damage rise",
+      "controls introduced",
+      "visitor flows redistribute"
+    ],
+    "misconception": "Charging can displace rather than eliminate crowding.",
+    "extension": "Compare caps and charges in terms of effectiveness, equity and enforcement."
+  },
+  {
+    "id": "g-f-1",
+    "detail": "Food security combines availability, economic and physical access, nutritional utilisation and stability. Undernourishment and obesity may coexist because diet quality and affordability differ. Health indicators require age and income context.",
+    "flow": [
+      "Food prices rise",
+      "purchasing power falls",
+      "diet quality may decline",
+      "health vulnerability rises"
+    ],
+    "misconception": "National food surplus does not guarantee household food security.",
+    "extension": "Explain why food availability and hunger can move in different directions."
+  },
+  {
+    "id": "g-f-2",
+    "detail": "Disease diffusion is influenced by mobility, sanitation and vectors. Food systems link production, processing, transport and consumption. Contamination can occur along the chain, requiring surveillance and safe handling.",
+    "flow": [
+      "Unsafe sanitation",
+      "water contaminated",
+      "human exposure increases",
+      "infection risk rises"
+    ],
+    "misconception": "Not all infectious diseases are vector-borne.",
+    "extension": "Compare prevention at the source with treatment after exposure."
+  },
+  {
+    "id": "g-f-3",
+    "detail": "Retailers and processors may shape farm prices and standards. Smallholders face credit and market-access constraints. Public health policy must consider access, not simply individual choices.",
+    "flow": [
+      "Buyer concentration",
+      "bargaining power shifts",
+      "farm income pressure",
+      "production decisions change"
+    ],
+    "misconception": "A higher retail price does not automatically improve farmers' income.",
+    "extension": "Evaluate an intervention using producer income, affordability and environmental outcomes."
+  },
+  {
+    "id": "g-f-4",
+    "detail": "Diverse crops can reduce reliance on one harvest; storage and transport reduce some losses. Fortification addresses nutrient deficiency but not every cause of food insecurity. Resilience depends on access to inputs and markets.",
+    "flow": [
+      "Crop diversity increases",
+      "vulnerability to one pest falls",
+      "harvest stability may improve"
+    ],
+    "misconception": "Higher yield is not a sufficient measure of sustainable agriculture.",
+    "extension": "Compare dietary interventions and production interventions against distinct food-security dimensions."
+  },
+  {
+    "id": "g-g-1",
+    "detail": "Central locations often offer accessibility and high demand; competing uses bid for land. Multiple employment centres, zoning and topography complicate concentric models. Urban hierarchies reflect functions as well as size.",
+    "flow": [
+      "Accessibility increases",
+      "demand for land rises",
+      "competing bids increase",
+      "land use changes"
+    ],
+    "misconception": "All cities do not conform to one concentric model.",
+    "extension": "Explain where a bid-rent model is useful and why Hong Kong's terrain and rail corridors matter."
+  },
+  {
+    "id": "g-g-2",
+    "detail": "Agglomeration creates shared labour and supplier markets; congestion and high rents create diseconomies. Regeneration may improve buildings while displacing residents. Suburbanisation changes commuting patterns.",
+    "flow": [
+      "Firm clustering",
+      "shared services and labour",
+      "productivity gains",
+      "further clustering"
+    ],
+    "misconception": "Regeneration is not necessarily socially inclusive.",
+    "extension": "Compare changes in housing affordability and access before and after redevelopment."
+  },
+  {
+    "id": "g-g-3",
+    "detail": "Dark surfaces absorb radiation, heat storage delays night cooling and reduced vegetation limits evapotranspiration. Heat exposure interacts with housing, work and age. Impermeable surfaces also speed runoff.",
+    "flow": [
+      "Vegetation removed",
+      "evapotranspiration declines",
+      "sensible heating rises",
+      "local heat exposure increases"
+    ],
+    "misconception": "A citywide annual mean cannot measure neighbourhood heat-island intensity.",
+    "extension": "Design a paired urban temperature survey controlling for time, shade and weather."
+  },
+  {
+    "id": "g-g-4",
+    "detail": "Compact mixed-use areas can shorten trips when services are accessible. Green infrastructure stores water and cools neighbourhoods. Benefits depend on maintenance, affordable housing and actual travel behaviour.",
+    "flow": [
+      "Transit access improves",
+      "car dependence may fall",
+      "emissions and road demand may decline"
+    ],
+    "misconception": "Density alone does not guarantee sustainable travel.",
+    "extension": "Evaluate a transport and green-space strategy using accessibility, emissions and affordability."
+  },
+  {
+    "id": "g-pop-1",
+    "detail": "Arithmetic density divides total population by total area, masking uninhabitable land. Physiological density relates population to arable land. Distribution depends on physical constraints and changing opportunities.",
+    "flow": [
+      "Transport links improve",
+      "access to jobs and services rises",
+      "migration attraction grows",
+      "population concentrates"
+    ],
+    "misconception": "A high national density need not mean every region is crowded.",
+    "extension": "Compare national density with a regional map and explain a limitation of each."
+  },
+  {
+    "id": "g-pop-2",
+    "detail": "Population change = births − deaths + immigration − emigration. Fertility is births per woman over reproductive ages, not the crude birth rate. Age structure can sustain population growth after fertility falls.",
+    "flow": [
+      "Mortality falls",
+      "more children survive",
+      "reproductive-age cohort grows",
+      "population momentum persists"
+    ],
+    "misconception": "Below-replacement fertility does not imply immediate population decline.",
+    "extension": "Explain why demographic transition trajectories differ when migration and age structure are considered."
+  },
+  {
+    "id": "g-pop-3",
+    "detail": "Age dependency is calculated from age groups, not employment status. Ageing increases some care needs but older people also work and provide support. Policies interact with housing, childcare and labour markets.",
+    "flow": [
+      "Older share rises",
+      "care and pension demand changes",
+      "fiscal and labour responses required"
+    ],
+    "misconception": "Every working-age person is not employed and every older person is not dependent.",
+    "extension": "Evaluate pronatalism and migration using time lags, rights and labour-force outcomes."
+  },
+  {
+    "id": "g-climate-1",
+    "detail": "The greenhouse effect operates through infrared absorption and emission; albedo changes incoming shortwave absorption. Volcanic sulphate aerosols can temporarily cool the surface. Feedback amplifies or dampens an initial forcing, rather than acting as an independent initial cause.",
+    "flow": [
+      "Warming",
+      "ice cover decreases",
+      "albedo decreases",
+      "absorbed shortwave increases",
+      "further warming"
+    ],
+    "misconception": "Positive feedback means reinforcement, not a beneficial outcome.",
+    "extension": "Distinguish an initial forcing from feedback and explain why methane release from thawing permafrost can reinforce warming."
+  },
+  {
+    "id": "g-climate-2",
+    "detail": "Risk combines hazard, exposure and vulnerability. Sea-level rise raises coastal flood probability; saline intrusion can affect groundwater. Adaptive capacity varies within countries through wealth, institutions and access to services.",
+    "flow": [
+      "Sea level rises",
+      "storm-surge reach increases",
+      "exposed assets threatened",
+      "unequal losses"
+    ],
+    "misconception": "A hazard map is not a vulnerability map.",
+    "extension": "Compare coastal and heat risks using exposure, sensitivity and adaptive capacity."
+  },
+  {
+    "id": "g-climate-3",
+    "detail": "Mitigation changes emissions and removals; adaptation changes exposure or vulnerability. Some actions do both, such as urban greening, but benefits vary by location. Maladaptation can shift risks to others.",
+    "flow": [
+      "Emissions reduced",
+      "atmospheric additions slow",
+      "future forcing lower than baseline"
+    ],
+    "misconception": "Adaptation alone cannot eliminate future global warming.",
+    "extension": "Compare mitigation and adaptation by time scale, finance, equity and avoided damage."
+  },
+  {
+    "id": "g-res-1",
+    "detail": "Total consumption depends on population and consumption per person. Material footprints attribute upstream extraction to final demand, including imports. Efficiency may reduce resource use per service but demand may grow.",
+    "flow": [
+      "Income grows",
+      "consumption patterns change",
+      "resource demand rises",
+      "trade and extraction respond"
+    ],
+    "misconception": "Lower resource intensity does not necessarily reduce total resource use.",
+    "extension": "Compare territorial and consumption-based measures to explain outsourced impacts."
+  },
+  {
+    "id": "g-res-2",
+    "detail": "Resource extraction affects ecosystems and communities; water and energy inputs are linked to food production. A policy solving one shortage may worsen another, such as energy-intensive desalination.",
+    "flow": [
+      "Water scarcity",
+      "desalination expands",
+      "electricity demand rises",
+      "energy and emission trade-offs"
+    ],
+    "misconception": "A technological solution does not remove all environmental costs.",
+    "extension": "Evaluate a nexus intervention with indicators for all three resource systems."
+  },
+  {
+    "id": "g-res-3",
+    "detail": "Prevention and durability reduce material throughput before recycling. Recovery rates depend on contamination, collection and markets. Rebound occurs when efficiency lowers costs and increases use.",
+    "flow": [
+      "Repair and reuse increase",
+      "product lifetime rises",
+      "replacement demand falls",
+      "virgin material demand may fall"
+    ],
+    "misconception": "Recycling is not equivalent to a fully circular economy.",
+    "extension": "Compare prevention, repair and recycling using lifecycle evidence."
+  },
+  {
+    "id": "g-power-1",
+    "detail": "Power includes military capacity, finance, rule-setting and cultural attraction. Different indicators capture different dimensions. International institutions can constrain or enable state choices; power changes with scale.",
+    "flow": [
+      "Financial influence",
+      "lending and investment conditions",
+      "policy choices shaped",
+      "development outcomes vary"
+    ],
+    "misconception": "GDP ranking alone is not a complete measure of geopolitical power.",
+    "extension": "Compare two indicators of power and explain how their rankings can differ."
+  },
+  {
+    "id": "g-power-2",
+    "detail": "Global production networks allocate functions across places; headquarters, assembly and logistics capture different value. Foreign direct investment differs from portfolio flows; remittances link migrant households to origin regions.",
+    "flow": [
+      "Firm relocates production",
+      "jobs and supplier links develop",
+      "wages and profits distributed",
+      "local multiplier varies"
+    ],
+    "misconception": "More trade does not guarantee equal gains across a network.",
+    "extension": "Analyse a production network using nodes, flows and the distribution of value."
+  },
+  {
+    "id": "g-power-3",
+    "detail": "Transport costs and digital access affect connectivity, but borders, regulation and language remain important. Network hubs benefit from many connections; peripheral nodes may remain dependent.",
+    "flow": [
+      "Infrastructure improves",
+      "travel and transaction costs fall",
+      "flows concentrate at hubs",
+      "accessibility changes unevenly"
+    ],
+    "misconception": "Distance is not irrelevant in a digitally connected economy.",
+    "extension": "Evaluate connectivity using actual access, affordability, regulation and network centrality."
+  },
+  {
+    "id": "g-dev-1",
+    "detail": "HDI combines life expectancy, education and income using normalised dimensions. Inequality-adjusted measures can reveal distributional losses. Growth may finance services, but public policy shapes conversion into capabilities.",
+    "flow": [
+      "Investment creates income",
+      "tax and household resources increase",
+      "services may improve",
+      "capabilities expand"
+    ],
+    "misconception": "Economic growth and human development are not synonyms.",
+    "extension": "Evaluate development using multiple indicators and distributional evidence."
+  },
+  {
+    "id": "g-dev-2",
+    "detail": "Cultural diffusion occurs through migration, media and trade. Hybridisation combines influences, while resistance and localisation preserve or transform practices. Power shapes whose products and languages circulate.",
+    "flow": [
+      "Media networks expand",
+      "cultural influences spread",
+      "local adaptation or resistance",
+      "hybrid practices emerge"
+    ],
+    "misconception": "Globalisation does not inevitably erase cultural difference.",
+    "extension": "Compare evidence of homogenisation and hybridisation in the same place."
+  },
+  {
+    "id": "g-dev-3",
+    "detail": "Local responses include community enterprises, sourcing rules and cultural preservation. Their effectiveness depends on finance, bargaining power and institutional support. Global connections may provide resources for local agency.",
+    "flow": [
+      "Community organisation",
+      "bargaining capacity rises",
+      "local decision influence grows",
+      "benefits may be retained"
+    ],
+    "misconception": "Localisation is not necessarily isolation from global markets.",
+    "extension": "Evaluate a local response using control, access to markets and distribution of benefits."
+  },
+  {
+    "id": "g-risk-1",
+    "detail": "Specialised networks reduce some costs but transmit shocks. Concentrated suppliers and just-in-time inventories can amplify disruptions. Diversification and stocks reduce dependence at a cost.",
+    "flow": [
+      "Supplier disruption",
+      "input shortage",
+      "production delays",
+      "downstream price and availability changes"
+    ],
+    "misconception": "Efficiency and resilience are not always aligned.",
+    "extension": "Evaluate diversification against cost, lead time and concentration risk."
+  },
+  {
+    "id": "g-risk-2",
+    "detail": "Consumption-based accounting allocates embodied emissions to final users. Trade can shift extraction and pollution geographically; invasive species can travel through transport networks. Attribution depends on system boundaries.",
+    "flow": [
+      "Consumption demand rises",
+      "production expands abroad",
+      "emissions occur at producer",
+      "embodied impacts cross borders"
+    ],
+    "misconception": "Territorial emissions reductions do not necessarily imply lower consumption emissions.",
+    "extension": "Compare territorial and consumption accounts and explain how they inform responsibility."
+  },
+  {
+    "id": "g-risk-3",
+    "detail": "Redundancy provides alternatives when nodes fail; diversification reduces dependence on correlated hazards. International cooperation shares resources and information, but access and governance shape benefits.",
+    "flow": [
+      "Alternative suppliers available",
+      "disruption affects fewer inputs",
+      "recovery time may fall"
+    ],
+    "misconception": "Diversification does not eliminate correlated global risks.",
+    "extension": "Evaluate resilience with recovery time, redundancy, cost and equity."
+  }
+]
