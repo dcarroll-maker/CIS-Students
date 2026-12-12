@@ -1,0 +1,358 @@
+[
+  {
+    "id": "e-1-1",
+    "detail": "Values influence which costs and benefits count. A dam can be judged by electricity supply, biodiversity loss or displacement; evidence can constrain factual claims without resolving value disagreements.",
+    "flow": [
+      "Values and interests",
+      "priorities differ",
+      "evidence interpreted",
+      "decisions diverge"
+    ],
+    "misconception": "Not everyone belongs to one fixed environmental perspective.",
+    "extension": "Compare the ethical, economic and legal grounds for two stakeholder decisions."
+  },
+  {
+    "id": "e-1-2",
+    "detail": "Open systems exchange matter and energy; closed systems exchange energy but not matter. Boundaries are chosen for the investigation. A stock changes when inflows differ from outflows; feedback may include delays and thresholds.",
+    "flow": [
+      "Stock increases",
+      "resource competition rises",
+      "growth rate falls",
+      "stock stabilises"
+    ],
+    "misconception": "Balancing feedback does not necessarily restore the original state immediately.",
+    "extension": "Draw a stock-and-flow model and distinguish feedback loops from linear chains."
+  },
+  {
+    "id": "e-1-3",
+    "detail": "Sustainability indicators address different dimensions: emissions measure a pressure, biodiversity measures ecological state, and access measures social outcomes. Trade may externalise impacts. Compare indicators rather than relying on one score.",
+    "flow": [
+      "Consumption rises",
+      "ecological demand increases",
+      "biocapacity exceeded",
+      "natural capital may decline"
+    ],
+    "misconception": "A single indicator cannot establish sustainability.",
+    "extension": "Assess indicator validity, system boundaries and intergenerational equity."
+  },
+  {
+    "id": "e-2-1",
+    "detail": "Population size changes through births, deaths and migration. Density-dependent factors often intensify as population rises. Quadrat estimates depend on representative sampling; mark–recapture assumes adequate mixing, no mark loss and limited population change.",
+    "flow": [
+      "Density rises",
+      "competition intensifies",
+      "per capita growth falls",
+      "population growth slows"
+    ],
+    "misconception": "Carrying capacity can change over time.",
+    "extension": "Evaluate mark–recapture assumptions and how violated assumptions bias estimates."
+  },
+  {
+    "id": "e-2-2",
+    "detail": "GPP measures the energy fixed by producers; NPP subtracts producer respiration. Consumers ingest only some biomass, assimilate a fraction and respire part of that. Transfer efficiency = production at next level / production at previous level × 100.",
+    "flow": [
+      "Solar energy",
+      "GPP",
+      "respiration loss and NPP",
+      "consumer production and heat"
+    ],
+    "misconception": "Energy flows through ecosystems; nutrients cycle.",
+    "extension": "Compare pyramids of energy, biomass and numbers, including an inverted biomass pyramid."
+  },
+  {
+    "id": "e-2-3",
+    "detail": "Photosynthesis transfers atmospheric carbon into organic stores. Respiration and decomposition return carbon; burial can store it over long periods. Nitrogen fixation makes atmospheric nitrogen available to organisms; nitrification and denitrification transform nitrogen compounds.",
+    "flow": [
+      "Fossil fuel combustion",
+      "atmospheric carbon increases",
+      "radiative forcing rises",
+      "climate changes"
+    ],
+    "misconception": "A carbon store is not necessarily a sink: net flux determines sink status.",
+    "extension": "Calculate net stock change from inputs and outputs, then evaluate the time scale of storage."
+  },
+  {
+    "id": "e-2-4",
+    "detail": "Temperature influences metabolic rates and water availability constrains plant growth. Latitude, elevation and atmospheric circulation affect climate. A biome's typical vegetation reflects long-term climate, but soils, disturbance and land use modify the pattern.",
+    "flow": [
+      "Latitude and circulation",
+      "temperature and rainfall regime",
+      "plant constraints",
+      "biome distribution"
+    ],
+    "misconception": "A biome boundary is not a sharp universal line.",
+    "extension": "Explain why fundamental climatic suitability differs from actual species distribution."
+  },
+  {
+    "id": "e-2-5",
+    "detail": "Pioneer organisms can alter substrate conditions; litter and weathering promote soil development. Secondary succession begins with soil or biological legacies. Community composition may shift nonlinearly and disturbances can reset or redirect pathways.",
+    "flow": [
+      "Colonisation",
+      "organic matter accumulates",
+      "substrate conditions change",
+      "new species establish"
+    ],
+    "misconception": "Succession does not inevitably reach one fixed climax community.",
+    "extension": "Compare facilitation, tolerance and inhibition as possible mechanisms; evaluate chronosequence evidence."
+  },
+  {
+    "id": "e-3-1",
+    "detail": "Species richness counts species; evenness measures abundance distribution. Genetic variation arises by mutation and recombination. Selection changes frequencies of heritable traits over generations; drift can be strong in small populations.",
+    "flow": [
+      "Heritable variation",
+      "differential survival and reproduction",
+      "allele frequencies change",
+      "population evolves"
+    ],
+    "misconception": "Individuals do not evolve genetically during their lifetime through natural selection.",
+    "extension": "Compare genetic drift and selection; explain how isolation can contribute to speciation."
+  },
+  {
+    "id": "e-3-2",
+    "detail": "Habitat edges alter light, wind and predation; isolated patches reduce dispersal and gene flow. Invasive organisms can alter food webs, compete or introduce pathogens. Multiple pressures can act together.",
+    "flow": [
+      "Habitat fragmented",
+      "movement and gene flow decline",
+      "populations become isolated",
+      "extinction risk may rise"
+    ],
+    "misconception": "Species richness alone can hide a decline in native species.",
+    "extension": "Evaluate a fragmentation study using patch size, connectivity and sampling effort."
+  },
+  {
+    "id": "e-3-3",
+    "detail": "Protected areas maintain habitats; corridors can reconnect populations. Captive breeding may support reintroduction but requires suitable habitat and genetic management. Monitoring should compare ecological outcomes and social effects.",
+    "flow": [
+      "Habitat protected",
+      "disturbance decreases",
+      "survival and reproduction may improve",
+      "population recovery monitored"
+    ],
+    "misconception": "Protected area designation does not prove effective conservation.",
+    "extension": "Compare conservation strategies using population viability, costs and community rights."
+  },
+  {
+    "id": "e-4-1",
+    "detail": "The water cycle links precipitation, interception, infiltration, runoff, evapotranspiration and groundwater flow. Residence times differ; abstraction can exceed recharge despite global water cycling. A catchment budget includes storage change.",
+    "flow": [
+      "Surface sealing",
+      "infiltration decreases",
+      "rapid runoff increases",
+      "recharge may decline"
+    ],
+    "misconception": "Renewable water can be locally depleted.",
+    "extension": "Apply a water balance to a catchment and identify unmeasured flows and uncertainty."
+  },
+  {
+    "id": "e-4-2",
+    "detail": "Water scarcity can reflect insufficient infrastructure or limited physical supply. Reuse treats wastewater for intended uses; desalination removes salts but produces concentrated brine. Allocation must maintain ecosystem flows and equitable access.",
+    "flow": [
+      "Supply shortage",
+      "alternative supply developed",
+      "reliability increases",
+      "energy and cost trade-offs emerge"
+    ],
+    "misconception": "More water produced does not automatically mean affordable access.",
+    "extension": "Evaluate reuse and desalination through economic, legal and ecological lenses."
+  },
+  {
+    "id": "e-4-3",
+    "detail": "Fishery yield depends on stock size, recruitment and mortality. Maximum sustainable yield is model-dependent; uncertainty and ecosystem interactions favour precaution. Aquaculture substitutes some capture but may depend on feed and waste management.",
+    "flow": [
+      "Harvest exceeds recruitment and growth",
+      "stock falls",
+      "breeding capacity may decline",
+      "future catch threatened"
+    ],
+    "misconception": "A high current catch is not proof of sustainable yield.",
+    "extension": "Compare harvest control rules and aquaculture using stock, bycatch and feed indicators."
+  },
+  {
+    "id": "e-4-4",
+    "detail": "Nutrient enrichment can increase primary production. When organic biomass decomposes, microbes use oxygen; hypoxia can affect aquatic animals. BOD is oxygen demand under a specified test, not the same as dissolved oxygen concentration.",
+    "flow": [
+      "Nutrient loading rises",
+      "algal biomass increases",
+      "decomposition increases",
+      "dissolved oxygen falls"
+    ],
+    "misconception": "Algae do not simply consume oxygen continuously; photosynthesis can increase daytime oxygen.",
+    "extension": "Evaluate point-source and diffuse nutrient controls using upstream–downstream data and confounding factors."
+  },
+  {
+    "id": "e-5-1",
+    "detail": "Soil horizons develop through weathering, organic inputs and movement of materials. Texture affects water retention, structure affects pores, and organic matter supports aggregation and nutrient cycling. Erosion depends on rainfall, slope, cover and management.",
+    "flow": [
+      "Vegetation removed",
+      "raindrop impact and runoff rise",
+      "topsoil lost",
+      "fertility may decline"
+    ],
+    "misconception": "Soil formation does not necessarily keep pace with erosion.",
+    "extension": "Design an erosion investigation controlling slope and rainfall, and evaluate scale."
+  },
+  {
+    "id": "e-5-2",
+    "detail": "Crop production depends on light, nutrients, water and temperature. Monoculture can simplify management but increases some pest risks. Rotations, agroforestry and integrated pest management offer trade-offs in yields, labour and biodiversity.",
+    "flow": [
+      "Repeated crop",
+      "pest or nutrient pressures accumulate",
+      "inputs may increase",
+      "environmental impacts change"
+    ],
+    "misconception": "Organic farming is not automatically more sustainable under every metric.",
+    "extension": "Compare yields per hectare, nutrient losses and life-cycle impacts."
+  },
+  {
+    "id": "e-6-1",
+    "detail": "Shortwave radiation is partly reflected and absorbed; the surface emits infrared radiation. Atmospheric gases absorb and emit at selected wavelengths. Heat moves through sensible heat, latent heat and radiation. Atmospheric circulation redistributes energy.",
+    "flow": [
+      "Surface absorbs solar energy",
+      "infrared emission",
+      "greenhouse gas absorption and re-emission",
+      "energy balance adjusts"
+    ],
+    "misconception": "Greenhouse warming is not caused by the ozone hole.",
+    "extension": "Explain latent heat transfer and contrast radiative forcing with temperature response."
+  },
+  {
+    "id": "e-6-2",
+    "detail": "Anthropogenic greenhouse gases alter the radiative balance. Feedbacks affect response: reduced ice lowers albedo and water vapour can amplify warming. Volcanic aerosols and orbital changes act over different time scales.",
+    "flow": [
+      "Initial warming",
+      "ice retreats",
+      "reflectivity falls",
+      "absorption rises",
+      "further warming"
+    ],
+    "misconception": "Weather variability does not refute long-term climate change.",
+    "extension": "Compare short volcanic forcing with orbital variability and human emissions, using relevant time scales."
+  },
+  {
+    "id": "e-6-3",
+    "detail": "Mitigation reduces net emissions; adaptation reduces exposure or vulnerability. Carbon storage depends on permanence and additionality. Adaptation can transfer risks or create lock-in, so evaluate benefits across groups and time.",
+    "flow": [
+      "Emissions reduced",
+      "atmospheric accumulation slows",
+      "future forcing reduced relative to baseline"
+    ],
+    "misconception": "Carbon offsets do not automatically cancel fossil emissions permanently.",
+    "extension": "Evaluate a mitigation strategy using additionality, leakage, permanence and justice."
+  },
+  {
+    "id": "e-6-4",
+    "detail": "Stratospheric ozone absorbs UV. Chlorine and bromine radicals from some long-lived chemicals catalyse ozone destruction. Polar stratospheric clouds and seasonal sunlight can promote rapid ozone loss; recovery takes decades.",
+    "flow": [
+      "Controlled chemicals reduced",
+      "halogen input declines slowly",
+      "ozone destruction pressure eases"
+    ],
+    "misconception": "Ozone depletion and climate warming are different processes with some interactions.",
+    "extension": "Explain why atmospheric lifetimes and international compliance affect recovery."
+  },
+  {
+    "id": "e-7-1",
+    "detail": "Renewable resource flows can replenish stocks only within ecological limits. Natural capital provides services; depletion may reduce future flows. Resource availability depends on technology, prices and accessibility as well as physical stocks.",
+    "flow": [
+      "Extraction exceeds regeneration",
+      "natural capital falls",
+      "future service flow declines"
+    ],
+    "misconception": "A renewable resource is not necessarily sustainably managed.",
+    "extension": "Evaluate resource accounting using stocks, flows and substitutability."
+  },
+  {
+    "id": "e-7-2",
+    "detail": "Energy systems must match supply and demand. Variable renewables require flexibility, storage, interconnection or demand management. Lifecycle emissions include construction and supply chains, not only operation.",
+    "flow": [
+      "Renewables expand",
+      "variable output increases",
+      "grid flexibility needed",
+      "reliability depends on system design"
+    ],
+    "misconception": "Installed generating capacity is not the same as annual electricity generation.",
+    "extension": "Compare capacity factor, dispatchability, lifecycle emissions and affordability."
+  },
+  {
+    "id": "e-7-3",
+    "detail": "Waste prevention avoids upstream extraction and processing. Recycling retains materials but requires collection and processing. Landfills may release methane and leachate; energy recovery requires emissions control.",
+    "flow": [
+      "Product reuse increases",
+      "disposal demand falls",
+      "collection and treatment pressures may fall"
+    ],
+    "misconception": "A falling disposal rate does not prove total waste generation fell.",
+    "extension": "Compare waste interventions with lifecycle boundaries and distributional costs."
+  },
+  {
+    "id": "e-8-1",
+    "detail": "Population pyramids reveal age and sex structure. Fertility, mortality and migration drive population change. Ageing and momentum affect service needs; demographic transition is a simplified model rather than a universal path.",
+    "flow": [
+      "Mortality falls",
+      "surviving cohorts grow",
+      "births remain numerous",
+      "momentum continues"
+    ],
+    "misconception": "A fertility rate is not the annual population growth rate.",
+    "extension": "Compare age dependency with actual economic dependency and evaluate population projections."
+  },
+  {
+    "id": "e-8-2",
+    "detail": "Urban metabolism traces inputs of water, energy and materials and outputs of wastes. Compactness can shorten trips, but affordability and accessibility matter. Green infrastructure supports cooling, infiltration and ecosystem services.",
+    "flow": [
+      "Green space increases",
+      "shade and evapotranspiration rise",
+      "local heat exposure may fall"
+    ],
+    "misconception": "A dense city is not automatically sustainable.",
+    "extension": "Evaluate urban metabolism across neighbourhood and city scales using per capita and total flows."
+  },
+  {
+    "id": "e-8-3",
+    "detail": "Primary pollutants are emitted directly; secondary pollutants form through reactions. Inversions restrict dispersion; wind and topography affect concentration. Exposure differs from emissions and depends on time spent in locations.",
+    "flow": [
+      "Inversion develops",
+      "vertical mixing weakens",
+      "pollutants accumulate",
+      "exposure risk rises"
+    ],
+    "misconception": "Emissions and measured ambient concentration are not interchangeable.",
+    "extension": "Assess pollution controls using meteorology, exposure monitoring and economic incentives."
+  },
+  {
+    "id": "e-law-1",
+    "detail": "Legal standards specify obligations and enforcement; liability can allocate responsibility for damage. International treaties depend on national implementation and reporting. Compliance indicators differ from environmental outcomes.",
+    "flow": [
+      "Standard enacted",
+      "monitoring detects breaches",
+      "enforcement changes incentives",
+      "pollution may fall"
+    ],
+    "misconception": "Ratification does not guarantee implementation.",
+    "extension": "Compare regulatory design, compliance evidence, jurisdiction and environmental outcomes."
+  },
+  {
+    "id": "e-econ-1",
+    "detail": "A negative externality creates a gap between private and social cost. Taxes increase private costs, permits cap an activity, subsidies reward alternatives. Valuation and distributional impacts require scrutiny.",
+    "flow": [
+      "Pollution tax imposed",
+      "marginal private cost rises",
+      "abatement incentives increase",
+      "pollution may fall"
+    ],
+    "misconception": "A tax does not guarantee the exact target quantity without information about responses.",
+    "extension": "Compare a tax and cap using uncertainty, marginal abatement costs and equity."
+  },
+  {
+    "id": "e-eth-1",
+    "detail": "Intrinsic value differs from instrumental value. Environmental justice concerns distribution, recognition and procedural participation. Conflicting rights and duties cannot always be resolved by a monetary calculation.",
+    "flow": [
+      "Competing values identified",
+      "affected groups heard",
+      "trade-offs assessed",
+      "reasoned decision"
+    ],
+    "misconception": "Scientific evidence alone cannot determine what ought to be done.",
+    "extension": "Evaluate the same policy using ecocentric, anthropocentric and justice-based reasoning."
+  }
+]
