@@ -1,0 +1,164 @@
+[
+  {
+    "id": "hk-ageing",
+    "title": "Hong Kong population ageing",
+    "topics": [
+      "g-pop",
+      "e-8"
+    ],
+    "place": "Hong Kong SAR · 2011–2021",
+    "coords": [
+      22.32,
+      114.17
+    ],
+    "evidence": "The 2021 census reports the share aged 65+ increased from 13% in 2011 to 20% in 2021.",
+    "reasoning": "Low fertility, longer survival and cohort ageing alter the balance of age groups. Migration also affects the working-age population.",
+    "stakeholders": "Older residents, carers, employers, health providers and government have different needs and budgets.",
+    "management": "Compare accessible transport, preventive health, care provision and labour-market responses; these are evaluation options, not claims about measured policy effectiveness.",
+    "limit": "Age shares do not measure actual economic dependency or the quality of care.",
+    "source": "https://www.info.gov.hk/gia/general/202202/28/P2022022800462p.htm",
+    "checked": "2026-12-12",
+    "chart": {
+      "labels": [
+        "2011",
+        "2021"
+      ],
+      "values": [
+        13,
+        20
+      ],
+      "unit": "Population aged 65+ (%)"
+    }
+  },
+  {
+    "id": "thames-barrier",
+    "title": "Thames Estuary flood defences",
+    "topics": [
+      "g-a",
+      "g-climate",
+      "g-g"
+    ],
+    "place": "London, UK · 2024 assessment",
+    "coords": [
+      51.5,
+      0.04
+    ],
+    "evidence": "The Environment Agency reported in 2024 that the barrier and wider estuary defences protect 125 km² of central London, including 1.42 million people.",
+    "reasoning": "A movable barrier restricts tidal surge propagation; walls and embankments complement it. Rising sea level changes the frequency and severity of potential flooding.",
+    "stakeholders": "Residents, businesses, navigation operators and public authorities face different benefits and costs.",
+    "management": "Operate and maintain the barrier alongside estuary-wide defences and long-term adaptation planning.",
+    "limit": "Protected population is not a measured number of lives saved; residual risk and maintenance remain important.",
+    "source": "https://www.gov.uk/government/news/the-thames-barrier-protecting-london-and-the-thames-estuary-for-40-years",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "bangladesh-coastal",
+    "title": "Bangladesh coastal disaster resilience",
+    "topics": [
+      "g-a",
+      "g-climate",
+      "g-d",
+      "g-risk"
+    ],
+    "place": "Bangladesh coastal region · 2022 programme report",
+    "coords": [
+      22.3,
+      90.7
+    ],
+    "evidence": "A 2022 World Bank report describes a national estimate of more than 7,000 multipurpose shelters needed by 2025 across 19 coastal districts.",
+    "reasoning": "Storm surges and cyclones threaten exposed low-lying settlements. Shelters and evacuation routes can reduce exposure during events; embankments and warning systems complement them.",
+    "stakeholders": "Coastal households, schools, local authorities and emergency agencies; mobility and accessibility affect who can evacuate.",
+    "management": "Combine shelters, preparedness, warnings and embankments; evaluate access for people who cannot travel easily.",
+    "limit": "The shelter figure is an estimated requirement, not the number completed or a mortality outcome.",
+    "source": "https://www.worldbank.org/en/results/2022/08/29/shelter-from-the-storm-protecting-bangladesh-s-coastal-communities-from-natural-disasters",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "china-ev",
+    "title": "China electric vehicle transition",
+    "topics": [
+      "g-res",
+      "g-power",
+      "g-risk",
+      "e-7",
+      "e-econ"
+    ],
+    "place": "China · 2024 sales",
+    "coords": [
+      35,
+      104
+    ],
+    "evidence": "IEA's Global EV Outlook 2025 reports more than 11 million electric cars sold in China in 2024, nearly half of national car sales.",
+    "reasoning": "Manufacturing scale and charging infrastructure can enable adoption. Operational emissions depend on the electricity mix; extraction and battery production create upstream impacts.",
+    "stakeholders": "Drivers, manufacturers, electricity suppliers, mineral producers and regulators.",
+    "management": "Compare charging infrastructure, purchase incentives and electricity decarbonisation as complementary policy approaches.",
+    "limit": "Sales are a flow, not fleet share; environmental benefits depend on lifecycle emissions and displaced journeys.",
+    "source": "https://www.iea.org/reports/global-ev-outlook-2025/executive-summary/",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "vietnam-development",
+    "title": "Viet Nam poverty and development",
+    "topics": [
+      "g-pop",
+      "g-dev",
+      "g-power"
+    ],
+    "place": "Viet Nam · 2010–2020",
+    "coords": [
+      16.2,
+      107.8
+    ],
+    "evidence": "The World Bank's 2022 assessment reports poverty at its then lower-middle-income threshold of $3.20/day (2011 PPP) fell from 16.8% to 5% between 2010 and 2020.",
+    "reasoning": "Employment and incomes may improve access to goods and services; fiscal policy and public provision influence how gains translate into wellbeing.",
+    "stakeholders": "Workers, rural households, firms and public service providers; opportunities differ by location and skills.",
+    "management": "The assessment highlights inclusive fiscal policy and investment in human capabilities as routes to address remaining poverty.",
+    "limit": "This historical poverty line is not the current international threshold; poverty reduction alone does not establish equality or the cause of the improvement.",
+    "source": "https://www.worldbank.org/en/country/vietnam/publication/2022-vietnam-poverty-and-equity-assessment-report",
+    "checked": "2026-12-12",
+    "chart": {
+      "labels": [
+        "2010",
+        "2020"
+      ],
+      "values": [
+        16.8,
+        5
+      ],
+      "unit": "Poverty rate at historical threshold (%)"
+    }
+  },
+  {
+    "id": "global-protection",
+    "title": "Global protected-area coverage",
+    "topics": [
+      "g-b",
+      "e-3",
+      "e-law",
+      "e-eth"
+    ],
+    "place": "Global · Protected Planet 2024",
+    "coords": null,
+    "evidence": "UNEP's 2024 release reports documented protection or conservation of 17.6% of land and inland water and 8.4% of ocean and coastal areas.",
+    "reasoning": "Designation can limit some damaging activities, but connectivity, enforcement and ecological representativeness determine outcomes.",
+    "stakeholders": "Governments, Indigenous peoples, local communities, conservation groups and resource users.",
+    "management": "Assess protected areas alongside other effective area-based conservation measures, with rights and monitoring.",
+    "limit": "Area coverage is not equivalent to effective management or species recovery.",
+    "source": "https://www.unep.org/news-and-stories/press-release/world-must-act-faster-protect-30-planet-2030",
+    "checked": "2026-12-12",
+    "chart": {
+      "labels": [
+        "Land/inland water",
+        "Ocean/coastal"
+      ],
+      "values": [
+        17.6,
+        8.4
+      ],
+      "unit": "Documented coverage (%)"
+    }
+  }
+]
