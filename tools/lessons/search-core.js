@@ -10,6 +10,7 @@ function inferredTopics(text,units){return units.filter(u=>{try{return new RegEx
 function build(d,C,R){
 const units=d.content?.units||[],out=[],seen=new Set(),byId=new Map(units.map(u=>[u.id,u]));
 function add(r){if(!r.title||!r.href||!types.includes(r.type)||!r.subjects.length)return;const key=r.type+"|"+r.href+"|"+normal(r.title);if(seen.has(key))return;seen.add(key);out.push({...r,topics:[...new Set(r.topics||[])].filter(x=>byId.has(x)),text:String(r.text||""),level:r.level||"All"})}
+for(const r of d.curriculum||[]){const u=byId.get(r.topic);if(!u||!C.validId(r.id))continue;add({type:"Topic review",title:r.title,text:r.notes+" "+r.term+" "+r.definition,subjects:[u.subject],topics:[r.topic],level:r.level,href:path("tools/lessons/curriculum.html",{subject:u.subject,topic:r.topic,level:r.level==="HL"?"HL":"SL"},r.id)})}
 const context=(subject,topic,level)=>({subject,topic,level:level==="HL"?"HL":level==="SL"?"SL":""});
 for(const u of units){const c=context(u.subject,u.id,u.level);add({type:"Topic review",title:u.label,text:u.prompt,subjects:[u.subject],topics:[u.id],level:u.level,href:path("tools/study/index.html",c)});
 for(const t of u.terms||[])add({type:"Key term",title:t.term,text:t.definition,subjects:[u.subject],topics:[u.id],level:u.level,href:path("tools/study/index.html",{...c,term:t.term,activity:"cards"})})}
