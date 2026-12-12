@@ -1,0 +1,747 @@
+{
+  "version": 1,
+  "source": "Geography: IB Geography guide (first assessment 2019), pp. 28–51. ESS: checked the 2026 guide's course and assessment structure; individual numbered understandings, practical skills and HL extensions still require teacher review.",
+  "strands": [
+    {
+      "id": "g-a-1",
+      "topic": "g-a",
+      "title": "Basin processes",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-a-2",
+      "topic": "g-a",
+      "title": "Flood risk and mitigation",
+      "level": "SL/HL",
+      "requirements": [
+        "Two contrasting detailed examples of drainage-basin flood mitigation"
+      ]
+    },
+    {
+      "id": "g-a-3",
+      "topic": "g-a",
+      "title": "Scarcity and pollution",
+      "level": "SL/HL",
+      "requirements": [
+        "Detailed examples of agricultural water-quality issues and different stakeholders",
+        "One internationally shared water resource conflict and attempts at resolution"
+      ]
+    },
+    {
+      "id": "g-a-4",
+      "topic": "g-a",
+      "title": "Water governance",
+      "level": "SL/HL",
+      "requirements": [
+        "One contemporary major drainage-basin dam expansion",
+        "One recent integrated drainage-basin management plan",
+        "One wetland and future management possibilities"
+      ]
+    },
+    {
+      "id": "g-b-1",
+      "topic": "g-b",
+      "title": "Ocean and atmosphere",
+      "level": "SL/HL",
+      "requirements": [
+        "Detailed examples of El Niño and La Niña impacts",
+        "One hurricane and impacts on coastal places and people"
+      ]
+    },
+    {
+      "id": "g-b-2",
+      "topic": "g-b",
+      "title": "Coastal processes",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-b-3",
+      "topic": "g-b",
+      "title": "Coastal management",
+      "level": "SL/HL",
+      "requirements": [
+        "One coastal management decision-making case with actor perspectives",
+        "One conflicting coastal land-use case and stakeholder outcomes",
+        "Detailed examples of both coral reef and mangrove management"
+      ]
+    },
+    {
+      "id": "g-b-4",
+      "topic": "g-b",
+      "title": "Ocean governance",
+      "level": "SL/HL",
+      "requirements": [
+        "One contemporary geopolitical case of a contested ocean area"
+      ]
+    },
+    {
+      "id": "g-c-1",
+      "topic": "g-c",
+      "title": "Extreme environment characteristics",
+      "level": "SL/HL",
+      "requirements": [
+        "Detailed examples of extreme-environment characteristics and habitation challenges"
+      ]
+    },
+    {
+      "id": "g-c-2",
+      "topic": "g-c",
+      "title": "Landscape processes",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-c-3",
+      "topic": "g-c",
+      "title": "Managing development",
+      "level": "SL/HL",
+      "requirements": [
+        "One cold environment mineral extraction case",
+        "One arid environment mineral extraction case",
+        "Detailed tourism examples involving local and global stakeholders"
+      ]
+    },
+    {
+      "id": "g-c-4",
+      "topic": "g-c",
+      "title": "Future change",
+      "level": "SL/HL",
+      "requirements": [
+        "One desertification case with human and physical dimensions",
+        "One case of competition for extreme-environment resources"
+      ]
+    },
+    {
+      "id": "g-d-1",
+      "topic": "g-d",
+      "title": "Tectonic systems",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-d-2",
+      "topic": "g-d",
+      "title": "Hazard distribution",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-d-3",
+      "topic": "g-d",
+      "title": "Unequal vulnerability",
+      "level": "SL/HL",
+      "requirements": [
+        "Two earthquakes of similar magnitude with contrasting human impacts",
+        "Two volcanic events in contrasting plate-boundary locations",
+        "Two mass movements with contrasting physical characteristics"
+      ]
+    },
+    {
+      "id": "g-d-4",
+      "topic": "g-d",
+      "title": "Resilience and adaptation",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-e-1",
+      "topic": "g-e",
+      "title": "Leisure patterns",
+      "level": "SL/HL",
+      "requirements": [
+        "Recent leisure participation changes in at least two societies at contrasting development levels"
+      ]
+    },
+    {
+      "id": "g-e-2",
+      "topic": "g-e",
+      "title": "Local and national impacts",
+      "level": "SL/HL",
+      "requirements": [
+        "One national sports league",
+        "One rural festival: site factors and geographical impacts"
+      ]
+    },
+    {
+      "id": "g-e-3",
+      "topic": "g-e",
+      "title": "International networks",
+      "level": "SL/HL",
+      "requirements": [
+        "One country hosting an international sporting event: costs and benefits"
+      ]
+    },
+    {
+      "id": "g-e-4",
+      "topic": "g-e",
+      "title": "Future management",
+      "level": "SL/HL",
+      "requirements": [
+        "One sustainable tourism case in a low-income country"
+      ]
+    },
+    {
+      "id": "g-f-1",
+      "topic": "g-f",
+      "title": "Food and health measures",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-f-2",
+      "topic": "g-f",
+      "title": "Food and disease systems",
+      "level": "SL/HL",
+      "requirements": [
+        "One vector-borne disease and one water-borne disease"
+      ]
+    },
+    {
+      "id": "g-f-3",
+      "topic": "g-f",
+      "title": "Stakeholder power",
+      "level": "SL/HL",
+      "requirements": [
+        "One famine-stricken country or area"
+      ]
+    },
+    {
+      "id": "g-f-4",
+      "topic": "g-f",
+      "title": "Future security",
+      "level": "SL/HL",
+      "requirements": [
+        "One attempt to tackle food insecurity",
+        "One contemporary pandemic and management lessons"
+      ]
+    },
+    {
+      "id": "g-g-1",
+      "topic": "g-g",
+      "title": "Urban diversity",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-g-2",
+      "topic": "g-g",
+      "title": "Urban change",
+      "level": "SL/HL",
+      "requirements": [
+        "Infrastructure growth over time in one city"
+      ]
+    },
+    {
+      "id": "g-g-3",
+      "topic": "g-g",
+      "title": "Urban stresses",
+      "level": "SL/HL",
+      "requirements": [
+        "One city air pollution case and unequal impacts",
+        "One city traffic congestion case and management",
+        "Two contrasting neighbourhoods affected by contested land-use change"
+      ]
+    },
+    {
+      "id": "g-g-4",
+      "topic": "g-g",
+      "title": "Sustainable urban systems",
+      "level": "SL/HL",
+      "requirements": [
+        "Two detailed resilient-city strategy examples",
+        "Two detailed eco-city environmental strategy examples"
+      ]
+    },
+    {
+      "id": "g-pop-1",
+      "topic": "g-pop",
+      "title": "Population distribution and development",
+      "level": "SL/HL",
+      "requirements": [
+        "Two contrasting detailed examples of uneven population distribution"
+      ]
+    },
+    {
+      "id": "g-pop-2",
+      "topic": "g-pop",
+      "title": "Population change and movement",
+      "level": "SL/HL",
+      "requirements": [
+        "Demographic change in at least two contrasting countries",
+        "One contemporary rapidly growing megacity",
+        "At least two forced movements including environmental and political push factors and consequences"
+      ]
+    },
+    {
+      "id": "g-pop-3",
+      "topic": "g-pop",
+      "title": "Population opportunities and challenges",
+      "level": "SL/HL",
+      "requirements": [
+        "One country benefiting from a demographic dividend"
+      ]
+    },
+    {
+      "id": "g-climate-1",
+      "topic": "g-climate",
+      "title": "Climate drivers and feedback",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-climate-2",
+      "topic": "g-climate",
+      "title": "Unequal climate impacts",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-climate-3",
+      "topic": "g-climate",
+      "title": "Responses and resilience",
+      "level": "SL/HL",
+      "requirements": [
+        "At least two societies with contrasting vulnerability",
+        "One country's climate response focusing on non-governmental stakeholders"
+      ]
+    },
+    {
+      "id": "g-res-1",
+      "topic": "g-res",
+      "title": "Consumption trends",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-res-2",
+      "topic": "g-res",
+      "title": "Environmental and social impacts",
+      "level": "SL/HL",
+      "requirements": [
+        "Two countries with contrasting resource security"
+      ]
+    },
+    {
+      "id": "g-res-3",
+      "topic": "g-res",
+      "title": "Stewardship",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "g-power-1",
+      "topic": "g-power",
+      "title": "Global power",
+      "level": "HL",
+      "requirements": [
+        "At least two actual or potential global superpowers"
+      ]
+    },
+    {
+      "id": "g-power-2",
+      "topic": "g-power",
+      "title": "Networks and flows",
+      "level": "HL",
+      "requirements": [
+        "Two contrasting TNCs: global strategies and supply chains"
+      ]
+    },
+    {
+      "id": "g-power-3",
+      "topic": "g-power",
+      "title": "Influences on interaction",
+      "level": "HL",
+      "requirements": []
+    },
+    {
+      "id": "g-dev-1",
+      "topic": "g-dev",
+      "title": "Development opportunities",
+      "level": "HL",
+      "requirements": [
+        "Detailed examples of affirmative action to close development gaps"
+      ]
+    },
+    {
+      "id": "g-dev-2",
+      "topic": "g-dev",
+      "title": "Culture and identity",
+      "level": "HL",
+      "requirements": [
+        "One global diaspora population and its culture(s)"
+      ]
+    },
+    {
+      "id": "g-dev-3",
+      "topic": "g-dev",
+      "title": "Local responses",
+      "level": "HL",
+      "requirements": [
+        "Two places where restricted freedoms have been challenged"
+      ]
+    },
+    {
+      "id": "g-risk-1",
+      "topic": "g-risk",
+      "title": "Economic and geopolitical risks",
+      "level": "HL",
+      "requirements": [
+        "Two detailed examples of geopolitical tension or conflict"
+      ]
+    },
+    {
+      "id": "g-risk-2",
+      "topic": "g-risk",
+      "title": "Environmental risks",
+      "level": "HL",
+      "requirements": [
+        "One transboundary pollution case: consequences and possible responses"
+      ]
+    },
+    {
+      "id": "g-risk-3",
+      "topic": "g-risk",
+      "title": "Resilience across scales",
+      "level": "HL",
+      "requirements": [
+        "One environmental and one social civil society organisation action"
+      ]
+    },
+    {
+      "id": "e-1-1",
+      "topic": "e-1",
+      "title": "1.1 Perspectives",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-1-2",
+      "topic": "e-1",
+      "title": "1.2 Systems",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-1-3",
+      "topic": "e-1",
+      "title": "1.3 Sustainability",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-2-1",
+      "topic": "e-2",
+      "title": "2.1 Organisms and populations",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-2-2",
+      "topic": "e-2",
+      "title": "2.2 Energy and biomass",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-2-3",
+      "topic": "e-2",
+      "title": "2.3 Biogeochemical cycles",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-2-4",
+      "topic": "e-2",
+      "title": "2.4 Climate and biomes",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-2-5",
+      "topic": "e-2",
+      "title": "2.5 Zonation and succession",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-3-1",
+      "topic": "e-3",
+      "title": "3.1 Biodiversity and evolution",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-3-2",
+      "topic": "e-3",
+      "title": "3.2 Threats to biodiversity",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-3-3",
+      "topic": "e-3",
+      "title": "3.3 Conservation",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-4-1",
+      "topic": "e-4",
+      "title": "4.1 Water systems",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-4-2",
+      "topic": "e-4",
+      "title": "4.2 Water access",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-4-3",
+      "topic": "e-4",
+      "title": "4.3 Aquatic food",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-4-4",
+      "topic": "e-4",
+      "title": "4.4 Water pollution",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-5-1",
+      "topic": "e-5",
+      "title": "5.1 Soil",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-5-2",
+      "topic": "e-5",
+      "title": "5.2 Terrestrial food systems",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-6-1",
+      "topic": "e-6",
+      "title": "6.1 Atmosphere",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-6-2",
+      "topic": "e-6",
+      "title": "6.2 Climate causes and impacts",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-6-3",
+      "topic": "e-6",
+      "title": "6.3 Mitigation and adaptation",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-6-4",
+      "topic": "e-6",
+      "title": "6.4 Stratospheric ozone",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-7-1",
+      "topic": "e-7",
+      "title": "7.1 Natural resources",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-7-2",
+      "topic": "e-7",
+      "title": "7.2 Energy sources",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-7-3",
+      "topic": "e-7",
+      "title": "7.3 Solid waste",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-8-1",
+      "topic": "e-8",
+      "title": "8.1 Human population",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-8-2",
+      "topic": "e-8",
+      "title": "8.2 Urban systems and planning",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-8-3",
+      "topic": "e-8",
+      "title": "8.3 Urban air pollution",
+      "level": "SL/HL",
+      "requirements": []
+    },
+    {
+      "id": "e-law-1",
+      "topic": "e-law",
+      "title": "HL environmental law",
+      "level": "HL",
+      "requirements": []
+    },
+    {
+      "id": "e-econ-1",
+      "topic": "e-econ",
+      "title": "HL environmental economics",
+      "level": "HL",
+      "requirements": []
+    },
+    {
+      "id": "e-eth-1",
+      "topic": "e-eth",
+      "title": "HL environmental ethics",
+      "level": "HL",
+      "requirements": []
+    }
+  ],
+  "models": [
+    {
+      "id": "demographic",
+      "topic": "g-pop",
+      "title": "Demographic transition and natural increase"
+    },
+    {
+      "id": "hydrograph",
+      "topic": "g-a",
+      "title": "Storm hydrograph and surface runoff"
+    },
+    {
+      "id": "pyramid",
+      "topic": "g-pop",
+      "title": "Population age structure comparison"
+    },
+    {
+      "id": "vulnerability",
+      "topic": "g-climate",
+      "title": "Climate vulnerability and adaptation"
+    },
+    {
+      "id": "bid-rent",
+      "topic": "g-g",
+      "title": "Urban land-use and bid rent"
+    },
+    {
+      "id": "trade",
+      "topic": "g-power",
+      "title": "Trade network dependence and disruption"
+    },
+    {
+      "id": "coast",
+      "topic": "g-b",
+      "title": "Coastal sediment budget"
+    },
+    {
+      "id": "population",
+      "topic": "e-2",
+      "title": "Population growth and carrying capacity"
+    },
+    {
+      "id": "energy",
+      "topic": "e-2",
+      "title": "Energy transfer across trophic levels"
+    },
+    {
+      "id": "succession",
+      "topic": "e-2",
+      "title": "Ecological succession and disturbance"
+    },
+    {
+      "id": "carbon",
+      "topic": "e-2",
+      "title": "Carbon storage and emissions"
+    },
+    {
+      "id": "eutrophication",
+      "topic": "e-4",
+      "title": "Nutrient enrichment and oxygen"
+    },
+    {
+      "id": "resource",
+      "topic": "e-7",
+      "title": "Resource stocks and sustainable yield"
+    },
+    {
+      "id": "albedo",
+      "topic": "e-6",
+      "title": "Albedo and absorbed solar energy"
+    },
+    {
+      "id": "climate-energy",
+      "topic": "g-climate",
+      "title": "Ice cover and absorbed sunlight"
+    },
+    {
+      "id": "footprint",
+      "topic": "g-res",
+      "title": "Resource consumption and ecological overshoot"
+    },
+    {
+      "id": "hazard-risk",
+      "topic": "g-d",
+      "title": "Hazard exposure and vulnerability"
+    },
+    {
+      "id": "tourism-capacity",
+      "topic": "g-e",
+      "title": "Visitor pressure and carrying capacity"
+    },
+    {
+      "id": "biodiversity",
+      "topic": "e-3",
+      "title": "Species evenness and Simpson diversity"
+    },
+    {
+      "id": "soil-loss",
+      "topic": "e-5",
+      "title": "Ground cover and relative erosion"
+    },
+    {
+      "id": "urban-air",
+      "topic": "e-8",
+      "title": "Urban air pollution and dispersion"
+    },
+    {
+      "id": "systems-feedback",
+      "topic": "e-1",
+      "title": "Feedback and equilibrium"
+    }
+  ],
+  "academicReview": {
+    "essGuide": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf",
+    "essScope": "2026 course and assessment structure checked; not certification of statement-level content coverage.",
+    "geoScope": "2019 guide: prescribed evidence requirements indexed; review case suitability and selected options.",
+    "checks": [
+      "Match each lesson to the exact numbered understanding or Geography strand.",
+      "Review SL/HL distinctions, including within shared ESS subtopics.",
+      "Record geographical, fieldwork or scientific practical skills with evidence of teaching.",
+      "Check command term, mark allocation, paper and syllabus alignment.",
+      "Use the school's official session and component grade boundaries; secondary historical reports are not authenticated IB records."
+    ]
+  }
+}

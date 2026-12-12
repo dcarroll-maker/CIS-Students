@@ -90,4 +90,22 @@ const report=await browser.newPage({viewport:{width:390,height:844}});const fixt
 const wp=await browser.newPage({viewport:{width:390,height:844}});await wp.route("**/*",r=>r.request().url().startsWith(base)||r.request().url().startsWith("blob:")?r.continue():r.abort());await wp.goto(base+"tools/exemplars/academy.html?subject=ess&model=data-oxygen");await wp.locator(".academy-model figure svg").waitFor();const doc=wp.waitForEvent("download",{timeout:20000});await wp.getByRole("button",{name:"Download editable Word document",exact:true}).click();const downloaded=await doc;assert.equal(downloaded.suggestedFilename(),"data-oxygen.docx");const archive=fs.readFileSync(await downloaded.path());assert.equal(archive.readUInt32LE(0),0x04034b50);assert.ok(archive.includes(Buffer.from("word/document.xml")));assert.ok(archive.includes(Buffer.from("word/media/figure1.png")));assert.equal(archive.readUInt32LE(archive.length-22),0x06054b50);await wp.close();console.log("Word export with embedded chart and editable data table verified.");
 
 const essMenu=await browser.newPage({viewport:{width:390,height:844}});await essMenu.route("**/*",r=>r.request().url().startsWith(base)?r.continue():r.abort());await essMenu.goto(base+"ess/");const mobileMenu=essMenu.getByRole("button",{name:"Toggle navigation",exact:true});await mobileMenu.waitFor({state:"visible"});assert.equal(await mobileMenu.innerText(),"Menu");await mobileMenu.click();assert.equal(await mobileMenu.getAttribute("aria-expanded"),"true");const sidebar=essMenu.locator("#cis-ess-course-menu");assert.equal(await sidebar.locator(".cis-menu-heading").count(),4);assert.equal(await sidebar.getByRole("link",{name:"Writing Academy",exact:true}).getAttribute("href"),"../tools/exemplars/academy.html?subject=ess");await sidebar.getByRole("button",{name:"Shared SL/HL lessons",exact:true}).click();assert.equal(await mobileMenu.getAttribute("aria-expanded"),"false");assert.equal(await essMenu.locator(".cis-paper-nav button").count(),5);assert.ok(await essMenu.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+4),"ESS menu mobile overflow");await essMenu.close();console.log("ESS text-only grouped navigation, mobile menu and Academy links verified.");
+
+const classroom=await browser.newPage({viewport:{width:390,height:844}});
+await classroom.route("**/*",r=>r.request().url().startsWith(base)||r.request().url().startsWith("blob:")?r.continue():r.abort());
+await classroom.goto(base+"tools/lessons/curriculum.html?subject=geography&topic=g-climate&level=SL&model=climate-energy&v-flux=390#investigations");
+await classroom.locator("#modelBody input[data-variable=flux]").waitFor();
+await classroom.waitForFunction(()=>document.querySelector("#modelBody input[data-variable=flux]")?.value==="390");
+await classroom.locator("#classroomCatalogue article").first().waitFor();
+assert.match(await classroom.locator("#prescribedAudit").innerText(),/prescribed evidence requirements/);
+await classroom.locator("#catalogueScope").selectOption("topic");
+await classroom.locator("#catalogueType").selectOption("model");
+await classroom.getByRole("link",{name:"Ice cover and absorbed sunlight",exact:true}).waitFor();
+assert.equal(await classroom.locator("#classroomCatalogue article").count(),1);
+await classroom.goto(base+"tools/lessons/curriculum.html?subject=ess&topic=e-3&level=SL&model=biodiversity&view=model");
+await classroom.locator("#modelBody input[data-variable=dominant]").waitFor();
+await classroom.locator("#investigations").waitFor({state:"visible"});
+assert.equal(await classroom.locator("#catalogue").isVisible(),false);
+assert.ok(await classroom.locator("#modelBody svg").count());
+await classroom.close();console.log("Classroom resource filters, prescribed evidence checklist, scenario restoration and focused mobile investigation verified.");
 }finally{if(browser)await browser.close();await new Promise(r=>server.close(r))}})().catch(e=>{console.error(e);process.exitCode=1});
