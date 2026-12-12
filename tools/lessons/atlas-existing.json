@@ -1,0 +1,82 @@
+[
+  {
+    "anchor": "global-climate-ar6",
+    "context": "Global climate system",
+    "region": "Global",
+    "stakeholders": "National governments, exposed communities, energy industries",
+    "management": "Mitigation reduces future forcing; adaptation addresses existing impacts.",
+    "task": "Compare land and ocean warming, then assess regional vulnerability."
+  },
+  {
+    "anchor": "yellowstone-wolves",
+    "context": "Yellowstone National Park",
+    "region": "United States",
+    "stakeholders": "Park managers, livestock producers, conservationists, visitors",
+    "management": "Reintroduction alongside population monitoring and conflict management.",
+    "task": "Test a trophic cascade using prey, vegetation and predator time series."
+  },
+  {
+    "anchor": "singapore-newater",
+    "context": "Singapore",
+    "region": "Southeast Asia",
+    "stakeholders": "PUB, industrial users, households, taxpayers",
+    "management": "Advanced treatment, quality monitoring and integration with other water supplies.",
+    "task": "Compare water reliability, energy requirements and treatment costs."
+  },
+  {
+    "anchor": "hk-waste-2024",
+    "context": "Hong Kong",
+    "region": "East Asia",
+    "stakeholders": "Households, retailers, collectors, government",
+    "management": "Prevention, reuse, recycling and collection infrastructure; evaluate rather than infer one policy caused the decline.",
+    "task": "Calculate the percentage reduction in disposal per person."
+  },
+  {
+    "anchor": "great-barrier-reef",
+    "context": "Great Barrier Reef",
+    "region": "Australia",
+    "stakeholders": "Traditional Owners, tourism operators, fishers, managers",
+    "management": "Marine zoning, water-quality management and global mitigation address different pressures.",
+    "task": "Compare local management capacity with the global warming driver."
+  },
+  {
+    "anchor": "montreal-protocol",
+    "context": "International treaty",
+    "region": "Global",
+    "stakeholders": "Parties, chemical manufacturers, consumers, monitoring agencies",
+    "management": "Phase-out schedules, technological substitution and international assistance.",
+    "task": "Distinguish production phase-out from measured atmospheric recovery."
+  },
+  {
+    "anchor": "us-acid-rain",
+    "context": "United States",
+    "region": "National",
+    "stakeholders": "Power producers, regulators, communities and ecosystems",
+    "management": "Emissions limits and tradable allowances; monitor deposition and ecosystem recovery separately.",
+    "task": "Compare pressure indicators with biological recovery."
+  },
+  {
+    "anchor": "hk-annual-temperature",
+    "context": "Hong Kong",
+    "region": "East Asia",
+    "stakeholders": "Outdoor workers, older residents, planners, health services",
+    "management": "Evaluate shade, ventilation, cooling access and heat alerts as possible responses.",
+    "task": "Distinguish annual mean temperature from daily extremes and local exposure."
+  },
+  {
+    "anchor": "hk-public-transport",
+    "context": "Hong Kong",
+    "region": "East Asia",
+    "stakeholders": "Commuters, operators, government, people with mobility needs",
+    "management": "Consider service integration, fares, access and electricity supply.",
+    "task": "Explain why journeys do not measure avoided car travel."
+  },
+  {
+    "anchor": "london-congestion-charge",
+    "context": "Central London",
+    "region": "United Kingdom",
+    "stakeholders": "Drivers, commuters, businesses, transport authority",
+    "management": "Road-use charging with alternatives, exemptions and monitoring.",
+    "task": "Explain why traffic and congestion can change by different percentages."
+  }
+]
