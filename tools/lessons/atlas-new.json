@@ -415,5 +415,195 @@
     "visual": null,
     "checked": "2026-12-12",
     "chart": null
+  },
+  {
+    "id": "hk-rainstorm",
+    "title": "Hong Kong extreme rainfall and flash flooding",
+    "topics": [
+      "g-a",
+      "g-g",
+      "g-climate",
+      "e-4"
+    ],
+    "place": "Hong Kong Observatory headquarters · September 2023",
+    "coords": [
+      22.3,
+      114.17
+    ],
+    "evidence": "HKO recorded 158.1 mm of rain in one hour on 7 September 2023, its highest hourly total since records began in 1884.",
+    "reasoning": "Intense rainfall can exceed infiltration and drainage capacity. Steep slopes and impermeable urban surfaces concentrate runoff and may increase slope instability.",
+    "stakeholders": "Residents in low-lying areas, transport operators, drainage engineers and emergency services.",
+    "management": "Compare stormwater storage, drainage capacity, flood warnings and exposure reduction. Evaluate design assumptions against observed rainfall extremes.",
+    "limit": "One station's rainfall does not describe the whole city or prove climate attribution.",
+    "source": "https://www.hko.gov.hk/en/wxinfo/pastwx/2023/ywx2023.htm",
+    "visual": "https://www.hko.gov.hk/en/education/friends_hko/e-newsletter/vol91/rainstorm_tc_2023.html",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "hk-water",
+    "title": "Hong Kong water supply and transboundary dependence",
+    "topics": [
+      "g-a",
+      "g-res",
+      "g-risk",
+      "e-4"
+    ],
+    "place": "Hong Kong and Guangdong · 2024",
+    "coords": [
+      22.32,
+      114.17
+    ],
+    "evidence": "WSD reports total water consumption of 1,368 million m³ in 2024: local catchments 17%, Dongjiang imports 60%, desalination 1%, and seawater flushing 22%.",
+    "reasoning": "Imported freshwater diversifies supply relative to local rainfall alone but creates dependence on regional allocation and infrastructure. Seawater flushing substitutes for freshwater demand.",
+    "stakeholders": "Hong Kong water users, Guangdong authorities, upstream users, water engineers and ecosystems.",
+    "management": "The four-source system combines imports, local storage, desalination and seawater use; evaluate demand reduction and security of imports.",
+    "limit": "The percentages use total water consumption including flushing, not freshwater consumption alone. Do not compare directly with freshwater-only figures.",
+    "source": "https://www.wsd.gov.hk/en/core-businesses/water-resources/index.html",
+    "visual": null,
+    "checked": "2026-12-12",
+    "chart": {
+      "labels": [
+        "Local",
+        "Dongjiang",
+        "Desalination",
+        "Seawater"
+      ],
+      "values": [
+        17,
+        60,
+        1,
+        22
+      ],
+      "unit": "Share of total water consumption (%)"
+    }
+  },
+  {
+    "id": "hk-tourism",
+    "title": "Hong Kong visitor arrivals",
+    "topics": [
+      "g-e",
+      "g-power",
+      "g-g"
+    ],
+    "place": "Hong Kong · 2024–2025",
+    "coords": [
+      22.32,
+      114.17
+    ],
+    "evidence": "A February 2026 government reply records 44.5 million arrivals in 2024 and 49.9 million in 2025, including about 37.8 million Mainland arrivals in 2025.",
+    "reasoning": "Cross-border access and economic conditions influence travel demand. Visitor spending can support employment but crowding and local retention vary by location and type of visit.",
+    "stakeholders": "Retailers, hotel workers, residents, visitors, transport operators and government.",
+    "management": "Compare promotion of longer stays with visitor dispersal and capacity management. Examine spending and resident experience rather than numbers alone.",
+    "limit": "Arrivals count visits rather than distinct people, and do not measure profitability, leakage or environmental impact.",
+    "source": "https://www.info.gov.hk/gia/general/202602/04/P2026020400277p.htm",
+    "visual": null,
+    "checked": "2026-12-12",
+    "chart": {
+      "labels": [
+        "2024",
+        "2025"
+      ],
+      "values": [
+        44.5,
+        49.9
+      ],
+      "unit": "Visitor arrivals (million)"
+    }
+  },
+  {
+    "id": "hk-wetland",
+    "title": "Hong Kong Wetland Park",
+    "topics": [
+      "e-3",
+      "e-4",
+      "g-e",
+      "e-eth"
+    ],
+    "place": "Tin Shui Wai, Hong Kong · official park description",
+    "coords": [
+      22.47,
+      114
+    ],
+    "evidence": "The official park description states that the site covers 61 hectares.",
+    "reasoning": "Wetland vegetation and hydrological conditions provide habitat for aquatic and terrestrial species. Education and recreation can increase appreciation while visitation may disturb wildlife.",
+    "stakeholders": "Park managers, school groups, birdwatchers, nearby residents and conservation scientists.",
+    "management": "Manage access through boardwalks, hides, interpretation and habitat maintenance; monitor disturbance and biodiversity.",
+    "limit": "Park area measures spatial extent, not the condition of wetland ecosystems or species recovery.",
+    "source": "https://wetlandpark.gov.hk/en/aboutus/index",
+    "visual": "https://wetlandpark.gov.hk/en/information/plan",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "singapore-waste",
+    "title": "Singapore recycling and waste generation",
+    "topics": [
+      "g-res",
+      "e-7",
+      "e-8",
+      "e-econ"
+    ],
+    "place": "Singapore · 2014–2024",
+    "coords": [
+      1.35,
+      103.82
+    ],
+    "evidence": "NEA reported an overall recycling rate of 60% in 2014 and 50% in 2024; food-waste recycling rose from 13% to 18% over the same period.",
+    "reasoning": "Waste composition, collection, contamination and markets affect recycling rates. Construction waste changes can alter the aggregate rate without a similar household change.",
+    "stakeholders": "Households, recyclers, businesses, waste collectors and regulators.",
+    "management": "Compare prevention, source separation and producer responsibility. Assess generation and disposal separately from recycling.",
+    "limit": "Overall and food-waste recycling rates have different denominators. A lower total rate does not establish that all materials were recycled less.",
+    "source": "https://www.nea.gov.sg/media/news/news/index/waste-generation-rate-continues-to-trend-downwards-in-2024",
+    "visual": null,
+    "checked": "2026-12-12",
+    "chart": {
+      "labels": [
+        "Overall 2014",
+        "Overall 2024",
+        "Food 2014",
+        "Food 2024"
+      ],
+      "values": [
+        60,
+        50,
+        13,
+        18
+      ],
+      "unit": "Recycling rate (%)"
+    }
+  },
+  {
+    "id": "singapore-population",
+    "title": "Singapore population and migration",
+    "topics": [
+      "g-pop",
+      "e-8",
+      "g-g"
+    ],
+    "place": "Singapore · June 2024–June 2026",
+    "coords": [
+      1.35,
+      103.82
+    ],
+    "evidence": "Singapore's Population in Brief reports 6.04 million total residents and non-residents combined in June 2024 and 6.21 million in June 2026.",
+    "reasoning": "Natural change and international migration shape urban population. Non-resident employment can influence growth, housing demand and labour supply.",
+    "stakeholders": "Citizens, permanent residents, migrant workers, employers and public service planners.",
+    "management": "Evaluate housing, transport, labour and service planning under alternative demographic scenarios.",
+    "limit": "Total population is not citizen population. These figures do not isolate net migration or fertility effects.",
+    "source": "https://www.population.gov.sg/media-centre/population-in-brief-2026/",
+    "visual": "https://www.population.gov.sg/media-centre/population-in-brief-2024-key-trends/",
+    "checked": "2026-12-12",
+    "chart": {
+      "labels": [
+        "2024",
+        "2026"
+      ],
+      "values": [
+        6.04,
+        6.21
+      ],
+      "unit": "Total population (million)"
+    }
   }
 ]
