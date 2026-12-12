@@ -605,5 +605,96 @@
       ],
       "unit": "Total population (million)"
     }
+  },
+  {
+    "id": "room-for-river",
+    "title": "Netherlands Room for the River",
+    "topics": [
+      "g-a",
+      "g-climate",
+      "g-g"
+    ],
+    "place": "Netherlands · programme account, 2026",
+    "coords": [
+      51.9,
+      5.6
+    ],
+    "evidence": "Rijkswaterstaat's 2026 account records 39 measures at 34 locations along four Dutch rivers.",
+    "reasoning": "Floodplain widening and setback dikes can provide additional space for high flows, reducing water levels at some locations while modifying land use.",
+    "stakeholders": "Residents, farmers, river managers, conservation groups and municipalities.",
+    "management": "Combine river widening and floodplain measures with engineered protection and public participation. Evaluate residual risk and displacement.",
+    "limit": "The number of measures does not itself quantify reduced flood probability or ecological gains.",
+    "source": "https://www.rijkswaterstaat.nl/en/news/archive/2026/02/living-alongside-rivers-means-living-with-water",
+    "visual": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/room-for-the-river",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "coral-heat-stress",
+    "title": "Fourth global coral bleaching event",
+    "topics": [
+      "g-b",
+      "g-climate",
+      "e-3",
+      "e-6"
+    ],
+    "place": "Global coral reefs · January 2023–September 2025",
+    "coords": null,
+    "evidence": "NOAA Coral Reef Watch's June 2026 update reports bleaching-level heat stress affecting approximately 84.4% of global reef area during the event and documented mass bleaching in at least 83 countries and territories.",
+    "reasoning": "Prolonged high sea temperatures stress the relationship between corals and their symbiotic algae. Bleaching reduces coral energy supply; recovery depends on duration, severity and other stressors.",
+    "stakeholders": "Reef communities, fishers, tourism operators, scientists and marine managers.",
+    "management": "Combine heat monitoring and reduction of local pollution with global greenhouse gas mitigation. Evaluate site-specific mortality and recovery.",
+    "limit": "Satellite heat stress coverage is not equivalent to measured coral death. Field surveys remain necessary.",
+    "source": "https://coralreefwatch.noaa.gov/satellite/research/coral_bleaching_report.php",
+    "visual": "https://www.noaa.gov/news-release/noaa-confirms-4th-global-coral-bleaching-event",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "suez-disruption",
+    "title": "Suez Canal shipping disruption",
+    "topics": [
+      "g-power",
+      "g-risk",
+      "g-res"
+    ],
+    "place": "Egypt and global shipping networks · February 2024",
+    "coords": [
+      30.1,
+      32.55
+    ],
+    "evidence": "In its February 2024 report, UNCTAD estimated a 42% fall in Suez Canal transits compared with their peak.",
+    "reasoning": "Shipping chokepoints concentrate flows. Diversions lengthen routes and can increase fuel, transport time and inventory costs; disruption spreads to dependent producers and consumers.",
+    "stakeholders": "Shipping firms, exporters, importers, canal authorities, workers and consumers.",
+    "management": "Evaluate alternative routes, diversified supply chains and buffer inventories alongside international cooperation.",
+    "limit": "The reported change compares transit activity with its peak, not total worldwide trade volume or the present level of canal traffic.",
+    "source": "https://unctad.org/news/unprecedented-shipping-disruptions-raise-risk-global-trade-unctad-warns",
+    "visual": null,
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "venice-heritage",
+    "title": "Venice and its lagoon",
+    "topics": [
+      "g-e",
+      "g-b",
+      "g-g",
+      "e-eth"
+    ],
+    "place": "Veneto, Italy · UNESCO designation 1987",
+    "coords": [
+      45.43,
+      12.33
+    ],
+    "evidence": "UNESCO lists Venice and its lagoon as a World Heritage property inscribed in 1987; its 2019 statement identifies overtourism, cruise traffic and development as concerns.",
+    "reasoning": "Tourism concentrates flows in a small heritage landscape; demand can support jobs while increasing congestion and pressure on residential and lagoon environments.",
+    "stakeholders": "Residents, tourism businesses, visitors, port operators, heritage bodies and lagoon managers.",
+    "management": "Evaluate visitor management and heritage protection alongside housing, transport and lagoon conservation. Use visitor and resident indicators separately.",
+    "limit": "Designation date does not quantify tourism pressure or the effectiveness of current visitor restrictions.",
+    "source": "https://whc.unesco.org/en/news/2043",
+    "visual": "https://whc.unesco.org/en/list/394/maps/",
+    "checked": "2026-12-12",
+    "chart": null
   }
 ]
