@@ -9,3 +9,14 @@ for(const p of required)assert.ok(fs.statSync(path.join(root,p)).isFile(),"Missi
 let external=0,local=0;
 for(const e of cat){const prefix=e.subject+"/published/"+e.id+"/",m=JSON.parse(read(prefix+"lesson.json"));P.check(e,m);assert.deepEqual(L.validate(m),[],prefix+" invalid");assert.ok(fs.existsSync(path.join(root,prefix,"index.html")),prefix+" missing lesson page");for(const r of m.resources){const u=new URL(r.url);if(u.origin==="https://dcarroll-maker.github.io"&&u.pathname.startsWith("/CIS-Students/")){const dest=path.resolve(root,decodeURIComponent(u.pathname.slice("/CIS-Students/".length)));assert.ok(dest.startsWith(root+path.sep)&&fs.existsSync(dest),"Missing published local resource: "+r.title);local++}else external++}}
 console.log("Verified "+cat.length+" approved catalogue entries, "+required.length+" shared dependencies and "+local+" internal asset paths. "+external+" external resources require provider/student-account verification.");
+const manifest=JSON.parse(read("tools/lessons/classroom-catalogue.json")), models=require("./investigation-core.js");
+const strands=[...JSON.parse(read("tools/lessons/curriculum-geo.json")).strands,...JSON.parse(read("tools/lessons/curriculum-ess.json")).strands];
+assert.equal(manifest.strands.length,strands.length);
+assert.equal(new Set(manifest.strands.map(s=>s.id)).size,strands.length);
+assert.ok(manifest.strands.every(s=>strands.some(x=>x.id===s.id&&x.topic===s.topic&&x.level===s.level)));
+assert.deepEqual(manifest.models,models.models.map(({id,topic,title})=>({id,topic,title})));
+let modelScenarios=0;for(const m of models.models)for(const mode of ["min","max","value"]){const values=Object.fromEntries(m.variables.map(v=>[v.name,v[mode]]));const d=models.calculate(m.id,values);assert.ok(d.rows.every(r=>r.every(Number.isFinite)));modelScenarios++}
+const sample="https://dcarroll-maker.github.io/CIS-Students/tools/lessons/curriculum.html?subject=geography&topic=g-climate&level=SL&model=climate-energy&v-flux=340#investigations";
+const e=new URL(L.embedUrl(sample,"interactive"));assert.equal(e.searchParams.get("view"),"model");assert.equal(e.searchParams.get("v-flux"),"340");assert.equal(L.embedUrl(sample.replace("dcarroll-maker.github.io","other.github.io"),"interactive"),"");assert.equal(L.embedUrl(sample+"&token=secret","interactive"),"");assert.equal(L.embedUrl(sample,"reading"),"");
+const page=read("tools/lessons/curriculum.html");for(const id of ["classroomCatalogue","prescribedAudit","shareModelScenario","scenarioStatus"])assert.ok(page.includes('id="'+id+'"'));
+console.log("Verified "+manifest.strands.length+" classroom strands, "+manifest.models.length+" model links and "+modelScenarios+" parameter scenarios.");
