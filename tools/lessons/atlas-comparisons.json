@@ -1,0 +1,177 @@
+[
+  {
+    "id": "compare-1",
+    "a": "hk-ageing",
+    "b": "vietnam-development",
+    "title": "Demographic and development transitions",
+    "task": "Compare age structure and human development outcomes; explain why indicators capture different dimensions."
+  },
+  {
+    "id": "compare-2",
+    "a": "hk-ageing",
+    "b": "hk-public-transport",
+    "title": "Ageing and urban accessibility",
+    "task": "Evaluate how transport design might respond to demographic change; identify evidence of accessibility beyond journeys."
+  },
+  {
+    "id": "compare-3",
+    "a": "hk-ageing",
+    "b": "hk-annual-temperature",
+    "title": "Heat vulnerability and ageing",
+    "task": "Compare population exposure and temperature evidence; explain why neither statistic alone quantifies heat risk."
+  },
+  {
+    "id": "compare-4",
+    "a": "thames-barrier",
+    "b": "bangladesh-coastal",
+    "title": "Contrasting coastal flood resilience",
+    "task": "Compare engineered defence and evacuation strategies by hazard, exposure, cost, maintenance and equity."
+  },
+  {
+    "id": "compare-5",
+    "a": "thames-barrier",
+    "b": "hk-annual-temperature",
+    "title": "Urban climate adaptation",
+    "task": "Contrast coastal flooding and heat; explain why different hazards require different local adaptations."
+  },
+  {
+    "id": "compare-6",
+    "a": "thames-barrier",
+    "b": "singapore-newater",
+    "title": "Urban water management",
+    "task": "Compare protection from excess water with securing supply; evaluate long-term infrastructure costs."
+  },
+  {
+    "id": "compare-7",
+    "a": "bangladesh-coastal",
+    "b": "hk-annual-temperature",
+    "title": "Unequal vulnerability",
+    "task": "Compare cyclone exposure and urban heat exposure; identify missing comparable vulnerability indicators."
+  },
+  {
+    "id": "compare-8",
+    "a": "bangladesh-coastal",
+    "b": "vietnam-development",
+    "title": "Development and resilience",
+    "task": "Explain how access to services, poverty and infrastructure can influence coping capacity."
+  },
+  {
+    "id": "compare-9",
+    "a": "china-ev",
+    "b": "hk-public-transport",
+    "title": "Sustainable mobility",
+    "task": "Compare technology substitution and high-capacity collective travel; distinguish sales from journeys."
+  },
+  {
+    "id": "compare-10",
+    "a": "china-ev",
+    "b": "london-congestion-charge",
+    "title": "Demand management versus technology",
+    "task": "Compare changing vehicle technology with pricing road space; consider emissions, congestion and equity."
+  },
+  {
+    "id": "compare-11",
+    "a": "china-ev",
+    "b": "global-climate-ar6",
+    "title": "Energy transition and warming",
+    "task": "Explain how electric mobility might reduce future emissions; distinguish sales from observed temperature change."
+  },
+  {
+    "id": "compare-12",
+    "a": "china-ev",
+    "b": "hk-waste-2024",
+    "title": "Resource transition",
+    "task": "Compare product lifecycle impacts with waste prevention; consider battery supply chains and material throughput."
+  },
+  {
+    "id": "compare-13",
+    "a": "vietnam-development",
+    "b": "hk-ageing",
+    "title": "Contrasting human development challenges",
+    "task": "Compare poverty and demographic pressures; evaluate policy responses across time."
+  },
+  {
+    "id": "compare-14",
+    "a": "singapore-newater",
+    "b": "hk-waste-2024",
+    "title": "Urban circular systems",
+    "task": "Compare closing a water loop with reducing waste disposal; assess input reduction and residual waste."
+  },
+  {
+    "id": "compare-15",
+    "a": "singapore-newater",
+    "b": "china-ev",
+    "title": "Water–energy–technology nexus",
+    "task": "Compare two technologies that require energy and materials while addressing different resource pressures."
+  },
+  {
+    "id": "compare-16",
+    "a": "great-barrier-reef",
+    "b": "global-protection",
+    "title": "Scale of conservation",
+    "task": "Compare a named marine site with worldwide protected-area coverage; distinguish designation from outcome."
+  },
+  {
+    "id": "compare-17",
+    "a": "yellowstone-wolves",
+    "b": "global-protection",
+    "title": "Species versus area-based conservation",
+    "task": "Compare reintroduction and habitat protection; identify appropriate ecological success measures."
+  },
+  {
+    "id": "compare-18",
+    "a": "yellowstone-wolves",
+    "b": "great-barrier-reef",
+    "title": "Terrestrial and marine management",
+    "task": "Compare food-web restoration and marine zoning; evaluate ecological monitoring and external pressures."
+  },
+  {
+    "id": "compare-19",
+    "a": "great-barrier-reef",
+    "b": "global-climate-ar6",
+    "title": "Local management and global pressures",
+    "task": "Explain why marine zoning alone cannot prevent warming-related stress."
+  },
+  {
+    "id": "compare-20",
+    "a": "montreal-protocol",
+    "b": "global-climate-ar6",
+    "title": "Global atmospheric governance",
+    "task": "Compare causes, time scales and international policy; distinguish ozone recovery from climate mitigation."
+  },
+  {
+    "id": "compare-21",
+    "a": "montreal-protocol",
+    "b": "us-acid-rain",
+    "title": "Environmental regulation",
+    "task": "Compare a global treaty and domestic emissions control using pressure reductions, enforcement and ecological outcomes."
+  },
+  {
+    "id": "compare-22",
+    "a": "us-acid-rain",
+    "b": "london-congestion-charge",
+    "title": "Economic incentives",
+    "task": "Compare tradable allowances and road-use charges; distinguish targeted pollutant reduction from traffic outcomes."
+  },
+  {
+    "id": "compare-23",
+    "a": "london-congestion-charge",
+    "b": "hk-public-transport",
+    "title": "Urban mobility strategies",
+    "task": "Compare road pricing with transit provision; evaluate indicators, affordability and alternative explanations."
+  },
+  {
+    "id": "compare-24",
+    "a": "hk-waste-2024",
+    "b": "us-acid-rain",
+    "title": "Measuring environmental policy",
+    "task": "Compare changes in disposal and deposition; assess attribution and missing ecological or lifecycle outcomes."
+  },
+  {
+    "id": "compare-25",
+    "a": "hk-annual-temperature",
+    "b": "global-climate-ar6",
+    "title": "Local and global climate evidence",
+    "task": "Compare annual local observations and a global multi-year anomaly; explain why baselines and time scales matter."
+  }
+]
