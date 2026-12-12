@@ -1,0 +1,96 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "title": "Global population estimates and projections",
+      "topics": [
+        "g-pop",
+        "e-8"
+      ],
+      "evidence": "The UN's 2024 revision estimated 8.2 billion people in 2024 and projected a peak of about 10.3 billion in the mid-2080s.",
+      "reasoning": "Fertility, mortality and age structure determine different national trajectories.",
+      "limit": "The future figures are projections, not observed counts. Compare national data and alternative projection scenarios.",
+      "source": "https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/"
+    },
+    {
+      "title": "Noto Peninsula earthquake, Japan",
+      "topics": [
+        "g-d"
+      ],
+      "evidence": "USGS measured the 1 January 2024 earthquake at magnitude 7.5 and approximately 10 km depth.",
+      "reasoning": "Shallow fault rupture can create strong surface shaking. Study building vulnerability and local geography separately.",
+      "limit": "Magnitude and depth alone do not quantify damage or vulnerability.",
+      "source": "https://www.usgs.gov/news/featured-story/new-years-day-m75-earthquake-shakes-japans-west-coast"
+    },
+    {
+      "title": "International tourism recovery",
+      "topics": [
+        "g-e",
+        "g-power"
+      ],
+      "evidence": "UN Tourism estimated 1.4 billion international overnight arrivals in 2024, about 99% of the 2019 level.",
+      "reasoning": "The recovery illustrates how mobility networks and demand can change following global disruption.",
+      "limit": "Arrivals are visits, not necessarily distinct individuals, and do not measure local economic retention or environmental pressure.",
+      "source": "https://www.untourism.int/news/international-tourism-recovers-pre-pandemic-levels-in-2024"
+    },
+    {
+      "title": "Regional hunger disparities, 2025",
+      "topics": [
+        "g-f",
+        "g-dev",
+        "e-5",
+        "e-eth"
+      ],
+      "evidence": "The 2026 SOFI report estimates 645 million people experienced hunger in 2025 (7.8% globally). FAO reports rates of 20.0% in Africa and 6.0% in Asia.",
+      "reasoning": "Food access depends on income, food prices, production, distribution and shocks, not global supply alone.",
+      "limit": "Regional averages hide local inequalities; estimates can be revised between report editions. Hunger prevalence is not a measure of soil degradation.",
+      "source": "https://www.fao.org/hunger/en/"
+    },
+    {
+      "title": "Measuring ecological overshoot",
+      "topics": [
+        "e-1",
+        "g-res"
+      ],
+      "evidence": "The 2025 edition of Global Footprint Network's estimate placed Earth Overshoot Day on 24 July.",
+      "reasoning": "The calculation compares consumption demand with estimated global biocapacity.",
+      "limit": "It is a model-based indicator rather than a directly observed date; methods and historical estimates can be revised.",
+      "source": "https://overshoot.footprintnetwork.org/2025-calculation/"
+    },
+    {
+      "title": "Protected and conserved areas",
+      "topics": [
+        "e-3",
+        "e-eth",
+        "g-b",
+        "e-law"
+      ],
+      "evidence": "Protected Planet Report 2024 documented protection or conservation of 17.6% of land and inland water and 8.4% of ocean and coastal areas.",
+      "reasoning": "Comparing coverage helps assess progress towards the 2030 target and raises questions about management and participation.",
+      "limit": "Area coverage does not demonstrate ecological effectiveness, enforcement or procedural justice.",
+      "source": "https://www.unep-wcmc.org/en/world-must-act-faster-to-protect-30-of-planet"
+    },
+    {
+      "title": "Global soil management",
+      "topics": [
+        "e-5",
+        "g-f"
+      ],
+      "evidence": "FAO's 2026 soil resources assessment identifies erosion as a major continuing threat and reports that sustainable soil management is not spreading rapidly enough.",
+      "reasoning": "Loss of topsoil and organic matter can reduce productivity and increase sediment delivery to rivers.",
+      "limit": "This is a qualitative global finding. Investigate region-specific erosion rates and land management evidence before making local claims.",
+      "source": "https://www.fao.org/newsroom/detail/fao-at-cop17--new-report-warns-soil-degradation-worsening-as-adoption-of-proven-solutions-lags/en"
+    },
+    {
+      "title": "Global human development progress",
+      "topics": [
+        "g-dev",
+        "g-pop"
+      ],
+      "evidence": "UNDP's Human Development Report 2026 reports a rise of 0.001 in global HDI in 2025.",
+      "reasoning": "Human development measures health, education and income rather than income alone; compare national components and inequality.",
+      "limit": "A global aggregate conceals national and within-country disparities; the reported change does not establish a causal mechanism.",
+      "source": "https://hdr.undp.org/content/human-development-report-2026"
+    }
+  ]
+}
