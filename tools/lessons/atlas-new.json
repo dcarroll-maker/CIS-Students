@@ -302,5 +302,118 @@
     "source": "https://arctic.noaa.gov/Report-Card/Report-Card-2024/",
     "checked": "2026-12-12",
     "chart": null
+  },
+  {
+    "id": "noto-earthquake",
+    "title": "Noto Peninsula earthquake",
+    "topics": [
+      "g-d",
+      "g-g"
+    ],
+    "place": "Japan · 1 January 2024",
+    "coords": [
+      37.49,
+      137.27
+    ],
+    "evidence": "USGS reports magnitude 7.5 and a focal depth of 10 km.",
+    "reasoning": "Shallow fault rupture generates seismic waves; local geology, building vulnerability and distance affect shaking and damage.",
+    "stakeholders": "Residents, emergency agencies, engineers, local businesses and infrastructure operators.",
+    "management": "Evaluate seismic design, drills, warnings and restoration of lifelines. Different actions reduce different dimensions of risk.",
+    "limit": "Magnitude and depth cannot establish local intensity or losses. Use the actual ShakeMap and exposure evidence.",
+    "source": "https://www.usgs.gov/news/featured-story/new-years-day-m75-earthquake-shakes-japans-west-coast",
+    "visual": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000m0xl/shakemap/intensity",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "loess-plateau",
+    "title": "Loess Plateau restoration",
+    "topics": [
+      "g-f",
+      "g-dev",
+      "g-a",
+      "e-5",
+      "e-3"
+    ],
+    "place": "North-west China · World Bank 2007 evaluation",
+    "coords": [
+      36,
+      109
+    ],
+    "evidence": "The World Bank's 2007 project account reports that over 2.5 million people in the targeted provinces and region moved out of poverty.",
+    "reasoning": "Fine loess soils are vulnerable to erosion; vegetation restoration, terracing and land-use management can reduce runoff and retain soil while changing livelihood opportunities.",
+    "stakeholders": "Farmers, downstream water users, local authorities and restoration agencies.",
+    "management": "Combine land rehabilitation, vegetation cover and agricultural productivity measures. Evaluate livelihoods as well as sediment losses.",
+    "limit": "The reported poverty outcome is project-account evidence, not proof that restoration alone caused it. Use comparable erosion, income and land-use data.",
+    "source": "https://www.worldbank.org/en/news/feature/2007/03/15/restoring-chinas-loess-plateau",
+    "visual": null,
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "bangladesh-solar",
+    "title": "Bangladesh solar home systems",
+    "topics": [
+      "g-res",
+      "g-dev",
+      "e-7",
+      "e-econ"
+    ],
+    "place": "Bangladesh · World Bank 2023 results",
+    "coords": [
+      23.7,
+      90.4
+    ],
+    "evidence": "A World Bank 2023 results report records installation of 4.2 million solar home systems in rural and remote communities.",
+    "reasoning": "Distributed photovoltaic systems can supply electricity where grid connection is difficult; battery storage, maintenance and financing influence reliability.",
+    "stakeholders": "Rural households, installers, finance providers, grid operators and government.",
+    "management": "Use decentralised generation and financing to extend access while planning maintenance and end-of-life battery management.",
+    "limit": "Installation counts do not measure present operation, affordability, electricity use or lifecycle impacts.",
+    "source": "https://www.worldbank.org/en/results/2023/11/20/bangladesh-a-fifty-year-partnership-in-development-achievements",
+    "visual": null,
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "world-population",
+    "title": "Global population transition",
+    "topics": [
+      "g-pop",
+      "e-8"
+    ],
+    "place": "Global · UN 2024 revision",
+    "coords": null,
+    "evidence": "UN DESA's 2024 revision estimates 8.2 billion people in 2024 and projects a peak of about 10.3 billion in the mid-2080s.",
+    "reasoning": "Different fertility, mortality and age structures produce contrasting national paths. Large young cohorts can sustain growth after fertility falls.",
+    "stakeholders": "Households, governments, service providers and future generations.",
+    "management": "Plan services under alternative age and population scenarios; protect reproductive rights and avoid assuming one universal trajectory.",
+    "limit": "The peak is a projection, not an observed count; future fertility, mortality and migration assumptions can change.",
+    "source": "https://www.un.org/en/node/219445",
+    "visual": null,
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "rwanda-land",
+    "title": "Rwanda hillside agriculture investigation",
+    "topics": [
+      "g-f",
+      "e-5",
+      "g-dev"
+    ],
+    "place": "Rwanda · 2012–2016 impact evaluation",
+    "coords": [
+      -1.94,
+      29.87
+    ],
+    "evidence": "The World Bank data catalogue documents baseline and follow-up surveys from 2012 to 2016 for the Land Husbandry, Water Harvesting and Hillside Irrigation project.",
+    "reasoning": "Hillside runoff can remove productive soil; water harvesting, land management and irrigation can change productivity and resilience.",
+    "stakeholders": "Smallholders, downstream households, irrigation managers and agricultural agencies.",
+    "management": "Evaluate land husbandry, water harvesting and hillside irrigation through the linked survey evidence rather than assuming success.",
+    "limit": "The dates describe the study period, not an observed improvement. Analyse the dataset before claiming measured effects.",
+    "source": "https://datacatalog.worldbank.org/search/dataset/0049586/rwanda-land-husbandry-water-harvesting-and-hillside-irrigation-project-impact-evaluation-2012-2016",
+    "visual": null,
+    "checked": "2026-12-12",
+    "chart": null
   }
 ]
