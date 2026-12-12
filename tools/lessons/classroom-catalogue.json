@@ -619,5 +619,117 @@
       "level": "HL",
       "requirements": []
     }
+  ],
+  "models": [
+    {
+      "id": "demographic",
+      "topic": "g-pop",
+      "title": "Demographic transition and natural increase"
+    },
+    {
+      "id": "hydrograph",
+      "topic": "g-a",
+      "title": "Storm hydrograph and surface runoff"
+    },
+    {
+      "id": "pyramid",
+      "topic": "g-pop",
+      "title": "Population age structure comparison"
+    },
+    {
+      "id": "vulnerability",
+      "topic": "g-climate",
+      "title": "Climate vulnerability and adaptation"
+    },
+    {
+      "id": "bid-rent",
+      "topic": "g-g",
+      "title": "Urban land-use and bid rent"
+    },
+    {
+      "id": "trade",
+      "topic": "g-power",
+      "title": "Trade network dependence and disruption"
+    },
+    {
+      "id": "coast",
+      "topic": "g-b",
+      "title": "Coastal sediment budget"
+    },
+    {
+      "id": "population",
+      "topic": "e-2",
+      "title": "Population growth and carrying capacity"
+    },
+    {
+      "id": "energy",
+      "topic": "e-2",
+      "title": "Energy transfer across trophic levels"
+    },
+    {
+      "id": "succession",
+      "topic": "e-2",
+      "title": "Ecological succession and disturbance"
+    },
+    {
+      "id": "carbon",
+      "topic": "e-2",
+      "title": "Carbon storage and emissions"
+    },
+    {
+      "id": "eutrophication",
+      "topic": "e-4",
+      "title": "Nutrient enrichment and oxygen"
+    },
+    {
+      "id": "resource",
+      "topic": "e-7",
+      "title": "Resource stocks and sustainable yield"
+    },
+    {
+      "id": "albedo",
+      "topic": "e-6",
+      "title": "Albedo and absorbed solar energy"
+    },
+    {
+      "id": "climate-energy",
+      "topic": "g-climate",
+      "title": "Ice cover and absorbed sunlight"
+    },
+    {
+      "id": "footprint",
+      "topic": "g-res",
+      "title": "Resource consumption and ecological overshoot"
+    },
+    {
+      "id": "hazard-risk",
+      "topic": "g-d",
+      "title": "Hazard exposure and vulnerability"
+    },
+    {
+      "id": "tourism-capacity",
+      "topic": "g-e",
+      "title": "Visitor pressure and carrying capacity"
+    },
+    {
+      "id": "biodiversity",
+      "topic": "e-3",
+      "title": "Species evenness and Simpson diversity"
+    },
+    {
+      "id": "soil-loss",
+      "topic": "e-5",
+      "title": "Ground cover and relative erosion"
+    },
+    {
+      "id": "urban-air",
+      "topic": "e-8",
+      "title": "Urban air pollution and dispersion"
+    },
+    {
+      "id": "systems-feedback",
+      "topic": "e-1",
+      "title": "Feedback and equilibrium"
+    }
   ]
 }
