@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-11T14:09:10.301643+00:00",
+  "updated": "2026-12-12T11:53:22.803734+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 17
+      "count": 16
     },
     {
       "name": "The Conversation",
@@ -30,19 +30,19 @@
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 5
+      "count": 7
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 2
+      "count": 0
     },
     {
       "name": "The New Humanitarian",
       "feed": "https://www.thenewhumanitarian.org/rss/all.xml",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "NPR",
@@ -60,19 +60,19 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 13
+      "count": 15
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 16
+      "count": 19
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": true,
-      "count": 8
+      "ok": false,
+      "count": 0
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,134 @@
     }
   ],
   "articles": [
+    {
+      "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
+      "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/",
+      "source": "Inside Climate News",
+      "date": "2026-12-12T10:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "The Story of the World’s Largest Wildlife Crossing",
+      "url": "https://insideclimatenews.org/news/12122026/worlds-largest-wildlife-crossing/",
+      "source": "Inside Climate News",
+      "date": "2026-12-12T09:55:00+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Female climate activists confirm rise in abuse as Thunberg denounces misogyny",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/female-climate-activists-confirm-rise-in-abuse-as-thunberg-denounces-misogyny",
+      "source": "The Guardian",
+      "date": "2026-12-12T09:00:31+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Rare bats get £260,000 home renovation to protect species",
+      "url": "https://www.bbc.co.uk/news/articles/c6y80dn9xkdyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-12T07:12:44+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "Use of bee-killing pesticides in UK being approved ‘in secret’, campaigners say",
+      "url": "https://www.theguardian.com/environment/2026/dec/12/bee-killing-pesticides-uk-being-approved-wildlife-trusts",
+      "source": "The Guardian",
+      "date": "2026-12-12T07:00:30+00:00",
+      "topics": [
+        "e-5"
+      ]
+    },
+    {
+      "title": "Saudi Arabia 2034 will be the Climate World Cup, and the heat is already rising | Barney Ronay",
+      "url": "https://www.theguardian.com/football/2026/dec/12/saudi-arabia-2034-world-cup-climate-crisis",
+      "source": "The Guardian",
+      "date": "2026-12-12T06:00:33+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Long-Awaited Permits Would Allow Discharges of Treated Oilfield Waste in Texas Rivers",
+      "url": "https://insideclimatenews.org/news/11122026/texas-oilfield-waste-discharge-permits/",
+      "source": "Inside Climate News",
+      "date": "2026-12-11T22:24:30+00:00",
+      "topics": [
+        "g-res",
+        "g-a",
+        "e-4",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Wildlife officials dart an escaped tiger in India but it evades capture again",
+      "url": "https://news.mongabay.com/short-article/2026/12/wildlife-officials-dart-an-escaped-tiger-in-india-but-it-evades-capture-again/",
+      "source": "Mongabay",
+      "date": "2026-12-11T20:50:48+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Lakes Across the Globe Face an ‘Unprecedented’ Rate of Warming",
+      "url": "https://insideclimatenews.org/news/11122026/global-lakes-warming-at-unprecedented-rate/",
+      "source": "Inside Climate News",
+      "date": "2026-12-11T19:35:43+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "El Niño brings rare sea creatures to the surface in California: ‘The ocean is reorganizing itself’",
+      "url": "https://www.theguardian.com/environment/2026/dec/11/el-nino-rare-creatures-surface-california",
+      "source": "The Guardian",
+      "date": "2026-12-11T17:16:48+00:00",
+      "topics": [
+        "g-climate",
+        "g-b",
+        "e-4",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Elon Musk’s Tennessee datacenter producing plume of air pollution detectable from space",
+      "url": "https://www.theguardian.com/technology/2026/dec/11/elon-musk-space-xsi-datacenter-tennessee-pollution",
+      "source": "The Guardian",
+      "date": "2026-12-11T16:07:57+00:00",
+      "topics": [
+        "g-g",
+        "e-6"
+      ]
+    },
+    {
+      "title": "South Sudan famine warnings, Hezbollah weapons showdown, and two years after Assad: The Cheat Sheet",
+      "url": "https://www.thenewhumanitarian.org/news/2026/12/11/south-sudan-famine-hezbollah-cheat-sheet",
+      "source": "The New Humanitarian",
+      "date": "2026-12-11T16:05:21+00:00",
+      "topics": [
+        "g-f"
+      ]
+    },
+    {
+      "title": "700,000-year-old poop reveals the Arctic’s lost world",
+      "url": "https://news.mongabay.com/short-article/2026/12/700000-year-old-poop-reveals-the-arctics-lost-world/",
+      "source": "Mongabay",
+      "date": "2026-12-11T14:25:05+00:00",
+      "topics": [
+        "g-c"
+      ]
+    },
     {
       "title": "Investigators deploy AI and covert teams to outsmart wildlife syndicates in Brazil",
       "url": "https://news.mongabay.com/2026/12/investigators-deploy-ai-and-covert-teams-to-outsmart-wildlife-syndicates-in-brazil/",
