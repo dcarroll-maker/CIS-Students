@@ -160,5 +160,147 @@
       ],
       "unit": "Documented coverage (%)"
     }
+  },
+  {
+    "id": "hk-country-parks",
+    "title": "Hong Kong country parks and conservation",
+    "topics": [
+      "g-e",
+      "g-g",
+      "e-3",
+      "e-law",
+      "e-eth"
+    ],
+    "place": "Hong Kong SAR · June 2026",
+    "coords": [
+      22.32,
+      114.17
+    ],
+    "evidence": "A June 2026 government reply records 25 country parks and 22 special areas, accounting for over 40% of Hong Kong's land area.",
+    "reasoning": "Protected areas retain habitat and recreation opportunities in a dense city. Visitor concentration may create trampling, disturbance and infrastructure pressures.",
+    "stakeholders": "Country park managers, hikers, nearby communities, conservation groups and tourism operators.",
+    "management": "The government describes nature protection and visitor facilities planned with ecological sensitivity and capacity in mind.",
+    "limit": "Area designated does not establish habitat quality, species trends or equitable access.",
+    "source": "https://www.info.gov.hk/gia/general/202606/24/P2026062400437p.htm",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "hk-air",
+    "title": "Hong Kong roadside and ambient air quality",
+    "topics": [
+      "g-g",
+      "e-8",
+      "e-law",
+      "e-6"
+    ],
+    "place": "Hong Kong SAR · 2004–2025",
+    "coords": [
+      22.32,
+      114.17
+    ],
+    "evidence": "EPD's 2025 air-quality review reports falls of 45–88% across four annual mean ambient pollutant concentrations, and 37–83% at roadside stations compared with 2004.",
+    "reasoning": "Cleaner fuels and vehicles reduce some emissions; weather and regional transport influence measured concentrations. Ozone chemistry differs from primary pollutant emissions.",
+    "stakeholders": "Roadside workers, commuters, vehicle operators, regulators and vulnerable residents.",
+    "management": "Compare vehicle standards, inspections, cleaner transport and regional coordination. Monitor pollutants individually.",
+    "limit": "The ranges combine different pollutants; they are not one percentage change. Concentrations do not directly establish individual exposure or causal policy attribution.",
+    "source": "https://www.aqhi.gov.hk/en/past-data/hkaq2025.html",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "global-tourism",
+    "title": "International tourism recovery",
+    "topics": [
+      "g-e",
+      "g-power",
+      "g-risk"
+    ],
+    "place": "Global · 2024",
+    "coords": null,
+    "evidence": "UN Tourism estimated 1.4 billion overnight international arrivals in 2024, 11% more than in 2023; Europe recorded 747 million.",
+    "reasoning": "Restored travel links and demand support visitor flows; destination dependence exposes local economies to international disruption.",
+    "stakeholders": "Visitors, workers, residents, airlines, tour operators and destination authorities.",
+    "management": "Consider managing seasonal demand, local retention of income and environmental capacity alongside economic recovery.",
+    "limit": "Arrivals count trips, not unique visitors or local net benefits. Global and regional totals conceal local pressure.",
+    "source": "https://www.untourism.int/node/14904",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "regional-hunger",
+    "title": "Regional hunger and food access",
+    "topics": [
+      "g-f",
+      "g-dev",
+      "e-1",
+      "e-5",
+      "e-eth"
+    ],
+    "place": "Global and regional · 2025",
+    "coords": null,
+    "evidence": "FAO's 2025 estimates, published in its SDG reporting, put undernourishment at 20.0% in Africa, 6.0% in Asia and 4.8% in Latin America and the Caribbean.",
+    "reasoning": "Food prices, incomes, conflict, supply disruptions and unequal access can influence whether households meet dietary energy needs.",
+    "stakeholders": "Households, farmers, food retailers, governments and humanitarian agencies.",
+    "management": "Evaluate income support, market access, resilient production and emergency assistance according to context.",
+    "limit": "Regional estimates hide country-level inequality and do not measure micronutrient deficiency or food waste.",
+    "source": "https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/2.1.1-prevalence-of-undernourishment/sdg-2-indicators-of-hunger-and-severity-of-food-insecurity/",
+    "checked": "2026-12-12",
+    "chart": {
+      "labels": [
+        "Africa",
+        "Asia",
+        "Latin America/Caribbean"
+      ],
+      "values": [
+        20,
+        6,
+        4.8
+      ],
+      "unit": "Prevalence of undernourishment (%)"
+    }
+  },
+  {
+    "id": "death-valley",
+    "title": "Death Valley extreme heat",
+    "topics": [
+      "g-c",
+      "g-e",
+      "g-climate"
+    ],
+    "place": "California, USA · 16 August 2020",
+    "coords": [
+      36.46,
+      -116.87
+    ],
+    "evidence": "The National Park Service reports a measured temperature of 130°F (about 54°C) at Furnace Creek on 16 August 2020.",
+    "reasoning": "Aridity, clear skies and limited evaporative cooling can contribute to extreme surface heating; local topography influences conditions.",
+    "stakeholders": "Visitors, park staff, local residents and emergency services face different heat exposures.",
+    "management": "Evaluate warnings, seasonal access decisions, water provision and emergency preparedness.",
+    "limit": "One extreme reading is not a climate trend or measure of conditions across the entire park.",
+    "source": "https://www.nps.gov/deva/learn/news/record-heat-at-death-valley.htm",
+    "checked": "2026-12-12",
+    "chart": null
+  },
+  {
+    "id": "arctic-carbon",
+    "title": "Arctic tundra and permafrost change",
+    "topics": [
+      "g-c",
+      "g-climate",
+      "g-risk",
+      "e-2",
+      "e-6"
+    ],
+    "place": "Arctic · NOAA 2024 assessment",
+    "coords": null,
+    "evidence": "NOAA's 2024 Arctic Report Card describes the tundra becoming a net carbon source when wildfire emissions are included and reports the second-highest recorded Alaskan permafrost temperatures.",
+    "reasoning": "Thawing ground can expose organic matter to decomposition, releasing carbon dioxide or methane. Fire, vegetation changes and hydrology affect net carbon exchange.",
+    "stakeholders": "Northern communities, infrastructure managers, researchers and national climate policymakers.",
+    "management": "Evaluate emissions mitigation, ground monitoring and infrastructure adaptation; local adaptation does not halt the global forcing.",
+    "limit": "The regional carbon balance depends on the time period, wildfire accounting and uncertainty. It does not imply every tundra site is a carbon source.",
+    "source": "https://arctic.noaa.gov/Report-Card/Report-Card-2024/",
+    "checked": "2026-12-12",
+    "chart": null
   }
 ]
