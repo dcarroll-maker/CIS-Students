@@ -1,0 +1,338 @@
+[
+  {
+    "topic": "g-a",
+    "nodes": [
+      "Rainfall and land use",
+      "Runoff and recharge",
+      "River flow and water availability",
+      "Management choices"
+    ],
+    "edges": [
+      "control",
+      "determine",
+      "shape"
+    ]
+  },
+  {
+    "topic": "g-b",
+    "nodes": [
+      "Ocean circulation",
+      "Heat and nutrients",
+      "Marine ecosystems",
+      "Human uses and governance"
+    ],
+    "edges": [
+      "redistributes",
+      "support or alter",
+      "influence"
+    ]
+  },
+  {
+    "topic": "g-c",
+    "nodes": [
+      "Temperature and moisture",
+      "Soil and vegetation",
+      "Accessibility and livelihoods",
+      "Adaptation"
+    ],
+    "edges": [
+      "constrain",
+      "shape",
+      "influence"
+    ]
+  },
+  {
+    "topic": "g-d",
+    "nodes": [
+      "Physical hazard",
+      "Exposure and vulnerability",
+      "Disaster impacts",
+      "Preparedness and recovery"
+    ],
+    "edges": [
+      "interacts with",
+      "determines",
+      "motivate"
+    ]
+  },
+  {
+    "topic": "g-e",
+    "nodes": [
+      "Accessibility and demand",
+      "Visitor flows",
+      "Local costs and benefits",
+      "Visitor management"
+    ],
+    "edges": [
+      "shape",
+      "generate",
+      "motivate"
+    ]
+  },
+  {
+    "topic": "g-f",
+    "nodes": [
+      "Food systems and income",
+      "Access and diet",
+      "Health outcomes",
+      "Food and health policy"
+    ],
+    "edges": [
+      "shape",
+      "affect",
+      "inform"
+    ]
+  },
+  {
+    "topic": "g-g",
+    "nodes": [
+      "Accessibility and land values",
+      "Urban form",
+      "Resource flows and inequality",
+      "Sustainable planning"
+    ],
+    "edges": [
+      "shape",
+      "influences",
+      "motivate"
+    ]
+  },
+  {
+    "topic": "g-pop",
+    "nodes": [
+      "Fertility, mortality and migration",
+      "Population structure",
+      "Demand for services",
+      "Population policy"
+    ],
+    "edges": [
+      "change",
+      "shapes",
+      "influences"
+    ]
+  },
+  {
+    "topic": "g-climate",
+    "nodes": [
+      "Radiative forcing and feedback",
+      "Climate hazards",
+      "Exposure and vulnerability",
+      "Mitigation and adaptation"
+    ],
+    "edges": [
+      "change",
+      "interact with",
+      "motivate"
+    ]
+  },
+  {
+    "topic": "g-res",
+    "nodes": [
+      "Consumption and technology",
+      "Resource demand",
+      "Extraction and trade",
+      "Stewardship trade-offs"
+    ],
+    "edges": [
+      "shape",
+      "drives",
+      "creates"
+    ]
+  },
+  {
+    "topic": "g-power",
+    "nodes": [
+      "Power and institutions",
+      "Networks and rules",
+      "Global flows",
+      "Benefits and influence"
+    ],
+    "edges": [
+      "shape",
+      "influence",
+      "redistribute"
+    ]
+  },
+  {
+    "topic": "g-dev",
+    "nodes": [
+      "Global interactions",
+      "Economic and cultural opportunities",
+      "Capabilities and identity",
+      "Local responses"
+    ],
+    "edges": [
+      "change",
+      "affect",
+      "shape"
+    ]
+  },
+  {
+    "topic": "g-risk",
+    "nodes": [
+      "Interdependence",
+      "Economic and environmental shocks",
+      "Vulnerabilities",
+      "Resilience and diversification"
+    ],
+    "edges": [
+      "transmits",
+      "reveals",
+      "motivate"
+    ]
+  },
+  {
+    "topic": "e-1",
+    "nodes": [
+      "Perspectives and values",
+      "System boundaries and indicators",
+      "Sustainability judgements",
+      "Decisions"
+    ],
+    "edges": [
+      "shape",
+      "influence",
+      "inform"
+    ]
+  },
+  {
+    "topic": "e-2",
+    "nodes": [
+      "Abiotic conditions and energy",
+      "Population and community processes",
+      "Biomass and nutrient stores",
+      "Ecosystem dynamics"
+    ],
+    "edges": [
+      "constrain",
+      "change",
+      "influence"
+    ]
+  },
+  {
+    "topic": "e-3",
+    "nodes": [
+      "Genetic and species variation",
+      "Ecological functioning",
+      "Human and natural pressures",
+      "Conservation"
+    ],
+    "edges": [
+      "supports",
+      "threatened by",
+      "motivate"
+    ]
+  },
+  {
+    "topic": "e-4",
+    "nodes": [
+      "Water cycle and allocation",
+      "Supply and aquatic production",
+      "Pollution and extraction",
+      "Management"
+    ],
+    "edges": [
+      "shape",
+      "affected by",
+      "require"
+    ]
+  },
+  {
+    "topic": "e-5",
+    "nodes": [
+      "Soil formation and properties",
+      "Terrestrial production",
+      "Farming and erosion",
+      "Sustainable management"
+    ],
+    "edges": [
+      "support",
+      "altered by",
+      "require"
+    ]
+  },
+  {
+    "topic": "e-6",
+    "nodes": [
+      "Atmospheric composition",
+      "Radiative balance and circulation",
+      "Climate and ecosystems",
+      "Responses"
+    ],
+    "edges": [
+      "influences",
+      "affect",
+      "motivate"
+    ]
+  },
+  {
+    "topic": "e-7",
+    "nodes": [
+      "Natural capital and energy",
+      "Production and consumption",
+      "Waste and emissions",
+      "Resource stewardship"
+    ],
+    "edges": [
+      "support",
+      "generate",
+      "motivate"
+    ]
+  },
+  {
+    "topic": "e-8",
+    "nodes": [
+      "Population and urbanisation",
+      "Urban resource flows",
+      "Pollution and access",
+      "Urban planning"
+    ],
+    "edges": [
+      "change",
+      "shape",
+      "inform"
+    ]
+  },
+  {
+    "topic": "e-law",
+    "nodes": [
+      "Legal obligations",
+      "Monitoring and compliance",
+      "Behaviour and emissions",
+      "Environmental outcomes"
+    ],
+    "edges": [
+      "require",
+      "influence",
+      "affect"
+    ]
+  },
+  {
+    "topic": "e-econ",
+    "nodes": [
+      "External costs and benefits",
+      "Economic instruments",
+      "Incentives and behaviour",
+      "Resource use and equity"
+    ],
+    "edges": [
+      "inform",
+      "change",
+      "affect"
+    ]
+  },
+  {
+    "topic": "e-eth",
+    "nodes": [
+      "Values and rights",
+      "Stakeholder perspectives",
+      "Trade-off judgements",
+      "Just and legitimate decisions"
+    ],
+    "edges": [
+      "shape",
+      "inform",
+      "influence"
+    ]
+  }
+]
