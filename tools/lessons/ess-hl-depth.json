@@ -1451,7 +1451,7 @@
         {
           "paper": "Paper 1 / Paper 2 Section A",
           "prompt": "Calculate withdrawal as percentage of renewable supply in B. [2]",
-          "guidance": "240/300 ×100 = 80%."
+          "guidance": "Divide annual withdrawals by renewable supply: 240/300 × 100 = 80%."
         },
         {
           "paper": "Paper 2 Section A",
@@ -2255,7 +2255,7 @@
         {
           "paper": "Paper 1 / Paper 2 Section A",
           "prompt": "Calculate the environmental lapse rate between 0 and 2 km. [2]",
-          "guidance": "(28−14)/2 = 7°C/km."
+          "guidance": "Temperature falls by 14°C over 2 km: (28−14)/2 = 7°C/km."
         },
         {
           "paper": "Paper 2 Section A",
@@ -2367,7 +2367,7 @@
         {
           "paper": "Paper 1 / Paper 2 Section A",
           "prompt": "Calculate the range of sea-level change in the supplied scenarios. [2]",
-          "guidance": "85−35 = 50 cm."
+          "guidance": "Subtract the lowest from the highest sea-level change: 85−35 = 50 cm."
         },
         {
           "paper": "Paper 2 Section A",
