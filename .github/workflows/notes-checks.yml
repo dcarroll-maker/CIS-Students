@@ -28,7 +28,7 @@ jobs:
       - name: Validate published catalogue and internal resource paths
         run: |
           node tools/lessons/publication-check.cjs
-          node --test tools/lessons/curriculum.test.cjs tools/lessons/curriculum-depth.test.cjs tools/lessons/ess-hl-depth.test.cjs tools/lessons/ess-hl-sequence.test.cjs
+          node --test tools/lessons/curriculum.test.cjs tools/lessons/curriculum-depth.test.cjs tools/lessons/ess-hl-depth.test.cjs tools/lessons/ess-hl-sequence.test.cjs tools/lessons/ess-hl-quality.test.cjs
       - run: npm install --prefix "$RUNNER_TEMP/cis-browser" --no-save --ignore-scripts playwright@1.51.1
       - name: Verify both student sites in Chromium
         env:
