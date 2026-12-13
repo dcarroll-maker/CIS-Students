@@ -1,7 +1,398 @@
 {
   "version": 1,
-  "scope": "Original classroom activities and indicative practice, with dated real-source evidence. Seven first fully prepared evidence lessons; other periods remain outlines. Conceptual diagrams show causal hypotheses, not observations. No fabricated numerical datasets.",
+  "scope": "Original classroom activities and indicative practice with dated real-source evidence. Prepared records cover 27 periods; other periods remain outlines. Conceptual diagrams and proposed comparisons are not measurements. Published numerical evidence is identified with units and dates; calculations are derived from those values, and no fabricated numerical datasets are supplied.",
   "records": [
+    {
+      "period": 7,
+      "title": "Three routes to nutrition",
+      "source": "https://oceanexplorer.noaa.gov/ocean-fact/photochemo/",
+      "date": "NOAA Ocean Exploration, accessed 13 December 2026",
+      "kind": "Documented hydrothermal-vent ecology",
+      "unit": "",
+      "rows": [],
+      "context": "NOAA documents primary producers at deep-sea vents that obtain energy from inorganic chemical reactions rather than sunlight. Chemosynthetic microbes support vent organisms, including tubeworms with microbial symbionts. A surface alga uses light and inorganic carbon; a grazing animal obtains both energy and carbon from organic food.",
+      "diagram": [
+        "Chemical energy in vent fluids",
+        "Chemosynthetic microbial production",
+        "Organic compounds in biomass",
+        "Consumer food web"
+      ],
+      "objective": "Compare photoautotrophic, chemoautotrophic and heterotrophic nutrition by energy and carbon source.",
+      "terms": [
+        "Photoautotroph — uses light energy to fix inorganic carbon.",
+        "Chemoautotroph — fixes inorganic carbon using chemical energy.",
+        "Heterotroph — obtains organic carbon from other organisms or organic matter."
+      ],
+      "starter": "How can a food web exist where sunlight never reaches?",
+      "acquire": "Both kinds of autotrophy form organic molecules from inorganic carbon, but their energy inputs differ. Vent bacteria may oxidise reduced sulfur compounds; their products provide organic material to symbiotic animals. A heterotroph obtains pre-existing organic matter. Energy is transferred and dissipated; carbon atoms can cycle.",
+      "investigate": "Copy this matrix and fill the missing columns: surface alga | energy source | carbon source | nutritional group; sulfur-oxidising vent bacterium | energy source | carbon source | nutritional group; grazing animal | energy source | carbon source | nutritional group. Use the NOAA case to justify each classification.",
+      "apply": "Draw two labelled food-web starting points: sun → alga → grazer and inorganic chemical energy → microbial producer → tubeworm. Explain what happens if the chemical energy supply stops.",
+      "plenary": "State the one essential distinction between the two autotrophic pathways.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify the energy source of chemosynthetic vent bacteria. [1]",
+          1,
+          "Energy released in reactions involving inorganic chemicals."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain two differences between a photoautotroph and a heterotroph. [4]",
+          4,
+          "Photoautotroph uses light for energy and inorganic carbon for organic synthesis; heterotroph derives carbon from organic compounds and gains energy through metabolism of organic matter. Credit two explained differences."
+        ],
+        [
+          "Paper 2 B-style",
+          "Discuss the importance of primary producers in ecosystems with contrasting energy inputs. [9]",
+          9,
+          "Compare photosynthetic and chemosynthetic production, carbon fixation, transfer of energy, dependence on energy supply, limiting factors and ecological diversity. Use NOAA vent evidence; distinguish carbon cycling and energy flow."
+        ]
+      ],
+      "exemplars": [
+        "There must be plants at the bottom of every food chain. This overlooks chemosynthesis.",
+        "Vent microbes fix inorganic carbon using energy from chemical reactions. Their production supplies organic matter to other organisms, so a vent food web can persist without local sunlight. Energy still enters and dissipates through the system."
+      ],
+      "id": "hl-period-007",
+      "reference": [
+        "2.2.21",
+        "2.2.22"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 8,
+      "title": "Producer productivity at Silver Springs",
+      "source": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "date": "Odum (1957), as reported in OpenStax Biology 2e, section 46.2",
+      "kind": "Published energy-budget components",
+      "unit": "kcal/m²/year",
+      "rows": [
+        [
+          "Gross primary production",
+          20810
+        ],
+        [
+          "Producer respiratory energy loss",
+          13187
+        ]
+      ],
+      "context": "The published Silver Springs teaching example reports gross input of 20,810 and respiratory loss of 13,187 kcal/m²/year. Subtract the quoted components yourself. The accompanying source prose prints 7,633 for the difference; the arithmetic is 7,623. Do not copy the inconsistent printed total or mix numbers from the separate figure.",
+      "diagram": [
+        "Solar radiation",
+        "Photosynthetic energy capture",
+        "Producer respiration releases heat",
+        "Net primary production becomes biomass"
+      ],
+      "objective": "Calculate net primary productivity and critically check the consistency of a published energy budget.",
+      "terms": [
+        "Gross primary productivity (GPP) — total energy fixed by producers per unit area and time.",
+        "Respiration (R) — metabolism using organic compounds to release usable energy, with heat dissipation.",
+        "Net primary productivity (NPP) — GPP minus producer respiration."
+      ],
+      "starter": "Which is larger: gross production or net production? Explain without calculating.",
+      "acquire": "Productivity is a rate, not the standing amount of biomass. Use NPP = GPP − R in consistent energy, area and time units. Not all NPP is eaten by herbivores; some enters the detrital pathway or remains as growth. An empirical energy budget may have uncertainty and transcription discrepancies.",
+      "investigate": "Calculate NPP, the fraction of gross production used in respiration and the fraction retained as NPP. Check whether these percentages add to 100. Compare your calculation to the printed source and record the discrepancy.",
+      "apply": "Explain why a mature productive ecosystem can have low net accumulation despite substantial gross production. Design a repeat sampling approach to estimate producer biomass accumulation and state one unmeasured loss.",
+      "plenary": "Write one sentence distinguishing standing biomass, GPP and NPP.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate NPP from the reported components. [2]",
+          2,
+          "20,810 − 13,187 = 7,623 kcal/m²/year; one mark for method and one for answer with unit."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain why NPP is smaller than GPP. [4]",
+          4,
+          "Energy fixed by photosynthesis is GPP; producers metabolise organic compounds; some energy dissipates as heat through respiration; net production is the remainder available for new biomass and transfers."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate productivity as an indicator of ecosystem functioning. [9]",
+          9,
+          "Compare gross and net production, respiration, standing biomass, seasonality and measurement limitations. Use Silver Springs as an energy-budget example; recognise ecosystem differences and the discrepancy in the printed arithmetic."
+        ]
+      ],
+      "exemplars": [
+        "The plants produce 20,810 so that is available to consumers. This confuses GPP with NPP.",
+        "Subtracting reported producer respiration gives 7,623 kcal/m²/year of NPP. It is not necessarily all transferred to herbivores, because producer biomass also accumulates or enters detrital pathways."
+      ],
+      "id": "hl-period-008",
+      "reference": [
+        "2.2.23",
+        "2.2.25"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 9,
+      "title": "Consumer production budgets at Silver Springs",
+      "source": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "date": "Odum (1957), OpenStax section 46.2",
+      "kind": "Reported energy available and net production",
+      "unit": "kcal/m²/year",
+      "rows": [
+        [
+          "Energy available to primary consumers",
+          3373
+        ],
+        [
+          "Primary-consumer net production",
+          1103
+        ]
+      ],
+      "context": "Use the paired values in the source's discussion of ecological efficiency. The source does not separately report ingestion, egestion and respiration in this pair. The difference is not automatically all respiration; the budget is incomplete.",
+      "diagram": [
+        "Food energy available",
+        "Ingestion and egestion",
+        "Assimilated energy",
+        "Respiration and other losses",
+        "Net secondary production"
+      ],
+      "objective": "Construct a consumer energy budget and identify what cannot be inferred from incomplete measurements.",
+      "terms": [
+        "Gross secondary productivity — ingested energy less faecal loss, in the IB budget convention.",
+        "Net secondary productivity — gross secondary productivity less respiration.",
+        "Assimilation — absorbed food energy after egestion."
+      ],
+      "starter": "Does every unit of energy available as food enter the consumer's biomass?",
+      "acquire": "Distinguish food available from food actually ingested. Write GSP = I − F and NSP = GSP − R, using the simplified course energy budget. Energy lost through unconsumed material, egestion and respiration cannot be separated from an aggregate production figure alone. Some detailed animal budgets also account for other excretory losses.",
+      "investigate": "Compute net production as a percentage of the reported available energy and the numerical difference between the two values. Draw the budget with I, F, R and NSP. Label I, F and R as unknown rather than inventing estimates.",
+      "apply": "Design a safe non-invasive study using published animal feeding data: specify what you would need to measure to estimate GSP and NSP. Explain why a snapshot of mass does not measure production per year.",
+      "plenary": "Identify two missing quantities needed to close the budget.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate net production as a percentage of the reported available energy. [2]",
+          2,
+          "1103/3373 ×100 ≈32.7%; this ratio uses the reported available energy, not confirmed assimilation."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how egestion and respiration affect secondary productivity. [4]",
+          4,
+          "Egestion removes unassimilated food; assimilation is reduced; respiration metabolises assimilated material and disperses heat; net production is remaining new biomass."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate the usefulness of consumer energy budgets in comparing food-production systems. [9]",
+          9,
+          "Compare energy input, faecal loss, respiration, net biomass, species and life stage, system boundaries and welfare or environmental impacts. Distinguish incomplete observations from calculated values."
+        ]
+      ],
+      "exemplars": [
+        "The missing 2,270 units must all be respiration. The source does not support this attribution.",
+        "Net production is about 32.7% of the reported available energy. Without separate measures of consumption and egestion, the difference cannot be partitioned into faecal loss and respiration."
+      ],
+      "id": "hl-period-009",
+      "reference": [
+        "2.2.24",
+        "2.2.25"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 10,
+      "title": "Energy transfer and sustainable harvesting",
+      "source": "https://openstax.org/books/biology-2e/pages/46-2-energy-flow-through-ecosystems",
+      "date": "Odum (1957), OpenStax section 46.2 ecological efficiency example",
+      "kind": "Reported net-production values used for transfer efficiency",
+      "unit": "kcal/m²/year",
+      "rows": [
+        [
+          "Primary-producer production used in source ratio",
+          7618
+        ],
+        [
+          "Primary-consumer net production",
+          1103
+        ]
+      ],
+      "context": "This is the separate pair used by OpenStax for its trophic-transfer calculation. Do not combine with the other Silver Springs figures in period 8. FAO's 2024 fisheries report independently describes stock status; neither case establishes a universal sustainable harvest fraction.",
+      "diagram": [
+        "Primary production",
+        "Herbivore production",
+        "Higher trophic levels",
+        "Respiration and detrital pathways reduce onward transfer"
+      ],
+      "objective": "Calculate trophic-transfer efficiency and relate energy constraints to sustainable yield.",
+      "terms": [
+        "Trophic-transfer efficiency — production at the receiving trophic level divided by production at the previous level ×100.",
+        "Maximum sustainable yield — largest long-term average catch a stock can support under specified assumptions.",
+        "Entropy — dispersal of energy and reduction in its capacity to do useful work."
+      ],
+      "starter": "Is the commonly quoted 10% trophic transfer rule a universal law?",
+      "acquire": "Energy is conserved, but metabolic processes dissipate usable energy as heat. Net production at successive trophic levels decreases because not all production is eaten, absorbed or retained. Harvest sustainability depends on replacement through growth and recruitment, not simply trophic position.",
+      "investigate": "Calculate 1103/7618 ×100; compare with the approximate 10% heuristic. Draw a two-level energy pyramid to scale. Explain why the two values do not form a complete ecosystem energy budget.",
+      "apply": "Compare harvesting low-trophic-level fish with harvesting higher predators. Discuss ecosystem functions, non-target catches, food security and stock replacement. Use FAO's 2024 stock report as a second source.",
+      "plenary": "Give one reason energy efficiency and sustainability are not synonymous.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate transfer efficiency for the two reported production values. [2]",
+          2,
+          "1103/7618 ×100 ≈14.5%."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain why transfer efficiency is less than 100%. [4]",
+          4,
+          "Not all biomass is consumed; some ingested material is egested; respiration dissipates heat; only remaining new biomass becomes available at the next level."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate harvesting lower trophic levels as a strategy for sustainable food production. [9]",
+          9,
+          "Compare energy yield, stock productivity, food-web function, nutrition, access, bycatch and ecological uncertainty; use evidence and recognise that low trophic position alone does not guarantee sustainability."
+        ]
+      ],
+      "exemplars": [
+        "Only 10% always moves to the next level. The source gives a different value.",
+        "The reported transfer efficiency is about 14.5%, demonstrating variation around the heuristic. Harvest rules must also consider stock replenishment and food-web roles."
+      ],
+      "id": "hl-period-010",
+      "reference": [
+        "2.2.26",
+        "2.2.27",
+        "2.2.28",
+        "2.2.29"
+      ],
+      "checked": "2026-12-13",
+      "source2": "https://www.fao.org/interactive/state-of-fisheries-aquaculture/en/"
+    },
+    {
+      "period": 12,
+      "title": "Fossil carbon, methane and atmospheric residence",
+      "source": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "date": "IPCC AR6 Working Group I (2021), Table 7.15",
+      "kind": "Assessed perturbation lifetimes",
+      "unit": "years",
+      "rows": [
+        [
+          "Methane (CH₄)",
+          11.8
+        ],
+        [
+          "Nitrous oxide (N₂O)",
+          109
+        ]
+      ],
+      "context": "IPCC reports perturbation lifetimes of 11.8 ± 1.8 years for methane and 109 ± 10 years for nitrous oxide. These describe the decay of a perturbation, not a deadline when every emitted molecule disappears. Carbon dioxide does not have a single comparable atmospheric lifetime.",
+      "diagram": [
+        "Buried organic carbon",
+        "Geological fossil carbon stores",
+        "Extraction and combustion",
+        "Atmospheric greenhouse gases",
+        "Removal and redistribution"
+      ],
+      "objective": "Explain how human use of geological carbon changes atmospheric greenhouse-gas stores and interpret lifetime estimates.",
+      "terms": [
+        "Fossil carbon — carbon stored in geological deposits derived from earlier organic material.",
+        "Methanogenesis — biological methane production under anaerobic conditions.",
+        "Perturbation lifetime — characteristic adjustment timescale of an atmospheric concentration perturbation."
+      ],
+      "starter": "Why is releasing buried carbon different from respiration within a short biological cycle?",
+      "acquire": "Burial can retain carbon on geological timescales; combustion rapidly transfers carbon to the active atmosphere–ocean–land system. Methane also forms via anaerobic microbial processes. Atmospheric chemical removal limits methane's lifetime, but continuing emissions maintain its concentration. Carbon dioxide is exchanged with multiple reservoirs at different rates.",
+      "investigate": "Calculate the lower and upper reported lifetime bounds for each gas and the ratio of central estimates. Explain why a lifetime is not the same as global warming potential.",
+      "apply": "Compare reducing fossil CO₂ combustion with reducing methane releases from agriculture or fossil-fuel supply chains. Explain the different time horizons and identify monitoring data needed.",
+      "plenary": "Distinguish stock, flux and perturbation lifetime.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the reported methane lifetime bounds. [2]",
+          2,
+          "10.0 and 13.6 years; one mark per bound."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how fossil-fuel combustion alters the carbon cycle. [4]",
+          4,
+          "Geological carbon is extracted; combustion oxidises it to CO₂; transfer to the fast cycle occurs much faster than geological replenishment; sinks absorb some carbon but atmospheric concentration can rise."
+        ],
+        [
+          "Paper 2 B-style",
+          "Discuss why mitigation of both methane and carbon dioxide is important. [9]",
+          9,
+          "Compare sources, atmospheric adjustment, forcing, sinks, near-term and long-term mitigation and implementation. Use the lifetime evidence without equating it to GWP or assigning a single CO₂ lifetime."
+        ]
+      ],
+      "exemplars": [
+        "Methane is harmless because it disappears in twelve years. This misinterprets lifetime and forcing.",
+        "The methane perturbation lifetime is approximately 12 years, so sustained emission cuts can affect concentrations on a relatively short timescale. This does not replace CO₂ reductions, because cumulative fossil carbon changes long-lived stocks."
+      ],
+      "id": "hl-period-012",
+      "reference": [
+        "2.3.14",
+        "2.3.15",
+        "2.3.16"
+      ],
+      "checked": "2026-12-13",
+      "source2": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-5/"
+    },
+    {
+      "period": 13,
+      "title": "Microbial nitrogen cycling",
+      "source": "https://swroc.cfans.umn.edu/research/soil-water/nitrogen-cycle",
+      "date": "University of Minnesota soil and water research centre, accessed 13 December 2026",
+      "kind": "Documented microbial transformations",
+      "unit": "",
+      "rows": [],
+      "context": "Nitrogen fixation converts atmospheric nitrogen into forms organisms can use. Mineralisation returns organic nitrogen to ammonium; nitrification oxidises reduced nitrogen to nitrate in oxygenated conditions. In low-oxygen environments, denitrification can produce nitrogen gases, including N₂O along the pathway. Legumes may obtain fixed nitrogen through symbiotic microorganisms.",
+      "diagram": [
+        "Atmospheric N₂",
+        "Fixation to reduced nitrogen",
+        "Plant and microbial assimilation",
+        "Decomposition to ammonium",
+        "Nitrification to nitrate",
+        "Denitrification returns nitrogen gases"
+      ],
+      "objective": "Distinguish nitrogen stores and transformations and explain how oxygen availability changes microbial processes.",
+      "terms": [
+        "Fixation — conversion of atmospheric N₂ into biologically available nitrogen.",
+        "Nitrification — oxidation of ammonium to nitrite and nitrate.",
+        "Denitrification — microbial reduction of nitrate to gaseous nitrogen compounds."
+      ],
+      "starter": "Why can a plant show nitrogen deficiency although the air contains abundant nitrogen?",
+      "acquire": "Most organisms cannot directly use atmospheric N₂. Microorganisms provide reactive nitrogen through fixation. Plant uptake transfers mineral nitrogen into organic compounds; decomposers return it to mineral pools. Oxygenated soil favours nitrification, whereas oxygen depletion can favour denitrification. Nitrate mobility makes leaching important.",
+      "investigate": "Reconstruct a cycle from these cards: N₂, ammonium, nitrate, plant organic nitrogen, dead organic material. Label the arrows fixation, nitrification, assimilation, ammonification and denitrification. Add leaching as a transfer out of soil, not a chemical transformation.",
+      "apply": "Compare aerated cultivated soil and saturated soil. Predict which transformations may be favoured, state the mechanism, and propose measurements of oxygen and nitrogen forms. Do not claim a prediction is observed data.",
+      "plenary": "Name the microbial process that returns nitrate nitrogen to atmospheric nitrogen gas.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify the process converting nitrate to gaseous nitrogen. [1]",
+          1,
+          "Denitrification."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how microbial nitrogen transformations depend on oxygen availability. [4]",
+          4,
+          "Nitrification involves oxidation of ammonium through nitrite to nitrate in oxygenated conditions; low oxygen can allow microbes to use nitrate as an alternative electron acceptor; denitrification releases nitrogen gases."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate how management of nitrogen cycling can reduce environmental impacts while maintaining yields. [9]",
+          9,
+          "Compare legumes, fertiliser timing/rates, cover crops, wetland nutrient retention, N₂O emissions and leaching. Explain mechanisms and monitoring, and evaluate agricultural constraints."
+        ]
+      ],
+      "exemplars": [
+        "Fixation turns nitrate back into nitrogen gas. This reverses the processes.",
+        "Fixation provides reactive nitrogen from atmospheric N₂; denitrification reduces nitrate and returns gaseous nitrogen. Oxygen conditions affect the balance, so management must consider both losses to water and gases."
+      ],
+      "id": "hl-period-013",
+      "reference": [
+        "2.3.17",
+        "2.3.18",
+        "2.3.19",
+        "2.3.20",
+        "2.3.21"
+      ],
+      "checked": "2026-12-13",
+      "source2": "https://www.oecd.org/en/publications/human-acceleration-of-the-nitrogen-cycle_9789264307438-en/full-report/component-11.html"
+    },
     {
       "period": 14,
       "title": "Nitrogen inputs and Gulf hypoxia",
@@ -73,6 +464,125 @@
         "2.3.23",
         "2.3.24",
         "2.3.25"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 16,
+      "title": "ENSO, upwelling and ocean circulation",
+      "source": "https://www.pmel.noaa.gov/elnino/what-is-el-nino/",
+      "date": "NOAA Pacific Marine Environmental Laboratory, accessed 13 December 2026",
+      "kind": "Published observational comparison and conceptual mechanisms",
+      "unit": "",
+      "rows": [],
+      "context": "NOAA compares equatorial Pacific temperature and wind profiles at 110°W during neutral and strong El Niño conditions. Normal easterlies redistribute surface water westwards, favouring eastern upwelling. During El Niño, weaker easterlies and a deeper eastern thermocline restrict nutrient delivery into the sunlit layer.",
+      "diagram": [
+        "Weaker equatorial easterlies",
+        "Warm surface water spreads eastward",
+        "Eastern thermocline deepens",
+        "Nutrient-rich upwelling weakens",
+        "Marine primary production may decline"
+      ],
+      "objective": "Explain how coupled ocean–atmosphere circulation changes nutrient availability and marine productivity.",
+      "terms": [
+        "Thermocline — depth interval of rapid temperature change.",
+        "Upwelling — upward movement of deeper water.",
+        "ENSO — coupled ocean–atmosphere variability in the tropical Pacific."
+      ],
+      "starter": "Why might warmer seawater coincide with lower marine productivity?",
+      "acquire": "Normal surface winds and pressure gradients drive Pacific surface circulation. Weaker easterlies alter the thermocline slope and nutrient supply. Compare the wind-driven upper-ocean processes with deep circulation influenced by temperature and salinity. El Niño and La Niña have regional effects; neither implies identical changes everywhere.",
+      "investigate": "Use NOAA's published 110°W neutral and strong El Niño profiles. Label depth and location; compare surface temperature, the depth of the temperature gradient and wind. Use the supplied conceptual chain to explain how reduced nutrient delivery could affect producers.",
+      "apply": "Sketch paired west–east Pacific cross-sections showing normal and El Niño conditions; label trade winds, thermocline and upwelling. Explain one likely fisheries impact and one limitation of using temperature alone to predict catches.",
+      "plenary": "Distinguish a thermocline, upwelling and thermohaline circulation.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "State the expected change in eastern Pacific upwelling during El Niño. [1]",
+          1,
+          "Upwelling weakens."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how weakened trade winds can affect marine primary production. [4]",
+          4,
+          "Weaker winds alter equatorial surface transport; eastern thermocline deepens/upwelling declines; fewer nutrients reach illuminated waters; nutrient limitation can reduce primary productivity."
+        ],
+        [
+          "Paper 2 B-style",
+          "Discuss how ENSO can affect environmental and human systems. [9]",
+          9,
+          "Connect ocean–atmosphere mechanisms to fisheries, rainfall, agricultural effects and vulnerability; compare regional outcomes and uncertainty; use NOAA observations and avoid treating all El Niño events as identical."
+        ]
+      ],
+      "exemplars": [
+        "Warm water means more photosynthesis everywhere. This overlooks nutrient limitation.",
+        "During El Niño the eastern thermocline can deepen, restricting nutrient supply to the photic zone. The response of fish catches also depends on species, fishing effort and other environmental factors."
+      ],
+      "id": "hl-period-016",
+      "reference": [
+        "2.4.6",
+        "4.1.14",
+        "2.4.10",
+        "2.4.11"
+      ],
+      "checked": "2026-12-13",
+      "source2": "https://oceanservice.noaa.gov/facts/ninonina.html"
+    },
+    {
+      "period": 25,
+      "title": "Anthropocene evidence and formal geological status",
+      "source": "https://quaternary.stratigraphy.org/working-groups/anthropocene",
+      "date": "International Commission on Stratigraphy, March 2024 decision and working-group account",
+      "kind": "Documented geological decision and proposed evidence",
+      "unit": "",
+      "rows": [],
+      "context": "The Anthropocene describes substantial human influence on Earth systems. Proposed geological signals include industrial materials and changes in sedimentary and biogeochemical records. In March 2024 the formal proposal to recognise a new geological epoch was not ratified; the term remains useful informally in Earth-system science.",
+      "diagram": [
+        "Industrial and land-use change",
+        "Material and chemical signals in sediments",
+        "Comparison across geological records",
+        "Formal stratigraphic assessment",
+        "Informal concept remains useful"
+      ],
+      "objective": "Distinguish evidence of anthropogenic environmental change from the requirements for a formal geological epoch.",
+      "terms": [
+        "Stratigraphy — study of rock and sediment layers and their temporal relationships.",
+        "Technofossil — human-made material or trace preserved in geological records.",
+        "Anthropocene — informal concept describing substantial human influence on Earth systems."
+      ],
+      "starter": "Does evidence of major human environmental impact necessarily justify a new geological epoch?",
+      "acquire": "Formal chronostratigraphy requires agreed boundaries and globally correlatable evidence. Human influence varies spatially and historically. The 2024 decision does not reject the evidence of anthropogenic change; it concerns formal geological classification. Teach the debate without asserting a ratified epoch.",
+      "investigate": "Sort the documented proposed signals: plastic fragments, concrete, changes in erosion/sedimentation, altered nitrogen and carbon cycling. For each, identify a possible preserved record and one limitation for globally synchronous correlation. Read the working-group account for the status of the proposal.",
+      "apply": "In pairs compare two claims: 'humans have fundamentally changed Earth systems' and 'the Anthropocene is a formally ratified epoch'. Identify the evidence required for each and write a precise correction.",
+      "plenary": "State the current formal status and why the informal term remains useful.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "State the outcome of the March 2024 formal epoch proposal. [1]",
+          1,
+          "It was not ratified as a formal geological epoch."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain why anthropogenic geological signals do not necessarily establish a single global boundary. [4]",
+          4,
+          "Signals differ in timing and preservation; local deposits may be incomplete; formal boundaries require correlation and agreed criteria; human pressures began at different times in different places."
+        ],
+        [
+          "Paper 2 B-style",
+          "Discuss the usefulness of the Anthropocene concept for environmental science. [9]",
+          9,
+          "Compare geological classification with evidence of Earth-system change, temporal and spatial variability, communication value, limits and implications. Acknowledge the 2024 decision and justify continued informal use."
+        ]
+      ],
+      "exemplars": [
+        "The Anthropocene was officially adopted because plastic is found in rocks. This is incorrect.",
+        "Plastic and other human-generated signals document environmental change, but formal epoch recognition requires stratigraphic criteria and agreement. The proposal was not ratified in 2024; the informal concept remains valuable."
+      ],
+      "id": "hl-period-025",
+      "reference": [
+        "3.1.18",
+        "3.1.19"
       ],
       "checked": "2026-12-13"
     },
@@ -149,6 +659,74 @@
       "checked": "2026-12-13"
     },
     {
+      "period": 38,
+      "title": "Carbon pricing and market failure",
+      "source": "https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets",
+      "date": "World Bank State and Trends of Carbon Pricing 2025, 10 June 2025",
+      "kind": "Reported count of operating pricing instruments",
+      "unit": "instruments",
+      "rows": [
+        [
+          "Previous year, derived from reported net change",
+          75
+        ],
+        [
+          "2025 reported",
+          80
+        ]
+      ],
+      "context": "The 2025 World Bank report counted 80 operating carbon-pricing instruments, five more than the previous year, and reported around 28% coverage of global greenhouse-gas emissions. Public revenues exceeded US$100 billion in 2024. The figures describe policy adoption, coverage and revenue, not emissions avoided. The previous instrument count is derived from the reported net change.",
+      "diagram": [
+        "Unpriced climate damage",
+        "Carbon tax or allowance obligation",
+        "Cost of emitting changes",
+        "Abatement and demand responses",
+        "Measured emissions outcomes"
+      ],
+      "objective": "Explain how a carbon price addresses an externality and evaluate the limits of policy-adoption evidence.",
+      "terms": [
+        "Negative externality — cost imposed on others that is not reflected in the private decision.",
+        "Carbon tax — levy on specified greenhouse-gas emissions or related activity.",
+        "Emissions trading system — system limiting covered emissions through tradable allowances."
+      ],
+      "starter": "Does raising more carbon-tax revenue necessarily mean emissions are falling?",
+      "acquire": "When emitting imposes a social cost beyond the private cost, an economic instrument can change incentives. A tax sets a price; an emissions cap sets a quantity constraint under its rules. Behaviour depends on alternatives, price responsiveness, monitoring and design. A corporate environmental claim needs evidence of scope, baseline and outcomes to avoid misleading impressions.",
+      "investigate": "Calculate the percentage increase in instruments from the derived 75 to 80, and the uncovered share implied by 28% coverage. Create three columns for adoption, price/coverage and observed emissions outcome; classify the report's figures and identify missing information.",
+      "apply": "Compare a tax with a cap-and-trade scheme for a real emitter. Discuss who pays and who benefits from revenue recycling; propose a way to verify a claim of emissions reduction without confusing offsets, avoided emissions and actual emissions.",
+      "plenary": "Write one statement supported by the report and one statement requiring further emissions data.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the percentage increase in the number of carbon-pricing instruments. [2]",
+          2,
+          "(80−75)/75 ×100 ≈6.7%; credit method and answer."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how a carbon tax may reduce a negative externality. [4]",
+          4,
+          "Tax raises private emitting costs; lower-cost abatement becomes attractive; consumption or production may shift; resulting emissions reduction lowers external climate costs if the policy is effective."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate market-based instruments for reducing greenhouse-gas emissions. [9]",
+          9,
+          "Compare tax and cap-and-trade, coverage, price, enforcement, incentives, distribution, revenue use and verified outcomes. Use the dated World Bank report and recognise that adoption alone does not establish effectiveness."
+        ]
+      ],
+      "exemplars": [
+        "There are 80 schemes, so global emissions have fallen. The data do not establish this.",
+        "A carbon tax can internalise some external costs, but the report's 28% coverage says nothing by itself about the strength of the incentive or tonnes avoided. Compare emissions trends, policy design and distributional impacts."
+      ],
+      "id": "hl-period-038",
+      "reference": [
+        "HL.b.3",
+        "HL.b.4",
+        "HL.b.5"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
       "period": 39,
       "title": "Legal personhood and environmental ethics",
       "source": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/",
@@ -203,6 +781,66 @@
         "HL.c.11"
       ],
       "checked": "2026-12-13"
+    },
+    {
+      "period": 40,
+      "title": "Ocean acidification and carbonate chemistry",
+      "source": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification",
+      "date": "NOAA ocean acidification resource, accessed 13 December 2026",
+      "kind": "Historical assessed change and chemical explanation",
+      "unit": "",
+      "rows": [],
+      "context": "NOAA reports a surface-ocean pH decline of about 0.1 units since the industrial era began; average ocean pH is around 8.1. A decline of 0.1 pH units corresponds to a factor of 10^0.1 in hydrogen-ion activity (about 1.26), not a 0.1% decrease. NOAA describes impacts on calcifying organisms such as oysters, corals and pteropods.",
+      "diagram": [
+        "Atmospheric CO₂ dissolves in seawater",
+        "Carbonic acid and bicarbonate equilibria",
+        "Hydrogen-ion activity rises",
+        "Carbonate ions become less available",
+        "Calcification may be impaired"
+      ],
+      "objective": "Explain carbonate chemistry and quantify the logarithmic meaning of a pH change.",
+      "terms": [
+        "Ocean acidification — long-term decrease in seawater pH.",
+        "pH — negative base-10 logarithm of hydrogen-ion activity.",
+        "Calcification — production of calcium carbonate structures."
+      ],
+      "starter": "How can an ocean with pH above 7 be acidifying?",
+      "acquire": "Dissolved CO₂ reacts with water, affecting carbonic-acid equilibria. Increased H⁺ shifts carbonate towards bicarbonate: H⁺ + CO₃²⁻ ⇌ HCO₃⁻. Water's polarity and high specific heat affect solubility and heat storage. Reduced carbonate availability can increase the difficulty of shell and skeleton formation; species and conditions differ.",
+      "investigate": "Use the reported pH fall of 0.1 and calculate 10^0.1. Express the increase in hydrogen-ion activity as a percentage. Complete a before/after comparison of pH direction, H⁺, carbonate availability and calcification pressure; do not treat a global mean as a site measurement.",
+      "apply": "Trace a possible consequence of pteropod shell damage through a marine food web. Compare emissions reductions with local management of other stresses. Explain why pH alone does not measure calcification rate.",
+      "plenary": "Explain why ocean acidification does not mean all seawater is below pH 7.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the approximate percentage rise in hydrogen-ion activity for a pH fall of 0.1. [2]",
+          2,
+          "(10^0.1 − 1) ×100 ≈25.9%; NOAA describes this as approximately 30%."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how increased dissolved CO₂ may reduce calcification. [4]",
+          4,
+          "Dissolved CO₂ alters carbonate equilibria; H⁺ increases; H⁺ combines with carbonate to form bicarbonate; less carbonate is available for calcium carbonate structures."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate strategies to reduce the impacts of ocean acidification on marine ecosystems. [9]",
+          9,
+          "Compare CO₂ mitigation, reducing local stressors, monitoring, habitat management and adaptation; use NOAA pH and organism evidence; consider global scale, local variability and limitations."
+        ]
+      ],
+      "exemplars": [
+        "The sea becomes acid because pH is less than seven. The reported average is still alkaline.",
+        "A pH decrease of 0.1 implies about 26% greater hydrogen-ion activity. Carbonate availability falls, potentially increasing stress on shell-building organisms even while average seawater remains alkaline."
+      ],
+      "id": "hl-period-040",
+      "reference": [
+        "4.1.7",
+        "4.1.8",
+        "4.1.9"
+      ],
+      "checked": "2026-12-13",
+      "source2": "https://oceanservice.noaa.gov/facts/acidification.html"
     },
     {
       "period": 45,
@@ -275,6 +913,320 @@
       "checked": "2026-12-13"
     },
     {
+      "period": 49,
+      "title": "Sustainable fisheries and uncertainty",
+      "source": "https://www.fao.org/interactive/state-of-fisheries-aquaculture/en/",
+      "date": "FAO State of World Fisheries and Aquaculture 2024, stock assessment for 2021",
+      "kind": "Reported proportions of monitored marine stocks",
+      "unit": "% of assessed stocks",
+      "rows": [
+        [
+          "Within biologically sustainable levels, 2021",
+          62.3
+        ],
+        [
+          "At biologically unsustainable levels, 2021",
+          37.7
+        ]
+      ],
+      "context": "The 2024 FAO report describes the status of assessed marine fish stocks in 2021, not the percentage of all fish caught or a live 2026 estimate. The two categories sum to 100%. A stock's sustainability classification depends on the assessment method and reference points.",
+      "diagram": [
+        "Stock growth and recruitment",
+        "Fishing and natural mortality",
+        "Estimated biomass and uncertainty",
+        "Adaptive catch or effort rule",
+        "Monitoring and adjustment"
+      ],
+      "objective": "Interpret fisheries stock-status evidence and explain why sustainable harvest rules require precaution.",
+      "terms": [
+        "Recruitment — addition of individuals to a population or harvestable stock.",
+        "Maximum sustainable yield — long-run maximum average harvest under specified biological conditions.",
+        "Precautionary management — acting to reduce risk despite incomplete knowledge."
+      ],
+      "starter": "Does a large catch prove that a fishery is healthy?",
+      "acquire": "Stock biomass is a quantity; harvest and recruitment are rates. In a simple logistic model surplus production peaks around half of carrying capacity, but real systems vary. Catch per unit effort may be distorted by technology or fish aggregation. Management must account for recruitment variability, ecosystem interactions and uncertain stock estimates.",
+      "investigate": "Calculate the percentage-point gap between sustainable and unsustainable assessed stocks. Explain why the figures cannot tell you the mass of fish landed sustainably. Draw a qualitative surplus-production curve and label low, intermediate and high biomass; do not assign invented stock values.",
+      "apply": "Compare fixed quotas, adaptive harvest rules and protected nursery areas. State what real observations would trigger a more cautious rule and consider the consequences for fishing communities.",
+      "plenary": "State one reason maximum sustainable yield is not a guaranteed safe catch.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the percentage-point difference between the two FAO categories. [2]",
+          2,
+          "62.3−37.7 = 24.6 percentage points."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain why a fixed quota based on maximum sustainable yield may be risky. [4]",
+          4,
+          "Recruitment varies; estimates have uncertainty; carrying capacity and food webs change; actual catches/enforcement can differ, so the quota can exceed replenishment."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate contrasting fisheries management strategies. [9]",
+          9,
+          "Compare adaptive quotas, effort controls, seasonal/area closures, monitoring and community tenure; consider food security, equity, enforcement and ecological uncertainty; use dated FAO evidence."
+        ]
+      ],
+      "exemplars": [
+        "37.7% of the fish caught were unsustainable. The denominator is incorrect.",
+        "In 2021, 37.7% of FAO-assessed stocks were classified as unsustainably fished. This stock count is not a catch-weighted percentage; management must consider each stock's evidence and recruitment."
+      ],
+      "id": "hl-period-049",
+      "reference": [
+        "4.3.13"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 52,
+      "title": "Wastewater treatment and nutrient removal",
+      "source": "https://www.epa.gov/nutrientpollution/sources-and-solutions-wastewater",
+      "date": "US EPA wastewater and nutrient pollution resource, accessed 13 December 2026",
+      "kind": "Documented treatment pathways",
+      "unit": "",
+      "rows": [],
+      "context": "The EPA identifies domestic and industrial wastewater as sources of nitrogen and phosphorus. Treatment systems differ in nutrient removal: conventional treatment can reduce solids and organic matter, while enhanced processes can specifically reduce nutrients before discharge.",
+      "diagram": [
+        "Screening and primary settlement",
+        "Biological secondary treatment",
+        "Advanced nutrient or contaminant removal when required",
+        "Disinfection where appropriate",
+        "Treated discharge and monitoring"
+      ],
+      "objective": "Match wastewater treatment processes to pollutant types and evaluate outcomes.",
+      "terms": [
+        "Primary treatment — physical removal of settleable solids and other material.",
+        "Secondary treatment — biological reduction of biodegradable organic pollution.",
+        "Tertiary or advanced treatment — additional treatment targeting specified residual pollutants."
+      ],
+      "starter": "Can clear-looking treated water still cause eutrophication?",
+      "acquire": "Primary settling separates solids; secondary biological treatment uses microbes to reduce biodegradable organic matter. Advanced processes can target nutrients using biological or chemical removal and filtration. Disinfection addresses pathogens rather than necessarily dissolved nutrients. Treatment stages vary by plant; sludge must also be managed.",
+      "investigate": "Create a treatment decision table for settleable solids, biodegradable organic matter, dissolved nitrate/phosphate and pathogens. Match each to suitable processes and explain one limitation. Use the EPA source to justify why enhanced treatment differs from conventional treatment.",
+      "apply": "Design a monitoring plan comparing influent and effluent BOD, suspended solids, nitrogen, phosphorus and microbial indicators. Use the formula percentage removal = (inlet−outlet)/inlet ×100 only with actual measurements. No sewage handling.",
+      "plenary": "Identify which evidence is needed to show that nutrient removal reduced downstream eutrophication.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify the treatment stage that uses microbes to reduce biodegradable organic matter. [1]",
+          1,
+          "Secondary biological treatment."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how primary and secondary treatment reduce different forms of pollution. [4]",
+          4,
+          "Primary physical settling removes settleable solids; secondary microbes degrade dissolved/suspended biodegradable organics, reducing oxygen demand; neither necessarily removes all dissolved nutrients."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate enhanced wastewater treatment as a response to water pollution. [9]",
+          9,
+          "Compare targeted nutrient removal, BOD reduction, disinfection, energy, cost, sludge, monitoring and diffuse sources. Distinguish treatment performance from downstream ecosystem response."
+        ]
+      ],
+      "exemplars": [
+        "Secondary treatment makes all water safe to drink. This overstates the process.",
+        "Biological treatment lowers organic load, but residual nutrients may remain. Enhanced removal and effluent monitoring can reduce nutrient pressure; downstream response also depends on other catchment inputs."
+      ],
+      "id": "hl-period-052",
+      "reference": [
+        "4.4.12"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 59,
+      "title": "Soil profiles and formation",
+      "source": "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/a-soil-profile",
+      "date": "USDA Natural Resources Conservation Service, accessed 13 December 2026",
+      "kind": "Documented soil horizon classification",
+      "rows": [],
+      "context": "The USDA uses master horizon designations O, A, E, B and C to describe soil layers. Organic surface material, mineral topsoil, a zone of removal, a zone of alteration or accumulation, and relatively little-altered parent material are distinguished by properties. Not every profile contains every horizon or in the same thickness.",
+      "diagram": [
+        "Organic surface material (O, where present)",
+        "Mineral topsoil (A)",
+        "Eluviated layer (E, where present)",
+        "Subsoil (B)",
+        "Relatively little-altered parent material (C)"
+      ],
+      "objective": "Identify major soil horizons and explain why soil profiles vary with soil-forming factors.",
+      "terms": [
+        "Eluviation — removal of dissolved or suspended material from a soil horizon.",
+        "Illuviation — accumulation of transported material in another horizon.",
+        "Parent material — material from which soil develops."
+      ],
+      "starter": "Why is the darkest layer not necessarily the most fertile layer at every site?",
+      "acquire": "Soil develops through weathering, organic inputs, biological mixing and movement of substances with water. The A horizon often mixes minerals and organic matter; an E horizon may show losses of clay, iron or organic material; a B horizon may accumulate transported material or show alteration. Climate, organisms, relief, parent material and time interact.",
+      "investigate": "Use the USDA reference diagram. Draw a profile with the appropriate master letters and annotate organic inputs, weathering, downward water flow and possible transfers of material. Compare the pictured profile with a soil where the O or E horizon is absent. Treat the second profile as a conceptual possibility, not a sampled site.",
+      "apply": "Compare likely soil formation on a humid vegetated slope and recently exposed parent material. Give three mechanistic differences; identify field observations that could test them. Do not assign arbitrary layer depths.",
+      "plenary": "Explain why horizon letters cannot be inferred from depth alone.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify the master horizon commonly associated with eluviation. [1]",
+          1,
+          "E horizon, where present."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how climate and organisms influence soil profile development. [4]",
+          4,
+          "Climate affects water movement, weathering and decomposition; organisms add organic matter, mix soil and affect chemical/physical processes. Credit two linked explanations."
+        ],
+        [
+          "Paper 2 B-style",
+          "Discuss how soil-forming factors determine soil properties and agricultural potential. [9]",
+          9,
+          "Compare climate, organisms, relief, parent material and time; link processes to horizons, drainage, nutrient retention and limitations; recognise variation and management effects."
+        ]
+      ],
+      "exemplars": [
+        "All soils have five layers. The classification is not a universal profile.",
+        "An E horizon can develop when material is removed from a mineral layer, but drainage, parent material and biological activity influence whether such a horizon is expressed. The profile must be observed rather than assumed."
+      ],
+      "id": "hl-period-059",
+      "reference": [
+        "5.1.15",
+        "5.1.16",
+        "5.1.17",
+        "5.1.18"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 60,
+      "title": "Soil texture, clay and cation exchange",
+      "source": "https://www.nrcs.usda.gov/state-offices/illinois/soil-tech-note-15a-cation-exchange-capacity",
+      "source2": "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/soil-texture-calculator",
+      "date": "USDA NRCS Cation Exchange Capacity and Soil Texture Calculator, accessed 13 December 2026",
+      "kind": "Established soil classification and chemical mechanism",
+      "rows": [],
+      "context": "Soil texture class describes relative mass fractions of sand, silt and clay. USDA describes negatively charged sites on clay minerals and stable organic matter that attract positively charged ions. Different clay minerals and pH conditions have different exchange properties; a texture class alone is not a measured cation exchange capacity.",
+      "diagram": [
+        "Clay minerals and organic matter",
+        "Negatively charged exchange sites",
+        "Reversible retention of nutrient cations",
+        "Exchange with soil solution",
+        "Plant uptake or leaching"
+      ],
+      "objective": "Explain how particle size, mineralogy and organic matter affect water movement and nutrient retention.",
+      "terms": [
+        "Texture — relative proportions of sand, silt and clay in fine soil.",
+        "Cation exchange capacity — capacity to retain exchangeable positively charged ions.",
+        "Soil structure — arrangement of particles into aggregates."
+      ],
+      "starter": "Would two soils with the same clay percentage necessarily have the same fertility?",
+      "acquire": "Smaller particles can provide greater surface area per unit mass, but pore structure controls actual water movement. Charged surfaces retain ions such as calcium, magnesium and potassium by reversible exchange. Organic matter and clay type affect exchange capacity. Nitrate is negatively charged and is not retained by ordinary negatively charged cation-exchange sites in the same way.",
+      "investigate": "Classify these mechanisms into texture, structure or chemistry: particle-size distribution; aggregates; charged clay sites; ion exchange; large continuous pores; root channels. Use the USDA texture calculator with actual teacher-provided or published sample proportions only. If none are available, explain the triangle method using its labelled axes without inventing a sample.",
+      "apply": "Compare sandy and clay-rich soils qualitatively for drainage, surface area and cation retention. Explain why aggregation, compaction, pH and mineralogy could reverse simplistic predictions; propose actual measurements of texture, pH and exchange capacity.",
+      "plenary": "State why texture is not equivalent to fertility.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify the charge on the exchange sites that retain nutrient cations. [1]",
+          1,
+          "Negative charge; award one mark for correctly identifying negatively charged exchange sites."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how clay and organic matter can affect nutrient retention. [4]",
+          4,
+          "Provide charged surfaces; attract cations electrostatically; retain exchangeable nutrient ions; reduce some leaching while permitting exchange and plant uptake."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate soil management practices for maintaining fertility. [9]",
+          9,
+          "Compare organic inputs, erosion reduction, compaction management, pH and fertiliser management; link structure, texture and exchange chemistry; consider measured soil properties, drainage and crop needs."
+        ]
+      ],
+      "exemplars": [
+        "Clay is always more fertile than sand. This ignores mineralogy and other constraints.",
+        "Clay and organic matter can retain nutrient cations, but exchange capacity varies with mineral type and pH. Waterlogging or compaction may limit roots even where nutrient retention is high."
+      ],
+      "id": "hl-period-060",
+      "reference": [
+        "5.1.19"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 69,
+      "title": "Orbital cycles and past climate",
+      "source": "https://science.nasa.gov/earth/earth-observatory/paleoclimatology-explaining-the-evidence/",
+      "date": "NASA Earth Observatory paleoclimatology explainer, accessed 13 December 2026",
+      "kind": "Approximate astronomical cycle timescales",
+      "unit": "years",
+      "rows": [
+        [
+          "Eccentricity cycle",
+          100000
+        ],
+        [
+          "Obliquity cycle",
+          41000
+        ],
+        [
+          "Precession: shorter climatic cycle",
+          19000
+        ],
+        [
+          "Precession: longer climatic cycle",
+          23000
+        ]
+      ],
+      "context": "NASA describes orbital variations operating on tens of thousands of years. Eccentricity changes orbit shape, obliquity changes axial tilt and precession changes the orientation and seasonal timing of Earth's orbit/axis. These are approximate characteristic timescales; climatic precession is not simply the period of axial precession alone.",
+      "diagram": [
+        "Orbital geometry changes",
+        "Seasonal and latitudinal insolation changes",
+        "Ice and ocean responses",
+        "Feedbacks amplify or modify climate response",
+        "Long-term climate variability"
+      ],
+      "objective": "Compare orbital cycles and explain why their timescales do not explain rapid recent warming on their own.",
+      "terms": [
+        "Eccentricity — variation in orbital shape.",
+        "Obliquity — variation in axial tilt.",
+        "Climatic precession — changing seasonal timing relative to Earth's orbital position."
+      ],
+      "starter": "Could a process operating over tens of thousands of years explain the entire observed modern warming trend?",
+      "acquire": "Orbital variations alter the seasonal and geographical distribution of sunlight. High-latitude summer insolation can influence whether snow and ice persist. Ice–albedo and carbon-cycle feedbacks amplify or modify the response. Attribution of recent climate change requires considering measured forcings, not simply the existence of natural cycles.",
+      "investigate": "Compare the four reported approximate periods. Calculate 100,000/41,000 and the range of climatic-precession periods. Sketch three distinct orbital mechanisms; label them as conceptual, not to scale.",
+      "apply": "Explain how reduced high-latitude summer insolation could contribute to persistent ice. Compare this with increased greenhouse gases altering outgoing longwave radiation. Use the distinct timescales to challenge an overly simple attribution claim.",
+      "plenary": "Name one orbital mechanism and one feedback, explaining their different roles.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate how many approximate obliquity cycles fit into one 100,000-year eccentricity cycle. [2]",
+          2,
+          "100,000/41,000 ≈2.44."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how orbital changes may influence ice-sheet development. [4]",
+          4,
+          "Orbital changes alter seasonal/latitudinal insolation; cooler summers can reduce melting; snow and ice persist; higher albedo reduces absorbed solar energy and reinforces cooling."
+        ],
+        [
+          "Paper 2 B-style",
+          "Discuss the importance of natural orbital cycles in explaining climate change across different timescales. [9]",
+          9,
+          "Compare three orbital mechanisms, evidence from past climate, feedbacks and timescales; distinguish from anthropogenic forcing and modern attribution; avoid claiming natural variability cannot occur."
+        ]
+      ],
+      "exemplars": [
+        "Orbital cycles explain all warming because they affect solar radiation. This does not establish modern attribution.",
+        "Orbital changes redistribute insolation over millennia, with ice feedbacks affecting long-term climate. Modern attribution requires independent forcing evidence and must account for the much shorter recent warming timescale."
+      ],
+      "id": "hl-period-069",
+      "reference": [
+        "6.1.7",
+        "6.1.8"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
       "period": 71,
       "title": "Climate observations and attribution",
       "source": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
@@ -341,6 +1293,134 @@
       "checked": "2026-12-13"
     },
     {
+      "period": 72,
+      "title": "Climate scenarios, model evidence and uncertainty",
+      "source": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+      "date": "IPCC AR6 Synthesis Report (2023), section B.1",
+      "kind": "Assessed conditional scenario projections",
+      "unit": "°C above 1850–1900, averaged 2081–2100",
+      "rows": [
+        [
+          "Very low emissions SSP1-1.9",
+          1.4
+        ],
+        [
+          "Intermediate SSP2-4.5",
+          2.7
+        ],
+        [
+          "Very high SSP5-8.5",
+          4.4
+        ]
+      ],
+      "context": "IPCC assesses very likely ranges of 1.0–1.8°C, 2.1–3.5°C and 3.3–5.7°C respectively. These are conditional outcomes under emissions scenarios, not measured temperatures or three equally probable forecasts. The periods and baseline match across all three.",
+      "diagram": [
+        "Socioeconomic and emissions assumptions",
+        "Atmospheric concentrations and radiative forcing",
+        "Climate model response",
+        "Ensemble and assessed uncertainty",
+        "Conditional scenario outcomes"
+      ],
+      "objective": "Compare climate projections and distinguish scenario uncertainty from model uncertainty.",
+      "terms": [
+        "Scenario — internally consistent conditional future pathway.",
+        "Ensemble — collection of model simulations.",
+        "Baseline — period against which temperature changes are measured."
+      ],
+      "starter": "Why can credible climate projections have different future temperatures?",
+      "acquire": "Climate models represent physical processes and are assessed against observations and past behaviour. Alternative emissions pathways drive different forcing; parameterisation and internal variability also affect outcomes. Confidence or likelihood language is not a guarantee of an individual future. Do not assign arbitrary probabilities to the SSPs.",
+      "investigate": "Use the central estimates to calculate the high–low scenario difference. Plot each central estimate with its stated very likely range; calculate interval widths. Compare overlap of the intermediate and very-high ranges and explain what overlap does and does not imply.",
+      "apply": "Recommend one decision that is robust under contrasting scenarios and one requiring updated evidence. Explain how mitigation changes a pathway while adaptation manages impacts.",
+      "plenary": "Write one sentence distinguishing a conditional projection from an observation.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the difference between central high- and low-emissions warming estimates. [2]",
+          2,
+          "4.4−1.4 = 3.0°C."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain two reasons future climate projections differ. [4]",
+          4,
+          "Different emissions assumptions produce different radiative forcing; differences in model representation/internal variability produce differing responses even for a similar pathway. Credit linked explanations."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate climate models as a basis for environmental decision-making. [9]",
+          9,
+          "Compare physical consistency, hindcast evaluation, ensembles, ranges, scenario assumptions, regional limitations and robust risk management. Use IPCC evidence and distinguish conditional uncertainty from lack of evidence."
+        ]
+      ],
+      "exemplars": [
+        "The IPCC predicts exactly 4.4°C. This treats one scenario's central estimate as certainty.",
+        "The high and low scenarios differ by 3.0°C in assessed central estimates for 2081–2100. The difference illustrates the importance of emissions assumptions; uncertainty ranges also reflect limitations of climate response estimates."
+      ],
+      "id": "hl-period-072",
+      "reference": [
+        "6.2.11",
+        "6.2.12"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 80,
+      "title": "Stratospheric ozone equations and catalytic destruction",
+      "source": "https://ozone.unep.org/20-questions-and-answers",
+      "date": "UNEP Ozone Secretariat, Twenty Questions and Answers About the Ozone Layer, 2022 assessment",
+      "kind": "Documented atmospheric reaction mechanisms",
+      "unit": "",
+      "rows": [],
+      "context": "UNEP describes ozone formation through ultraviolet photolysis of oxygen, and ozone destruction through natural reactions and catalytic halogen cycles. Chlorine is regenerated in a simplified catalytic cycle, permitting repeated ozone destruction. Stratospheric ozone absorbs UV radiation, unlike ground-level ozone's role as a pollutant.",
+      "diagram": [
+        "UV photolysis of O₂",
+        "Atomic oxygen combines with O₂",
+        "O₃ formation and UV absorption",
+        "Halogen-catalysed O₃ destruction",
+        "Chlorine regenerated"
+      ],
+      "objective": "Write balanced simplified ozone reactions and explain the role of catalytic chlorine.",
+      "terms": [
+        "Photolysis — chemical bond breaking caused by absorbed radiation.",
+        "Catalyst — substance regenerated over a reaction cycle.",
+        "Stratospheric ozone — O₃ in the stratosphere that absorbs harmful UV radiation."
+      ],
+      "starter": "How can a chlorine atom destroy more than one ozone molecule?",
+      "acquire": "Formation: O₂ + UV → 2O; O + O₂ + M → O₃ + M (M removes excess energy). Photolysis: O₃ + UV → O₂ + O. Simplified chlorine cycle: Cl + O₃ → ClO + O₂; ClO + O → Cl + O₂. Net: O₃ + O → 2O₂. This cycle is a teaching example, not the only polar ozone-loss mechanism.",
+      "investigate": "Balance and annotate all five reactions. Cancel Cl and ClO in the two catalytic equations, write the net equation and check atom conservation. Distinguish photolysis energy from the collision partner M.",
+      "apply": "Compare the consequences of reduced stratospheric ozone and increased tropospheric ozone. Explain why controls on long-lived halogen compounds can take time to affect ozone recovery.",
+      "plenary": "Identify the species regenerated by the simplified catalytic cycle.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "State the net reaction for the two chlorine-catalysed equations. [2]",
+          2,
+          "O₃ + O → 2O₂; credit correct reactants/products and balancing."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how chlorine catalyses ozone destruction. [4]",
+          4,
+          "Cl reacts with O₃ to form ClO and O₂; ClO reacts with O; chlorine is regenerated; the catalyst can react again, removing further ozone."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate international action to address stratospheric ozone depletion. [9]",
+          9,
+          "Use catalytic chemistry, long atmospheric lifetimes, Montreal Protocol controls, compliance, substitution and climate trade-offs. Distinguish reduced input from measured ozone recovery."
+        ]
+      ],
+      "exemplars": [
+        "Chlorine is used up in each ozone reaction. This omits regeneration.",
+        "Cl forms ClO when it reacts with O₃; the next reaction reforms Cl. Because chlorine is regenerated, net ozone loss can occur repeatedly while the catalyst persists."
+      ],
+      "id": "hl-period-080",
+      "reference": [
+        "6.4.6"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
       "period": 82,
       "title": "Montreal Protocol and refrigerants",
       "source": "https://ozone.unep.org/facts-and-figures-ozone-protection",
@@ -401,6 +1481,130 @@
       "reference": [
         "6.4.12",
         "6.4.13"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 88,
+      "title": "Hong Kong EIA process and impact prediction",
+      "source": "https://www.epd.gov.hk/eia/en/guid/ordinance/guide1-3.html",
+      "source2": "https://www.epd.gov.hk/eia/en/faq/index.html",
+      "date": "Hong Kong EPD EIA Ordinance guide, accessed 13 December 2026",
+      "kind": "Documented statutory procedure",
+      "rows": [],
+      "context": "Hong Kong's EPD describes an environmental assessment process under the EIA Ordinance. Where the Director considers the report to satisfy the study brief and Technical Memorandum requirements, the applicant is required to make the report available for public comment for 30 days. This is a statutory process description, not a result of any named project's ecological monitoring.",
+      "diagram": [
+        "Project proposal and study requirements",
+        "Baseline observations",
+        "Predicted impacts and alternatives",
+        "Public inspection and review",
+        "Permit conditions and monitoring"
+      ],
+      "objective": "Explain how environmental impact assessment uses baseline evidence, impact prediction, alternatives and public scrutiny.",
+      "terms": [
+        "Baseline — environmental conditions against which proposed changes are compared.",
+        "Mitigation hierarchy — prioritisation of avoiding impacts, then minimising, restoring or appropriately compensating.",
+        "Environmental impact assessment — systematic evaluation of potential environmental effects before a decision."
+      ],
+      "starter": "Does approval of an EIA report establish that a project will cause no environmental harm?",
+      "acquire": "An EIA distinguishes measured baseline conditions from predicted future impacts. Alternatives and mitigation can reduce identified risks; permit conditions and monitoring can test whether commitments are implemented. The Hong Kong process provides public inspection and review, but consultation and approval are not equivalent to proven outcomes.",
+      "investigate": "Using the linked EPD guide, identify the role of the applicant, Director, study requirements and public inspection. Complete a table: step, evidence required, decision or responsibility, uncertainty. Record the reported 30-day consultation period and its qualifying conditions.",
+      "apply": "Select one actual public-register project for independent follow-up. For the class exercise, propose a baseline matrix (habitat, air, water, noise) with measurement methods and comparison times; explicitly mark it as a proposed plan, not actual project data.",
+      "plenary": "Differentiate baseline measurement, predicted effect and observed post-development outcome.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "State the public-comment period described for qualifying EIA reports. [1]",
+          1,
+          "30 days; award one mark for the correct statutory public-comment period."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain two reasons baseline evidence is important in an EIA. [4]",
+          4,
+          "It characterises existing environmental conditions to distinguish pre-existing pressures from project impacts; it provides a comparator for prediction and later monitoring. Credit two linked functions."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate environmental impact assessment as a tool for sustainable resource development. [9]",
+          9,
+          "Compare baseline quality, alternatives, prediction uncertainty, mitigation, consultation, permit enforcement and outcome monitoring. Discuss limitations of procedural compliance; justify a conditional judgement."
+        ]
+      ],
+      "exemplars": [
+        "The EIA was approved so the environment is safe. Approval is not outcome evidence.",
+        "The statutory 30-day public-comment stage provides a route for scrutiny, but the quality of baseline data, enforceable mitigation and follow-up monitoring determine whether predicted impacts are adequately addressed."
+      ],
+      "id": "hl-period-088",
+      "reference": [
+        "7.1.14",
+        "7.1.15"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 93,
+      "title": "Nuclear energy in comparative electricity systems",
+      "source": "https://www.iea.org/reports/global-energy-review-2025/electricity",
+      "date": "IEA Global Energy Review 2025, generation data for 2024",
+      "kind": "Reported electricity generation shares",
+      "unit": "% of electricity generation",
+      "rows": [
+        [
+          "Nuclear share globally",
+          9
+        ],
+        [
+          "Nuclear share in United States",
+          18
+        ]
+      ],
+      "context": "The IEA's 2025 review reports nuclear power supplied 9% of global electricity in 2024 and 18% in the United States. The US electricity mix also included renewables (23%), coal (16%) and natural gas (over 40%). These are generation shares, not installed capacity or shares of total energy consumption.",
+      "diagram": [
+        "Nuclear fission releases heat",
+        "Steam drives turbine",
+        "Generator produces electricity",
+        "Grid supplies demand",
+        "Fuel cycle and waste management"
+      ],
+      "objective": "Compare nuclear electricity contributions and evaluate nuclear power using consistent energy-system criteria.",
+      "terms": [
+        "Nuclear fission — splitting of heavy atomic nuclei with energy release.",
+        "Capacity factor — actual generation divided by theoretical maximum generation over a period.",
+        "Lifecycle emissions — emissions across construction, operation, fuel supply and end-of-life stages."
+      ],
+      "starter": "Can a technology supply reliable low-carbon electricity while creating other environmental risks?",
+      "acquire": "Fission releases energy as heat, which generates steam and drives turbines. Nuclear stations generally provide firm generation with low operational carbon emissions, but construction, uranium supply, long-lived radioactive waste, safety and decommissioning involve costs and governance. Generation share differs from capacity and from whole-economy energy share.",
+      "investigate": "Calculate the percentage-point difference and the ratio of US to global nuclear shares. Explain why these percentages cannot establish actual generation in TWh. Compare the US shares of nuclear, renewables and coal using the reported 2024 mix; avoid inventing a precise gas share.",
+      "apply": "Create a decision matrix for nuclear, wind/solar with flexibility and fossil-fuel generation. Use reliability, lifecycle emissions, waste, safety, land, cost and timing as criteria. Explain which actual additional data are required for a country-specific decision.",
+      "plenary": "Explain why low operational emissions do not imply zero lifecycle impacts.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the difference between US and global nuclear electricity shares in 2024. [2]",
+          2,
+          "18−9 = 9 percentage points."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain two advantages and two limitations of nuclear electricity. [4]",
+          4,
+          "Possible advantages: firm output and low operational greenhouse-gas emissions. Limitations: radioactive waste, capital and construction requirements, accident risk or fuel supply. Credit distinct accurate points."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate nuclear power as part of a low-carbon energy transition. [9]",
+          9,
+          "Compare lifecycle emissions, firm generation, system flexibility, waste, safety, cost, timescale and public acceptance. Use IEA shares without inferring cost or emissions outcomes from shares alone; justify a context-dependent mix."
+        ]
+      ],
+      "exemplars": [
+        "Nuclear is completely clean. This ignores lifecycle impacts and waste.",
+        "Nuclear provided 18% of US electricity in 2024 compared with 9% globally. It can supply firm low-carbon generation, but a decision requires lifecycle evidence, costs, waste arrangements and comparison with renewable-based alternatives."
+      ],
+      "id": "hl-period-093",
+      "reference": [
+        "7.2.9"
       ],
       "checked": "2026-12-13"
     },
@@ -471,6 +1675,63 @@
       "id": "hl-period-100",
       "reference": [
         "8.1.9"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 105,
+      "title": "Photochemical smog and secondary pollutants",
+      "source": "https://www.epa.gov/ground-level-ozone-pollution/ground-level-ozone-basics",
+      "date": "US EPA ground-level ozone resource, accessed 13 December 2026",
+      "kind": "Documented pollutant sources and atmospheric chemistry",
+      "unit": "",
+      "rows": [],
+      "context": "EPA distinguishes emitted nitrogen oxides and volatile organic compounds from ground-level ozone formed through atmospheric reactions in sunlight. Traffic and industrial activities provide precursors. Ozone concentration depends on chemical reaction pathways and meteorology, not simply the quantity of one pollutant emitted.",
+      "diagram": [
+        "NOₓ and VOC emissions",
+        "Sunlight-driven photochemistry",
+        "Formation of secondary oxidants",
+        "Transport and dispersion",
+        "Exposure of people and plants"
+      ],
+      "objective": "Explain primary and secondary pollutant formation and assess precursor-control strategies.",
+      "terms": [
+        "Primary pollutant — pollutant emitted directly.",
+        "Secondary pollutant — pollutant formed through environmental reactions.",
+        "Photochemical smog — mixture of secondary oxidants produced by light-driven atmospheric chemistry."
+      ],
+      "starter": "Why can ozone concentrations be elevated downwind of pollution sources?",
+      "acquire": "NO₂ photolysis produces atomic oxygen, which combines with O₂ to form ozone. NO can also consume ozone; VOC oxidation can promote net ozone production by converting NO to NO₂ without consuming ozone. Peroxyacetyl nitrate (PAN) is another secondary oxidant formed in VOC/NOₓ photochemistry. Sunlight, temperature, wind and mixing affect concentrations.",
+      "investigate": "Classify the following as primary emission, secondary product or controlling condition: emitted NOₓ, solvent VOCs, O₃, PAN, solar radiation, weak wind. Annotate the pathway with NO₂ + UV → NO + O and O + O₂ + M → O₃ + M. Explain why ozone is not directly emitted by vehicle exhaust.",
+      "apply": "Compare a roadside site and a downwind site conceptually. Specify actual monitoring needed to test where ozone peaks: O₃, NOₓ, VOC indicators, meteorology and matched times. Explain why precursor controls can have nonlinear effects.",
+      "plenary": "Distinguish beneficial stratospheric ozone from harmful ground-level ozone.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify two precursor pollutant groups involved in ground-level ozone formation. [2]",
+          2,
+          "Nitrogen oxides (NOₓ) and volatile organic compounds (VOCs)."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how photochemical smog can form in an urban airshed. [4]",
+          4,
+          "NOₓ and VOCs are emitted; sunlight drives NO₂ photolysis; oxygen atoms form ozone; VOC radical chemistry can support net ozone accumulation, with mixing/weather affecting concentration."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate strategies for reducing photochemical smog. [9]",
+          9,
+          "Compare transport and industrial precursor controls, monitoring, chemistry, transboundary transport, meteorology, public health and distribution of exposure. Discuss nonlinear response and justify a combined approach."
+        ]
+      ],
+      "exemplars": [
+        "Vehicles emit ozone directly. Ground-level ozone is a secondary pollutant.",
+        "NOₓ and VOC emissions provide precursors; sunlight-driven reactions form ozone. The highest ozone concentration may occur downwind, so emission inventories and matched air-quality and weather observations are needed to evaluate controls."
+      ],
+      "id": "hl-period-105",
+      "reference": [
+        "8.3.8"
       ],
       "checked": "2026-12-13"
     }
