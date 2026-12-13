@@ -74,7 +74,7 @@
         "Longshore drift: net movement of sediment along a coast.",
         "Sediment budget: inputs minus outputs over a stated period."
       ],
-      "caseId": "venice-heritage",
+      "caseId": "netherlands-sand-motor",
       "stimulus": {
         "kind": "illustrative",
         "headers": [
@@ -799,7 +799,7 @@
         "Flow: transfer into or out of a stock per unit time.",
         "Negative feedback: response counteracting an initial change."
       ],
-      "caseId": "regional-hunger",
+      "caseId": "hk-water",
       "stimulus": {
         "kind": "illustrative",
         "headers": [
@@ -978,7 +978,7 @@
         "Dissolved oxygen: oxygen present in water, commonly measured in mg/L.",
         "Recharge: water entering a groundwater store."
       ],
-      "caseId": "hk-wetland",
+      "caseId": "gulf-hypoxia",
       "stimulus": {
         "kind": "illustrative",
         "headers": [
@@ -1272,7 +1272,7 @@
         "Liability: legal responsibility for harm or breach.",
         "Enforcement: measures used to ensure obligations are followed."
       ],
-      "caseId": "global-protection",
+      "caseId": "hk-water-law",
       "stimulus": {
         "kind": "illustrative",
         "headers": [
