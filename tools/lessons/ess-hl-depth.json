@@ -1,0 +1,3277 @@
+{
+  "version": 1,
+  "source": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf",
+  "scope": "Original HL subtopic teaching packs; existing reference numbers are candidate mappings, not certified statement-level coverage. Each pack contains a complete inquiry task and focus notes for existing planned slots; focus notes are not separately complete 50-minute lessons. Solid waste has shared content with lens applications.",
+  "records": [
+    {
+      "code": "1.3",
+      "topic": "e-1",
+      "title": "Sustainability",
+      "inquiry": "Can a society meet human needs without exceeding ecological limits?",
+      "notes": "A planetary boundary is a proposed threshold of a large-scale Earth-system process, not a local carrying capacity. A control variable is a measurable proxy, and the zone of increasing risk represents uncertainty rather than a precise tipping date. A country-level footprint can be compared with its biocapacity, but allocating a global boundary fairly requires assumptions about population, historical responsibility and trade.",
+      "terms": [
+        "Control variable: measurable indicator used to assess a system process.",
+        "Biocapacity: productive area available to regenerate resources and assimilate specified wastes.",
+        "Threshold: level at which a system response may change substantially."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Indicator",
+          "Current index",
+          "Reference limit"
+        ],
+        "rows": [
+          [
+            "A",
+            0.9,
+            1
+          ],
+          [
+            "B",
+            1.3,
+            1
+          ],
+          [
+            "C",
+            2.4,
+            1
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate the percentage by which C exceeds its reference limit. [2]",
+          "guidance": "(2.4−1)/1 ×100 = 140%."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why comparing the three ratios does not establish which process will tip first. [4]",
+          "guidance": "Control variables differ; uncertainties and response shapes differ; interactions and delays matter; a boundary is a risk-management reference, not a prediction."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate quantitative indicators as a basis for sustainability decisions. [9]",
+          "guidance": "Use ratios and absolute impacts; compare ecological, social and distributive dimensions; evaluate uncertainty, boundaries and trade. Judge indicators as aids rather than automatic policy rules."
+        }
+      ],
+      "caseId": "regional-hunger",
+      "sdg": "SDG 12",
+      "cas": "Compare school resource use against a justified target.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to sustainability.",
+      "focus": [
+        {
+          "id": "ess-hl-1-3-01",
+          "learning": "Quantifying planetary boundaries and interpreting uncertainty",
+          "references": [
+            "1.3.19"
+          ],
+          "detail": "Normalise a control variable against a reference limit; distinguish crossing a boundary from triggering irreversible change. Compare ratios without assuming equal risk.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.1",
+      "topic": "e-2",
+      "title": "Individuals, populations, communities and ecosystems",
+      "inquiry": "Why do species occupy different environments and respond differently to disturbance?",
+      "notes": "A clade includes an ancestor and all its descendants; shared derived traits and genetic evidence support evolutionary trees. The fundamental niche describes conditions a species could tolerate in the absence of limiting interactions, while the realised niche reflects competition, predation and other interactions. Life histories vary along a continuum of reproductive investment, lifespan and survivorship. Human activity may alter the timing of migration or reproduction and create mismatches between interacting species.",
+      "terms": [
+        "Clade: common ancestor and all its descendants.",
+        "Realised niche: range of conditions and resources occupied in the presence of ecological interactions.",
+        "Life history: pattern of survival, reproduction and allocation through an organism’s life."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Species",
+          "Offspring/year",
+          "Adult survival (%)",
+          "Occupied temperature range (°C)"
+        ],
+        "rows": [
+          [
+            "A",
+            80,
+            35,
+            "12–25"
+          ],
+          [
+            "B",
+            2,
+            94,
+            "15–20"
+          ],
+          [
+            "C",
+            12,
+            70,
+            "10–24"
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Compare reproductive output and survival of A and B. [2]",
+          "guidance": "A produces 78 more offspring per year; B's adult survival is 59 percentage points higher."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why a realised niche can be narrower than a fundamental niche. [4]",
+          "guidance": "Abiotic tolerance sets potential conditions; competitors reduce access to resources; predators may exclude individuals; interactions vary across sites and seasons."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Discuss how life-history traits and ecological interactions affect population responses to human disturbance. [9]",
+          "guidance": "Compare reproduction, survival, dispersal, disturbance frequency and interaction effects. Use data to infer tendencies, not rigid classifications; distinguish population recovery from ecosystem recovery."
+        }
+      ],
+      "caseId": "coral-heat-stress",
+      "sdg": "SDG 15",
+      "cas": "Survey local species using non-destructive observations.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to individuals, populations, communities and ecosystems.",
+      "focus": [
+        {
+          "id": "ess-hl-2-1-01",
+          "learning": "Clades, ancestry and classification",
+          "references": [
+            "2.1.26",
+            "2.1.27"
+          ],
+          "detail": "Construct a branching tree using shared derived traits; a clade includes the ancestral node and every descendant, not just visually similar organisms.",
+          "lensLinks": [
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-1-02",
+          "learning": "Fundamental and realised niches",
+          "references": [
+            "2.1.28"
+          ],
+          "detail": "Compare physiological tolerance measured in isolation with distribution observed where competition occurs; absence is not proof of intolerance.",
+          "lensLinks": [
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-1-03",
+          "learning": "Life histories: r- and K-strategies",
+          "references": [
+            "2.1.29"
+          ],
+          "detail": "Contrast high reproductive output and low investment per offspring with delayed maturity and greater survival; r/K is a simplifying continuum, not two fixed categories.",
+          "lensLinks": [
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-1-04",
+          "learning": "Human disturbance and changing life cycles",
+          "references": [
+            "2.1.30"
+          ],
+          "detail": "Investigate phenological mismatch: warming may advance plant flowering at a different rate from pollinator emergence, reducing reproductive success.",
+          "lensLinks": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.2",
+      "topic": "e-2",
+      "title": "Energy and biomass in ecosystems",
+      "inquiry": "How do productivity and ecological efficiency constrain sustainable harvesting?",
+      "notes": "Photoautotrophs use light and inorganic carbon; chemoautotrophs use chemical energy from inorganic reactions to build organic compounds. GPP measures total producer carbon fixation or energy capture and NPP is GPP minus respiration. In consumer budgets, assimilation is ingestion minus egestion; net secondary production subtracts respiration from assimilated energy. Use consistent units and time intervals. Ecological efficiency is a ratio of successive trophic-level production; the familiar 10% rule is not a universal constant. Maximum sustainable harvest depends on production, recruitment, variability and maintaining ecological function.",
+      "terms": [
+        "GPP: total rate of primary production before producer respiration.",
+        "NPP: GPP minus producer respiration.",
+        "Assimilation: ingested material or energy absorbed rather than egested."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Component",
+          "Energy (kJ/m²/yr)"
+        ],
+        "rows": [
+          [
+            "Producer GPP",
+            12000
+          ],
+          [
+            "Producer respiration",
+            5000
+          ],
+          [
+            "Consumer ingestion",
+            1800
+          ],
+          [
+            "Consumer egestion",
+            600
+          ],
+          [
+            "Consumer respiration",
+            800
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate NPP and net secondary production. [4]",
+          "guidance": "NPP = 12,000−5,000 = 7,000; consumer assimilation = 1,800−600 = 1,200; net production = 1,200−800 = 400 kJ/m²/yr."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why trophic transfer is not 100% efficient. [4]",
+          "guidance": "Not all production is consumed, not all consumed energy is assimilated, and respiration dissipates heat; only remaining new biomass is available to subsequent consumers."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate the claim that harvesting lower trophic levels is always the most sustainable approach. [9]",
+          "guidance": "Use productivity and energy budgets, compare land and water inputs, nutrition and livelihoods, note grazing land unsuitable for crops and ecological roles, and justify context-specific harvest limits."
+        }
+      ],
+      "caseId": "loess-plateau",
+      "sdg": "SDG 2",
+      "cas": "Compare school meal choices using resource-use evidence.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to energy and biomass in ecosystems.",
+      "focus": [
+        {
+          "id": "ess-hl-2-2-01",
+          "learning": "Photoautotrophs, chemoautotrophs and heterotrophs",
+          "references": [
+            "2.2.21",
+            "2.2.22"
+          ],
+          "detail": "Compare a photosynthetic alga, a nitrifying bacterium and a grazing animal by carbon source and energy source.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-2-02",
+          "learning": "Gross and net primary productivity",
+          "references": [
+            "2.2.23",
+            "2.2.25"
+          ],
+          "detail": "Calculate GPP from NPP and respiration; estimate field productivity by dry biomass change per area per time, allowing for losses and sampling variation.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-2-03",
+          "learning": "Secondary productivity and biomass budgets",
+          "references": [
+            "2.2.24",
+            "2.2.25"
+          ],
+          "detail": "Trace ingestion → egestion and assimilation → respiration and net production. Do not equate gross assimilation with net biomass gain.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-2-04",
+          "learning": "Maximum sustainable yield and food production",
+          "references": [
+            "2.2.26",
+            "2.2.27"
+          ],
+          "detail": "Relate sustainable yield to annual production and recovery; harvest below uncertain production where ecological interactions or stock estimates require precaution.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-2-05",
+          "learning": "Ecological efficiency calculations and entropy",
+          "references": [
+            "2.2.28",
+            "2.2.29"
+          ],
+          "detail": "Calculate transfer efficiency from 400/7000; energy is conserved but becomes less useful as heat disperses, increasing entropy.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.3",
+      "topic": "e-2",
+      "title": "Biogeochemical cycles",
+      "inquiry": "How do geological and microbial processes regulate carbon and nitrogen?",
+      "notes": "Carbon moves rapidly through photosynthesis, respiration and decomposition, but carbonate rocks and buried organic material store carbon over geological timescales. Dissolved inorganic carbon can be incorporated in carbonate shells and sediments; burial and lithification transfer carbon to longer-lived stores. Anaerobic decomposition can produce methane; fossil carbon combustion rapidly returns long-stored carbon to the atmosphere. Nitrogen fixation supplies reactive nitrogen; ammonification releases ammonium, nitrification produces nitrate and denitrification returns nitrogen gas under low-oxygen conditions. Fertiliser manufacture and combustion increase reactive nitrogen, potentially altering productivity and aquatic oxygen demand.",
+      "terms": [
+        "Carbon sequestration: transfer into a store over a specified period.",
+        "Nitrification: microbial oxidation of ammonium to nitrite and nitrate.",
+        "Denitrification: microbial reduction of nitrate to gaseous nitrogen compounds."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Field budget",
+          "Nitrogen (kg N/ha/yr)"
+        ],
+        "rows": [
+          [
+            "Fertiliser input",
+            100
+          ],
+          [
+            "Fixation",
+            25
+          ],
+          [
+            "Harvest removal",
+            70
+          ],
+          [
+            "Leaching",
+            30
+          ],
+          [
+            "Gaseous loss",
+            15
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate the net change in nitrogen stock. [2]",
+          "guidance": "100+25−70−30−15 = +10 kg N/ha/yr."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain how fertiliser use can contribute to coastal hypoxia. [4]",
+          "guidance": "Nitrate leaches or is transported in runoff; nutrient enrichment stimulates algae; organic matter decomposes; microbial respiration consumes oxygen, especially under stratification."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate strategies to reduce human disruption of nitrogen and carbon cycling. [9]",
+          "guidance": "Compare fertiliser efficiency, cover crops, wetlands, fossil-fuel reductions and carbon-store protection; examine timescales, leakage, yield, uncertainty and co-benefits."
+        }
+      ],
+      "caseId": "gulf-hypoxia",
+      "sdg": "SDG 6",
+      "cas": "Create a nutrient-runoff awareness resource for the school garden.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to biogeochemical cycles.",
+      "focus": [
+        {
+          "id": "ess-hl-2-3-01",
+          "learning": "Long-term geological carbon stores",
+          "references": [
+            "2.3.12"
+          ],
+          "detail": "Distinguish a geological carbon stock from annual flux; compare burial and weathering with rapid respiration.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-2-3-02",
+          "learning": "Limestone, shell formation and long-term carbon storage",
+          "references": [
+            "2.3.13"
+          ],
+          "detail": "Trace dissolved carbonate ions into shells, then sediment burial and rock formation; acidification can alter carbonate availability.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-2-3-03",
+          "learning": "Fossil fuels and methane formation",
+          "references": [
+            "2.3.14",
+            "2.3.15",
+            "2.3.16"
+          ],
+          "detail": "Compare anaerobic methane production and geological formation of fossil fuels; combustion transfers old carbon into a fast atmospheric cycle.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-2-3-04",
+          "learning": "Nitrogen stores and microbial transformations",
+          "references": [
+            "2.3.17",
+            "2.3.18"
+          ],
+          "detail": "Identify ammonification, nitrification and denitrification on a nitrogen-cycle diagram; distinguish ammonium and nitrate.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-2-3-05",
+          "learning": "Nitrogen fixation, denitrification and plant associations",
+          "references": [
+            "2.3.19",
+            "2.3.20",
+            "2.3.21"
+          ],
+          "detail": "Explain nitrogen fixation by microorganisms, including root symbioses; low-oxygen denitrification returns nitrogen to the atmosphere and can emit N₂O.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-2-3-06",
+          "learning": "Human alteration of nitrogen cycling and fertiliser production",
+          "references": [
+            "2.3.22",
+            "2.3.23"
+          ],
+          "detail": "Trace Haber–Bosch industrial fixation from atmospheric nitrogen to fertiliser and agricultural losses; compare crop uptake with surplus.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-2-3-07",
+          "learning": "Nutrient enrichment and biogeochemical boundaries",
+          "references": [
+            "2.3.24",
+            "2.3.25"
+          ],
+          "detail": "Connect reactive nitrogen surplus to eutrophication and biosphere impacts; a global boundary does not identify a safe load for each catchment.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.4",
+      "topic": "e-2",
+      "title": "Climate and biomes",
+      "inquiry": "How do atmosphere–ocean interactions shape biomes and productivity?",
+      "notes": "Latitude, seasonality, elevation and water availability influence vegetation patterns, but soils, fire and land use modify the potential biome. Dense water forms where cooling and salinity increase density; wind and density gradients redistribute heat and nutrients. During El Niño, weakened Pacific trade winds and a deeper eastern thermocline can reduce nutrient-rich upwelling, disrupting fisheries. Tropical cyclones require warm ocean water and favourable atmospheric conditions; their impacts also depend on exposure and vulnerability.",
+      "terms": [
+        "Thermohaline circulation: ocean circulation influenced by temperature and salinity differences.",
+        "Thermocline: layer where temperature changes rapidly with depth.",
+        "ENSO: coupled tropical Pacific ocean–atmosphere variability."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Pacific scenario",
+          "Upwelling index",
+          "Surface temperature (°C)",
+          "Chlorophyll index"
+        ],
+        "rows": [
+          [
+            "Neutral",
+            1,
+            22,
+            1
+          ],
+          [
+            "El Niño",
+            0.4,
+            27,
+            0.5
+          ],
+          [
+            "La Niña",
+            1.4,
+            19,
+            1.3
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate the percentage fall in chlorophyll index from neutral to El Niño. [2]",
+          "guidance": "(1−0.5)/1 ×100 = 50%."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain the link between weakened upwelling and lower primary productivity. [4]",
+          "guidance": "Reduced mixing brings fewer nutrients to the photic zone; producers become nutrient-limited; biomass or production falls; consumer food supply can be affected."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Discuss the importance of physical and biological factors in explaining biome distribution. [9]",
+          "guidance": "Use temperature, precipitation and circulation, then compare soils, fire, succession, human activity and local adaptation. Explain why climate diagrams predict potential rather than actual vegetation."
+        }
+      ],
+      "caseId": "coral-heat-stress",
+      "sdg": "SDG 14",
+      "cas": "Prepare a climate-and-ocean systems infographic.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to climate and biomes.",
+      "focus": [
+        {
+          "id": "ess-hl-2-4-01",
+          "learning": "Climate classifications and predicted versus actual biomes",
+          "references": [
+            "2.4.8",
+            "2.4.9"
+          ],
+          "detail": "Compare a climate envelope with a mapped biome; investigate how soil, fire and land conversion explain deviations.",
+          "lensLinks": [
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-4-02",
+          "learning": "Thermohaline circulation and ocean heat transfer",
+          "references": [
+            "2.4.6",
+            "4.1.14"
+          ],
+          "detail": "Explain how cooling and salinity increase seawater density and contribute to deep circulation; distinguish wind-driven surface flow.",
+          "lensLinks": [
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-4-03",
+          "learning": "ENSO and changes in ocean productivity",
+          "references": [
+            "2.4.10",
+            "2.4.11"
+          ],
+          "detail": "Relate trade winds, thermocline depth and eastern Pacific upwelling to ENSO-dependent productivity.",
+          "lensLinks": [
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-4-04",
+          "learning": "Tropical cyclones and climate evidence",
+          "references": [
+            "2.4.12",
+            "2.4.13"
+          ],
+          "detail": "Separate cyclone formation conditions from observed trends in intensity or frequency; assess exposure and data quality before attributing damage to climate.",
+          "lensLinks": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "2.5",
+      "topic": "e-2",
+      "title": "Zonation, succession and change in ecosystems",
+      "inquiry": "Why does succession not always lead to a single climax community?",
+      "notes": "Succession changes community composition as species colonise, modify conditions and compete. Facilitation, tolerance and inhibition provide competing explanations; disturbance can interrupt or redirect trajectories. GPP, respiration and NPP vary through succession, and a mature community can have high biomass with lower net accumulation. Alternative stable states can persist under similar external conditions because feedbacks reinforce different structures. A plagioclimax is maintained by recurring human management such as grazing.",
+      "terms": [
+        "Facilitation: early organisms modify conditions to favour later colonisers.",
+        "Alternative stable state: distinct persistent state under similar external conditions.",
+        "Plagioclimax: community maintained by repeated human disturbance."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Stage",
+          "GPP (g C/m²/yr)",
+          "Respiration (g C/m²/yr)",
+          "Biomass (kg/m²)"
+        ],
+        "rows": [
+          [
+            "Early",
+            400,
+            180,
+            1
+          ],
+          [
+            "Middle",
+            1000,
+            550,
+            8
+          ],
+          [
+            "Late",
+            1200,
+            1100,
+            25
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate NPP in each stage. [3]",
+          "guidance": "Early 220; middle 450; late 100 g C/m²/yr."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why high standing biomass does not imply high NPP. [4]",
+          "guidance": "Biomass is a stock; NPP is a rate. Large mature communities have substantial maintenance respiration and may accumulate little additional biomass despite high GPP."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate the usefulness of succession models for ecosystem restoration. [9]",
+          "guidance": "Compare facilitation, inhibition, dispersal, soils, disturbance and alternative states. Evaluate chronosequence assumptions and repeated monitoring; avoid assuming a universal climax."
+        }
+      ],
+      "caseId": "loess-plateau",
+      "sdg": "SDG 15",
+      "cas": "Monitor succession in a small recovering habitat without disturbing it.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to zonation, succession and change in ecosystems.",
+      "focus": [
+        {
+          "id": "ess-hl-2-5-01",
+          "learning": "Physical and biological controls on succession",
+          "references": [
+            "2.5.9",
+            "2.5.10"
+          ],
+          "detail": "Compare facilitation, tolerance and inhibition; identify which observation would distinguish them.",
+          "lensLinks": [
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-5-02",
+          "learning": "Productivity and respiration through succession",
+          "references": [
+            "2.5.10"
+          ],
+          "detail": "Calculate NPP and respiration through the supplied sequence; distinguish ecosystem net production from producer NPP if total ecosystem respiration is used.",
+          "lensLinks": [
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-5-03",
+          "learning": "Life-history strategies in succession",
+          "references": [
+            "2.5.11"
+          ],
+          "detail": "Relate dispersal, reproductive investment and tolerance to changing competition; avoid fixed r/K labels.",
+          "lensLinks": [
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-2-5-04",
+          "learning": "Alternative stable states and managed plagioclimax",
+          "references": [
+            "2.5.12",
+            "2.5.13"
+          ],
+          "detail": "Contrast grazing-maintained grassland with woodland succession; identify a reinforcing feedback and the evidence required for alternative stable states.",
+          "lensLinks": [
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.1",
+      "topic": "e-3",
+      "title": "Biodiversity and evolution",
+      "inquiry": "How do evolutionary mechanisms generate and redistribute biodiversity?",
+      "notes": "Mutations introduce new alleles, recombination reshuffles existing variation, and selection changes allele frequencies when traits affect reproductive success. Drift can change frequencies by chance, especially in small populations. Reproductive isolation can allow populations to diverge and form species; restricted ranges create endemism and exposure to local threats. Fossil evidence documents turnover and mass extinction but preservation is uneven. The Anthropocene is widely used as an informal concept for human planetary influence, although its proposed formal geological epoch was not ratified.",
+      "terms": [
+        "Allele frequency: proportion of copies of a gene represented by a particular allele.",
+        "Genetic drift: stochastic change in allele frequencies.",
+        "Endemism: restriction of a species to a particular geographical region."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Population",
+          "Allele A frequency start",
+          "Allele A frequency later",
+          "Population size"
+        ],
+        "rows": [
+          [
+            "Island",
+            0.5,
+            0.8,
+            20
+          ],
+          [
+            "Mainland",
+            0.5,
+            0.52,
+            1000
+          ],
+          [
+            "Selected crop",
+            0.5,
+            0.95,
+            500
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate the change in allele frequency for the island. [2]",
+          "guidance": "0.80−0.50 = 0.30, or 30 percentage points."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why drift can be stronger in a small isolated population. [4]",
+          "guidance": "Random births, deaths and reproduction sample fewer alleles; chance fluctuations are larger; isolation limits gene flow; alleles can be lost or fixed independent of adaptation."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Discuss the extent to which human activities alter evolutionary processes and biodiversity. [9]",
+          "guidance": "Compare selective breeding, habitat fragmentation, harvesting, pollutants and extinction. Distinguish evolutionary change from immediate ecological decline; use evidence and acknowledge uncertainty."
+        }
+      ],
+      "caseId": "global-protection",
+      "sdg": "SDG 15",
+      "cas": "Investigate a local endemic species and communicate its conservation needs.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to biodiversity and evolution.",
+      "focus": [
+        {
+          "id": "ess-hl-3-1-01",
+          "learning": "Mutation, genetic diversity and reproductive isolation",
+          "references": [
+            "3.1.10",
+            "3.1.11"
+          ],
+          "detail": "Use mutation, recombination and isolation to explain genetic divergence; distinguish selection from chance drift.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-1-02",
+          "learning": "Speciation, endemism and biodiversity distribution",
+          "references": [
+            "3.1.12"
+          ],
+          "detail": "Connect geographical isolation to reproductive divergence and endemism; not every isolated population becomes a species.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-1-03",
+          "learning": "Human selection pressures and selective breeding",
+          "references": [
+            "3.1.13",
+            "3.1.14"
+          ],
+          "detail": "Compare artificial selection in crops with unintended selection from pesticides or harvesting; reduced variation can limit resilience.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-1-04",
+          "learning": "Fossils, geological timescales and mass extinctions",
+          "references": [
+            "3.1.15",
+            "3.1.16",
+            "3.1.17"
+          ],
+          "detail": "Use fossil strata and dating to infer past biodiversity; account for preservation and sampling biases when comparing extinction rates.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-1-05",
+          "learning": "The Anthropocene debate",
+          "references": [
+            "3.1.18",
+            "3.1.19"
+          ],
+          "detail": "Distinguish informal Anthropocene evidence from the formal stratigraphic decision; evaluate possible markers without treating one date as settled.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.2",
+      "topic": "e-3",
+      "title": "Human impact on biodiversity",
+      "inquiry": "How should biodiversity conservation priorities be set when pressures and values differ?",
+      "notes": "A biodiversity hotspot combines exceptional endemism with severe habitat loss; it is not simply a place with many species. Exploitation, habitat conversion, invasive species and climate change interact, sometimes amplifying vulnerability. Conservation prioritisation must consider irreplaceability, threat, feasibility, ecological connectivity and the rights of local and Indigenous communities. Global biosphere indicators reveal systemic concern but do not determine the best intervention at a particular site.",
+      "terms": [
+        "Endemism: species restricted to a defined region.",
+        "Irreplaceability: extent to which a site is essential for meeting a conservation target.",
+        "Environmental justice: equitable treatment, recognition and participation."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Site",
+          "Endemic plants",
+          "Habitat remaining (%)",
+          "Community access dependent (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            1800,
+            25,
+            60
+          ],
+          [
+            "B",
+            250,
+            85,
+            40
+          ],
+          [
+            "C",
+            2000,
+            15,
+            75
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Which site has greatest endemism and lowest remaining habitat? [2]",
+          "guidance": "C, 2,000 endemic plants and 15% remaining habitat."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why a hotspot-only strategy can miss important conservation priorities. [4]",
+          "guidance": "It can overlook intact habitats, migratory routes, ecosystem function or less studied groups; hotspots do not capture all connectivity or rights considerations."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate approaches to prioritising biodiversity conservation. [9]",
+          "guidance": "Compare hotspot protection, connectivity, restoration and community-led stewardship; consider costs, enforcement, rights, monitoring and global versus local evidence."
+        }
+      ],
+      "caseId": "hk-country-parks",
+      "sdg": "SDG 15",
+      "cas": "Map local habitat connectivity and identify one access concern.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to human impact on biodiversity.",
+      "focus": [
+        {
+          "id": "ess-hl-3-2-01",
+          "learning": "Hotspots and priority biodiversity areas",
+          "references": [
+            "3.2.8",
+            "3.2.9"
+          ],
+          "detail": "Distinguish the formal hotspot criteria from general species-richness rankings; compare habitat loss and endemism.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-2-02",
+          "learning": "Resource exploitation and conservation conflicts",
+          "references": [
+            "3.2.10"
+          ],
+          "detail": "Compare extraction benefits with habitat loss and ecosystem services; identify who captures gains and who bears ecological costs.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-2-03",
+          "learning": "Indigenous stewardship and environmental justice",
+          "references": [
+            "3.2.11",
+            "3.2.12"
+          ],
+          "detail": "Assess Indigenous-led stewardship through governance and consent, not assumptions that all communities share one perspective.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-2-04",
+          "learning": "Biosphere integrity and systemic risk",
+          "references": [
+            "3.2.13"
+          ],
+          "detail": "Explain how loss of functional diversity may weaken system resilience; distinguish global biosphere indicators from local measures.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "3.3",
+      "topic": "e-3",
+      "title": "Conservation and regeneration",
+      "inquiry": "How can conservation restore ecological processes while supporting communities?",
+      "notes": "Government bodies, NGOs and communities differ in authority, funding and priorities. Rewilding aims to restore self-sustaining ecological processes, for example herbivory, predation or natural regeneration, rather than simply planting trees. Ecological outcomes should be evaluated using baseline comparisons, counterfactuals and long-term monitoring. Ecotourism can fund conservation and create livelihoods but visitor pressure, leakage and exclusion can undermine benefits.",
+      "terms": [
+        "Rewilding: restoration of ecological processes with reduced ongoing intervention.",
+        "Counterfactual: estimated outcome in the absence of an intervention.",
+        "Leakage: benefits or pressures transferred outside the intended system."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Site",
+          "Species richness before",
+          "Species richness after",
+          "Local tourism revenue index"
+        ],
+        "rows": [
+          [
+            "Restored",
+            12,
+            20,
+            140
+          ],
+          [
+            "Unmanaged comparison",
+            12,
+            15,
+            110
+          ],
+          [
+            "High visitor site",
+            12,
+            14,
+            180
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate the difference in richness change between restored and comparison sites. [2]",
+          "guidance": "(20−12)−(15−12) = 5 species."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why a before–after comparison alone is insufficient to attribute improvement. [4]",
+          "guidance": "Other drivers such as weather or regional recovery may act; the comparison shows background change; site differences and sampling effort can still confound inference."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate rewilding and ecotourism as complementary conservation strategies. [9]",
+          "guidance": "Compare ecological processes, population trends, community consent, retained income, disturbance and financing; distinguish monitoring outcomes from intervention outputs."
+        }
+      ],
+      "caseId": "hk-country-parks",
+      "sdg": "SDG 15",
+      "cas": "Design an interpretation sign that minimises disturbance.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to conservation and regeneration.",
+      "focus": [
+        {
+          "id": "ess-hl-3-3-01",
+          "learning": "Comparing conservation organisations and their influence",
+          "references": [
+            "3.3.10"
+          ],
+          "detail": "Contrast government enforcement, NGO expertise and community knowledge using authority, accountability and funding.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-3-02",
+          "learning": "Rewilding, restoration and positive feedback",
+          "references": [
+            "3.3.11",
+            "3.3.12"
+          ],
+          "detail": "Explain how vegetation recovery can improve soil and habitat, reinforcing natural regeneration; identify unintended effects of reintroductions.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-3-03",
+          "learning": "Evaluating conservation outcomes and community impacts",
+          "references": [
+            "3.3.13"
+          ],
+          "detail": "Use the supplied counterfactual comparison; assess local costs, benefits and evidence of long-term conservation success.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-3-3-04",
+          "learning": "Ecotourism: ecological and social trade-offs",
+          "references": [
+            "3.3.14"
+          ],
+          "detail": "Compare ecotourism funding and jobs with crowding, emissions and leakage; propose visitor limits tied to ecological indicators.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.1",
+      "topic": "e-4",
+      "title": "Water systems",
+      "inquiry": "How do the physical and chemical properties of water regulate oceans and climate?",
+      "notes": "Water's polarity and hydrogen bonding contribute to high specific heat and solvent properties. Oceans take up carbon dioxide; dissolved CO₂ shifts carbonate equilibria and lowers pH, reducing carbonate-ion availability. Temperature and salinity influence density and stratification; a thermocline limits vertical mixing. Wind-driven upwelling supplies nutrients to surface producers, while deeper density-driven circulation redistributes heat and dissolved substances.",
+      "terms": [
+        "Specific heat capacity: energy needed to raise the temperature of unit mass by 1°C.",
+        "Ocean acidification: decline in seawater pH associated with CO₂ uptake.",
+        "Stratification: layering of water with contrasting density."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Depth (m)",
+          "Temperature (°C)",
+          "Salinity",
+          "Nitrate (µmol/L)"
+        ],
+        "rows": [
+          [
+            0,
+            26,
+            34,
+            1
+          ],
+          [
+            50,
+            24,
+            34.2,
+            2
+          ],
+          [
+            150,
+            12,
+            35,
+            12
+          ],
+          [
+            500,
+            6,
+            35,
+            20
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Identify the interval with the greatest temperature decrease per metre. [2]",
+          "guidance": "50–150 m: 12°C/100 m = 0.12°C/m."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why upwelling can increase marine primary production. [4]",
+          "guidance": "Deep water contains nutrients regenerated by decomposition; wind-driven divergence brings it upward; nutrients become available in the lit zone; photosynthesis and production can rise."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Discuss how ocean physical and chemical processes influence marine ecosystems under climate change. [9]",
+          "guidance": "Connect heat storage, stratification, mixing, carbonate chemistry and productivity; compare regional variation and uncertainty; distinguish warming from acidification."
+        }
+      ],
+      "caseId": "coral-heat-stress",
+      "sdg": "SDG 14",
+      "cas": "Explain ocean acidification using a safe classroom conceptual model.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to water systems.",
+      "focus": [
+        {
+          "id": "ess-hl-4-1-01",
+          "learning": "Water properties, ocean carbon uptake and acidification",
+          "references": [
+            "4.1.7",
+            "4.1.8",
+            "4.1.9"
+          ],
+          "detail": "Explain why water buffers temperature; trace dissolved CO₂ to increased H⁺ and lower carbonate availability.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-1-02",
+          "learning": "Density, temperature and stratification",
+          "references": [
+            "4.1.10"
+          ],
+          "detail": "Compare warm and cold water density at constant salinity; use the profile to infer where mixing is limited.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-1-03",
+          "learning": "Thermoclines, salinity and climate change",
+          "references": [
+            "4.1.11",
+            "4.1.12"
+          ],
+          "detail": "Identify thermocline depth and discuss why freshwater input may strengthen stratification; avoid assuming temperature alone controls density.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-1-04",
+          "learning": "Upwelling and ocean circulation",
+          "references": [
+            "4.1.13",
+            "4.1.14"
+          ],
+          "detail": "Connect wind-driven upwelling to nutrients and marine productivity; distinguish this from density-driven deep circulation.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.2",
+      "topic": "e-4",
+      "title": "Water access, use and security",
+      "inquiry": "Why is water security more than a question of total water supply?",
+      "notes": "Freshwater availability depends on seasonal flows, recharge and ecological needs; withdrawal-to-renewable-resource ratios reveal pressure but not access. Virtual water is water used in producing traded goods, while water footprints include different sources and pollution-related accounting measures. Governance determines who obtains safe water, how competing uses are allocated and whether upstream decisions harm downstream users. Industrial supply choices and sanitation infrastructure involve energy, affordability, reliability and water quality.",
+      "terms": [
+        "Water stress: pressure on available renewable freshwater from demand.",
+        "Virtual water: water used in producing a traded good.",
+        "Environmental flow: water regime needed to sustain river ecosystems and dependent people."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Basin",
+          "Renewable supply (Mm³/yr)",
+          "Withdrawals (Mm³/yr)",
+          "Safe water access (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            600,
+            300,
+            98
+          ],
+          [
+            "B",
+            300,
+            240,
+            65
+          ],
+          [
+            "C",
+            1000,
+            400,
+            72
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate withdrawal as percentage of renewable supply in B. [2]",
+          "guidance": "240/300 ×100 = 80%."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why higher renewable water availability may not guarantee safe access. [4]",
+          "guidance": "Distribution, treatment, affordability and infrastructure differ; contamination and seasonal variability limit usable supply; governance can exclude communities."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate strategies to improve freshwater security across a shared basin. [9]",
+          "guidance": "Compare demand management, reuse, allocation rules, monitoring, treatment and cooperation; consider environmental flows, costs, rights, embodied water and seasonal uncertainty."
+        }
+      ],
+      "caseId": "hk-water",
+      "sdg": "SDG 6",
+      "cas": "Audit school water use and suggest equitable conservation measures.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to water access, use and security.",
+      "focus": [
+        {
+          "id": "ess-hl-4-2-01",
+          "learning": "Freshwater boundaries and water stress",
+          "references": [
+            "4.2.9"
+          ],
+          "detail": "Compare basin withdrawal and recharge to a reference limit; distinguish local stress from global freshwater boundary measures.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-2-02",
+          "learning": "Water footprints and virtual water",
+          "references": [
+            "4.2.11"
+          ],
+          "detail": "Trace virtual water in an imported crop; distinguish green rainwater, blue surface/groundwater and grey pollution-dilution accounting.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-2-03",
+          "learning": "Citizen science and water monitoring",
+          "references": [
+            "4.2.12"
+          ],
+          "detail": "Design a citizen-science monitoring plan with repeat sites, calibrated instruments and standard metadata; distinguish participation from data quality.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-2-04",
+          "learning": "Water-stress indicators and inequalities",
+          "references": [
+            "4.2.13",
+            "4.2.14",
+            "4.2.15"
+          ],
+          "detail": "Calculate stress ratios, then compare safe access; a ratio alone does not establish household affordability or seasonal scarcity.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-2-05",
+          "learning": "Water governance and transboundary disputes",
+          "references": [
+            "4.2.10",
+            "4.2.16"
+          ],
+          "detail": "Role-play an upstream–downstream allocation negotiation; include environmental flow, drought rules and a dispute-resolution process.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-2-06",
+          "learning": "Industrial water supply and environmental impacts",
+          "references": [
+            "4.2.17",
+            "4.2.18"
+          ],
+          "detail": "Compare industrial reuse and desalination using energy, brine, effluent quality and cost; avoid counting all water as interchangeable.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-2-07",
+          "learning": "Water and sanitation inequalities",
+          "references": [
+            "4.2.19"
+          ],
+          "detail": "Analyse sanitation and drinking-water access as separate outcomes; prioritise health, affordability, infrastructure and marginalised users.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.3",
+      "topic": "e-4",
+      "title": "Aquatic food production systems",
+      "inquiry": "How can aquatic food systems maintain stocks and livelihoods under uncertainty?",
+      "notes": "Marine productivity depends on nutrients, light and mixing. Fish stocks gain biomass through growth and recruitment and lose it through natural mortality and harvest. A simplified logistic model has maximum surplus production near half carrying capacity, but real stocks have variable recruitment and ecosystem interactions. Catch per unit effort can fall as stocks decline, though technology or aggregation may distort it. Quotas, protected areas, gear restrictions and tenure arrangements need enforcement and equitable access.",
+      "terms": [
+        "Recruitment: addition of individuals to a population or harvestable stock.",
+        "Catch per unit effort: catch divided by a measure of fishing effort.",
+        "Maximum sustainable yield: largest long-run harvest compatible with stock replenishment under a model."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Stock biomass (t)",
+          "Model annual surplus (t)"
+        ],
+        "rows": [
+          [
+            100,
+            36
+          ],
+          [
+            250,
+            75
+          ],
+          [
+            500,
+            100
+          ],
+          [
+            750,
+            75
+          ],
+          [
+            900,
+            36
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Identify the model stock at which surplus production is greatest. [2]",
+          "guidance": "500 t, with 100 t annual surplus."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why a fixed quota based on the model can be risky. [4]",
+          "guidance": "Recruitment and mortality vary; stock estimates are uncertain; climate and food webs change carrying capacity; catches and enforcement may differ from assumptions."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate the sustainability of contrasting fisheries-management approaches. [9]",
+          "guidance": "Compare catch and effort limits, closed areas, gear rules, local tenure and aquaculture; consider stock recovery, bycatch, food security, rights and uncertainty."
+        }
+      ],
+      "caseId": "global-protection",
+      "sdg": "SDG 14",
+      "cas": "Compare sustainable seafood information from different certification systems.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to aquatic food production systems.",
+      "focus": [
+        {
+          "id": "ess-hl-4-3-01",
+          "learning": "Marine productivity and nutrient mixing",
+          "references": [
+            "4.3.11"
+          ],
+          "detail": "Link upwelling and nutrient mixing to plankton and fish productivity; productivity varies with season and ecosystem.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-3-02",
+          "learning": "Fishing effort, yield curves and stock recovery",
+          "references": [
+            "4.3.12",
+            "4.3.14"
+          ],
+          "detail": "Plot the model surplus curve; explain why harvesting more than replenishment reduces stock and future yield.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-3-03",
+          "learning": "Managing uncertainty in sustainable harvests",
+          "references": [
+            "4.3.13"
+          ],
+          "detail": "Evaluate uncertainty in recruitment, catch and effort data; propose adaptive harvest-control rules and independent monitoring.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-3-04",
+          "learning": "Fisheries governance, exclusive economic zones and equity",
+          "references": [
+            "4.3.15"
+          ],
+          "detail": "Distinguish coastal-state rights in exclusive economic zones from high-seas governance; evaluate access agreements and local livelihoods.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-3-05",
+          "learning": "Ethical perspectives on marine mammal harvesting",
+          "references": [
+            "4.3.16"
+          ],
+          "detail": "Compare marine mammal harvesting using rights, cultural continuity, food security, population viability and consequences; distinguish ethics from legal status.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "4.4",
+      "topic": "e-4",
+      "title": "Water pollution",
+      "inquiry": "How can water-quality evidence identify pollution processes and appropriate treatment?",
+      "notes": "Pollutants may be organic, inorganic, thermal or biological. Harmful algal blooms can release toxins, and hypoxia can develop when decomposition and respiration consume oxygen faster than replenishment. Primary sewage treatment removes settleable solids, secondary treatment uses biological processes to reduce organic load, and tertiary treatment can remove specified nutrients or contaminants. BOD estimates oxygen consumed by microbial decomposition under standard test conditions; dissolved oxygen is a separate measurement. Biotic indices integrate ecological effects but depend on habitat and sampling.",
+      "terms": [
+        "Biochemical oxygen demand: oxygen consumed during microbial degradation under specified test conditions.",
+        "Biotic index: score based on organisms' abundance or pollution sensitivity.",
+        "Tertiary treatment: additional treatment beyond primary and secondary stages."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Site",
+          "BOD₅ (mg/L)",
+          "Dissolved oxygen (mg/L)",
+          "Sensitive taxa"
+        ],
+        "rows": [
+          [
+            "Upstream",
+            2,
+            9,
+            8
+          ],
+          [
+            "Outfall",
+            12,
+            3,
+            1
+          ],
+          [
+            "Downstream",
+            6,
+            6,
+            4
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate percentage decrease in dissolved oxygen at the outfall relative to upstream. [2]",
+          "guidance": "(9−3)/9 ×100 = 66.7%."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain the relationship between BOD and dissolved oxygen. [4]",
+          "guidance": "Organic substrates fuel microbial respiration; higher oxygen demand can deplete dissolved oxygen if reaeration is inadequate; low oxygen stresses sensitive species. Temperature and mixing modify the relationship."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate a combined strategy for reducing catchment water pollution. [9]",
+          "guidance": "Compare source reduction, treatment stages, diffuse controls, legal standards and citizen monitoring; assess cost, seasonal variation, ecological recovery and equity."
+        }
+      ],
+      "caseId": "gulf-hypoxia",
+      "sdg": "SDG 6",
+      "cas": "Design a safe water-quality awareness project using published data.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to water pollution.",
+      "focus": [
+        {
+          "id": "ess-hl-4-4-01",
+          "learning": "Pollutant types and harmful algal blooms",
+          "references": [
+            "4.4.9",
+            "4.4.10"
+          ],
+          "detail": "Distinguish nutrient enrichment, toxic pollutants, pathogens and thermal pollution; harmful blooms need not all be toxic.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-4-02",
+          "learning": "Hypoxia, dead zones and interacting processes",
+          "references": [
+            "4.4.11"
+          ],
+          "detail": "Trace nutrient input → production → decomposition → oxygen depletion; stratification restricts reoxygenation.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-4-03",
+          "learning": "Primary, secondary and tertiary sewage treatment",
+          "references": [
+            "4.4.12"
+          ],
+          "detail": "Sequence screening/settling, biological oxidation and tertiary nutrient removal; match each stage to the pollutant targeted.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-4-04",
+          "learning": "Biological oxygen demand and biotic indices",
+          "references": [
+            "4.4.13",
+            "4.4.14"
+          ],
+          "detail": "Compare BOD₅, instantaneous dissolved oxygen and sensitive taxa; account for temperature and habitat.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-4-05",
+          "learning": "Water quality indices and drinking-water standards",
+          "references": [
+            "4.4.15",
+            "4.4.16"
+          ],
+          "detail": "Construct a water-quality index from normalised indicators; justify weights and distinguish drinking-water standards from ecosystem thresholds.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-4-4-06",
+          "learning": "Citizen action, monitoring and water pollution policy",
+          "references": [
+            "4.4.17"
+          ],
+          "detail": "Design repeat monitoring with controls; compare citizen evidence, enforcement and upstream source reduction.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.1",
+      "topic": "e-5",
+      "title": "Soil",
+      "inquiry": "How do soil properties influence fertility, carbon storage and management?",
+      "notes": "Soils form through weathering, organic inputs, translocation and biological activity. Horizons differ in organic matter, mineral accumulation and weathering; climate, organisms, relief, parent material and time interact. Texture describes sand, silt and clay proportions; structure describes aggregation. Clay and organic matter provide charged surfaces that retain nutrient cations, but pH and mineralogy affect availability. Sampling must distinguish depth, bulk density and water content when comparing soil carbon stocks.",
+      "terms": [
+        "Soil horizon: layer distinguished by physical, chemical or biological characteristics.",
+        "Cation exchange capacity: capacity to retain exchangeable positively charged ions.",
+        "Bulk density: dry soil mass per unit bulk volume."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Soil",
+          "Carbon (%)",
+          "Bulk density (g/cm³)",
+          "Sample depth (cm)"
+        ],
+        "rows": [
+          [
+            "A",
+            2,
+            1.3,
+            20
+          ],
+          [
+            "B",
+            4,
+            0.9,
+            20
+          ],
+          [
+            "C",
+            1,
+            1.5,
+            20
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate carbon stock for A in kg C/m². [2]",
+          "guidance": "0.02 × 1,300 kg/m³ × 0.20 m = 5.2 kg C/m² (ignoring coarse fragments)."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why clay and organic matter influence fertility. [4]",
+          "guidance": "Charged surfaces retain nutrient cations, reducing leaching; organic matter can improve aggregation and water retention; pH and mineral type affect nutrient availability."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Discuss how soil management can improve agricultural productivity and climate mitigation. [9]",
+          "guidance": "Compare cover, organic inputs, reduced erosion and tillage; evaluate soil type, carbon saturation, permanence, yield and measurement uncertainty."
+        }
+      ],
+      "caseId": "loess-plateau",
+      "sdg": "SDG 15",
+      "cas": "Compare soil cover in school grounds without destructive sampling.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to soil.",
+      "focus": [
+        {
+          "id": "ess-hl-5-1-01",
+          "learning": "Soil profiles and horizon development",
+          "references": [
+            "5.1.15",
+            "5.1.16",
+            "5.1.17"
+          ],
+          "detail": "Sketch an O/A/E/B/C profile where present; explain organic accumulation, eluviation and illuviation; not every soil has all horizons.",
+          "lensLinks": [
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-5-1-02",
+          "learning": "Soil-forming factors across biomes",
+          "references": [
+            "5.1.18"
+          ],
+          "detail": "Compare climate, organisms, relief, parent material and time; explain why humid tropical weathering and cold environments form different profiles.",
+          "lensLinks": [
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-5-1-03",
+          "learning": "Soil texture, minerals and cation exchange",
+          "references": [
+            "5.1.19"
+          ],
+          "detail": "Use a texture triangle and explain cation exchange; distinguish particle-size distribution from aggregation and porosity.",
+          "lensLinks": [
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-5-1-04",
+          "learning": "Measuring soil properties and interpreting data",
+          "references": [
+            "5.1.20"
+          ],
+          "detail": "Compare matched depths with replicated sampling; measure moisture, pH or bulk density and record instrument limits.",
+          "lensLinks": [
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-5-1-05",
+          "learning": "Soil carbon and management implications",
+          "references": [
+            "5.1.21"
+          ],
+          "detail": "Convert carbon concentration to stock using bulk density and depth; discuss equivalent soil mass and permanence.",
+          "lensLinks": [
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "5.2",
+      "topic": "e-5",
+      "title": "Agriculture and food",
+      "inquiry": "Which food-production systems are sustainable under different ecological and social conditions?",
+      "notes": "Agricultural productivity depends on climate, soils, water, technology and labour. Regenerative methods aim to restore soil function and biodiversity; claims require measurement and comparison. Hydroponics and controlled environments can reduce land or water demand per crop but require infrastructure, nutrients and energy. Diet choice changes resource demand, although nutrition, culture and access matter. Traditional harvesting may maintain habitats under effective tenure and sustainable effort; global hunger also reflects distribution and affordability.",
+      "terms": [
+        "Permaculture: design approach integrating ecological relationships into productive systems.",
+        "Hydroponics: cultivation using nutrient solutions rather than soil.",
+        "Food security: reliable access to sufficient, safe and nutritious food."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "System",
+          "Yield (kg/m²/yr)",
+          "Water (L/kg)",
+          "Energy (kWh/kg)"
+        ],
+        "rows": [
+          [
+            "Open field",
+            6,
+            150,
+            0.5
+          ],
+          [
+            "Greenhouse",
+            20,
+            50,
+            3
+          ],
+          [
+            "Indoor vertical",
+            60,
+            20,
+            12
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate water-use reduction from open field to indoor vertical production. [2]",
+          "guidance": "(150−20)/150 ×100 ≈ 86.7%."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why high yield per land area need not mean lower total environmental impact. [4]",
+          "guidance": "Indoor systems use energy and infrastructure; impacts depend on electricity mix and materials; nutrient production and waste matter; compare lifecycle impacts per kg."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate contrasting agricultural strategies for sustainable food production. [9]",
+          "guidance": "Compare soil health, yields, water, energy, nutrition, affordability, labour and biodiversity. Assess geographical suitability and lifecycle boundaries; justify context-dependent strategies."
+        }
+      ],
+      "caseId": "regional-hunger",
+      "sdg": "SDG 2",
+      "cas": "Design a school garden or food-waste reduction proposal.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to agriculture and food.",
+      "focus": [
+        {
+          "id": "ess-hl-5-2-01",
+          "learning": "Contrasting agriculture, soils and climate",
+          "references": [
+            "5.2.13"
+          ],
+          "detail": "Compare agricultural systems against soil, climate, water and market constraints; use per-hectare and per-product measures.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-5-2-02",
+          "learning": "Regenerative farming and permaculture",
+          "references": [
+            "5.2.14"
+          ],
+          "detail": "Test regenerative claims with soil carbon, erosion, biodiversity and yields; distinguish practices from verified outcomes.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-5-2-03",
+          "learning": "Controlled-environment agriculture and energy trade-offs",
+          "references": [
+            "5.2.15",
+            "5.2.16"
+          ],
+          "detail": "Compare controlled environments using water, energy and land intensity; calculate trade-offs rather than relying on one metric.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-5-2-04",
+          "learning": "Food preferences, diets and environmental values",
+          "references": [
+            "5.2.17"
+          ],
+          "detail": "Analyse dietary choices through culture, affordability, nutrition and environmental values; avoid treating all food miles as equal impacts.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-5-2-05",
+          "learning": "Traditional wild harvesting and sustainable food systems",
+          "references": [
+            "5.2.18",
+            "5.2.19"
+          ],
+          "detail": "Evaluate traditional harvesting using regeneration, tenure, access and monitoring; avoid assuming either all traditional or all modern practices are sustainable.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-5-2-06",
+          "learning": "Global food distribution and malnutrition",
+          "references": [
+            "5.2.20"
+          ],
+          "detail": "Distinguish aggregate food availability from household access, utilisation and stability; use regional and household evidence.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.1",
+      "topic": "e-6",
+      "title": "Introduction to the atmosphere",
+      "inquiry": "How do atmospheric structure and long-term drivers influence climate?",
+      "notes": "Atmospheric temperature changes with altitude because heating, expansion and radiative absorption differ between layers. Rising unsaturated air cools by expansion; condensation releases latent heat, modifying the moist lapse rate. Orbital eccentricity, obliquity and precession change the seasonal and latitudinal distribution of solar radiation on long timescales. Earth's atmospheric composition has changed through volcanic outgassing, biological activity and interactions with the surface. These long-term mechanisms do not by themselves explain rapid recent anthropogenic warming.",
+      "terms": [
+        "Lapse rate: rate of temperature change with altitude.",
+        "Adiabatic cooling: cooling through expansion without heat exchange.",
+        "Obliquity: angle of Earth's rotational axis relative to its orbital plane's perpendicular."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Altitude (km)",
+          "Environmental temperature (°C)"
+        ],
+        "rows": [
+          [
+            0,
+            28
+          ],
+          [
+            1,
+            21
+          ],
+          [
+            2,
+            14
+          ],
+          [
+            3,
+            12
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate the environmental lapse rate between 0 and 2 km. [2]",
+          "guidance": "(28−14)/2 = 7°C/km."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why a rising saturated air parcel cools more slowly than a dry parcel. [4]",
+          "guidance": "Expansion lowers temperature; condensation occurs as saturation is reached; latent heat is released; this offsets part of expansion cooling."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Discuss the roles of atmospheric and astronomical processes in climate variability. [9]",
+          "guidance": "Contrast lapse rates and circulation with orbital timescales, solar distribution, greenhouse gases and feedbacks. Distinguish mechanisms and timescales; use evidence to avoid misattribution."
+        }
+      ],
+      "caseId": "arctic-carbon",
+      "sdg": "SDG 13",
+      "cas": "Compare published weather profiles and create a climate-process explainer.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to introduction to the atmosphere.",
+      "focus": [
+        {
+          "id": "ess-hl-6-1-01",
+          "learning": "Atmospheric dynamics, altitude and lapse rates",
+          "references": [
+            "6.1.5",
+            "6.1.6"
+          ],
+          "detail": "Calculate environmental lapse rate and compare with dry and saturated parcel cooling; explain stability without conflating the rates.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-6-1-02",
+          "learning": "Orbital cycles and long-term climate variability",
+          "references": [
+            "6.1.7",
+            "6.1.8"
+          ],
+          "detail": "Distinguish eccentricity, obliquity and precession; explain seasonal insolation redistribution and feedbacks over millennia.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-6-1-03",
+          "learning": "Atmospheric evolution and life",
+          "references": [
+            "6.1.9"
+          ],
+          "detail": "Explain how oxygenic photosynthesis and geological sinks affected atmospheric composition; distinguish atmospheric evolution from modern pollution.",
+          "lensLinks": []
+        }
+      ]
+    },
+    {
+      "code": "6.2",
+      "topic": "e-6",
+      "title": "Climate change: causes and impact",
+      "inquiry": "How can evidence distinguish climate forcing, variability and tipping risks?",
+      "notes": "Instrument records, satellite observations, ice cores and other proxies provide complementary climate evidence. Proxies require calibration and may resolve different timescales. Models represent physical processes and test responses to forcings; ensembles explore uncertainty in initial conditions, processes and scenarios. Tipping elements may undergo self-reinforcing shifts, but precise thresholds and timing are uncertain. Climate justice compares historical and current emissions, capacity to respond and exposure to harm.",
+      "terms": [
+        "Proxy: indirect indicator of a past environmental condition.",
+        "Ensemble: set of model runs varying assumptions or initial conditions.",
+        "Tipping point: critical threshold beyond which a system can undergo a substantial self-reinforcing transition."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Model scenario",
+          "Temperature change (°C)",
+          "Sea-level change (cm)"
+        ],
+        "rows": [
+          [
+            "Low forcing",
+            1.5,
+            35
+          ],
+          [
+            "Intermediate",
+            2.5,
+            55
+          ],
+          [
+            "High forcing",
+            4,
+            85
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate the range of sea-level change in the supplied scenarios. [2]",
+          "guidance": "85−35 = 50 cm."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why an ensemble is more informative than a single model run. [4]",
+          "guidance": "Different assumptions and initial conditions reveal a range; common responses show robustness; spread indicates some uncertainty; missing processes and scenario uncertainty still matter."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Discuss how evidence of climate change should inform responses to uncertain tipping risks. [9]",
+          "guidance": "Compare observations, proxies, attribution and models; explain feedback and thresholds; evaluate precaution, mitigation, adaptation and justice; avoid treating scenarios as predictions."
+        }
+      ],
+      "caseId": "arctic-carbon",
+      "sdg": "SDG 13",
+      "cas": "Communicate the difference between uncertainty and ignorance using sourced evidence.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to climate change: causes and impact.",
+      "focus": [
+        {
+          "id": "ess-hl-6-2-01",
+          "learning": "Climate observations, proxies and evidence",
+          "references": [
+            "6.2.10"
+          ],
+          "detail": "Compare instrumental and proxy records by temporal resolution, calibration and spatial coverage.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-6-2-02",
+          "learning": "Climate models and uncertainty",
+          "references": [
+            "6.2.11",
+            "6.2.12"
+          ],
+          "detail": "Distinguish scenario, parameter and initial-condition uncertainty; compare ensembles and hindcasts.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-6-2-03",
+          "learning": "Critical thresholds and interacting tipping points",
+          "references": [
+            "6.2.13",
+            "6.2.14"
+          ],
+          "detail": "Explain ice–albedo or carbon-cycle feedback and a possible threshold; distinguish feedback amplification from inevitable tipping.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-6-2-04",
+          "learning": "Historical emissions, vulnerability and climate justice",
+          "references": [
+            "6.2.15"
+          ],
+          "detail": "Compare historical cumulative emissions, per-capita emissions and vulnerability; explain why different metrics imply different responsibilities.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.3",
+      "topic": "e-6",
+      "title": "Climate change: mitigation and adaptation",
+      "inquiry": "How can climate responses combine science, technology, policy and justice?",
+      "notes": "Mitigation reduces net greenhouse-gas emissions; adaptation reduces exposure or vulnerability. International agreements coordinate targets, reporting and finance but implementation depends on national policy. Emissions pathways are conditional scenarios, not forecasts. Technologies differ in cost, readiness, lifecycle emissions and permanence. Carbon removal and solar radiation modification are distinct: removal addresses atmospheric carbon; solar modification would alter radiation and has different risks, governance questions and does not directly stop ocean acidification.",
+      "terms": [
+        "Mitigation: intervention reducing emissions or enhancing removals.",
+        "Adaptation: adjustment to actual or expected climate impacts.",
+        "Carbon removal: deliberate removal of atmospheric CO₂ with storage."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Policy package",
+          "Annual CO₂ avoided (kt)",
+          "Cost (million HK$/yr)",
+          "Households protected"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            50,
+            1000
+          ],
+          [
+            "B",
+            60,
+            24,
+            3500
+          ],
+          [
+            "C",
+            120,
+            96,
+            4500
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate cost per tonne of CO₂ avoided in B. [2]",
+          "guidance": "HK$24 million /60,000 t = HK$400/t."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why mitigation and adaptation need different indicators. [4]",
+          "guidance": "Mitigation changes greenhouse-gas flows and stocks; adaptation changes vulnerability/exposure; emissions avoided do not measure flood protection, while protected households do not measure forcing reduction."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate policy and technology choices for addressing climate change. [9]",
+          "guidance": "Compare pricing, regulation, clean energy, removal, adaptation and finance; examine lifecycle, feasibility, equity, limits and governance. Use a qualified portfolio judgement."
+        }
+      ],
+      "caseId": "bangladesh-solar",
+      "sdg": "SDG 13",
+      "cas": "Propose an evidence-based school decarbonisation action.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to climate change: mitigation and adaptation.",
+      "focus": [
+        {
+          "id": "ess-hl-6-3-01",
+          "learning": "Economic, legal and social responses to climate change",
+          "references": [
+            "6.3.6"
+          ],
+          "detail": "Compare carbon pricing, standards and public investment; assess affordability and compliance.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-6-3-02",
+          "learning": "International climate governance and agreements",
+          "references": [
+            "6.3.7"
+          ],
+          "detail": "Distinguish international commitments, national implementation, transparency and finance; compare outcomes rather than treaty membership alone.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-6-3-03",
+          "learning": "IPCC scenarios and future emissions",
+          "references": [
+            "6.3.8"
+          ],
+          "detail": "Compare conditional emissions pathways and model responses; use scenario labels without treating them as predictions.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-6-3-04",
+          "learning": "Mitigation technologies and implementation barriers",
+          "references": [
+            "6.3.9",
+            "6.3.10"
+          ],
+          "detail": "Evaluate efficiency, renewables, storage and carbon capture by lifecycle emissions, cost, permanence and scale.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-6-3-05",
+          "learning": "Geoengineering: evidence, risk and uncertainty",
+          "references": [
+            "6.3.11"
+          ],
+          "detail": "Distinguish carbon removal from solar radiation modification; assess reversibility, termination risk, distribution and governance.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-6-3-06",
+          "learning": "Stakeholders, climate perspectives and collective action",
+          "references": [
+            "6.3.12",
+            "6.3.13",
+            "6.3.14"
+          ],
+          "detail": "Construct a stakeholder policy matrix, including energy access, historical responsibility, financing and collective action.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "6.4",
+      "topic": "e-6",
+      "title": "Stratospheric ozone",
+      "inquiry": "How does ozone chemistry differ from greenhouse warming and how can regulation address both?",
+      "notes": "Stratospheric ozone forms when UV radiation splits O₂ and atomic oxygen combines with O₂. Ozone absorbs UV and can photodissociate; catalytic halogen radicals destroy ozone repeatedly. Polar stratospheric clouds promote chemical activation during cold winters, and sunlight in spring initiates rapid loss. Long-lived ozone-depleting substances persist after controls. Replacement refrigerants can avoid ozone depletion yet have high global warming potential; lifecycle efficiency and leakage matter.",
+      "terms": [
+        "Photodissociation: splitting of a molecule by absorbed radiation.",
+        "Catalyst: substance participating in reactions without net consumption.",
+        "Ozone depletion potential: relative capacity of a substance to deplete stratospheric ozone."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Refrigerant scenario",
+          "Ozone depletion index",
+          "Relative warming index",
+          "Annual leakage (kg)"
+        ],
+        "rows": [
+          [
+            "A",
+            1,
+            1000,
+            10
+          ],
+          [
+            "B",
+            0,
+            1500,
+            5
+          ],
+          [
+            "C",
+            0,
+            10,
+            5
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate the illustrative warming-index-weighted leakage for B and C. [2]",
+          "guidance": "B: 7,500; C: 50 index-kg (not an actual CO₂-equivalent estimate)."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why chlorine can destroy many ozone molecules. [4]",
+          "guidance": "Cl reacts with O₃ forming ClO and O₂; subsequent reaction regenerates Cl; the radical participates repeatedly; net reactions remove ozone without consuming chlorine."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate international action on ozone-depleting substances and refrigerant climate impacts. [9]",
+          "guidance": "Compare Montreal Protocol controls, replacement risks, Kigali phase-down, recovery delays, leakage and energy efficiency; distinguish ozone recovery from climate mitigation."
+        }
+      ],
+      "caseId": "global-protection",
+      "sdg": "SDG 13",
+      "cas": "Compare cooling choices and propose responsible maintenance information.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to stratospheric ozone.",
+      "focus": [
+        {
+          "id": "ess-hl-6-4-01",
+          "learning": "Ozone formation and destruction reactions",
+          "references": [
+            "6.4.6"
+          ],
+          "detail": "Write simplified reactions O₂ + UV → 2O; O + O₂ + M → O₃ + M; O₃ + UV → O₂ + O. M removes excess energy.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-6-4-02",
+          "learning": "Halogen chemistry and polar ozone depletion",
+          "references": [
+            "6.4.10",
+            "6.4.11"
+          ],
+          "detail": "Explain catalytic Cl + O₃ → ClO + O₂ and ClO + O → Cl + O₂; polar activation and spring sunlight enhance depletion.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-6-4-03",
+          "learning": "Replacement refrigerants and the Kigali Amendment",
+          "references": [
+            "6.4.12"
+          ],
+          "detail": "Contrast ozone-depletion potential and global warming potential; the Kigali Amendment addresses HFC climate impacts.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        },
+        {
+          "id": "ess-hl-6-4-04",
+          "learning": "Cooling demand, energy efficiency and alternatives",
+          "references": [
+            "6.4.13"
+          ],
+          "detail": "Compare leakage and energy use over equipment life; refrigerant alternatives must also meet safety and performance requirements.",
+          "lensLinks": [
+            "a",
+            "b"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "7.1",
+      "topic": "e-7",
+      "title": "Natural resources: uses and management",
+      "inquiry": "How can resource decisions protect natural capital while meeting human needs?",
+      "notes": "Natural capital produces resource flows and ecosystem services. Renewable resources can be depleted when removal exceeds replenishment; non-renewable reserves depend on prices, technology and knowledge. Environmental impact assessment compares predicted effects against baseline and alternatives, with mitigation, consultation and follow-up. Resource security depends on availability, access, affordability and governance; interdependence can diversify supply or concentrate risk.",
+      "terms": [
+        "Natural capital: stocks of environmental assets supplying benefits.",
+        "Environmental impact assessment: systematic appraisal of proposed development impacts and alternatives.",
+        "Mitigation hierarchy: avoid, minimise, restore and where appropriate compensate for impacts."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Resource stock",
+          "Annual replenishment (units)",
+          "Annual extraction (units)"
+        ],
+        "rows": [
+          [
+            "Forest",
+            60,
+            45
+          ],
+          [
+            "Aquifer",
+            40,
+            55
+          ],
+          [
+            "Fishery",
+            30,
+            35
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate the annual net change in the aquifer stock. [2]",
+          "guidance": "40−55 = −15 units/yr."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why a resource can be renewable but insecure. [4]",
+          "guidance": "Extraction may exceed regeneration; access or infrastructure may fail; seasonal and spatial variability can constrain supply; governance and price affect who obtains it."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate resource-management strategies using the HL lenses. [9]",
+          "guidance": "Compare extraction rules, pricing, monitoring, EIA and community rights. Consider ecological limits, uncertainty, costs and distribution; justify a portfolio rather than a single indicator."
+        }
+      ],
+      "caseId": "hk-water",
+      "sdg": "SDG 12",
+      "cas": "Audit a renewable resource used by the school.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to natural resources: uses and management.",
+      "focus": [
+        {
+          "id": "ess-hl-7-1-01",
+          "learning": "Managing natural capital with policy instruments",
+          "references": [
+            "7.1.12"
+          ],
+          "detail": "Compare permits, taxes and payments for ecosystem services; identify the behaviour each instrument targets.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-7-1-02",
+          "learning": "Sustainable Development Goals and resource governance",
+          "references": [
+            "7.1.13"
+          ],
+          "detail": "Use SDG trade-offs to compare resource security and ecological integrity; identify indicators rather than assuming progress.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-7-1-03",
+          "learning": "Environmental impact assessment and baseline evidence",
+          "references": [
+            "7.1.14",
+            "7.1.15"
+          ],
+          "detail": "Design an EIA baseline with a comparison site, seasonal sampling, alternatives and impact pathways.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-7-1-04",
+          "learning": "Public participation and evaluating development proposals",
+          "references": [
+            "7.1.16"
+          ],
+          "detail": "Evaluate consultation, mitigation hierarchy and monitoring conditions; distinguish approval from evidence of successful mitigation.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-7-1-05",
+          "learning": "Renewable resources and unsustainable extraction",
+          "references": [
+            "7.1.17",
+            "7.1.18"
+          ],
+          "detail": "Calculate renewable stock changes from replenishment minus extraction; evaluate lagged regeneration and thresholds.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-7-1-06",
+          "learning": "Resource insecurity, technology and global interdependence",
+          "references": [
+            "7.1.19",
+            "7.1.20",
+            "7.1.21"
+          ],
+          "detail": "Compare import diversification, substitutes and efficiency; consider concentration risk and outsourced impacts.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "7.2",
+      "topic": "e-7",
+      "title": "Energy sources: uses and management",
+      "inquiry": "How should energy systems balance reliability, environmental impact and resource security?",
+      "notes": "Reserves are quantities economically recoverable under current conditions, whereas resources include a broader potential stock. Reserve-to-production ratios are static snapshots, not depletion forecasts. Nuclear energy has low operational carbon emissions but entails construction cost, waste management, safety and governance. Batteries shift energy over time but do not generate energy; efficiency, cycling, material supply and recycling affect lifecycle impacts. Compare technologies using consistent functional units and system boundaries.",
+      "terms": [
+        "Reserve: currently economically recoverable resource quantity.",
+        "Capacity factor: actual generation divided by theoretical maximum generation over a period.",
+        "Round-trip efficiency: usable energy recovered divided by energy used to charge storage."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Source",
+          "Installed capacity (MW)",
+          "Capacity factor",
+          "Lifecycle emissions index"
+        ],
+        "rows": [
+          [
+            "Solar",
+            100,
+            0.2,
+            5
+          ],
+          [
+            "Wind",
+            100,
+            0.35,
+            4
+          ],
+          [
+            "Nuclear",
+            100,
+            0.85,
+            3
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate annual generation for wind using 8,760 hours/year. [2]",
+          "guidance": "100 ×0.35 ×8,760 = 306,600 MWh/yr."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why installed capacity alone cannot establish supply reliability. [4]",
+          "guidance": "Actual output varies with resource availability and outages; timing may not match demand; storage, interconnection and flexible capacity affect reliability; capacity factor is not a measure of firm capacity."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate contrasting low-carbon energy strategies. [9]",
+          "guidance": "Compare generation, flexibility, lifecycle emissions, waste, safety, mineral demand, costs and access. Consider energy system integration, not isolated technology rankings."
+        }
+      ],
+      "caseId": "china-ev",
+      "sdg": "SDG 7",
+      "cas": "Compare school electricity demand with a renewable generation scenario.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to energy sources: uses and management.",
+      "focus": [
+        {
+          "id": "ess-hl-7-2-01",
+          "learning": "Fossil-fuel reserves and changing supply",
+          "references": [
+            "7.2.7",
+            "7.2.8"
+          ],
+          "detail": "Calculate a reserve-to-production ratio and explain why price, discoveries and consumption change it.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-7-2-02",
+          "learning": "Nuclear energy: risks and benefits",
+          "references": [
+            "7.2.9"
+          ],
+          "detail": "Evaluate nuclear using operational and lifecycle emissions, high capital costs, waste, safety and governance; compare alternative firm supply.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-7-2-03",
+          "learning": "Battery storage, mineral extraction and geopolitical trade-offs",
+          "references": [
+            "7.2.10"
+          ],
+          "detail": "Calculate battery round-trip efficiency and compare mineral extraction, recycling, grid flexibility and sourcing risks.",
+          "lensLinks": [
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "8.1",
+      "topic": "e-8",
+      "title": "Human populations",
+      "inquiry": "How do demographic trends alter future environmental pressures?",
+      "notes": "Population projection combines age-specific fertility, mortality and migration assumptions. Momentum occurs when a large cohort enters reproductive ages even if fertility falls. Environmental pressure depends on population, consumption per person and technology; national averages hide unequal responsibility. Environmental migration can be temporary or permanent and interacts with livelihoods, conflict, housing and governance; climate hazards do not determine migration alone.",
+      "terms": [
+        "Population momentum: continued growth resulting from age structure after fertility falls.",
+        "Net migration: immigration minus emigration.",
+        "Projection: conditional estimate based on stated demographic assumptions."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Region",
+          "Population (million)",
+          "Consumption index/person",
+          "Projected population (million)"
+        ],
+        "rows": [
+          [
+            "A",
+            10,
+            8,
+            11
+          ],
+          [
+            "B",
+            20,
+            2,
+            28
+          ],
+          [
+            "C",
+            5,
+            15,
+            5
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Calculate baseline total consumption index for A and B. [2]",
+          "guidance": "A: 80 million index-units; B: 40 million index-units."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why population can continue growing after fertility falls. [4]",
+          "guidance": "Large young cohorts enter reproductive ages; many births occur despite fewer births per woman; younger age structure produces relatively fewer deaths; momentum persists until age structure changes."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Discuss the importance of population change compared with consumption in explaining environmental pressure. [9]",
+          "guidance": "Compare per-capita and total impacts, age structure, technology and inequality; use conditional projections; evaluate migration and rights-based policy."
+        }
+      ],
+      "caseId": "world-population",
+      "sdg": "SDG 10",
+      "cas": "Create an age-structure or consumption evidence explainer.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to human populations.",
+      "focus": [
+        {
+          "id": "ess-hl-8-1-01",
+          "learning": "Population projections and planetary pressures",
+          "references": [
+            "8.1.9"
+          ],
+          "detail": "Compare projection variants by fertility, mortality and migration; distinguish projections from predictions.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-8-1-02",
+          "learning": "Population momentum and demographic futures",
+          "references": [
+            "8.1.10"
+          ],
+          "detail": "Use cohort size and age structure to explain momentum; distinguish fertility rate from number of births.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-8-1-03",
+          "learning": "Comparative demographic trends",
+          "references": [
+            "8.1.11"
+          ],
+          "detail": "Compare ageing and youthful populations using dependency, employment and resource consumption; national averages conceal distribution.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-8-1-04",
+          "learning": "Environmental migration and vulnerability",
+          "references": [
+            "8.1.12"
+          ],
+          "detail": "Explain environmental migration as a multi-causal process; compare exposure, adaptation resources and destination policy.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "8.2",
+      "topic": "e-8",
+      "title": "Urban systems and urban planning",
+      "inquiry": "Can cities reduce throughput while improving social well-being?",
+      "notes": "Urban metabolism tracks resource inflows and waste outflows. Compact mixed-use development may shorten journeys and support transit, but high land prices can displace households. Circular systems seek to reduce virgin inputs and waste through repair, reuse and recovery; doughnut thinking compares a social foundation with ecological ceilings. Buildings influence operational and embodied energy, thermal comfort and water demand; life-cycle comparisons and equitable access are necessary.",
+      "terms": [
+        "Urban metabolism: resource and waste flows through a city.",
+        "Embodied carbon: greenhouse-gas emissions associated with materials and construction.",
+        "Doughnut economics: framework comparing social needs with ecological limits."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "District",
+          "Transport energy (index/person)",
+          "Embodied building emissions (index)",
+          "Affordable homes (%)"
+        ],
+        "rows": [
+          [
+            "Sprawling",
+            100,
+            30,
+            50
+          ],
+          [
+            "Compact new",
+            45,
+            90,
+            25
+          ],
+          [
+            "Retrofitted mixed",
+            55,
+            35,
+            65
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Compare transport energy and affordable housing in compact new and retrofitted mixed districts. [2]",
+          "guidance": "Compact new uses 10 fewer transport index-units but has 40 percentage points fewer affordable homes."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why retrofitting may reduce embodied impacts. [4]",
+          "guidance": "Existing structures are retained; less new cement/steel is required; demolition waste is avoided; operational performance can improve, depending on retrofit design."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate sustainable urban planning using ecological economics and environmental justice. [9]",
+          "guidance": "Compare compactness, public transport, housing, circular material flows and green buildings; assess affordability, rebound, embodied versus operational impact and governance."
+        }
+      ],
+      "caseId": "hk-air",
+      "sdg": "SDG 11",
+      "cas": "Audit walking access, shade and building reuse opportunities.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to urban systems and urban planning.",
+      "focus": [
+        {
+          "id": "ess-hl-8-2-01",
+          "learning": "Compact cities, mixed land use and environmental justice",
+          "references": [
+            "8.2.11"
+          ],
+          "detail": "Compare mixed land use and compact development using accessibility, displacement and energy demand.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-8-2-02",
+          "learning": "Urban circular and doughnut economy models",
+          "references": [
+            "8.2.12"
+          ],
+          "detail": "Map city material flows to circular strategies; evaluate social floors and ecological ceilings rather than a single GDP or recycling score.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-8-2-03",
+          "learning": "Green architecture and construction materials",
+          "references": [
+            "8.2.13"
+          ],
+          "detail": "Compare reuse, low-carbon materials, passive design and operational energy; consider lifecycle and climate suitability.",
+          "lensLinks": [
+            "a",
+            "b",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "8.3",
+      "topic": "e-8",
+      "title": "Urban air pollution",
+      "inquiry": "Why can urban air pollution remain high despite emissions reductions?",
+      "notes": "Primary pollutants are emitted directly. Photochemical ozone forms through reactions involving nitrogen oxides, volatile organic compounds and sunlight; responses to precursor controls can be nonlinear. A temperature inversion restricts vertical mixing, allowing pollutants to accumulate near the surface. Ozone damages plant tissues and affects human health; exposure varies with location, activity and vulnerability. Emissions, ambient concentrations and personal exposure are distinct measurements.",
+      "terms": [
+        "Photochemical smog: secondary pollutant mixture formed through sunlight-driven reactions.",
+        "Temperature inversion: layer in which temperature increases with altitude.",
+        "Exposure: contact with a pollutant over a specified duration."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Day",
+          "Traffic index",
+          "Wind (m/s)",
+          "Ozone (µg/m³)"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            4,
+            70
+          ],
+          [
+            "B",
+            100,
+            1,
+            125
+          ],
+          [
+            "C",
+            70,
+            3,
+            85
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Compare ozone on A and B. [2]",
+          "guidance": "B is 55 µg/m³ higher despite equal traffic index."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why an inversion can increase pollutant concentrations. [4]",
+          "guidance": "Warm air above cooler surface air inhibits buoyant mixing; emissions accumulate in a shallow layer; low wind can further reduce dispersion; concentrations rise without necessarily higher emissions."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate measures for reducing urban air pollution and unequal exposure. [9]",
+          "guidance": "Compare precursor emission controls, public transport, monitoring, zoning and health protection; account for chemistry, meteorology, affordability and unequal vulnerability."
+        }
+      ],
+      "caseId": "hk-air",
+      "sdg": "SDG 3",
+      "cas": "Use public air-quality data to communicate exposure differences.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to urban air pollution.",
+      "focus": [
+        {
+          "id": "ess-hl-8-3-01",
+          "learning": "Photochemical smog and secondary pollutants",
+          "references": [
+            "8.3.8"
+          ],
+          "detail": "Trace sunlight-driven NO₂ photolysis and ozone formation; VOC chemistry can allow ozone accumulation; avoid assuming proportional responses to NOx cuts.",
+          "lensLinks": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-8-3-02",
+          "learning": "Temperature inversions, weather and topography",
+          "references": [
+            "8.3.9"
+          ],
+          "detail": "Explain inversions using a vertical temperature profile and restricted mixing; distinguish emissions from concentration.",
+          "lensLinks": [
+            "a",
+            "c"
+          ]
+        },
+        {
+          "id": "ess-hl-8-3-03",
+          "learning": "Ozone impacts and unequal social costs",
+          "references": [
+            "8.3.10",
+            "8.3.11"
+          ],
+          "detail": "Compare impacts on plants, respiratory health and groups with higher exposure; assess environmental justice using location and vulnerability.",
+          "lensLinks": [
+            "a",
+            "c"
+          ]
+        }
+      ]
+    },
+    {
+      "code": "HL.a",
+      "topic": "e-law",
+      "title": "Environmental law",
+      "inquiry": "When can environmental law change ecological outcomes and protect rights?",
+      "notes": "Environmental law sets enforceable obligations through domestic and international frameworks. Licensing, standards, liability and access to remedies can change behaviour, but legal text alone does not guarantee implementation. Transboundary pollution requires cooperation, reporting and dispute-resolution mechanisms; treaties vary in obligations and enforcement. Legal personhood for a river or other natural entity may strengthen representation but needs institutions, resources and implementation. Legal and economic instruments can complement each other.",
+      "terms": [
+        "Environmental law: legal rules governing environmental impacts and resource use.",
+        "Liability: legal responsibility for damage or non-compliance.",
+        "Legal personhood: recognised legal capacity to hold rights or duties through representation."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Jurisdiction",
+          "Compliance (%)",
+          "Inspection coverage (%)",
+          "Pollution index"
+        ],
+        "rows": [
+          [
+            "A",
+            95,
+            90,
+            80
+          ],
+          [
+            "B",
+            80,
+            85,
+            55
+          ],
+          [
+            "C",
+            95,
+            20,
+            90
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Identify jurisdictions with equal compliance but different inspection coverage. [2]",
+          "guidance": "A and C both 95%; inspection coverage differs by 70 percentage points."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why legal compliance and environmental improvement may diverge. [4]",
+          "guidance": "Standards may be weak, monitoring incomplete, legacy pollution persistent and external sources uncontrolled; outcome recovery may lag compliance."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate environmental law as an approach to sustainability, compared with economic instruments. [9]",
+          "guidance": "Compare domestic licensing, enforcement and remedies; international cooperation and differentiated responsibilities; pricing incentives and monitoring. Consider rights, costs, outcomes and accountability; reach a context-specific judgement."
+        }
+      ],
+      "caseId": "hk-water-law",
+      "sdg": "SDG 16",
+      "cas": "Review publicly available local environmental regulations and explain their purpose.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to environmental law.",
+      "focus": [
+        {
+          "id": "ess-hl-hl-a-01",
+          "learning": "Environmental law: purposes, justice and enforcement",
+          "references": [
+            "HL.a.1",
+            "HL.a.2",
+            "HL.a.3"
+          ],
+          "detail": "Distinguish laws from voluntary norms; trace standards through monitoring, enforcement and environmental outcomes; consider lobbying and access to justice.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-a-02",
+          "learning": "Rights, legislation and governance at different scales",
+          "references": [
+            "HL.a.4",
+            "HL.a.5",
+            "HL.a.6"
+          ],
+          "detail": "Compare constitutional or statutory rights, local licensing and national implementation; legal authority and institutional capacity differ.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-a-03",
+          "learning": "Transboundary pollution and international agreements",
+          "references": [
+            "HL.a.7",
+            "HL.a.8",
+            "HL.a.9"
+          ],
+          "detail": "Compare transboundary haze, Montreal and Paris governance by obligation, reporting, finance and compliance; treaties differ in legal mechanisms.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-a-04",
+          "learning": "International courts, legal personhood and accountability",
+          "references": [
+            "HL.a.10",
+            "HL.a.11"
+          ],
+          "detail": "Distinguish international courts and tribunals from regulators; explore representation of natural entities and the challenge of assessing environmental compensation.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-a-05",
+          "learning": "Legal versus economic instruments: comparative evaluation",
+          "references": [
+            "HL.a.12"
+          ],
+          "detail": "Compare legal caps or standards with taxes and permits; evaluate monitoring, certainty, fairness and complementary designs.",
+          "lensLinks": []
+        }
+      ]
+    },
+    {
+      "code": "HL.b",
+      "topic": "e-econ",
+      "title": "Environmental and ecological economics",
+      "inquiry": "Can economic systems account for ecological limits and social well-being?",
+      "notes": "Environmental economics applies economic reasoning to environmental impacts, while ecological economics treats the economy as embedded in ecological systems with material and energy constraints. Negative externalities cause private prices to omit social costs; taxes, permits, liability and subsidies change incentives. Common-pool resources can be overused without effective rules, yet collective governance can succeed. Environmental valuation includes use and non-use values, but estimates depend on assumptions and may omit ethical concerns. Relative decoupling means impact per unit GDP falls; absolute decoupling means total impact falls as GDP rises. Circular and doughnut models and degrowth approaches challenge growth-dependent throughput.",
+      "terms": [
+        "Externality: unpriced effect of an activity on others.",
+        "Common-pool resource: resource for which exclusion is difficult and use is subtractable.",
+        "Absolute decoupling: total environmental pressure falls while economic output grows."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Economy",
+          "GDP index start",
+          "GDP index end",
+          "Emissions index start",
+          "Emissions index end"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            130,
+            100,
+            110
+          ],
+          [
+            "B",
+            100,
+            130,
+            100,
+            85
+          ],
+          [
+            "C",
+            100,
+            90,
+            100,
+            80
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Identify relative-only and absolute decoupling cases. [2]",
+          "guidance": "A: relative-only (110/130 < 100/100, total rises); B: absolute (GDP rises, emissions fall). C is not growth-based decoupling."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain how a pollution tax can internalise an externality. [4]",
+          "guidance": "Tax raises the private cost of emitting; polluters compare tax with abatement cost; lower-cost abatement becomes worthwhile; actual response depends on elasticities, monitoring and alternatives."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Evaluate whether economic growth can be compatible with ecological sustainability. [9]",
+          "guidance": "Compare environmental versus ecological economics, relative and absolute decoupling, rebound, consumption-based impacts, natural capital, equity, circular/doughnut models and alternatives to growth. Distinguish evidence from normative preferences."
+        }
+      ],
+      "caseId": "singapore-waste",
+      "sdg": "SDG 12",
+      "cas": "Compare economic and environmental costs of a school reuse scheme.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to environmental and ecological economics.",
+      "focus": [
+        {
+          "id": "ess-hl-hl-b-01",
+          "learning": "Economic systems and the environment",
+          "references": [
+            "HL.b.1",
+            "HL.b.2"
+          ],
+          "detail": "Distinguish environmental economics within markets from ecological economics emphasising biophysical constraints; map material and energy throughput.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-b-02",
+          "learning": "Market failure, polluter pays and greenwashing",
+          "references": [
+            "HL.b.3",
+            "HL.b.4",
+            "HL.b.5"
+          ],
+          "detail": "Explain market failure and polluter-pays; distinguish verified performance from greenwashing by checking boundaries, evidence and claims.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-b-03",
+          "learning": "Commons, collective action and resource management",
+          "references": [
+            "HL.b.6"
+          ],
+          "detail": "Simulate a shared pasture with finite regeneration; compare open access with collectively agreed rules and monitoring.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-b-04",
+          "learning": "Environmental accounting, valuation and non-use values",
+          "references": [
+            "HL.b.7",
+            "HL.b.8"
+          ],
+          "detail": "Compare direct-use, option, existence and bequest value; willingness-to-pay surveys are income-sensitive and cannot settle moral standing.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-b-05",
+          "learning": "Market instruments, regulation and incentives",
+          "references": [
+            "HL.b.4",
+            "HL.b.11",
+            "HL.b.12"
+          ],
+          "detail": "Compare taxes, tradable permits, subsidies and regulation using marginal abatement costs; evaluate incentives, monitoring and distribution.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-b-06",
+          "learning": "Growth, decoupling and resource limits",
+          "references": [
+            "HL.b.13",
+            "HL.b.14"
+          ],
+          "detail": "Calculate impact intensity and total impact; distinguish relative decoupling from absolute decoupling and outsourced emissions.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-b-07",
+          "learning": "Ecological economics, ecosystem valuation, degrowth and circular models",
+          "references": [
+            "HL.b.9",
+            "HL.b.10",
+            "HL.b.15",
+            "HL.b.16",
+            "HL.b.17"
+          ],
+          "detail": "Compare ecosystem-service payments, degrowth, circular stewardship and doughnut social/ecological thresholds; evaluate trade-offs and operational evidence.",
+          "lensLinks": []
+        }
+      ]
+    },
+    {
+      "code": "HL.c",
+      "topic": "e-eth",
+      "title": "Environmental ethics",
+      "inquiry": "How should competing moral claims guide environmental choices?",
+      "notes": "Environmental ethics considers duties, consequences, virtues and moral standing in relationships with nature. Consequentialist reasoning compares outcomes; rights-based reasoning asks whether duties or rights constrain permissible actions; virtue ethics considers character and dispositions such as responsibility and compassion. Instrumental value concerns benefits and intrinsic value concerns worth beyond usefulness. Rights may be attributed differently to individuals, animals, ecosystems and future generations. Justice includes distribution, recognition and participation. The fact that something is natural does not alone establish that it is good.",
+      "terms": [
+        "Moral standing: entitlement to consideration in ethical decisions.",
+        "Consequentialism: ethical reasoning centred on outcomes.",
+        "Deontological ethics: reasoning grounded in duties and rights."
+      ],
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Decision",
+          "Habitat retained (ha)",
+          "Households served",
+          "Community consulted (%)"
+        ],
+        "rows": [
+          [
+            "Protect",
+            100,
+            0,
+            85
+          ],
+          [
+            "Mixed",
+            65,
+            400,
+            60
+          ],
+          [
+            "Develop",
+            10,
+            800,
+            25
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "paper": "Paper 1 / Paper 2 Section A",
+          "prompt": "Compare habitat and housing outcomes between protect and develop. [2]",
+          "guidance": "Protect retains 90 ha more habitat; develop serves 800 more households."
+        },
+        {
+          "paper": "Paper 2 Section A",
+          "prompt": "Explain why people using different ethical frameworks can reach different judgements from the same evidence. [4]",
+          "guidance": "They may prioritise outcomes, rights or virtues; moral standing differs; costs and benefits affect groups unequally; factual agreement does not resolve value conflicts."
+        },
+        {
+          "paper": "Paper 2 Section B · final-part practice",
+          "prompt": "Discuss how ethical frameworks can inform conservation and development decisions. [9]",
+          "guidance": "Apply virtue, consequentialist and rights-based reasoning to named evidence; consider intrinsic/instrumental value, justice and future generations; evaluate conflicts and justify a transparent conclusion."
+        }
+      ],
+      "caseId": "hk-country-parks",
+      "sdg": "SDG 10",
+      "cas": "Organise a respectful evidence-based discussion of a local development issue.",
+      "tok": "Which assumptions, evidence and values shape the conclusion? Identify one limitation specific to environmental ethics.",
+      "focus": [
+        {
+          "id": "ess-hl-hl-c-01",
+          "learning": "Ethical reasoning and major moral approaches",
+          "references": [
+            "HL.c.1",
+            "HL.c.2",
+            "HL.c.3",
+            "HL.c.8",
+            "HL.c.9",
+            "HL.c.10"
+          ],
+          "detail": "Distinguish ethics from descriptive environmental science; compare virtue, consequence and duty-based approaches using one decision.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-c-02",
+          "learning": "Instrumental and intrinsic values; moral standing",
+          "references": [
+            "HL.c.4",
+            "HL.c.5",
+            "HL.c.6",
+            "HL.c.7"
+          ],
+          "detail": "Compare instrumental value, intrinsic worth and moral standing of humans, animals, ecosystems and future generations.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-c-03",
+          "learning": "Human, animal and ecosystem rights",
+          "references": [
+            "HL.c.11"
+          ],
+          "detail": "Apply rights-based reasoning to an environmental conflict; identify competing rights and duties without assuming that legal rights settle moral rights.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-c-04",
+          "learning": "Environmental justice and intergenerational responsibility",
+          "references": [
+            "HL.c.13"
+          ],
+          "detail": "Evaluate environmental justice through distribution, recognition, participation and intergenerational impacts; distinguish factual and normative claims.",
+          "lensLinks": []
+        },
+        {
+          "id": "ess-hl-hl-c-05",
+          "learning": "Applying ethical frameworks to environmental decisions",
+          "references": [
+            "HL.c.12",
+            "HL.c.8",
+            "HL.c.9",
+            "HL.c.10",
+            "HL.c.11"
+          ],
+          "detail": "Identify the appeal-to-nature fallacy; apply all three moral approaches to one example and explain why the same evidence can support different conclusions.",
+          "lensLinks": []
+        }
+      ]
+    }
+  ]
+}
