@@ -33,6 +33,8 @@ jobs:
             "tools/lessons/ess-hl-sequence.html": "ESS HL · 90-hour teaching sequence",
             "tools/lessons/ess-hl-sequence.json": "hl-period-108",
             "tools/lessons/ess-hl-sequence.js": "seqCapacity",
+            "tools/lessons/ess-hl-classroom-evidence.json": "Evaluating Yellowstone wolf restoration",
+            "tools/lessons/ess-hl-quality.js": "qualitySummary",
             "tools/lessons/classroom-catalogue.js": "shareModelScenario",
             "tools/lessons/classroom-catalogue.json": "academicReview",
             "tools/lessons/investigation-core.js": "systems-feedback",
