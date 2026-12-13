@@ -3,7 +3,7 @@
   "reviewed": "2026-12-13",
   "guide": "guide",
   "brief": "brief",
-  "scope": "Planning allocation based on the public IB guide (February 2024, first assessment 2026). Original lesson grouping and tasks are CIS teaching proposals, not official prescribed individual lesson lengths. Candidate statement links retained from the existing focus bank and checked selectively against the guide. Exact school calendar and PRC errata not available. Required named examples and application-of-skills details require teacher review before taught coverage is certified.",
+  "scope": "Planning allocation based on the public IB guide (February 2024, first assessment 2026). Original lesson grouping and tasks are CIS teaching proposals, not official prescribed individual lesson lengths. Candidate statement links retained from the existing focus bank and checked selectively against the guide. Exact school calendar and PRC errata not available. Required named examples and application-of-skills details require teacher review before taught coverage is certified. The numbered sequence interleaves formal lens teaching with the relevant science topics; teachers can change delivery order without changing the budget.",
   "periodMinutes": 50,
   "slHours": 150,
   "hlHours": 240,
@@ -316,6 +316,74 @@
     {
       "id": "hl-period-001",
       "period": 1,
+      "group": "HL.a",
+      "unit": "HL.a",
+      "title": "Law, behaviour and environmental justice",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-a-01"
+      ],
+      "references": [
+        "HL.a.1",
+        "HL.a.2",
+        "HL.a.3"
+      ],
+      "sourceKeys": [
+        "eia"
+      ],
+      "task": "Use a published EIA obligation to distinguish legally enforceable requirements from voluntary commitments. Trace law through enforcement, lobbying, funding and ecological outcomes.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-002",
+      "period": 2,
+      "group": "HL.b",
+      "unit": "HL.b",
+      "title": "Economic systems and environmental throughput",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-b-01"
+      ],
+      "references": [
+        "HL.b.1",
+        "HL.b.2"
+      ],
+      "sourceKeys": [
+        "wealth"
+      ],
+      "task": "Map the economy as a material and energy subsystem; compare monetary output and natural-capital indicators for a real economy.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-003",
+      "period": 3,
+      "group": "HL.c",
+      "unit": "HL.c",
+      "title": "Ethical frameworks and environmental decisions",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-c-01"
+      ],
+      "references": [
+        "HL.c.1",
+        "HL.c.2",
+        "HL.c.3",
+        "HL.c.8",
+        "HL.c.9",
+        "HL.c.10"
+      ],
+      "sourceKeys": [
+        "rights"
+      ],
+      "task": "Distinguish empirical, legal and moral claims using the documented Whanganui River case; compare virtue, consequence and duty-based frameworks.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-004",
+      "period": 4,
       "group": "2",
       "unit": "2.1",
       "title": "Reading evolutionary trees",
@@ -335,8 +403,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-002",
-      "period": 2,
+      "id": "hl-period-005",
+      "period": 5,
       "group": "2",
       "unit": "2.1",
       "title": "Competition and the realised niche",
@@ -355,8 +423,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-003",
-      "period": 3,
+      "id": "hl-period-006",
+      "period": 6,
       "group": "2",
       "unit": "2.1",
       "title": "Life histories and disrupted timing",
@@ -377,8 +445,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-004",
-      "period": 4,
+      "id": "hl-period-007",
+      "period": 7,
       "group": "2",
       "unit": "2.2",
       "title": "Three routes to nutrition",
@@ -398,8 +466,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-005",
-      "period": 5,
+      "id": "hl-period-008",
+      "period": 8,
       "group": "2",
       "unit": "2.2",
       "title": "Measuring producer productivity",
@@ -419,8 +487,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-006",
-      "period": 6,
+      "id": "hl-period-009",
+      "period": 9,
       "group": "2",
       "unit": "2.2",
       "title": "Consumer production budgets",
@@ -440,8 +508,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-007",
-      "period": 7,
+      "id": "hl-period-010",
+      "period": 10,
       "group": "2",
       "unit": "2.2",
       "title": "Harvest limits and energy transfer",
@@ -464,8 +532,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-008",
-      "period": 8,
+      "id": "hl-period-011",
+      "period": 11,
       "group": "2",
       "unit": "2.3",
       "title": "Carbon on geological timescales",
@@ -486,8 +554,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-009",
-      "period": 9,
+      "id": "hl-period-012",
+      "period": 12,
       "group": "2",
       "unit": "2.3",
       "title": "Fossil carbon, methane and atmospheric residence",
@@ -508,8 +576,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-010",
-      "period": 10,
+      "id": "hl-period-013",
+      "period": 13,
       "group": "2",
       "unit": "2.3",
       "title": "Microbial nitrogen cycling",
@@ -533,8 +601,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-011",
-      "period": 11,
+      "id": "hl-period-014",
+      "period": 14,
       "group": "2",
       "unit": "2.3",
       "title": "Human nitrogen inputs and ecosystem limits",
@@ -557,8 +625,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-012",
-      "period": 12,
+      "id": "hl-period-015",
+      "period": 15,
       "group": "2",
       "unit": "2.4",
       "title": "Climate classification and biome prediction",
@@ -578,8 +646,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-013",
-      "period": 13,
+      "id": "hl-period-016",
+      "period": 16,
       "group": "2",
       "unit": "2.4",
       "title": "Ocean circulation, ENSO and marine productivity",
@@ -604,8 +672,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-014",
-      "period": 14,
+      "id": "hl-period-017",
+      "period": 17,
       "group": "2",
       "unit": "2.4",
       "title": "Tropical cyclones and evidence of changing risk",
@@ -625,8 +693,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-015",
-      "period": 15,
+      "id": "hl-period-018",
+      "period": 18,
       "group": "2",
       "unit": "2.5",
       "title": "Succession: competition and productivity",
@@ -649,8 +717,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-016",
-      "period": 16,
+      "id": "hl-period-019",
+      "period": 19,
       "group": "2",
       "unit": "2.5",
       "title": "Alternative stable states and managed landscapes",
@@ -670,8 +738,31 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-017",
-      "period": 17,
+      "id": "hl-period-020",
+      "period": 20,
+      "group": "HL.c",
+      "unit": "HL.c",
+      "title": "Instrumental value, intrinsic worth and moral standing",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-c-02"
+      ],
+      "references": [
+        "HL.c.4",
+        "HL.c.5",
+        "HL.c.6",
+        "HL.c.7"
+      ],
+      "sourceKeys": [
+        "maipo"
+      ],
+      "task": "Compare ecosystem services and intrinsic value using real wetland conservation evidence; identify who or what is morally considered and why.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-021",
+      "period": 21,
       "group": "3",
       "unit": "3.1",
       "title": "Mutation, selection and drift",
@@ -691,8 +782,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-018",
-      "period": 18,
+      "id": "hl-period-022",
+      "period": 22,
       "group": "3",
       "unit": "3.1",
       "title": "Isolation, speciation and endemism",
@@ -711,8 +802,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-019",
-      "period": 19,
+      "id": "hl-period-023",
+      "period": 23,
       "group": "3",
       "unit": "3.1",
       "title": "Human selection and selective breeding",
@@ -732,8 +823,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-020",
-      "period": 20,
+      "id": "hl-period-024",
+      "period": 24,
       "group": "3",
       "unit": "3.1",
       "title": "Fossils and the geological timescale",
@@ -754,8 +845,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-021",
-      "period": 21,
+      "id": "hl-period-025",
+      "period": 25,
       "group": "3",
       "unit": "3.1",
       "title": "Anthropocene evidence and its formal status",
@@ -775,8 +866,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-022",
-      "period": 22,
+      "id": "hl-period-026",
+      "period": 26,
       "group": "3",
       "unit": "3.1",
       "title": "Evolution and biodiversity synthesis",
@@ -808,8 +899,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-023",
-      "period": 23,
+      "id": "hl-period-027",
+      "period": 27,
       "group": "3",
       "unit": "3.2",
       "title": "Hotspots and KBA criteria",
@@ -829,8 +920,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-024",
-      "period": 24,
+      "id": "hl-period-028",
+      "period": 28,
       "group": "3",
       "unit": "3.2",
       "title": "Compare two named Key Biodiversity Areas",
@@ -851,8 +942,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-025",
-      "period": 25,
+      "id": "hl-period-029",
+      "period": 29,
       "group": "3",
       "unit": "3.2",
       "title": "Land use, exploitation and conservation conflict",
@@ -871,8 +962,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-026",
-      "period": 26,
+      "id": "hl-period-030",
+      "period": 30,
       "group": "3",
       "unit": "3.2",
       "title": "Indigenous stewardship and displacement",
@@ -892,8 +983,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-027",
-      "period": 27,
+      "id": "hl-period-031",
+      "period": 31,
       "group": "3",
       "unit": "3.2",
       "title": "Biosphere integrity and planetary boundaries",
@@ -913,8 +1004,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-028",
-      "period": 28,
+      "id": "hl-period-032",
+      "period": 32,
       "group": "3",
       "unit": "3.3",
       "title": "Comparing conservation organisations",
@@ -933,8 +1024,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-029",
-      "period": 29,
+      "id": "hl-period-033",
+      "period": 33,
       "group": "3",
       "unit": "3.3",
       "title": "Rewilding and reinforcing ecological processes",
@@ -954,8 +1045,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-030",
-      "period": 30,
+      "id": "hl-period-034",
+      "period": 34,
       "group": "3",
       "unit": "3.3",
       "title": "Evaluating rewilding outcomes",
@@ -977,8 +1068,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-031",
-      "period": 31,
+      "id": "hl-period-035",
+      "period": 35,
       "group": "3",
       "unit": "3.3",
       "title": "Ecotourism and protected-area management",
@@ -997,8 +1088,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-032",
-      "period": 32,
+      "id": "hl-period-036",
+      "period": 36,
       "group": "3",
       "unit": "3.3",
       "title": "Biodiversity assessment and consolidation",
@@ -1024,8 +1115,72 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-033",
-      "period": 33,
+      "id": "hl-period-037",
+      "period": 37,
+      "group": "HL.a",
+      "unit": "HL.a",
+      "title": "Environmental constitutionalism and scale",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-a-02"
+      ],
+      "references": [
+        "HL.a.4",
+        "HL.a.5",
+        "HL.a.6"
+      ],
+      "sourceKeys": [
+        "rights"
+      ],
+      "task": "Investigate a named constitutional environmental-rights example and distinguish local, national and international authority. Compare legal text with implementation and case outcomes.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-038",
+      "period": 38,
+      "group": "HL.b",
+      "unit": "HL.b",
+      "title": "Market failure, polluter pays and greenwashing",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-b-02"
+      ],
+      "references": [
+        "HL.b.3",
+        "HL.b.4",
+        "HL.b.5"
+      ],
+      "sourceKeys": [
+        "carbon"
+      ],
+      "task": "Use actual carbon-pricing coverage to explain an externality and polluter-pays; evaluate a documented corporate environmental claim using the evidence boundary.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-039",
+      "period": 39,
+      "group": "HL.c",
+      "unit": "HL.c",
+      "title": "Rights of humans, animals and natural entities",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-c-03"
+      ],
+      "references": [
+        "HL.c.11"
+      ],
+      "sourceKeys": [
+        "rights"
+      ],
+      "task": "Read the statutory recognition of Te Awa Tupua and compare moral rights with legal personhood. Apply competing rights and responsibilities to a named issue.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-040",
+      "period": 40,
       "group": "4",
       "unit": "4.1",
       "title": "Water chemistry and ocean acidification",
@@ -1046,8 +1201,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-034",
-      "period": 34,
+      "id": "hl-period-041",
+      "period": 41,
       "group": "4",
       "unit": "4.1",
       "title": "Density, salinity and thermal stratification",
@@ -1069,8 +1224,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-035",
-      "period": 35,
+      "id": "hl-period-042",
+      "period": 42,
       "group": "4",
       "unit": "4.1",
       "title": "Upwelling and circulation",
@@ -1090,8 +1245,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-036",
-      "period": 36,
+      "id": "hl-period-043",
+      "period": 43,
       "group": "4",
       "unit": "4.2",
       "title": "Freshwater pressure and water stress",
@@ -1115,8 +1270,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-037",
-      "period": 37,
+      "id": "hl-period-044",
+      "period": 44,
       "group": "4",
       "unit": "4.2",
       "title": "Water footprints and industrial choices",
@@ -1138,8 +1293,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-038",
-      "period": 38,
+      "id": "hl-period-045",
+      "period": 45,
       "group": "4",
       "unit": "4.2",
       "title": "Citizen science, access and sanitation",
@@ -1160,8 +1315,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-039",
-      "period": 39,
+      "id": "hl-period-046",
+      "period": 46,
       "group": "4",
       "unit": "4.2",
       "title": "Water governance across scales",
@@ -1181,8 +1336,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-040",
-      "period": 40,
+      "id": "hl-period-047",
+      "period": 47,
       "group": "4",
       "unit": "4.3",
       "title": "Nutrient mixing and marine production",
@@ -1201,8 +1356,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-041",
-      "period": 41,
+      "id": "hl-period-048",
+      "period": 48,
       "group": "4",
       "unit": "4.3",
       "title": "Fish stock assessment, catch and effort",
@@ -1222,8 +1377,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-042",
-      "period": 42,
+      "id": "hl-period-049",
+      "period": 49,
       "group": "4",
       "unit": "4.3",
       "title": "Maximum sustainable yield and uncertainty",
@@ -1242,8 +1397,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-043",
-      "period": 43,
+      "id": "hl-period-050",
+      "period": 50,
       "group": "4",
       "unit": "4.3",
       "title": "Fisheries law, equity and marine mammal ethics",
@@ -1264,8 +1419,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-044",
-      "period": 44,
+      "id": "hl-period-051",
+      "period": 51,
       "group": "4",
       "unit": "4.4",
       "title": "Pollutants, harmful blooms and hypoxia",
@@ -1287,8 +1442,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-045",
-      "period": 45,
+      "id": "hl-period-052",
+      "period": 52,
       "group": "4",
       "unit": "4.4",
       "title": "Sewage treatment and access",
@@ -1307,8 +1462,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-046",
-      "period": 46,
+      "id": "hl-period-053",
+      "period": 53,
       "group": "4",
       "unit": "4.4",
       "title": "BOD and a named biotic index",
@@ -1328,8 +1483,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-047",
-      "period": 47,
+      "id": "hl-period-054",
+      "period": 54,
       "group": "4",
       "unit": "4.4",
       "title": "Water quality, standards and citizen action",
@@ -1351,8 +1506,93 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-048",
-      "period": 48,
+      "id": "hl-period-055",
+      "period": 55,
+      "group": "HL.a",
+      "unit": "HL.a",
+      "title": "Transboundary pollution and resource governance",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-a-03"
+      ],
+      "references": [
+        "HL.a.7",
+        "HL.a.8",
+        "HL.a.9"
+      ],
+      "sourceKeys": [
+        "paris"
+      ],
+      "task": "Research a documented transboundary pollution or fisheries agreement; compare obligations, monitoring, differentiated responsibilities and dispute resolution.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-056",
+      "period": 56,
+      "group": "HL.a",
+      "unit": "HL.a",
+      "title": "International conventions and institutions",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-a-03"
+      ],
+      "references": [
+        "HL.a.7",
+        "HL.a.8",
+        "HL.a.9"
+      ],
+      "sourceKeys": [
+        "montreal"
+      ],
+      "task": "Compare Montreal, Kyoto and Paris using original treaty or secretariat sources. Distinguish conventions, protocols, reporting and implementing institutions; include relevant conservation organisations.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-057",
+      "period": 57,
+      "group": "HL.a",
+      "unit": "HL.a",
+      "title": "Courts, compensation and personhood",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-a-04"
+      ],
+      "references": [
+        "HL.a.10",
+        "HL.a.11"
+      ],
+      "sourceKeys": [
+        "rights"
+      ],
+      "task": "Read section 14 of New Zealand's 2017 Act and examine the representative arrangements. Compare with an actual international court or tribunal case and discuss remedies and compensation.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-058",
+      "period": 58,
+      "group": "HL.b",
+      "unit": "HL.b",
+      "title": "Commons and collective resource governance",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-b-03"
+      ],
+      "references": [
+        "HL.b.6"
+      ],
+      "sourceKeys": [
+        "fish"
+      ],
+      "task": "Compare a named overexploited fishery with a documented collective-management arrangement. Explain subtractability, monitoring, access and why the commons outcome is not inevitable.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-059",
+      "period": 59,
       "group": "5",
       "unit": "5.1",
       "title": "Soil profiles and formation",
@@ -1375,8 +1615,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-049",
-      "period": 49,
+      "id": "hl-period-060",
+      "period": 60,
       "group": "5",
       "unit": "5.1",
       "title": "Texture, mineral retention and cation exchange",
@@ -1395,8 +1635,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-050",
-      "period": 50,
+      "id": "hl-period-061",
+      "period": 61,
       "group": "5",
       "unit": "5.1",
       "title": "Comparing soil properties",
@@ -1415,8 +1655,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-051",
-      "period": 51,
+      "id": "hl-period-062",
+      "period": 62,
       "group": "5",
       "unit": "5.1",
       "title": "Soil carbon stocks and uncertainty",
@@ -1435,8 +1675,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-052",
-      "period": 52,
+      "id": "hl-period-063",
+      "period": 63,
       "group": "5",
       "unit": "5.2",
       "title": "Contrasting agriculture in one biome",
@@ -1457,8 +1697,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-053",
-      "period": 53,
+      "id": "hl-period-064",
+      "period": 64,
       "group": "5",
       "unit": "5.2",
       "title": "Regenerative and high-technology farming",
@@ -1478,8 +1718,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-054",
-      "period": 54,
+      "id": "hl-period-065",
+      "period": 65,
       "group": "5",
       "unit": "5.2",
       "title": "Diets, supply chains and traditional harvesting",
@@ -1501,8 +1741,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-055",
-      "period": 55,
+      "id": "hl-period-066",
+      "period": 66,
       "group": "5",
       "unit": "5.2",
       "title": "Food distribution and malnutrition",
@@ -1521,8 +1761,29 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-056",
-      "period": 56,
+      "id": "hl-period-067",
+      "period": 67,
+      "group": "HL.b",
+      "unit": "HL.b",
+      "title": "Accounting for natural capital and non-use values",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-b-04"
+      ],
+      "references": [
+        "HL.b.7",
+        "HL.b.8"
+      ],
+      "sourceKeys": [
+        "wealth"
+      ],
+      "task": "Read World Bank wealth accounts and compare GDP with a natural-capital measure; distinguish direct-use, option, existence and bequest values and discuss limitations.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-068",
+      "period": 68,
       "group": "6",
       "unit": "6.1",
       "title": "Atmospheric structure, pressure and lapse rate",
@@ -1542,8 +1803,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-057",
-      "period": 57,
+      "id": "hl-period-069",
+      "period": 69,
       "group": "6",
       "unit": "6.1",
       "title": "Orbital cycles and past climate",
@@ -1563,8 +1824,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-058",
-      "period": 58,
+      "id": "hl-period-070",
+      "period": 70,
       "group": "6",
       "unit": "6.1",
       "title": "Atmospheric evolution and living systems",
@@ -1583,8 +1844,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-059",
-      "period": 59,
+      "id": "hl-period-071",
+      "period": 71,
       "group": "6",
       "unit": "6.2",
       "title": "Climate observations and proxies",
@@ -1603,8 +1864,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-060",
-      "period": 60,
+      "id": "hl-period-072",
+      "period": 72,
       "group": "6",
       "unit": "6.2",
       "title": "Climate model evaluation and scenarios",
@@ -1624,8 +1885,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-061",
-      "period": 61,
+      "id": "hl-period-073",
+      "period": 73,
       "group": "6",
       "unit": "6.2",
       "title": "Tipping thresholds and cascades",
@@ -1645,8 +1906,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-062",
-      "period": 62,
+      "id": "hl-period-074",
+      "period": 74,
       "group": "6",
       "unit": "6.2",
       "title": "Climate responsibility and vulnerability",
@@ -1665,8 +1926,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-063",
-      "period": 63,
+      "id": "hl-period-075",
+      "period": 75,
       "group": "6",
       "unit": "6.3",
       "title": "Climate policies and international governance",
@@ -1687,8 +1948,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-064",
-      "period": 64,
+      "id": "hl-period-076",
+      "period": 76,
       "group": "6",
       "unit": "6.3",
       "title": "Scenario analysis and emissions futures",
@@ -1707,8 +1968,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-065",
-      "period": 65,
+      "id": "hl-period-077",
+      "period": 77,
       "group": "6",
       "unit": "6.3",
       "title": "Mitigation technology and implementation",
@@ -1728,8 +1989,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-066",
-      "period": 66,
+      "id": "hl-period-078",
+      "period": 78,
       "group": "6",
       "unit": "6.3",
       "title": "Geoengineering, carbon removal and uncertainty",
@@ -1748,8 +2009,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-067",
-      "period": 67,
+      "id": "hl-period-079",
+      "period": 79,
       "group": "6",
       "unit": "6.3",
       "title": "Collective action, perspectives and climate justice",
@@ -1770,8 +2031,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-068",
-      "period": 68,
+      "id": "hl-period-080",
+      "period": 80,
       "group": "6",
       "unit": "6.4",
       "title": "Ozone formation and destruction equations",
@@ -1790,8 +2051,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-069",
-      "period": 69,
+      "id": "hl-period-081",
+      "period": 81,
       "group": "6",
       "unit": "6.4",
       "title": "Polar stratospheric ozone and halogens",
@@ -1811,8 +2072,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-070",
-      "period": 70,
+      "id": "hl-period-082",
+      "period": 82,
       "group": "6",
       "unit": "6.4",
       "title": "Montreal, Kigali and cooling technology",
@@ -1834,8 +2095,70 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-071",
-      "period": 71,
+      "id": "hl-period-083",
+      "period": 83,
+      "group": "HL.a",
+      "unit": "HL.a",
+      "title": "Law and economics: comparative judgement",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-a-05"
+      ],
+      "references": [
+        "HL.a.12"
+      ],
+      "sourceKeys": [
+        "carbon"
+      ],
+      "task": "Compare an enforceable environmental standard with a carbon pricing instrument using dated evidence; write a structured argument about enforcement, distribution and outcomes.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-084",
+      "period": 84,
+      "group": "HL.b",
+      "unit": "HL.b",
+      "title": "GDP, supply and demand and policy incentives",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-b-05"
+      ],
+      "references": [
+        "HL.b.4",
+        "HL.b.11",
+        "HL.b.12"
+      ],
+      "sourceKeys": [
+        "carbon"
+      ],
+      "task": "Explain GDP and per-capita GDP, income distribution, linear throughput and supply/demand incentives. Compare an actual tax or emissions-trading scheme and its coverage.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-085",
+      "period": 85,
+      "group": "HL.c",
+      "unit": "HL.c",
+      "title": "Environmental and intergenerational justice",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-c-04"
+      ],
+      "references": [
+        "HL.c.13"
+      ],
+      "sourceKeys": [
+        "climate2"
+      ],
+      "task": "Use IPCC vulnerability evidence to compare the distribution of harms, participation and responsibilities to future generations; separate values from empirical uncertainty.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-086",
+      "period": 86,
       "group": "7",
       "unit": "7.1",
       "title": "Policy instruments for natural capital",
@@ -1854,8 +2177,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-072",
-      "period": 72,
+      "id": "hl-period-087",
+      "period": 87,
       "group": "7",
       "unit": "7.1",
       "title": "SDGs and resource governance",
@@ -1874,8 +2197,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-073",
-      "period": 73,
+      "id": "hl-period-088",
+      "period": 88,
       "group": "7",
       "unit": "7.1",
       "title": "EIA baseline and impact prediction",
@@ -1895,8 +2218,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-074",
-      "period": 74,
+      "id": "hl-period-089",
+      "period": 89,
       "group": "7",
       "unit": "7.1",
       "title": "Public participation in development decisions",
@@ -1915,8 +2238,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-075",
-      "period": 75,
+      "id": "hl-period-090",
+      "period": 90,
       "group": "7",
       "unit": "7.1",
       "title": "Renewable resources and unsustainable extraction",
@@ -1936,8 +2259,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-076",
-      "period": 76,
+      "id": "hl-period-091",
+      "period": 91,
       "group": "7",
       "unit": "7.1",
       "title": "Resource security and interdependence",
@@ -1958,8 +2281,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-077",
-      "period": 77,
+      "id": "hl-period-092",
+      "period": 92,
       "group": "7",
       "unit": "7.2",
       "title": "Energy security and changes in reserves",
@@ -1979,8 +2302,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-078",
-      "period": 78,
+      "id": "hl-period-093",
+      "period": 93,
       "group": "7",
       "unit": "7.2",
       "title": "Nuclear energy in comparative context",
@@ -1999,8 +2322,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-079",
-      "period": 79,
+      "id": "hl-period-094",
+      "period": 94,
       "group": "7",
       "unit": "7.2",
       "title": "Energy storage and mineral supply",
@@ -2019,8 +2342,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-080",
-      "period": 80,
+      "id": "hl-period-095",
+      "period": 95,
       "group": "7",
       "unit": "7.2",
       "title": "Energy systems decision and consolidation",
@@ -2044,408 +2367,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-081",
-      "period": 81,
-      "group": "8",
-      "unit": "8.1",
-      "title": "Population projections and environmental pressure",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-8-1-01"
-      ],
-      "references": [
-        "8.1.9"
-      ],
-      "sourceKeys": [
-        "pop"
-      ],
-      "task": "Compare UN population projections to 2050 and 2100 and discuss the guide's 50- and 100-year horizon. Use only a published longer-horizon source for dates beyond the UN series; otherwise explicitly flag the limit.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-082",
-      "period": 82,
-      "group": "8",
-      "unit": "8.1",
-      "title": "Dependency ratios, momentum and two countries",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-8-1-02",
-        "ess-hl-8-1-03"
-      ],
-      "references": [
-        "8.1.10",
-        "8.1.11"
-      ],
-      "sourceKeys": [
-        "pop"
-      ],
-      "task": "Select two countries at different demographic stages; compare age structure at least 30 years before and projected 30 years after a selected recent year. Calculate dependency ratios and explain momentum.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-083",
-      "period": 83,
-      "group": "8",
-      "unit": "8.1",
-      "title": "Environmental migration and vulnerability",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-8-1-04"
-      ],
-      "references": [
-        "8.1.12"
-      ],
-      "sourceKeys": [
-        "climate2"
-      ],
-      "task": "Use a documented case of displacement linked to drought, flooding or rising seas. Distinguish sudden and slow-onset events and explain multi-causal migration and rights.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-084",
-      "period": 84,
-      "group": "8",
-      "unit": "8.2",
-      "title": "Compact urban form and environmental justice",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-8-2-01"
-      ],
-      "references": [
-        "8.2.11"
-      ],
-      "sourceKeys": [
-        "eia"
-      ],
-      "task": "Use a real Hong Kong development or transport plan to assess compactness, mixed use, social mix, accessibility and access to green areas.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-085",
-      "period": 85,
-      "group": "8",
-      "unit": "8.2",
-      "title": "Circular urban systems, doughnut models and buildings",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-8-2-02",
-        "ess-hl-8-2-03"
-      ],
-      "references": [
-        "8.2.12",
-        "8.2.13"
-      ],
-      "sourceKeys": [
-        "wealth"
-      ],
-      "task": "Compare a documented urban circular-economy initiative and a green-architecture example. Evaluate materials, embodied and operational impact, affordability and social needs; include a 20-minute explicit economics lens application.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 20
-    },
-    {
-      "id": "hl-period-086",
-      "period": 86,
-      "group": "8",
-      "unit": "8.3",
-      "title": "Photochemical smog: primary and secondary pollutants",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-8-3-01"
-      ],
-      "references": [
-        "8.3.8"
-      ],
-      "sourceKeys": [
-        "air"
-      ],
-      "task": "Use Hong Kong monitoring evidence to distinguish NOx, VOCs, PANs and tropospheric ozone; explain sunlight-driven formation and why ozone may not fall in proportion to precursor cuts.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-087",
-      "period": 87,
-      "group": "8",
-      "unit": "8.3",
-      "title": "Meteorology, topography and inversions",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-8-3-02"
-      ],
-      "references": [
-        "8.3.9"
-      ],
-      "sourceKeys": [
-        "air"
-      ],
-      "task": "Compare real air-quality observations with matched weather records; annotate a temperature inversion and discuss weak wind, insolation, topography and street-canyon effects.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-088",
-      "period": 88,
-      "group": "8",
-      "unit": "8.3",
-      "title": "Ozone impacts and social costs",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-8-3-03"
-      ],
-      "references": [
-        "8.3.10",
-        "8.3.11"
-      ],
-      "sourceKeys": [
-        "aqo"
-      ],
-      "task": "Compare measured ozone levels against the matching averaging periods in statutory objectives. Evaluate ecological, health and unequal exposure effects and propose source controls.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-089",
-      "period": 89,
-      "group": "HL.a",
-      "unit": "HL.a",
-      "title": "Law, behaviour and environmental justice",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-a-01"
-      ],
-      "references": [
-        "HL.a.1",
-        "HL.a.2",
-        "HL.a.3"
-      ],
-      "sourceKeys": [
-        "eia"
-      ],
-      "task": "Use a published EIA obligation to distinguish legally enforceable requirements from voluntary commitments. Trace law through enforcement, lobbying, funding and ecological outcomes.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-090",
-      "period": 90,
-      "group": "HL.a",
-      "unit": "HL.a",
-      "title": "Environmental constitutionalism and scale",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-a-02"
-      ],
-      "references": [
-        "HL.a.4",
-        "HL.a.5",
-        "HL.a.6"
-      ],
-      "sourceKeys": [
-        "rights"
-      ],
-      "task": "Investigate a named constitutional environmental-rights example and distinguish local, national and international authority. Compare legal text with implementation and case outcomes.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-091",
-      "period": 91,
-      "group": "HL.a",
-      "unit": "HL.a",
-      "title": "Transboundary pollution and resource governance",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-a-03"
-      ],
-      "references": [
-        "HL.a.7",
-        "HL.a.8",
-        "HL.a.9"
-      ],
-      "sourceKeys": [
-        "paris"
-      ],
-      "task": "Research a documented transboundary pollution or fisheries agreement; compare obligations, monitoring, differentiated responsibilities and dispute resolution.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-092",
-      "period": 92,
-      "group": "HL.a",
-      "unit": "HL.a",
-      "title": "International conventions and institutions",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-a-03"
-      ],
-      "references": [
-        "HL.a.7",
-        "HL.a.8",
-        "HL.a.9"
-      ],
-      "sourceKeys": [
-        "montreal"
-      ],
-      "task": "Compare Montreal, Kyoto and Paris using original treaty or secretariat sources. Distinguish conventions, protocols, reporting and implementing institutions; include relevant conservation organisations.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-093",
-      "period": 93,
-      "group": "HL.a",
-      "unit": "HL.a",
-      "title": "Courts, compensation and personhood",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-a-04"
-      ],
-      "references": [
-        "HL.a.10",
-        "HL.a.11"
-      ],
-      "sourceKeys": [
-        "rights"
-      ],
-      "task": "Read section 14 of New Zealand's 2017 Act and examine the representative arrangements. Compare with an actual international court or tribunal case and discuss remedies and compensation.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-094",
-      "period": 94,
-      "group": "HL.a",
-      "unit": "HL.a",
-      "title": "Law and economics: comparative judgement",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-a-05"
-      ],
-      "references": [
-        "HL.a.12"
-      ],
-      "sourceKeys": [
-        "carbon"
-      ],
-      "task": "Compare an enforceable environmental standard with a carbon pricing instrument using dated evidence; write a structured argument about enforcement, distribution and outcomes.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-095",
-      "period": 95,
-      "group": "HL.b",
-      "unit": "HL.b",
-      "title": "Economic systems and environmental throughput",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-b-01"
-      ],
-      "references": [
-        "HL.b.1",
-        "HL.b.2"
-      ],
-      "sourceKeys": [
-        "wealth"
-      ],
-      "task": "Map the economy as a material and energy subsystem; compare monetary output and natural-capital indicators for a real economy.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
       "id": "hl-period-096",
       "period": 96,
-      "group": "HL.b",
-      "unit": "HL.b",
-      "title": "Market failure, polluter pays and greenwashing",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-b-02"
-      ],
-      "references": [
-        "HL.b.3",
-        "HL.b.4",
-        "HL.b.5"
-      ],
-      "sourceKeys": [
-        "carbon"
-      ],
-      "task": "Use actual carbon-pricing coverage to explain an externality and polluter-pays; evaluate a documented corporate environmental claim using the evidence boundary.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-097",
-      "period": 97,
-      "group": "HL.b",
-      "unit": "HL.b",
-      "title": "Commons and collective resource governance",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-b-03"
-      ],
-      "references": [
-        "HL.b.6"
-      ],
-      "sourceKeys": [
-        "fish"
-      ],
-      "task": "Compare a named overexploited fishery with a documented collective-management arrangement. Explain subtractability, monitoring, access and why the commons outcome is not inevitable.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-098",
-      "period": 98,
-      "group": "HL.b",
-      "unit": "HL.b",
-      "title": "Accounting for natural capital and non-use values",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-b-04"
-      ],
-      "references": [
-        "HL.b.7",
-        "HL.b.8"
-      ],
-      "sourceKeys": [
-        "wealth"
-      ],
-      "task": "Read World Bank wealth accounts and compare GDP with a natural-capital measure; distinguish direct-use, option, existence and bequest values and discuss limitations.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-099",
-      "period": 99,
-      "group": "HL.b",
-      "unit": "HL.b",
-      "title": "GDP, supply and demand and policy incentives",
-      "minutes": 50,
-      "focusIds": [
-        "ess-hl-hl-b-05"
-      ],
-      "references": [
-        "HL.b.4",
-        "HL.b.11",
-        "HL.b.12"
-      ],
-      "sourceKeys": [
-        "carbon"
-      ],
-      "task": "Explain GDP and per-capita GDP, income distribution, linear throughput and supply/demand incentives. Compare an actual tax or emissions-trading scheme and its coverage.",
-      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
-    },
-    {
-      "id": "hl-period-100",
-      "period": 100,
       "group": "HL.b",
       "unit": "HL.b",
       "title": "Growth and decoupling",
@@ -2465,8 +2388,8 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-101",
-      "period": 101,
+      "id": "hl-period-097",
+      "period": 97,
       "group": "HL.b",
       "unit": "HL.b",
       "title": "Ecological economics and ecosystem valuation",
@@ -2489,8 +2412,32 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-102",
-      "period": 102,
+      "id": "hl-period-098",
+      "period": 98,
+      "group": "HL.c",
+      "unit": "HL.c",
+      "title": "The appeal to nature and comparative reasoning",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-hl-c-05"
+      ],
+      "references": [
+        "HL.c.12",
+        "HL.c.8",
+        "HL.c.9",
+        "HL.c.10",
+        "HL.c.11"
+      ],
+      "sourceKeys": [
+        "wolf"
+      ],
+      "task": "Use a documented predator-management debate to identify an appeal-to-nature argument; compare consequentialism, virtue and rights-based reasoning without treating any one position as a fact.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-099",
+      "period": 99,
       "group": "HL.b",
       "unit": "HL.b",
       "title": "Degrowth, circular and doughnut models",
@@ -2513,114 +2460,167 @@
       "lensMinutes": 0
     },
     {
-      "id": "hl-period-103",
-      "period": 103,
-      "group": "HL.c",
-      "unit": "HL.c",
-      "title": "Ethical frameworks and environmental decisions",
+      "id": "hl-period-100",
+      "period": 100,
+      "group": "8",
+      "unit": "8.1",
+      "title": "Population projections and environmental pressure",
       "minutes": 50,
       "focusIds": [
-        "ess-hl-hl-c-01"
+        "ess-hl-8-1-01"
       ],
       "references": [
-        "HL.c.1",
-        "HL.c.2",
-        "HL.c.3",
-        "HL.c.8",
-        "HL.c.9",
-        "HL.c.10"
+        "8.1.9"
       ],
       "sourceKeys": [
-        "rights"
+        "pop"
       ],
-      "task": "Distinguish empirical, legal and moral claims using the documented Whanganui River case; compare virtue, consequence and duty-based frameworks.",
+      "task": "Compare UN population projections to 2050 and 2100 and discuss the guide's 50- and 100-year horizon. Use only a published longer-horizon source for dates beyond the UN series; otherwise explicitly flag the limit.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-101",
+      "period": 101,
+      "group": "8",
+      "unit": "8.1",
+      "title": "Dependency ratios, momentum and two countries",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-8-1-02",
+        "ess-hl-8-1-03"
+      ],
+      "references": [
+        "8.1.10",
+        "8.1.11"
+      ],
+      "sourceKeys": [
+        "pop"
+      ],
+      "task": "Select two countries at different demographic stages; compare age structure at least 30 years before and projected 30 years after a selected recent year. Calculate dependency ratios and explain momentum.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-102",
+      "period": 102,
+      "group": "8",
+      "unit": "8.1",
+      "title": "Environmental migration and vulnerability",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-8-1-04"
+      ],
+      "references": [
+        "8.1.12"
+      ],
+      "sourceKeys": [
+        "climate2"
+      ],
+      "task": "Use a documented case of displacement linked to drought, flooding or rising seas. Distinguish sudden and slow-onset events and explain multi-causal migration and rights.",
+      "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
+      "lensMinutes": 0
+    },
+    {
+      "id": "hl-period-103",
+      "period": 103,
+      "group": "8",
+      "unit": "8.2",
+      "title": "Compact urban form and environmental justice",
+      "minutes": 50,
+      "focusIds": [
+        "ess-hl-8-2-01"
+      ],
+      "references": [
+        "8.2.11"
+      ],
+      "sourceKeys": [
+        "eia"
+      ],
+      "task": "Use a real Hong Kong development or transport plan to assess compactness, mixed use, social mix, accessibility and access to green areas.",
       "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
       "lensMinutes": 0
     },
     {
       "id": "hl-period-104",
       "period": 104,
-      "group": "HL.c",
-      "unit": "HL.c",
-      "title": "Instrumental value, intrinsic worth and moral standing",
+      "group": "8",
+      "unit": "8.2",
+      "title": "Circular urban systems, doughnut models and buildings",
       "minutes": 50,
       "focusIds": [
-        "ess-hl-hl-c-02"
+        "ess-hl-8-2-02",
+        "ess-hl-8-2-03"
       ],
       "references": [
-        "HL.c.4",
-        "HL.c.5",
-        "HL.c.6",
-        "HL.c.7"
+        "8.2.12",
+        "8.2.13"
       ],
       "sourceKeys": [
-        "maipo"
+        "wealth"
       ],
-      "task": "Compare ecosystem services and intrinsic value using real wetland conservation evidence; identify who or what is morally considered and why.",
+      "task": "Compare a documented urban circular-economy initiative and a green-architecture example. Evaluate materials, embodied and operational impact, affordability and social needs; include a 20-minute explicit economics lens application.",
       "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
+      "lensMinutes": 20
     },
     {
       "id": "hl-period-105",
       "period": 105,
-      "group": "HL.c",
-      "unit": "HL.c",
-      "title": "Rights of humans, animals and natural entities",
+      "group": "8",
+      "unit": "8.3",
+      "title": "Photochemical smog: primary and secondary pollutants",
       "minutes": 50,
       "focusIds": [
-        "ess-hl-hl-c-03"
+        "ess-hl-8-3-01"
       ],
       "references": [
-        "HL.c.11"
+        "8.3.8"
       ],
       "sourceKeys": [
-        "rights"
+        "air"
       ],
-      "task": "Read the statutory recognition of Te Awa Tupua and compare moral rights with legal personhood. Apply competing rights and responsibilities to a named issue.",
+      "task": "Use Hong Kong monitoring evidence to distinguish NOx, VOCs, PANs and tropospheric ozone; explain sunlight-driven formation and why ozone may not fall in proportion to precursor cuts.",
       "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
       "lensMinutes": 0
     },
     {
       "id": "hl-period-106",
       "period": 106,
-      "group": "HL.c",
-      "unit": "HL.c",
-      "title": "Environmental and intergenerational justice",
+      "group": "8",
+      "unit": "8.3",
+      "title": "Meteorology, topography and inversions",
       "minutes": 50,
       "focusIds": [
-        "ess-hl-hl-c-04"
+        "ess-hl-8-3-02"
       ],
       "references": [
-        "HL.c.13"
+        "8.3.9"
       ],
       "sourceKeys": [
-        "climate2"
+        "air"
       ],
-      "task": "Use IPCC vulnerability evidence to compare the distribution of harms, participation and responsibilities to future generations; separate values from empirical uncertainty.",
+      "task": "Compare real air-quality observations with matched weather records; annotate a temperature inversion and discuss weak wind, insolation, topography and street-canyon effects.",
       "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
       "lensMinutes": 0
     },
     {
       "id": "hl-period-107",
       "period": 107,
-      "group": "HL.c",
-      "unit": "HL.c",
-      "title": "The appeal to nature and comparative reasoning",
+      "group": "8",
+      "unit": "8.3",
+      "title": "Ozone impacts and social costs",
       "minutes": 50,
       "focusIds": [
-        "ess-hl-hl-c-05"
+        "ess-hl-8-3-03"
       ],
       "references": [
-        "HL.c.12",
-        "HL.c.8",
-        "HL.c.9",
-        "HL.c.10",
-        "HL.c.11"
+        "8.3.10",
+        "8.3.11"
       ],
       "sourceKeys": [
-        "wolf"
+        "aqo"
       ],
-      "task": "Use a documented predator-management debate to identify an appeal-to-nature argument; compare consequentialism, virtue and rights-based reasoning without treating any one position as a fact.",
+      "task": "Compare measured ozone levels against the matching averaging periods in statutory objectives. Evaluate ecological, health and unequal exposure effects and propose source controls.",
       "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
       "lensMinutes": 0
     },
@@ -2659,6 +2659,29 @@
       "task": "Write a 20-mark original structured essay plan integrating scientific evidence with at least two relevant lenses; complete the evaluative part under timed conditions and assess reasoning, balance and judgement.",
       "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
       "lensMinutes": 0
+    }
+  ],
+  "sourcePolicy": "The linked sources were located in public research on 13 December 2026. A research link is a starting point, not confirmation of every fact or a pre-extracted dataset. Use actual published observations, explicitly identified projections or safe primary data. If a necessary figure or example is missing, record the gap rather than substitute invented values. Existing illustrative exercises are optional practice, outside the real-evidence pathway.",
+  "auditNotes": [
+    {
+      "title": "Foundation is shared",
+      "detail": "1.3.19 adds quantitative boundary analysis for HL; no separate topic-hour increment. Apply this across later topics."
+    },
+    {
+      "title": "Shared statements with HL-only detail",
+      "detail": "2.4.6 includes thermohaline circulation at HL; 6.4.6 requires ozone formation/destruction equations at HL. Both appear in the sequence."
+    },
+    {
+      "title": "Syllabus and science are not identical",
+      "detail": "Teach the Anthropocene discussion (3.1.18–19) alongside the IUGS/ICS March 2024 decision not to ratify a formal epoch. When evaluating tropical cyclones, distinguish intensity and precipitation changes from uncertainty in frequency."
+    },
+    {
+      "title": "Named examples and skills",
+      "detail": "Two identified KBAs (Inner Deep Bay and Mount Kenya); Connell's niche study; documented fish stock and harvest monitoring; separate freshwater and marine harmful algal blooms; BOD and named biotic-index protocols; two same-biome farming systems; named EIA; two contrasting demographic trajectories. Some named examples need further teacher source selection before the lesson is taught."
+    },
+    {
+      "title": "No official prescribed 50-minute sequence",
+      "detail": "IB recommends topic hours; grouping, lesson objectives, order and activities are local planning decisions. Do not equate reference mapping with taught or assessed mastery."
     }
   ]
 }
