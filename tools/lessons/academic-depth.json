@@ -162,7 +162,7 @@
         {
           "tier": "Foundation · data skill",
           "prompt": "Calculate the difference in thaw depth between disturbed and undisturbed sites. [2]",
-          "guidance": "40 cm."
+          "guidance": "85 − 45 = 40 cm. Award credit for the correct subtraction and difference with unit."
         },
         {
           "tier": "Developing · explanation",
@@ -224,7 +224,7 @@
         {
           "tier": "Foundation · data skill",
           "prompt": "Identify two districts with equal shaking and exposure. [2]",
-          "guidance": "A and B."
+          "guidance": "Districts A and B: both have MMI 8 and 50,000 exposed residents."
         },
         {
           "tier": "Developing · explanation",
@@ -340,7 +340,7 @@
         {
           "tier": "Foundation · data skill",
           "prompt": "Identify the region with highest supply and undernourishment. [2]",
-          "guidance": "Region C."
+          "guidance": "Region C: 3,100 kcal/person/day and 18% undernourished, the highest values for both indicators."
         },
         {
           "tier": "Developing · explanation",
@@ -402,7 +402,7 @@
         {
           "tier": "Foundation · data skill",
           "prompt": "Calculate the difference in night temperature between central and peripheral areas. [2]",
-          "guidance": "3°C."
+          "guidance": "29 − 26 = 3°C. Award credit for the subtraction and correct difference."
         },
         {
           "tier": "Developing · explanation",
@@ -709,7 +709,7 @@
         {
           "tier": "Foundation · data skill",
           "prompt": "Identify the place with highest income index but lowest education index. [2]",
-          "guidance": "A."
+          "guidance": "Place A: income index 0.9 and education index 0.5."
         },
         {
           "tier": "Developing · explanation",
@@ -1008,7 +1008,7 @@
         {
           "tier": "Foundation · data skill",
           "prompt": "Calculate the dissolved oxygen decrease upstream to below pond. [2]",
-          "guidance": "6 mg/L."
+          "guidance": "9 − 3 = 6 mg/L. Award credit for the subtraction and correct difference with unit."
         },
         {
           "tier": "Developing · explanation",
@@ -1364,7 +1364,7 @@
         {
           "tier": "Foundation · data skill",
           "prompt": "Identify firms with abatement costs below a HK$50/unit tax. [2]",
-          "guidance": "A and B."
+          "guidance": "Firms A and B: their marginal abatement costs are HK$20 and HK$45 per unit, both below the tax."
         },
         {
           "tier": "Developing · explanation",
