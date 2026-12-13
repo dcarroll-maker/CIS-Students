@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Original classroom activities and indicative practice, with dated real-source evidence. Five first fully prepared evidence lessons; other periods remain outlines. Conceptual diagrams show causal hypotheses, not observations. No fabricated numerical datasets.",
+  "scope": "Original classroom activities and indicative practice, with dated real-source evidence. Seven first fully prepared evidence lessons; other periods remain outlines. Conceptual diagrams show causal hypotheses, not observations. No fabricated numerical datasets.",
   "records": [
     {
       "period": 14,
@@ -73,6 +73,134 @@
         "2.3.23",
         "2.3.24",
         "2.3.25"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 34,
+      "title": "Evaluating Yellowstone wolf restoration",
+      "source": "https://www.nps.gov/yell/learn/ys-24-1-wolf-restoration-in-yellowstone-reintroduction-to-recovery.htm",
+      "source2": "https://www.nps.gov/yell/learn/historyculture/wolf-management.htm",
+      "date": "1995–1997 release records, NPS historical account",
+      "kind": "Recorded numbers released",
+      "unit": "wolves released into Yellowstone",
+      "rows": [
+        [
+          "1995",
+          14
+        ],
+        [
+          "1996",
+          17
+        ],
+        [
+          "1997",
+          10
+        ]
+      ],
+      "context": "The NPS distinguishes releases and subsequent population changes. Releases from Canada and Montana totalled 41 across the three years; these are intervention inputs, not annual population size or vegetation recovery.",
+      "diagram": [
+        "Predator reintroduction",
+        "Changes in prey abundance or behaviour",
+        "Potential changes in grazing pressure",
+        "Potential vegetation recovery"
+      ],
+      "objective": "Evaluate the evidence needed to determine whether predator restoration restores ecological processes.",
+      "terms": [
+        "Trophic cascade — indirect effects across feeding levels.",
+        "Counterfactual — estimate of what would have happened without intervention.",
+        "Rewilding — restoration of self-sustaining ecological processes."
+      ],
+      "starter": "Does counting the number of animals released establish conservation success?",
+      "acquire": "Predators can affect prey density and behaviour. Changes in grazing may permit some vegetation recovery, but water availability, climate, other herbivores and land management can confound observed changes. Compare intervention inputs, population outcomes and ecosystem effects.",
+      "investigate": "Calculate total releases and the share released in 1996. Read the NPS account of colonisation and saturation. Design a three-indicator monitoring plan that tests the hypothesised trophic cascade.",
+      "apply": "Compare a park manager's goal of ecological recovery with a livestock producer's concern about losses. Specify measurable evidence that would test each claim and explain the need for comparison sites.",
+      "plenary": "Write a supported conclusion and identify one missing ecological time series.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the percentage of releases that occurred in 1996. [2]",
+          2,
+          "17/41 ×100 = 41.5%; credit method and answer."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain why release numbers alone cannot demonstrate a trophic cascade. [4]",
+          4,
+          "Release is an input; survival and reproduction determine predator abundance; prey responses vary; vegetation also responds to abiotic and other biotic drivers."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate predator reintroduction as an ecosystem restoration strategy. [9]",
+          9,
+          "Use Yellowstone, ecological outcomes, confounding factors, livestock conflicts, costs and long-term monitoring. Distinguish evidence from proposed mechanisms and justify a conditional judgement."
+        ]
+      ],
+      "exemplars": [
+        "Wolves were released, so all vegetation recovered. This exceeds the evidence.",
+        "The 41 releases establish the scale of the intervention, not its ecosystem effect. Tests of prey abundance, browsing and vegetation across time and comparison sites would help assess causality; stakeholder costs also matter."
+      ],
+      "id": "hl-period-034",
+      "reference": [
+        "3.3.11",
+        "3.3.12",
+        "3.3.13"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 39,
+      "title": "Legal personhood and environmental ethics",
+      "source": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/",
+      "date": "Te Awa Tupua Act 2017, sections 14 and 18–19",
+      "kind": "Primary legislation",
+      "rows": [],
+      "context": "New Zealand's 2017 Te Awa Tupua Act recognises Te Awa Tupua as a legal person. The framework establishes Te Pou Tupua to act on its behalf. Legal recognition is not itself a measurement of river health.",
+      "diagram": [
+        "Legal recognition",
+        "Representation and responsibilities",
+        "Governance decisions",
+        "Implementation and monitoring",
+        "Possible environmental outcomes"
+      ],
+      "objective": "Distinguish legal personhood, moral standing and evidence of environmental outcomes.",
+      "terms": [
+        "Legal personhood — capacity to possess legal rights and duties.",
+        "Moral standing — entitlement to ethical consideration.",
+        "Procedural justice — fairness in participation and decision-making."
+      ],
+      "starter": "Can a river have legal rights without having human characteristics?",
+      "acquire": "Rights-based ethics asks which duties constrain action; consequentialism compares outcomes; virtue ethics considers responsible dispositions. Legal personhood creates legal capacity through representation, not biological personhood. Indigenous relationships with rivers inform the framework; avoid assuming all Indigenous communities share a single worldview.",
+      "investigate": "Read sections 14 and 18–19. Complete a table: provision, responsible body, possible implication and evidence needed. Distinguish the actual legal text from your predicted effects.",
+      "apply": "Compare two ethical approaches to a hypothetical water-allocation conflict; label it as a hypothetical decision, not a reported dispute. Propose actual indicators for ecological outcomes and participation.",
+      "plenary": "Explain why legal recognition alone is insufficient to demonstrate ecological improvement.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify one legal mechanism in the source that represents the river. [1]",
+          1,
+          "Te Pou Tupua, acting on behalf of Te Awa Tupua."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain two differences between legal personhood and moral standing. [4]",
+          4,
+          "Legal status is recognised through law and can involve enforceable powers/duties; moral standing is an ethical claim about consideration, not automatically enforceable. Credit linked distinctions."
+        ],
+        [
+          "Paper 2 B-style",
+          "Discuss whether granting legal personhood is sufficient for environmental protection. [9]",
+          9,
+          "Explain rights and representation; compare enforcement, resources, ecological monitoring and competing uses; apply ethical frameworks and distinguish law from outcomes; justify a conditional judgement."
+        ]
+      ],
+      "exemplars": [
+        "The river has rights, so it is protected. This assumes implementation.",
+        "Legal personhood allows representation of river interests, but effectiveness depends on governance, funding and enforceable decisions. A rights-based justification can support protection independently of economic benefits; ecological monitoring is still needed to evaluate outcomes."
+      ],
+      "id": "hl-period-039",
+      "reference": [
+        "HL.c.11"
       ],
       "checked": "2026-12-13"
     },
@@ -277,58 +405,72 @@
       "checked": "2026-12-13"
     },
     {
-      "period": 39,
-      "title": "Legal personhood and environmental ethics",
-      "source": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/",
-      "date": "Te Awa Tupua Act 2017, sections 14 and 18–19",
-      "kind": "Primary legislation",
-      "rows": [],
-      "context": "New Zealand's 2017 Te Awa Tupua Act recognises Te Awa Tupua as a legal person. The framework establishes Te Pou Tupua to act on its behalf. Legal recognition is not itself a measurement of river health.",
+      "period": 100,
+      "title": "UN population projections and environmental pressure",
+      "source": "https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/",
+      "source2": "https://population.un.org/wpp/",
+      "date": "UN World Population Prospects 2024 revision, 11 July 2024",
+      "kind": "2024 baseline and conditional projections",
+      "unit": "world population (billion)",
+      "rows": [
+        [
+          "2024 baseline",
+          8.2
+        ],
+        [
+          "Mid-2080s projected peak",
+          10.3
+        ],
+        [
+          "2100 projected",
+          10.2
+        ]
+      ],
+      "context": "The UN 2024 revision projects a peak in the mid-2080s followed by a slight decline. The published series extends to 2100; it does not supply a 2124 estimate. Values are rounded and future values are conditional projections, not observations.",
       "diagram": [
-        "Legal recognition",
-        "Representation and responsibilities",
-        "Governance decisions",
-        "Implementation and monitoring",
-        "Possible environmental outcomes"
+        "Fertility, mortality and migration assumptions",
+        "Changing age structure",
+        "Projected population",
+        "Resource demand mediated by consumption and technology"
       ],
-      "objective": "Distinguish legal personhood, moral standing and evidence of environmental outcomes.",
+      "objective": "Interpret population projections and distinguish population change from changes in environmental impact.",
       "terms": [
-        "Legal personhood — capacity to possess legal rights and duties.",
-        "Moral standing — entitlement to ethical consideration.",
-        "Procedural justice — fairness in participation and decision-making."
+        "Population projection — conditional demographic estimate.",
+        "Population momentum — continued change due to existing age structure.",
+        "Per-capita consumption — average consumption per person."
       ],
-      "starter": "Can a river have legal rights without having human characteristics?",
-      "acquire": "Rights-based ethics asks which duties constrain action; consequentialism compares outcomes; virtue ethics considers responsible dispositions. Legal personhood creates legal capacity through representation, not biological personhood. Indigenous relationships with rivers inform the framework; avoid assuming all Indigenous communities share a single worldview.",
-      "investigate": "Read sections 14 and 18–19. Complete a table: provision, responsible body, possible implication and evidence needed. Distinguish the actual legal text from your predicted effects.",
-      "apply": "Compare two ethical approaches to a hypothetical water-allocation conflict; label it as a hypothetical decision, not a reported dispute. Propose actual indicators for ecological outcomes and participation.",
-      "plenary": "Explain why legal recognition alone is insufficient to demonstrate ecological improvement.",
+      "starter": "Does a projected increase in population imply the same percentage increase in environmental impact?",
+      "acquire": "Age-specific fertility, mortality and migration assumptions shape projections. Momentum can sustain growth after fertility falls. Total environmental pressure depends on population, per-capita consumption and production technology; unequal consumption means averages hide distribution.",
+      "investigate": "Calculate the percentage increase from the 2024 baseline to the projected peak and the percentage decline from peak to 2100. Explain why the source cannot answer a 100-year projection from 2024.",
+      "apply": "Draw a population–consumption–technology model. Compare a reduction in resource use per person with continued population growth without assigning invented values. Identify actual indicators that could test the outcome.",
+      "plenary": "State why projections should be revised when assumptions change.",
       "questions": [
         [
           "Paper 1-style",
-          "Identify one legal mechanism in the source that represents the river. [1]",
-          1,
-          "Te Pou Tupua, acting on behalf of Te Awa Tupua."
+          "Calculate the projected percentage increase from 2024 to the peak. [2]",
+          2,
+          "(10.3−8.2)/8.2 ×100 ≈25.6%; credit method and answer."
         ],
         [
           "Paper 2 A-style",
-          "Explain two differences between legal personhood and moral standing. [4]",
+          "Explain why population can continue growing after fertility declines. [4]",
           4,
-          "Legal status is recognised through law and can involve enforceable powers/duties; moral standing is an ethical claim about consideration, not automatically enforceable. Credit linked distinctions."
+          "Large cohorts reach reproductive age; births can remain high despite lower fertility; younger age structure limits deaths; momentum persists as the structure adjusts."
         ],
         [
           "Paper 2 B-style",
-          "Discuss whether granting legal personhood is sufficient for environmental protection. [9]",
+          "Discuss whether population growth is the main driver of environmental degradation. [9]",
           9,
-          "Explain rights and representation; compare enforcement, resources, ecological monitoring and competing uses; apply ethical frameworks and distinguish law from outcomes; justify a conditional judgement."
+          "Compare population, consumption, technology, distribution and policy using real evidence; distinguish future scenarios from observations and justify a conditional judgement."
         ]
       ],
       "exemplars": [
-        "The river has rights, so it is protected. This assumes implementation.",
-        "Legal personhood allows representation of river interests, but effectiveness depends on governance, funding and enforceable decisions. A rights-based justification can support protection independently of economic benefits; ecological monitoring is still needed to evaluate outcomes."
+        "More people always means more pollution. This assumes fixed consumption and technology.",
+        "The UN projects approximately 26% growth from 2024 to the peak. However, environmental pressure also depends on resource use per person and production methods; the projection alone cannot establish future emissions."
       ],
-      "id": "hl-period-039",
+      "id": "hl-period-100",
       "reference": [
-        "HL.c.11"
+        "8.1.9"
       ],
       "checked": "2026-12-13"
     }
