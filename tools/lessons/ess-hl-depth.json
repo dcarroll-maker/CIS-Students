@@ -326,7 +326,7 @@
             "2.2.24",
             "2.2.25"
           ],
-          "detail": "Trace ingestion → egestion and assimilation → respiration and net production. Do not equate gross assimilation with net biomass gain.",
+          "detail": "Distinguish gross secondary productivity (ingested food energy minus faecal loss) from net secondary productivity (gross secondary productivity minus respiration). Use consistent units and distinguish assimilation from biomass gain.",
           "lensLinks": [
             "b",
             "c"
@@ -352,7 +352,7 @@
             "2.2.28",
             "2.2.29"
           ],
-          "detail": "Calculate transfer efficiency from 400/7000; energy is conserved but becomes less useful as heat disperses, increasing entropy.",
+          "detail": "Calculate trophic transfer efficiency as production at the receiving trophic level divided by production at the preceding level, multiplied by 100. Use compatible measured values; energy is conserved but becomes less useful as heat disperses, increasing entropy.",
           "lensLinks": [
             "b",
             "c"
@@ -1516,7 +1516,7 @@
             "4.2.14",
             "4.2.15"
           ],
-          "detail": "Calculate stress ratios, then compare safe access; a ratio alone does not establish household affordability or seasonal scarcity.",
+          "detail": "Compare annual freshwater availability per person with the guide's 1,700 m³ water-stress threshold, then examine access and quality. National averages do not establish household affordability or seasonal scarcity.",
           "lensLinks": [
             "a",
             "b",
@@ -2147,7 +2147,7 @@
             "5.2.15",
             "5.2.16"
           ],
-          "detail": "Compare controlled environments using water, energy and land intensity; calculate trade-offs rather than relying on one metric.",
+          "detail": "Compare mixed regenerative farming, which integrates crops and livestock to restore soil and ecosystem function, with vertical growing in controlled environments. Evaluate water, energy, land and measured yield rather than relying on one metric.",
           "lensLinks": [
             "b",
             "c"
@@ -3390,7 +3390,7 @@
           "references": [
             "8.3.8"
           ],
-          "detail": "Trace sunlight-driven NO₂ photolysis and ozone formation; VOC chemistry can allow ozone accumulation; avoid assuming proportional responses to NOx cuts.",
+          "detail": "Trace sunlight-driven NO₂ photolysis and ozone formation; VOC oxidation contributes to secondary pollutants including peroxyacetyl nitrate (PAN). Explain why ozone may not respond proportionally to precursor reductions.",
           "lensLinks": [
             "a",
             "c"
