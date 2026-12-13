@@ -696,5 +696,85 @@
     "visual": "https://whc.unesco.org/en/list/394/maps/",
     "checked": "2026-12-12",
     "chart": null
+  },
+  {
+    "id": "netherlands-sand-motor",
+    "title": "Netherlands Sand Motor coastal nourishment",
+    "topics": [
+      "g-b",
+      "g-climate"
+    ],
+    "place": "Delfland coast, South Holland, Netherlands · 2011 onwards",
+    "coords": [
+      52.05,
+      4.19
+    ],
+    "evidence": "Rijkswaterstaat describes construction of the Sand Motor in 2011 using 21.5 million m³ of sand. Its project account expects the structure to persist until 2041, rather than the original minimum 20-year design expectation.",
+    "reasoning": "A concentrated sediment input is redistributed by waves, tidal currents and wind. Dune growth depends on the availability of dry sediment, transport pathways and vegetation; ponds can interrupt wind-driven delivery. The project therefore tests a whole-coast sediment strategy rather than simply fixing one shoreline.",
+    "stakeholders": "Coastal residents value reduced flooding and erosion; water authorities manage long-term protection; recreation users and conservation groups value access and habitat, which may conflict with monitoring and safety needs.",
+    "management": "Compare a single large nourishment with smaller repeated additions and hard defences. Include sediment sources, monitoring of adjacent beaches, maintenance costs, disturbance of benthic habitats and risks to swimmers. The expected lifespan is a projection, not an observed final outcome.",
+    "limit": "The construction volume measures an intervention, not an independently measured reduction in flood probability. Long-term performance depends on storms, sea-level rise and the site-specific sediment budget.",
+    "source": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/the-sand-motor",
+    "checked": "2026-12-13",
+    "secondary": "https://www.rijkswaterstaat.nl/en/news/archive/2026/04/the-final-days-of-the-research-mast-on-the-sand-motor",
+    "task": "Evaluate whether a large-scale nourishment is more sustainable than frequent small nourishments. Use sediment processes, the 2011 construction volume and monitoring evidence; identify what evidence would establish avoided damage."
+  },
+  {
+    "id": "gulf-hypoxia",
+    "title": "Gulf coastal hypoxia and Mississippi nutrient inputs",
+    "topics": [
+      "e-4",
+      "e-2",
+      "g-b",
+      "g-a"
+    ],
+    "place": "Northern Gulf of Mexico · 2024 survey and 2024 five-year average",
+    "coords": [
+      28.8,
+      -90.5
+    ],
+    "evidence": "NOAA's 2024 survey estimated the low-oxygen zone at 6,705 square miles; its reported five-year average in 2024 was 4,298 square miles. Both are area measures, but one is a single seasonal survey and the other a multi-year average.",
+    "reasoning": "River-borne nutrients stimulate phytoplankton growth. Organic material sinks and decomposition consumes oxygen; stratification limits reoxygenation of bottom water. Wind, river discharge, nutrient loads and mixing influence the size and duration of hypoxia.",
+    "stakeholders": "Farmers and upstream communities face the costs of nutrient controls; fishers and coastal communities depend on healthy aquatic habitats; researchers and regulators need comparable monitoring data.",
+    "management": "Compare fertiliser management, riparian buffers, wetland restoration and wastewater treatment. Combine source reduction across the catchment with repeated measurements of oxygen and nutrient loads; consider weather and time lags when evaluating policy.",
+    "limit": "A mapped hypoxic area is not a measure of total ecosystem mortality. Survey timing, stratification and weather affect annual extent, and a single observation does not establish a trend or prove a management intervention failed.",
+    "source": "https://coastalscience.noaa.gov/news/above-average-summer-2024-dead-zone-measured-in-gulf-of-mexico/",
+    "secondary": "https://www.noaa.gov/news-release/gulf-of-mexico-dead-zone-larger-than-average-scientists-find",
+    "checked": "2026-12-13",
+    "chart": {
+      "labels": [
+        "2024 survey",
+        "Five-year mean (2024)"
+      ],
+      "values": [
+        6705,
+        4298
+      ],
+      "unit": "Hypoxic area (square miles) · different time summaries"
+    },
+    "task": "Calculate the difference between the survey extent and five-year mean (2,407 square miles). Explain how nutrient delivery and stratification contribute to hypoxia, then evaluate what additional evidence is needed to attribute a change to nutrient policy."
+  },
+  {
+    "id": "hk-water-law",
+    "title": "Hong Kong water pollution control and enforcement",
+    "topics": [
+      "e-law",
+      "e-4",
+      "g-a"
+    ],
+    "place": "Hong Kong SAR · Water Pollution Control Ordinance",
+    "coords": [
+      22.32,
+      114.17
+    ],
+    "evidence": "The Environmental Protection Department describes ten water control zones under the Water Pollution Control Ordinance; effluent discharges are subject to licensing controls and water quality objectives apply to the zones.",
+    "reasoning": "Licensing defines permitted discharges, monitoring identifies exceedances, and enforcement can change the incentives to reduce pollution. Environmental outcomes also depend on legacy pollution, upstream inputs, treatment infrastructure and ecosystem recovery.",
+    "stakeholders": "Regulators, businesses, residents, downstream water users and conservation groups face different compliance costs and environmental benefits.",
+    "management": "Compare licence conditions, inspections, sanctions, treatment investment and public reporting. Examine both compliance with specified standards and ecological indicators; separate the legal mechanism from evidence of actual improvement.",
+    "limit": "The existence of ten regulatory zones demonstrates geographical coverage of a legal framework, not the strength of enforcement or achieved water quality. Use the published monitoring and enforcement series to evaluate outcomes.",
+    "source": "https://www.epd.gov.hk/epd/english/laws_regulations/enforcement/resource_enfor5_2024.html",
+    "secondary": "https://www.epd.gov.hk/epd/english/environmentinhk/water/data/achi_wq_obj.html",
+    "checked": "2026-12-13",
+    "task": "Explain the causal pathway from legal obligations to environmental improvement. Identify two indicators that distinguish legal compliance from changes in aquatic ecosystem condition."
   }
 ]

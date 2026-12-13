@@ -1,0 +1,1448 @@
+{
+  "version": 1,
+  "scope": "Original topic-level synthesis workshops; illustrative datasets are not observations. Named case references point to existing dated evidence. Topic coverage is not full syllabus certification.",
+  "records": [
+    {
+      "topic": "g-a",
+      "inquiry": "How does changing a catchment alter flood risk?",
+      "objective": "Explain how land cover and drainage modify a storm hydrograph and evaluate an intervention.",
+      "explanation": "Infiltration capacity controls how much rainfall enters soil; once soil is saturated or rainfall intensity exceeds that capacity, overland flow increases. Impermeable surfaces and connected storm drains shorten travel times and synchronise tributary peaks. Flood storage changes the timing and volume of water reaching downstream sites; it does not eliminate the rainfall input. Flood damage depends additionally on exposure and vulnerability.",
+      "terms": [
+        "Infiltration capacity: maximum rate at which water can enter soil.",
+        "Lag time: interval between peak rainfall and peak discharge.",
+        "Floodplain storage: temporary retention of water outside the channel."
+      ],
+      "caseId": "hk-rainstorm",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Catchment",
+          "Impermeable cover (%)",
+          "Peak discharge (m³/s)",
+          "Lag (h)"
+        ],
+        "rows": [
+          [
+            "Wooded",
+            10,
+            35,
+            6
+          ],
+          [
+            "Urban",
+            70,
+            95,
+            2
+          ],
+          [
+            "Urban + storage",
+            70,
+            65,
+            4
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate the reduction in peak discharge after storage is added. [2]",
+          "guidance": "30 m³/s; approximately 31.6% relative to 95 if expressed as a percentage."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why urbanisation changes lag time. [4]",
+          "guidance": "Impermeable cover reduces infiltration; drains connect runoff to channels rapidly; arrival of water becomes more concentrated in time, shortening lag and increasing peak discharge."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate the relative merits of flood storage and channel enlargement. [10]",
+          "guidance": "Storage can attenuate peaks and support habitat, but requires land and maintenance. Enlarging channels can convey water quickly but transfer risk downstream. Compare residual risk, design storm, land costs and distribution of benefits; reach a context-dependent judgement."
+        }
+      ],
+      "sdg": "SDG 6 – water management",
+      "cas": "Map local impermeable surfaces and propose a rain garden.",
+      "tok": "How much confidence can a single modelled storm provide about future extremes?",
+      "extension": "Compare storm hydrographs at two nested gauges; consider basin area, antecedent moisture and rainfall intensity."
+    },
+    {
+      "topic": "g-b",
+      "inquiry": "Why do coastal interventions shift risks alongshore?",
+      "objective": "Use a sediment budget to explain coastal change and assess management.",
+      "explanation": "Wave refraction concentrates energy on exposed headlands. Oblique breaking waves move sediment alongshore through swash and backwash. A beach changes when inputs differ from outputs; trapping sediment updrift can starve downdrift beaches. Sea-level rise and storms modify the budget over different timescales; governance must consider the whole sediment cell.",
+      "terms": [
+        "Sediment cell: coastal compartment within which sediment is transferred.",
+        "Longshore drift: net movement of sediment along a coast.",
+        "Sediment budget: inputs minus outputs over a stated period."
+      ],
+      "caseId": "netherlands-sand-motor",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Beach reach",
+          "Inputs (m³/yr)",
+          "Outputs (m³/yr)"
+        ],
+        "rows": [
+          [
+            "Updrift",
+            16000,
+            9000
+          ],
+          [
+            "Downdrift",
+            6000,
+            13000
+          ],
+          [
+            "Nourished reach",
+            19000,
+            14000
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate net sediment change at the downdrift reach. [2]",
+          "guidance": "6,000 − 13,000 = −7,000 m³/yr (net loss)."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain how a groyne may produce contrasting beach changes. [4]",
+          "guidance": "Oblique waves transport sediment; a groyne interrupts drift; deposition occurs where sediment accumulates updrift while supply downdrift falls; continued wave removal can narrow the downdrift beach."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate hard and soft engineering for coastal protection. [10]",
+          "guidance": "Compare asset protection, sediment continuity, maintenance and ecology. Groynes retain sediment locally but displace erosion; nourishment adds sediment but needs repeated replenishment; realignment may be appropriate where space allows. Justify choices at sediment-cell scale."
+        }
+      ],
+      "sdg": "SDG 14 – coastal ecosystems",
+      "cas": "Audit litter and shoreline access without entering dangerous water.",
+      "tok": "Where should the boundary of a coastal management system be drawn?",
+      "extension": "Investigate how wave direction reversal and storm frequency could change the annual sediment balance."
+    },
+    {
+      "topic": "g-c",
+      "inquiry": "What makes extreme environments both valuable and fragile?",
+      "objective": "Explain environmental constraints and evaluate competing uses.",
+      "explanation": "A desert is defined by water deficit rather than heat alone. In cold environments, short growing seasons limit biological recovery; permafrost thaw can change ground stability, drainage and carbon flux. Infrastructure can expand accessibility yet increase disturbance. A resource's economic value depends on technology and markets, whereas ecological recovery may take much longer than a project lifetime.",
+      "terms": [
+        "Aridity: persistent shortage of water relative to evaporative demand.",
+        "Permafrost: ground at or below 0°C for at least two consecutive years.",
+        "Thermokarst: landforms produced by thaw of ice-rich permafrost."
+      ],
+      "caseId": "arctic-carbon",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Site",
+          "Thaw depth (cm)",
+          "Ground settlement (cm)"
+        ],
+        "rows": [
+          [
+            "Undisturbed",
+            45,
+            1
+          ],
+          [
+            "Disturbed",
+            85,
+            9
+          ],
+          [
+            "Insulated pad",
+            55,
+            3
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate the difference in thaw depth between disturbed and undisturbed sites. [2]",
+          "guidance": "85 − 45 = 40 cm. Award credit for the correct subtraction and difference with unit."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why disturbed ice-rich ground may subside. [4]",
+          "guidance": "Vegetation removal and surface disturbance alter heat transfer; the active layer deepens; ground ice melts and loses volume; settlement damages infrastructure and changes drainage."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate economic development in extreme environments. [10]",
+          "guidance": "Compare employment, access and revenue with ecological damage, Indigenous rights, monitoring and rehabilitation. Distinguish reversible from persistent damage; assess whether benefits remain local and whether no-development alternatives are credible."
+        }
+      ],
+      "sdg": "SDG 15 – terrestrial ecosystems",
+      "cas": "Create an educational exhibit about fragile environments and responsible travel.",
+      "tok": "Whose definition of an extreme or valuable environment should guide decisions?",
+      "extension": "Compare the timescale of infrastructure investment with ecological recovery and carbon feedbacks."
+    },
+    {
+      "topic": "g-d",
+      "inquiry": "Why can similar hazards produce very different disasters?",
+      "objective": "Distinguish hazard, exposure and vulnerability using evidence.",
+      "explanation": "Earthquake magnitude measures source size; shaking intensity varies with distance, depth and geology. Risk arises where exposed people and assets encounter a hazard and are susceptible to damage. Building design, enforcement, warning access and recovery resources affect vulnerability. Resilience includes absorbing disruption, restoring functions and adapting future exposure.",
+      "terms": [
+        "Hazard: potentially damaging physical event or process.",
+        "Exposure: people and assets located in potentially affected areas.",
+        "Vulnerability: susceptibility to harm and limitations in coping capacity."
+      ],
+      "caseId": "noto-earthquake",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "District",
+          "Shaking intensity (MMI)",
+          "Residents exposed",
+          "Retrofitted buildings (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            8,
+            50000,
+            20
+          ],
+          [
+            "B",
+            8,
+            50000,
+            85
+          ],
+          [
+            "C",
+            6,
+            90000,
+            30
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Identify two districts with equal shaking and exposure. [2]",
+          "guidance": "Districts A and B: both have MMI 8 and 50,000 exposed residents."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why A and B may have different losses. [4]",
+          "guidance": "A has fewer retrofitted buildings; structural failure is more likely during equivalent shaking; damage can interrupt services and increase displacement. Other factors such as construction type must be investigated."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate preparedness strategies for geophysical hazards. [10]",
+          "guidance": "Building standards and retrofits reduce structural vulnerability but need enforcement and funding. Warning where feasible and drills improve response; land-use planning reduces exposure. Evaluate hazard type, affordability, inclusive communication and residual risk."
+        }
+      ],
+      "sdg": "SDG 11 – resilient communities",
+      "cas": "Prepare an accessible household preparedness guide using official safety advice.",
+      "tok": "Can an indicator of preparedness be treated as proof of resilience?",
+      "extension": "Compare direct losses, indirect disruption and recovery time rather than ranking risk from magnitude alone."
+    },
+    {
+      "topic": "g-e",
+      "inquiry": "When does tourism growth become unsustainable?",
+      "objective": "Analyse visitor pressures and assess management trade-offs.",
+      "explanation": "Tourism demand concentrates at accessible sites and peak times. Revenue can circulate through local suppliers or leak through imported inputs and externally owned businesses. Physical capacity, ecological thresholds and residents' tolerance are distinct. A visitor cap can reduce crowding but may restrict access or redistribute pressure to nearby places.",
+      "terms": [
+        "Leakage: tourism revenue leaving the host economy.",
+        "Carrying capacity: level of use compatible with specified environmental or social conditions.",
+        "Seasonality: recurring variation in demand through the year."
+      ],
+      "caseId": "hk-tourism",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Month",
+          "Visitors (thousands)",
+          "Local spend per visitor (HK$)"
+        ],
+        "rows": [
+          [
+            "Low season",
+            100,
+            500
+          ],
+          [
+            "Peak season",
+            300,
+            400
+          ],
+          [
+            "Managed peak",
+            220,
+            480
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate total local spend in the managed peak scenario. [2]",
+          "guidance": "220,000 × HK$480 = HK$105.6 million."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why a rise in visitor numbers need not increase resident welfare. [4]",
+          "guidance": "Higher demand raises crowding, housing or service costs; leakage limits locally retained income; seasonal employment may be insecure; costs and benefits accrue to different groups."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate two strategies for managing visitor pressure. [10]",
+          "guidance": "Compare timed access, caps, pricing and dispersal using local revenue, ecosystem indicators, accessibility and residents' views. A cap improves congestion only if enforced; dispersal can export pressure. Justify a combined approach."
+        }
+      ],
+      "sdg": "SDG 8 – decent work and sustainable tourism",
+      "cas": "Design a low-impact itinerary supporting local suppliers.",
+      "tok": "Who has the authority to define an acceptable level of tourism?",
+      "extension": "Examine average versus peak loads and distinguish tourism expenditure from locally retained value."
+    },
+    {
+      "topic": "g-f",
+      "inquiry": "Why can food production rise while hunger persists?",
+      "objective": "Use food-security indicators to explain unequal nutrition outcomes.",
+      "explanation": "Food security requires availability, access, utilisation and stability. A harvest surplus can coexist with hunger when households lack income, markets or transport. Nutrition depends on diet diversity and health, not calories alone. Price shocks, conflict and storage losses can disrupt stability; policy should target the mechanism of insecurity rather than a single national average.",
+      "terms": [
+        "Food access: ability to obtain adequate food physically and economically.",
+        "Utilisation: effective nutritional use of food, influenced by diet and health.",
+        "Undernourishment: habitual insufficient dietary energy intake."
+      ],
+      "caseId": "regional-hunger",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Region",
+          "Food supply (kcal/person/day)",
+          "Undernourished (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            2900,
+            12
+          ],
+          [
+            "B",
+            2400,
+            8
+          ],
+          [
+            "C",
+            3100,
+            18
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Identify the region with highest supply and undernourishment. [2]",
+          "guidance": "Region C: 3,100 kcal/person/day and 18% undernourished, the highest values for both indicators."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain two reasons supply does not predict hunger directly. [4]",
+          "guidance": "Income inequality limits purchasing power despite aggregate supply; unequal transport and market access restrict availability locally. Food utilisation may also be affected by disease or poor diet quality."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate strategies to improve food security. [10]",
+          "guidance": "Compare sustainable yield improvements, cash transfers, school meals, storage and market access. Evaluate availability versus affordability, nutrition, stability and environmental impacts; identify groups whose needs remain unmet."
+        }
+      ],
+      "sdg": "SDG 2 – zero hunger",
+      "cas": "Work with a school food-waste or food-access initiative.",
+      "tok": "What does a national average conceal about household experience?",
+      "extension": "Compare prevalence and absolute numbers of undernourished people; examine diet quality and seasonal variability."
+    },
+    {
+      "topic": "g-g",
+      "inquiry": "Can a compact city be both efficient and equitable?",
+      "objective": "Explain urban spatial patterns and evaluate sustainable urban planning.",
+      "explanation": "Accessibility increases demand for central land, but zoning, terrain and rail corridors reshape bid-rent patterns. Urban density can support public transport and shorter journeys, yet scarce affordable housing can push lower-income workers into long commutes. Impervious surfaces and heat storage increase environmental pressure. Green infrastructure and mixed use help only if benefits are accessible and displacement is addressed.",
+      "terms": [
+        "Bid rent: amount a land user is willing to pay for a location.",
+        "Urban heat island: urban temperature excess relative to surroundings.",
+        "Accessibility: ease of reaching opportunities and services."
+      ],
+      "caseId": "hk-air",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Neighbourhood",
+          "Transit commute (min)",
+          "Tree cover (%)",
+          "Night temperature (°C)"
+        ],
+        "rows": [
+          [
+            "Central",
+            20,
+            8,
+            29
+          ],
+          [
+            "Rail suburb",
+            35,
+            25,
+            27
+          ],
+          [
+            "Peripheral",
+            65,
+            40,
+            26
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate the difference in night temperature between central and peripheral areas. [2]",
+          "guidance": "29 − 26 = 3°C. Award credit for the subtraction and correct difference."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why dense central areas can have higher night temperatures. [4]",
+          "guidance": "Dark materials absorb solar energy; buildings store heat and release it at night; lower vegetation limits evapotranspiration; geometry and waste heat can reduce cooling."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate strategies to improve urban sustainability. [10]",
+          "guidance": "Compare public transport, affordable housing, compact mixed use and green infrastructure. Assess emissions, access, heat exposure, cost and displacement; conclude which combination fits local spatial conditions."
+        }
+      ],
+      "sdg": "SDG 11 – inclusive and sustainable cities",
+      "cas": "Map shade and step-free access around school.",
+      "tok": "How do spatial averages hide unequal exposure to urban heat?",
+      "extension": "Design a transect with matched time, weather and instrument height; compare street-scale measurements with satellite surface temperature."
+    },
+    {
+      "topic": "g-pop",
+      "inquiry": "How does population structure shape future service needs?",
+      "objective": "Calculate demographic indicators and evaluate population responses.",
+      "explanation": "Population change combines natural increase and net migration. Age structure creates momentum: a large cohort entering reproductive ages can sustain growth even when fertility falls. Dependency ratios approximate age-based demand, not actual employment or care provision. Ageing, migration and regional concentration affect housing, labour markets and services differently.",
+      "terms": [
+        "Natural increase: births minus deaths.",
+        "Total fertility rate: expected births per woman under current age-specific fertility rates.",
+        "Age dependency ratio: young and older age groups per 100 working-age people."
+      ],
+      "caseId": "hk-ageing",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Population (thousands)",
+          "Aged 0–14",
+          "Aged 15–64",
+          "Aged 65+"
+        ],
+        "rows": [
+          [
+            "Area A",
+            15,
+            65,
+            20
+          ],
+          [
+            "Area B",
+            30,
+            60,
+            10
+          ],
+          [
+            "Area C",
+            12,
+            58,
+            30
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate old-age dependency in Area C. [2]",
+          "guidance": "30 ÷ 58 × 100 ≈ 51.7 older people per 100 aged 15–64."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain how population momentum can sustain growth. [4]",
+          "guidance": "A large young cohort enters reproductive ages; even lower fertility per woman may produce many births; relatively few deaths in young age structures keep natural increase positive; effects persist across cohorts."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate one policy response to population ageing. [10]",
+          "guidance": "Consider childcare/pronatalism, migration, later working life or accessible care. Compare time lag, fiscal cost, rights and actual labour participation; distinguish changing age structure from managing its effects."
+        }
+      ],
+      "sdg": "SDG 10 – reduced inequalities",
+      "cas": "Audit age-friendly accessibility of community facilities.",
+      "tok": "Are demographic projections predictions or conditional scenarios?",
+      "extension": "Compare total dependency with labour-force participation and explore migration scenarios."
+    },
+    {
+      "topic": "g-climate",
+      "inquiry": "How do feedbacks change climate risk and response?",
+      "objective": "Explain radiative forcing and feedback; distinguish mitigation from adaptation.",
+      "explanation": "Incoming shortwave radiation is partly reflected; the remainder is absorbed by the Earth system. Increasing greenhouse gases changes outgoing longwave radiation at a given temperature. Warming reduces snow and ice, exposing darker surfaces and increasing shortwave absorption; thaw can release carbon dioxide and methane, reinforcing warming. Volcanic sulphate aerosols can temporarily reflect sunlight. Risk depends on hazards, exposure and vulnerability, so climate response requires both emissions reduction and adaptation.",
+      "terms": [
+        "Albedo: fraction of incoming shortwave radiation reflected.",
+        "Radiative forcing: change in net energy flux caused by a perturbation, under specified conditions.",
+        "Positive feedback: response that reinforces an initial change."
+      ],
+      "caseId": "arctic-carbon",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Surface scenario",
+          "Ice fraction (%)",
+          "Mean albedo (%)",
+          "Absorbed of 340 W/m² (W/m²)"
+        ],
+        "rows": [
+          [
+            "High ice",
+            80,
+            54,
+            156.4
+          ],
+          [
+            "Intermediate",
+            50,
+            37.5,
+            212.5
+          ],
+          [
+            "Low ice",
+            20,
+            21,
+            268.6
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate the increase in absorbed energy from high to low ice. [2]",
+          "guidance": "268.6 − 156.4 = 112.2 W/m²."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain the ice–albedo positive feedback. [4]",
+          "guidance": "Initial warming melts reflective ice; darker ocean or ground is exposed; albedo decreases so more shortwave energy is absorbed; additional warming promotes further melt."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate the relative importance of mitigation and adaptation in reducing climate risk. [10]",
+          "guidance": "Mitigation limits long-term forcing; adaptation reduces exposure or vulnerability to unavoidable impacts. Compare time horizons, emissions responsibility, finance, limits to adaptation and distributional impacts. Use named evidence; argue why neither alone is sufficient."
+        }
+      ],
+      "sdg": "SDG 13 – climate action",
+      "cas": "Measure surface temperatures in shaded and unshaded school areas.",
+      "tok": "How do model assumptions affect conclusions about climate feedback strength?",
+      "extension": "Model forcing separately from feedback; explore uncertainty in ice albedo, cloud changes and carbon release."
+    },
+    {
+      "topic": "g-res",
+      "inquiry": "Can resource efficiency reduce absolute resource demand?",
+      "objective": "Analyse resource footprints and evaluate resource stewardship.",
+      "explanation": "Total consumption equals population multiplied by per-capita consumption. Efficiency lowers resource use per service, but demand may grow enough to offset savings. Consumption-based accounting attributes upstream impacts to final demand, including imports. Water, energy and food systems share inputs; solutions such as desalination or irrigation can shift burdens across the nexus.",
+      "terms": [
+        "Resource footprint: resources used throughout a defined consumption supply chain.",
+        "Rebound effect: additional consumption offsetting expected efficiency savings.",
+        "Resource nexus: interdependencies between resource systems."
+      ],
+      "caseId": "hk-water",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Scenario",
+          "Users (million)",
+          "Water use per user (m³/yr)"
+        ],
+        "rows": [
+          [
+            "Baseline",
+            2,
+            100
+          ],
+          [
+            "Efficiency",
+            2,
+            80
+          ],
+          [
+            "Growth + efficiency",
+            2.8,
+            80
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate total use under growth plus efficiency. [2]",
+          "guidance": "2.8 million × 80 = 224 million m³/yr."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why improved efficiency may not reduce total consumption. [4]",
+          "guidance": "Use per person falls but population or demand grows; cheaper services may stimulate additional use; total throughput can rise despite efficiency gains."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate strategies for improving resource security. [10]",
+          "guidance": "Compare conservation, reuse, diversified supply and pricing. Assess reliability, ecological flows, energy demand, affordability and cross-border dependency. Prioritise avoiding demand before increasing supply where feasible."
+        }
+      ],
+      "sdg": "SDG 12 – responsible consumption",
+      "cas": "Conduct a school water or energy audit.",
+      "tok": "How does a chosen system boundary alter a resource-footprint claim?",
+      "extension": "Compare absolute and per-capita demand; consider imported embodied water and energy."
+    },
+    {
+      "topic": "g-power",
+      "inquiry": "Who captures value in a global production network?",
+      "objective": "Analyse power, flows and uneven value capture across places.",
+      "explanation": "Global production networks separate design, finance, manufacture, logistics and marketing. Firms with intellectual property, finance or market access may capture high margins while suppliers face price competition. States and institutions influence trade rules, infrastructure and labour rights. Connectivity enables participation but does not guarantee bargaining power or development.",
+      "terms": [
+        "Global production network: interconnected actors and places organising production.",
+        "Foreign direct investment: investment establishing lasting influence in an overseas enterprise.",
+        "Value capture: share of economic value retained by an actor or place."
+      ],
+      "caseId": "suez-disruption",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Activity",
+          "Share of final price (%)",
+          "Workers per 1,000 products"
+        ],
+        "rows": [
+          [
+            "Design/marketing",
+            45,
+            4
+          ],
+          [
+            "Manufacturing",
+            15,
+            25
+          ],
+          [
+            "Materials/logistics",
+            20,
+            12
+          ],
+          [
+            "Retail",
+            20,
+            8
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Identify the largest value share and its difference from manufacturing. [2]",
+          "guidance": "Design/marketing, 45%; 30 percentage points more."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why employment and value capture may be uneven. [4]",
+          "guidance": "Routine labour-intensive tasks can be relocated and face supplier competition; ownership of brands or patents gives bargaining power; network governance determines prices and retained profits."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate the role of global networks in redistributing power between places. [12]",
+          "guidance": "Assess economic participation, control of intellectual property, trade rules, labour standards and infrastructure. Contrast opportunities to upgrade with dependency and uneven bargaining power; synthesise scales and reach a qualified conclusion."
+        }
+      ],
+      "sdg": "SDG 17 – partnerships",
+      "cas": "Trace the supply chain of one school product and recommend responsible sourcing.",
+      "tok": "Does a value-share diagram reveal who holds decision-making power?",
+      "extension": "Compare network centrality, value capture and dependence using alternative measures."
+    },
+    {
+      "topic": "g-dev",
+      "inquiry": "Does economic growth necessarily improve human development?",
+      "objective": "Compare development indicators and evaluate local responses to globalisation.",
+      "explanation": "Income growth can fund education, health and infrastructure, but outcomes depend on distribution, institutions and public spending. HDI combines normalised health, education and income dimensions; it does not directly measure inequality, political voice or environmental costs. Global connections can create jobs and cultural exchange while displacing livelihoods or local practices. Local agency shapes outcomes.",
+      "terms": [
+        "Human development: expansion of people's capabilities and choices.",
+        "HDI: composite index of health, education and income.",
+        "Hybridisation: combination of cultural influences into new forms."
+      ],
+      "caseId": "vietnam-development",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Place",
+          "Income index",
+          "Education index",
+          "Life expectancy index"
+        ],
+        "rows": [
+          [
+            "A",
+            0.9,
+            0.5,
+            0.6
+          ],
+          [
+            "B",
+            0.7,
+            0.8,
+            0.8
+          ],
+          [
+            "C",
+            0.6,
+            0.7,
+            0.9
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Identify the place with highest income index but lowest education index. [2]",
+          "guidance": "Place A: income index 0.9 and education index 0.5."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why income growth may not improve education equally. [4]",
+          "guidance": "Growth can be geographically concentrated; unequal wages and costs restrict access; public revenue may not translate into schools or affordable transport; institutions shape distribution."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate local responses to uneven global development. [12]",
+          "guidance": "Compare community enterprises, labour protections, cultural initiatives and public investment. Assess autonomy, access, distribution, scale and environmental sustainability; use named evidence and acknowledge structural constraints."
+        }
+      ],
+      "sdg": "SDG 10 – reduced inequalities",
+      "cas": "Investigate a community enterprise and its social aims.",
+      "tok": "What assumptions are made when dimensions of development are combined?",
+      "extension": "Compare geometric-mean indices with inequality-adjusted measures and disaggregated evidence."
+    },
+    {
+      "topic": "g-risk",
+      "inquiry": "Does interdependence create resilience or amplify risk?",
+      "objective": "Analyse network disruption and evaluate diversification.",
+      "explanation": "Highly specialised supply chains may reduce costs under normal conditions, while concentrated suppliers, narrow transport chokepoints and low inventories increase exposure to disruption. Redundancy creates alternatives; diversification reduces reliance on correlated risks. Adaptation has costs, and resilience for one actor can transfer burdens to others through higher prices or environmental impacts.",
+      "terms": [
+        "Chokepoint: narrow or constrained network link with few alternatives.",
+        "Redundancy: spare capacity or alternative routes within a system.",
+        "Resilience: capacity to absorb disturbance, recover and adapt."
+      ],
+      "caseId": "suez-disruption",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Supplier portfolio",
+          "Largest supplier share (%)",
+          "Days of stock",
+          "Recovery time (days)"
+        ],
+        "rows": [
+          [
+            "Concentrated",
+            90,
+            5,
+            40
+          ],
+          [
+            "Diversified",
+            45,
+            10,
+            20
+          ],
+          [
+            "Diversified + stock",
+            45,
+            25,
+            10
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate the recovery-time reduction between concentrated and diversified-plus-stock scenarios. [2]",
+          "guidance": "30 days, or 75% of 40 days."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain how a shipping disruption can spread to distant producers. [4]",
+          "guidance": "A chokepoint closure delays inputs; low inventories are exhausted; production slows or stops; alternative routes increase costs and lead times, transmitting shocks across connected places."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate strategies to build resilience in global networks. [12]",
+          "guidance": "Compare supplier diversity, inventory, route alternatives and international cooperation. Assess correlated risks, financial costs, environmental effects and unequal bargaining power. Balance efficiency and resilience at several scales."
+        }
+      ],
+      "sdg": "SDG 9 – resilient infrastructure",
+      "cas": "Map the origin of essential school supplies and identify alternatives.",
+      "tok": "How can uncertainty about rare shocks be included in decisions?",
+      "extension": "Distinguish recovery time, vulnerability and redundancy; compare stress tests under correlated disruptions."
+    },
+    {
+      "topic": "e-1",
+      "inquiry": "How do system boundaries and values change environmental decisions?",
+      "objective": "Apply systems thinking and compare environmental perspectives.",
+      "explanation": "Stocks are quantities held at a point in time; flows change them. A positive feedback reinforces a change whereas a negative feedback counteracts it. Sustainability depends on the system boundary, timescale and indicators chosen. Environmental perspectives influence which outcomes count and how trade-offs are judged; evidence can constrain factual claims without resolving ethical disagreements.",
+      "terms": [
+        "Stock: quantity stored at a given time.",
+        "Flow: transfer into or out of a stock per unit time.",
+        "Negative feedback: response counteracting an initial change."
+      ],
+      "caseId": "hk-water",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Scenario",
+          "Water stock at start (ML)",
+          "Inflow (ML/day)",
+          "Outflow (ML/day)"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            12,
+            8
+          ],
+          [
+            "B",
+            100,
+            12,
+            15
+          ],
+          [
+            "C",
+            100,
+            12,
+            12
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate the stock in B after one day. [2]",
+          "guidance": "100 + 12 − 15 = 97 ML."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain how a negative feedback could stabilise a reservoir. [4]",
+          "guidance": "Falling storage triggers a restriction; lower withdrawals reduce outflow; the imbalance decreases or reverses; storage tends towards the target. Delays may cause overshoot."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Discuss how environmental perspectives influence a water-allocation decision. [9]",
+          "guidance": "Compare ecosystem integrity, human needs and technological options. Identify affected groups, use evidence, weigh trade-offs, recognise mixed perspectives and justify a conditional decision."
+        }
+      ],
+      "sdg": "SDG 6 – water access",
+      "cas": "Investigate school water-use choices from different stakeholder perspectives.",
+      "tok": "Which system boundaries and values are embedded in a sustainability indicator?",
+      "extension": "Apply the HL ethics, law and economics lenses to the same decision; distinguish normative claims from empirical evidence."
+    },
+    {
+      "topic": "e-2",
+      "inquiry": "How do energy flow and nutrient cycling constrain ecosystems?",
+      "objective": "Calculate production and explain the consequences of energy transfers.",
+      "explanation": "Photosynthesis fixes energy into biomass; producer respiration reduces gross primary productivity (GPP) to net primary productivity (NPP). Consumers assimilate only a fraction of food and lose energy through respiration and waste. Energy ultimately dissipates as heat, while matter cycles between biotic and abiotic stores. Disturbance changes both stocks and rates, so biomass at one time is not equivalent to productivity.",
+      "terms": [
+        "GPP: rate of energy fixation by producers.",
+        "NPP: GPP minus producer respiration.",
+        "Trophic efficiency: production at the next trophic level as a percentage of previous-level production."
+      ],
+      "caseId": "arctic-carbon",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Level",
+          "Production (kJ/m²/yr)"
+        ],
+        "rows": [
+          [
+            "Producers",
+            8000
+          ],
+          [
+            "Primary consumers",
+            960
+          ],
+          [
+            "Secondary consumers",
+            96
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate transfer efficiency from producers to primary consumers. [2]",
+          "guidance": "960 ÷ 8000 × 100 = 12%."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why energy transfer decreases across trophic levels. [4]",
+          "guidance": "Not all biomass is eaten; some ingested material is egested; organisms respire and release heat; only remaining production becomes available to the next level."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Discuss the effects of ecosystem disturbance on energy and matter flows. [9]",
+          "guidance": "Use changes in productivity, food webs, decomposition and carbon or nutrient stores. Distinguish energy flow from cycling, compare short- and long-term responses and evaluate evidence and recovery conditions."
+        }
+      ],
+      "sdg": "SDG 15 – life on land",
+      "cas": "Monitor a small habitat using a non-destructive sampling method.",
+      "tok": "How can a snapshot of biomass misrepresent productivity?",
+      "extension": "Contrast energy, biomass and numbers pyramids; investigate turnover rates and limits of trophic models."
+    },
+    {
+      "topic": "e-3",
+      "inquiry": "How can conservation maintain biodiversity and ecosystem function?",
+      "objective": "Calculate and interpret biodiversity measures; evaluate conservation.",
+      "explanation": "Biodiversity encompasses genetic, species and ecosystem diversity. Richness counts species; evenness captures relative abundance. Habitat fragmentation can isolate populations, reduce gene flow and alter edge conditions. Conservation can protect habitat in situ, reconnect patches or use ex situ breeding; effectiveness depends on threats, habitat quality, genetic management and community support.",
+      "terms": [
+        "Species richness: number of species present.",
+        "Evenness: similarity of relative species abundances.",
+        "Habitat fragmentation: division of continuous habitat into smaller, isolated patches."
+      ],
+      "caseId": "global-protection",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Species",
+          "Site A count",
+          "Site B count"
+        ],
+        "rows": [
+          [
+            "1",
+            10,
+            34
+          ],
+          [
+            "2",
+            10,
+            2
+          ],
+          [
+            "3",
+            10,
+            2
+          ],
+          [
+            "4",
+            10,
+            2
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Compare richness and evenness between sites. [2]",
+          "guidance": "Both have richness 4; A is more even."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why fragmentation can reduce population viability. [4]",
+          "guidance": "Smaller patches support fewer individuals; isolation restricts dispersal and gene flow; drift/inbreeding risk may increase; edge effects or local disturbances can increase mortality."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate in situ and ex situ conservation. [9]",
+          "guidance": "Compare protection, restoration and corridors with captive breeding or seed banks. Consider species needs, genetic diversity, cost, reintroduction habitat, rights and monitoring; justify complementary strategies."
+        }
+      ],
+      "sdg": "SDG 15 – biodiversity conservation",
+      "cas": "Conduct a repeated, non-destructive biodiversity survey.",
+      "tok": "How much does a sampled diversity index tell us about the whole ecosystem?",
+      "extension": "Calculate reciprocal Simpson diversity N(N−1)/Σn(n−1) for each site; compare with richness and sampling uncertainty."
+    },
+    {
+      "topic": "e-4",
+      "inquiry": "Why does water pollution affect ecosystems and human access?",
+      "objective": "Explain eutrophication and evaluate water management.",
+      "explanation": "The water cycle transfers water between stores; local abstraction may exceed recharge. Nutrient inputs can stimulate primary production. When organic matter dies, decomposers respire and consume dissolved oxygen; low oxygen can stress aquatic organisms. Treatment, catchment controls and environmental flows address different mechanisms. Water quality standards depend on intended use.",
+      "terms": [
+        "Eutrophication: nutrient enrichment of water that can stimulate excessive primary production.",
+        "Dissolved oxygen: oxygen present in water, commonly measured in mg/L.",
+        "Recharge: water entering a groundwater store."
+      ],
+      "caseId": "gulf-hypoxia",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Sampling site",
+          "Nitrate (mg/L)",
+          "Dissolved oxygen (mg/L)"
+        ],
+        "rows": [
+          [
+            "Upstream",
+            1,
+            9
+          ],
+          [
+            "Below farm",
+            8,
+            6
+          ],
+          [
+            "Below pond",
+            5,
+            3
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate the dissolved oxygen decrease upstream to below pond. [2]",
+          "guidance": "9 − 3 = 6 mg/L. Award credit for the subtraction and correct difference with unit."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain how nutrient enrichment may reduce dissolved oxygen. [4]",
+          "guidance": "Nutrients stimulate algal growth; biomass dies or is respired; decomposition by microbes increases oxygen demand; oxygen depletion can produce hypoxic conditions."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate approaches to controlling water pollution. [9]",
+          "guidance": "Compare source reduction, buffer strips, wastewater treatment and monitoring. Consider point versus diffuse sources, costs, ecological thresholds, downstream users and time lags."
+        }
+      ],
+      "sdg": "SDG 6 – clean water",
+      "cas": "Collect safe observational evidence of runoff pathways; avoid contact with polluted water.",
+      "tok": "Does correlation between nitrate and oxygen establish causation?",
+      "extension": "Design replicated sampling controlling temperature, flow, time of day and other oxygen-demanding pollution."
+    },
+    {
+      "topic": "e-5",
+      "inquiry": "How can soil management sustain food production?",
+      "objective": "Explain soil degradation processes and evaluate agricultural practices.",
+      "explanation": "Soil is a dynamic system of minerals, organic matter, water, air and organisms. Cover and root networks reduce raindrop impact and runoff; organic matter improves aggregation and water retention. Erosion removes nutrient-rich topsoil, reducing productivity and increasing sediment downstream. Management choices involve labour, yields, biodiversity, water and long-term soil carbon.",
+      "terms": [
+        "Soil erosion: removal and transport of soil by water, wind or other agents.",
+        "Soil organic matter: decomposed and living organic material in soil.",
+        "Contour cultivation: farming along elevation contours to reduce runoff."
+      ],
+      "caseId": "loess-plateau",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Plot",
+          "Soil loss (t/ha/yr)",
+          "Crop yield (t/ha)"
+        ],
+        "rows": [
+          [
+            "Bare tillage",
+            24,
+            4
+          ],
+          [
+            "Contour crops",
+            10,
+            4.2
+          ],
+          [
+            "Cover + contour",
+            5,
+            3.8
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate percentage soil-loss reduction from bare tillage to cover plus contour. [2]",
+          "guidance": "(24−5)/24 ×100 ≈79.2%."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why cover crops can reduce erosion. [4]",
+          "guidance": "Leaves intercept raindrops; roots bind soil and promote infiltration; surface roughness slows runoff; less detached sediment is transported downslope."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate sustainable soil-management strategies. [9]",
+          "guidance": "Compare cover, reduced tillage, terraces and agroforestry. Consider climate, slope, labour, short-term yield, long-term productivity and downstream effects; discuss monitoring and uncertainty."
+        }
+      ],
+      "sdg": "SDG 2 – sustainable agriculture",
+      "cas": "Design a small soil-cover investigation using identical trays and safe materials.",
+      "tok": "What counts as sustainable yield when soil losses accumulate over decades?",
+      "extension": "Compare soil loss per hectare and per tonne of crop; assess trade-offs and controls in experimental design."
+    },
+    {
+      "topic": "e-6",
+      "inquiry": "How do atmospheric processes produce environmental change?",
+      "objective": "Distinguish radiative forcing, feedback, pollution and atmospheric responses.",
+      "explanation": "The atmosphere exchanges energy with the surface and space. Greenhouse gases absorb and emit infrared radiation; surface albedo controls reflected shortwave radiation. Aerosols can scatter or absorb sunlight, while ozone depletion involves chemical destruction of stratospheric ozone and is distinct from enhanced greenhouse warming. Feedbacks change the response to forcing; mitigation and adaptation target different parts of climate risk.",
+      "terms": [
+        "Greenhouse gas: gas absorbing and emitting infrared radiation.",
+        "Albedo: proportion of incoming shortwave radiation reflected.",
+        "Stratospheric ozone: ozone layer absorbing much harmful ultraviolet radiation."
+      ],
+      "caseId": "arctic-carbon",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Surface",
+          "Incident shortwave (W/m²)",
+          "Albedo"
+        ],
+        "rows": [
+          [
+            "Snow",
+            300,
+            0.75
+          ],
+          [
+            "Vegetation",
+            300,
+            0.2
+          ],
+          [
+            "Ocean",
+            300,
+            0.08
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate absorbed shortwave for snow and ocean. [2]",
+          "guidance": "Snow: 75 W/m²; ocean: 276 W/m²."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain how melting snow may reinforce warming. [4]",
+          "guidance": "Melting exposes darker material; surface albedo falls; absorption rises; energy available for warming increases, reinforcing the initial melt."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Discuss mitigation and adaptation strategies for climate change. [9]",
+          "guidance": "Compare emissions reduction, clean energy and carbon sinks with measures reducing exposure and sensitivity. Assess timescales, finance, co-benefits, limits and equity; support a reasoned conclusion."
+        }
+      ],
+      "sdg": "SDG 13 – climate action",
+      "cas": "Compare safe local surface-temperature measurements and propose shading.",
+      "tok": "How can climate models separate forcing from feedback?",
+      "extension": "Use the HL lenses to analyse emissions policy; distinguish ozone chemistry, aerosol forcing and greenhouse feedbacks."
+    },
+    {
+      "topic": "e-7",
+      "inquiry": "How can societies reduce resource throughput without shifting impacts?",
+      "objective": "Explain resource stocks, energy choices and waste hierarchy.",
+      "explanation": "Natural capital provides flows of ecosystem goods and services. Renewable resources can be depleted when harvesting exceeds regeneration. Energy choices involve lifecycle emissions, reliability, land and material demands. Waste prevention avoids upstream extraction, while recycling recovers materials but still requires collection and processing. A systems boundary should include displaced impacts and demand rebound.",
+      "terms": [
+        "Natural capital: stocks of natural assets supplying goods and services.",
+        "Renewable resource: resource replenished through natural processes on relevant timescales.",
+        "Lifecycle assessment: evaluation of impacts across stages of a product or service."
+      ],
+      "caseId": "singapore-waste",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Waste strategy",
+          "Generated (t)",
+          "Recycled (t)",
+          "Residual (t)"
+        ],
+        "rows": [
+          [
+            "Baseline",
+            100,
+            40,
+            60
+          ],
+          [
+            "Higher recycling",
+            100,
+            60,
+            40
+          ],
+          [
+            "Prevention + recycling",
+            75,
+            45,
+            30
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Calculate residual-waste reduction from baseline to prevention scenario. [2]",
+          "guidance": "30 t, a 50% reduction."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why prevention may reduce impacts more than recycling. [4]",
+          "guidance": "Avoided production reduces extraction and processing energy; less transport and collection are needed; recycling still consumes energy and may lose material quality; prevention reduces residual treatment."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate strategies for sustainable resource use. [9]",
+          "guidance": "Compare efficiency, prevention, reuse, recycling and supply diversification using lifecycle impacts, affordability, reliability and equity. Discuss rebound and trade-offs before concluding."
+        }
+      ],
+      "sdg": "SDG 12 – responsible consumption",
+      "cas": "Conduct a classroom material or waste audit and propose prevention measures.",
+      "tok": "How do lifecycle boundaries change a comparison of technologies?",
+      "extension": "Compare total material use, residual waste and recycling rate; apply marginal costs and externalities."
+    },
+    {
+      "topic": "e-8",
+      "inquiry": "How can urban systems reduce environmental pressure and exposure?",
+      "objective": "Explain urban metabolism and evaluate pollution and planning measures.",
+      "explanation": "Cities draw water, food, energy and materials from a wider hinterland and generate waste and emissions. Population growth and consumption per person determine total demand. Primary air pollutants are emitted directly; secondary pollutants form through reactions. Meteorology influences concentrations and exposure depends on people's location and activity. Planning can reduce pressure but may redistribute costs.",
+      "terms": [
+        "Urban metabolism: flows of resources and wastes into, through and out of a city.",
+        "Primary pollutant: pollutant emitted directly.",
+        "Exposure: contact with a pollutant over a specified period."
+      ],
+      "caseId": "hk-air",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Street",
+          "Traffic (vehicles/h)",
+          "NO₂ concentration (µg/m³)"
+        ],
+        "rows": [
+          [
+            "A",
+            800,
+            35
+          ],
+          [
+            "B",
+            1600,
+            55
+          ],
+          [
+            "C",
+            1600,
+            72
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Compare concentrations at B and C. [2]",
+          "guidance": "C is 17 µg/m³ higher despite equal counted traffic."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why equal traffic counts may produce different NO₂ concentrations. [4]",
+          "guidance": "Vehicle composition and emission rates vary; street-canyon geometry or low wind restrict dispersion; background pollution and atmospheric chemistry also differ."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate measures to reduce urban environmental impacts. [9]",
+          "guidance": "Compare transit, low-emission transport, compact planning, clean energy and green space. Assess emissions versus exposure, affordability, spatial inequality, monitoring and unintended displacement."
+        }
+      ],
+      "sdg": "SDG 11 – sustainable cities",
+      "cas": "Map walking access and shade along a safe school route.",
+      "tok": "Can measurements at one monitoring station represent every resident's exposure?",
+      "extension": "Design matched roadside/background sampling and consider confounding weather, vehicle mix and exposure duration."
+    },
+    {
+      "topic": "e-law",
+      "inquiry": "When does environmental law improve outcomes?",
+      "objective": "Explain how legal obligations, enforcement and monitoring influence environmental outcomes.",
+      "explanation": "Environmental law can establish standards, permits and liability. A legal obligation alone does not ensure compliance: monitoring, enforcement capacity, sanctions and accessible remedies matter. International agreements depend on implementation in jurisdictions. Compliance indicators measure behaviour against rules, whereas environmental outcomes reflect many other processes and may lag behind.",
+      "terms": [
+        "Compliance: adherence to a legal requirement.",
+        "Liability: legal responsibility for harm or breach.",
+        "Enforcement: measures used to ensure obligations are followed."
+      ],
+      "caseId": "hk-water-law",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Jurisdiction",
+          "Inspections/year",
+          "Compliance (%)",
+          "Pollution index"
+        ],
+        "rows": [
+          [
+            "A",
+            20,
+            60,
+            90
+          ],
+          [
+            "B",
+            100,
+            85,
+            65
+          ],
+          [
+            "C",
+            100,
+            95,
+            70
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Identify the highest compliance and lowest pollution index. [2]",
+          "guidance": "C has highest compliance (95%); B has lowest pollution index (65)."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why compliance may not immediately improve an environmental outcome. [4]",
+          "guidance": "Standards may be weak; legacy pollution remains; ecological recovery takes time; external sources or weather affect measurements despite compliance."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate the effectiveness of legal approaches to environmental protection. [9]",
+          "guidance": "Compare enforceable standards, liability, reporting and international coordination. Consider institutional capacity, access to justice, transboundary effects and outcome evidence; distinguish law on paper from implementation."
+        }
+      ],
+      "sdg": "SDG 16 – effective institutions",
+      "cas": "Review published local environmental regulations and design an awareness resource.",
+      "tok": "Is legal compliance sufficient evidence of environmental success?",
+      "extension": "HL lens: compare legal jurisdiction, implementation, procedural rights and measurable outcomes."
+    },
+    {
+      "topic": "e-econ",
+      "inquiry": "How can economic instruments address environmental externalities?",
+      "objective": "Explain market failure and evaluate policies using distributional evidence.",
+      "explanation": "Negative externalities arise when private decisions impose costs not reflected in market prices. A tax can internalise some external costs; a cap with tradable permits sets a quantity constraint. Subsidies can promote alternatives but require funding and may benefit those already able to invest. Valuation and marginal abatement costs are uncertain; distribution and actual behavioural response determine policy success.",
+      "terms": [
+        "Externality: uncompensated effect of an activity on a third party.",
+        "Marginal abatement cost: cost of reducing one additional unit of pollution.",
+        "Pigouvian tax: charge intended to reflect marginal external damage."
+      ],
+      "caseId": "china-ev",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Firm",
+          "Abatement cost per unit (HK$)",
+          "Units potentially reduced"
+        ],
+        "rows": [
+          [
+            "A",
+            20,
+            100
+          ],
+          [
+            "B",
+            45,
+            100
+          ],
+          [
+            "C",
+            80,
+            100
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Identify firms with abatement costs below a HK$50/unit tax. [2]",
+          "guidance": "Firms A and B: their marginal abatement costs are HK$20 and HK$45 per unit, both below the tax."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain how an emissions tax may change behaviour. [4]",
+          "guidance": "The tax raises private cost of emitting; firms compare tax liability with abatement cost; lower-cost abatement becomes financially worthwhile; demand or technology may change."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Evaluate market-based approaches to reducing environmental impacts. [9]",
+          "guidance": "Compare taxes, permits and subsidies using certainty of quantity versus price, monitoring, responsiveness, innovation, revenue recycling and equity. Discuss valuation uncertainty and conditions for success."
+        }
+      ],
+      "sdg": "SDG 12 – sustainable production",
+      "cas": "Compare costs and benefits of a school waste-reduction proposal.",
+      "tok": "Can all environmental damage be meaningfully valued in money?",
+      "extension": "HL lens: examine marginal social cost, marginal private cost and distributional consequences of policy design."
+    },
+    {
+      "topic": "e-eth",
+      "inquiry": "How should competing environmental rights and values be weighed?",
+      "objective": "Distinguish ethical perspectives and justify a decision using evidence and values.",
+      "explanation": "Instrumental value refers to benefits something provides; intrinsic value recognises worth independent of human use. Environmental justice concerns distribution of benefits and harms, recognition of communities and participation in decisions. Evidence can identify ecological effects and trade-offs, but ethical conclusions depend on principles, rights and duties. A defensible judgement makes these explicit.",
+      "terms": [
+        "Intrinsic value: worth independent of usefulness to people.",
+        "Instrumental value: worth as a means to another end.",
+        "Procedural justice: fairness of participation and decision-making processes."
+      ],
+      "caseId": "hk-country-parks",
+      "stimulus": {
+        "kind": "illustrative",
+        "headers": [
+          "Option",
+          "Habitat retained (ha)",
+          "Affordable homes",
+          "Residents consulted (%)"
+        ],
+        "rows": [
+          [
+            "Protect",
+            100,
+            0,
+            85
+          ],
+          [
+            "Partial build",
+            65,
+            400,
+            60
+          ],
+          [
+            "Full build",
+            10,
+            800,
+            25
+          ]
+        ]
+      },
+      "questions": [
+        {
+          "tier": "Foundation · data skill",
+          "prompt": "Identify the option retaining 65 ha and state homes provided. [2]",
+          "guidance": "Partial build; 400 homes."
+        },
+        {
+          "tier": "Developing · explanation",
+          "prompt": "Explain why stakeholders may disagree despite shared evidence. [4]",
+          "guidance": "Groups assign different weight to habitat, housing and rights; impacts are distributed unevenly; values and duties differ; consultation quality affects legitimacy."
+        },
+        {
+          "tier": "Advanced · examination",
+          "prompt": "Discuss ethical approaches to resolving a conservation and development conflict. [9]",
+          "guidance": "Compare intrinsic value, human welfare and justice-based arguments. Consider future generations, distribution, recognition and procedural participation; acknowledge conflicts and justify a transparent decision."
+        }
+      ],
+      "sdg": "SDG 10 – equitable decision-making",
+      "cas": "Facilitate an evidence-based discussion of a local sustainability proposal.",
+      "tok": "Can evidence alone determine what ought to be done?",
+      "extension": "HL lens: compare consequences, rights and duties; distinguish empirical uncertainty from disagreement about values."
+    }
+  ]
+}
