@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-12T11:53:22.803734+00:00",
+  "updated": "2026-12-13T09:42:46.910377+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -24,7 +24,7 @@
       "name": "Grist",
       "feed": "https://grist.org/feed/",
       "ok": true,
-      "count": 9
+      "count": 10
     },
     {
       "name": "Inside Climate News",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "The New Humanitarian",
@@ -60,19 +60,19 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 15
+      "count": 13
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 19
+      "count": 21
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 7
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,49 @@
     }
   ],
   "articles": [
+    {
+      "title": "Photos: Drought and war leave Darfur struggling for survival",
+      "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-13T09:22:37+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "How conflict is changing bird migration in Nigeria as ‘Africa’s feathered locusts’ strip crops",
+      "url": "https://www.theguardian.com/environment/2026/dec/13/conflict-bird-migration-nigeria-farmers-farms-crops-food-insecurity",
+      "source": "The Guardian",
+      "date": "2026-12-13T06:00:01+00:00",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "e-5",
+        "e-8"
+      ]
+    },
+    {
+      "title": "Back-to-back Australia-wide heatwaves prompt warnings of ‘dangerous and life-threatening’ conditions",
+      "url": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
+      "source": "The Guardian",
+      "date": "2026-12-13T01:13:28+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Dow quietly dumped a record amount of likely cancer-causing toxin into the Mississippi River",
+      "url": "https://grist.org/accountability/dow-quietly-dumped-record-amount-of-likely-cancer-causing-toxin-into-mississippi-river/",
+      "source": "Grist",
+      "date": "2026-12-12T14:00:00+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
     {
       "title": "El Niño Stoked Haze in Southeast Asia. Humans Lit the Match.",
       "url": "https://insideclimatenews.org/news/12122026/southeast-asia-el-nino-haze/",
@@ -247,6 +290,15 @@
         "g-a",
         "e-3",
         "e-4"
+      ]
+    },
+    {
+      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
+      "source": "UN News",
+      "date": "2026-12-11T12:00:00+00:00",
+      "topics": [
+        "g-dev"
       ]
     },
     {
