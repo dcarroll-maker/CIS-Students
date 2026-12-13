@@ -1,0 +1,336 @@
+{
+  "version": 1,
+  "scope": "Original classroom activities and indicative practice, with dated real-source evidence. Five first fully prepared evidence lessons; other periods remain outlines. Conceptual diagrams show causal hypotheses, not observations. No fabricated numerical datasets.",
+  "records": [
+    {
+      "period": 14,
+      "title": "Nitrogen inputs and Gulf hypoxia",
+      "source": "https://coastalscience.noaa.gov/news/above-average-summer-2024-dead-zone-measured-in-gulf-of-mexico/",
+      "source2": "https://www.noaa.gov/news-release/gulf-of-mexico-dead-zone-larger-than-average-scientists-find",
+      "date": "1 August 2024",
+      "kind": "Survey and policy target",
+      "context": "NOAA reported the area of bottom-water hypoxia from the 2024 summer survey. The five-year average reported in 2024 provides a longer-term comparison; the 2035 policy goal concerns the five-year mean, not a single survey.",
+      "unit": "square miles",
+      "rows": [
+        [
+          "2024 measured area",
+          6705
+        ],
+        [
+          "Five-year average reported in 2024",
+          4298
+        ],
+        [
+          "2035 target for five-year average",
+          1900
+        ]
+      ],
+      "diagram": [
+        "Reactive nitrogen input",
+        "Nutrient transport in rivers",
+        "Algal production and decomposition",
+        "Oxygen demand exceeds replenishment",
+        "Bottom-water hypoxia"
+      ],
+      "objective": "Explain how human alteration of nitrogen cycling contributes to coastal hypoxia and evaluate evidence of nutrient-management progress.",
+      "terms": [
+        "Reactive nitrogen — biologically or chemically active nitrogen compounds.",
+        "Hypoxia — low dissolved oxygen; the NOAA survey uses ≤2 mg/L.",
+        "Denitrification — microbial reduction of nitrate to gaseous nitrogen compounds."
+      ],
+      "starter": "Predict whether a single exceptionally large hypoxic zone proves that nutrient policy failed. Justify your prediction.",
+      "acquire": "Trace fertiliser nitrogen from industrial fixation into crops and soil. Nitrate is mobile in water; excess can reach rivers. In coastal water, enrichment increases organic matter production. Decomposers consume oxygen; stratification restricts replenishment. Distinguish denitrification from nitrification and nutrient inputs from dissolved oxygen.",
+      "investigate": "Calculate the 2024 departure from the five-year mean as an absolute and percentage difference. Calculate the reduction needed from the reported five-year mean to reach 1,900 square miles. Explain why the two comparisons answer different questions.",
+      "apply": "In pairs propose one upstream and one coastal monitoring measure. Draw your causal chain and label where fertiliser management or wetland restoration acts. Identify an alternative explanation involving mixing or rainfall.",
+      "plenary": "State one supported claim and one claim the data cannot establish.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the percentage by which the 2024 area exceeded the five-year mean. [2]",
+          2,
+          "(6705−4298)/4298 ×100 = 56.0%; allow 1 for method and 1 for correctly rounded answer."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how fertiliser losses can produce hypoxia. [4]",
+          4,
+          "Credit distinct links: nitrogen transported to water; nutrient enrichment increases production; organic matter decomposes; microbial respiration consumes oxygen faster than replenishment."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate strategies for reducing coastal hypoxia. [9]",
+          9,
+          "Consider source reduction, buffers/wetlands, sewage treatment and catchment governance. Compare ecological effectiveness, enforcement, cost and time lag; use NOAA evidence with its limits; reach a justified conclusion. Indicative guidance, not an official markband."
+        ]
+      ],
+      "exemplars": [
+        "Fertiliser makes algae grow and oxygen falls. This identifies a direction but omits transport, decomposition and evidence.",
+        "Reducing surplus nitrogen upstream addresses the source of enrichment; however, stratification can maintain hypoxia even after loads fall. The 2024 area was 56% above the reported five-year mean, but this alone cannot establish policy failure. Repeated load and oxygen measurements are needed. This response links mechanisms, evidence and limitations."
+      ],
+      "id": "hl-period-014",
+      "reference": [
+        "2.3.22",
+        "2.3.23",
+        "2.3.24",
+        "2.3.25"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 45,
+      "title": "Access to safely managed sanitation",
+      "source": "https://www.who.int/en/news-room/fact-sheets/detail/sanitation",
+      "date": "2024 estimates, WHO fact sheet",
+      "kind": "Estimated global coverage",
+      "unit": "% of global population",
+      "rows": [
+        [
+          "Safely managed, 2015",
+          48
+        ],
+        [
+          "Safely managed, 2024",
+          58
+        ],
+        [
+          "At least basic, 2024",
+          82
+        ]
+      ],
+      "context": "WHO distinguishes basic services from safely managed sanitation. In 2024, 3.4 billion people lacked safely managed sanitation. This global figure conceals household and geographical differences.",
+      "diagram": [
+        "Safe containment",
+        "Safe emptying or sewer transport",
+        "Treatment or safe disposal",
+        "Reduced exposure to pathogens"
+      ],
+      "objective": "Compare sanitation service levels and explain why infrastructure access does not automatically ensure safe management.",
+      "terms": [
+        "Safely managed sanitation — improved sanitation not shared with other households, with excreta safely disposed of in situ or treated off-site.",
+        "Basic sanitation — improved facility not shared with other households.",
+        "Environmental justice — fair distribution, participation and recognition."
+      ],
+      "starter": "Why might a household have a toilet but lack safely managed sanitation?",
+      "acquire": "Service quality depends on the full chain of containment, transport and treatment. Leaks and untreated discharges can expose people and water bodies to pathogens. Global coverage estimates use national data and standardised definitions; access is not equivalent to water quality at a site.",
+      "investigate": "Calculate the percentage-point rise in safely managed coverage between 2015 and 2024, and the 2024 gap between basic and safely managed services. Explain why these are percentage-point differences.",
+      "apply": "Design a citizen monitoring sheet with location, service type, visible discharge, date and source. Do not collect potentially contaminated samples; propose an accredited laboratory measure instead. Prioritise a policy response for underserved communities.",
+      "plenary": "Explain the difference between coverage and treatment outcomes.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the increase in safely managed coverage between 2015 and 2024. [2]",
+          2,
+          "58−48 = 10 percentage points; one mark for difference and one for unit."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain two reasons basic sanitation may not be safely managed. [4]",
+          4,
+          "Credit two linked explanations, such as leakage from containment or untreated sewage after collection; explain how each permits pathogen release."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate interventions for improving equitable sanitation access. [9]",
+          9,
+          "Compare decentralised systems, sewers, treatment, affordability and maintenance. Discuss access versus actual safe management, governance and monitoring; conclude conditionally."
+        ]
+      ],
+      "exemplars": [
+        "Build more toilets. This identifies access but overlooks treatment and maintenance.",
+        "The 24-point gap between basic and safely managed coverage in 2024 suggests that access alone is insufficient. Collection and treatment must prevent pathogen release; affordable maintenance and monitoring matter. The global aggregate cannot locate the most underserved communities."
+      ],
+      "id": "hl-period-045",
+      "reference": [
+        "4.2.12",
+        "4.2.19"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 71,
+      "title": "Climate observations and attribution",
+      "source": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+      "date": "IPCC AR6 synthesis report, 2023",
+      "kind": "Assessed historical emissions and temperature evidence",
+      "unit": "% increase in net anthropogenic GHG emissions to 2019",
+      "rows": [
+        [
+          "Relative to 1990",
+          54
+        ],
+        [
+          "Relative to 2010",
+          12
+        ]
+      ],
+      "context": "IPCC estimated 2019 net anthropogenic greenhouse-gas emissions at 59 ± 6.6 GtCO₂-equivalent. It assessed global surface temperature in 2011–2020 at 1.1°C above 1850–1900. Emissions are flows; atmospheric concentration and temperature are different indicators.",
+      "diagram": [
+        "Emissions",
+        "Atmospheric greenhouse gas concentrations",
+        "Radiative imbalance",
+        "Energy accumulation",
+        "Temperature response"
+      ],
+      "objective": "Interpret assessed climate evidence and distinguish observation, emission estimates and attribution.",
+      "terms": [
+        "Baseline — reference period for comparison.",
+        "Attribution — assessment of the causes of observed change.",
+        "Uncertainty — quantified or described limits to knowledge."
+      ],
+      "starter": "Can a single temperature observation establish a long-term trend?",
+      "acquire": "Instrument records estimate temperature change; proxy records infer past conditions from measurable characteristics. Emissions estimates combine activity data and emissions factors. Attribution compares multiple evidence lines and physically plausible forcing responses, not just correlated trends.",
+      "investigate": "Calculate the approximate lower and upper values of the 2019 emissions estimate. Calculate estimated 1990 emissions using the reported 54% increase. Explain why this reconstructed figure is approximate.",
+      "apply": "Draw a distinction between the 1.1°C temperature anomaly and annual emissions. Discuss what a model experiment including natural forcing only can contribute to attribution; identify one proxy limitation.",
+      "plenary": "Give one measurement, one estimate and one causal inference from the stimulus.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the lower and upper bounds of the reported emissions estimate. [2]",
+          2,
+          "52.4 and 65.6 GtCO₂-eq; one per bound."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain why multiple independent climate evidence sources strengthen attribution. [4]",
+          4,
+          "Different coverage and biases; calibrated proxies extend record; instrumental data constrain recent trends; models test physical responses to natural and anthropogenic forcing."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate the usefulness and limitations of evidence in assessing climate change. [9]",
+          9,
+          "Compare observations, proxy calibration, emissions inventories and model attribution; discuss uncertainties and independent convergence; distinguish global averages and regional risks; justify conclusion."
+        ]
+      ],
+      "exemplars": [
+        "Temperatures rise because emissions rise. This asserts causation without explaining evidence.",
+        "The IPCC assessed a 1.1°C anomaly for 2011–2020 relative to 1850–1900. Attribution requires more than this trend: forcing experiments and observed patterns test natural and anthropogenic mechanisms. Uncertainty in individual records does not negate convergence across independent evidence."
+      ],
+      "id": "hl-period-071",
+      "reference": [
+        "6.2.10"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 82,
+      "title": "Montreal Protocol and refrigerants",
+      "source": "https://ozone.unep.org/facts-and-figures-ozone-protection",
+      "source2": "https://ozone.unep.org/treaties/montreal-protocol-substances-deplete-ozone-layer/introduction",
+      "date": "UNEP Ozone Secretariat facts and figures, accessed 13 December 2026",
+      "kind": "Reported cumulative phase-out",
+      "unit": "% of controlled ozone-depleting substances",
+      "rows": [
+        [
+          "Global phase-out reported by UNEP",
+          99
+        ]
+      ],
+      "context": "UNEP reports approximately 99% phase-out of ozone-depleting substances, equivalent to about 1.8 million ozone-depletion-potential tonnes. This is a pressure indicator, not a percentage of the ozone layer restored. The Kigali Amendment addresses HFC climate impacts.",
+      "diagram": [
+        "Production and consumption controls",
+        "Lower input of ozone-depleting substances",
+        "Slow decline in atmospheric halogens",
+        "Reduced catalytic ozone destruction",
+        "Ozone recovery over time"
+      ],
+      "objective": "Evaluate the Montreal Protocol and distinguish ozone-depletion potential from climate-warming potential.",
+      "terms": [
+        "Ozone depletion potential — relative capacity to deplete stratospheric ozone.",
+        "Global warming potential — warming influence relative to CO₂ over a specified horizon.",
+        "Catalyst — substance regenerated during a reaction pathway."
+      ],
+      "starter": "Does phasing out 99% of controlled substances mean ozone has recovered by 99%?",
+      "acquire": "UV radiation releases halogen radicals from long-lived ozone-depleting substances. Chlorine reacts with ozone and is regenerated in catalytic cycles. Restrictions reduce future inputs, but long atmospheric lifetimes delay recovery. HFC substitutes can have negligible ozone-depletion potential yet substantial warming effects.",
+      "investigate": "Use the stated 99% to calculate the remaining percentage relative to the phase-out accounting baseline. Explain why the 1.8 million ODP-tonne figure is weighted, not necessarily physical chemical mass.",
+      "apply": "Create a policy comparison with ozone protection, climate impact, equipment efficiency, affordability and leakage. Explain why the Kigali Amendment addresses a different pressure.",
+      "plenary": "Distinguish a policy output, atmospheric pressure and environmental outcome.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "State the remaining percentage implied by the reported phase-out. [1]",
+          1,
+          "1% relative to the phase-out accounting baseline."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain why ozone recovery can lag behind controls on ozone-depleting substances. [4]",
+          4,
+          "Existing atmospheric stores persist; long atmospheric lifetimes; UV releases radicals; catalytic reactions continue until halogen loading declines."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate international regulation of refrigerants. [9]",
+          9,
+          "Compare Montreal controls and Kigali phase-down; evaluate compliance, finance, atmospheric lifetime, replacement warming impacts, leakage and efficiency; conclude with monitoring criteria."
+        ]
+      ],
+      "exemplars": [
+        "The Montreal Protocol solved ozone depletion because 99% of chemicals are gone. This conflates pressure and outcome.",
+        "UNEP's 99% phase-out shows substantial control of regulated inputs, not complete atmospheric recovery. Persistent halogens cause delayed recovery; replacement HFCs can still contribute to warming. Regulation should therefore address leakage and climate impacts as well as ozone."
+      ],
+      "id": "hl-period-082",
+      "reference": [
+        "6.4.12",
+        "6.4.13"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 39,
+      "title": "Legal personhood and environmental ethics",
+      "source": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/",
+      "date": "Te Awa Tupua Act 2017, sections 14 and 18–19",
+      "kind": "Primary legislation",
+      "rows": [],
+      "context": "New Zealand's 2017 Te Awa Tupua Act recognises Te Awa Tupua as a legal person. The framework establishes Te Pou Tupua to act on its behalf. Legal recognition is not itself a measurement of river health.",
+      "diagram": [
+        "Legal recognition",
+        "Representation and responsibilities",
+        "Governance decisions",
+        "Implementation and monitoring",
+        "Possible environmental outcomes"
+      ],
+      "objective": "Distinguish legal personhood, moral standing and evidence of environmental outcomes.",
+      "terms": [
+        "Legal personhood — capacity to possess legal rights and duties.",
+        "Moral standing — entitlement to ethical consideration.",
+        "Procedural justice — fairness in participation and decision-making."
+      ],
+      "starter": "Can a river have legal rights without having human characteristics?",
+      "acquire": "Rights-based ethics asks which duties constrain action; consequentialism compares outcomes; virtue ethics considers responsible dispositions. Legal personhood creates legal capacity through representation, not biological personhood. Indigenous relationships with rivers inform the framework; avoid assuming all Indigenous communities share a single worldview.",
+      "investigate": "Read sections 14 and 18–19. Complete a table: provision, responsible body, possible implication and evidence needed. Distinguish the actual legal text from your predicted effects.",
+      "apply": "Compare two ethical approaches to a hypothetical water-allocation conflict; label it as a hypothetical decision, not a reported dispute. Propose actual indicators for ecological outcomes and participation.",
+      "plenary": "Explain why legal recognition alone is insufficient to demonstrate ecological improvement.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify one legal mechanism in the source that represents the river. [1]",
+          1,
+          "Te Pou Tupua, acting on behalf of Te Awa Tupua."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain two differences between legal personhood and moral standing. [4]",
+          4,
+          "Legal status is recognised through law and can involve enforceable powers/duties; moral standing is an ethical claim about consideration, not automatically enforceable. Credit linked distinctions."
+        ],
+        [
+          "Paper 2 B-style",
+          "Discuss whether granting legal personhood is sufficient for environmental protection. [9]",
+          9,
+          "Explain rights and representation; compare enforcement, resources, ecological monitoring and competing uses; apply ethical frameworks and distinguish law from outcomes; justify a conditional judgement."
+        ]
+      ],
+      "exemplars": [
+        "The river has rights, so it is protected. This assumes implementation.",
+        "Legal personhood allows representation of river interests, but effectiveness depends on governance, funding and enforceable decisions. A rights-based justification can support protection independently of economic benefits; ecological monitoring is still needed to evaluate outcomes."
+      ],
+      "id": "hl-period-039",
+      "reference": [
+        "HL.c.11"
+      ],
+      "checked": "2026-12-13"
+    }
+  ]
+}
