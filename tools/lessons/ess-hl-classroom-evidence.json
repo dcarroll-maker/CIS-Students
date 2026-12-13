@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Original classroom activities and indicative practice with dated real-source evidence. Prepared records cover 22 periods; other periods remain outlines. Conceptual diagrams and proposed comparisons are not measurements. Published numerical evidence is identified with units and dates; calculations are derived from those values, and no fabricated numerical datasets are supplied.",
+  "scope": "Original classroom activities and indicative practice with dated real-source evidence. Prepared records cover 27 periods; other periods remain outlines. Conceptual diagrams and proposed comparisons are not measurements. Published numerical evidence is identified with units and dates; calculations are derived from those values, and no fabricated numerical datasets are supplied.",
   "records": [
     {
       "period": 7,
@@ -659,6 +659,74 @@
       "checked": "2026-12-13"
     },
     {
+      "period": 38,
+      "title": "Carbon pricing and market failure",
+      "source": "https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets",
+      "date": "World Bank State and Trends of Carbon Pricing 2025, 10 June 2025",
+      "kind": "Reported count of operating pricing instruments",
+      "unit": "instruments",
+      "rows": [
+        [
+          "Previous year, derived from reported net change",
+          75
+        ],
+        [
+          "2025 reported",
+          80
+        ]
+      ],
+      "context": "The 2025 World Bank report counted 80 operating carbon-pricing instruments, five more than the previous year, and reported around 28% coverage of global greenhouse-gas emissions. Public revenues exceeded US$100 billion in 2024. The figures describe policy adoption, coverage and revenue, not emissions avoided. The previous instrument count is derived from the reported net change.",
+      "diagram": [
+        "Unpriced climate damage",
+        "Carbon tax or allowance obligation",
+        "Cost of emitting changes",
+        "Abatement and demand responses",
+        "Measured emissions outcomes"
+      ],
+      "objective": "Explain how a carbon price addresses an externality and evaluate the limits of policy-adoption evidence.",
+      "terms": [
+        "Negative externality — cost imposed on others that is not reflected in the private decision.",
+        "Carbon tax — levy on specified greenhouse-gas emissions or related activity.",
+        "Emissions trading system — system limiting covered emissions through tradable allowances."
+      ],
+      "starter": "Does raising more carbon-tax revenue necessarily mean emissions are falling?",
+      "acquire": "When emitting imposes a social cost beyond the private cost, an economic instrument can change incentives. A tax sets a price; an emissions cap sets a quantity constraint under its rules. Behaviour depends on alternatives, price responsiveness, monitoring and design. A corporate environmental claim needs evidence of scope, baseline and outcomes to avoid misleading impressions.",
+      "investigate": "Calculate the percentage increase in instruments from the derived 75 to 80, and the uncovered share implied by 28% coverage. Create three columns for adoption, price/coverage and observed emissions outcome; classify the report's figures and identify missing information.",
+      "apply": "Compare a tax with a cap-and-trade scheme for a real emitter. Discuss who pays and who benefits from revenue recycling; propose a way to verify a claim of emissions reduction without confusing offsets, avoided emissions and actual emissions.",
+      "plenary": "Write one statement supported by the report and one statement requiring further emissions data.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the percentage increase in the number of carbon-pricing instruments. [2]",
+          2,
+          "(80−75)/75 ×100 ≈6.7%; credit method and answer."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how a carbon tax may reduce a negative externality. [4]",
+          4,
+          "Tax raises private emitting costs; lower-cost abatement becomes attractive; consumption or production may shift; resulting emissions reduction lowers external climate costs if the policy is effective."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate market-based instruments for reducing greenhouse-gas emissions. [9]",
+          9,
+          "Compare tax and cap-and-trade, coverage, price, enforcement, incentives, distribution, revenue use and verified outcomes. Use the dated World Bank report and recognise that adoption alone does not establish effectiveness."
+        ]
+      ],
+      "exemplars": [
+        "There are 80 schemes, so global emissions have fallen. The data do not establish this.",
+        "A carbon tax can internalise some external costs, but the report's 28% coverage says nothing by itself about the strength of the incentive or tonnes avoided. Compare emissions trends, policy design and distributional impacts."
+      ],
+      "id": "hl-period-038",
+      "reference": [
+        "HL.b.3",
+        "HL.b.4",
+        "HL.b.5"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
       "period": 39,
       "title": "Legal personhood and environmental ethics",
       "source": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/",
@@ -964,6 +1032,122 @@
       "id": "hl-period-052",
       "reference": [
         "4.4.12"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 59,
+      "title": "Soil profiles and formation",
+      "source": "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/a-soil-profile",
+      "date": "USDA Natural Resources Conservation Service, accessed 13 December 2026",
+      "kind": "Documented soil horizon classification",
+      "rows": [],
+      "context": "The USDA uses master horizon designations O, A, E, B and C to describe soil layers. Organic surface material, mineral topsoil, a zone of removal, a zone of alteration or accumulation, and relatively little-altered parent material are distinguished by properties. Not every profile contains every horizon or in the same thickness.",
+      "diagram": [
+        "Organic surface material (O, where present)",
+        "Mineral topsoil (A)",
+        "Eluviated layer (E, where present)",
+        "Subsoil (B)",
+        "Relatively little-altered parent material (C)"
+      ],
+      "objective": "Identify major soil horizons and explain why soil profiles vary with soil-forming factors.",
+      "terms": [
+        "Eluviation — removal of dissolved or suspended material from a soil horizon.",
+        "Illuviation — accumulation of transported material in another horizon.",
+        "Parent material — material from which soil develops."
+      ],
+      "starter": "Why is the darkest layer not necessarily the most fertile layer at every site?",
+      "acquire": "Soil develops through weathering, organic inputs, biological mixing and movement of substances with water. The A horizon often mixes minerals and organic matter; an E horizon may show losses of clay, iron or organic material; a B horizon may accumulate transported material or show alteration. Climate, organisms, relief, parent material and time interact.",
+      "investigate": "Use the USDA reference diagram. Draw a profile with the appropriate master letters and annotate organic inputs, weathering, downward water flow and possible transfers of material. Compare the pictured profile with a soil where the O or E horizon is absent. Treat the second profile as a conceptual possibility, not a sampled site.",
+      "apply": "Compare likely soil formation on a humid vegetated slope and recently exposed parent material. Give three mechanistic differences; identify field observations that could test them. Do not assign arbitrary layer depths.",
+      "plenary": "Explain why horizon letters cannot be inferred from depth alone.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify the master horizon commonly associated with eluviation. [1]",
+          1,
+          "E horizon, where present."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how climate and organisms influence soil profile development. [4]",
+          4,
+          "Climate affects water movement, weathering and decomposition; organisms add organic matter, mix soil and affect chemical/physical processes. Credit two linked explanations."
+        ],
+        [
+          "Paper 2 B-style",
+          "Discuss how soil-forming factors determine soil properties and agricultural potential. [9]",
+          9,
+          "Compare climate, organisms, relief, parent material and time; link processes to horizons, drainage, nutrient retention and limitations; recognise variation and management effects."
+        ]
+      ],
+      "exemplars": [
+        "All soils have five layers. The classification is not a universal profile.",
+        "An E horizon can develop when material is removed from a mineral layer, but drainage, parent material and biological activity influence whether such a horizon is expressed. The profile must be observed rather than assumed."
+      ],
+      "id": "hl-period-059",
+      "reference": [
+        "5.1.15",
+        "5.1.16",
+        "5.1.17",
+        "5.1.18"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 60,
+      "title": "Soil texture, clay and cation exchange",
+      "source": "https://www.nrcs.usda.gov/state-offices/illinois/soil-tech-note-15a-cation-exchange-capacity",
+      "source2": "https://www.nrcs.usda.gov/resources/education-and-teaching-materials/soil-texture-calculator",
+      "date": "USDA NRCS Cation Exchange Capacity and Soil Texture Calculator, accessed 13 December 2026",
+      "kind": "Established soil classification and chemical mechanism",
+      "rows": [],
+      "context": "Soil texture class describes relative mass fractions of sand, silt and clay. USDA describes negatively charged sites on clay minerals and stable organic matter that attract positively charged ions. Different clay minerals and pH conditions have different exchange properties; a texture class alone is not a measured cation exchange capacity.",
+      "diagram": [
+        "Clay minerals and organic matter",
+        "Negatively charged exchange sites",
+        "Reversible retention of nutrient cations",
+        "Exchange with soil solution",
+        "Plant uptake or leaching"
+      ],
+      "objective": "Explain how particle size, mineralogy and organic matter affect water movement and nutrient retention.",
+      "terms": [
+        "Texture — relative proportions of sand, silt and clay in fine soil.",
+        "Cation exchange capacity — capacity to retain exchangeable positively charged ions.",
+        "Soil structure — arrangement of particles into aggregates."
+      ],
+      "starter": "Would two soils with the same clay percentage necessarily have the same fertility?",
+      "acquire": "Smaller particles can provide greater surface area per unit mass, but pore structure controls actual water movement. Charged surfaces retain ions such as calcium, magnesium and potassium by reversible exchange. Organic matter and clay type affect exchange capacity. Nitrate is negatively charged and is not retained by ordinary negatively charged cation-exchange sites in the same way.",
+      "investigate": "Classify these mechanisms into texture, structure or chemistry: particle-size distribution; aggregates; charged clay sites; ion exchange; large continuous pores; root channels. Use the USDA texture calculator with actual teacher-provided or published sample proportions only. If none are available, explain the triangle method using its labelled axes without inventing a sample.",
+      "apply": "Compare sandy and clay-rich soils qualitatively for drainage, surface area and cation retention. Explain why aggregation, compaction, pH and mineralogy could reverse simplistic predictions; propose actual measurements of texture, pH and exchange capacity.",
+      "plenary": "State why texture is not equivalent to fertility.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Identify the charge on the exchange sites that retain nutrient cations. [1]",
+          1,
+          "Negative."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain how clay and organic matter can affect nutrient retention. [4]",
+          4,
+          "Provide charged surfaces; attract cations electrostatically; retain exchangeable nutrient ions; reduce some leaching while permitting exchange and plant uptake."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate soil management practices for maintaining fertility. [9]",
+          9,
+          "Compare organic inputs, erosion reduction, compaction management, pH and fertiliser management; link structure, texture and exchange chemistry; consider measured soil properties, drainage and crop needs."
+        ]
+      ],
+      "exemplars": [
+        "Clay is always more fertile than sand. This ignores mineralogy and other constraints.",
+        "Clay and organic matter can retain nutrient cations, but exchange capacity varies with mineral type and pH. Waterlogging or compaction may limit roots even where nutrient retention is high."
+      ],
+      "id": "hl-period-060",
+      "reference": [
+        "5.1.19"
       ],
       "checked": "2026-12-13"
     },
@@ -1297,6 +1481,130 @@
       "reference": [
         "6.4.12",
         "6.4.13"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 88,
+      "title": "Hong Kong EIA process and impact prediction",
+      "source": "https://www.epd.gov.hk/eia/en/guid/ordinance/guide1-3.html",
+      "source2": "https://www.epd.gov.hk/eia/en/faq/index.html",
+      "date": "Hong Kong EPD EIA Ordinance guide, accessed 13 December 2026",
+      "kind": "Documented statutory procedure",
+      "rows": [],
+      "context": "Hong Kong's EPD describes an environmental assessment process under the EIA Ordinance. Where the Director considers the report to satisfy the study brief and Technical Memorandum requirements, the applicant is required to make the report available for public comment for 30 days. This is a statutory process description, not a result of any named project's ecological monitoring.",
+      "diagram": [
+        "Project proposal and study requirements",
+        "Baseline observations",
+        "Predicted impacts and alternatives",
+        "Public inspection and review",
+        "Permit conditions and monitoring"
+      ],
+      "objective": "Explain how environmental impact assessment uses baseline evidence, impact prediction, alternatives and public scrutiny.",
+      "terms": [
+        "Baseline — environmental conditions against which proposed changes are compared.",
+        "Mitigation hierarchy — prioritisation of avoiding impacts, then minimising, restoring or appropriately compensating.",
+        "Environmental impact assessment — systematic evaluation of potential environmental effects before a decision."
+      ],
+      "starter": "Does approval of an EIA report establish that a project will cause no environmental harm?",
+      "acquire": "An EIA distinguishes measured baseline conditions from predicted future impacts. Alternatives and mitigation can reduce identified risks; permit conditions and monitoring can test whether commitments are implemented. The Hong Kong process provides public inspection and review, but consultation and approval are not equivalent to proven outcomes.",
+      "investigate": "Using the linked EPD guide, identify the role of the applicant, Director, study requirements and public inspection. Complete a table: step, evidence required, decision or responsibility, uncertainty. Record the reported 30-day consultation period and its qualifying conditions.",
+      "apply": "Select one actual public-register project for independent follow-up. For the class exercise, propose a baseline matrix (habitat, air, water, noise) with measurement methods and comparison times; explicitly mark it as a proposed plan, not actual project data.",
+      "plenary": "Differentiate baseline measurement, predicted effect and observed post-development outcome.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "State the public-comment period described for qualifying EIA reports. [1]",
+          1,
+          "30 days."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain two reasons baseline evidence is important in an EIA. [4]",
+          4,
+          "It characterises existing environmental conditions to distinguish pre-existing pressures from project impacts; it provides a comparator for prediction and later monitoring. Credit two linked functions."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate environmental impact assessment as a tool for sustainable resource development. [9]",
+          9,
+          "Compare baseline quality, alternatives, prediction uncertainty, mitigation, consultation, permit enforcement and outcome monitoring. Discuss limitations of procedural compliance; justify a conditional judgement."
+        ]
+      ],
+      "exemplars": [
+        "The EIA was approved so the environment is safe. Approval is not outcome evidence.",
+        "The statutory 30-day public-comment stage provides a route for scrutiny, but the quality of baseline data, enforceable mitigation and follow-up monitoring determine whether predicted impacts are adequately addressed."
+      ],
+      "id": "hl-period-088",
+      "reference": [
+        "7.1.14",
+        "7.1.15"
+      ],
+      "checked": "2026-12-13"
+    },
+    {
+      "period": 93,
+      "title": "Nuclear energy in comparative electricity systems",
+      "source": "https://www.iea.org/reports/global-energy-review-2025/electricity",
+      "date": "IEA Global Energy Review 2025, generation data for 2024",
+      "kind": "Reported electricity generation shares",
+      "unit": "% of electricity generation",
+      "rows": [
+        [
+          "Nuclear share globally",
+          9
+        ],
+        [
+          "Nuclear share in United States",
+          18
+        ]
+      ],
+      "context": "The IEA's 2025 review reports nuclear power supplied 9% of global electricity in 2024 and 18% in the United States. The US electricity mix also included renewables (23%), coal (16%) and natural gas (over 40%). These are generation shares, not installed capacity or shares of total energy consumption.",
+      "diagram": [
+        "Nuclear fission releases heat",
+        "Steam drives turbine",
+        "Generator produces electricity",
+        "Grid supplies demand",
+        "Fuel cycle and waste management"
+      ],
+      "objective": "Compare nuclear electricity contributions and evaluate nuclear power using consistent energy-system criteria.",
+      "terms": [
+        "Nuclear fission — splitting of heavy atomic nuclei with energy release.",
+        "Capacity factor — actual generation divided by theoretical maximum generation over a period.",
+        "Lifecycle emissions — emissions across construction, operation, fuel supply and end-of-life stages."
+      ],
+      "starter": "Can a technology supply reliable low-carbon electricity while creating other environmental risks?",
+      "acquire": "Fission releases energy as heat, which generates steam and drives turbines. Nuclear stations generally provide firm generation with low operational carbon emissions, but construction, uranium supply, long-lived radioactive waste, safety and decommissioning involve costs and governance. Generation share differs from capacity and from whole-economy energy share.",
+      "investigate": "Calculate the percentage-point difference and the ratio of US to global nuclear shares. Explain why these percentages cannot establish actual generation in TWh. Compare the US shares of nuclear, renewables and coal using the reported 2024 mix; avoid inventing a precise gas share.",
+      "apply": "Create a decision matrix for nuclear, wind/solar with flexibility and fossil-fuel generation. Use reliability, lifecycle emissions, waste, safety, land, cost and timing as criteria. Explain which actual additional data are required for a country-specific decision.",
+      "plenary": "Explain why low operational emissions do not imply zero lifecycle impacts.",
+      "questions": [
+        [
+          "Paper 1-style",
+          "Calculate the difference between US and global nuclear electricity shares in 2024. [2]",
+          2,
+          "18−9 = 9 percentage points."
+        ],
+        [
+          "Paper 2 A-style",
+          "Explain two advantages and two limitations of nuclear electricity. [4]",
+          4,
+          "Possible advantages: firm output and low operational greenhouse-gas emissions. Limitations: radioactive waste, capital and construction requirements, accident risk or fuel supply. Credit distinct accurate points."
+        ],
+        [
+          "Paper 2 B-style",
+          "Evaluate nuclear power as part of a low-carbon energy transition. [9]",
+          9,
+          "Compare lifecycle emissions, firm generation, system flexibility, waste, safety, cost, timescale and public acceptance. Use IEA shares without inferring cost or emissions outcomes from shares alone; justify a context-dependent mix."
+        ]
+      ],
+      "exemplars": [
+        "Nuclear is completely clean. This ignores lifecycle impacts and waste.",
+        "Nuclear provided 18% of US electricity in 2024 compared with 9% globally. It can supply firm low-carbon generation, but a decision requires lifecycle evidence, costs, waste arrangements and comparison with renewable-based alternatives."
+      ],
+      "id": "hl-period-093",
+      "reference": [
+        "7.2.9"
       ],
       "checked": "2026-12-13"
     },
