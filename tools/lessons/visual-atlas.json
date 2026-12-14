@@ -1636,6 +1636,880 @@
           "Vegetated margin"
         ]
       ]
+    },
+    {
+      "id": "waterfall-retreat",
+      "topic": "g-a",
+      "title": "Waterfall retreat and gorge formation",
+      "kind": "cross-section",
+      "explanation": "Where resistant rock overlies less resistant rock, differential erosion may create a step. Abrasion and hydraulic action deepen a plunge pool and undercut the weaker layer. Unsupported rock may collapse; repeated retreat forms a gorge.",
+      "question": "Explain how waterfall retreat can form a gorge. [4]",
+      "guidance": "Credit weaker rock erosion, undercutting, collapse of overhanging resistant rock and repeated upstream retreat. Rock structure and flow modify the process.",
+      "shapes": [
+        [
+          "path",
+          "M 20 85 L 315 85 L 315 133 L 245 133 L 245 265 L 610 265 L 610 315 L 20 315 Z",
+          "soil"
+        ],
+        [
+          "rect",
+          20,
+          64,
+          295,
+          26,
+          "slab"
+        ],
+        [
+          "path",
+          "M 20 40 L 330 40 L 330 223 Q 350 245 610 240 L 610 265 L 300 265 Q 262 245 300 225 L 300 65 L 20 65 Z",
+          "water"
+        ],
+        [
+          "arrow",
+          140,
+          26,
+          265,
+          26
+        ],
+        [
+          "arrow",
+          348,
+          110,
+          348,
+          213
+        ],
+        [
+          "arrow",
+          275,
+          172,
+          250,
+          172
+        ],
+        [
+          "arrow",
+          200,
+          110,
+          150,
+          110
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          110,
+          150,
+          76,
+          "Resistant cap rock"
+        ],
+        [
+          20,
+          210,
+          185,
+          210,
+          "Less resistant layer"
+        ],
+        [
+          420,
+          205,
+          315,
+          245,
+          "Plunge pool"
+        ],
+        [
+          405,
+          130,
+          250,
+          150,
+          "Undercutting"
+        ],
+        [
+          85,
+          17,
+          173,
+          110,
+          "Retreat upstream"
+        ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "Option A.1"
+        ],
+        "guide": "Geography guide (first assessment 2019), p.28",
+        "note": "Waterfall formation and fluvial erosion; supplementary explanation, not full coverage of the section.",
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "longshore-drift",
+      "topic": "g-b",
+      "title": "Longshore drift and spit development",
+      "kind": "plan",
+      "explanation": "Oblique wave approach moves sediment along a shore through swash and backwash. Where a coastline changes direction or crosses a river mouth, sediment can accumulate as a spit. Recurved ends may reflect changing wind and wave direction.",
+      "question": "Explain the formation of a spit. [4]",
+      "guidance": "Oblique waves produce alongshore sediment movement; material is transported by littoral drift; reduced transport capacity near a change in coastline permits deposition; accumulation extends into water. Local supply and currents matter.",
+      "shapes": [
+        [
+          "rect",
+          15,
+          15,
+          610,
+          300,
+          "water"
+        ],
+        [
+          "path",
+          "M 15 15 L 625 15 L 625 70 L 465 70 L 365 100 L 15 120 Z",
+          "land"
+        ],
+        [
+          "path",
+          "M 15 120 L 350 101 Q 460 124 530 155 Q 555 163 540 137 L 565 142 Q 592 181 548 185 Q 450 163 350 127 L 15 148 Z",
+          "sand"
+        ],
+        [
+          "arrow",
+          110,
+          235,
+          170,
+          155
+        ],
+        [
+          "arrow",
+          235,
+          245,
+          295,
+          160
+        ],
+        [
+          "arrow",
+          185,
+          158,
+          248,
+          172
+        ],
+        [
+          "arrow",
+          350,
+          150,
+          452,
+          163
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          28,
+          150,
+          82,
+          "Land"
+        ],
+        [
+          20,
+          305,
+          155,
+          201,
+          "Oblique wave approach"
+        ],
+        [
+          220,
+          215,
+          235,
+          165,
+          "Alongshore transport"
+        ],
+        [
+          480,
+          210,
+          540,
+          164,
+          "Spit and recurved end"
+        ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "Option B.2"
+        ],
+        "guide": "Geography guide (first assessment 2019), p.30",
+        "note": "Littoral drift and depositional coastal landforms; supplementary illustration.",
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "glacial-valley",
+      "topic": "g-c",
+      "title": "Glacial erosion and a U-shaped valley",
+      "kind": "cross-section",
+      "explanation": "A valley glacier can widen and deepen a pre-existing valley through abrasion and plucking. After ice retreat, steep sides and a broad floor may remain. Tributary glaciers can leave hanging valleys when their erosion differs from the main glacier.",
+      "question": "Explain how a glacier modifies a former river valley. [4]",
+      "guidance": "Ice moves under gravity; debris abrades bed and sides; plucking removes blocks; sustained erosion widens/deepens valley relative to river incision.",
+      "shapes": [
+        [
+          "path",
+          "M 15 40 L 140 70 L 220 225 Q 320 280 420 225 L 500 70 L 625 40 L 625 315 L 15 315 Z",
+          "land"
+        ],
+        [
+          "path",
+          "M 145 75 L 240 155 Q 320 175 480 75 L 420 225 Q 320 280 220 225 Z",
+          "ice"
+        ],
+        [
+          "path",
+          "M 160 60 L 320 265 L 480 60",
+          "line"
+        ],
+        [
+          "arrow",
+          260,
+          190,
+          224,
+          220
+        ],
+        [
+          "arrow",
+          380,
+          190,
+          416,
+          220
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          25,
+          145,
+          78,
+          "Steep valley sides"
+        ],
+        [
+          25,
+          290,
+          320,
+          252,
+          "Broad glacial floor"
+        ],
+        [
+          420,
+          130,
+          365,
+          170,
+          "Former ice"
+        ],
+        [
+          470,
+          300,
+          320,
+          265,
+          "Earlier V profile (conceptual)"
+        ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "Option C.2"
+        ],
+        "guide": "Geography guide (first assessment 2019), p.32",
+        "note": "Glacial erosion and troughs; one of several required landscapes.",
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "transform-boundary",
+      "topic": "g-d",
+      "title": "Transform plate boundary",
+      "kind": "plan",
+      "explanation": "Plates slide past each other along a transform boundary. Friction can lock sections while plate motion accumulates elastic strain. Fault slip releases strain and produces seismic waves. This plan view is conceptual.",
+      "question": "Explain why earthquakes occur at transform boundaries. [4]",
+      "guidance": "Relative motion, frictional locking, elastic strain accumulation, sudden fault slip and release of seismic energy. No requirement for subduction or volcanism.",
+      "shapes": [
+        [
+          "rect",
+          15,
+          30,
+          300,
+          280,
+          "sand"
+        ],
+        [
+          "rect",
+          325,
+          30,
+          300,
+          280,
+          "land"
+        ],
+        [
+          "line",
+          320,
+          20,
+          320,
+          320
+        ],
+        [
+          "line",
+          45,
+          160,
+          320,
+          160
+        ],
+        [
+          "line",
+          320,
+          200,
+          600,
+          200
+        ],
+        [
+          "arrow",
+          200,
+          225,
+          200,
+          110
+        ],
+        [
+          "arrow",
+          435,
+          105,
+          435,
+          230
+        ],
+        [
+          "circle",
+          320,
+          180,
+          8,
+          "red"
+        ]
+      ],
+      "labels": [
+        [
+          25,
+          45,
+          200,
+          110,
+          "Plate motion"
+        ],
+        [
+          480,
+          55,
+          435,
+          150,
+          "Opposing plate motion"
+        ],
+        [
+          25,
+          290,
+          320,
+          180,
+          "Fault slip / earthquake"
+        ],
+        [
+          390,
+          315,
+          320,
+          200,
+          "Offset marker"
+        ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "Option D.1"
+        ],
+        "guide": "Geography guide (first assessment 2019), p.34",
+        "note": "Earthquakes related to plate-margin motion; does not cover earthquake wave types or secondary hazards.",
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "succession-trajectory",
+      "topic": "e-2",
+      "title": "Succession: changing community and biomass",
+      "kind": "graph",
+      "explanation": "Succession describes changing community composition following colonisation or disturbance. Pioneer species modify conditions; subsequent species establish or replace earlier ones. Biomass may increase but trajectories vary; disturbance can redirect change.",
+      "question": "Explain why species composition changes during succession. [4]",
+      "guidance": "Colonisers alter substrate, organic matter and microclimate; new species establish; competition and facilitation change relative abundance; disturbance and environmental conditions modify the trajectory.",
+      "shapes": [
+        [
+          "line",
+          70,
+          275,
+          605,
+          275
+        ],
+        [
+          "line",
+          70,
+          275,
+          70,
+          30
+        ],
+        [
+          "path",
+          "M 75 250 Q 160 150 250 160 T 420 245 L 595 265",
+          "bluecurve"
+        ],
+        [
+          "path",
+          "M 75 270 Q 220 265 310 150 T 595 195",
+          "greencurve"
+        ],
+        [
+          "path",
+          "M 75 270 Q 260 260 400 80 Q 495 36 595 48",
+          "curve"
+        ],
+        [
+          "arrow",
+          440,
+          290,
+          585,
+          290
+        ]
+      ],
+      "labels": [
+        [
+          85,
+          55,
+          185,
+          157,
+          "Early colonisers"
+        ],
+        [
+          315,
+          115,
+          365,
+          142,
+          "Later community"
+        ],
+        [
+          420,
+          20,
+          510,
+          47,
+          "Possible biomass trajectory"
+        ],
+        [
+          345,
+          315,
+          560,
+          290,
+          "Time after disturbance"
+        ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "2.5.3",
+          "2.5.4",
+          "2.5.7"
+        ],
+        "guide": "ESS guide (first assessment 2026), pp.53–54",
+        "note": "Conceptual community and biomass changes; does not cover all succession processes or required examples.",
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "eutrophication",
+      "topic": "e-4",
+      "title": "Nutrient enrichment and oxygen depletion",
+      "kind": "cross-section",
+      "explanation": "Nutrient inputs can stimulate algal growth in suitable conditions. Dead organic material sinks and decomposers consume dissolved oxygen. Restricted mixing can intensify oxygen depletion, affecting sensitive organisms.",
+      "question": "Explain how fertiliser runoff may cause hypoxia. [4]",
+      "guidance": "Nutrient runoff increases production; organic matter dies and decomposes; microbial respiration raises oxygen demand; consumption can exceed replenishment, reducing dissolved oxygen.",
+      "shapes": [
+        [
+          "rect",
+          15,
+          20,
+          610,
+          60,
+          "land"
+        ],
+        [
+          "rect",
+          15,
+          80,
+          610,
+          225,
+          "water"
+        ],
+        [
+          "rect",
+          15,
+          230,
+          610,
+          75,
+          "ice"
+        ],
+        [
+          "path",
+          "M 15 80 Q 100 48 200 80 L 200 105 L 15 105 Z",
+          "green"
+        ],
+        [
+          "arrow",
+          100,
+          52,
+          190,
+          95
+        ],
+        [
+          "circle",
+          270,
+          100,
+          9,
+          "green"
+        ],
+        [
+          "circle",
+          320,
+          105,
+          9,
+          "green"
+        ],
+        [
+          "circle",
+          370,
+          100,
+          9,
+          "green"
+        ],
+        [
+          "circle",
+          420,
+          105,
+          9,
+          "green"
+        ],
+        [
+          "arrow",
+          340,
+          125,
+          340,
+          235
+        ],
+        [
+          "circle",
+          320,
+          245,
+          9,
+          "soil"
+        ],
+        [
+          "circle",
+          365,
+          255,
+          9,
+          "soil"
+        ],
+        [
+          "arrow",
+          450,
+          155,
+          450,
+          235
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          15,
+          100,
+          52,
+          "Nutrient runoff"
+        ],
+        [
+          245,
+          65,
+          340,
+          100,
+          "Algal growth"
+        ],
+        [
+          20,
+          210,
+          340,
+          195,
+          "Sinking organic matter"
+        ],
+        [
+          470,
+          285,
+          365,
+          255,
+          "Microbial respiration"
+        ],
+        [
+          20,
+          325,
+          450,
+          245,
+          "Low oxygen at depth"
+        ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "4.4.5",
+          "4.4.6"
+        ],
+        "guide": "ESS guide (first assessment 2026), pp.70–71",
+        "note": "Nutrient limitation, bloom and oxygen-demand pathway; a separate feedback model and management detail are still required.",
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "water-treatment",
+      "topic": "e-4",
+      "title": "Wastewater treatment stages",
+      "kind": "system",
+      "explanation": "Primary treatment removes settleable solids; biological secondary treatment reduces biodegradable organic matter; advanced treatment can target nutrients and other residual pollutants. Disinfection targets pathogens where required. Plant design varies.",
+      "question": "Explain how secondary and advanced treatment address different pollutants. [4]",
+      "guidance": "Microbes metabolise biodegradable organics, reducing oxygen demand; advanced processes may remove nitrogen or phosphorus through specific biological or chemical mechanisms. Credit distinct targets and processes.",
+      "shapes": [
+        [
+          "rect",
+          20,
+          100,
+          125,
+          105,
+          "soil"
+        ],
+        [
+          "rect",
+          180,
+          100,
+          125,
+          105,
+          "water"
+        ],
+        [
+          "rect",
+          340,
+          100,
+          125,
+          105,
+          "green"
+        ],
+        [
+          "rect",
+          500,
+          100,
+          125,
+          105,
+          "pale"
+        ],
+        [
+          "arrow",
+          145,
+          150,
+          180,
+          150
+        ],
+        [
+          "arrow",
+          305,
+          150,
+          340,
+          150
+        ],
+        [
+          "arrow",
+          465,
+          150,
+          500,
+          150
+        ],
+        [
+          "arrow",
+          80,
+          205,
+          80,
+          265
+        ],
+        [
+          "arrow",
+          240,
+          205,
+          240,
+          265
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          75,
+          80,
+          135,
+          "Primary settling"
+        ],
+        [
+          175,
+          75,
+          240,
+          135,
+          "Biological treatment"
+        ],
+        [
+          335,
+          75,
+          400,
+          135,
+          "Advanced removal"
+        ],
+        [
+          505,
+          75,
+          560,
+          135,
+          "Disinfection if needed"
+        ],
+        [
+          20,
+          300,
+          80,
+          265,
+          "Sludge management"
+        ],
+        [
+          185,
+          300,
+          240,
+          265,
+          "Excess biomass"
+        ]
+      ],
+      "level": "HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "4.4.12"
+        ],
+        "guide": "ESS guide (first assessment 2026), p.71",
+        "note": "Specific wastewater treatment stages are HL; SL students encounter pollutant management more generally in 4.4.8.",
+        "checked": "2026-12-14"
+      }
+    },
+    {
+      "id": "climate-feedback",
+      "topic": "e-6",
+      "title": "Ice–albedo reinforcing feedback",
+      "kind": "system",
+      "explanation": "An initial warming reduces snow and ice cover. The exposed surface is often darker, so albedo falls and more shortwave radiation is absorbed. The extra absorbed energy reinforces the initial warming. Other feedbacks and forcings influence the net response.",
+      "question": "Explain why this is a positive feedback. [4]",
+      "guidance": "Initial warming reduces reflective ice; lower albedo reduces reflected shortwave; absorbed energy increases; further warming reinforces original disturbance. Positive refers to amplification, not benefit.",
+      "shapes": [
+        [
+          "rect",
+          245,
+          25,
+          150,
+          60,
+          "rust"
+        ],
+        [
+          "rect",
+          455,
+          135,
+          150,
+          60,
+          "ice"
+        ],
+        [
+          "rect",
+          245,
+          255,
+          150,
+          60,
+          "blue"
+        ],
+        [
+          "rect",
+          35,
+          135,
+          150,
+          60,
+          "sand"
+        ],
+        [
+          "arrow",
+          395,
+          55,
+          515,
+          135
+        ],
+        [
+          "arrow",
+          515,
+          195,
+          395,
+          280
+        ],
+        [
+          "arrow",
+          245,
+          280,
+          125,
+          195
+        ],
+        [
+          "arrow",
+          125,
+          135,
+          245,
+          55
+        ]
+      ],
+      "labels": [
+        [
+          263,
+          55,
+          320,
+          55,
+          "Warming"
+        ],
+        [
+          490,
+          165,
+          530,
+          165,
+          "Ice loss"
+        ],
+        [
+          263,
+          285,
+          320,
+          285,
+          "Lower albedo"
+        ],
+        [
+          42,
+          165,
+          110,
+          165,
+          "More absorption"
+        ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "1.2.10",
+          "6.2.7"
+        ],
+        "guide": "ESS guide (first assessment 2026), pp.34,81–82",
+        "note": "A single positive feedback example; does not cover all greenhouse forcing or climate feedback mechanisms.",
+        "checked": "2026-12-14"
+      }
     }
   ]
 }
