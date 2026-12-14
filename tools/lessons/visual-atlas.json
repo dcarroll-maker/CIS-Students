@@ -332,9 +332,9 @@
     {
       "id": "age-pyramid",
       "topic": "g-pop",
-      "title": "Contrasting population age structure",
+      "title": "Illustrative youthful population pyramid",
       "kind": "graph",
-      "explanation": "Bars show illustrative relative age shares by sex, not actual census data. A wide base suggests a larger young cohort, whereas a narrow base and wider older cohorts suggest an ageing structure. Migration and cohort events can alter shape.",
+      "explanation": "Age bands increase upwards; blue and purple bars represent two sex groups in a stylised youthful population, not census observations. A wide base reflects relatively larger young cohorts. Migration, mortality and cohort events also alter the shape.",
       "question": "Explain two implications of a relatively large older population. [4]",
       "guidance": "Greater demand for health and care services; changing labour supply and pension financing; accept linked mechanisms and qualification that age does not equal economic dependence.",
       "shapes": [
@@ -355,88 +355,8 @@
         ],
         [
           "rect",
-          286,
-          270,
-          34,
-          25,
-          "blue"
-        ],
-        [
-          "rect",
-          320,
-          270,
-          38,
-          25,
-          "purple"
-        ],
-        [
-          "rect",
-          274,
-          255,
-          46,
-          25,
-          "blue"
-        ],
-        [
-          "rect",
-          320,
-          255,
-          50,
-          25,
-          "purple"
-        ],
-        [
-          "rect",
-          260,
-          240,
-          60,
-          25,
-          "blue"
-        ],
-        [
-          "rect",
-          320,
-          240,
-          64,
-          25,
-          "purple"
-        ],
-        [
-          "rect",
-          243,
-          220,
-          77,
-          25,
-          "blue"
-        ],
-        [
-          "rect",
-          320,
-          220,
-          81,
-          25,
-          "purple"
-        ],
-        [
-          "rect",
-          225,
-          196,
-          95,
-          25,
-          "blue"
-        ],
-        [
-          "rect",
-          320,
-          196,
-          99,
-          25,
-          "purple"
-        ],
-        [
-          "rect",
           204,
-          180,
+          270,
           116,
           25,
           "blue"
@@ -444,30 +364,110 @@
         [
           "rect",
           320,
-          180,
+          270,
           120,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          225,
+          230,
+          95,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          230,
+          99,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          243,
+          190,
+          77,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          190,
+          81,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          260,
+          150,
+          60,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          150,
+          64,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          274,
+          110,
+          46,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          110,
+          50,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          286,
+          70,
+          34,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          70,
+          38,
           25,
           "purple"
         ]
       ],
       "labels": [
         [
-          25,
+          20,
           50,
-          255,
-          190,
-          "Larger younger cohort"
+          290,
+          80,
+          "Smaller older cohort"
         ],
         [
           405,
           40,
-          348,
-          280,
-          "Smaller older cohort"
+          360,
+          275,
+          "Larger younger cohort"
         ],
         [
-          25,
-          315,
+          20,
+          325,
           320,
           305,
           "Population share by age / sex"
@@ -479,7 +479,7 @@
       "topic": "g-a",
       "title": "Storm hydrograph and lag time",
       "kind": "graph",
-      "explanation": "A conceptual discharge response rises after rainfall and then recedes. Lag time is the interval from peak rainfall to peak discharge. The example is not calibrated to a catchment.",
+      "explanation": "A conceptual discharge response rises after rainfall and then recedes. Lag time is the interval from peak rainfall to peak discharge. The example is not calibrated to a catchment. Rainfall bars and the discharge curve use different conceptual vertical scales; compare timing, not their heights.",
       "question": "Explain how impermeable surfaces may change the hydrograph. [4]",
       "guidance": "Less infiltration; more rapid surface runoff; shorter lag; higher peak where other factors are held constant.",
       "shapes": [
