@@ -1698,9 +1698,13 @@
       "type": "Diagrams",
       "href": "tools/lessons/knowledge-library.html?area=visual&id=waterfall-retreat&subject=geography#klDetail",
       "source": "Original CIS conceptual schematic",
-      "purpose": "Annotated explanation, unlabelled practice and SVG download",
+      "purpose": "Annotated explanation, unlabelled practice and SVG download · Waterfall formation and fluvial erosion; supplementary explanation, not full coverage of the section.",
       "date": "",
-      "status": "Conceptual, not measured"
+      "status": "Conceptual, not measured",
+      "references": [
+        "Option A.1"
+      ],
+      "mappingStatus": "Resource link checked against guide"
     },
     {
       "id": "visual-longshore-drift",
@@ -1711,9 +1715,13 @@
       "type": "Diagrams",
       "href": "tools/lessons/knowledge-library.html?area=visual&id=longshore-drift&subject=geography#klDetail",
       "source": "Original CIS conceptual schematic",
-      "purpose": "Annotated explanation, unlabelled practice and SVG download",
+      "purpose": "Annotated explanation, unlabelled practice and SVG download · Littoral drift and depositional coastal landforms; supplementary illustration.",
       "date": "",
-      "status": "Conceptual, not measured"
+      "status": "Conceptual, not measured",
+      "references": [
+        "Option B.2"
+      ],
+      "mappingStatus": "Resource link checked against guide"
     },
     {
       "id": "visual-glacial-valley",
@@ -1724,9 +1732,13 @@
       "type": "Diagrams",
       "href": "tools/lessons/knowledge-library.html?area=visual&id=glacial-valley&subject=geography#klDetail",
       "source": "Original CIS conceptual schematic",
-      "purpose": "Annotated explanation, unlabelled practice and SVG download",
+      "purpose": "Annotated explanation, unlabelled practice and SVG download · Glacial erosion and troughs; one of several required landscapes.",
       "date": "",
-      "status": "Conceptual, not measured"
+      "status": "Conceptual, not measured",
+      "references": [
+        "Option C.2"
+      ],
+      "mappingStatus": "Resource link checked against guide"
     },
     {
       "id": "visual-transform-boundary",
@@ -1737,9 +1749,13 @@
       "type": "Diagrams",
       "href": "tools/lessons/knowledge-library.html?area=visual&id=transform-boundary&subject=geography#klDetail",
       "source": "Original CIS conceptual schematic",
-      "purpose": "Annotated explanation, unlabelled practice and SVG download",
+      "purpose": "Annotated explanation, unlabelled practice and SVG download · Earthquakes related to plate-margin motion; does not cover earthquake wave types or secondary hazards.",
       "date": "",
-      "status": "Conceptual, not measured"
+      "status": "Conceptual, not measured",
+      "references": [
+        "Option D.1"
+      ],
+      "mappingStatus": "Resource link checked against guide"
     },
     {
       "id": "visual-succession-trajectory",
@@ -1750,9 +1766,15 @@
       "type": "Diagrams",
       "href": "tools/lessons/knowledge-library.html?area=visual&id=succession-trajectory&subject=ess#klDetail",
       "source": "Original CIS conceptual schematic",
-      "purpose": "Annotated explanation, unlabelled practice and SVG download",
+      "purpose": "Annotated explanation, unlabelled practice and SVG download · Conceptual community and biomass changes; does not cover all succession processes or required examples.",
       "date": "",
-      "status": "Conceptual, not measured"
+      "status": "Conceptual, not measured",
+      "references": [
+        "2.5.3",
+        "2.5.4",
+        "2.5.7"
+      ],
+      "mappingStatus": "Resource link checked against guide"
     },
     {
       "id": "visual-eutrophication",
@@ -1763,22 +1785,31 @@
       "type": "Diagrams",
       "href": "tools/lessons/knowledge-library.html?area=visual&id=eutrophication&subject=ess#klDetail",
       "source": "Original CIS conceptual schematic",
-      "purpose": "Annotated explanation, unlabelled practice and SVG download",
+      "purpose": "Annotated explanation, unlabelled practice and SVG download · Nutrient limitation, bloom and oxygen-demand pathway; a separate feedback model and management detail are still required.",
       "date": "",
-      "status": "Conceptual, not measured"
+      "status": "Conceptual, not measured",
+      "references": [
+        "4.4.5",
+        "4.4.6"
+      ],
+      "mappingStatus": "Resource link checked against guide"
     },
     {
       "id": "visual-water-treatment",
       "title": "Wastewater treatment stages",
       "subject": "ess",
-      "level": "SL/HL",
+      "level": "HL",
       "topic": "e-4",
       "type": "Diagrams",
       "href": "tools/lessons/knowledge-library.html?area=visual&id=water-treatment&subject=ess#klDetail",
       "source": "Original CIS conceptual schematic",
-      "purpose": "Annotated explanation, unlabelled practice and SVG download",
+      "purpose": "Annotated explanation, unlabelled practice and SVG download · Specific wastewater treatment stages are HL; SL students encounter pollutant management more generally in 4.4.8.",
       "date": "",
-      "status": "Conceptual, not measured"
+      "status": "Conceptual, not measured",
+      "references": [
+        "4.4.12"
+      ],
+      "mappingStatus": "Resource link checked against guide"
     },
     {
       "id": "visual-climate-feedback",
@@ -1789,9 +1820,14 @@
       "type": "Diagrams",
       "href": "tools/lessons/knowledge-library.html?area=visual&id=climate-feedback&subject=ess#klDetail",
       "source": "Original CIS conceptual schematic",
-      "purpose": "Annotated explanation, unlabelled practice and SVG download",
+      "purpose": "Annotated explanation, unlabelled practice and SVG download · A single positive feedback example; does not cover all greenhouse forcing or climate feedback mechanisms.",
       "date": "",
-      "status": "Conceptual, not measured"
+      "status": "Conceptual, not measured",
+      "references": [
+        "1.2.10",
+        "6.2.7"
+      ],
+      "mappingStatus": "Resource link checked against guide"
     },
     {
       "id": "research-noaa-mlo-co2",
