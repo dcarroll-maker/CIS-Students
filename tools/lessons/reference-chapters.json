@@ -585,8 +585,8 @@
           ]
         }
       ],
-      "formula": "pH activity ratio for a decline d = 10^d (cross-topic chemistry)",
-      "worked": "Illustrative: a 0.1 unit decrease multiplies H⁺ activity by about 1.26; relevant to CO₂-driven ocean acidification, not ozone chemistry.",
+      "formula": "Absorbed shortwave radiation = incoming shortwave × (1 − albedo)",
+      "worked": "Illustrative: 340 W/m² × (1−0.30) = 238 W/m²; a simplified global energy-balance calculation, not a local measurement.",
       "question": "Explain why ozone recovery may lag after restrictions on ozone-depleting substances.",
       "guidance": "Long atmospheric lifetimes and stored substances sustain halogen loading; catalytic destruction continues while concentrations decline.",
       "caution": "HL: write balanced ozone reactions; distinguish radiative forcing, feedback, scenario and prediction."
