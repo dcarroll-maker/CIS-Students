@@ -1114,6 +1114,59 @@
       "source": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/sections/DLM6831487/",
       "task": "Distinguish legal personhood from ethical moral standing and evaluate one implication for river governance.",
       "guidance": "Legal personhood creates rights, powers, duties and representation under a jurisdiction; moral standing concerns ethical consideration. Evaluate participation and institutional capacity using implementation evidence."
+    },
+    {
+      "id": "chesapeake-tmdl",
+      "title": "Chesapeake Bay: nutrient load governance",
+      "topics": [
+        "g-a",
+        "e-4",
+        "e-law"
+      ],
+      "place": "Eastern United States",
+      "date": "EPA TMDL established 29 December 2010",
+      "kind": "Statutory annual nutrient load limits, not observations",
+      "unit": "million lb/year",
+      "rows": [
+        [
+          "Nitrogen limit",
+          185.9
+        ],
+        [
+          "Phosphorus limit",
+          12.5
+        ]
+      ],
+      "evidence": "EPA established a catchment-wide TMDL for nitrogen, phosphorus and sediment across six states and the District of Columbia. The nutrient limits specify permissible loading to achieve water-quality standards; they are not measured actual loads.",
+      "reasoning": "Nutrients from agriculture, wastewater and other sources reach the bay; algal production and decomposition can increase oxygen consumption. Catchment-wide limits coordinate management across jurisdictions.",
+      "stakeholders": "Farmers, wastewater utilities, state governments, EPA, fishers and coastal communities.",
+      "management": "Compare wastewater upgrading, farm nutrient management, implementation plans and verification of actual loads and dissolved oxygen.",
+      "limit": "Limits for different substances do not measure their relative ecological harm; compare each pollutant against its own targets and observed trend. Sediment limit uses different magnitude and is not included in this extract.",
+      "source": "https://www.epa.gov/chesapeake-bay-tmdl/chesapeake-bay-tmdl-fact-sheet",
+      "task": "Explain why two years of observed nutrient loads below the specified limits would not alone establish full ecological recovery.",
+      "guidance": "Legacy nutrients, time lags, weather and spatial variation affect response; dissolved oxygen, habitats and biological indicators must be monitored. Distinguish load compliance from ecological condition."
+    },
+    {
+      "id": "room-for-river-nl",
+      "title": "Netherlands: Room for the River",
+      "topics": [
+        "g-a",
+        "g-climate",
+        "g-risk"
+      ],
+      "place": "Netherlands, Rhine–Meuse system",
+      "date": "Rijkswaterstaat programme account, consulted December 2026",
+      "kind": "Documented flood-management approach",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "Rijkswaterstaat describes river-widening measures under Room for the River and Meuse Works, with local participation in choosing measures and locations.",
+      "reasoning": "Increasing space for high river flows can reduce water levels for a given discharge at selected locations. Floodplain modifications can change conveyance, storage, habitat and land use.",
+      "stakeholders": "Residents, farmers, river authorities, planners and downstream settlements.",
+      "management": "Compare dike relocation, floodplain lowering and river widening with conventional defences, warning systems and land-use controls.",
+      "limit": "Programme description does not establish a uniform numerical reduction in risk. Compare design water levels, observed performance, costs, relocated uses and residual exposure at individual sites.",
+      "source": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/room-for-the-river",
+      "task": "Explain one hydraulic benefit and one social trade-off of giving rivers more space.",
+      "guidance": "Greater conveyance and/or storage can lower water levels or attenuate peak flow, depending on design. Land requirements may affect farming or housing, so participation and fair compensation matter."
     }
   ]
 }
