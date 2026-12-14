@@ -1,0 +1,203 @@
+{
+  "schema": 1,
+  "scope": "Original constructed extended responses, not actual student scripts, official IB exemplars or awarded marks. Paragraph annotations explain argument quality, evidence, causal reasoning, limitations and possible improvements.",
+  "records": [
+    {
+      "id": "flood-management",
+      "questionId": "resource-g-a-evaluate",
+      "title": "Catchment management and downstream flood risk",
+      "cases": [
+        "room-for-river-nl",
+        "aral-water-balance"
+      ],
+      "focus": "Compare measures by their ability to lower hazard, reduce exposure and manage upstream–downstream trade-offs. Do not equate flood discharge with damage.",
+      "paragraphs": [
+        {
+          "text": "Catchment management can reduce downstream flood risk by changing the timing and volume of runoff and by reducing the exposure of people and property. Its effectiveness depends on the type of flood, the scale of the catchment and whether measures are maintained. It is therefore more useful to compare measures against specific risk mechanisms than to assume that all natural measures are preferable to engineering.",
+          "annotation": "Establishes an evaluative criterion, distinguishes hazard from exposure and gives the argument a geographical scale."
+        },
+        {
+          "text": "Increasing infiltration and temporary storage can attenuate a storm hydrograph. Vegetation intercepts rainfall, permeable soils allow water to enter storage, and connected floodplains can store water before it reaches downstream settlements. This may lower peak discharge and increase lag time, although effects depend on antecedent saturation and the spatial extent of the intervention. During a prolonged storm, soil and storage capacity can become exhausted.",
+          "annotation": "Develops a causal chain and qualifies it with conditions. Avoid claiming that afforestation always prevents flooding."
+        },
+        {
+          "text": "In the Netherlands, Room for the River uses river widening and other measures that provide more space for high flows. Giving water more conveyance space can reduce water levels for a given discharge, unlike a defence that simply confines flow. Rijkswaterstaat also describes local participation in choosing measures. However, widening may require changes to land use and compensation, and its effectiveness must be evaluated using site-specific design and monitoring rather than a programme name alone.",
+          "annotation": "Named evidence supports a comparison of hydraulic benefit and social trade-off. The distinction between water level and discharge is important."
+        },
+        {
+          "text": "Conventional flood walls and levees can protect dense settlements where there is limited space for floodplain restoration. Their advantage is concentrated protection to a specified design standard. Nevertheless, they can transfer risk, encourage development behind defences and fail or be overtopped in extreme events. Zoning, warning and insurance can reduce exposure and losses without necessarily reducing the flood peak.",
+          "annotation": "Compares alternatives using common criteria and distinguishes risk reduction from hydraulic change."
+        },
+        {
+          "text": "Overall, an integrated catchment approach is most defensible: distributed storage and infiltration where they have a measurable effect, space for high flows where feasible, and targeted engineering and preparedness for vulnerable settlements. The balance depends on the magnitude of the design event, the value and distribution of exposed assets and upstream–downstream cooperation. Risk cannot be eliminated, so monitoring and residual-risk planning are essential.",
+          "annotation": "Provides a qualified judgement tied to the question, not a generic summary. Stronger still with quantitative performance from two contrasting catchments."
+        }
+      ],
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+    },
+    {
+      "id": "climate-adaptation",
+      "questionId": "resource-g-climate-evaluate",
+      "title": "Adaptation to climate-related flooding",
+      "cases": [
+        "bangladesh-evacuation-amphan",
+        "room-for-river-nl"
+      ],
+      "focus": "Compare how strategies reduce exposure, vulnerability or the physical flood hazard; weigh costs, equity, maintenance and residual risk.",
+      "paragraphs": [
+        {
+          "text": "Flood adaptation aims to reduce losses as climate-related hazards interact with exposure and vulnerability. Different measures address different components of risk, so their effectiveness depends on the type of flooding, available finance, settlement patterns and institutional capacity.",
+          "annotation": "Defines adaptation and sets a framework for evaluation rather than listing strategies."
+        },
+        {
+          "text": "In Bangladesh, the World Bank reported that around 2.4 million people were moved to safety as Cyclone Amphan approached in May 2020. Forecasting, warning networks, evacuation and shelters can reduce exposure before a storm surge arrives. These are valuable measures where permanent protection of every household is unrealistic. Yet an evacuation count cannot establish how many lives were saved; shelter accessibility, warning lead times, hazard intensity and the losses of those remaining exposed are needed to judge outcomes.",
+          "annotation": "Accurate named and dated evidence followed by a limitation. The number is not presented as an avoided-death estimate."
+        },
+        {
+          "text": "Physical measures such as raised embankments and river widening can reduce the probability of inundation or water levels for a given event. In the Netherlands, Room for the River illustrates how adaptation can combine flood management with changing land use and participation. The approach requires available land and agreement over competing uses. Where poorer households bear displacement costs while better-protected areas gain benefits, adaptation can redistribute rather than resolve vulnerability.",
+          "annotation": "Compares a second strategy and case, integrating equity. Does not invent a measured reduction in flood height."
+        },
+        {
+          "text": "Land-use planning and climate-resilient buildings may limit new exposure over decades, while emergency preparedness addresses immediate risk. Relocation may be necessary in places where protection becomes unreliable, but it can undermine livelihoods and community networks unless supported by meaningful participation and adequate compensation. Nature-based measures may offer additional benefits but have finite capacity and depend on suitable local conditions.",
+          "annotation": "Evaluates time scales and competing values; identifies maladaptation rather than treating relocation as a universal solution."
+        },
+        {
+          "text": "The strongest approach combines immediate life-safety measures with long-term management of exposure and the flood hazard. In poorer coastal regions, accessible warnings and shelters may provide essential near-term gains; where space and institutional capacity allow, river-widening and zoning can address longer-term risk. Adaptation has limits as climate risks increase, so it complements rather than replaces mitigation.",
+          "annotation": "Explicit contextual judgement and limits. More precise comparison of costs and post-event outcomes would further strengthen the answer."
+        }
+      ],
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+    },
+    {
+      "id": "production-networks",
+      "questionId": "resource-g-power-evaluate",
+      "title": "Global production networks: opportunity and dependency",
+      "cases": [
+        "ev-manufacture-2024"
+      ],
+      "focus": "An HL preparatory extended response: explain how network position, ownership and uneven bargaining power connect opportunities to dependencies. No claim of an official IB mark.",
+      "paragraphs": [
+        {
+          "text": "Global production networks link firms, suppliers, workers and consumers through geographically distributed flows of materials, investment, knowledge and products. They can provide access to markets and technology, but the benefits are uneven because actors occupy different positions in the network and have unequal control over key assets.",
+          "annotation": "Defines networks, introduces power and makes the argument explicitly spatial."
+        },
+        {
+          "text": "Electric vehicle manufacturing illustrates clustering and scale. The IEA reported that China produced 12.4 million of the world's 17.3 million electric cars in 2024, roughly 72%. Concentration can create demand for specialised labour, components and logistics, while proximity to suppliers supports learning and lower coordination costs. These opportunities may reinforce a leading manufacturing node as further investment follows established capabilities.",
+          "annotation": "Uses correct production denominator and links a statistic to agglomeration and cumulative causation. Production share is not a direct measure of all economic power."
+        },
+        {
+          "text": "At the same time, countries or firms elsewhere may depend on concentrated component and technology suppliers. A disruption, trade restriction or change in demand at a major node can propagate through downstream production. For suppliers specialising in lower-value activities, participation does not guarantee control of design, intellectual property or final markets. The geographical distribution of production may therefore differ from the distribution of profits and decision-making power.",
+          "annotation": "Explains dependency through a network mechanism and ownership rather than merely asserting inequality."
+        },
+        {
+          "text": "Diversifying suppliers or attracting new manufacturing capacity can create opportunities for less-connected regions, but duplication increases costs and may be limited by skills, infrastructure and access to finance. Policies supporting industrial development may also create trade disputes or transfer environmental pressure to mineral-producing regions. The effect of network participation depends on the ability to develop local linkages, retain value and negotiate conditions.",
+          "annotation": "Examines trade-offs and links local, national and global scales. A contrasting named TNC supply-chain example would improve case breadth."
+        },
+        {
+          "text": "Production networks are consequently neither intrinsically beneficial nor inherently exploitative. They provide opportunities when actors can build capabilities and retain value, but deepen dependency when critical inputs, markets and decisions are controlled elsewhere. The balance must be judged using ownership, value added, employment and environmental indicators alongside production volumes.",
+          "annotation": "Synthesis addresses both sides of the question. For formal Paper 3 work, use the relevant markbands and strengthen the comparative evidence."
+        }
+      ],
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+    },
+    {
+      "id": "nutrient-management",
+      "questionId": "resource-e-4-evaluate",
+      "title": "Nutrient enrichment and catchment governance",
+      "cases": [
+        "chesapeake-tmdl"
+      ],
+      "focus": "Use systems thinking: nutrient inputs, biological response, oxygen demand, control of sources and ecological outcomes.",
+      "paragraphs": [
+        {
+          "text": "Nutrient enrichment can stimulate primary production when nitrogen or phosphorus is limiting. Decomposition of increased organic matter raises microbial oxygen demand, potentially causing hypoxia when replenishment is insufficient. Management should therefore target nutrient inputs while monitoring the receiving ecosystem rather than relying on water clarity alone.",
+          "annotation": "Accurate scientific mechanism and a clear evaluation criterion."
+        },
+        {
+          "text": "Agricultural source control can reduce diffuse losses by matching fertiliser applications to crop needs and reducing runoff. Vegetated buffers and wetlands may intercept some sediment and nutrients before they reach waterways. These measures are useful across agricultural landscapes, but effectiveness depends on soil, drainage, rainfall, nutrient form and maintenance. Dissolved nutrients may bypass a buffer through subsurface pathways.",
+          "annotation": "Explains strategies and conditions, including a specific limitation on nutrient retention."
+        },
+        {
+          "text": "Wastewater treatment can address concentrated point sources. Secondary biological treatment reduces biodegradable organic matter, while enhanced processes may specifically remove nitrogen or phosphorus. Unlike diffuse farm runoff, effluent can be monitored at identifiable discharge points. Advanced treatment requires investment, energy and effective operation, and does not address every source in the catchment.",
+          "annotation": "Distinguishes secondary treatment and nutrient removal, evaluates measurability and cost."
+        },
+        {
+          "text": "The Chesapeake Bay TMDL established by the US EPA in 2010 sets watershed limits including 185.9 million pounds of nitrogen and 12.5 million pounds of phosphorus per year. Coordinating controls across multiple jurisdictions addresses the fact that pollution moves downstream. These are statutory limits rather than observed loads or proof of recovery. Legacy nutrients and weather variability can delay ecosystem responses even when controls improve.",
+          "annotation": "Uses exact source-defined targets and does not confuse policy with observed outcomes."
+        },
+        {
+          "text": "An integrated strategy combining source reduction, treatment, monitoring and enforceable catchment allocations is preferable to a single intervention. Prioritisation should follow source inventories and local nutrient limitation, while dissolved oxygen, habitats and biological indicators establish whether ecological conditions improve. The best strategy is context-dependent, and implementation must account for agricultural livelihoods and treatment costs.",
+          "annotation": "A reasoned conditional judgement; could improve by adding actual before/after nutrient and oxygen measurements."
+        }
+      ],
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+    },
+    {
+      "id": "environmental-economics",
+      "questionId": "resource-e-econ-evaluate",
+      "title": "Market instruments and regulation",
+      "cases": [
+        "carbon-price-coverage",
+        "costa-rica-forest-finance",
+        "rwanda-plastics-law"
+      ],
+      "focus": "Compare incentive design, enforceable obligations, outcomes, distribution and environmental limits.",
+      "paragraphs": [
+        {
+          "text": "Environmental externalities arise when private decisions impose costs not reflected in market prices. Market-based instruments can alter incentives, whereas regulation can restrict harmful activity or impose minimum standards. Their relative effectiveness should be judged against actual environmental outcomes, compliance, administrative costs and distributional effects.",
+          "annotation": "Defines the externality and makes the assessment criteria explicit."
+        },
+        {
+          "text": "Carbon taxes increase the cost of emitting, encouraging substitution or abatement when alternatives are available. Emissions trading instead constrains covered emissions under an allowance system while permitting firms to trade. Neither approach guarantees an adequate result if prices or caps are weak, monitoring is incomplete or major sources are excluded. The World Bank's 2025 report described around 28% global greenhouse-gas coverage by carbon pricing, but coverage is an adoption indicator, not avoided emissions.",
+          "annotation": "Correctly differentiates price and quantity instruments and qualifies the evidence."
+        },
+        {
+          "text": "Payments for environmental services can also reward provision of ecological benefits. Costa Rica received a US$16.4 million results-based forest conservation payment reported in 2022. Such finance can make conservation more competitive with alternative land uses. Its environmental value depends on whether the reductions are additional and durable, whether pressure moves elsewhere and whether landowners and Indigenous communities benefit fairly.",
+          "annotation": "Applies a different economic instrument with named evidence and evaluation of additionality and equity."
+        },
+        {
+          "text": "Direct regulation may be preferable when an activity creates unacceptable or irreversible risk or when price responses are uncertain. Rwanda's plastic restrictions illustrate the use of product controls rather than relying only on prices. However, enforcement and the environmental costs of substitute materials must be assessed. Regulations can also complement markets by establishing monitoring requirements and minimum standards.",
+          "annotation": "Uses a contrasting policy type and avoids claiming that a ban automatically reduces pollution."
+        },
+        {
+          "text": "A policy mix is generally stronger than either approach alone. Regulation can establish ecological safeguards and credible monitoring, while price or payment instruments encourage lower-cost improvements within those constraints. Revenue recycling and inclusive benefit-sharing can address unequal costs. Evidence of emissions, material flows and ecosystem outcomes—not numbers of policies or payments—should determine the final judgement.",
+          "annotation": "Explicit conclusion integrates environmental and ecological economics, including distribution and limits."
+        }
+      ],
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+    },
+    {
+      "id": "environmental-justice",
+      "questionId": "resource-e-eth-evaluate",
+      "title": "Environmental justice and scarce water",
+      "cases": [
+        "aral-water-balance",
+        "whanganui-legal-person"
+      ],
+      "focus": "Apply ethical frameworks alongside distribution, recognition and participation; distinguish normative claims from legal and empirical evidence.",
+      "paragraphs": [
+        {
+          "text": "Allocating scarce resources involves deciding whose interests count, which needs have priority and how present decisions affect future people and ecosystems. Environmental justice adds distribution, recognition and participation to an assessment of aggregate economic efficiency. It matters because an allocation that increases total output may impose disproportionate costs on vulnerable communities.",
+          "annotation": "Frames justice as multiple dimensions and distinguishes efficiency from fairness."
+        },
+        {
+          "text": "The Aral Sea illustrates how upstream irrigation decisions can impose downstream environmental and livelihood costs. USGS documents greatly reduced inflows and shrinking water bodies; irrigation provides benefits to some users while declining lake storage and salinisation affect other communities and ecosystems. A consequentialist assessment must compare these benefits and harms across places and time rather than counting only crop production.",
+          "annotation": "Connects evidence to ethical reasoning without inventing allocation figures or assuming a single cause of every loss."
+        },
+        {
+          "text": "A rights-based approach may prioritise access to essential water and meaningful participation even when another allocation maximises aggregate output. In Aotearoa New Zealand, the Te Awa Tupua Act 2017 recognises the Whanganui River entity as a legal person and provides for representation. This illustrates institutional recognition of the river and Whanganui Iwi relationships, but legal personhood does not alone establish moral standing, eliminate competing rights or guarantee better water quality.",
+          "annotation": "Precisely distinguishes legal recognition and ethical standing. Shows why recognition and participation can change decision processes."
+        },
+        {
+          "text": "Intergenerational and ecocentric perspectives may also support retaining environmental flows to maintain ecosystem function. Nonetheless, determining an appropriate allocation requires evidence on seasonal supply, ecological thresholds, household needs and agricultural dependence. Justice-oriented decisions must consider feasible alternatives, livelihood transitions and who bears the cost of restrictions.",
+          "annotation": "Integrates empirical requirements with normative reasoning; acknowledges conflicts and practicality."
+        },
+        {
+          "text": "Environmental justice is essential because it exposes unequal burdens and the limits of purely aggregate measures. It should guide minimum needs, inclusive governance and transparent trade-offs, alongside hydrological evidence and ecological limits. No single ethical framework resolves every conflict, but an allocation is more defensible if affected groups can participate and basic needs and long-term ecosystem function are protected.",
+          "annotation": "Synthesises frameworks and gives a justified conclusion. Stronger with actual allocation or outcome evidence from a contrasting basin."
+        }
+      ],
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+    }
+  ]
+}
