@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-13T09:42:46.910377+00:00",
+  "updated": "2026-12-14T10:02:46.269146+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 16
+      "count": 18
     },
     {
       "name": "The Conversation",
@@ -24,19 +24,19 @@
       "name": "Grist",
       "feed": "https://grist.org/feed/",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 1
+      "count": 3
     },
     {
       "name": "The New Humanitarian",
@@ -48,7 +48,7 @@
       "name": "NPR",
       "feed": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "WHO",
@@ -60,13 +60,13 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 13
+      "count": 15
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 21
+      "count": 19
     },
     {
       "name": "UN News",
@@ -82,6 +82,146 @@
     }
   ],
   "articles": [
+    {
+      "title": "High Costs Stall New York’s Thermal Energy Push",
+      "url": "https://insideclimatenews.org/news/14122026/new-york-thermal-energy-roadblocks/",
+      "source": "Inside Climate News",
+      "date": "2026-12-14T10:00:00+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "Can you guess how oil, gold and the dollar moved in 2026?",
+      "url": "https://www.aljazeera.com/news/2026/12/14/can-you-guess-how-oil-gold-and-the-dollar-moved-in-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-14T08:44:45+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "North Sea oil and gas drillers may be forced to fund carbon capture scheme",
+      "url": "https://www.theguardian.com/business/2026/dec/14/north-sea-oil-gas-drillers-carbon-capture-scheme",
+      "source": "The Guardian",
+      "date": "2026-12-14T07:00:28+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Earthquake in China kills at least 61 as rescuers search in freezing temperatures",
+      "url": "https://www.npr.org/2026/12/14/nx-s1-6077987/earthquake-northwest-china",
+      "source": "NPR",
+      "date": "2026-12-14T06:46:24+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "In South Africa, sighting of long-lost crab highlights a new way to assess mangrove restoration",
+      "url": "https://news.mongabay.com/2026/12/in-south-africa-sighting-of-long-lost-crab-highlights-a-new-way-to-assess-mangrove-restoration/",
+      "source": "Mongabay",
+      "date": "2026-12-14T06:22:27+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "Landslip leaves 3ft cracks on fast-eroding coast",
+      "url": "https://www.bbc.co.uk/news/articles/cjlydr0zdxvro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-14T05:59:52+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "Death tolls rises after earthquake hits northwest China",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/14/death-tolls-rises-after-earthquake-hits-northwest-china?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-14T05:17:33+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "A Himalayan frog last seen in 1985 makes an unexpected reappearance",
+      "url": "https://news.mongabay.com/short-article/2026/12/a-himalayan-frog-last-seen-in-1985-makes-an-unexpected-reappearance/",
+      "source": "Mongabay",
+      "date": "2026-12-14T04:58:55+00:00",
+      "topics": [
+        "g-c"
+      ]
+    },
+    {
+      "title": "America’s RV industry linked to deforestation in Indonesian Borneo, investigation finds",
+      "url": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/",
+      "source": "Mongabay",
+      "date": "2026-12-14T04:18:31+00:00",
+      "topics": [
+        "e-3",
+        "e-5"
+      ]
+    },
+    {
+      "title": "Earthquake in northwest China kills at least 61 people",
+      "url": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-14T03:02:15+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "What COP31 did (and didn’t) deliver for young Bangladesh climate advocates",
+      "url": "https://news.mongabay.com/2026/12/what-cop31-did-and-didnt-deliver-for-young-bangladesh-climate-advocates/",
+      "source": "Mongabay",
+      "date": "2026-12-14T00:45:24+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Global carbon emissions from fossil fuel companies hit record high last year, data shows",
+      "url": "https://grist.org/international/global-carbon-emissions-from-fossil-fuel-companies-hit-record-high-last-year-data-shows/",
+      "source": "Grist",
+      "date": "2026-12-13T14:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Rare species of spider found in Wales for the first time",
+      "url": "https://www.bbc.co.uk/news/articles/c6g7l4l5r3p7o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-13T12:50:20+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "Treating malnutrition, one child at a time in central Haiti",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168986",
+      "source": "UN News",
+      "date": "2026-12-13T12:00:00+00:00",
+      "topics": [
+        "g-f"
+      ]
+    },
+    {
+      "title": "Are California Factory Farms Routinely Skirting Air Pollution Laws?",
+      "url": "https://insideclimatenews.org/news/13122026/california-factory-farms-air-pollution/",
+      "source": "Inside Climate News",
+      "date": "2026-12-13T10:00:00+00:00",
+      "topics": [
+        "g-g",
+        "e-6"
+      ]
+    },
     {
       "title": "Photos: Drought and war leave Darfur struggling for survival",
       "url": "https://www.aljazeera.com/gallery/2026/12/13/photos-drought-and-war-leave-darfur-struggling-for-survival?traffic_source=rss",
