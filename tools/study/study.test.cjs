@@ -60,8 +60,8 @@ test("publication completion detects changes to approved notes",()=>{
  assert.equal(P.status(entry,manifest,{}),"Not completed");
 });
 
-test("144 additional academy questions are valid, distinct, syllabus linked and marked",()=>{
- const A=require("./academy-core.js"),b=require("./academy-questions.json").questions;assert.equal(b.length,144);assert.equal(new Set(b.map(x=>x.id)).size,144);assert.ok(b.every(q=>A.valid(q)&&u.some(t=>t.id===q.topic&&t.subject===q.subject)&&q.difficulty));
+test("Expanded academy questions are valid, distinct, syllabus linked and marked",()=>{
+ const A=require("./academy-core.js"),b=require("./academy-questions.json").questions;assert.ok(b.length>=200);assert.equal(new Set(b.map(x=>x.id)).size,b.length);assert.ok(b.every(q=>A.valid(q)&&u.some(t=>t.id===q.topic&&t.subject===q.subject)&&q.difficulty));
  for(const subject of ["geography","ess"])for(const level of ["SL","HL"]){const p=A.assemble(b,{subject,level,topics:[]},20);assert.equal(p.reduce((n,q)=>n+q.marks,0),20);assert.equal(new Set(p.map(q=>q.id)).size,p.length);assert.ok(p.every(q=>q.subject===subject&&(q.level===level||q.level==="SL/HL")))}
  assert.throws(()=>A.assemble(b,{subject:"ess",level:"SL",paper:"Paper 3"},20));
 });
