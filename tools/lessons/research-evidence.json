@@ -1167,6 +1167,825 @@
       "source": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/room-for-the-river",
       "task": "Explain one hydraulic benefit and one social trade-off of giving rivers more space.",
       "guidance": "Greater conveyance and/or storage can lower water levels or attenuate peak flow, depending on design. Land requirements may affect farming or housing, so participation and fair compensation matter."
+    },
+    {
+      "id": "hk-age-structure-2025",
+      "title": "Hong Kong age structure: mid-2025 population pyramid",
+      "topics": [
+        "g-pop",
+        "g-g",
+        "e-8"
+      ],
+      "place": "Hong Kong SAR",
+      "date": "Mid-2025; C&SD April 2026 Monthly Digest, table 1.3, p.5",
+      "kind": "Derived total of published male and female age-group estimates",
+      "unit": "people",
+      "rows": [
+        [
+          "0–4",
+          174100
+        ],
+        [
+          "5–9",
+          250900
+        ],
+        [
+          "10–14",
+          289800
+        ],
+        [
+          "15–19",
+          278500
+        ],
+        [
+          "20–24",
+          300300
+        ],
+        [
+          "25–29",
+          392900
+        ],
+        [
+          "30–34",
+          503200
+        ],
+        [
+          "35–39",
+          563600
+        ],
+        [
+          "40–44",
+          606700
+        ],
+        [
+          "45–49",
+          571100
+        ],
+        [
+          "50–54",
+          585900
+        ],
+        [
+          "55–59",
+          567300
+        ],
+        [
+          "60–64",
+          633000
+        ],
+        [
+          "65–69",
+          598200
+        ],
+        [
+          "70–74",
+          458300
+        ],
+        [
+          "75–79",
+          323300
+        ],
+        [
+          "80–84",
+          156600
+        ],
+        [
+          "85+",
+          245200
+        ]
+      ],
+      "additionalSeries": [
+        {
+          "id": "male",
+          "title": "Male population",
+          "unit": "people",
+          "kind": "Published rounded population estimate",
+          "rows": [
+            [
+              "0–4",
+              90300
+            ],
+            [
+              "5–9",
+              129200
+            ],
+            [
+              "10–14",
+              149600
+            ],
+            [
+              "15–19",
+              144300
+            ],
+            [
+              "20–24",
+              150700
+            ],
+            [
+              "25–29",
+              188600
+            ],
+            [
+              "30–34",
+              226800
+            ],
+            [
+              "35–39",
+              237000
+            ],
+            [
+              "40–44",
+              241800
+            ],
+            [
+              "45–49",
+              231600
+            ],
+            [
+              "50–54",
+              244200
+            ],
+            [
+              "55–59",
+              244600
+            ],
+            [
+              "60–64",
+              288100
+            ],
+            [
+              "65–69",
+              290100
+            ],
+            [
+              "70–74",
+              219000
+            ],
+            [
+              "75–79",
+              154700
+            ],
+            [
+              "80–84",
+              74000
+            ],
+            [
+              "85+",
+              95500
+            ]
+          ]
+        },
+        {
+          "id": "female",
+          "title": "Female population",
+          "unit": "people",
+          "kind": "Published rounded population estimate",
+          "rows": [
+            [
+              "0–4",
+              83800
+            ],
+            [
+              "5–9",
+              121700
+            ],
+            [
+              "10–14",
+              140200
+            ],
+            [
+              "15–19",
+              134200
+            ],
+            [
+              "20–24",
+              149600
+            ],
+            [
+              "25–29",
+              204300
+            ],
+            [
+              "30–34",
+              276400
+            ],
+            [
+              "35–39",
+              326600
+            ],
+            [
+              "40–44",
+              364900
+            ],
+            [
+              "45–49",
+              339500
+            ],
+            [
+              "50–54",
+              341700
+            ],
+            [
+              "55–59",
+              322700
+            ],
+            [
+              "60–64",
+              344900
+            ],
+            [
+              "65–69",
+              308100
+            ],
+            [
+              "70–74",
+              239300
+            ],
+            [
+              "75–79",
+              168600
+            ],
+            [
+              "80–84",
+              82600
+            ],
+            [
+              "85+",
+              149700
+            ]
+          ]
+        }
+      ],
+      "pyramid": {
+        "labels": [
+          "0–4",
+          "5–9",
+          "10–14",
+          "15–19",
+          "20–24",
+          "25–29",
+          "30–34",
+          "35–39",
+          "40–44",
+          "45–49",
+          "50–54",
+          "55–59",
+          "60–64",
+          "65–69",
+          "70–74",
+          "75–79",
+          "80–84",
+          "85+"
+        ],
+        "male": [
+          90300,
+          129200,
+          149600,
+          144300,
+          150700,
+          188600,
+          226800,
+          237000,
+          241800,
+          231600,
+          244200,
+          244600,
+          288100,
+          290100,
+          219000,
+          154700,
+          74000,
+          95500
+        ],
+        "female": [
+          83800,
+          121700,
+          140200,
+          134200,
+          149600,
+          204300,
+          276400,
+          326600,
+          364900,
+          339500,
+          341700,
+          322700,
+          344900,
+          308100,
+          239300,
+          168600,
+          82600,
+          149700
+        ]
+      },
+      "evidence": "C&SD publishes five-year age bands and an open-ended 85+ group by sex. The mid-2025 total is 7,498,900 people, rounded to the nearest hundred; adding rounded age cells may differ slightly. The combined age-group values here are derived by adding the male and female figures.",
+      "reasoning": "Population ageing changes demand for care, housing and services, but age-based dependency ratios are proxies, not actual economic dependence. Migration and cohort history also influence the shape of the pyramid.",
+      "stakeholders": "Residents, households, employers, healthcare providers and planners.",
+      "management": "Compare age-friendly services, labour participation, migration and housing provision using age-specific needs and accessibility.",
+      "limit": "Published age cells are rounded. The 85+ group spans more than five years; do not infer single-year ages from it. The table does not show citizenship, employment or causes of age structure.",
+      "source": "https://www.censtatd.gov.hk/en/data/stat_report/product/B1010002/att/B10100022026MM04B0100.pdf",
+      "task": "Use the population pyramid to describe the age structure. Calculate the total and old-age dependency ratios using the rounded age cells. Explain one limitation of these ratios.",
+      "guidance": "A relatively narrow young base and substantial middle/older cohorts indicate an ageing structure. Summed cells: 0–14 = 714,800; 15–64 = 5,002,500; 65+ = 1,781,600. Total age dependency = 49.9 and old-age dependency = 35.6 per 100 working-age people. Not all working-age adults are employed; older people may work."
+    },
+    {
+      "id": "hk-population-change-2021-25",
+      "title": "Hong Kong population change and natural increase",
+      "topics": [
+        "g-pop",
+        "g-g",
+        "e-8"
+      ],
+      "place": "Hong Kong SAR",
+      "date": "2021–2025; C&SD April 2026 Monthly Digest, tables 1.1–1.2, p.4",
+      "kind": "Published mid-year population estimates",
+      "unit": "people",
+      "rows": [
+        [
+          "2021",
+          7413100
+        ],
+        [
+          "2022",
+          7346100
+        ],
+        [
+          "2023",
+          7536100
+        ],
+        [
+          "2024",
+          7524100
+        ],
+        [
+          "2025",
+          7498900
+        ]
+      ],
+      "additionalSeries": [
+        {
+          "id": "birth",
+          "title": "Crude birth rate",
+          "unit": "per 1,000 people",
+          "kind": "Published rates; 2025 provisional",
+          "rows": [
+            [
+              "2021",
+              5
+            ],
+            [
+              "2022",
+              4.4
+            ],
+            [
+              "2023",
+              4.4
+            ],
+            [
+              "2024",
+              4.9
+            ],
+            [
+              "2025",
+              4.1
+            ]
+          ]
+        },
+        {
+          "id": "death",
+          "title": "Crude death rate",
+          "unit": "per 1,000 people",
+          "kind": "Published rates; 2025 provisional",
+          "rows": [
+            [
+              "2021",
+              6.9
+            ],
+            [
+              "2022",
+              8.7
+            ],
+            [
+              "2023",
+              7.3
+            ],
+            [
+              "2024",
+              7
+            ],
+            [
+              "2025",
+              6.7
+            ]
+          ]
+        },
+        {
+          "id": "natural",
+          "title": "Natural increase rate",
+          "unit": "per 1,000 people",
+          "kind": "Published rates; 2025 provisional",
+          "rows": [
+            [
+              "2021",
+              -1.9
+            ],
+            [
+              "2022",
+              -4.2
+            ],
+            [
+              "2023",
+              -2.9
+            ],
+            [
+              "2024",
+              -2.1
+            ],
+            [
+              "2025",
+              -2.5
+            ]
+          ]
+        }
+      ],
+      "evidence": "Mid-year population increased from 7,346,100 in 2022 to 7,536,100 in 2023 despite a negative natural increase rate. The published series provides separate birth, death and natural-increase rates; 2025 rates are provisional in this edition.",
+      "reasoning": "Population change reflects natural increase and net migration; mid-year stock comparisons and annual rates may cover different intervals. A rise despite negative natural increase suggests a role for migration, but exact flows require aligned component data.",
+      "stakeholders": "Residents, migrant workers, families, service providers and government.",
+      "management": "Evaluate family policy, labour supply, migration and ageing-related services using component data rather than total population alone.",
+      "limit": "Mid-year totals and calendar-year rates must not be mechanically combined to estimate net migration. Rates are rounded, so subtraction can differ from the separately published natural-increase rate.",
+      "source": "https://www.censtatd.gov.hk/en/data/stat_report/product/B1010002/att/B10100022026MM04B0100.pdf",
+      "task": "Calculate percentage population growth from mid-2022 to mid-2023. Explain why this does not establish a positive natural increase.",
+      "guidance": "190,000 / 7,346,100 × 100 ≈ 2.59%. Population growth can arise through net migration even when deaths exceed births; compare aligned data for the exact contribution."
+    },
+    {
+      "id": "amazon-deforestation-states",
+      "title": "Brazilian Legal Amazon: annual clear-cut deforestation by state",
+      "topics": [
+        "g-res",
+        "g-power",
+        "g-climate",
+        "e-3",
+        "e-5",
+        "e-6"
+      ],
+      "place": "Brazilian Legal Amazon",
+      "date": "2014–2021; Amazon Fund Activity Report 2021, table 29, p.96 (historical edition)",
+      "kind": "Published PRODES/INPE annual clear-cut area estimate",
+      "unit": "km²/year",
+      "rows": [
+        [
+          "2014",
+          5012
+        ],
+        [
+          "2015",
+          6207
+        ],
+        [
+          "2016",
+          7893
+        ],
+        [
+          "2017",
+          6947
+        ],
+        [
+          "2018",
+          7536
+        ],
+        [
+          "2019",
+          10129
+        ],
+        [
+          "2020",
+          10851
+        ],
+        [
+          "2021",
+          13235
+        ]
+      ],
+      "additionalSeries": [
+        {
+          "id": "para",
+          "title": "Pará",
+          "unit": "km²/year",
+          "kind": "Published state estimate",
+          "rows": [
+            [
+              "2014",
+              1887
+            ],
+            [
+              "2015",
+              2153
+            ],
+            [
+              "2016",
+              2992
+            ],
+            [
+              "2017",
+              2433
+            ],
+            [
+              "2018",
+              2744
+            ],
+            [
+              "2019",
+              4172
+            ],
+            [
+              "2020",
+              4899
+            ],
+            [
+              "2021",
+              5257
+            ]
+          ]
+        },
+        {
+          "id": "mato-grosso",
+          "title": "Mato Grosso",
+          "unit": "km²/year",
+          "kind": "Published state estimate",
+          "rows": [
+            [
+              "2014",
+              1075
+            ],
+            [
+              "2015",
+              1601
+            ],
+            [
+              "2016",
+              1489
+            ],
+            [
+              "2017",
+              1561
+            ],
+            [
+              "2018",
+              1490
+            ],
+            [
+              "2019",
+              1702
+            ],
+            [
+              "2020",
+              1779
+            ],
+            [
+              "2021",
+              2263
+            ]
+          ]
+        },
+        {
+          "id": "rondonia",
+          "title": "Rondônia",
+          "unit": "km²/year",
+          "kind": "Published state estimate",
+          "rows": [
+            [
+              "2014",
+              684
+            ],
+            [
+              "2015",
+              1030
+            ],
+            [
+              "2016",
+              1376
+            ],
+            [
+              "2017",
+              1243
+            ],
+            [
+              "2018",
+              1316
+            ],
+            [
+              "2019",
+              1257
+            ],
+            [
+              "2020",
+              1273
+            ],
+            [
+              "2021",
+              1681
+            ]
+          ]
+        },
+        {
+          "id": "tocantins",
+          "title": "Tocantins",
+          "unit": "km²/year",
+          "kind": "Published state estimate",
+          "rows": [
+            [
+              "2014",
+              50
+            ],
+            [
+              "2015",
+              57
+            ],
+            [
+              "2016",
+              58
+            ],
+            [
+              "2017",
+              31
+            ],
+            [
+              "2018",
+              25
+            ],
+            [
+              "2019",
+              23
+            ],
+            [
+              "2020",
+              25
+            ],
+            [
+              "2021",
+              28
+            ]
+          ]
+        }
+      ],
+      "evidence": "The 2021 edition reports regional clear-cut area rising from 5,012 km² in 2014 to 13,235 km² in 2021; the four selected states have contrasting trajectories. The 2021 regional figure is marked preliminary elsewhere in the report.",
+      "reasoning": "Road access, land-use change, commodity demand, land tenure and enforcement can influence clearing. Spatial and temporal variation does not identify a single cause; compare local context and monitoring evidence.",
+      "stakeholders": "Indigenous and forest communities, landholders, commodity producers, enforcement agencies and conservation groups.",
+      "management": "Compare monitoring and enforcement, tenure security, supply-chain traceability and sustainable livelihoods; test outcomes using consistent annual definitions.",
+      "limit": "Historical edition, not latest revised PRODES values. Clear-cut area is a flow rather than standing forest area; degradation and selective logging are not equivalent. Four state series are subsets of the regional total.",
+      "source": "https://www.amazonfund.gov.br/en/.galleries/documentos/rafa/RAFA_2021_en.pdf#page=97",
+      "task": "Calculate Pará's share of the reported regional total in 2021. Compare percentage change in Pará and Mato Grosso from 2014 to 2021. Explain why this does not identify the main driver.",
+      "guidance": "Pará share = 5,257/13,235 ×100 ≈39.7%; Pará grew by about 178.6%, Mato Grosso by about 110.5%. Need land-use, access, enforcement and commodity evidence to explain causes."
+    },
+    {
+      "id": "uk-electricity-decarbonisation",
+      "title": "UK grid electricity: generation, emissions and intensity",
+      "topics": [
+        "g-res",
+        "g-climate",
+        "e-6",
+        "e-7",
+        "e-econ"
+      ],
+      "place": "United Kingdom",
+      "date": "2015–2023; DESNZ 2025 GHG conversion factors methodology paper, p.151",
+      "kind": "Published calculated grid-related electricity supply series",
+      "unit": "GWh",
+      "rows": [
+        [
+          "2015",
+          297520
+        ],
+        [
+          "2016",
+          296952
+        ],
+        [
+          "2017",
+          293680
+        ],
+        [
+          "2018",
+          289079
+        ],
+        [
+          "2019",
+          282958
+        ],
+        [
+          "2020",
+          270254
+        ],
+        [
+          "2021",
+          268361
+        ],
+        [
+          "2022",
+          282962
+        ],
+        [
+          "2023",
+          251641
+        ]
+      ],
+      "additionalSeries": [
+        {
+          "id": "co2",
+          "title": "CO₂ from electricity generation",
+          "unit": "kt CO₂",
+          "kind": "Published inventory-aligned estimate",
+          "rows": [
+            [
+              "2015",
+              107572
+            ],
+            [
+              "2016",
+              85387
+            ],
+            [
+              "2017",
+              74731
+            ],
+            [
+              "2018",
+              68175
+            ],
+            [
+              "2019",
+              61463
+            ],
+            [
+              "2020",
+              52557
+            ],
+            [
+              "2021",
+              58102
+            ],
+            [
+              "2022",
+              57565
+            ],
+            [
+              "2023",
+              46974
+            ]
+          ]
+        },
+        {
+          "id": "intensity",
+          "title": "Derived direct CO₂ per GWh supplied",
+          "unit": "g CO₂/kWh",
+          "kind": "Calculated from matched published series (rounded)",
+          "rows": [
+            [
+              "2015",
+              361.562
+            ],
+            [
+              "2016",
+              287.545
+            ],
+            [
+              "2017",
+              254.464
+            ],
+            [
+              "2018",
+              235.835
+            ],
+            [
+              "2019",
+              217.216
+            ],
+            [
+              "2020",
+              194.473
+            ],
+            [
+              "2021",
+              216.507
+            ],
+            [
+              "2022",
+              203.437
+            ],
+            [
+              "2023",
+              186.671
+            ]
+          ]
+        }
+      ],
+      "evidence": "The methodology paper gives electricity supply adjusted for the share of autogeneration exported to grid and corresponding CO₂ estimates. From 2015 to 2023, supply fell from 297,520 to 251,641 GWh and CO₂ from 107,572 to 46,974 kt.",
+      "reasoning": "Total CO₂ depends on electricity quantity and generation intensity. Changes in fuel mix, technology, demand and imports can influence the result; these series alone do not quantify their individual contributions.",
+      "stakeholders": "Consumers, grid operators, electricity generators, regulators and communities.",
+      "management": "Compare supply-side decarbonisation with demand management and efficiency; consider reliability, grid losses, imports and lifecycle effects.",
+      "limit": "Defined grid-related supply boundary excludes certain own-use autogeneration; CO₂ only, not CO₂e or consumption-based footprint. Intensity is derived from these matching figures, not a supplied electricity conversion factor including losses or imports.",
+      "source": "https://assets.publishing.service.gov.uk/media/6846b0870392ed9b784c0187/2025-GHG-CF-methodology-paper.pdf#page=151",
+      "task": "Calculate percentage changes in supply and CO₂ emissions, and the derived direct CO₂ intensity in 2015 and 2023. Explain whether these data alone establish absolute decoupling from GDP.",
+      "guidance": "Supply fell 15.4%; emissions fell 56.3%. Intensity = kt CO₂ / GWh × 1,000, so 361.6 and 186.7 g CO₂/kWh. No GDP series is included, so do not claim GDP decoupling."
     }
   ]
 }
