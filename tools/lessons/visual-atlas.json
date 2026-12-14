@@ -2510,6 +2510,729 @@
         "note": "A single positive feedback example; does not cover all greenhouse forcing or climate feedback mechanisms.",
         "checked": "2026-12-14"
       }
+    },
+    {
+      "id": "groundwater-drawdown",
+      "topic": "g-a",
+      "title": "Groundwater abstraction and drawdown",
+      "kind": "cross-section",
+      "explanation": "Pumping from an unconfined aquifer can lower the water table around a well, producing a cone of depression. The depth and extent depend on abstraction, recharge, aquifer properties and nearby hydraulic boundaries. If water levels fall sufficiently, neighbouring wells or groundwater-fed streams may be affected.",
+      "question": "Explain how groundwater abstraction can reduce river flow. [4]",
+      "guidance": "Abstraction lowers hydraulic head; the water table can fall; groundwater discharge to a gaining stream may decrease or the stream may lose water to the aquifer. Credit a linked mechanism and qualification by hydraulic connection.",
+      "shapes": [
+        [
+          "rect",
+          20,
+          90,
+          600,
+          220,
+          "sand"
+        ],
+        [
+          "path",
+          "M 20 175 Q 220 165 320 255 Q 420 165 620 175 L 620 310 L 20 310 Z",
+          "water"
+        ],
+        [
+          "line",
+          20,
+          175,
+          620,
+          175
+        ],
+        [
+          "rect",
+          310,
+          45,
+          20,
+          225,
+          "slab"
+        ],
+        [
+          "arrow",
+          320,
+          225,
+          320,
+          50
+        ],
+        [
+          "arrow",
+          170,
+          210,
+          270,
+          240
+        ],
+        [
+          "arrow",
+          470,
+          210,
+          370,
+          240
+        ],
+        [
+          "rect",
+          505,
+          76,
+          45,
+          35,
+          "water"
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          50,
+          170,
+          175,
+          "Original water table"
+        ],
+        [
+          20,
+          290,
+          245,
+          210,
+          "Drawdown cone"
+        ],
+        [
+          350,
+          35,
+          320,
+          70,
+          "Pumped well"
+        ],
+        [
+          475,
+          140,
+          525,
+          95,
+          "Groundwater-fed stream"
+        ],
+        [
+          425,
+          310,
+          490,
+          270,
+          "Saturated aquifer"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "tourism-lifecycle",
+      "topic": "g-e",
+      "title": "Tourism area life cycle: alternative futures",
+      "kind": "graph",
+      "explanation": "The Butler tourism area life cycle conceptualises changing visitor numbers as destinations develop, consolidate and potentially stagnate. Investment, changing demand, policy and environmental pressures can lead to different future trajectories. The model is a heuristic, not a forecast or a universal sequence.",
+      "question": "Evaluate the usefulness of the tourism area life cycle model. [10]",
+      "guidance": "Explain development and possible stagnation; use a named destination and evidence of changes in visitors and facilities; compare rejuvenation, decline and external shocks; consider multiple tourism segments, changing capacity and model assumptions. Reach a qualified judgement.",
+      "shapes": [
+        [
+          "line",
+          60,
+          280,
+          610,
+          280
+        ],
+        [
+          "line",
+          60,
+          280,
+          60,
+          30
+        ],
+        [
+          "path",
+          "M 65 270 C 140 270 175 240 235 175 S 330 96 400 95 L 460 95",
+          "curve"
+        ],
+        [
+          "path",
+          "M 460 95 Q 515 90 600 38",
+          "greencurve"
+        ],
+        [
+          "path",
+          "M 460 95 L 600 95",
+          "bluecurve"
+        ],
+        [
+          "path",
+          "M 460 95 Q 520 105 600 240",
+          "curve"
+        ],
+        [
+          "line",
+          460,
+          95,
+          460,
+          280
+        ]
+      ],
+      "labels": [
+        [
+          15,
+          20,
+          60,
+          50,
+          "Visitor numbers"
+        ],
+        [
+          75,
+          250,
+          115,
+          263,
+          "Exploration"
+        ],
+        [
+          170,
+          150,
+          240,
+          172,
+          "Development"
+        ],
+        [
+          295,
+          55,
+          390,
+          95,
+          "Consolidation / stagnation"
+        ],
+        [
+          495,
+          22,
+          583,
+          48,
+          "Rejuvenation"
+        ],
+        [
+          490,
+          120,
+          565,
+          95,
+          "Stability"
+        ],
+        [
+          495,
+          250,
+          583,
+          210,
+          "Decline"
+        ],
+        [
+          330,
+          315,
+          565,
+          280,
+          "Time"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "demographic-transition",
+      "topic": "g-pop",
+      "title": "Demographic transition: births and deaths",
+      "kind": "graph",
+      "explanation": "The demographic transition model describes a common historical pattern in which mortality declines before fertility, creating rapid natural increase. As fertility declines, natural increase slows. Some low-fertility populations experience natural decrease. Migration is not represented; different countries and periods vary.",
+      "question": "Explain why population growth can accelerate during demographic transition. [4]",
+      "guidance": "Death rates fall through improved sanitation, nutrition and healthcare; birth rates remain relatively high initially; births exceed deaths by a larger margin; natural increase accelerates. Discuss timing and avoid assuming universal transitions.",
+      "shapes": [
+        [
+          "line",
+          65,
+          280,
+          610,
+          280
+        ],
+        [
+          "line",
+          65,
+          280,
+          65,
+          35
+        ],
+        [
+          "path",
+          "M 70 62 L 170 62 Q 230 62 280 128 T 405 229 L 520 238 Q 570 245 600 253",
+          "curve"
+        ],
+        [
+          "path",
+          "M 70 79 Q 155 79 175 105 Q 215 210 275 235 L 490 240 Q 560 240 600 222",
+          "bluecurve"
+        ],
+        [
+          "line",
+          170,
+          45,
+          170,
+          280
+        ],
+        [
+          "line",
+          280,
+          45,
+          280,
+          280
+        ],
+        [
+          "line",
+          405,
+          45,
+          405,
+          280
+        ],
+        [
+          "line",
+          520,
+          45,
+          520,
+          280
+        ]
+      ],
+      "labels": [
+        [
+          12,
+          20,
+          65,
+          50,
+          "Rates per 1,000"
+        ],
+        [
+          80,
+          36,
+          135,
+          62,
+          "Birth rate"
+        ],
+        [
+          80,
+          112,
+          150,
+          79,
+          "Death rate"
+        ],
+        [
+          185,
+          155,
+          230,
+          150,
+          "Rapid natural increase"
+        ],
+        [
+          310,
+          190,
+          360,
+          195,
+          "Slowing increase"
+        ],
+        [
+          475,
+          210,
+          570,
+          235,
+          "Possible natural decrease"
+        ],
+        [
+          350,
+          315,
+          580,
+          280,
+          "Time / conceptual stages"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "habitat-fragmentation",
+      "topic": "e-3",
+      "title": "Habitat fragmentation and connectivity",
+      "kind": "plan",
+      "explanation": "Dividing formerly continuous habitat into smaller patches can increase edge exposure and isolate populations. A functional corridor may facilitate movement and gene flow, but its suitability depends on species, habitat condition and barriers. Some corridors may also facilitate disease or invasive species.",
+      "question": "Explain two effects of habitat fragmentation on biodiversity. [4]",
+      "guidance": "Smaller populations can be more vulnerable to local extinction and genetic drift; isolation may reduce movement and gene flow; increased edge exposure changes microclimate or predation. Award two linked mechanisms.",
+      "shapes": [
+        [
+          "rect",
+          15,
+          40,
+          290,
+          245,
+          "sand"
+        ],
+        [
+          "path",
+          "M 40 65 L 275 65 L 275 260 L 40 260 Z",
+          "green"
+        ],
+        [
+          "rect",
+          335,
+          40,
+          290,
+          245,
+          "sand"
+        ],
+        [
+          "rect",
+          355,
+          60,
+          105,
+          90,
+          "green"
+        ],
+        [
+          "rect",
+          495,
+          180,
+          105,
+          85,
+          "green"
+        ],
+        [
+          "path",
+          "M 450 130 L 465 130 L 510 192 L 495 192 Z",
+          "green"
+        ],
+        [
+          "rect",
+          475,
+          42,
+          12,
+          120,
+          "slab"
+        ],
+        [
+          "arrow",
+          448,
+          137,
+          503,
+          188
+        ]
+      ],
+      "labels": [
+        [
+          25,
+          22,
+          145,
+          65,
+          "Continuous habitat"
+        ],
+        [
+          350,
+          22,
+          410,
+          70,
+          "Fragmented patch"
+        ],
+        [
+          495,
+          65,
+          480,
+          100,
+          "Barrier"
+        ],
+        [
+          350,
+          305,
+          478,
+          160,
+          "Potential corridor"
+        ],
+        [
+          495,
+          305,
+          550,
+          255,
+          "Isolated habitat / edge"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "cladogram",
+      "topic": "e-3",
+      "title": "Reading a cladogram",
+      "kind": "system",
+      "explanation": "A cladogram represents a hypothesis of branching evolutionary relationships. A node represents an inferred common ancestor; taxa sharing a more recent node are more closely related in this topology. The left-to-right or top-to-bottom order of terminal tips can change without altering relationships. Branch lengths have no quantitative meaning unless explicitly scaled.",
+      "question": "Identify which labelled taxa share the most recent common ancestor and explain your answer. [2]",
+      "guidance": "Taxa C and D share the terminal common-ancestor node; their branching point is more recent in the topology than the node shared with B or A. The conceptual diagram does not encode elapsed time or genetic distance.",
+      "shapes": [
+        [
+          "line",
+          60,
+          175,
+          150,
+          175
+        ],
+        [
+          "line",
+          150,
+          60,
+          150,
+          175
+        ],
+        [
+          "line",
+          150,
+          60,
+          550,
+          60
+        ],
+        [
+          "line",
+          150,
+          175,
+          260,
+          175
+        ],
+        [
+          "line",
+          260,
+          125,
+          260,
+          175
+        ],
+        [
+          "line",
+          260,
+          125,
+          550,
+          125
+        ],
+        [
+          "line",
+          260,
+          175,
+          370,
+          175
+        ],
+        [
+          "line",
+          370,
+          175,
+          370,
+          270
+        ],
+        [
+          "line",
+          370,
+          175,
+          550,
+          175
+        ],
+        [
+          "line",
+          370,
+          270,
+          550,
+          270
+        ],
+        [
+          "circle",
+          150,
+          175,
+          5,
+          "red"
+        ],
+        [
+          "circle",
+          260,
+          175,
+          5,
+          "red"
+        ],
+        [
+          "circle",
+          370,
+          175,
+          5,
+          "red"
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          145,
+          60,
+          175,
+          "Root"
+        ],
+        [
+          160,
+          210,
+          150,
+          175,
+          "Common ancestor"
+        ],
+        [
+          315,
+          220,
+          370,
+          175,
+          "Recent shared node"
+        ],
+        [
+          565,
+          60,
+          550,
+          60,
+          "Taxon A"
+        ],
+        [
+          565,
+          125,
+          550,
+          125,
+          "Taxon B"
+        ],
+        [
+          565,
+          175,
+          550,
+          175,
+          "Taxon C"
+        ],
+        [
+          565,
+          270,
+          550,
+          270,
+          "Taxon D"
+        ]
+      ],
+      "level": "HL"
+    },
+    {
+      "id": "temperature-inversion",
+      "topic": "e-8",
+      "title": "Temperature inversion and pollutant accumulation",
+      "kind": "cross-section",
+      "explanation": "An atmospheric temperature inversion occurs when temperature increases with altitude over a layer. Stable stratification can suppress vertical mixing, allowing primary pollutants and precursors emitted near the surface to accumulate. Chemistry, wind, sunlight and source emissions also influence pollution.",
+      "question": "Explain how a temperature inversion can worsen urban air pollution. [4]",
+      "guidance": "Cooler air near the ground lies below warmer air; stable stratification suppresses convection and vertical dispersion; emitted pollutants accumulate near the surface; concentrations may increase, modified by wind and source strength.",
+      "shapes": [
+        [
+          "rect",
+          15,
+          70,
+          610,
+          100,
+          "rust"
+        ],
+        [
+          "rect",
+          15,
+          170,
+          610,
+          115,
+          "ice"
+        ],
+        [
+          "rect",
+          15,
+          285,
+          610,
+          30,
+          "land"
+        ],
+        [
+          "rect",
+          55,
+          235,
+          65,
+          50,
+          "slab"
+        ],
+        [
+          "rect",
+          140,
+          210,
+          70,
+          75,
+          "slab"
+        ],
+        [
+          "rect",
+          255,
+          230,
+          90,
+          55,
+          "slab"
+        ],
+        [
+          "rect",
+          365,
+          220,
+          75,
+          65,
+          "slab"
+        ],
+        [
+          "path",
+          "M 25 245 Q 170 155 360 195 T 610 230 L 610 260 Q 415 235 260 260 T 25 270 Z",
+          "pale"
+        ],
+        [
+          "arrow",
+          175,
+          205,
+          175,
+          181
+        ],
+        [
+          "arrow",
+          320,
+          208,
+          320,
+          181
+        ],
+        [
+          "line",
+          15,
+          170,
+          625,
+          170
+        ]
+      ],
+      "labels": [
+        [
+          30,
+          45,
+          310,
+          100,
+          "Warmer inversion layer"
+        ],
+        [
+          420,
+          200,
+          480,
+          210,
+          "Cooler air below"
+        ],
+        [
+          45,
+          325,
+          180,
+          260,
+          "Urban emission sources"
+        ],
+        [
+          25,
+          160,
+          175,
+          181,
+          "Restricted vertical mixing"
+        ],
+        [
+          445,
+          310,
+          550,
+          240,
+          "Pollutant accumulation"
+        ]
+      ],
+      "level": "HL"
     }
   ]
 }
