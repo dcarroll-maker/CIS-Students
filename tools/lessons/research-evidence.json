@@ -1,0 +1,210 @@
+{
+  "schema": 1,
+  "scope": "Dated source extracts and original educational interpretation. Historical editions are retained intentionally, not described as latest. Estimates, conditional projections, targets and observations must not be conflated. New extracts checked on 14 December 2026.",
+  "records": [
+    {
+      "id": "st-helens-1980",
+      "title": "Mount St Helens: eruption and landscape change",
+      "topics": [
+        "g-d",
+        "e-3",
+        "g-risk"
+      ],
+      "place": "Washington State, United States",
+      "coords": [
+        46.2,
+        -122.18
+      ],
+      "date": "18 May 1980; USGS fact sheet 2000",
+      "kind": "Reported pre/post summit elevations",
+      "unit": "feet above sea level",
+      "rows": [
+        [
+          "Pre-eruption summit",
+          9677
+        ],
+        [
+          "Post-eruption summit in fact sheet",
+          8363
+        ]
+      ],
+      "evidence": "USGS reports a loss of 1,314 feet of summit elevation in the 1980 eruption, and a lateral blast footprint of 230 square miles.",
+      "reasoning": "Slope failure and explosive activity rapidly altered topography; subsequent ecological recovery varies with disturbance severity and surviving biological legacies.",
+      "stakeholders": "Nearby communities, scientists, land managers and visitors.",
+      "management": "Compare monitoring, restricted access, hazard mapping and long-term recovery research; do not infer risk reduction from elevation changes.",
+      "limit": "The elevations are historical measurements from the fact sheet, not present-day summit height. Blast area does not describe every hazard footprint.",
+      "source": "https://pubs.usgs.gov/fs/2000/fs036-00/",
+      "task": "Calculate summit elevation loss as a percentage of the pre-eruption altitude. Explain why this does not measure total erupted volume.",
+      "guidance": "1,314/9,677 ×100 ≈13.6%; summit altitude is a single vertical measurement, not a volumetric estimate."
+    },
+    {
+      "id": "mai-po-ramsar",
+      "title": "Mai Po and Inner Deep Bay Ramsar designation",
+      "topics": [
+        "g-b",
+        "e-3",
+        "e-4",
+        "e-law",
+        "e-eth"
+      ],
+      "place": "North-west New Territories, Hong Kong",
+      "coords": [
+        22.5,
+        114.03
+      ],
+      "date": "4 September 1995 designation; AFCD",
+      "kind": "Reported designated area",
+      "unit": "hectares",
+      "rows": [
+        [
+          "Area at designation (approximate)",
+          1540
+        ]
+      ],
+      "evidence": "AFCD records designation of approximately 1,540 hectares as a Ramsar wetland in September 1995.",
+      "reasoning": "Intertidal and other wetland habitats support feeding and resting opportunities for waterbirds. Management must account for water, sediment, habitat and pressures across the wider bay.",
+      "stakeholders": "Conservation organisations, waterbird researchers, nearby residents, land users and public authorities.",
+      "management": "Investigate habitat management, monitoring, development controls and cooperation across the wider catchment.",
+      "limit": "Designation area does not establish habitat condition, bird abundance or effective management. Later management documents may use a different mapped area or rounding.",
+      "source": "https://www.afcd.gov.hk/english/conservation/con_wet/con_wet_look_des/con_wet_look_des.html",
+      "task": "Convert the designated area to square kilometres and propose two outcome indicators for conservation.",
+      "guidance": "1,540 ha = 15.4 km²; e.g. trends in migratory waterbirds and suitable intertidal habitat, with repeated consistent surveys."
+    },
+    {
+      "id": "forced-displacement-2024",
+      "title": "Global forced displacement: a dated UNHCR comparison",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "g-risk",
+        "e-8",
+        "e-eth"
+      ],
+      "place": "Global",
+      "date": "End 2024 and end 2025; UNHCR reporting",
+      "kind": "Reported global estimates, rounded",
+      "unit": "million people",
+      "rows": [
+        [
+          "End 2024",
+          123.2
+        ],
+        [
+          "End 2025",
+          117.8
+        ]
+      ],
+      "evidence": "UNHCR estimated 123.2 million forcibly displaced people at end 2024 and 117.8 million at end 2025.",
+      "reasoning": "Conflict, persecution, violence and other severe threats contribute to displacement. Returns, new displacement, demographic change and revisions can affect totals.",
+      "stakeholders": "Displaced people, host communities, governments and humanitarian organisations.",
+      "management": "Compare protection, access to services, voluntary safe returns and long-term durable solutions.",
+      "limit": "These are stock estimates from two reporting dates, not numbers of newly displaced people or evidence of any one cause. Later data revisions may differ.",
+      "source": "https://www.unhcr.org/publications/global-trends-2024",
+      "secondary": "https://www.unhcr.org/about-unhcr/overview/figures-glance",
+      "task": "Calculate the absolute and relative change between dates. Explain why a decline does not establish that all displaced people returned safely.",
+      "guidance": "−5.4 million; −5.4/123.2 ×100 ≈−4.4%. Aggregate stock changes do not identify individual outcomes or causes."
+    },
+    {
+      "id": "aquaculture-production-2022",
+      "title": "Global fisheries and aquaculture production",
+      "topics": [
+        "g-b",
+        "g-f",
+        "g-res",
+        "e-4",
+        "e-7"
+      ],
+      "place": "Global",
+      "date": "2022 production; FAO SOFIA 2024 edition",
+      "kind": "Reported production estimates",
+      "unit": "million tonnes",
+      "rows": [
+        [
+          "Aquatic animals",
+          185.4
+        ],
+        [
+          "Algae",
+          37.8
+        ]
+      ],
+      "evidence": "FAO reported 223.2 million tonnes of combined fisheries and aquaculture production in 2022, comprising aquatic animals and algae.",
+      "reasoning": "Production measures harvested output. It does not directly measure ecosystem productivity, stock biomass, nutritional access or sustainability.",
+      "stakeholders": "Fishers, aquaculture producers, consumers, regulators and coastal communities.",
+      "management": "Compare stock monitoring, sustainable harvest rules, aquaculture environmental management and food access.",
+      "limit": "Production includes multiple species and systems. A mass share is not a share of nutritional value or sustainable stock status.",
+      "source": "https://www.fao.org/newsroom/detail/fao-report-global-fisheries-and-aquaculture-production-reaches-a-new-record-high/en",
+      "task": "Calculate the share of production represented by algae and explain why it cannot be interpreted as the share of food eaten.",
+      "guidance": "37.8/223.2 ×100 ≈16.9%; production includes non-food uses, losses and other destinations."
+    },
+    {
+      "id": "sanitation-service-gap",
+      "title": "Global sanitation service gap",
+      "topics": [
+        "g-f",
+        "g-dev",
+        "e-4",
+        "e-eth"
+      ],
+      "place": "Global",
+      "date": "2015 and 2024 estimates; WHO sanitation fact sheet",
+      "kind": "Estimated global population coverage",
+      "unit": "percent",
+      "rows": [
+        [
+          "Safely managed 2015",
+          48
+        ],
+        [
+          "Safely managed 2024",
+          58
+        ],
+        [
+          "At least basic 2024",
+          82
+        ]
+      ],
+      "evidence": "WHO reports an increase in safely managed sanitation coverage from 48% in 2015 to 58% in 2024. Basic-or-better coverage was 82% in 2024.",
+      "reasoning": "Safe management requires containment and safe disposal or treatment, rather than only access to an improved facility.",
+      "stakeholders": "Households, service providers, local governments, health agencies and downstream communities.",
+      "management": "Compare infrastructure, affordable maintenance, treatment and monitoring of service quality.",
+      "limit": "Service levels overlap; do not add them. Global aggregates hide inequalities by income, region and settlement.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/sanitation",
+      "task": "Compare changes over time with the gap between service levels in 2024.",
+      "guidance": "10 percentage-point increase over time; 24 percentage-point service-level gap in 2024. Different comparisons answer different questions."
+    },
+    {
+      "id": "carbon-price-coverage",
+      "title": "Carbon pricing coverage over a decade",
+      "topics": [
+        "g-climate",
+        "g-res",
+        "g-power",
+        "e-6",
+        "e-econ"
+      ],
+      "place": "Global",
+      "date": "World Bank 2025 report, decade comparison",
+      "kind": "Reported coverage of greenhouse gas emissions",
+      "unit": "percent",
+      "rows": [
+        [
+          "Earlier coverage, decade comparison",
+          12
+        ],
+        [
+          "2025 report coverage",
+          28
+        ]
+      ],
+      "evidence": "The World Bank's 2025 report describes coverage rising from 12% to 28% over the preceding decade and 80 operating pricing instruments in 2025.",
+      "reasoning": "Carbon taxes and emissions trading seek to alter incentives by pricing some emissions. Coverage is one measure of adoption, not a measure of price strength or emissions reductions.",
+      "stakeholders": "Governments, emitting firms, consumers and communities affected by climate impacts.",
+      "management": "Compare carbon taxation, caps, revenue recycling and complementary regulations, with verified emissions outcomes.",
+      "limit": "The earlier figure is a rounded decade comparison in the 2025 report, not a precisely dated annual series. This does not establish causal effectiveness or current coverage.",
+      "source": "https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets",
+      "task": "Calculate the percentage-point rise and the relative increase in coverage.",
+      "guidance": "16 percentage points; 16/12 ×100 ≈133%. Evaluate effectiveness with prices, enforcement and actual emissions data."
+    }
+  ]
+}
