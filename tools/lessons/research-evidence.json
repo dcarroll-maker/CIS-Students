@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Dated source extracts and original educational interpretation. Historical editions are retained intentionally, not described as latest. Estimates, conditional projections, targets and observations must not be conflated. New extracts checked on 14 December 2026.",
+  "scope": "Dated primary-source extracts and original educational interpretation. Historical editions are retained intentionally. Observations, estimates, policy documents and illustrative models are distinguished. NOAA annual series retain published uncertainty and source-file dates.",
   "records": [
     {
       "id": "st-helens-1980",
@@ -487,6 +487,633 @@
       "source": "https://www.worldbank.org/en/news/feature/2020/06/29/climate-finance-protects-the-vulnerable",
       "task": "Explain why evacuation numbers alone cannot establish the effectiveness of disaster risk reduction.",
       "guidance": "Need hazard severity, exposed population, access, warning response, losses and comparison with credible counterfactuals."
+    },
+    {
+      "id": "noaa-mlo-co2",
+      "title": "Mauna Loa atmospheric carbon dioxide: annual record",
+      "topics": [
+        "g-climate",
+        "e-2",
+        "e-6"
+      ],
+      "place": "Mauna Loa Observatory, Hawaiʻi, United States",
+      "coords": [
+        19.536,
+        -155.576
+      ],
+      "date": "1959–2025; NOAA file created 5 August 2026",
+      "kind": "Observed annual mean dry-air mole fraction",
+      "unit": "ppm",
+      "rows": [
+        [
+          "1959",
+          315.98
+        ],
+        [
+          "1960",
+          316.91
+        ],
+        [
+          "1961",
+          317.64
+        ],
+        [
+          "1962",
+          318.45
+        ],
+        [
+          "1963",
+          318.99
+        ],
+        [
+          "1964",
+          319.62
+        ],
+        [
+          "1965",
+          320.04
+        ],
+        [
+          "1966",
+          321.37
+        ],
+        [
+          "1967",
+          322.18
+        ],
+        [
+          "1968",
+          323.05
+        ],
+        [
+          "1969",
+          324.62
+        ],
+        [
+          "1970",
+          325.68
+        ],
+        [
+          "1971",
+          326.32
+        ],
+        [
+          "1972",
+          327.46
+        ],
+        [
+          "1973",
+          329.68
+        ],
+        [
+          "1974",
+          330.19
+        ],
+        [
+          "1975",
+          331.13
+        ],
+        [
+          "1976",
+          332.03
+        ],
+        [
+          "1977",
+          333.84
+        ],
+        [
+          "1978",
+          335.41
+        ],
+        [
+          "1979",
+          336.84
+        ],
+        [
+          "1980",
+          338.76
+        ],
+        [
+          "1981",
+          340.12
+        ],
+        [
+          "1982",
+          341.48
+        ],
+        [
+          "1983",
+          343.15
+        ],
+        [
+          "1984",
+          344.87
+        ],
+        [
+          "1985",
+          346.35
+        ],
+        [
+          "1986",
+          347.61
+        ],
+        [
+          "1987",
+          349.31
+        ],
+        [
+          "1988",
+          351.69
+        ],
+        [
+          "1989",
+          353.2
+        ],
+        [
+          "1990",
+          354.45
+        ],
+        [
+          "1991",
+          355.7
+        ],
+        [
+          "1992",
+          356.54
+        ],
+        [
+          "1993",
+          357.21
+        ],
+        [
+          "1994",
+          358.96
+        ],
+        [
+          "1995",
+          360.97
+        ],
+        [
+          "1996",
+          362.74
+        ],
+        [
+          "1997",
+          363.88
+        ],
+        [
+          "1998",
+          366.84
+        ],
+        [
+          "1999",
+          368.54
+        ],
+        [
+          "2000",
+          369.71
+        ],
+        [
+          "2001",
+          371.32
+        ],
+        [
+          "2002",
+          373.45
+        ],
+        [
+          "2003",
+          375.98
+        ],
+        [
+          "2004",
+          377.7
+        ],
+        [
+          "2005",
+          379.98
+        ],
+        [
+          "2006",
+          382.09
+        ],
+        [
+          "2007",
+          384.02
+        ],
+        [
+          "2008",
+          385.83
+        ],
+        [
+          "2009",
+          387.64
+        ],
+        [
+          "2010",
+          390.1
+        ],
+        [
+          "2011",
+          391.85
+        ],
+        [
+          "2012",
+          394.06
+        ],
+        [
+          "2013",
+          396.74
+        ],
+        [
+          "2014",
+          398.81
+        ],
+        [
+          "2015",
+          401.01
+        ],
+        [
+          "2016",
+          404.41
+        ],
+        [
+          "2017",
+          406.76
+        ],
+        [
+          "2018",
+          408.72
+        ],
+        [
+          "2019",
+          411.65
+        ],
+        [
+          "2020",
+          414.21
+        ],
+        [
+          "2021",
+          416.41
+        ],
+        [
+          "2022",
+          418.53
+        ],
+        [
+          "2023",
+          421.08
+        ],
+        [
+          "2024",
+          424.61
+        ],
+        [
+          "2025",
+          427.35
+        ]
+      ],
+      "uncertainty": [
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12,
+        0.12
+      ],
+      "evidence": "NOAA GML annual record increases from 315.98 ppm in 1959 to 427.35 ppm in 2025. Measurements through April 1974 originate from Scripps. After the 2022 eruption, observations from December 2022 through 4 July 2023 were taken at Maunakea.",
+      "reasoning": "Fossil carbon transfer, land-use changes and exchanges with terrestrial and ocean sinks affect atmospheric concentration. Annual means reduce the seasonal cycle but do not by themselves establish attribution.",
+      "stakeholders": "Atmospheric scientists, governments, emitting sectors and climate-vulnerable communities.",
+      "management": "Compare emissions mitigation and carbon-cycle monitoring; use emissions inventories and independent attribution evidence.",
+      "limit": "Station-based annual means, not global averages or annual emissions. Source reports 0.12 ppm uncertainty for each annual value; data can be recalibrated. Site interruption is documented. Credit NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography.",
+      "source": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt",
+      "task": "Calculate the absolute and percentage change from 1959 to 2025. Compare the mean annual increase in 1960–1980 and 2000–2020. Explain why this is not an emissions inventory.",
+      "guidance": "111.37 ppm; 35.25% (approximately). 1960–1980: (338.76−316.91)/20 = 1.09 ppm/year; 2000–2020: (414.21−369.71)/20 = 2.23 ppm/year. Concentration reflects net exchange with sinks as well as emissions."
+    },
+    {
+      "id": "noaa-global-n2o",
+      "title": "Global atmospheric nitrous oxide: annual record",
+      "topics": [
+        "e-2",
+        "e-5",
+        "e-6",
+        "g-climate"
+      ],
+      "place": "Global NOAA cooperative air-sampling network",
+      "date": "2001–2025; NOAA file created 5 July 2026",
+      "kind": "Estimated global annual mean from observations",
+      "unit": "ppb",
+      "rows": [
+        [
+          "2001",
+          316.36
+        ],
+        [
+          "2002",
+          316.94
+        ],
+        [
+          "2003",
+          317.63
+        ],
+        [
+          "2004",
+          318.25
+        ],
+        [
+          "2005",
+          318.91
+        ],
+        [
+          "2006",
+          319.82
+        ],
+        [
+          "2007",
+          320.44
+        ],
+        [
+          "2008",
+          321.5
+        ],
+        [
+          "2009",
+          322.27
+        ],
+        [
+          "2010",
+          323.18
+        ],
+        [
+          "2011",
+          324.21
+        ],
+        [
+          "2012",
+          325.05
+        ],
+        [
+          "2013",
+          325.94
+        ],
+        [
+          "2014",
+          327.09
+        ],
+        [
+          "2015",
+          328.17
+        ],
+        [
+          "2016",
+          328.95
+        ],
+        [
+          "2017",
+          329.74
+        ],
+        [
+          "2018",
+          330.9
+        ],
+        [
+          "2019",
+          331.88
+        ],
+        [
+          "2020",
+          333.01
+        ],
+        [
+          "2021",
+          334.27
+        ],
+        [
+          "2022",
+          335.62
+        ],
+        [
+          "2023",
+          336.68
+        ],
+        [
+          "2024",
+          337.71
+        ],
+        [
+          "2025",
+          338.86
+        ]
+      ],
+      "uncertainty": [
+        0.13,
+        0.12,
+        0.14,
+        0.13,
+        0.13,
+        0.12,
+        0.14,
+        0.13,
+        0.12,
+        0.12,
+        0.12,
+        0.14,
+        0.12,
+        0.12,
+        0.11,
+        0.13,
+        0.13,
+        0.13,
+        0.13,
+        0.06,
+        0.03,
+        0.03,
+        0.03,
+        0.02,
+        0.11
+      ],
+      "evidence": "NOAA GML reports global mean N₂O rising from 316.36 ppb in 2001 to 338.86 ppb in 2025. Network and analytical uncertainties are combined in the source.",
+      "reasoning": "Microbial soil and aquatic nitrogen transformations produce N₂O; fertiliser use and other anthropogenic activities can change emissions. Concentration depends on sources and atmospheric removal.",
+      "stakeholders": "Farmers, fertiliser suppliers, policymakers and environmental researchers.",
+      "management": "Compare nitrogen-use efficiency and soil-management options with monitoring of crop yield and emissions.",
+      "limit": "Global annual mean estimates, not site measurements or emissions. Uncertainties are reported by NOAA and may be revised. Units ppb differ from CO₂ ppm; concentration change alone cannot compare radiative forcing.",
+      "source": "https://gml.noaa.gov/webdata/ccgg/trends/n2o/n2o_annmean_gl.txt",
+      "task": "Calculate the absolute change from 2001 to 2025 and mean annual increase; compare uncertainty in those two annual means.",
+      "guidance": "22.50 ppb; 22.50/24 = 0.9375 ppb/year; reported uncertainties are 0.13 ppb and 0.11 ppb. Avoid interpreting measurement uncertainty as all sources of climate uncertainty."
+    },
+    {
+      "id": "aral-water-balance",
+      "title": "Aral Sea: irrigation and water-balance change",
+      "topics": [
+        "g-a",
+        "g-c",
+        "g-res",
+        "e-4",
+        "e-5"
+      ],
+      "place": "Kazakhstan and Uzbekistan",
+      "coords": [
+        45.016,
+        58.99
+      ],
+      "date": "Historical USGS Earthshots account; satellite imagery 1964–2024",
+      "kind": "Reported evaporation range bounds",
+      "unit": "mm/year",
+      "rows": [
+        [
+          "Lower evaporation estimate",
+          1000
+        ],
+        [
+          "Upper evaporation estimate",
+          1200
+        ]
+      ],
+      "evidence": "USGS describes annual precipitation below 200 mm and evaporation of about 1,000–1,200 mm, with river inflows essential to lake stability. Historical salinity was around 10 g/L before the 1960s; South Aral salinity later exceeded 100 g/L. Satellite images document spatial shrinkage.",
+      "reasoning": "Irrigation diversions reduce river inflows while evaporation removes water; salts concentrate as water volume declines. Northern and southern basins have distinct trajectories.",
+      "stakeholders": "Upstream irrigators, downstream fishing communities, governments and ecosystems.",
+      "management": "Compare irrigation demand management, shared-basin allocation and the northern Kok-Aral dam, completed in 2005.",
+      "limit": "Evaporation range is not a time series. Salinity statements have unequal spatial scope and one is a lower bound. Do not plot them as a precise continuous trend. The imagery provides separate spatial evidence.",
+      "source": "https://eros.usgs.gov/earthshots/aral-sea-kazakhstan-and-uzbekistan",
+      "task": "Use the precipitation upper bound to estimate a conservative lower bound on the annual atmospheric water deficit. Explain the importance of river inflows.",
+      "guidance": "More than 800 mm/year for the lower evaporation estimate; river inflows must offset the deficit for stable storage, with other fluxes accounted for."
+    },
+    {
+      "id": "costa-rica-forest-finance",
+      "title": "Costa Rica: results-based forest conservation finance",
+      "topics": [
+        "g-climate",
+        "g-res",
+        "e-3",
+        "e-6",
+        "e-econ"
+      ],
+      "place": "Costa Rica",
+      "date": "2018–2019 reductions; World Bank feature 16 November 2022",
+      "kind": "Reported first verified-reduction payment",
+      "unit": "million US dollars",
+      "rows": [
+        [
+          "First payment, 2022",
+          16.4
+        ]
+      ],
+      "evidence": "World Bank reports a US$16.4 million payment associated with independently verified emission reductions, and describes protected areas and payments for environmental services. The programme includes benefit-sharing arrangements for rural and Indigenous communities.",
+      "reasoning": "Conditional payments can change landowner incentives; forest monitoring and safeguards support accountability. Outcomes depend on additionality, land tenure, leakage and permanence.",
+      "stakeholders": "Landowners, Indigenous Peoples, forest communities, FONAFIFO and climate-finance institutions.",
+      "management": "Compare protected areas, conditional payments and restoration with transparent monitoring and distribution of benefits.",
+      "limit": "Payment is not an ecological outcome; different forest definitions produce different historical estimates. Do not infer total biodiversity gains from the financial figure.",
+      "source": "https://www.worldbank.org/en/news/feature/2022/11/16/costa-rica-s-forest-conservation-pays-off",
+      "task": "Explain two types of evidence needed to evaluate whether forest payments create durable environmental improvements.",
+      "guidance": "Independent forest-cover/carbon monitoring against a credible baseline and evidence of permanence/leakage; also habitat condition and equitable benefit distribution."
+    },
+    {
+      "id": "rwanda-plastics-law",
+      "title": "Rwanda: plastic waste legislation",
+      "topics": [
+        "g-res",
+        "e-7",
+        "e-law",
+        "e-eth"
+      ],
+      "place": "Rwanda",
+      "date": "2008 plastic-bag law; Law 17/2019",
+      "kind": "Documented statutory timeline",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "Rwanda introduced a plastic-bag prohibition in 2008; Law 17/2019 addresses manufacture, import, use and sale of plastic carry bags and single-use plastic items. The law assigns inspection responsibilities across institutions.",
+      "reasoning": "Restrictions change the availability of products; enforcement and alternatives influence actual consumption, litter and cross-border leakage.",
+      "stakeholders": "Consumers, retailers, manufacturers, customs officers and environmental regulators.",
+      "management": "Assess product restrictions alongside alternative packaging, enforcement and waste monitoring.",
+      "limit": "A legal text demonstrates obligations, not measured pollution reductions. Lifecycle comparisons of substitutes and enforcement outcomes require separate evidence.",
+      "source": "https://leap.unep.org/en/countries/rw/national-legislation/law-no-172019-relating-prohibition-manufacturing-importation-use",
+      "task": "Explain why adoption of a plastic prohibition is insufficient evidence of environmental effectiveness.",
+      "guidance": "Need compliance, waste composition, litter monitoring, cross-border leakage and substitute lifecycle impacts. Distinguish regulation from measured outcomes."
+    },
+    {
+      "id": "whanganui-legal-person",
+      "title": "Whanganui River: legal personhood and representation",
+      "topics": [
+        "g-a",
+        "e-4",
+        "e-law",
+        "e-eth"
+      ],
+      "place": "Aotearoa New Zealand",
+      "date": "Te Awa Tupua Act 2017, sections 12–19",
+      "kind": "Primary legislation",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "Section 14 of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 establishes the river entity's legal personhood. The Act provides for Te Pou Tupua and outlines the effect and limits of the legal status.",
+      "reasoning": "Legal recognition creates a framework for representation in governance. It may change whose interests enter decisions, without automatically overriding all other laws or restoring water quality.",
+      "stakeholders": "Whanganui Iwi, Te Pou Tupua, Crown institutions, local communities and water users.",
+      "management": "Examine representation, consultation, freshwater planning and monitoring under the legal framework.",
+      "limit": "Legal status is not evidence of ecological recovery or an unlimited veto. Examine statutory scope and outcome monitoring separately.",
+      "source": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/sections/DLM6831487/",
+      "task": "Distinguish legal personhood from ethical moral standing and evaluate one implication for river governance.",
+      "guidance": "Legal personhood creates rights, powers, duties and representation under a jurisdiction; moral standing concerns ethical consideration. Evaluate participation and institutional capacity using implementation evidence."
     }
   ]
 }
