@@ -2463,7 +2463,7 @@
       "prompt": "Explain two ways antecedent conditions influence storm discharge.",
       "practiceGuidance": "Saturated soils reduce available storage, increasing rapid runoff; dry soils may permit greater infiltration or, if compacted/hydrophobic, limit it. Award two linked mechanisms.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2480,7 +2480,7 @@
       "prompt": "Evaluate the use of catchment management to reduce downstream flood risk.",
       "practiceGuidance": "Compare infiltration, floodplain storage, drainage management and zoning; distinguish hazard from exposure; use named examples, upstream–downstream trade-offs, design limits and maintenance; conclude against clear criteria. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2497,7 +2497,7 @@
       "prompt": "Explain how changes in sediment supply can affect a beach profile.",
       "practiceGuidance": "Reduced input can create negative sediment budget; waves remove sediment, reducing width/height and protection. Increased input may support deposition, depending on energy and grain size.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2514,7 +2514,7 @@
       "prompt": "Evaluate coastal nourishment compared with hard engineering.",
       "practiceGuidance": "Compare sediment-cell effects, duration, cost, habitats, residual risk and equity; use named evidence and a justified context-specific judgement. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2531,7 +2531,7 @@
       "prompt": "Explain two reasons arid soils may be vulnerable to degradation.",
       "practiceGuidance": "Sparse cover exposes soil to wind and water erosion; low organic inputs reduce aggregation; intense episodic rainfall can generate runoff; award two linked mechanisms.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2548,7 +2548,7 @@
       "prompt": "Evaluate strategies for sustaining livelihoods in dryland environments.",
       "practiceGuidance": "Compare drought-adapted crops, water allocation, grazing management, local knowledge, costs and changing rainfall; distinguish aridity from degradation; use named examples. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2565,7 +2565,7 @@
       "prompt": "Explain why seismic intensity varies within an earthquake-affected region.",
       "practiceGuidance": "Distance and depth affect shaking; soft sediments amplify ground motion; local structures and ground conditions alter effects. Credit linked mechanisms.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2582,7 +2582,7 @@
       "prompt": "Evaluate the relative importance of preparedness and land-use planning in managing geophysical risk.",
       "practiceGuidance": "Compare warnings, drills, codes, hazard zoning, social access, enforcement and residual risks; use contrasting named cases; evaluate different hazard processes. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2599,7 +2599,7 @@
       "prompt": "Explain two ways tourism expenditure may leak out of a destination.",
       "practiceGuidance": "Imported goods transfer spending overseas; foreign ownership can repatriate profits; foreign intermediaries retain fees. Award two explained pathways.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2616,7 +2616,7 @@
       "prompt": "Evaluate visitor management as a means of improving destination sustainability.",
       "practiceGuidance": "Compare dispersal, limits, fees, transport and local ownership; use resident, ecological and economic outcomes, seasonality and displacement; conclude conditionally. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2633,7 +2633,7 @@
       "prompt": "Explain two pathways linking poor sanitation to food and health insecurity.",
       "practiceGuidance": "Pathogens can cause illness reducing nutrient absorption; healthcare and income costs reduce food access; contaminated water/food spreads disease. Credit linked mechanisms.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2650,7 +2650,7 @@
       "prompt": "Evaluate approaches to improving food security without increasing environmental pressure.",
       "practiceGuidance": "Compare yield, waste reduction, affordability, distribution, diets, water and ecosystem impacts; use named evidence, scale and trade-offs. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2667,7 +2667,7 @@
       "prompt": "Explain how urban form can influence exposure to heat.",
       "practiceGuidance": "Materials store and release heat; limited vegetation reduces evapotranspiration; geometry affects ventilation and radiation; exposure depends on activities and housing.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2684,7 +2684,7 @@
       "prompt": "Evaluate green infrastructure as a strategy for reducing urban environmental risks.",
       "practiceGuidance": "Compare shade, infiltration, cooling and habitat against land, water, maintenance, access and housing displacement; use named cases and residual risk. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2701,7 +2701,7 @@
       "prompt": "Explain why net migration can change a country's age structure.",
       "practiceGuidance": "Migration is age-selective; working-age inflows raise working-age share, while outflows can leave older/younger dependants; composition depends on actual age profiles.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2718,7 +2718,7 @@
       "prompt": "Evaluate policies designed to respond to population ageing.",
       "practiceGuidance": "Compare care, labour participation, migration, pensions and productivity; use named cases and distribution, fiscal costs, time lags and rights; distinguish age dependency from employment. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2735,7 +2735,7 @@
       "prompt": "Explain the difference between a climate forcing and a feedback using examples.",
       "practiceGuidance": "Forcing initially changes radiative balance, e.g. added CO₂; feedback modifies response, e.g. ice-albedo change. Credit definition plus linked examples.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2752,7 +2752,7 @@
       "prompt": "Evaluate adaptation measures for managing climate-related flooding.",
       "practiceGuidance": "Compare warning, land use, protection, ecosystem restoration and relocation; weigh equity, finance, climate uncertainty and limits; distinguish adaptation from mitigation. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2769,7 +2769,7 @@
       "prompt": "Explain why a resource may be renewable but insecure.",
       "practiceGuidance": "Withdrawal may exceed regeneration; uneven location, pollution, infrastructure or affordability constrain reliable access; credit linked mechanisms.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2786,7 +2786,7 @@
       "prompt": "Evaluate diversification and demand management as strategies for energy security.",
       "practiceGuidance": "Compare supply reliability, imports, storage, efficiency, rebound, affordability, emissions and resource dependencies; use named examples. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2803,7 +2803,7 @@
       "prompt": "Explain how spatial concentration of production can reinforce global economic power.",
       "practiceGuidance": "Clusters and infrastructure attract suppliers, skills and investment; scale and network position can increase bargaining capacity; concentration does not guarantee political control. This is preparatory short practice, not a standalone Paper 3 question.",
       "practiceType": "HL essay preparation",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2820,7 +2820,7 @@
       "prompt": "Examine how global production networks create both opportunities and dependencies.",
       "practiceGuidance": "Use named industries and places; compare employment, knowledge transfer, leakage, ownership, trade dependence and changing power; develop a balanced argument. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "HL essay preparation",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2837,7 +2837,7 @@
       "prompt": "Explain why a rise in average national income may not reduce inequalities in well-being.",
       "practiceGuidance": "Gains may accrue unevenly; unequal services, discrimination and geography limit capabilities; averages hide distribution; credit developed reasons. This is preparatory short practice, not a standalone Paper 3 question.",
       "practiceType": "HL essay preparation",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2854,7 +2854,7 @@
       "prompt": "Examine the extent to which improved connectivity promotes inclusive human development.",
       "practiceGuidance": "Compare access to jobs, education and services against digital exclusion, displacement, dependency and uneven gains; use named evidence and multiple scales. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "HL essay preparation",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2871,7 +2871,7 @@
       "prompt": "Explain how a disruption in one global network can produce cascading impacts.",
       "practiceGuidance": "Dependent suppliers lose inputs; low inventories and limited substitutes spread disruption downstream; feedback may amplify shortages and price rises. This is preparatory short practice, not a standalone Paper 3 question.",
       "practiceType": "HL essay preparation",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2888,7 +2888,7 @@
       "prompt": "Examine the trade-offs between efficiency and resilience in global resource networks.",
       "practiceGuidance": "Compare concentrated production, redundancy, inventory, diversification and cooperation; use named cases; consider costs and transfers of risk across places. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "HL essay preparation",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2905,7 +2905,7 @@
       "prompt": "Explain how negative feedback may stabilise a system.",
       "practiceGuidance": "Deviation from an equilibrium changes flows in an opposing direction; response reduces initial disturbance; use a clear example with causal loop.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2922,7 +2922,7 @@
       "prompt": "Evaluate the use of quantitative indicators for assessing environmental sustainability.",
       "practiceGuidance": "Compare measurable pressures, boundaries, scale, uncertainty, distribution and value judgements; indicators are not identical or automatically causal. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2939,7 +2939,7 @@
       "prompt": "Explain why high gross primary productivity may coexist with relatively low net primary productivity.",
       "practiceGuidance": "High producer respiration uses a substantial fraction of gross production; NPP=GPP−R; temperature and biomass can influence respiration; distinguish rates from stocks.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2956,7 +2956,7 @@
       "prompt": "Evaluate the usefulness of productivity measures for understanding ecosystem change.",
       "practiceGuidance": "Compare GPP, NPP, respiration and consumer production; include nutrient/light limits, seasonal variability, measurement uncertainty and ecosystem context. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -2973,7 +2973,7 @@
       "prompt": "Explain how habitat fragmentation can alter genetic diversity.",
       "practiceGuidance": "Isolation reduces gene flow; smaller populations increase genetic drift and inbreeding; diversity may decline, reducing adaptive capacity; not inevitable in all populations.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -2990,7 +2990,7 @@
       "prompt": "Evaluate habitat connectivity as a conservation strategy.",
       "practiceGuidance": "Compare corridors, protected areas, restoration, genetic exchange, invasive species/disease risks, land rights, maintenance and monitoring; use named evidence. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -3007,7 +3007,7 @@
       "prompt": "Explain why dissolved oxygen may vary between surface and deep water.",
       "practiceGuidance": "Light supports photosynthesis near surface; stratification restricts deep mixing; decomposition consumes oxygen; temperature affects solubility. Credit linked processes.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -3024,7 +3024,7 @@
       "prompt": "Evaluate strategies for addressing nutrient enrichment of water systems.",
       "practiceGuidance": "Compare fertiliser management, buffers, wastewater treatment, monitoring and catchment governance; discuss time lags, diffuse sources, costs and uncertainty. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -3041,7 +3041,7 @@
       "prompt": "Explain two ways soil structure influences plant growth.",
       "practiceGuidance": "Aggregates create pores supporting aeration and infiltration; compaction reduces root penetration and water movement; structure affects water availability; credit two mechanisms.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -3058,7 +3058,7 @@
       "prompt": "Evaluate soil management practices for maintaining food production and ecosystem function.",
       "practiceGuidance": "Compare cover crops, reduced disturbance, organic inputs, nutrient management, erosion and context-specific yield; use evidence, costs, trade-offs and soil indicators. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -3075,7 +3075,7 @@
       "prompt": "Explain how a change in surface albedo can amplify climate warming.",
       "practiceGuidance": "Reduced snow/ice exposes darker surfaces; less reflected shortwave; more absorption; further warming reinforces loss.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -3092,7 +3092,7 @@
       "prompt": "Evaluate mitigation and adaptation as complementary responses to climate change.",
       "practiceGuidance": "Compare emissions reduction, vulnerability reduction, timing, finance, residual risk, distribution and limits; use named evidence, not equivalent substitutes. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -3109,7 +3109,7 @@
       "prompt": "Explain why a rise in renewable generation capacity does not imply an equal rise in electricity output.",
       "practiceGuidance": "Capacity is maximum power; output depends on resource availability, capacity factor, outages and curtailment; use consistent units.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -3126,7 +3126,7 @@
       "prompt": "Evaluate the role of storage and demand management in a renewable electricity transition.",
       "practiceGuidance": "Compare flexibility, efficiency losses, minerals, cost, reliability, demand timing, alternatives and lifecycle effects; use context and justified judgement. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -3143,7 +3143,7 @@
       "prompt": "Explain why population growth need not cause a proportional increase in environmental impact.",
       "practiceGuidance": "Per-capita consumption and production technology vary; policy and distribution affect total pressure; distinguish population, intensity and totals.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -3160,7 +3160,7 @@
       "prompt": "Evaluate compact urban development as a strategy for environmental sustainability.",
       "practiceGuidance": "Compare transport, energy, land, access, affordability, heat and green space; use actual cases and recognise trade-offs. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -3177,7 +3177,7 @@
       "prompt": "Explain two reasons statutory environmental standards may fail to achieve ecological recovery.",
       "practiceGuidance": "Weak enforcement may permit noncompliance; standards may be insufficient; legacy pollution and outside sources can persist; recovery lags. Credit two explained reasons.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -3194,7 +3194,7 @@
       "prompt": "Evaluate the role of environmental law in addressing transboundary pollution.",
       "practiceGuidance": "Compare obligations, monitoring, institutions, enforcement, shared costs, equity, sovereignty and ecological outcomes; distinguish treaty text and implementation. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -3211,7 +3211,7 @@
       "prompt": "Explain why relative decoupling may occur alongside increasing total emissions.",
       "practiceGuidance": "Emissions per output unit decline, but output grows faster; total emissions=output×intensity; use consistent boundaries and account for outsourcing.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -3228,7 +3228,7 @@
       "prompt": "Evaluate market-based instruments alongside regulation for reducing environmental externalities.",
       "practiceGuidance": "Compare price incentives, caps, standards, monitoring, distribution, rebound and actual outcome evidence; distinguish adoption from impact. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -3245,7 +3245,7 @@
       "prompt": "Explain how rights-based and consequentialist reasoning may lead to different environmental decisions.",
       "practiceGuidance": "Rights-based views emphasise duties and constraints; consequentialism compares outcomes; a decision maximising aggregate benefits may conflict with a right; use an example.",
       "practiceType": "IB-style short practice",
-      "skill": "Explanation",
+      "skill": "Causal explanation",
       "difficulty": "Developing"
     },
     {
@@ -3262,7 +3262,7 @@
       "prompt": "Evaluate the role of environmental justice in decisions about allocating scarce resources.",
       "practiceGuidance": "Compare distribution, recognition, participation and intergenerational duties; apply competing ethical frameworks and empirical evidence; justify a conditional judgement. Original indicative guidance; use the relevant IB markbands for formal assessment.",
       "practiceType": "IB-style extended practice",
-      "skill": "Evaluation",
+      "skill": "Extended response",
       "difficulty": "Advanced"
     },
     {
@@ -3274,7 +3274,7 @@
       "command": "Calculate",
       "marks": 2,
       "prompt": "Calculate the percentage reduction between 2022 and 2024 using rounded rates.",
-      "practiceGuidance": "(1.51−1.40)/1.51 ×100 ≈7.3%; rounding affects the result.",
+      "practiceGuidance": "(1.51−1.40)/1.51 ×100 ≈7.3%; rounding affects the result. Award one mark for correct method and one for the answer with appropriate units.",
       "origin": "Original source-based practice · Hong Kong municipal waste disposal trend",
       "practiceType": "Original data response",
       "skill": "Data interpretation",
@@ -3290,7 +3290,7 @@
       "command": "Calculate",
       "marks": 3,
       "prompt": "Estimate the household share in million tonnes and explain one limitation.",
-      "practiceGuidance": "1,050 ×0.60 =630 million tonnes, approximate; includes inedible parts.",
+      "practiceGuidance": "1,050 ×0.60 =630 million tonnes, approximate; includes inedible parts. Award one for method, one for the correct estimate and one for limitation.",
       "origin": "Original source-based practice · Food waste at consumer and retail stages",
       "practiceType": "Original data response",
       "skill": "Data interpretation",
@@ -3306,7 +3306,7 @@
       "command": "Calculate",
       "marks": 2,
       "prompt": "Calculate approximate relative reduction in the access gap.",
-      "practiceGuidance": "19/685 ×100 ≈2.8%; not a change in percentage access.",
+      "practiceGuidance": "19/685 ×100 ≈2.8%; not a change in percentage access. Award one mark for correct method and one for the answer with appropriate units.",
       "origin": "Original source-based practice · Electricity access and development gaps",
       "practiceType": "Original data response",
       "skill": "Data interpretation",
@@ -3322,7 +3322,7 @@
       "command": "Calculate",
       "marks": 2,
       "prompt": "Calculate percentage growth from 2024 to 2025.",
-      "practiceGuidance": "(49.89−44.5)/44.5 ×100 ≈12.1%; values rounded.",
+      "practiceGuidance": "(49.89−44.5)/44.5 ×100 ≈12.1%; values rounded. Award one mark for correct method and one for the answer with appropriate units.",
       "origin": "Original source-based practice · Hong Kong visitor recovery 2023–2025",
       "practiceType": "Original data response",
       "skill": "Data interpretation",
@@ -3336,9 +3336,9 @@
       "level": "SL/HL",
       "paper": "Paper 1",
       "command": "Calculate",
-      "marks": 2,
+      "marks": 3,
       "prompt": "Calculate the percentage increase and explain why it is not incidence.",
-      "practiceGuidance": "11/252 ×100 ≈4.4%; incidence requires an at-risk population denominator and specified time.",
+      "practiceGuidance": "11/252 ×100 ≈4.4%; incidence requires an at-risk population denominator and specified time. Award one for method, one for percentage and one for explaining the at-risk denominator.",
       "origin": "Original source-based practice · Global malaria burden: historical comparison",
       "practiceType": "Original data response",
       "skill": "Data interpretation",
@@ -3354,7 +3354,7 @@
       "command": "Calculate",
       "marks": 2,
       "prompt": "Calculate China's share of global production in the reported year.",
-      "practiceGuidance": "12.4/17.3 ×100 ≈71.7%; manufacturing concentration does not measure geopolitical power by itself.",
+      "practiceGuidance": "12.4/17.3 ×100 ≈71.7%; manufacturing concentration does not measure geopolitical power by itself. Award one mark for correct method and one for the answer with appropriate units.",
       "origin": "Original source-based practice · Electric car production and spatial concentration",
       "practiceType": "Original data response",
       "skill": "Data interpretation",
