@@ -33,7 +33,31 @@
           "annotation": "Provides a qualified judgement tied to the question, not a generic summary. Stronger still with quantitative performance from two contrasting catchments."
         }
       ],
-      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison.",
+      "contrast": {
+        "label": "Developing response — constructed for comparison, not awarded a grade",
+        "paragraphs": [
+          {
+            "text": "Catchment management reduces floods because trees absorb water and dams store it. Floods can happen if there is heavy rain, so it is important to use these methods.",
+            "annotation": "Some relevant knowledge, but the mechanism is incomplete: distinguish interception, infiltration and storage, and explain how these alter peak discharge and timing."
+          },
+          {
+            "text": "The Netherlands has a scheme called Room for the River, which makes the river bigger. This is good because water can get through. Flood walls are also good because they protect people.",
+            "annotation": "A named example is useful, but there is little comparison or evidence. Explain how greater conveyance may lower water level for a given discharge, then consider land-use costs and residual risk."
+          },
+          {
+            "text": "Overall all the methods are effective because they stop floods. The government should use more methods to protect people.",
+            "annotation": "Overstates effectiveness and does not weigh alternatives. Specify the conditions under which measures work, and distinguish reducing hazard from reducing exposure."
+          }
+        ],
+        "task": "Rewrite the second paragraph to compare floodplain storage, river widening and walls using two explicit criteria: downstream risk and land requirements.",
+        "checklist": [
+          "Does the response answer the command term and maintain a clear argument?",
+          "Is evidence accurately defined, dated and linked to a mechanism?",
+          "Are alternatives compared using explicit criteria?",
+          "Is the judgement qualified by context and evidence limitations?"
+        ]
+      }
     },
     {
       "id": "climate-adaptation",
@@ -66,7 +90,31 @@
           "annotation": "Explicit contextual judgement and limits. More precise comparison of costs and post-event outcomes would further strengthen the answer."
         }
       ],
-      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison.",
+      "contrast": {
+        "label": "Developing response — constructed for comparison, not awarded a grade",
+        "paragraphs": [
+          {
+            "text": "Climate change means there will be more flooding, and countries need to adapt. They can build flood defences or evacuate people.",
+            "annotation": "Identifies adaptation but overgeneralises flood trends and does not distinguish the hazard from exposure and vulnerability."
+          },
+          {
+            "text": "Bangladesh evacuated 2.4 million people in 2020 before Cyclone Amphan. This shows that evacuation was successful. The Netherlands has Room for the River to protect settlements from floods.",
+            "annotation": "Uses specific dated evidence, but wrongly treats the evacuation count as sufficient proof of success. Compare warning access, exposed population and outcomes; explain the physical mechanism of river widening."
+          },
+          {
+            "text": "Adaptation is expensive, but it is worth it because floods are dangerous. Richer countries can build stronger defences.",
+            "annotation": "Recognises cost but lacks an explicit comparative judgement. Discuss maintenance, affordability, participation and the limits of each measure in different contexts."
+          }
+        ],
+        "task": "Retain the accurate evacuation statistic, then qualify its meaning and compare the two cases without assuming equal financial or geographic conditions.",
+        "checklist": [
+          "Does the response answer the command term and maintain a clear argument?",
+          "Is evidence accurately defined, dated and linked to a mechanism?",
+          "Are alternatives compared using explicit criteria?",
+          "Is the judgement qualified by context and evidence limitations?"
+        ]
+      }
     },
     {
       "id": "production-networks",
@@ -98,7 +146,31 @@
           "annotation": "Synthesis addresses both sides of the question. For formal Paper 3 work, use the relevant markbands and strengthen the comparative evidence."
         }
       ],
-      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison.",
+      "contrast": {
+        "label": "Developing response — constructed for comparison, not awarded a grade",
+        "paragraphs": [
+          {
+            "text": "Global production networks make products around the world. Countries can sell goods and create jobs, which improves their economies.",
+            "annotation": "Relevant general description, but lacks network terminology, spatial mechanisms and distinction between production and retained value."
+          },
+          {
+            "text": "China makes many electric cars. In 2024 it produced 12.4 million of the world's 17.3 million electric cars. Other countries depend on China to buy these cars, so China has more power.",
+            "annotation": "The production statistic is relevant, but the inference is too broad. Explain supplier clusters, component and technology dependencies; production share is not the same as export share, profit share or political power."
+          },
+          {
+            "text": "Production networks are both good and bad. Countries should try to make more goods themselves to avoid dependency.",
+            "annotation": "A two-sided conclusion is present but not justified. Compare diversification costs, skills, local linkages and ownership, and explain where dependence may persist."
+          }
+        ],
+        "task": "Use the same China statistic to construct a causal chain linking agglomeration to opportunity and supply-chain concentration to dependency.",
+        "checklist": [
+          "Does the response answer the command term and maintain a clear argument?",
+          "Is evidence accurately defined, dated and linked to a mechanism?",
+          "Are alternatives compared using explicit criteria?",
+          "Is the judgement qualified by context and evidence limitations?"
+        ]
+      }
     },
     {
       "id": "nutrient-management",
@@ -130,7 +202,31 @@
           "annotation": "A reasoned conditional judgement; could improve by adding actual before/after nutrient and oxygen measurements."
         }
       ],
-      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison.",
+      "contrast": {
+        "label": "Developing response — constructed for comparison, not awarded a grade",
+        "paragraphs": [
+          {
+            "text": "Too much fertiliser gets into water and causes algae. This is eutrophication and is bad for fish.",
+            "annotation": "Identifies the process but omits the critical sequence: nutrient limitation, increased production, decomposition and oxygen demand."
+          },
+          {
+            "text": "Farmers can use less fertiliser and sewage should be treated. The USA has rules for Chesapeake Bay limiting nitrogen and phosphorus, so these rules improve the water.",
+            "annotation": "Names relevant strategies and a case, but does not explain distinct mechanisms or demonstrate improvement. Statutory targets are not measurements. Include actual monitoring needs and time lags."
+          },
+          {
+            "text": "I think treating sewage is the best solution because it cleans water. Fertiliser is still needed for crops.",
+            "annotation": "Recognises a trade-off, but conclusion is not supported by source shares or criteria. Compare diffuse and point sources and qualify which intervention is most suitable."
+          }
+        ],
+        "task": "Rewrite the management paragraph with an explicit nutrient-to-hypoxia pathway and one reason each intervention might fail.",
+        "checklist": [
+          "Does the response answer the command term and maintain a clear argument?",
+          "Is evidence accurately defined, dated and linked to a mechanism?",
+          "Are alternatives compared using explicit criteria?",
+          "Is the judgement qualified by context and evidence limitations?"
+        ]
+      }
     },
     {
       "id": "environmental-economics",
@@ -164,7 +260,31 @@
           "annotation": "Explicit conclusion integrates environmental and ecological economics, including distribution and limits."
         }
       ],
-      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison.",
+      "contrast": {
+        "label": "Developing response — constructed for comparison, not awarded a grade",
+        "paragraphs": [
+          {
+            "text": "An externality is when the environment is damaged by businesses. Taxes make it more expensive to pollute and companies will stop pollution.",
+            "annotation": "Approximate meaning, but external costs are imposed on others and not necessarily only by businesses. A price changes incentives; it does not guarantee emissions stop."
+          },
+          {
+            "text": "Carbon pricing covered about 28% of world greenhouse gas emissions in 2025. This shows carbon pricing works. Countries can also ban harmful plastics, such as Rwanda.",
+            "annotation": "Specific policy evidence is used, but coverage measures adoption, not avoided emissions. Distinguish carbon tax and emissions trading, and assess enforcement and alternative material impacts."
+          },
+          {
+            "text": "Market methods are better because they encourage companies to change without banning things, but regulations are also useful.",
+            "annotation": "States preference without comparative criteria. Discuss price responsiveness, enforceable standards, irreversible harm, distribution and observed outcomes."
+          }
+        ],
+        "task": "Explain why an adoption measure is not an outcome measure. Then construct a conditional judgement about a policy mix.",
+        "checklist": [
+          "Does the response answer the command term and maintain a clear argument?",
+          "Is evidence accurately defined, dated and linked to a mechanism?",
+          "Are alternatives compared using explicit criteria?",
+          "Is the judgement qualified by context and evidence limitations?"
+        ]
+      }
     },
     {
       "id": "environmental-justice",
@@ -197,7 +317,31 @@
           "annotation": "Synthesises frameworks and gives a justified conclusion. Stronger with actual allocation or outcome evidence from a contrasting basin."
         }
       ],
-      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison."
+      "reflection": "Before reading the commentary, highlight the claim, evidence, mechanism, qualification and judgement. Rewrite one paragraph to add relevant precise evidence or a stronger comparison.",
+      "contrast": {
+        "label": "Developing response — constructed for comparison, not awarded a grade",
+        "paragraphs": [
+          {
+            "text": "Environmental justice means everyone gets the same resources. When water is scarce it should be shared equally because that is fair.",
+            "annotation": "Relevant ethical concern, but equality is not identical to equity; needs, rights, recognition and participation also matter."
+          },
+          {
+            "text": "The Aral Sea became smaller because farmers used the river water. The Whanganui River in New Zealand has legal rights, which means that the river is protected.",
+            "annotation": "Names two relevant cases but overstates legal outcomes. Explain upstream benefits and downstream harm, distinguish legal personhood from ethical standing, and consider representation and monitoring."
+          },
+          {
+            "text": "The fairest solution is to let people use enough water and protect the environment. Governments should make rules.",
+            "annotation": "Broad judgement but lacks a framework for conflicting claims, feasible allocations and trade-offs. Apply rights-based and consequentialist reasoning to a concrete decision."
+          }
+        ],
+        "task": "Compare a rights-based and a consequentialist argument for an environmental flow allocation, then identify the evidence needed to evaluate each.",
+        "checklist": [
+          "Does the response answer the command term and maintain a clear argument?",
+          "Is evidence accurately defined, dated and linked to a mechanism?",
+          "Are alternatives compared using explicit criteria?",
+          "Is the judgement qualified by context and evidence limitations?"
+        ]
+      }
     }
   ]
 }
