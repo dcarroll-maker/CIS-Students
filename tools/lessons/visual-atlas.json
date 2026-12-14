@@ -1729,7 +1729,17 @@
           110,
           "Retreat upstream"
         ]
-      ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "Option A.1"
+        ],
+        "guide": "Geography guide (first assessment 2019), p.28",
+        "note": "Waterfall formation and fluvial erosion; supplementary explanation, not full coverage of the section.",
+        "checked": "2026-12-14"
+      }
     },
     {
       "id": "longshore-drift",
@@ -1816,7 +1826,17 @@
           164,
           "Spit and recurved end"
         ]
-      ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "Option B.2"
+        ],
+        "guide": "Geography guide (first assessment 2019), p.30",
+        "note": "Littoral drift and depositional coastal landforms; supplementary illustration.",
+        "checked": "2026-12-14"
+      }
     },
     {
       "id": "glacial-valley",
@@ -1886,7 +1906,17 @@
           265,
           "Earlier V profile (conceptual)"
         ]
-      ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "Option C.2"
+        ],
+        "guide": "Geography guide (first assessment 2019), p.32",
+        "note": "Glacial erosion and troughs; one of several required landscapes.",
+        "checked": "2026-12-14"
+      }
     },
     {
       "id": "transform-boundary",
@@ -1985,7 +2015,17 @@
           200,
           "Offset marker"
         ]
-      ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "Option D.1"
+        ],
+        "guide": "Geography guide (first assessment 2019), p.34",
+        "note": "Earthquakes related to plate-margin motion; does not cover earthquake wave types or secondary hazards.",
+        "checked": "2026-12-14"
+      }
     },
     {
       "id": "succession-trajectory",
@@ -2062,7 +2102,19 @@
           290,
           "Time after disturbance"
         ]
-      ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "2.5.3",
+          "2.5.4",
+          "2.5.7"
+        ],
+        "guide": "ESS guide (first assessment 2026), pp.53–54",
+        "note": "Conceptual community and biomass changes; does not cover all succession processes or required examples.",
+        "checked": "2026-12-14"
+      }
     },
     {
       "id": "eutrophication",
@@ -2202,7 +2254,18 @@
           245,
           "Low oxygen at depth"
         ]
-      ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "4.4.5",
+          "4.4.6"
+        ],
+        "guide": "ESS guide (first assessment 2026), pp.70–71",
+        "note": "Nutrient limitation, bloom and oxygen-demand pathway; a separate feedback model and management detail are still required.",
+        "checked": "2026-12-14"
+      }
     },
     {
       "id": "water-treatment",
@@ -2324,7 +2387,17 @@
           265,
           "Excess biomass"
         ]
-      ]
+      ],
+      "level": "HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "4.4.12"
+        ],
+        "guide": "ESS guide (first assessment 2026), p.71",
+        "note": "Specific wastewater treatment stages are HL; SL students encounter pollutant management more generally in 4.4.8.",
+        "checked": "2026-12-14"
+      }
     },
     {
       "id": "climate-feedback",
@@ -2425,7 +2498,18 @@
           165,
           "More absorption"
         ]
-      ]
+      ],
+      "level": "SL/HL",
+      "mapping": {
+        "status": "Resource link checked against guide",
+        "references": [
+          "1.2.10",
+          "6.2.7"
+        ],
+        "guide": "ESS guide (first assessment 2026), pp.34,81–82",
+        "note": "A single positive feedback example; does not cover all greenhouse forcing or climate feedback mechanisms.",
+        "checked": "2026-12-14"
+      }
     }
   ]
 }
