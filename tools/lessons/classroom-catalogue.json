@@ -730,6 +730,36 @@
       "id": "systems-feedback",
       "topic": "e-1",
       "title": "Feedback and equilibrium"
+    },
+    {
+      "id": "predator-prey",
+      "topic": "e-2",
+      "title": "Predator–prey interactions"
+    },
+    {
+      "id": "soil-carbon",
+      "topic": "e-5",
+      "title": "Soil organic carbon stocks"
+    },
+    {
+      "id": "fishery-yield",
+      "topic": "e-4",
+      "title": "Fish stock and sustainable harvest"
+    },
+    {
+      "id": "climate-profile",
+      "topic": "g-a",
+      "title": "Seasonal climate and water balance"
+    },
+    {
+      "id": "age-dependency",
+      "topic": "g-pop",
+      "title": "Age dependency and demographic structure"
+    },
+    {
+      "id": "ocean-carbonate",
+      "topic": "e-4",
+      "title": "pH and hydrogen-ion activity"
     }
   ],
   "academicReview": {
