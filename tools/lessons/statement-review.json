@@ -1,0 +1,200 @@
+{
+  "schema": 1,
+  "scope": "Targeted audit of ESS 4.4 only. Original concise resource labels; the official guide remains authoritative. Links are relevant starting points, not proof of complete coverage. Other existing syllabus references are candidate mappings.",
+  "guide": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf",
+  "reviewed": "2026-12-14",
+  "records": [
+    {
+      "id": "4.4.1",
+      "topic": "e-4",
+      "title": "Pollution sources and local impacts",
+      "level": "SL/HL",
+      "page": 70,
+      "links": [
+        {
+          "area": "case",
+          "id": "chesapeake-tmdl"
+        }
+      ],
+      "gap": "Add a fully evidenced local pollution case with measured impacts and management outcomes."
+    },
+    {
+      "id": "4.4.2",
+      "topic": "e-4",
+      "title": "Marine plastics and microplastics",
+      "level": "SL/HL",
+      "page": 70,
+      "links": [],
+      "gap": "Needs ocean transport, ingestion and contaminant-transfer evidence."
+    },
+    {
+      "id": "4.4.3",
+      "topic": "e-4",
+      "title": "Water-quality indicators and monitoring",
+      "level": "SL/HL",
+      "page": 70,
+      "links": [],
+      "gap": "Needs a complete safe measurement protocol and authentic paired indicator data."
+    },
+    {
+      "id": "4.4.4",
+      "topic": "e-4",
+      "title": "Five-day biochemical oxygen demand",
+      "level": "SL/HL",
+      "page": 70,
+      "links": [],
+      "gap": "Needs worked BOD measurement, conditions and interpretation."
+    },
+    {
+      "id": "4.4.5",
+      "topic": "e-4",
+      "title": "Nutrient limitation and algal production",
+      "level": "SL/HL",
+      "page": 70,
+      "links": [
+        {
+          "area": "visual",
+          "id": "eutrophication"
+        }
+      ],
+      "gap": "Add quantitative nutrient-limitation evidence."
+    },
+    {
+      "id": "4.4.6",
+      "topic": "e-4",
+      "title": "Decomposition, oxygen depletion and feedback",
+      "level": "SL/HL",
+      "page": 70,
+      "links": [
+        {
+          "area": "visual",
+          "id": "eutrophication"
+        }
+      ],
+      "gap": "Add closed-loop nutrient feedback and measured oxygen data."
+    },
+    {
+      "id": "4.4.7",
+      "topic": "e-4",
+      "title": "Impacts on aquatic ecosystem services",
+      "level": "SL/HL",
+      "page": 71,
+      "links": [
+        {
+          "area": "case",
+          "id": "chesapeake-tmdl"
+        }
+      ],
+      "gap": "Add measured fisheries, recreation or health outcomes."
+    },
+    {
+      "id": "4.4.8",
+      "topic": "e-4",
+      "title": "Pollution prevention, release control and restoration",
+      "level": "SL/HL",
+      "page": 71,
+      "links": [
+        {
+          "area": "exemplar",
+          "id": "nutrient-management"
+        }
+      ],
+      "gap": "Add explicit comparison of the three intervention levels."
+    },
+    {
+      "id": "4.4.9",
+      "topic": "e-4",
+      "title": "Pollutant types and pathways",
+      "level": "HL",
+      "page": 71,
+      "links": [],
+      "gap": "Needs comparative evidence for organic, chemical, persistent, plastic and thermal pollutants."
+    },
+    {
+      "id": "4.4.10",
+      "topic": "e-4",
+      "title": "Freshwater and marine harmful algal blooms",
+      "level": "HL",
+      "page": 71,
+      "links": [],
+      "gap": "Needs one verified freshwater and one marine toxin-producing bloom example."
+    },
+    {
+      "id": "4.4.11",
+      "topic": "e-4",
+      "title": "Combined drivers of oxygen depletion",
+      "level": "HL",
+      "page": 71,
+      "links": [
+        {
+          "area": "visual",
+          "id": "stratification"
+        },
+        {
+          "area": "visual",
+          "id": "eutrophication"
+        }
+      ],
+      "gap": "Add combined warming, sewage and stratification data."
+    },
+    {
+      "id": "4.4.12",
+      "topic": "e-4",
+      "title": "Primary, secondary and tertiary sewage treatment",
+      "level": "HL",
+      "page": 71,
+      "links": [
+        {
+          "area": "visual",
+          "id": "water-treatment"
+        }
+      ],
+      "gap": "Add specific biological and chemical mechanisms and equitable access evidence."
+    },
+    {
+      "id": "4.4.13",
+      "topic": "e-4",
+      "title": "Pollution-tolerant and sensitive organisms",
+      "level": "HL",
+      "page": 72,
+      "links": [],
+      "gap": "Needs identified tolerant and sensitive species with local ecological context."
+    },
+    {
+      "id": "4.4.14",
+      "topic": "e-4",
+      "title": "Biotic indices and BOD protocols",
+      "level": "HL",
+      "page": 72,
+      "links": [],
+      "gap": "Needs a named index protocol with species scores and sample data; diversity alone is not water quality."
+    },
+    {
+      "id": "4.4.15",
+      "topic": "e-4",
+      "title": "Weighted water-quality index",
+      "level": "HL",
+      "page": 72,
+      "links": [],
+      "gap": "Needs named index, defined weights and parameter transformations."
+    },
+    {
+      "id": "4.4.16",
+      "topic": "e-4",
+      "title": "Drinking-water standards and regulation",
+      "level": "HL",
+      "page": 72,
+      "links": [],
+      "gap": "Needs current WHO guidance and a dated jurisdiction-specific standard."
+    },
+    {
+      "id": "4.4.17",
+      "topic": "e-4",
+      "title": "Citizen action and pollution reduction",
+      "level": "HL",
+      "page": 72,
+      "links": [],
+      "gap": "Needs evidence of monitoring, collective action and resulting outcomes."
+    }
+  ]
+}
