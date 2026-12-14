@@ -1,0 +1,1641 @@
+{
+  "schema": 1,
+  "scope": "Original vector teaching schematics; no observed measurements or geographic scale. Downloadable labelled and unlabelled variants. Examination practice is original, not official IB material.",
+  "records": [
+    {
+      "id": "river-meander",
+      "topic": "g-a",
+      "title": "Meander erosion and deposition",
+      "kind": "plan",
+      "explanation": "The outer bend commonly has faster flow and lateral erosion; the inner bend supports point-bar deposition. Secondary circulation redistributes sediment. Channel form also depends on bank strength and discharge.",
+      "question": "Explain why a meander migrates laterally. [4]",
+      "guidance": "Outer-bank erosion moves the bank outward; slower inner-bank flow deposits material; secondary circulation transfers sediment; repeated erosion and deposition shift the bend.",
+      "shapes": [
+        [
+          "path",
+          "M 30 180 C 180 20 330 20 300 135 S 460 260 590 100 L 590 180 C 430 330 220 230 235 140 S 150 100 30 250 Z",
+          "water"
+        ],
+        [
+          "path",
+          "M 135 111 Q 215 70 245 123 Q 190 100 160 148 Z",
+          "sand"
+        ],
+        [
+          "path",
+          "M 325 206 Q 390 260 450 227 L 411 191 Z",
+          "sand"
+        ],
+        [
+          "arrow",
+          85,
+          182,
+          155,
+          122
+        ],
+        [
+          "arrow",
+          352,
+          190,
+          420,
+          223
+        ]
+      ],
+      "labels": [
+        [
+          155,
+          50,
+          235,
+          83,
+          "Outer-bank erosion"
+        ],
+        [
+          28,
+          295,
+          165,
+          141,
+          "Inner-bank deposition"
+        ],
+        [
+          396,
+          65,
+          420,
+          210,
+          "Channel migration"
+        ]
+      ]
+    },
+    {
+      "id": "wave-refraction",
+      "topic": "g-b",
+      "title": "Wave refraction around a headland",
+      "kind": "plan",
+      "explanation": "Wave crests slow where water becomes shallower. Refraction bends the crests around a headland; rays converge in exposed locations and diverge in sheltered bays. Local bathymetry controls the actual pattern.",
+      "question": "Explain how wave refraction can contribute to contrasting erosion rates. [4]",
+      "guidance": "Wave speed decreases in shallow water; crest orientation changes; energy converges at exposed headland; bays receive more dispersed energy, favouring deposition where supply permits.",
+      "shapes": [
+        [
+          "path",
+          "M 480 15 L 640 15 L 640 315 L 485 315 Q 570 245 445 208 Q 340 164 445 119 Q 565 60 480 15 Z",
+          "land"
+        ],
+        [
+          "path",
+          "M 150 25 Q 280 165 150 305 M 240 25 Q 370 165 240 305 M 330 35 Q 450 165 330 295",
+          "line"
+        ],
+        [
+          "arrow",
+          110,
+          90,
+          280,
+          130
+        ],
+        [
+          "arrow",
+          110,
+          235,
+          280,
+          190
+        ],
+        [
+          "arrow",
+          255,
+          164,
+          414,
+          164
+        ]
+      ],
+      "labels": [
+        [
+          25,
+          45,
+          177,
+          73,
+          "Wave crests"
+        ],
+        [
+          466,
+          90,
+          442,
+          160,
+          "Headland"
+        ],
+        [
+          475,
+          285,
+          510,
+          252,
+          "Sheltered bay"
+        ]
+      ]
+    },
+    {
+      "id": "subduction",
+      "topic": "g-d",
+      "title": "Oceanic–continental convergence",
+      "kind": "cross-section",
+      "explanation": "A dense oceanic plate descends beneath another plate. Water released from the slab promotes partial melting in the overlying mantle wedge. Magma may rise, forming volcanoes. Earthquakes occur along the plate interface and within the slab.",
+      "question": "Explain the formation of a volcanic arc at a subduction boundary. [4]",
+      "guidance": "Oceanic plate subducts; dehydration releases water; lowered melting temperature promotes partial melting in mantle wedge; buoyant magma rises through overlying crust.",
+      "shapes": [
+        [
+          "rect",
+          15,
+          115,
+          610,
+          175,
+          "mantle"
+        ],
+        [
+          "path",
+          "M 15 100 L 245 100 L 325 132 L 390 95 L 435 95 L 468 42 L 505 95 L 625 95 L 625 145 L 365 145 L 310 165 L 15 126 Z",
+          "land"
+        ],
+        [
+          "path",
+          "M 15 101 L 244 101 L 520 285 L 482 304 L 220 128 L 15 128 Z",
+          "slab"
+        ],
+        [
+          "rect",
+          15,
+          76,
+          230,
+          25,
+          "water"
+        ],
+        [
+          "arrow",
+          85,
+          112,
+          185,
+          112
+        ],
+        [
+          "arrow",
+          575,
+          113,
+          510,
+          113
+        ],
+        [
+          "arrow",
+          416,
+          205,
+          470,
+          97
+        ],
+        [
+          "circle",
+          330,
+          175,
+          5,
+          "red"
+        ],
+        [
+          "circle",
+          385,
+          212,
+          5,
+          "red"
+        ],
+        [
+          "circle",
+          447,
+          253,
+          5,
+          "red"
+        ]
+      ],
+      "labels": [
+        [
+          24,
+          43,
+          150,
+          112,
+          "Oceanic plate"
+        ],
+        [
+          245,
+          45,
+          245,
+          102,
+          "Trench"
+        ],
+        [
+          501,
+          30,
+          468,
+          49,
+          "Volcanic arc"
+        ],
+        [
+          425,
+          315,
+          390,
+          220,
+          "Earthquake zone"
+        ]
+      ]
+    },
+    {
+      "id": "permafrost",
+      "topic": "g-c",
+      "title": "Permafrost and seasonal thaw",
+      "kind": "cross-section",
+      "explanation": "The active layer freezes and thaws seasonally above perennially frozen ground. Thaw of ice-rich permafrost can cause subsidence and change drainage. Soil type and ground ice determine the effect.",
+      "question": "Explain how warming can damage infrastructure in permafrost regions. [4]",
+      "guidance": "Thaw deepens active layer; ground ice melts; volume and bearing strength decline; uneven subsidence damages foundations and roads.",
+      "shapes": [
+        [
+          "rect",
+          25,
+          95,
+          590,
+          65,
+          "soil"
+        ],
+        [
+          "rect",
+          25,
+          160,
+          590,
+          130,
+          "ice"
+        ],
+        [
+          "path",
+          "M 25 160 Q 120 135 220 167 T 430 163 T 615 160",
+          "line"
+        ],
+        [
+          "rect",
+          220,
+          60,
+          130,
+          35,
+          "land"
+        ],
+        [
+          "rect",
+          238,
+          35,
+          94,
+          25,
+          "slab"
+        ],
+        [
+          "arrow",
+          410,
+          80,
+          410,
+          191
+        ],
+        [
+          "path",
+          "M 275 196 Q 300 168 326 196 Q 340 225 300 247 Q 260 225 275 196 Z",
+          "water"
+        ]
+      ],
+      "labels": [
+        [
+          25,
+          40,
+          120,
+          125,
+          "Seasonal active layer"
+        ],
+        [
+          25,
+          305,
+          130,
+          230,
+          "Permafrost"
+        ],
+        [
+          440,
+          50,
+          410,
+          150,
+          "Thaw deepens"
+        ],
+        [
+          392,
+          280,
+          300,
+          220,
+          "Ground ice"
+        ]
+      ]
+    },
+    {
+      "id": "age-pyramid",
+      "topic": "g-pop",
+      "title": "Contrasting population age structure",
+      "kind": "graph",
+      "explanation": "Bars show illustrative relative age shares by sex, not actual census data. A wide base suggests a larger young cohort, whereas a narrow base and wider older cohorts suggest an ageing structure. Migration and cohort events can alter shape.",
+      "question": "Explain two implications of a relatively large older population. [4]",
+      "guidance": "Greater demand for health and care services; changing labour supply and pension financing; accept linked mechanisms and qualification that age does not equal economic dependence.",
+      "shapes": [
+        [
+          "rect",
+          180,
+          45,
+          280,
+          260,
+          "pale"
+        ],
+        [
+          "line",
+          320,
+          35,
+          320,
+          305
+        ],
+        [
+          "rect",
+          286,
+          270,
+          34,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          270,
+          38,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          274,
+          255,
+          46,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          255,
+          50,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          260,
+          240,
+          60,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          240,
+          64,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          243,
+          220,
+          77,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          220,
+          81,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          225,
+          196,
+          95,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          196,
+          99,
+          25,
+          "purple"
+        ],
+        [
+          "rect",
+          204,
+          180,
+          116,
+          25,
+          "blue"
+        ],
+        [
+          "rect",
+          320,
+          180,
+          120,
+          25,
+          "purple"
+        ]
+      ],
+      "labels": [
+        [
+          25,
+          50,
+          255,
+          190,
+          "Larger younger cohort"
+        ],
+        [
+          405,
+          40,
+          348,
+          280,
+          "Smaller older cohort"
+        ],
+        [
+          25,
+          315,
+          320,
+          305,
+          "Population share by age / sex"
+        ]
+      ]
+    },
+    {
+      "id": "hydrograph",
+      "topic": "g-a",
+      "title": "Storm hydrograph and lag time",
+      "kind": "graph",
+      "explanation": "A conceptual discharge response rises after rainfall and then recedes. Lag time is the interval from peak rainfall to peak discharge. The example is not calibrated to a catchment.",
+      "question": "Explain how impermeable surfaces may change the hydrograph. [4]",
+      "guidance": "Less infiltration; more rapid surface runoff; shorter lag; higher peak where other factors are held constant.",
+      "shapes": [
+        [
+          "line",
+          70,
+          275,
+          605,
+          275
+        ],
+        [
+          "line",
+          70,
+          275,
+          70,
+          30
+        ],
+        [
+          "rect",
+          135,
+          210,
+          25,
+          65,
+          "blue"
+        ],
+        [
+          "rect",
+          165,
+          160,
+          25,
+          115,
+          "blue"
+        ],
+        [
+          "rect",
+          195,
+          200,
+          25,
+          75,
+          "blue"
+        ],
+        [
+          "path",
+          "M 75 250 C 145 250 190 240 250 180 S 318 58 345 58 S 420 150 490 215 S 560 244 600 247",
+          "curve"
+        ],
+        [
+          "line",
+          178,
+          155,
+          178,
+          40
+        ],
+        [
+          "line",
+          345,
+          58,
+          345,
+          40
+        ],
+        [
+          "arrow",
+          180,
+          40,
+          343,
+          40
+        ]
+      ],
+      "labels": [
+        [
+          90,
+          27,
+          178,
+          164,
+          "Peak rainfall"
+        ],
+        [
+          375,
+          28,
+          345,
+          58,
+          "Peak discharge"
+        ],
+        [
+          207,
+          16,
+          260,
+          40,
+          "Lag time"
+        ],
+        [
+          460,
+          305,
+          570,
+          275,
+          "Time →"
+        ]
+      ]
+    },
+    {
+      "id": "bid-rent",
+      "topic": "g-g",
+      "title": "Bid-rent and accessibility",
+      "kind": "graph",
+      "explanation": "A simplified bid-rent model assumes accessibility falls with distance from a central node. Land users differ in their willingness to pay. Actual cities are polycentric and influenced by zoning and unequal access.",
+      "question": "Evaluate the usefulness of bid-rent theory for understanding urban land use. [10]",
+      "guidance": "Explain accessibility, competition and differentiated land-use curves. Compare with transport nodes, zoning, informality, historic ownership and multiple centres; apply a named city; conclude that the model is a starting point, not a universal pattern.",
+      "shapes": [
+        [
+          "line",
+          70,
+          275,
+          595,
+          275
+        ],
+        [
+          "line",
+          70,
+          275,
+          70,
+          30
+        ],
+        [
+          "path",
+          "M 80 38 Q 190 210 590 265",
+          "curve"
+        ],
+        [
+          "path",
+          "M 80 108 Q 290 185 590 255",
+          "bluecurve"
+        ],
+        [
+          "path",
+          "M 80 180 Q 340 217 590 242",
+          "greencurve"
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          18,
+          70,
+          50,
+          "Bid rent"
+        ],
+        [
+          145,
+          40,
+          135,
+          110,
+          "Commercial"
+        ],
+        [
+          280,
+          110,
+          220,
+          150,
+          "Industrial"
+        ],
+        [
+          420,
+          170,
+          360,
+          219,
+          "Residential"
+        ],
+        [
+          275,
+          310,
+          550,
+          275,
+          "Distance from centre"
+        ]
+      ]
+    },
+    {
+      "id": "energy-pyramid",
+      "topic": "e-2",
+      "title": "Trophic energy pyramid",
+      "kind": "cross-section",
+      "explanation": "Energy production available to higher trophic levels generally declines because not all biomass is consumed, assimilated or retained. The geometry is illustrative, not a fixed 10% rule.",
+      "question": "Explain why production decreases at successive trophic levels. [4]",
+      "guidance": "Uneaten biomass; egestion; respiration and heat dissipation; only remaining new production is available for further transfer.",
+      "shapes": [
+        [
+          "path",
+          "M 90 270 L 550 270 L 485 205 L 155 205 Z",
+          "green"
+        ],
+        [
+          "path",
+          "M 170 195 L 470 195 L 410 140 L 230 140 Z",
+          "sand"
+        ],
+        [
+          "path",
+          "M 245 130 L 395 130 L 355 78 L 285 78 Z",
+          "purple"
+        ],
+        [
+          "path",
+          "M 300 68 L 340 68 L 320 25 Z",
+          "slab"
+        ],
+        [
+          "arrow",
+          565,
+          235,
+          610,
+          235
+        ],
+        [
+          "arrow",
+          480,
+          165,
+          565,
+          165
+        ],
+        [
+          "arrow",
+          402,
+          105,
+          485,
+          105
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          295,
+          240,
+          240,
+          "Producers"
+        ],
+        [
+          20,
+          170,
+          250,
+          168,
+          "Primary consumers"
+        ],
+        [
+          25,
+          80,
+          290,
+          105,
+          "Secondary consumers"
+        ],
+        [
+          365,
+          18,
+          320,
+          42,
+          "Higher consumers"
+        ],
+        [
+          420,
+          310,
+          607,
+          235,
+          "Heat and other transfers"
+        ]
+      ]
+    },
+    {
+      "id": "carbon-cycle",
+      "topic": "e-2",
+      "title": "Carbon stores and flows",
+      "kind": "system",
+      "explanation": "Photosynthesis transfers atmospheric carbon into biomass; respiration and decomposition return carbon. Burial stores some carbon on geological timescales; combustion rapidly transfers fossil carbon back to the active cycle. Ocean exchange is bidirectional.",
+      "question": "Explain how fossil fuel use alters the carbon cycle. [4]",
+      "guidance": "Extraction accesses geological stores; combustion oxidises carbon; CO₂ enters atmosphere; sinks absorb some but transfers outpace long-term geological replenishment.",
+      "shapes": [
+        [
+          "rect",
+          260,
+          25,
+          120,
+          55,
+          "pale"
+        ],
+        [
+          "rect",
+          35,
+          140,
+          130,
+          65,
+          "green"
+        ],
+        [
+          "rect",
+          475,
+          140,
+          130,
+          65,
+          "water"
+        ],
+        [
+          "rect",
+          260,
+          260,
+          120,
+          45,
+          "soil"
+        ],
+        [
+          "arrow",
+          260,
+          80,
+          160,
+          140
+        ],
+        [
+          "arrow",
+          145,
+          140,
+          290,
+          80
+        ],
+        [
+          "arrow",
+          380,
+          80,
+          475,
+          140
+        ],
+        [
+          "arrow",
+          490,
+          140,
+          350,
+          80
+        ],
+        [
+          "arrow",
+          160,
+          205,
+          260,
+          275
+        ],
+        [
+          "arrow",
+          330,
+          260,
+          330,
+          80
+        ]
+      ],
+      "labels": [
+        [
+          250,
+          12,
+          320,
+          50,
+          "Atmosphere"
+        ],
+        [
+          15,
+          230,
+          100,
+          170,
+          "Biomass / soil"
+        ],
+        [
+          480,
+          230,
+          540,
+          170,
+          "Ocean"
+        ],
+        [
+          230,
+          325,
+          320,
+          280,
+          "Geological store"
+        ],
+        [
+          15,
+          65,
+          206,
+          107,
+          "Photosynthesis / respiration"
+        ],
+        [
+          385,
+          245,
+          330,
+          200,
+          "Combustion"
+        ]
+      ]
+    },
+    {
+      "id": "nitrogen-cycle",
+      "topic": "e-2",
+      "title": "Microbial nitrogen transformations",
+      "kind": "system",
+      "explanation": "Nitrogen fixation converts N₂ into reactive nitrogen; ammonification releases ammonium from organic material; nitrification oxidises ammonium to nitrate; denitrification reduces nitrate to gaseous nitrogen under low-oxygen conditions.",
+      "question": "Distinguish nitrification and denitrification. [4]",
+      "guidance": "Nitrification oxidises ammonium via nitrite to nitrate in oxygenated conditions; denitrification reduces nitrate to nitrogen gases, often under oxygen-limited conditions.",
+      "shapes": [
+        [
+          "rect",
+          250,
+          25,
+          140,
+          45,
+          "pale"
+        ],
+        [
+          "rect",
+          35,
+          135,
+          120,
+          55,
+          "soil"
+        ],
+        [
+          "rect",
+          255,
+          135,
+          130,
+          55,
+          "sand"
+        ],
+        [
+          "rect",
+          485,
+          135,
+          120,
+          55,
+          "green"
+        ],
+        [
+          "rect",
+          255,
+          260,
+          130,
+          45,
+          "soil"
+        ],
+        [
+          "arrow",
+          255,
+          65,
+          145,
+          135
+        ],
+        [
+          "arrow",
+          155,
+          160,
+          255,
+          160
+        ],
+        [
+          "arrow",
+          385,
+          160,
+          485,
+          160
+        ],
+        [
+          "arrow",
+          545,
+          190,
+          385,
+          270
+        ],
+        [
+          "arrow",
+          255,
+          280,
+          95,
+          190
+        ],
+        [
+          "arrow",
+          330,
+          135,
+          330,
+          70
+        ]
+      ],
+      "labels": [
+        [
+          260,
+          10,
+          320,
+          45,
+          "Atmospheric N₂"
+        ],
+        [
+          15,
+          115,
+          95,
+          160,
+          "Ammonium"
+        ],
+        [
+          260,
+          115,
+          320,
+          160,
+          "Nitrate"
+        ],
+        [
+          475,
+          115,
+          545,
+          160,
+          "Plant N"
+        ],
+        [
+          250,
+          325,
+          320,
+          280,
+          "Organic N"
+        ],
+        [
+          15,
+          65,
+          180,
+          90,
+          "Fixation"
+        ],
+        [
+          165,
+          215,
+          205,
+          160,
+          "Nitrification"
+        ],
+        [
+          375,
+          55,
+          330,
+          105,
+          "Denitrification"
+        ]
+      ]
+    },
+    {
+      "id": "soil-profile",
+      "topic": "e-5",
+      "title": "Soil horizons and material movement",
+      "kind": "cross-section",
+      "explanation": "Master horizons describe properties, not universal fixed depths. Organic surface material may overlie mineral topsoil; an E horizon can show eluviation; B may show alteration or accumulation; C is relatively little altered parent material.",
+      "question": "Explain why not all soil profiles contain the same horizons. [4]",
+      "guidance": "Climate changes weathering and leaching; organisms change mixing and organic inputs; parent material and relief affect drainage; time and disturbance affect development.",
+      "shapes": [
+        [
+          "rect",
+          190,
+          28,
+          260,
+          28,
+          "green"
+        ],
+        [
+          "rect",
+          190,
+          56,
+          260,
+          55,
+          "soil"
+        ],
+        [
+          "rect",
+          190,
+          111,
+          260,
+          48,
+          "sand"
+        ],
+        [
+          "rect",
+          190,
+          159,
+          260,
+          75,
+          "rust"
+        ],
+        [
+          "rect",
+          190,
+          234,
+          260,
+          80,
+          "slab"
+        ],
+        [
+          "arrow",
+          345,
+          85,
+          345,
+          220
+        ],
+        [
+          "path",
+          "M 250 23 L 250 93 L 218 125 M 250 93 L 282 135",
+          "line"
+        ]
+      ],
+      "labels": [
+        [
+          15,
+          40,
+          190,
+          40,
+          "O: organic"
+        ],
+        [
+          15,
+          85,
+          190,
+          85,
+          "A: topsoil"
+        ],
+        [
+          15,
+          139,
+          190,
+          139,
+          "E: eluviation"
+        ],
+        [
+          15,
+          203,
+          190,
+          203,
+          "B: subsoil"
+        ],
+        [
+          15,
+          274,
+          190,
+          274,
+          "C: parent material"
+        ],
+        [
+          460,
+          205,
+          345,
+          178,
+          "Downward transfer"
+        ]
+      ]
+    },
+    {
+      "id": "stratification",
+      "topic": "e-4",
+      "title": "Lake stratification and oxygen",
+      "kind": "cross-section",
+      "explanation": "In a stratified freshwater lake, warmer surface water may overlie cooler deeper water. A thermocline is the layer of steep temperature change. Restricted mixing can limit oxygen replenishment at depth, especially with high decomposition.",
+      "question": "Explain why deep-water oxygen may decline during stratification. [4]",
+      "guidance": "Density differences suppress mixing; oxygen replenishment is restricted; decomposers consume oxygen; consumption can exceed supply.",
+      "shapes": [
+        [
+          "path",
+          "M 35 50 L 605 50 L 525 290 L 125 290 Z",
+          "land"
+        ],
+        [
+          "path",
+          "M 55 65 L 585 65 L 556 145 L 83 145 Z",
+          "water"
+        ],
+        [
+          "path",
+          "M 83 145 L 556 145 L 530 205 L 105 205 Z",
+          "blue"
+        ],
+        [
+          "path",
+          "M 105 205 L 530 205 L 515 275 L 130 275 Z",
+          "ice"
+        ],
+        [
+          "arrow",
+          220,
+          95,
+          380,
+          95
+        ],
+        [
+          "arrow",
+          320,
+          115,
+          320,
+          190
+        ],
+        [
+          "circle",
+          280,
+          240,
+          7,
+          "soil"
+        ],
+        [
+          "circle",
+          350,
+          250,
+          7,
+          "soil"
+        ]
+      ],
+      "labels": [
+        [
+          15,
+          30,
+          170,
+          92,
+          "Epilimnion"
+        ],
+        [
+          410,
+          120,
+          450,
+          170,
+          "Thermocline"
+        ],
+        [
+          15,
+          310,
+          250,
+          245,
+          "Hypolimnion"
+        ],
+        [
+          410,
+          310,
+          350,
+          250,
+          "Decomposition"
+        ]
+      ]
+    },
+    {
+      "id": "radiation-balance",
+      "topic": "e-6",
+      "title": "Atmospheric radiation balance",
+      "kind": "cross-section",
+      "explanation": "Incoming shortwave radiation is partly reflected and partly absorbed. The surface emits longwave radiation; greenhouse gases absorb and emit infrared radiation. This schematic distinguishes wavelength and direction, not measured flux magnitudes.",
+      "question": "Explain how increasing greenhouse gases can alter Earth's energy balance. [4]",
+      "guidance": "Greenhouse gases absorb outgoing infrared; effective emission to space changes; initial radiative imbalance increases stored energy; warming and feedbacks modify the eventual balance.",
+      "shapes": [
+        [
+          "rect",
+          20,
+          250,
+          600,
+          60,
+          "green"
+        ],
+        [
+          "rect",
+          20,
+          110,
+          600,
+          140,
+          "pale"
+        ],
+        [
+          "circle",
+          100,
+          45,
+          27,
+          "sand"
+        ],
+        [
+          "arrow",
+          120,
+          72,
+          200,
+          250
+        ],
+        [
+          "arrow",
+          205,
+          248,
+          275,
+          48
+        ],
+        [
+          "arrow",
+          365,
+          250,
+          365,
+          136
+        ],
+        [
+          "arrow",
+          365,
+          136,
+          365,
+          25
+        ],
+        [
+          "arrow",
+          440,
+          130,
+          440,
+          250
+        ]
+      ],
+      "labels": [
+        [
+          10,
+          100,
+          160,
+          158,
+          "Incoming shortwave"
+        ],
+        [
+          190,
+          25,
+          258,
+          84,
+          "Reflected shortwave"
+        ],
+        [
+          390,
+          25,
+          365,
+          70,
+          "Outgoing longwave"
+        ],
+        [
+          450,
+          210,
+          440,
+          175,
+          "Downward infrared"
+        ],
+        [
+          30,
+          315,
+          300,
+          270,
+          "Surface"
+        ]
+      ]
+    },
+    {
+      "id": "ozone-cycle",
+      "topic": "e-6",
+      "title": "Stratospheric ozone photochemistry",
+      "kind": "system",
+      "explanation": "O₂ absorbs ultraviolet radiation and separates into O atoms. O combines with O₂ in the presence of a collision partner M to form O₃. Ozone photolysis absorbs UV and produces O₂ + O. Catalytic halogen reactions can remove ozone repeatedly.",
+      "question": "Explain why chlorine can catalyse repeated ozone loss. [4]",
+      "guidance": "Cl reacts with O₃ to form ClO and O₂; ClO reacts with O to regenerate Cl; net O₃ + O → 2O₂; regenerated Cl can repeat the cycle.",
+      "shapes": [
+        [
+          "rect",
+          50,
+          55,
+          155,
+          65,
+          "pale"
+        ],
+        [
+          "rect",
+          420,
+          55,
+          165,
+          65,
+          "water"
+        ],
+        [
+          "rect",
+          230,
+          245,
+          180,
+          65,
+          "sand"
+        ],
+        [
+          "arrow",
+          205,
+          86,
+          420,
+          86
+        ],
+        [
+          "arrow",
+          500,
+          120,
+          400,
+          245
+        ],
+        [
+          "arrow",
+          230,
+          245,
+          135,
+          120
+        ]
+      ],
+      "labels": [
+        [
+          65,
+          35,
+          125,
+          85,
+          "O₂"
+        ],
+        [
+          440,
+          35,
+          505,
+          85,
+          "O + O"
+        ],
+        [
+          260,
+          325,
+          320,
+          275,
+          "O₃"
+        ],
+        [
+          235,
+          65,
+          300,
+          86,
+          "UV photolysis"
+        ],
+        [
+          425,
+          200,
+          455,
+          175,
+          "O + O₂ + M"
+        ],
+        [
+          20,
+          200,
+          180,
+          180,
+          "O₃ + UV → O₂ + O"
+        ]
+      ]
+    },
+    {
+      "id": "waste-hierarchy",
+      "topic": "e-7",
+      "title": "Waste hierarchy and material loops",
+      "kind": "cross-section",
+      "explanation": "Prevention avoids material demand; reuse and repair extend service life; recycling recovers materials with processing losses; energy recovery and disposal address residual waste. Actual best option depends on lifecycle evidence and local constraints.",
+      "question": "Evaluate the relative merits of prevention and recycling. [9]",
+      "guidance": "Compare avoided extraction and production, material quality, behavioural barriers, collection and processing costs, energy and residuals. Use context and lifecycle boundaries; justify prevention where feasible without assuming every reuse route is optimal.",
+      "shapes": [
+        [
+          "rect",
+          55,
+          35,
+          530,
+          45,
+          "green"
+        ],
+        [
+          "rect",
+          95,
+          90,
+          450,
+          45,
+          "land"
+        ],
+        [
+          "rect",
+          135,
+          145,
+          370,
+          45,
+          "sand"
+        ],
+        [
+          "rect",
+          175,
+          200,
+          290,
+          45,
+          "rust"
+        ],
+        [
+          "rect",
+          215,
+          255,
+          210,
+          45,
+          "slab"
+        ]
+      ],
+      "labels": [
+        [
+          235,
+          60,
+          320,
+          57,
+          "Prevention"
+        ],
+        [
+          235,
+          115,
+          320,
+          112,
+          "Reuse and repair"
+        ],
+        [
+          235,
+          170,
+          320,
+          167,
+          "Recycling"
+        ],
+        [
+          205,
+          225,
+          320,
+          222,
+          "Energy recovery"
+        ],
+        [
+          235,
+          280,
+          320,
+          277,
+          "Disposal"
+        ]
+      ]
+    },
+    {
+      "id": "urban-heat",
+      "topic": "g-g",
+      "title": "Urban heat island mechanisms",
+      "kind": "cross-section",
+      "explanation": "Built materials store heat; low vegetation reduces evaporative cooling; urban geometry influences radiation and ventilation. Anthropogenic heat adds energy. The temperature contrast varies by time, weather and urban form.",
+      "question": "Explain two reasons urban areas may be warmer than nearby rural areas. [4]",
+      "guidance": "Lower evapotranspiration reduces latent cooling; materials store/release heat; street geometry restricts heat loss; anthropogenic heat adds energy. Award linked explanations.",
+      "shapes": [
+        [
+          "rect",
+          20,
+          270,
+          600,
+          40,
+          "land"
+        ],
+        [
+          "rect",
+          225,
+          145,
+          70,
+          125,
+          "slab"
+        ],
+        [
+          "rect",
+          315,
+          90,
+          95,
+          180,
+          "slab"
+        ],
+        [
+          "rect",
+          430,
+          170,
+          65,
+          100,
+          "slab"
+        ],
+        [
+          "rect",
+          55,
+          220,
+          12,
+          50,
+          "soil"
+        ],
+        [
+          "circle",
+          60,
+          205,
+          30,
+          "green"
+        ],
+        [
+          "rect",
+          555,
+          220,
+          12,
+          50,
+          "soil"
+        ],
+        [
+          "circle",
+          560,
+          205,
+          30,
+          "green"
+        ],
+        [
+          "arrow",
+          355,
+          88,
+          355,
+          30
+        ],
+        [
+          "arrow",
+          125,
+          255,
+          125,
+          160
+        ],
+        [
+          "path",
+          "M 30 115 Q 150 115 205 100 Q 350 10 500 100 Q 560 115 610 115",
+          "curve"
+        ]
+      ],
+      "labels": [
+        [
+          20,
+          28,
+          125,
+          160,
+          "Evaporative cooling"
+        ],
+        [
+          390,
+          25,
+          355,
+          40,
+          "Warmer urban core"
+        ],
+        [
+          430,
+          145,
+          460,
+          215,
+          "Heat storage"
+        ],
+        [
+          15,
+          325,
+          120,
+          280,
+          "Vegetated margin"
+        ]
+      ]
+    }
+  ]
+}
