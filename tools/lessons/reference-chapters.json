@@ -1,0 +1,750 @@
+{
+  "schema": 1,
+  "scope": "Original topic-level reference chapters, not complete statement-by-statement IB certification. All numeric worked examples are explicitly illustrative; diagrams are conceptual. Existing curriculum and case links provide supporting material. Geography options depend on the school course selection.",
+  "records": [
+    {
+      "topic": "g-a",
+      "title": "Catchments as connected systems",
+      "core": "A drainage basin is an open system: precipitation enters; evaporation, transpiration and river discharge leave. Infiltration moves water into soil; percolation moves it towards groundwater. Antecedent moisture determines available storage, while rainfall intensity determines whether infiltration capacity is exceeded. A storm hydrograph records discharge through time, not the rainfall itself.",
+      "extension": "River discharge is cross-sectional area multiplied by mean velocity. A larger channel can convey more water, but faster conveyance may move flood risk downstream. Floodplain restoration, infiltration and storage can reduce peak flow locally, whereas forecasting and land-use zoning reduce exposure. Evaluate interventions at catchment scale and distinguish return periods from predictions.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Rainfall",
+            "Interception and infiltration",
+            "Soil and groundwater storage",
+            "Channel flow"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Urbanisation",
+            "Impermeable surfaces and drains",
+            "Shorter travel time",
+            "Higher and earlier discharge peak"
+          ]
+        }
+      ],
+      "formula": "Discharge = area × mean velocity",
+      "worked": "If area is 12 m² and mean velocity is 0.8 m/s, Q = 9.6 m³/s. Illustrative calculation.",
+      "question": "Explain why a flood with the same rainfall total can produce a different peak discharge.",
+      "guidance": "Rainfall intensity, antecedent saturation, spatial distribution, drainage connections and storage change runoff timing and amount.",
+      "caution": "The size of a flood is not a measure of vulnerability; compare exposed assets, warning and coping capacity."
+    },
+    {
+      "topic": "g-b",
+      "title": "Coasts and ocean systems",
+      "core": "Waves transfer energy from wind across water. Refraction concentrates wave energy on headlands in many coastal settings, while sheltered bays can accumulate sediment. Oblique wave approach generates longshore sediment transport. A sediment cell is a useful management unit, but sediment may cross boundaries or be removed offshore; a local beach is not a closed system.",
+      "extension": "Sea-level change combines global ocean volume changes and local vertical land movement. Coastal flooding depends on tide, surge, wave run-up, exposure and defence condition. Hard defences protect selected locations but may interrupt sediment supply; nourishment adds sediment, managed realignment creates accommodation space, and dune or mangrove restoration may reduce exposure in suitable settings.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Wind and wave energy",
+            "Refraction and breaking",
+            "Erosion and transport",
+            "Deposition where energy falls"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Sediment interception",
+            "Down-drift supply declines",
+            "Beach narrows",
+            "Exposure to wave attack may rise"
+          ]
+        }
+      ],
+      "formula": "Sediment budget = inputs − outputs",
+      "worked": "Illustrative: 18,000 m³ entering and 22,000 m³ leaving per year gives −4,000 m³/year.",
+      "question": "Explain why coastal defence at one location may increase erosion elsewhere.",
+      "guidance": "Groynes or sediment trapping alter transport; down-drift beaches receive less material, narrowing the protective beach.",
+      "caution": "Assess whole sediment cells, maintenance, habitat impacts and distribution of protection."
+    },
+    {
+      "topic": "g-c",
+      "title": "Extreme environments and adaptation",
+      "core": "Cold and arid environments are defined by constraints on energy and water, not simply extreme temperature. Permafrost is ground remaining at or below 0°C for at least two consecutive years. Seasonal thaw creates an active layer; ice-rich ground can subside as it thaws. In deserts, high evaporation and sporadic rainfall restrict vegetation and generate episodic runoff.",
+      "extension": "Human activity can alter fragile systems through trampling, roads, extraction and water abstraction. Desertification is land degradation in drylands, not simply expansion of existing deserts. Adaptation may include drought-resistant cropping, demand management, seasonal access restrictions and infrastructure designed for changing ground stability. Compare local knowledge, costs and unintended consequences.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Warming",
+            "Active layer deepens",
+            "Ground ice melts",
+            "Subsidence and infrastructure stress"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Rainfall variability and overuse",
+            "Vegetation cover declines",
+            "Erosion and soil-water loss",
+            "Reduced land productivity"
+          ]
+        }
+      ],
+      "formula": "Aridity index = precipitation / potential evapotranspiration",
+      "worked": "Illustrative: annual P = 150 mm, PET = 1,000 mm; P/PET = 0.15. Compare consistent periods.",
+      "question": "Distinguish desertification from natural desert conditions.",
+      "guidance": "Desertification concerns degradation of dryland productivity and ecosystem function; natural aridity is a climatic characteristic.",
+      "caution": "Extreme conditions differ geographically; use actual water balance, ground temperature and land-use evidence."
+    },
+    {
+      "topic": "g-d",
+      "title": "Hazards, vulnerability and resilience",
+      "core": "Earthquakes occur when stored elastic strain is released on faults. Magnitude describes energy release on a logarithmic scale, whereas intensity describes effects at specific locations. Subduction settings can generate explosive volcanism and large earthquakes, but the hazard processes differ. Secondary hazards include liquefaction, landslides and tsunamis.",
+      "extension": "Risk emerges from hazard, exposure and vulnerability, modified by capacity to prepare and respond. Building codes, warning systems, evacuation planning and land-use restrictions reduce different dimensions of risk. Recovery can rebuild vulnerability or improve resilience. Compare events using similar indicators and avoid explaining unequal losses solely by magnitude.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Plate motion",
+            "Stress accumulation",
+            "Fault rupture",
+            "Seismic waves and local shaking"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Hazard intersects exposed people",
+            "Vulnerability and capacity",
+            "Damage and disruption",
+            "Recovery trajectory"
+          ]
+        }
+      ],
+      "formula": "Magnitude comparison: amplitude ratio ≈ 10^ΔM",
+      "worked": "Illustrative: a difference of 1 magnitude unit corresponds to about ten times recorded amplitude under comparable conditions.",
+      "question": "Explain why two earthquakes of similar magnitude can cause different impacts.",
+      "guidance": "Depth, distance, ground conditions, exposed populations, building quality, preparedness and secondary hazards differ.",
+      "caution": "Risk diagrams are conceptual; do not treat hazard × vulnerability as a calibrated universal numerical formula."
+    },
+    {
+      "topic": "g-e",
+      "title": "Tourism flows and destination management",
+      "core": "Tourism demand is shaped by disposable income, accessibility, exchange rates, preferences and perceived safety. Tourist flows link origin, transport routes and destinations. Seasonality concentrates demand and pressures, while tourism multipliers depend on locally retained expenditure. Imported goods, foreign ownership and repatriated profits can cause leakage.",
+      "extension": "Destination development may follow a lifecycle of exploration, growth and stagnation, but the sequence is not inevitable. Carrying capacity is multidimensional: ecological, social, physical and managerial limits differ. Policies such as visitor dispersal, fees, protected access and local ownership can improve outcomes, but may displace pressure or exclude lower-income visitors.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Accessibility and demand",
+            "Visitor arrivals",
+            "Spending and local supply chains",
+            "Income retained or leaked"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Visitor concentration",
+            "Pressure on services and ecosystems",
+            "Resident response",
+            "Management and demand change"
+          ]
+        }
+      ],
+      "formula": "Occupancy rate = occupied room-nights / available room-nights ×100",
+      "worked": "Illustrative: 420 occupied room-nights out of 600 gives 70%.",
+      "question": "Explain why high tourist arrivals do not guarantee high local economic benefit.",
+      "guidance": "Leakage, low local wages, seasonal work and external ownership can reduce retained benefits; costs may fall on residents.",
+      "caution": "Compare visitor expenditure and resident/ecological outcomes, not arrivals alone."
+    },
+    {
+      "topic": "g-f",
+      "title": "Food systems, health and inequality",
+      "core": "Food security requires availability, access, utilisation and stability. Agricultural productivity varies with climate, soils, water, labour, technology and markets. High national food supply can coexist with hunger where households lack purchasing power, transport or political access. Nutrition also depends on diet quality, sanitation and disease exposure.",
+      "extension": "Health transitions involve changing disease burdens alongside demographic and economic change. Infectious and non-communicable disease burdens can coexist. Intervention effectiveness depends on affordability, accessibility, cultural acceptability and implementation. Food-system policies can improve yield while creating trade-offs in water, emissions, biodiversity and livelihoods.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Production and imports",
+            "Distribution and affordability",
+            "Household access",
+            "Nutrition and health"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Environmental exposure",
+            "Susceptibility and service access",
+            "Disease outcomes",
+            "Feedback to income and food access"
+          ]
+        }
+      ],
+      "formula": "Yield = output / harvested area",
+      "worked": "Illustrative: 240 tonnes harvested from 60 ha = 4 t/ha; not a measure of nutritional access.",
+      "question": "Explain how food insecurity can persist despite increasing agricultural production.",
+      "guidance": "Unequal access, losses, export allocation, price rises and limited household income can separate supply from consumption.",
+      "caution": "Compare food availability with affordability and nutritional outcomes; avoid national-average explanations alone."
+    },
+    {
+      "topic": "g-g",
+      "title": "Urban spatial systems",
+      "core": "Cities concentrate people, activities and infrastructure. Land values and accessibility influence location decisions, but planning, informality, historical segregation and transport networks modify patterns. Urbanisation is an increasing proportion living in urban areas; urban growth means increasing urban population or extent. Neither guarantees increased density.",
+      "extension": "Urban metabolism describes resource inputs and waste outputs. Impermeable surfaces change runoff, and reduced evapotranspiration and stored heat can increase urban temperatures. Compact mixed-use development may reduce travel demand yet raise housing costs. Evaluate housing, transport, green infrastructure and waste interventions through accessibility, environmental outcomes and justice.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Accessibility and land values",
+            "Location choices",
+            "Urban land-use patterns",
+            "Unequal access"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Impermeable cover and built materials",
+            "Reduced infiltration and heat storage",
+            "Runoff and heat exposure",
+            "Green infrastructure and planning responses"
+          ]
+        }
+      ],
+      "formula": "Population density = population / area",
+      "worked": "Illustrative: 48,000 residents in 6 km² = 8,000 people/km².",
+      "question": "Explain why compact development may improve transport sustainability yet worsen housing affordability.",
+      "guidance": "Short distances support walking/transit, but demand for accessible land can raise rents unless housing provision and regulation address affordability.",
+      "caution": "Urban averages hide neighbourhood differences; compare accessibility and distribution, not just density."
+    },
+    {
+      "topic": "g-pop",
+      "title": "Population processes and demographic transitions",
+      "core": "Population change reflects births, deaths and net migration. Fertility is not the same as the crude birth rate: age structure matters. Demographic transition models simplify changes in mortality and fertility with development, but timing and migration differ across countries. Population momentum can sustain growth after fertility falls because large cohorts enter reproductive ages.",
+      "extension": "Ageing can increase demand for care and change labour supply, but dependency ratios use age categories rather than actual employment. Migration is selective by age, skills and resources; remittances, family separation and labour-market effects vary by origin and destination. Compare policies through rights, costs, intended outcomes and demographic time lags.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Falling mortality",
+            "Population growth accelerates",
+            "Fertility falls",
+            "Age structure changes"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Large young cohorts",
+            "Many enter reproductive ages",
+            "Birth numbers remain substantial",
+            "Population momentum"
+          ]
+        }
+      ],
+      "formula": "Natural increase = birth rate − death rate",
+      "worked": "Illustrative: 18 births and 7 deaths per 1,000 people gives 11 per 1,000 (1.1%) per year, excluding migration.",
+      "question": "Explain why population can continue increasing after fertility declines.",
+      "guidance": "Large cohorts reach reproductive age; birth totals may exceed deaths even with fewer births per woman; age structure adjusts over time.",
+      "caution": "Distinguish estimates, projections and scenarios; population pyramids show age structure, not directly future fertility."
+    },
+    {
+      "topic": "g-climate",
+      "title": "Climate forcing, vulnerability and resilience",
+      "core": "Earth absorbs shortwave solar energy and emits longwave radiation. Greenhouse gases absorb and emit infrared radiation, changing the balance of energy leaving the atmosphere. Albedo affects absorbed shortwave radiation. A forcing changes the balance; a feedback changes the response. Ice loss can reduce albedo and amplify warming, while increased outgoing radiation as temperature rises acts as a stabilising response.",
+      "extension": "Climate risks emerge where hazards interact with exposure and vulnerability. Mitigation changes emissions or removals; adaptation changes vulnerability and exposure. Adaptation can reduce losses but has limits, especially as risks increase. Compare distribution of responsibility, capacity, finance and residual risks at local and global scales.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Increased greenhouse gases",
+            "Radiative imbalance",
+            "Energy accumulation",
+            "Warming"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Warming",
+            "Ice and snow retreat",
+            "Albedo falls",
+            "More solar energy absorbed"
+          ]
+        }
+      ],
+      "formula": "Absorbed shortwave = incoming × (1 − albedo)",
+      "worked": "Illustrative: 340 W/m² × (1−0.30) = 238 W/m²; a simplified global mean, not a local measurement.",
+      "question": "Explain how the ice–albedo feedback amplifies an initial warming.",
+      "guidance": "Reflective ice retreats; darker surfaces absorb more radiation; warming increases, potentially causing further ice loss.",
+      "caution": "Separate observed changes from conditional future projections; distinguish hazard trends from trends in damage."
+    },
+    {
+      "topic": "g-res",
+      "title": "Resources, consumption and security",
+      "core": "Resources are shaped by physical availability, technology, prices and institutions. A resource may be renewable but depleted if withdrawal exceeds regeneration. Reserves are the economically recoverable portion of a resource under current conditions. Resource security involves reliable, affordable and accessible provision, not just stock size.",
+      "extension": "Water, energy and food systems are interconnected: irrigation needs energy, power generation may need water, and crop choices influence both. Efficiency reduces input per service, but rebound can offset some savings. Diversification, reuse, storage and demand management may improve security while shifting environmental burdens elsewhere. Compare lifecycle impacts and distribution of costs.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Resource stock",
+            "Extraction and processing",
+            "Consumption",
+            "Waste and recycling"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Demand increases",
+            "Extraction exceeds regeneration",
+            "Stock declines",
+            "Security and price pressures"
+          ]
+        }
+      ],
+      "formula": "Stock change = replenishment − withdrawal",
+      "worked": "Illustrative: recharge 80 million m³/year and abstraction 95 million gives −15 million m³/year.",
+      "question": "Explain why improving resource efficiency may not reduce total resource use.",
+      "guidance": "Lower input per unit can reduce cost and encourage greater consumption; output growth may outweigh efficiency gains.",
+      "caution": "Compare physical resource flows and access; distinguish relative and absolute reductions."
+    },
+    {
+      "topic": "g-power",
+      "title": "Power, networks and global interdependence",
+      "core": "Global interactions depend on flows of goods, capital, people, information and technology. Networks have nodes, links and uneven connectivity. Economic and political power influences terms of trade, investment, governance and access to infrastructure. Globalisation is uneven across places and sectors, not uniform convergence.",
+      "extension": "Transnational corporations coordinate supply chains; states shape trade and investment rules; international organisations influence standards and cooperation. Hubs can gain agglomeration benefits while peripheral places face dependency or exclusion. Evaluate changing power through trade patterns, ownership, finance and institutional influence rather than one economic indicator.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Infrastructure and rules",
+            "Lower transaction costs",
+            "Stronger flows through hubs",
+            "Unequal connectivity"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Corporate location decisions",
+            "Investment and jobs",
+            "Supplier linkages or leakage",
+            "Uneven local development"
+          ]
+        }
+      ],
+      "formula": "Trade share = bilateral trade / total trade ×100",
+      "worked": "Illustrative: 25 billion of 100 billion total exports = 25%; this measures concentration, not political control.",
+      "question": "Explain how transport or digital infrastructure can reinforce uneven global connectivity.",
+      "guidance": "Existing hubs attract more flows and services, lowering costs and attracting investment; less connected regions may remain disadvantaged.",
+      "caution": "HL: evaluate power across multiple actors, scales and dimensions, including changing network dependencies."
+    },
+    {
+      "topic": "g-dev",
+      "title": "Human development and diversity",
+      "core": "Development concerns capabilities, well-being and opportunities, rather than only economic output. The HDI combines health, education and income indicators, but national averages conceal inequality, cultural diversity and environmental pressures. Inequalities can persist across gender, ethnicity, age, region and legal status.",
+      "extension": "Global flows can expand opportunities while altering identities, livelihoods and cultures. Civil society, governments and firms influence development priorities. Evaluate interventions by who participates, who benefits and whether achievements are durable. Distinguish an observed improvement from causal attribution to a programme; compare counterfactuals and local perspectives.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Income and public resources",
+            "Health and education access",
+            "Capabilities and opportunities",
+            "Human development outcomes"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Unequal access and recognition",
+            "Restricted participation",
+            "Uneven outcomes",
+            "Potential persistence of inequality"
+          ]
+        }
+      ],
+      "formula": "Percentage-point change = final percentage − initial percentage",
+      "worked": "Illustrative: school attendance rises from 72% to 81%, an increase of 9 percentage points.",
+      "question": "Explain why countries with similar income per person may have different human development outcomes.",
+      "guidance": "Public services, distribution, institutions, health conditions and educational access mediate how income translates into capabilities.",
+      "caution": "HL: compare aggregate and disaggregated indicators; consider cultural context and rights."
+    },
+    {
+      "topic": "g-risk",
+      "title": "Global risks and systemic resilience",
+      "core": "Global networks can spread shocks through supply chains, finance, transport and information. A disruption at a critical node may cascade when substitutes are limited, stocks are low or infrastructure is tightly coupled. Risk is not the same as uncertainty: known probabilities may be incomplete or unavailable for complex events.",
+      "extension": "Resilience includes the ability to absorb disruption, adapt and recover, sometimes through transformation. Redundancy, diversification, inventories and flexible governance reduce some dependencies but involve costs. Assess trade-offs between efficiency and resilience, and how risks are transferred across borders, sectors and social groups.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Disruption at network node",
+            "Supply or information flow interrupted",
+            "Downstream dependencies affected",
+            "Cascading impacts"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Diversification and redundancy",
+            "Alternative routes or supplies",
+            "Reduced dependence",
+            "Faster recovery"
+          ]
+        }
+      ],
+      "formula": "Share at risk = affected supply / total supply ×100",
+      "worked": "Illustrative: one route supplies 30 of 120 units; 25% of supply uses that route.",
+      "question": "Explain why an efficient just-in-time system may be vulnerable to disruption.",
+      "guidance": "Low inventories and concentrated suppliers reduce buffer capacity, so delays can interrupt production elsewhere.",
+      "caution": "HL: analyse interacting risks and feedbacks; avoid treating a single past disruption as a forecast."
+    },
+    {
+      "topic": "e-1",
+      "title": "Systems, sustainability and perspectives",
+      "core": "A system has boundaries, inputs, outputs, stores and flows. A stock is a quantity at a point in time; a flow is a rate. Negative feedback counteracts a disturbance, while positive feedback amplifies it; neither label means beneficial or harmful. Steady state describes approximately balanced inputs and outputs, not absence of activity.",
+      "extension": "Sustainability links ecological limits, social needs and economic choices. Environmental value systems shape priorities, but factual evidence and moral claims should be distinguished. Planetary boundaries describe Earth-system risk using control variables; crossing a boundary is not a precisely dated tipping event. HL quantitative analysis requires comparing indicators carefully and acknowledging uncertainty.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Input exceeds output",
+            "Store grows",
+            "Feedback changes flows",
+            "New trajectory or balance"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Resource use and pollution",
+            "Ecological pressure",
+            "Monitoring against limits",
+            "Management response"
+          ]
+        }
+      ],
+      "formula": "Net stock change = inputs − outputs",
+      "worked": "Illustrative: input 65 kg/day, output 50 kg/day gives +15 kg/day.",
+      "question": "Explain the distinction between reinforcing and balancing feedback.",
+      "guidance": "Reinforcing feedback amplifies change; balancing feedback opposes change; examples must identify a closed causal loop.",
+      "caution": "HL: examine quantitative boundary indicators without equating ratios across different processes."
+    },
+    {
+      "topic": "e-2",
+      "title": "Ecological systems, productivity and cycling",
+      "core": "Energy enters ecosystems through photosynthesis or chemosynthesis and is transferred through trophic interactions. Respiration dissipates usable energy as heat; nutrients cycle between organisms and abiotic stores. GPP is total primary production; NPP subtracts producer respiration. Net secondary productivity subtracts faecal loss and respiration from ingestion in the simplified IB budget.",
+      "extension": "Population interactions depend on resource limits, competition, predation and abiotic conditions. Succession involves changing community composition, not a guaranteed universal climax. Carbon and nitrogen cycles link biological processes, atmospheric and geological stores; microbial transformations depend on oxygen and substrate availability. HL extends niches, productivity budgets and complex system processes.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Light or chemical energy",
+            "Primary production",
+            "Consumer production",
+            "Heat and detrital transfers"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Atmospheric N₂",
+            "Fixation and assimilation",
+            "Decomposition and nitrification",
+            "Denitrification returns nitrogen gases"
+          ]
+        }
+      ],
+      "formula": "NPP = GPP − producer respiration",
+      "worked": "Illustrative: 1,200 − 500 = 700 kJ/m²/year.",
+      "question": "Explain why energy flow differs from nutrient cycling.",
+      "guidance": "Energy is transferred and dissipated; atoms are conserved and can be reused through biogeochemical cycles.",
+      "caution": "HL: distinguish gross and net secondary production; use consistent units and do not assume fixed trophic efficiency."
+    },
+    {
+      "topic": "e-3",
+      "title": "Biodiversity, evolution and conservation",
+      "core": "Biodiversity includes genetic, species and ecosystem diversity. Species richness counts species; evenness describes relative abundance. Mutation and recombination generate variation; selection and drift alter allele frequencies. Isolation can reduce gene flow and enable speciation. Ecosystem resilience may depend on functional diversity, but diversity alone does not determine recovery.",
+      "extension": "Habitat change, exploitation, invasive species, pollution and climate change interact. Conservation strategies include protected areas, habitat connectivity, restoration, ex situ breeding and community governance. Evaluate outcomes using baselines, comparisons and ecological indicators; area designated or animals released are intervention outputs rather than proof of success. HL considers evolution, KBAs, Indigenous stewardship and rewilding.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Heritable variation",
+            "Selection or genetic drift",
+            "Allele frequencies change",
+            "Population divergence"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Habitat fragmentation",
+            "Reduced connectivity and gene flow",
+            "Smaller populations",
+            "Greater vulnerability to loss"
+          ]
+        }
+      ],
+      "formula": "Reciprocal Simpson index = N(N−1) / Σ n(n−1)",
+      "worked": "Illustrative counts 5 and 5: 10×9/(5×4+5×4)=2.25; specify this index convention.",
+      "question": "Explain why two communities with equal richness can have different diversity.",
+      "guidance": "Relative abundance and evenness differ; an index sensitive to dominance distinguishes the distributions.",
+      "caution": "HL: distinguish Key Biodiversity Areas from biodiversity hotspots and evaluate conservation using actual outcomes."
+    },
+    {
+      "topic": "e-4",
+      "title": "Water systems and water quality",
+      "core": "Water's polarity and hydrogen bonding contribute to solvent properties and high heat capacity. Water moves through precipitation, surface runoff, infiltration and groundwater storage. Marine temperature and salinity affect density and stratification; nutrient availability and light influence production. Water security combines availability, quality, access and reliable provision.",
+      "extension": "Organic pollution increases microbial oxygen demand; nutrient enrichment can stimulate production and subsequent decomposition, causing hypoxia. BOD is oxygen consumed under specified test conditions, not ambient dissolved oxygen. Treatment targets solids, biodegradable organic matter, nutrients and pathogens through different processes. HL extends water chemistry, fisheries, footprints, governance and biotic indices.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Nutrient input",
+            "Algal production",
+            "Decomposition and oxygen demand",
+            "Potential hypoxia"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Atmospheric CO₂ dissolves",
+            "Hydrogen-ion activity rises",
+            "Carbonate availability falls",
+            "Calcification may be impaired"
+          ]
+        }
+      ],
+      "formula": "Percentage removal = (inlet − outlet)/inlet ×100",
+      "worked": "Illustrative: BOD falls from 20 to 5 mg/L; removal = 75%. This is not a measured treatment result.",
+      "question": "Explain why a high BOD can be associated with low dissolved oxygen.",
+      "guidance": "Organic matter supports respiration; oxygen consumption can exceed replenishment; mixing and temperature modify the outcome.",
+      "caution": "HL: distinguish log pH from linear concentration, and catch from stock biomass."
+    },
+    {
+      "topic": "e-5",
+      "title": "Soils, food production and land management",
+      "core": "Soils develop through weathering, organic inputs, biological mixing and movement of materials. Texture describes sand, silt and clay fractions; structure describes aggregation. Organic matter and clay surfaces can retain exchangeable cations, but mineralogy and pH matter. Soil erosion removes material faster than formation under some management conditions.",
+      "extension": "Food systems vary by inputs, land, productivity and environmental effects. Regenerative methods aim to improve soil processes; verify outcomes rather than infer them from labels. Controlled-environment cultivation can reduce some land or water demands while increasing energy requirements. Food security depends on access and nutrition as well as output. HL includes soil profiles, chemistry and comparative agricultural systems.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Parent material and climate",
+            "Weathering and biological activity",
+            "Horizon development",
+            "Soil properties"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Vegetation removal and disturbance",
+            "Greater runoff and erosion",
+            "Loss of fertile material",
+            "Declining productivity"
+          ]
+        }
+      ],
+      "formula": "Soil C stock = carbon % × bulk density (g/cm³) × depth (cm)",
+      "worked": "Illustrative: 2 × 1.3 × 20 = 52 t C/ha assuming uniform soil and no coarse fragments.",
+      "question": "Explain why soil carbon concentration alone cannot measure carbon stock.",
+      "guidance": "Stock also depends on dry bulk density, depth and coarse fragments; compare consistent soil mass or depth.",
+      "caution": "HL: distinguish cation exchange from nitrate retention and lifecycle impacts from yield per area."
+    },
+    {
+      "topic": "e-6",
+      "title": "Atmosphere, climate and ozone",
+      "core": "Incoming shortwave radiation and outgoing longwave radiation determine Earth's energy balance. Greenhouse gases alter infrared radiative transfer; clouds, surface albedo and aerosols influence radiation in different ways. Feedbacks modify warming or cooling. Mitigation reduces net emissions; adaptation reduces vulnerability and exposure.",
+      "extension": "Stratospheric ozone absorbs ultraviolet radiation, while ground-level ozone is a harmful secondary pollutant. Ozone depletion involves halogen catalytic reactions, not the same mechanism as the greenhouse effect. HL includes orbital forcing, climate models, tipping risks, atmospheric chemistry and governance. Compare historical evidence, projections and uncertainty; do not conflate scenarios with forecasts.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Greenhouse forcing",
+            "Radiative imbalance",
+            "Warming",
+            "Feedbacks modify response"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "UV breaks O₂",
+            "Atomic oxygen combines with O₂",
+            "O₃ absorbs UV",
+            "Halogen cycles can destroy O₃"
+          ]
+        }
+      ],
+      "formula": "Absorbed shortwave radiation = incoming shortwave × (1 − albedo)",
+      "worked": "Illustrative: 340 W/m² × (1−0.30) = 238 W/m²; a simplified global energy-balance calculation, not a local measurement.",
+      "question": "Explain why ozone recovery may lag after restrictions on ozone-depleting substances.",
+      "guidance": "Long atmospheric lifetimes and stored substances sustain halogen loading; catalytic destruction continues while concentrations decline.",
+      "caution": "HL: write balanced ozone reactions; distinguish radiative forcing, feedback, scenario and prediction."
+    },
+    {
+      "topic": "e-7",
+      "title": "Natural capital, energy and waste",
+      "core": "Natural capital refers to environmental assets that supply resource flows and ecosystem services. Renewable resources can be used unsustainably; non-renewable reserves change with exploration, economics and technology. Energy comparisons require consistent units: power is a rate, energy is the integrated quantity. Installed capacity is not annual generation.",
+      "extension": "A lifecycle assessment includes extraction, manufacture, use and end-of-life within stated boundaries. Waste prevention, reuse, repair and recycling reduce different impacts; energy recovery and disposal have trade-offs. HL includes EIA, energy storage, nuclear power and security. Compare resource options using reliability, environmental effects, affordability, rights and uncertainty.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Extraction",
+            "Production and use",
+            "Waste generation",
+            "Reuse, recovery or disposal"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Variable generation",
+            "Storage or flexibility",
+            "Energy losses",
+            "Supply matched to demand"
+          ]
+        }
+      ],
+      "formula": "Energy (MWh) = power (MW) × time (h) × capacity factor",
+      "worked": "Illustrative: 10 MW × 8,760 h × 0.30 = 26,280 MWh/year.",
+      "question": "Explain why a battery cannot be treated as an energy source.",
+      "guidance": "Storage shifts previously generated energy through time, with losses; it does not create primary energy.",
+      "caution": "HL: compare resource security and lifecycle boundaries, not only operational emissions."
+    },
+    {
+      "topic": "e-8",
+      "title": "Demography and urban environmental pressures",
+      "core": "Population changes through fertility, mortality and migration. Age structure creates momentum, while environmental pressure depends on population, consumption and technology. Urban systems concentrate demand for resources, transport, waste services and housing. Per-capita figures and total impacts answer different questions.",
+      "extension": "Compact development and public transport can reduce some travel demand; affordability and green access shape equity. Photochemical ozone forms from precursor reactions in sunlight; inversions restrict mixing and can increase pollution concentrations. HL considers projections, migration, circular urban systems and atmospheric chemistry. Distinguish emissions, concentration and exposure.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Population and consumption",
+            "Resource demand",
+            "Material and energy flows",
+            "Waste and environmental pressure"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "NOₓ and VOCs",
+            "Sunlight-driven chemistry",
+            "Secondary ozone and oxidants",
+            "Exposure and health/ecological effects"
+          ]
+        }
+      ],
+      "formula": "Impact intensity = total impact / activity",
+      "worked": "Illustrative: 100 tonnes emissions for 50 output units = 2 t/unit; intensity can fall while total emissions rise.",
+      "question": "Explain why emissions reductions may not produce proportional decreases in ground-level ozone.",
+      "guidance": "Secondary chemistry is nonlinear; precursor ratios, meteorology and transport affect ozone formation and concentration.",
+      "caution": "HL: use actual age structures and matched monitoring dates; do not equate population projections with impact forecasts."
+    },
+    {
+      "topic": "e-law",
+      "title": "Environmental law and governance",
+      "core": "Environmental law creates obligations, standards, procedures and remedies through legal systems. Local regulators, national governments and international institutions exercise different powers. Environmental impact assessment links baseline evidence, predicted impacts, alternatives, mitigation and consultation; an approval does not prove absence of harm.",
+      "extension": "International agreements coordinate action but differ in legal obligation, reporting, finance and enforcement. Legal personhood can enable representation of natural entities through designated institutions; it does not itself guarantee ecological recovery. Evaluate law through implementation, compliance, institutional capacity, access to justice and observed outcomes; distinguish legal from moral claims.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Legal obligation",
+            "Monitoring and enforcement",
+            "Behavioural change",
+            "Environmental outcomes"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Legal recognition",
+            "Representation",
+            "Governance decisions",
+            "Implementation and monitoring"
+          ]
+        }
+      ],
+      "formula": "Compliance rate = compliant inspected entities / inspected entities ×100",
+      "worked": "Illustrative: 45 of 50 inspected facilities comply = 90%; not necessarily representative of all facilities.",
+      "question": "Explain why high compliance may coexist with environmental degradation.",
+      "guidance": "Standards may be weak; inspections selective; legacy or outside pollution persists; recovery may lag.",
+      "caution": "HL lens: use precise legal sources and jurisdiction, and evaluate outcomes rather than merely treaty membership."
+    },
+    {
+      "topic": "e-econ",
+      "title": "Environmental and ecological economics",
+      "core": "Environmental economics examines environmental externalities, valuation and incentives; ecological economics emphasises the economy as embedded in biophysical systems. A negative externality is a cost imposed on others that private decisions omit. Taxes, permits, liability and regulation influence behaviour, but effects depend on enforcement, substitution and distribution.",
+      "extension": "GDP measures economic production rather than comprehensive well-being or natural capital. Relative decoupling means impact per unit output falls; absolute decoupling means total impact falls as output grows. Common-pool resources can be collectively governed with rules and monitoring. Circular economy and doughnut approaches consider resource throughput and social needs. Evaluate rebound, outsourcing and limits to valuation.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Unpriced external cost",
+            "Policy changes private incentives",
+            "Abatement or substitution",
+            "Observed environmental outcome"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "GDP growth and efficiency gains",
+            "Impact intensity changes",
+            "Total impact may rise or fall",
+            "Test absolute decoupling"
+          ]
+        }
+      ],
+      "formula": "Impact intensity = impact / GDP (consistent price basis)",
+      "worked": "Illustrative: GDP index 100→125, impact index 100→110; intensity falls to 0.88 but total impact rises 10%.",
+      "question": "Explain why relative decoupling does not imply absolute decoupling.",
+      "guidance": "Output growth can exceed intensity reductions, causing total environmental pressure to rise.",
+      "caution": "HL lens: distinguish monetary valuation from moral worth and policy coverage from measured emissions reduction."
+    },
+    {
+      "topic": "e-eth",
+      "title": "Environmental ethics and justice",
+      "core": "Ethical reasoning considers what should be done, rather than only what is observed. Consequentialism evaluates outcomes; rights-based or duty-based ethics considers obligations and constraints; virtue ethics considers character and dispositions. Instrumental value concerns usefulness, while intrinsic value concerns worth beyond usefulness.",
+      "extension": "Environmental justice involves distribution of harms and benefits, recognition of diverse identities and meaningful participation. Future generations and non-human entities raise questions of moral standing. Empirical evidence can clarify consequences but cannot alone settle conflicting duties or values. Avoid the appeal-to-nature fallacy: naturalness does not establish moral goodness.",
+      "diagrams": [
+        {
+          "title": "Process or system",
+          "nodes": [
+            "Evidence about a decision",
+            "Identify affected entities",
+            "Apply ethical frameworks",
+            "Justified judgement"
+          ]
+        },
+        {
+          "title": "Application and consequences",
+          "nodes": [
+            "Unequal exposure and power",
+            "Barriers to participation",
+            "Unequal outcomes",
+            "Justice-oriented response"
+          ]
+        }
+      ],
+      "formula": "Distribution comparison: difference in exposure or access",
+      "worked": "Illustrative: access rates 80% and 50% differ by 30 percentage points; the ethical conclusion requires additional reasoning.",
+      "question": "Explain why two ethical frameworks may support different decisions using the same evidence.",
+      "guidance": "They prioritise consequences, duties, rights or virtues differently and assign moral standing differently.",
+      "caution": "HL lens: state empirical, legal and normative claims separately; identify conflicts and justify a defensible conclusion."
+    }
+  ]
+}
