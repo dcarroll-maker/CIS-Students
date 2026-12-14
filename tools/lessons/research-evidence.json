@@ -1935,7 +1935,7 @@
         },
         {
           "id": "intensity",
-          "title": "Derived direct CO₂ per GWh supplied",
+          "title": "Derived direct CO₂ per unit of electricity supplied",
           "unit": "g CO₂/kWh",
           "kind": "Calculated from matched published series (rounded)",
           "rows": [
