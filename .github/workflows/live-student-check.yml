@@ -40,6 +40,8 @@ jobs:
             "tools/lessons/investigation-core.js": "soil-carbon",
             "tools/lessons/shared-resources.html": "Academic resource library",
             "tools/lessons/knowledge-library.html": "Knowledge, evidence and skills library",
+            "tools/lessons/visual-atlas.json": "wave-refraction",
+            "tools/lessons/visual-atlas.js": "strictYears",
             "tools/lessons/reference-chapters.json": "Catchments as connected systems",
             "tools/lessons/research-evidence.json": "st-helens-1980",
             "tools/lessons/skills-workshops.json": "percentage-change",

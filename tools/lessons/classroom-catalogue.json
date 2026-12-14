@@ -760,6 +760,36 @@
       "id": "ocean-carbonate",
       "topic": "e-4",
       "title": "pH and hydrogen-ion activity"
+    },
+    {
+      "id": "storage-balance",
+      "topic": "g-a",
+      "title": "Water storage and abstraction"
+    },
+    {
+      "id": "coastal-budget",
+      "topic": "g-b",
+      "title": "Coastal sediment budget"
+    },
+    {
+      "id": "food-waste",
+      "topic": "g-f",
+      "title": "Food waste and prevention"
+    },
+    {
+      "id": "oxygen-demand",
+      "topic": "e-4",
+      "title": "Oxygen demand and replenishment"
+    },
+    {
+      "id": "resource-decoupling",
+      "topic": "e-econ",
+      "title": "Relative and absolute decoupling"
+    },
+    {
+      "id": "carbon-respiration",
+      "topic": "e-2",
+      "title": "Producer respiration and productivity"
     }
   ],
   "academicReview": {
