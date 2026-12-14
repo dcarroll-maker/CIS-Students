@@ -205,6 +205,288 @@
       "source": "https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets",
       "task": "Calculate the percentage-point rise and the relative increase in coverage.",
       "guidance": "16 percentage points; 16/12 ×100 ≈133%. Evaluate effectiveness with prices, enforcement and actual emissions data."
+    },
+    {
+      "id": "hk-disposal-trend",
+      "title": "Hong Kong municipal waste disposal trend",
+      "topics": [
+        "g-g",
+        "g-res",
+        "e-7",
+        "e-8"
+      ],
+      "place": "Hong Kong SAR",
+      "coords": [
+        22.32,
+        114.17
+      ],
+      "date": "2022–2024; EPD releases December 2024 and December 2025",
+      "kind": "Reported daily landfill disposal per resident",
+      "unit": "kg/person/day",
+      "rows": [
+        [
+          "2022",
+          1.51
+        ],
+        [
+          "2023",
+          1.44
+        ],
+        [
+          "2024",
+          1.4
+        ]
+      ],
+      "evidence": "The reported rate declined over these three years. Disposal to landfill is a different indicator from waste generation.",
+      "reasoning": "Consumption, reuse, recycling and collection arrangements influence material flows and landfill demand.",
+      "stakeholders": "Households, retailers, collectors, recyclers and EPD.",
+      "management": "Compare prevention, repair, separate collection and treatment against mass balance and lifecycle outcomes.",
+      "limit": "This series measures disposal, not all waste generated or causal impact of a policy. Figures rounded; source-reported annual changes can differ from calculations using rounded rates.",
+      "source": "https://www.info.gov.hk/gia/general/202512/22/P2025122200312.htm",
+      "secondary": "https://www.info.gov.hk/gia/general/202412/19/P2024121900251p.htm",
+      "task": "Calculate the percentage reduction between 2022 and 2024 using rounded rates.",
+      "guidance": "(1.51−1.40)/1.51 ×100 ≈7.3%; rounding affects the result."
+    },
+    {
+      "id": "global-food-waste-2022",
+      "title": "Food waste at consumer and retail stages",
+      "topics": [
+        "g-f",
+        "g-res",
+        "e-5",
+        "e-7",
+        "e-eth"
+      ],
+      "place": "Global",
+      "date": "2022 estimates; UNEP Food Waste Index 2024, 27 March 2024",
+      "kind": "Estimated distribution of food waste by sector",
+      "unit": "percent of estimated mass",
+      "rows": [
+        [
+          "Households",
+          60
+        ],
+        [
+          "Food service",
+          28
+        ],
+        [
+          "Retail",
+          12
+        ]
+      ],
+      "evidence": "UNEP estimated 1.05 billion tonnes of food waste in 2022 at these stages, including inedible parts.",
+      "reasoning": "Waste embodies land, water, energy and labour; discarding food also creates treatment and disposal impacts.",
+      "stakeholders": "Households, food outlets, shops, farmers and waste managers.",
+      "management": "Compare prevention, portioning, safe redistribution and treatment; prevention addresses upstream resource demand.",
+      "limit": "Rounded estimates do not measure preventable edible waste alone; production-stage losses are outside these categories.",
+      "source": "https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report",
+      "task": "Estimate the household share in million tonnes and explain one limitation.",
+      "guidance": "1,050 ×0.60 =630 million tonnes, approximate; includes inedible parts."
+    },
+    {
+      "id": "electricity-access-2023",
+      "title": "Electricity access and development gaps",
+      "topics": [
+        "g-dev",
+        "g-res",
+        "g-power",
+        "e-7",
+        "e-eth"
+      ],
+      "place": "Global",
+      "date": "2022–2023; Tracking SDG7 2025, 25 June 2025",
+      "kind": "Estimated people without electricity",
+      "unit": "million people",
+      "rows": [
+        [
+          "2022 (derived from stated change)",
+          685
+        ],
+        [
+          "2023 (reported)",
+          666
+        ]
+      ],
+      "evidence": "The 2025 report estimated 666 million people without electricity in 2023, 19 million fewer than in 2022. Nearly 92% of the world population had basic electricity access.",
+      "reasoning": "Grid extension and decentralised supply can improve access; infrastructure, affordability and population growth affect the remaining gap.",
+      "stakeholders": "Unconnected households, electricity providers, governments and development institutions.",
+      "management": "Evaluate mini-grids, off-grid solar, grid extension and affordable service.",
+      "limit": "The 2022 value is derived from rounded reported change. Access is not necessarily reliable, affordable or clean electricity.",
+      "source": "https://www.worldbank.org/en/news/press-release/2025/06/25/energy-access-has-improved-yet-international-financial-support-still-needed-to-boost-progress-and-address-disparities",
+      "secondary": "https://www.worldbank.org/en/topic/energy/publication/tracking-sdg-7-the-energy-progress-report-2025",
+      "task": "Calculate approximate relative reduction in the access gap.",
+      "guidance": "19/685 ×100 ≈2.8%; not a change in percentage access."
+    },
+    {
+      "id": "hk-tourism-recovery-2025",
+      "title": "Hong Kong visitor recovery 2023–2025",
+      "topics": [
+        "g-e",
+        "g-g",
+        "g-power",
+        "g-risk"
+      ],
+      "place": "Hong Kong SAR",
+      "coords": [
+        22.32,
+        114.17
+      ],
+      "date": "2023–2025; Immigration Department annual reviews",
+      "kind": "Reported visitor arrivals, rounded",
+      "unit": "million arrivals",
+      "rows": [
+        [
+          "2023",
+          34
+        ],
+        [
+          "2024",
+          44.5
+        ],
+        [
+          "2025",
+          49.89
+        ]
+      ],
+      "evidence": "Recorded annual arrivals increased during the recovery in international travel.",
+      "reasoning": "Connectivity, border policies, demand and destination marketing shape visitor flows. Economic benefits depend on spending and retention.",
+      "stakeholders": "Visitors, residents, transport providers, hotels and local businesses.",
+      "management": "Evaluate visitor dispersal, transport capacity and local expenditure with resident and environmental indicators.",
+      "limit": "Arrivals count visits, not unique individuals, overnight stays or revenue. The series cannot isolate policy effects.",
+      "source": "https://www.info.gov.hk/gia/general/202602/13/P2026021300683p.htm",
+      "secondary": "https://www.info.gov.hk/gia/general/202402/08/P2024020800483p.htm",
+      "task": "Calculate percentage growth from 2024 to 2025.",
+      "guidance": "(49.89−44.5)/44.5 ×100 ≈12.1%; values rounded."
+    },
+    {
+      "id": "malaria-2022-23",
+      "title": "Global malaria burden: historical comparison",
+      "topics": [
+        "g-f",
+        "g-dev",
+        "e-eth"
+      ],
+      "place": "Global",
+      "date": "2022–2023; WHO World malaria report 2024 edition",
+      "kind": "Estimated malaria cases",
+      "unit": "million cases",
+      "rows": [
+        [
+          "2022 (derived from report difference)",
+          252
+        ],
+        [
+          "2023",
+          263
+        ]
+      ],
+      "evidence": "WHO estimated 263 million malaria cases in 2023, around 11 million more than 2022; its 2024 report highlights unequal access to prevention and treatment.",
+      "reasoning": "Transmission depends on mosquito vectors, climate, housing, control and healthcare. Exposure and vulnerability differ.",
+      "stakeholders": "People at risk, public health agencies, researchers and health-service providers.",
+      "management": "Compare insecticide-treated nets, vector control, testing, treatment and health access.",
+      "limit": "Case estimates are not directly measured counts of every infection. These are historical figures from the 2024 edition, not the latest WHO burden estimates.",
+      "source": "https://www.who.int/news/item/11-12-2024-reinvigorated-global-efforts-needed-to-curb-rising-malaria-threat",
+      "task": "Calculate the percentage increase and explain why it is not incidence.",
+      "guidance": "11/252 ×100 ≈4.4%; incidence requires an at-risk population denominator and specified time."
+    },
+    {
+      "id": "ev-manufacture-2024",
+      "title": "Electric car production and spatial concentration",
+      "topics": [
+        "g-power",
+        "g-res",
+        "g-risk",
+        "e-7",
+        "e-econ"
+      ],
+      "place": "Global and China",
+      "date": "2024 production; IEA Global EV Outlook 2025",
+      "kind": "Reported production, rounded",
+      "unit": "million electric cars",
+      "rows": [
+        [
+          "China",
+          12.4
+        ],
+        [
+          "Rest of world (derived)",
+          4.9
+        ]
+      ],
+      "evidence": "The IEA reported 17.3 million electric cars produced worldwide in 2024, of which 12.4 million were produced in China.",
+      "reasoning": "Industrial clusters, supply chains, market access, investment and policy influence manufacturing locations.",
+      "stakeholders": "Vehicle manufacturers, workers, mineral suppliers, consumers and governments.",
+      "management": "Evaluate supply diversification, battery recycling, lifecycle impacts and industrial development.",
+      "limit": "Production is not sales, exports or fleet size. The rest-of-world figure is derived from rounded totals; historical edition retained.",
+      "source": "https://www.iea.org/reports/global-ev-outlook-2025/trends-in-the-electric-car-industry-3",
+      "task": "Calculate China's share of global production in the reported year.",
+      "guidance": "12.4/17.3 ×100 ≈71.7%; manufacturing concentration does not measure geopolitical power by itself."
+    },
+    {
+      "id": "water-withdrawal-context",
+      "title": "Sectoral freshwater demand and groundwater",
+      "topics": [
+        "g-a",
+        "g-res",
+        "g-f",
+        "e-4",
+        "e-5"
+      ],
+      "place": "Global",
+      "date": "UN World Water Development Report 2024, statistics page",
+      "kind": "Approximate shares of water supplied by groundwater",
+      "unit": "percent of specified water use",
+      "rows": [
+        [
+          "Irrigation water supplied by groundwater",
+          25
+        ],
+        [
+          "Domestic freshwater withdrawals from groundwater",
+          50
+        ]
+      ],
+      "evidence": "UNESCO describes groundwater supplying roughly a quarter of irrigation water and half of domestic freshwater withdrawals.",
+      "reasoning": "Groundwater buffers seasonal shortages but excessive pumping can deplete aquifers and contribute to subsidence or saline intrusion.",
+      "stakeholders": "Farmers, households, utilities, ecosystems and basin authorities.",
+      "management": "Compare pumping regulation, managed recharge, water-saving practices and affordable allocation.",
+      "limit": "The two percentages have different sector denominators; they cannot be summed or interpreted as shares of all groundwater.",
+      "source": "https://www.unesco.org/reports/wwdr/en/2024/s",
+      "task": "Explain why the domestic percentage cannot establish that households use more groundwater than farmers.",
+      "guidance": "Shares have different total sector volumes; actual withdrawals are needed to compare absolute quantities."
+    },
+    {
+      "id": "bangladesh-evacuation-amphan",
+      "title": "Bangladesh cyclone evacuation and resilience",
+      "topics": [
+        "g-d",
+        "g-climate",
+        "g-risk",
+        "g-a"
+      ],
+      "place": "Bangladesh coastal region",
+      "coords": [
+        22,
+        90.1
+      ],
+      "date": "May 2020; World Bank feature 29 June 2020",
+      "kind": "Reported number evacuated to safety",
+      "unit": "million people",
+      "rows": [
+        [
+          "Cyclone Amphan evacuation, Bangladesh",
+          2.4
+        ]
+      ],
+      "evidence": "The World Bank reports approximately 2.4 million people moved to safety as Amphan approached Bangladesh in May 2020.",
+      "reasoning": "Forecasting, warnings, shelters and evacuation capacity reduce exposure before a storm arrives; vulnerability persists where livelihoods and assets remain exposed.",
+      "stakeholders": "Coastal residents, volunteers, public authorities and emergency services.",
+      "management": "Compare early warning, accessible shelters, embankments and long-term recovery measures.",
+      "limit": "Evacuation totals are an intervention output, not a count of lives saved. Event severity and exposure must be accounted for before comparing outcomes.",
+      "source": "https://www.worldbank.org/en/news/feature/2020/06/29/climate-finance-protects-the-vulnerable",
+      "task": "Explain why evacuation numbers alone cannot establish the effectiveness of disaster risk reduction.",
+      "guidance": "Need hazard severity, exposed population, access, warning response, losses and comparison with credible counterfactuals."
     }
   ]
 }
