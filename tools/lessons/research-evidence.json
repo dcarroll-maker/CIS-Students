@@ -2927,6 +2927,95 @@
       "task": "Explain how a social civil society organisation can build resilience at multiple scales.",
       "guidance": "International networks mobilise resources and advocacy; local delivery supports healthcare and recovery, but access and funding limit reach.",
       "secondary": "https://www.unicef.org/sudan/reports/unicef-sudan-humanitarian-situation-report-2025"
+    },
+    {
+      "id": "hk-contested-redevelopment",
+      "title": "Hong Kong redevelopment: Kwun Tong and Sham Shui Po",
+      "topics": [
+        "g-g",
+        "g-pop"
+      ],
+      "place": "Kwun Tong and Castle Peak Road/Un Chau Street, Hong Kong",
+      "coords": null,
+      "date": "URA project records accessed December 2026; Sham Shui Po completion June 2023",
+      "kind": "Reported indicators",
+      "unit": "Approximate population affected by project",
+      "rows": [
+        [
+          "Kwun Tong Town Centre",
+          4763
+        ],
+        [
+          "Castle Peak Road / Un Chau Street",
+          402
+        ]
+      ],
+      "evidence": "URA records approximately 4,763 affected residents in its Kwun Tong project and 402 in the smaller Castle Peak Road/Un Chau Street project. Kwun Tong includes phased mixed-use redevelopment; the Sham Shui Po project was completed in 2023 and offered qualifying domestic owner-occupiers a flat-for-flat option alongside cash compensation.",
+      "reasoning": "Redevelopment may increase housing supply, improve infrastructure and alter land values, while changing access, tenure and local livelihoods. Project scale, compensation eligibility and replacement housing shape impacts.",
+      "stakeholders": "Owner-occupiers, tenants, shops, hawkers, URA, developers and local organisations.",
+      "management": "Compare rehousing options, affordability, public space, service access and continuity of businesses; gather resident perspectives and actual post-redevelopment outcomes.",
+      "limit": "Affected population estimates are not numbers displaced, and agency project pages do not establish resident experiences or whether disputes were resolved. Seek independent stakeholder evidence.",
+      "source": "https://www.ura.org.hk/en/project/redevelopment/kwun-tong-town-centre-project",
+      "task": "Compare the affected population of the two schemes. Why is the larger number not necessarily evidence of greater individual harm?",
+      "guidance": "About 11.8 times as many affected residents at Kwun Tong; individual outcomes depend on tenure, compensation, livelihood, project timing and other factors.",
+      "secondary": "https://www.ura.org.hk/en/project/redevelopment/ssp-016-castle-peak-road-un-chau-street-development-project"
+    },
+    {
+      "id": "india-diaspora",
+      "title": "Indian diaspora: global distribution and cultural connections",
+      "topics": [
+        "g-dev",
+        "g-pop",
+        "g-power"
+      ],
+      "place": "India and international destinations",
+      "coords": null,
+      "date": "UN DESA migrant stock 2020; England and Wales censuses 2011 and 2021",
+      "kind": "Reported indicators",
+      "unit": "thousands of residents born in India, England and Wales",
+      "rows": [
+        [
+          "2011 census",
+          694
+        ],
+        [
+          "2021 census",
+          920
+        ]
+      ],
+      "evidence": "UN DESA estimated 18 million people born in India lived outside their country of birth in 2020. In England and Wales, ONS recorded a rise in India-born residents from 694,000 in 2011 to 920,000 in 2021.",
+      "reasoning": "Migration networks link origins and destinations through employment, education, family and remittances. Language, food, religious practices and festivals can be maintained, adapted or blended in different destinations; these processes vary among individuals and generations.",
+      "stakeholders": "Migrants and descendants, families, community organisations, employers and authorities.",
+      "management": "Compare migration corridors and cultural landscapes; investigate documented community institutions, language use and transnational links in named destinations.",
+      "limit": "Country of birth is not equivalent to ethnicity, nationality or a complete diaspora population. The data do not quantify cultural practices; use direct cultural evidence and avoid treating the diaspora as homogeneous.",
+      "source": "https://www.un.org/en/desa/international-migration-2020-highlights",
+      "task": "Calculate the change in India-born residents in England and Wales between the censuses; explain why this is not net migration alone.",
+      "guidance": "226,000, about 32.6%. Stock changes also reflect deaths, return migration and enumeration differences.",
+      "secondary": "https://www.ons.gov.uk/peoplepopulationandcommunity/populationandmigration/internationalmigration/bulletins/internationalmigrationenglandandwales/census2021"
+    },
+    {
+      "id": "internet-freedom-challenges",
+      "title": "Challenges to internet restrictions: Nigeria and Jammu and Kashmir",
+      "topics": [
+        "g-dev",
+        "g-power",
+        "g-risk"
+      ],
+      "place": "Nigeria; Jammu and Kashmir, India",
+      "coords": null,
+      "date": "India court judgment January 2020; Nigeria ECOWAS court ruling July 2022",
+      "kind": "Documented case or event",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "In 2020, India's Supreme Court considered a challenge to communications restrictions in Jammu and Kashmir brought by journalist Anuradha Bhasin and others. In 2022 the ECOWAS Court ruled on a challenge by civil society applicants including SERAP to Nigeria's Twitter suspension, finding the ban unlawful according to Amnesty and Columbia's legal case summary.",
+      "reasoning": "Internet restrictions can reduce information flows, media access and online economic participation. Governments may invoke security or regulatory concerns; civil society and legal institutions may challenge necessity, proportionality and rights impacts.",
+      "stakeholders": "Journalists, civil society organisations, residents, governments, courts, businesses and platforms.",
+      "management": "Compare legal challenges, rights arguments, review mechanisms, scope of restrictions and actual implementation; use dated evidence and contrasting perspectives.",
+      "limit": "These are specific historical legal challenges, not a claim about current internet access or the overall political conditions of either place. Obtain judgments and independent implementation evidence before evaluating success.",
+      "source": "https://globalfreedomofexpression.columbia.edu/cases/serap-v-federal-republic-of-nigeria/",
+      "task": "Compare the scales of the two legal challenges and explain how restricted connectivity can affect global interactions.",
+      "guidance": "Nigeria involved a regional court and civil society applicants; Jammu and Kashmir involved domestic constitutional litigation. Restricted access affects communication, trade, media and social networks; distinguish legal outcomes from practical implementation.",
+      "secondary": "https://ndl.iitkgp.ac.in/lw_document/supreme_court_india/supreme_court/9408"
     }
   ]
 }
