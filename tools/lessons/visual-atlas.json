@@ -3233,6 +3233,885 @@
         ]
       ],
       "level": "HL"
+    },
+    {
+      "id": "geo-ice-albedo-loop",
+      "topic": "g-climate",
+      "title": "Ice–albedo reinforcing feedback",
+      "kind": "system",
+      "explanation": "Warming can reduce reflective snow and ice, exposing darker surfaces that absorb more incoming radiation. Increased absorption reinforces the initial warming; seasonal solar radiation and clouds affect the strength.",
+      "question": "Explain how ice loss can amplify warming. [4]",
+      "guidance": "Link warming, ice loss, lower reflectivity, greater shortwave absorption and further warming.",
+      "shapes": [
+        [
+          "rect",
+          235,
+          25,
+          170,
+          60,
+          "ice"
+        ],
+        [
+          "rect",
+          440,
+          125,
+          170,
+          60,
+          "water"
+        ],
+        [
+          "rect",
+          235,
+          235,
+          170,
+          60,
+          "rust"
+        ],
+        [
+          "rect",
+          30,
+          125,
+          170,
+          60,
+          "pale"
+        ],
+        [
+          "arrow",
+          405,
+          55,
+          525,
+          125
+        ],
+        [
+          "arrow",
+          525,
+          185,
+          405,
+          260
+        ],
+        [
+          "arrow",
+          235,
+          260,
+          115,
+          185
+        ],
+        [
+          "arrow",
+          115,
+          125,
+          235,
+          55
+        ]
+      ],
+      "labels": [
+        [
+          250,
+          56,
+          250,
+          56,
+          "Initial warming"
+        ],
+        [
+          462,
+          150,
+          462,
+          150,
+          "Less snow and ice"
+        ],
+        [
+          250,
+          259,
+          250,
+          259,
+          "Lower albedo"
+        ],
+        [
+          42,
+          145,
+          42,
+          145,
+          "Greater absorption"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "geo-methane-loop",
+      "topic": "g-climate",
+      "title": "Permafrost carbon feedback",
+      "kind": "system",
+      "explanation": "Thawing permafrost exposes organic matter to microbial decomposition. Waterlogged anaerobic conditions can produce methane; aerobic decomposition mainly produces carbon dioxide. Both gases contribute to warming. This is a conceptual pathway, not a prediction of emission magnitude.",
+      "question": "Explain how thawing permafrost can reinforce climate change. [4]",
+      "guidance": "Thaw exposes organic matter; decomposition releases greenhouse gases; increased radiative forcing contributes to warming and further thaw.",
+      "shapes": [
+        [
+          "rect",
+          45,
+          45,
+          160,
+          50,
+          "rust"
+        ],
+        [
+          "rect",
+          240,
+          45,
+          160,
+          50,
+          "ice"
+        ],
+        [
+          "rect",
+          435,
+          45,
+          160,
+          50,
+          "soil"
+        ],
+        [
+          "rect",
+          435,
+          190,
+          160,
+          70,
+          "green"
+        ],
+        [
+          "rect",
+          240,
+          190,
+          160,
+          70,
+          "pale"
+        ],
+        [
+          "rect",
+          45,
+          190,
+          160,
+          70,
+          "rust"
+        ],
+        [
+          "arrow",
+          205,
+          70,
+          240,
+          70
+        ],
+        [
+          "arrow",
+          400,
+          70,
+          435,
+          70
+        ],
+        [
+          "arrow",
+          515,
+          95,
+          515,
+          190
+        ],
+        [
+          "arrow",
+          435,
+          225,
+          400,
+          225
+        ],
+        [
+          "arrow",
+          240,
+          225,
+          205,
+          225
+        ],
+        [
+          "arrow",
+          125,
+          190,
+          125,
+          95
+        ]
+      ],
+      "labels": [
+        [
+          58,
+          70,
+          58,
+          70,
+          "Warming"
+        ],
+        [
+          253,
+          70,
+          253,
+          70,
+          "Permafrost thaw"
+        ],
+        [
+          453,
+          65,
+          453,
+          65,
+          "Organic matter exposed"
+        ],
+        [
+          452,
+          210,
+          452,
+          210,
+          "Microbial decay"
+        ],
+        [
+          255,
+          211,
+          255,
+          211,
+          "CO₂ and CH₄ release"
+        ],
+        [
+          58,
+          210,
+          58,
+          210,
+          "Enhanced forcing"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "geo-water-energy-food-nexus",
+      "topic": "g-res",
+      "title": "Water–food–energy nexus",
+      "kind": "system",
+      "explanation": "Agriculture needs water and energy; water treatment and pumping require energy; energy production may require water. Competing demands can intensify scarcity, while efficiency and suitable technologies can reduce pressures.",
+      "question": "Explain two interactions within the resource nexus. [4]",
+      "guidance": "Develop a causal mechanism for each link, such as drought restricting cooling water and electricity shortages affecting pumping.",
+      "shapes": [
+        [
+          "circle",
+          320,
+          65,
+          48,
+          "water"
+        ],
+        [
+          "circle",
+          140,
+          255,
+          53,
+          "green"
+        ],
+        [
+          "circle",
+          500,
+          255,
+          53,
+          "rust"
+        ],
+        [
+          "arrow",
+          285,
+          100,
+          170,
+          210
+        ],
+        [
+          "arrow",
+          190,
+          255,
+          446,
+          255
+        ],
+        [
+          "arrow",
+          480,
+          205,
+          355,
+          100
+        ],
+        [
+          "arrow",
+          350,
+          105,
+          465,
+          210
+        ],
+        [
+          "arrow",
+          170,
+          210,
+          285,
+          100
+        ]
+      ],
+      "labels": [
+        [
+          294,
+          69,
+          294,
+          69,
+          "Water"
+        ],
+        [
+          118,
+          258,
+          118,
+          258,
+          "Food"
+        ],
+        [
+          480,
+          258,
+          480,
+          258,
+          "Energy"
+        ],
+        [
+          38,
+          145,
+          227,
+          155,
+          "Irrigation"
+        ],
+        [
+          250,
+          282,
+          315,
+          255,
+          "Farm energy"
+        ],
+        [
+          450,
+          145,
+          403,
+          155,
+          "Cooling / pumping"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "geo-supply-chain",
+      "topic": "g-power",
+      "title": "Spatially fragmented production network",
+      "kind": "system",
+      "explanation": "A final product can depend on specialised inputs produced in several places. A bottleneck in a concentrated component supply can constrain downstream assembly despite alternative transport routes.",
+      "question": "Explain why global production networks can create dependencies. [4]",
+      "guidance": "Identify specialisation and intermediate flows, then explain how a bottleneck propagates.",
+      "shapes": [
+        [
+          "rect",
+          35,
+          35,
+          150,
+          60,
+          "sand"
+        ],
+        [
+          "rect",
+          35,
+          235,
+          150,
+          60,
+          "sand"
+        ],
+        [
+          "rect",
+          245,
+          135,
+          150,
+          60,
+          "rust"
+        ],
+        [
+          "rect",
+          465,
+          135,
+          145,
+          60,
+          "green"
+        ],
+        [
+          "arrow",
+          185,
+          65,
+          245,
+          150
+        ],
+        [
+          "arrow",
+          185,
+          265,
+          245,
+          180
+        ],
+        [
+          "arrow",
+          395,
+          165,
+          465,
+          165
+        ]
+      ],
+      "labels": [
+        [
+          48,
+          60,
+          48,
+          60,
+          "Raw materials A"
+        ],
+        [
+          48,
+          260,
+          48,
+          260,
+          "Materials B"
+        ],
+        [
+          255,
+          160,
+          255,
+          160,
+          "Specialised component"
+        ],
+        [
+          475,
+          160,
+          475,
+          160,
+          "Final assembly"
+        ]
+      ],
+      "level": "HL"
+    },
+    {
+      "id": "geo-risk-diversification",
+      "topic": "g-risk",
+      "title": "Single supplier versus diversified network",
+      "kind": "system",
+      "explanation": "Multiple suppliers may reduce reliance on one firm or location, but common upstream inputs or correlated hazards can still produce simultaneous failure. The diagram does not represent actual market shares.",
+      "question": "Explain how diversification can strengthen network resilience and identify one limitation. [4]",
+      "guidance": "Explain alternative supply pathways and the possibility of shared upstream dependencies.",
+      "shapes": [
+        [
+          "rect",
+          35,
+          25,
+          130,
+          45,
+          "rust"
+        ],
+        [
+          "rect",
+          35,
+          135,
+          130,
+          45,
+          "green"
+        ],
+        [
+          "rect",
+          35,
+          245,
+          130,
+          45,
+          "blue"
+        ],
+        [
+          "rect",
+          245,
+          135,
+          130,
+          45,
+          "sand"
+        ],
+        [
+          "rect",
+          470,
+          135,
+          130,
+          45,
+          "pale"
+        ],
+        [
+          "arrow",
+          165,
+          47,
+          245,
+          145
+        ],
+        [
+          "arrow",
+          165,
+          157,
+          245,
+          157
+        ],
+        [
+          "arrow",
+          165,
+          267,
+          245,
+          170
+        ],
+        [
+          "arrow",
+          375,
+          157,
+          470,
+          157
+        ]
+      ],
+      "labels": [
+        [
+          46,
+          48,
+          46,
+          48,
+          "Supplier A"
+        ],
+        [
+          46,
+          158,
+          46,
+          158,
+          "Supplier B"
+        ],
+        [
+          46,
+          268,
+          46,
+          268,
+          "Supplier C"
+        ],
+        [
+          254,
+          157,
+          254,
+          157,
+          "Assembly"
+        ],
+        [
+          481,
+          157,
+          481,
+          157,
+          "Market"
+        ]
+      ],
+      "level": "HL"
+    },
+    {
+      "id": "geo-food-access",
+      "topic": "g-f",
+      "title": "Food security: availability versus access",
+      "kind": "system",
+      "explanation": "Food produced or imported at national scale may reach markets, but household food access depends on income, prices, transport and social protection. Food utilisation and stability add further dimensions.",
+      "question": "Explain why national food availability may coexist with household food insecurity. [4]",
+      "guidance": "Connect distribution and purchasing power to unequal household access.",
+      "shapes": [
+        [
+          "rect",
+          25,
+          135,
+          150,
+          65,
+          "green"
+        ],
+        [
+          "rect",
+          240,
+          135,
+          150,
+          65,
+          "sand"
+        ],
+        [
+          "rect",
+          455,
+          35,
+          150,
+          65,
+          "pale"
+        ],
+        [
+          "rect",
+          455,
+          235,
+          150,
+          65,
+          "rust"
+        ],
+        [
+          "arrow",
+          175,
+          165,
+          240,
+          165
+        ],
+        [
+          "arrow",
+          390,
+          150,
+          455,
+          65
+        ],
+        [
+          "arrow",
+          390,
+          185,
+          455,
+          265
+        ]
+      ],
+      "labels": [
+        [
+          38,
+          160,
+          38,
+          160,
+          "National supply"
+        ],
+        [
+          252,
+          160,
+          252,
+          160,
+          "Local markets"
+        ],
+        [
+          470,
+          58,
+          470,
+          58,
+          "Affordable access"
+        ],
+        [
+          467,
+          255,
+          467,
+          255,
+          "Unaffordable access"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "geo-tourism-leakage",
+      "topic": "g-e",
+      "title": "Tourism expenditure and leakage",
+      "kind": "system",
+      "explanation": "Visitor expenditure may enter local wages and supplier purchases or leave through imports and repatriated profits. The local multiplier depends on repeated rounds of local spending and leakage.",
+      "question": "Explain why high tourist arrivals may produce limited local income. [4]",
+      "guidance": "Explain imported inputs and repatriated profits, then connect local purchasing to the multiplier.",
+      "shapes": [
+        [
+          "rect",
+          230,
+          25,
+          180,
+          52,
+          "sand"
+        ],
+        [
+          "rect",
+          40,
+          145,
+          190,
+          60,
+          "green"
+        ],
+        [
+          "rect",
+          410,
+          145,
+          190,
+          60,
+          "rust"
+        ],
+        [
+          "rect",
+          40,
+          265,
+          190,
+          55,
+          "green"
+        ],
+        [
+          "arrow",
+          270,
+          77,
+          135,
+          145
+        ],
+        [
+          "arrow",
+          370,
+          77,
+          505,
+          145
+        ],
+        [
+          "arrow",
+          135,
+          205,
+          135,
+          265
+        ]
+      ],
+      "labels": [
+        [
+          242,
+          48,
+          242,
+          48,
+          "Visitor spending"
+        ],
+        [
+          52,
+          168,
+          52,
+          168,
+          "Local wages and suppliers"
+        ],
+        [
+          425,
+          165,
+          425,
+          165,
+          "Imports and repatriation"
+        ],
+        [
+          52,
+          289,
+          52,
+          289,
+          "Further local spending"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "geo-development-capabilities",
+      "topic": "g-dev",
+      "title": "Income and human development pathways",
+      "kind": "system",
+      "explanation": "Income growth may improve health and education if households and public institutions can convert income into accessible services. Unequal distribution, discrimination and weak public provision interrupt this process.",
+      "question": "Explain why economic growth may not produce equitable human development. [4]",
+      "guidance": "Explain the conversion of income into services and how inequality or unequal provision restricts access.",
+      "shapes": [
+        [
+          "rect",
+          25,
+          125,
+          170,
+          70,
+          "sand"
+        ],
+        [
+          "rect",
+          235,
+          35,
+          170,
+          65,
+          "green"
+        ],
+        [
+          "rect",
+          235,
+          225,
+          170,
+          65,
+          "rust"
+        ],
+        [
+          "rect",
+          445,
+          35,
+          170,
+          65,
+          "water"
+        ],
+        [
+          "rect",
+          445,
+          225,
+          170,
+          65,
+          "pale"
+        ],
+        [
+          "arrow",
+          195,
+          145,
+          235,
+          65
+        ],
+        [
+          "arrow",
+          195,
+          175,
+          235,
+          255
+        ],
+        [
+          "arrow",
+          405,
+          65,
+          445,
+          65
+        ],
+        [
+          "arrow",
+          405,
+          255,
+          445,
+          255
+        ]
+      ],
+      "labels": [
+        [
+          38,
+          150,
+          38,
+          150,
+          "Income growth"
+        ],
+        [
+          247,
+          59,
+          247,
+          59,
+          "Inclusive provision"
+        ],
+        [
+          247,
+          249,
+          247,
+          249,
+          "Unequal distribution"
+        ],
+        [
+          458,
+          59,
+          458,
+          59,
+          "Greater capabilities"
+        ],
+        [
+          458,
+          249,
+          458,
+          249,
+          "Persistent gaps"
+        ]
+      ],
+      "level": "HL"
     }
   ]
 }
