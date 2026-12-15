@@ -135,11 +135,12 @@
       "level": "SL/HL",
       "requirement": "Detailed examples of both coral reef and mangrove management",
       "links": [
+        "gbr-zoning-outcomes",
         "coral-heat-stress",
         "hk-mangroves-2026"
       ],
       "status": "partial",
-      "next": "Add a named coral reef management programme and evaluate ecological outcomes alongside mangrove management."
+      "next": "Compare quantified no-take zoning and fish biomass evidence with Hong Kong mangroves; strengthen mangrove management outcomes and stakeholder comparison."
     },
     {
       "id": "g-b-4-req-1",
@@ -511,10 +512,11 @@
       "level": "SL/HL",
       "requirement": "One country benefiting from a demographic dividend",
       "links": [
+        "vietnam-demographic-dividend",
         "vietnam-development"
       ],
       "status": "partial",
-      "next": "Demonstrate a named country's changing working-age share, employment and education outcomes; poverty reduction alone is insufficient."
+      "next": "OECD and World Bank evidence links favourable age structure to the demographic dividend; add comparable employment, education and distributional outcomes."
     },
     {
       "id": "g-climate-3-req-1",
@@ -549,12 +551,13 @@
       "level": "SL/HL",
       "requirement": "Two countries with contrasting resource security",
       "links": [
+        "jordan-singapore-water-security",
         "hk-water",
         "electricity-access-2023",
         "uk-electricity-decarbonisation"
       ],
       "status": "partial",
-      "next": "Select two countries and compare the same water, food or energy security indicators; Hong Kong is not a country."
+      "next": "Compare Jordan and Singapore's contrasting supply strategies; add comparable reliability, access and affordability measures."
     },
     {
       "id": "g-power-1-req-1",
