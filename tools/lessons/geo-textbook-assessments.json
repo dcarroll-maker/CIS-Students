@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Original end-of-chapter synthesis tasks. Not official IB examination papers or markschemes; guidance is formative. Each chapter also contains an original evidence laboratory with an explicitly constructed dataset, three guided tasks and a fieldwork or research-design extension.",
+  "scope": "Original end-of-chapter synthesis tasks. Not official IB examination papers or markschemes; guidance is formative. Each chapter also contains an original evidence laboratory with an explicitly constructed dataset, three guided tasks and a fieldwork or research-design extension. Includes original advanced readings, source-linked spatial investigations and indicative extended-response exemplars.",
   "records": [
     {
       "topic": "g-a",
@@ -84,6 +84,80 @@
           }
         ],
         "method": "Design a paired-gauge investigation controlling for rainfall intensity, catchment size and antecedent moisture."
+      },
+      "academic": {
+        "title": "Drainage basins as coupled human–physical systems",
+        "paragraphs": [
+          "A drainage basin is a useful control volume: change in stored water equals inputs minus outputs over a stated interval. Yet the boundary is permeable to transfers such as inter-basin diversions and groundwater flows. A storm hydrograph represents the integrated response of multiple pathways with different travel times. The same rainfall can generate very different peaks because soil saturation, vegetation, slope and drainage connectivity change the proportion of rapid runoff.",
+          "The concept of integrated basin management treats flood risk and water quality as connected rather than separate problems. A levee can protect one settlement while accelerating flows or encouraging development behind it; upstream wetlands can store water and trap sediment but require land and may have finite capacity. Assess interventions against a counterfactual and across the entire basin, including downstream users and drought periods."
+        ],
+        "terms": [
+          [
+            "Water balance",
+            "Change in storage = inputs − outputs; define the area and time interval."
+          ],
+          [
+            "Hydraulic connectivity",
+            "Ease with which water and sediment move between parts of a basin."
+          ],
+          [
+            "Residual risk",
+            "Risk remaining after management measures are implemented."
+          ]
+        ],
+        "caseIds": [
+          "room-for-river-nl",
+          "aral-water-balance"
+        ],
+        "compare": "Compare the Netherlands’ river-widening approach with the Aral Sea’s water allocation problem: which decisions change water distribution, who gains and who bears costs?"
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "NASA Worldview",
+            "url": "https://worldview.earthdata.nasa.gov/index.html"
+          },
+          {
+            "name": "FAO AQUASTAT",
+            "url": "https://www.fao.org/aquastat/en/databases/"
+          }
+        ],
+        "task": "Compare water extent in the Aral Sea in the same month of two different years using a suitable archived water or optical layer. Delineate the same area, record imagery dates and resolution, and explain why seasonal change or cloud could alter your inference. Check withdrawals in AQUASTAT.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 1(b)",
+        "marks": 10,
+        "prompt": "Evaluate the view that managing a drainage basin as a system is more effective than managing individual flood hazards.",
+        "paragraphs": [
+          "Room for the River widens or restores space for rivers rather than relying solely on local barriers. This can lower water levels at some locations and accommodate flood flows, although effectiveness depends on design, land availability and extreme-event magnitude. The programme's local participation is important because land-use changes redistribute costs.",
+          "The Aral Sea illustrates why managing one sector in isolation is problematic: USGS evidence links high evaporation and dependence on river inflow with irrigation-related shrinkage and rising salinity. Local agricultural benefits can therefore conflict with downstream water quality and ecological security.",
+          "A systems approach better reveals these interactions, but its success depends on enforcement, coordination and fair allocation. Local defences remain appropriate where assets are exposed and relocation is impractical. The strongest approach combines basin-wide planning with targeted protection and monitoring."
+        ],
+        "focus": "Compare flood management with water allocation, rather than presenting two unrelated case descriptions.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -162,6 +236,80 @@
           }
         ],
         "method": "Use repeated cross-profiles at matched tidal stages and record sediment size and wave conditions."
+      },
+      "academic": {
+        "title": "Sediment cells, feedbacks and contested coastal space",
+        "paragraphs": [
+          "A sediment cell is a conceptual system of sources, transfers, stores and sinks. Wave refraction concentrates energy at exposed headlands, while sheltered bays can favour deposition. Longshore transport redistributes material according to wave approach and sediment availability; transport direction can change between seasons. A beach is therefore a temporary store, not a fixed boundary.",
+          "Coastal management creates trade-offs among protection, ecosystem function and access. Hard structures may interrupt sediment continuity; managed realignment can create intertidal habitats but requires land and compensation. Mangroves can reduce wave energy and trap sediment, yet their effectiveness depends on width, species, bathymetry and the intensity of the event. Relative sea-level rise combines ocean-level change and local vertical land movement."
+        ],
+        "terms": [
+          [
+            "Sediment budget",
+            "Balance between sediment entering and leaving a defined coastal system."
+          ],
+          [
+            "Accommodation space",
+            "Area available for sediment accumulation or habitat migration."
+          ],
+          [
+            "Relative sea level",
+            "Height of the sea surface relative to the adjacent land."
+          ]
+        ],
+        "caseIds": [
+          "hk-mangroves-2026",
+          "hurricane-ian-2022"
+        ],
+        "compare": "Compare ecosystem-based coastal protection in Hong Kong with storm-surge exposure in Florida. Distinguish a documented habitat from evidence of protection during a storm."
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "Copernicus Browser",
+            "url": "https://dataspace.copernicus.eu/ecosystem/services/copernicus-browser"
+          },
+          {
+            "name": "NASA Worldview",
+            "url": "https://worldview.earthdata.nasa.gov/index.html"
+          }
+        ],
+        "task": "Use same-season optical imagery to compare the Mai Po shoreline and a developed coastal sector of Hong Kong. Annotate mangrove, mudflat and built land. Record tidal stage if available; do not infer erosion from waterline differences alone.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 1(b)",
+        "marks": 10,
+        "prompt": "Evaluate the effectiveness of ecosystem-based approaches to coastal hazard management.",
+        "paragraphs": [
+          "Mangroves in Hong Kong occupy hundreds of hectares according to AFCD's distribution profile. Their stems and roots can dissipate waves and retain sediment; habitats also support biodiversity. However, mapped extent alone does not quantify the reduction in flooding at nearby buildings.",
+          "Hurricane Ian in 2022 produced severe coastal inundation in parts of Florida. In such a high-energy event, vegetation cannot guarantee safety; evacuation, building elevation and land-use zoning address exposure and vulnerability as well as the physical hazard. Engineered protection may be necessary in densely developed locations.",
+          "Ecosystem-based measures are most effective when sufficient space, healthy habitats and long-term maintenance exist. Their co-benefits favour integration with planning and warnings, but they should not substitute for measures designed for extreme events."
+        ],
+        "focus": "Assess conditions and limitations, and distinguish habitat extent from measured hazard reduction.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -246,6 +394,80 @@
           }
         ],
         "method": "Select transects in several directions from multiple water points and compare rainfall, livestock density and soil type."
+      },
+      "academic": {
+        "title": "Thresholds and adaptation in extreme environments",
+        "paragraphs": [
+          "Environmental extremity is relative to technology, livelihood and accessibility. In drylands, water limits biological productivity but soils can remain fertile. In cold regions, permafrost stabilises ground while frozen; thaw may cause differential settlement, affecting buildings and transport. Development changes these constraints through irrigation, insulated foundations and transport networks, but can introduce new risks.",
+          "The idea of a degradation threshold helps explain why recovery is not always proportional to reduced pressure. Loss of vegetation increases runoff and erosion, reducing infiltration and further limiting plant establishment. Restoration can reverse some feedbacks when soils remain viable. Political ecology also asks who controls land and mineral resources and whose knowledge shapes management."
+        ],
+        "terms": [
+          [
+            "Threshold",
+            "Point at which a change produces a substantially different system response."
+          ],
+          [
+            "Active layer",
+            "Seasonally thawed ground above permafrost."
+          ],
+          [
+            "Political ecology",
+            "Study of how power and institutions shape environmental change."
+          ]
+        ],
+        "caseIds": [
+          "loess-restoration",
+          "diavik-mining-2026"
+        ],
+        "compare": "Contrast restoration in China's Loess Plateau with extraction and closure at Canada's Diavik mine. How do management goals, timescales and local participation differ?"
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "Copernicus Browser",
+            "url": "https://dataspace.copernicus.eu/ecosystem/services/copernicus-browser"
+          },
+          {
+            "name": "NASA Worldview",
+            "url": "https://worldview.earthdata.nasa.gov/index.html"
+          }
+        ],
+        "task": "Choose a dryland landscape in the Sahel and a high-latitude landscape in northern Canada. Compare vegetation, drainage and accessibility on similarly scaled imagery; record season and resolution, then identify one feature not reliably detectable from imagery alone.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 1(b)",
+        "marks": 10,
+        "prompt": "Discuss the view that technological development is the main solution to the challenges of extreme environments.",
+        "paragraphs": [
+          "Technology makes development possible where water, temperature or access previously limited activity. At Diavik in northern Canada, mining supported employment over a long operating period, but permafrost and remoteness create infrastructure and closure challenges. Technology does not itself settle Indigenous rights or guarantee rehabilitation.",
+          "China's Loess Plateau restoration demonstrates an alternative emphasis: replanting and restrictions on grazing were associated with increased perennial vegetation cover in World Bank reporting. These measures depend on land management and participation as well as technical expertise.",
+          "Technology is therefore an enabling factor, not a sufficient solution. Its importance varies by environment and objective. Sustainable outcomes require ecological thresholds, land rights, maintenance and the long-term distribution of costs to be considered."
+        ],
+        "focus": "Compare hot and cold settings and define what counts as a successful solution.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -318,6 +540,80 @@
           }
         ],
         "method": "Compare neighbourhood construction and service disruption using consistent damage criteria; avoid attributing causation without ground-condition data."
+      },
+      "academic": {
+        "title": "Hazards as socially differentiated disasters",
+        "paragraphs": [
+          "Risk emerges from interaction among hazard characteristics, exposure and vulnerability. Magnitude and frequency are physical attributes, but local intensity is shaped by geological and topographic conditions. Similar events can produce very different losses where building standards, preparedness, housing density or access to emergency services differ. A single national damage figure can obscure inequalities.",
+          "Resilience is more than rapid reconstruction: it includes the capacity to anticipate, absorb, recover and adapt. Rebuilding to previous standards may reproduce vulnerability. Cascading hazards illustrate interdependence: a volcanic event can generate tsunami impacts and disrupt communication networks, while earthquake damage can trigger service failures. Evaluate interventions before, during and after events."
+        ],
+        "terms": [
+          [
+            "Exposure",
+            "People, infrastructure and assets located where a hazard may occur."
+          ],
+          [
+            "Cascading hazard",
+            "One hazard or disruption triggering further harmful processes."
+          ],
+          [
+            "Adaptive capacity",
+            "Ability to adjust to changing risks and reduce future harm."
+          ]
+        ],
+        "caseIds": [
+          "turkiye-earthquakes-2023",
+          "tonga-damage-recovery"
+        ],
+        "compare": "Compare the Türkiye earthquakes and Tonga volcanic disaster in terms of direct damage, network disruption and recovery capacity; do not equate damage in dollars with relative social vulnerability."
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "USGS Earthquake Hazards",
+            "url": "https://earthquake.usgs.gov/"
+          },
+          {
+            "name": "NASA Worldview",
+            "url": "https://worldview.earthdata.nasa.gov/index.html"
+          }
+        ],
+        "task": "Use the USGS catalogue to map earthquakes over a common period with a consistent magnitude threshold. Compare plate-boundary patterns and identify an intraplate exception. Explain the effect of catalogue completeness; compare satellite images before and after a selected non-graphic landscape change.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 1(b)",
+        "marks": 10,
+        "prompt": "Evaluate the relative importance of physical and human factors in determining the impacts of geophysical hazards.",
+        "paragraphs": [
+          "The 2023 Türkiye earthquake sequence included a magnitude 7.8 event. Strong shaking explains the potential for severe damage, yet construction quality, settlement density and preparedness influence how that shaking translates into building losses and homelessness. The World Bank's rapid estimate of direct damage is not a direct measure of all human impacts.",
+          "Tonga's 2022 volcanic disaster affected water supplies and a submarine communications cable. Physical processes generated multiple hazards, while dependence on limited infrastructure and island remoteness shaped the duration of disruption. Economic loss relative to national output reveals different vulnerabilities from absolute damage.",
+          "Physical processes set the potential severity and footprint, but human conditions strongly mediate impacts and recovery. Their relative importance varies with hazard intensity and spatial scale; risk management must address both rather than treating disasters as purely natural."
+        ],
+        "focus": "Separate magnitude, local intensity, exposure and vulnerability throughout the argument.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -395,6 +691,80 @@
           }
         ],
         "method": "Survey residents, workers and visitors separately; use waste and water-use monitoring across peak and off-peak periods."
+      },
+      "academic": {
+        "title": "Tourism as a network of value and environmental pressure",
+        "paragraphs": [
+          "Tourism is a spatial interaction connecting origins, transport corridors and destinations. Accessibility changes the sphere of influence of a site, but prices, visas and preferences also shape flows. Gross receipts differ from locally retained income because imported inputs and repatriated profits create leakage. Seasonal employment and housing costs can redistribute benefits and burdens.",
+          "The tourism area life cycle is a useful heuristic, not a universal prediction: destinations may develop, stagnate, adapt or decline through different pathways. Carrying capacity may be ecological, infrastructural or social. Sustainable tourism therefore requires more than increasing arrivals or branding a destination as green; it requires monitoring who benefits and whether impacts stay within acceptable limits."
+        ],
+        "terms": [
+          [
+            "Leakage",
+            "Tourism income that leaves the destination economy."
+          ],
+          [
+            "Sphere of influence",
+            "Area from which a facility attracts users."
+          ],
+          [
+            "Seasonality",
+            "Recurring variation in tourism demand across the year."
+          ]
+        ],
+        "caseIds": [
+          "hk-tourism-2025-mix",
+          "akagera-tourism-sharing"
+        ],
+        "compare": "Compare visitor growth and source-market concentration in Hong Kong with community revenue sharing around Rwanda's protected areas. What additional data would show whether residents benefit?"
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "UN Tourism Dashboard",
+            "url": "https://www.untourism.int/tourism-data/un-tourism-tourism-dashboard"
+          },
+          {
+            "name": "Copernicus Browser",
+            "url": "https://dataspace.copernicus.eu/ecosystem/services/copernicus-browser"
+          }
+        ],
+        "task": "Compare visitor arrivals and tourism receipts for two countries over the same period in UN Tourism. Calculate receipts per arrival only where definitions and currencies match; use imagery to identify visible land-use pressure at one destination.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 1(b)",
+        "marks": 10,
+        "prompt": "Evaluate the contribution of tourism to sustainable development in contrasting destinations.",
+        "paragraphs": [
+          "Hong Kong's visitor recovery shows how tourism can support employment and spending, but source-market concentration creates sensitivity to external demand. Large visitor totals alone do not measure wage quality, congestion or the proportion of spending retained locally.",
+          "Rwanda's park tourism revenue-sharing policy directs a portion of park tourism revenue towards neighbouring communities and conflict compensation. This creates a potential incentive for conservation, although the allocation rule does not establish that all benefits are delivered equitably or that ecological pressures are controlled.",
+          "Tourism can contribute to sustainable development when revenue retention, environmental thresholds and resident participation are addressed. The most suitable policies differ between a dense urban destination and a protected ecosystem; arrivals alone are a poor indicator of success."
+        ],
+        "focus": "Use different types of destination and weigh economic, social and ecological outcomes.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -472,6 +842,80 @@
           }
         ],
         "method": "Compare equal-sized baskets and household sizes, then examine access by public transport and walking at different times."
+      },
+      "academic": {
+        "title": "Food entitlement, health transitions and spatial inequality",
+        "paragraphs": [
+          "Food security combines availability, access, utilisation and stability. The entitlement approach explains why hunger can persist despite available food: households may lack purchasing power, rights or access to markets. Health geography similarly distinguishes disease exposure from susceptibility and access to care. Nutritional and epidemiological transitions vary within countries, producing simultaneous burdens of undernutrition and diet-related illness.",
+          "Disease diffusion depends on transmission mechanisms and spatial barriers. Water-borne infection may spread through contaminated supply systems, whereas vector-borne transmission depends on suitable vector habitats and human contact. Prevention and treatment are complementary; health outcomes depend on infrastructure, affordability, trust and governance. Use incidence rates rather than raw case counts when comparing differently sized populations."
+        ],
+        "terms": [
+          [
+            "Food entitlement",
+            "Ability to obtain food through production, exchange, transfers or rights."
+          ],
+          [
+            "Incidence",
+            "New cases in a specified population over a specified period."
+          ],
+          [
+            "Double burden",
+            "Coexistence of undernutrition and overweight or diet-related disease."
+          ]
+        ],
+        "caseIds": [
+          "ghana-malaria-vaccine",
+          "yemen-cholera-2025"
+        ],
+        "compare": "Compare malaria prevention in Ghana with cholera risk in Yemen; distinguish the transmission pathway and the type of intervention each requires."
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "FAOSTAT",
+            "url": "https://www.fao.org/faostat/"
+          },
+          {
+            "name": "UN Population Data Portal",
+            "url": "https://population.un.org/dataportal/"
+          }
+        ],
+        "task": "Select two countries and compare prevalence of undernourishment, food supply and population for a common year; map the contrast and identify differences in definitions and uncertainty. Avoid inferring household nutrition from national supply.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 1(b)",
+        "marks": 10,
+        "prompt": "Discuss the relative importance of prevention and treatment in reducing inequalities in health.",
+        "paragraphs": [
+          "Preventive measures address conditions that enable transmission. Ghana's malaria vaccine implementation began in selected areas in 2019, illustrating how immunisation can complement nets and vector control. Access to prevention nevertheless depends on delivery, uptake and health infrastructure.",
+          "Yemen's reported cholera burden in 2025 illustrates the importance of safe water and sanitation in preventing water-borne transmission. Prompt rehydration and appropriate clinical care remain essential for people who are already infected. Conflict-related infrastructure disruption can limit both interventions.",
+          "Prevention can reduce future incidence and avoid repeated treatment costs, but acute outbreaks demand effective treatment. A combined strategy is most equitable when it prioritises underserved areas and addresses transmission mechanisms rather than treating all diseases identically."
+        ],
+        "focus": "Compare named diseases and recognise that prevention and treatment act at different stages.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -550,6 +994,80 @@
           }
         ],
         "method": "Use synchronised shielded air-temperature measurements at equal height, repeat at different times, and record land cover and wind."
+      },
+      "academic": {
+        "title": "Urban systems, accessibility and environmental justice",
+        "paragraphs": [
+          "Urban land use reflects accessibility, land values, planning and historical development. Bid-rent theory predicts competition for accessible sites, but polycentric cities, public housing and transport networks complicate a single-centre model. Infrastructure can change accessibility and encourage densification, while rising property values may displace lower-income residents.",
+          "Urban sustainability is a distributional question as well as an efficiency question. Rail can reduce dependence on private vehicles, but station access and fares influence who benefits. Heat exposure varies with surface materials, canopy, geometry and ventilation; vulnerability varies with age, housing and access to cooling. A city-wide average therefore cannot establish neighbourhood-level justice."
+        ],
+        "terms": [
+          [
+            "Bid-rent",
+            "Relationship between willingness to pay for land and accessibility."
+          ],
+          [
+            "Polycentricity",
+            "Urban structure containing several significant centres."
+          ],
+          [
+            "Environmental justice",
+            "Fair distribution of environmental benefits, burdens and decision-making power."
+          ]
+        ],
+        "caseIds": [
+          "hk-rail-growth-2026",
+          "hk-harbour-tolls"
+        ],
+        "compare": "Compare rail infrastructure growth and time-varying road tolls in Hong Kong. Which changes travel supply, which changes demand, and how might their effects differ between income groups?"
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "UN World Urbanization Prospects",
+            "url": "https://population.un.org/wup"
+          },
+          {
+            "name": "Copernicus Browser",
+            "url": "https://dataspace.copernicus.eu/ecosystem/services/copernicus-browser"
+          }
+        ],
+        "task": "Compare Quarry Bay and a greener upland neighbourhood in Hong Kong using same-date optical imagery; classify canopy and built land in equal-sized sample areas. Explain why land surface characteristics are not equivalent to measured pedestrian air temperature.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 1(b)",
+        "marks": 10,
+        "prompt": "Evaluate the effectiveness of transport management in making urban systems more sustainable.",
+        "paragraphs": [
+          "Hong Kong's rail network has expanded substantially since initial passenger service in 1979. Rail can increase accessibility and move many passengers with limited road space, supporting compact development. However, station locations, fares and last-mile connections determine who can use it, and construction has environmental and financial costs.",
+          "Time-varying charges at Hong Kong's road harbour crossings, introduced in December 2023, target peak demand and route choice. They may redistribute trips across time or crossings, but effectiveness depends on traveller flexibility and alternatives; a policy's introduction is not evidence that congestion fell.",
+          "The strongest approach combines accessible public transport, demand management and land-use coordination. Sustainability must be evaluated using actual mode shares, emissions, travel times and distributional outcomes rather than infrastructure length or policy announcements alone."
+        ],
+        "focus": "Distinguish policy intention from measured impact, and include accessibility and equity.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -627,6 +1145,80 @@
           }
         ],
         "method": "Draw proportional population bars and calculate youth and old-age dependency separately before comparing policy needs."
+      },
+      "academic": {
+        "title": "Demographic transition and population as a resource",
+        "paragraphs": [
+          "Population change combines natural increase and net migration; age structure reflects past fertility, mortality and migration. The demographic transition model describes a historical tendency from high birth and death rates towards lower rates, but migration, policy, epidemics and economic disruption may change the sequence or timing. Population momentum means growth may continue even after fertility falls.",
+          "A demographic dividend is a potential economic gain when the working-age share grows, not an automatic consequence of low dependency. Education, employment, health and gender equality influence how age structure translates into productivity. Ageing can create fiscal pressures but also skilled older workers and new service economies. National totals conceal core–periphery and urban–rural disparities."
+        ],
+        "terms": [
+          [
+            "Population momentum",
+            "Continued population change arising from the existing age structure."
+          ],
+          [
+            "Net migration",
+            "Immigration minus emigration over a specified period."
+          ],
+          [
+            "Demographic dividend",
+            "Potential development gain from a favourable age structure and enabling conditions."
+          ]
+        ],
+        "caseIds": [
+          "hk-population-change-2021-25",
+          "dhaka-megacity-growth"
+        ],
+        "compare": "Compare Hong Kong's population increase despite negative natural increase with rapid urban growth in Bangladesh. Identify which data distinguish migration, natural increase and boundary change."
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "UN Population Data Portal",
+            "url": "https://population.un.org/dataportal/"
+          },
+          {
+            "name": "World Population Prospects",
+            "url": "https://population.un.org/wpp"
+          }
+        ],
+        "task": "Build a population pyramid for Japan and Bangladesh for the same year using age-group data. Calculate youth and old-age dependency ratios using identical age bands, then explain one policy implication for each.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 2 Section C",
+        "marks": 10,
+        "prompt": "Discuss the view that population change creates more opportunities than challenges.",
+        "paragraphs": [
+          "In Hong Kong, population increased between 2022 and 2023 despite negative natural increase, showing that migration can offset some demographic decline. Incoming workers may contribute skills and tax revenue, but housing, services and integration must keep pace. Ageing may increase care needs while creating demand for new services.",
+          "Bangladesh's rapid urban growth creates opportunities for employment and economies of scale in cities such as Dhaka. However, migration and natural increase can strain transport, housing and sanitation when infrastructure investment lags behind population change.",
+          "The balance is conditional rather than universal: age structure, employment and governance shape whether demographic change generates a dividend. Planning and inclusive investment determine whether opportunities are realised and whether costs are concentrated among vulnerable groups."
+        ],
+        "focus": "Compare different processes and avoid assuming population growth or decline is automatically beneficial.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -699,6 +1291,80 @@
           }
         ],
         "method": "Compare satellite-derived snow extent and surface albedo by season, avoiding confusion between surface temperature and air temperature."
+      },
+      "academic": {
+        "title": "Climate forcing, feedbacks and unequal vulnerability",
+        "paragraphs": [
+          "Radiative forcing changes the balance between incoming and outgoing energy. Increased greenhouse gas concentrations reduce outgoing longwave radiation at a given temperature; the system warms until energy balance is restored at a higher temperature, with feedbacks modifying the response. Ice–albedo feedback amplifies warming as reflective surfaces retreat; volcanic sulfate aerosols can temporarily reflect incoming shortwave radiation.",
+          "Climate risk combines changing hazards with exposure and vulnerability. A similar increase in extreme rainfall can have different consequences in a well-drained, insured city and a settlement with limited evacuation options. Mitigation changes future forcing; adaptation reduces current or future harm. Their effectiveness depends on time horizon, scale, finance and who can participate in decision-making."
+        ],
+        "terms": [
+          [
+            "Radiative forcing",
+            "Change in Earth's net radiative energy flux caused by a perturbation, under specified conditions."
+          ],
+          [
+            "Feedback",
+            "Process that amplifies or dampens an initial system change."
+          ],
+          [
+            "Maladaptation",
+            "Action that increases vulnerability or transfers risk to other people, places or times."
+          ]
+        ],
+        "caseIds": [
+          "noaa-mlo-co2",
+          "arctic-change-2025"
+        ],
+        "compare": "Link long-term atmospheric CO₂ concentration to observed Arctic sea-ice change; explain why these observations alone cannot quantify the strength of a single feedback."
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "NSIDC sea ice comparison",
+            "url": "https://nsidc.org/data/seaice_index/compare-animate"
+          },
+          {
+            "name": "NASA Worldview",
+            "url": "https://worldview.earthdata.nasa.gov/index.html"
+          }
+        ],
+        "task": "Compare September Arctic sea-ice extent in two years and against a long-term reference using NSIDC. Record the extent definition and distinguish extent from volume. Describe the spatial pattern and explain why one year's anomaly is not a climate trend.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 2 Section C",
+        "marks": 10,
+        "prompt": "To what extent do feedback mechanisms explain the observed changes in the global climate?",
+        "paragraphs": [
+          "Feedbacks amplify or dampen an initial disturbance. Arctic ice loss reduces surface albedo, allowing more shortwave energy to be absorbed; this can reinforce warming and further melt. The NOAA Arctic profile reports substantially lower end-of-summer sea-ice extent in 2025 than in 2005, consistent with regional change, although extent alone does not quantify feedback strength.",
+          "External forcing remains fundamental. The Mauna Loa record shows a sustained rise in atmospheric CO₂ between 1959 and 2025. Increased greenhouse gas concentrations alter longwave energy exchange, initiating warming to which feedbacks respond. Volcanic aerosols and solar variations also influence the energy balance on different timescales.",
+          "Feedbacks are therefore important in explaining the magnitude and regional distribution of change, but cannot replace an explanation of forcing. Attribution requires multiple observations and physical models; the relative contribution depends on the feedback, period and scale studied."
+        ],
+        "focus": "Distinguish forcing from feedback and correlation from attribution.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -771,6 +1437,80 @@
           }
         ],
         "method": "Create a system boundary diagram including embedded water, energy, trade and waste; compare life-cycle rather than only local data."
+      },
+      "academic": {
+        "title": "Resource security, stewardship and system boundaries",
+        "paragraphs": [
+          "Resource scarcity reflects the relationship between demand, usable supply and access. Water–food–energy interactions mean a policy can improve one form of security while worsening another: desalination increases freshwater supply but requires energy; biofuel production may compete for agricultural land. Trade transfers embedded water, energy and environmental pressures across borders.",
+          "Neo-Malthusian arguments emphasise limits and population pressure; Boserupian reasoning highlights innovation and intensification in response to demand. Neither makes outcomes inevitable because institutions and distribution influence access. Circular economy strategies prioritise reducing material demand, repair and reuse before recycling, but rebound effects and imperfect recovery can limit absolute resource savings."
+        ],
+        "terms": [
+          [
+            "Virtual water",
+            "Water used in production of a traded good or service."
+          ],
+          [
+            "Rebound effect",
+            "Efficiency savings partly offset by increases in demand."
+          ],
+          [
+            "Circular economy",
+            "System aiming to retain product and material value and reduce waste."
+          ]
+        ],
+        "caseIds": [
+          "global-food-waste-2022",
+          "electricity-access-2023"
+        ],
+        "compare": "Compare global food waste with electricity access gaps. Why might reducing consumption in one place not automatically improve access elsewhere?"
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "FAO AQUASTAT",
+            "url": "https://www.fao.org/aquastat/en/databases/"
+          },
+          {
+            "name": "FAOSTAT",
+            "url": "https://www.fao.org/faostat/"
+          }
+        ],
+        "task": "Compare agricultural water withdrawals and irrigated land in two countries for matching years where possible. Calculate withdrawal per irrigated hectare only if the indicator definitions match; explain why irrigation efficiency and water security cannot be inferred from that ratio alone.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 2 Section C",
+        "marks": 10,
+        "prompt": "Evaluate the view that resource stewardship is more effective than increasing resource supply.",
+        "paragraphs": [
+          "Reducing waste can improve effective resource availability without proportionate new extraction. UNEP estimated substantial food waste at retail and consumer stages in 2022. Prevention can reduce embedded water and energy demand, but waste savings do not automatically reach households experiencing food insecurity.",
+          "Increasing supply remains essential where basic access is inadequate. The Tracking SDG7 report estimated hundreds of millions lacked electricity in 2023. New generation and distribution can extend access, but technology choices, affordability and environmental costs influence whether gains are sustainable.",
+          "Stewardship is particularly valuable where consumption is high and avoidable waste is substantial. In underserved regions, expanding equitable access may be more urgent. Integrated policies should compare total demand, life-cycle impacts and distribution rather than choosing a universal supply or demand solution."
+        ],
+        "focus": "Evaluate contrasting levels of access and account for the water–food–energy nexus.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–2",
+            "Fragmented statements with little relevant knowledge."
+          ],
+          [
+            "3–4",
+            "General descriptions with limited focus and detail."
+          ],
+          [
+            "5–6",
+            "Relevant explanation but narrow argument or weak judgement."
+          ],
+          [
+            "7–8",
+            "Clear coverage and evaluation, though balance may be limited."
+          ],
+          [
+            "9–10",
+            "Focused, integrated evidence, balanced evaluation and justified conclusion."
+          ]
+        ]
       }
     },
     {
@@ -838,6 +1578,77 @@
           }
         ],
         "method": "Map supplier locations and shared transport nodes; add ownership and value-added data before inferring network resilience."
+      },
+      "academic": {
+        "title": "Network power, global production and uneven value capture",
+        "paragraphs": [
+          "Globalisation involves flows of commodities, services, capital, people and information through unevenly connected networks. Network centrality reflects a node's position and connections, while power also involves control of standards, finance and technology. Global production networks separate stages of production geographically; high output does not necessarily mean high local value added.",
+          "Time–space compression describes reduced effective distance through transport and communications. However, borders, infrastructure gaps, market regulation and resource geography create friction. Concentration in strategic production stages can create dependencies; diversification can shift network structure without removing common upstream bottlenecks. Analyse power at corporate, state and institutional scales."
+        ],
+        "terms": [
+          [
+            "Network centrality",
+            "Relative importance of a node within a defined network."
+          ],
+          [
+            "Value capture",
+            "Share of value created in a production network retained by an actor or place."
+          ],
+          [
+            "Time–space compression",
+            "Reduction in effective distance through faster movement and communication."
+          ]
+        ],
+        "caseIds": [
+          "ev-manufacture-2024",
+          "ev-supply-concentration-2025"
+        ],
+        "compare": "Compare electric vehicle assembly concentration with cathode and battery-cell production concentration; why do different stages confer different types of bargaining power?"
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "UNCTADstat",
+            "url": "https://unctadstat.unctad.org/datacentre/"
+          },
+          {
+            "name": "World Bank logistics data",
+            "url": "https://datacatalog.worldbank.org/search/dataset/0038649/logistics-performance-index"
+          }
+        ],
+        "task": "Use UNCTADstat to compare merchandise trade shares and maritime connectivity indicators for two economies. Sketch a flow map with a consistent line-width key; identify the difference between connectivity, trade value and control.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 3(b)",
+        "marks": 16,
+        "prompt": "To what extent does participation in global production networks increase the power of places?",
+        "paragraphs": [
+          "Participation can create employment, export revenue and technological learning. IEA evidence on electric vehicle production shows China accounts for a large share of assembly and an even greater share of some battery-material stages. Concentration in strategically important inputs can strengthen bargaining power because alternative suppliers may be difficult to develop quickly.",
+          "However, production volume does not reveal who owns intellectual property, finance or brands. A supplier location may depend on contracts set by lead firms and on access to foreign markets. Participation may therefore create dependency rather than autonomy; trade restrictions or disruptions can expose these vulnerabilities.",
+          "Power also operates at multiple scales. A state may gain geopolitical influence from industrial capacity while particular communities bear environmental costs or precarious employment. Trade, ownership and environmental evidence are needed to distinguish value creation from value capture.",
+          "Participation increases power most where actors can upgrade technologically, diversify markets and influence rules. Integration alone is insufficient; outcomes depend on network position, institutions and the ability to withstand external shocks."
+        ],
+        "focus": "Link Unit 4 networks with Unit 5 development and Unit 6 resilience; evaluate who controls value at different scales.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–4",
+            "Generalised description with limited relevance or evidence."
+          ],
+          [
+            "5–8",
+            "Partial argument with limited links across syllabus topics."
+          ],
+          [
+            "9–12",
+            "Developed analysis of several topics with some synthesis and evaluation."
+          ],
+          [
+            "13–16",
+            "Integrated, balanced evidence, explicit cross-topic synthesis and a justified judgement."
+          ]
+        ]
       }
     },
     {
@@ -915,6 +1726,77 @@
           }
         ],
         "method": "Compare indicator rankings using different transparent weights and discuss which voices or dimensions are absent."
+      },
+      "academic": {
+        "title": "Capabilities, development indicators and cultural agency",
+        "paragraphs": [
+          "The capabilities approach views development as expansion of people's real opportunities to live valued lives. HDI summarises selected dimensions of health, education and income; complementary indices reveal some inequalities hidden by national averages. Indicator construction involves normative choices about dimensions, weights and data quality; rankings are not complete descriptions of wellbeing.",
+          "Global cultural interactions do not produce uniform homogenisation. Cultural diffusion may be selective; glocalisation adapts global products to local meanings and hybrid identities combine influences. Diasporas create transnational networks and can widen cultural diversity while unequal power shapes whose cultural practices become dominant. Local actors can accept, modify or resist global influences."
+        ],
+        "terms": [
+          [
+            "Capability",
+            "Substantive opportunity to achieve valued ways of living."
+          ],
+          [
+            "Glocalisation",
+            "Adaptation of global practices or products to local contexts."
+          ],
+          [
+            "Cultural hybridity",
+            "Creation of cultural forms combining different influences."
+          ]
+        ],
+        "caseIds": [
+          "rwanda-representation",
+          "electricity-access-2023"
+        ],
+        "compare": "Compare women's parliamentary representation in Rwanda with electricity access as dimensions of development; discuss what each measures and what each leaves out."
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "UNDP Human Development Data Center",
+            "url": "https://hdr.undp.org/data-center"
+          },
+          {
+            "name": "UN Population Data Portal",
+            "url": "https://population.un.org/dataportal/"
+          }
+        ],
+        "task": "Compare HDI and a complementary inequality or gender indicator for three countries in the same reporting edition. Map rankings and identify a country whose position changes substantially. Explain how missing values or different reference years affect the comparison.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 3(b)",
+        "marks": 16,
+        "prompt": "Evaluate the view that economic growth is the most important process supporting human development.",
+        "paragraphs": [
+          "Economic growth can expand fiscal capacity, investment and employment, enabling better health, education and infrastructure. The global electricity access gap documented by Tracking SDG7 illustrates why investment matters, but national economic output alone cannot establish that underserved households can afford or use electricity.",
+          "Political and social empowerment can expand capabilities through other mechanisms. Rwanda's 2024 parliamentary representation data illustrate the effect of institutional arrangements on women's participation. Representation is not equivalent to complete gender equality, yet it shows that opportunities depend on rules and power as well as income.",
+          "Global networks may finance services and create work, but unequal value capture can limit local gains. Environmental degradation and insecure employment can undermine wellbeing even as output rises. HDI and complementary indicators help distinguish outcomes, although national averages conceal local differences.",
+          "Economic growth is an important enabling process, but not universally the most important. Its conversion into equitable capabilities depends on public institutions, rights, access to services and environmental sustainability."
+        ],
+        "focus": "Synthesize Unit 5 indicators with Unit 4 power and Unit 6 environmental risks; evaluate conversion of income into capabilities.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–4",
+            "Generalised description with limited relevance or evidence."
+          ],
+          [
+            "5–8",
+            "Partial argument with limited links across syllabus topics."
+          ],
+          [
+            "9–12",
+            "Developed analysis of several topics with some synthesis and evaluation."
+          ],
+          [
+            "13–16",
+            "Integrated, balanced evidence, explicit cross-topic synthesis and a justified judgement."
+          ]
+        ]
       }
     },
     {
@@ -987,6 +1869,77 @@
           }
         ],
         "method": "Stress-test simultaneous transport and data failures; include inventory costs, demand uncertainty and lifecycle emissions."
+      },
+      "academic": {
+        "title": "Systemic risk, network resilience and externalities",
+        "paragraphs": [
+          "Systemic risk arises when a disruption propagates through interconnected networks rather than remaining local. Highly efficient just-in-time systems may have limited buffers. Redundancy, diverse suppliers, inventory and regional production can improve robustness, but shared inputs and infrastructure mean apparently independent routes may fail together.",
+          "Resilience includes absorbing a shock, recovering and adapting to future conditions. It is not necessarily equitable: reshoring can reduce one country's supply risk while removing jobs elsewhere, and additional shipping may increase emissions. Environmental externalities move through global production and trade. Assess resilience across spatial scales and under multiple scenarios, not only normal operating costs."
+        ],
+        "terms": [
+          [
+            "Systemic risk",
+            "Risk of disruption spreading through interconnected components of a system."
+          ],
+          [
+            "Redundancy",
+            "Additional capacity or alternatives available when one component fails."
+          ],
+          [
+            "Externality",
+            "Cost or benefit imposed on others and not fully reflected in the transaction."
+          ]
+        ],
+        "caseIds": [
+          "ev-supply-concentration-2025",
+          "tonga-damage-recovery"
+        ],
+        "compare": "Contrast concentration in battery production with Tonga's communications disruption. How do shared dependencies differ, and what types of redundancy are appropriate?"
+      },
+      "spatial": {
+        "sources": [
+          {
+            "name": "UNCTADstat maritime data",
+            "url": "https://unctadstat.unctad.org/datacentre/"
+          },
+          {
+            "name": "World Bank logistics data",
+            "url": "https://datacatalog.worldbank.org/search/dataset/0038649/logistics-performance-index"
+          }
+        ],
+        "task": "Compare maritime connectivity for a small island economy and a large trading economy over the same period. Draw their possible network dependencies, identify a shared bottleneck and distinguish measured connectivity from hypothetical disruption scenarios.",
+        "scope": "External source investigation. Record the dataset or layer, dates, scale, units, coverage and limitations; no live values are asserted by this textbook."
+      },
+      "essay": {
+        "paper": "Paper 3(b)",
+        "marks": 16,
+        "prompt": "Evaluate the extent to which reducing global interdependence increases resilience.",
+        "paragraphs": [
+          "Concentrated global production creates dependencies: IEA evidence indicates a high Chinese share of electric vehicle and battery-material production. Diversifying suppliers or developing regional alternatives may reduce exposure to disruption at a single node, although upstream inputs may remain shared.",
+          "Reducing interdependence can also remove access to alternative markets, finance and emergency assistance. Tonga's 2022 disaster disrupted its submarine communications cable, illustrating the importance of alternative connections rather than complete isolation. External networks can support recovery when domestic capacity is limited.",
+          "Reshoring and inventory buffers have costs, including potentially higher resource use and job losses in exporting places. Conversely, distributed production can diversify risks when suppliers are genuinely independent. Environmental impacts should be evaluated over the full supply chain, not merely within national borders.",
+          "Resilience generally benefits from selective diversification, redundancy and cooperation rather than wholesale disengagement. The appropriate balance depends on the probability and duration of shocks, the strategic importance of flows and the distribution of costs."
+        ],
+        "focus": "Synthesize Unit 6 risks with Unit 4 networks and Unit 5 development outcomes; distinguish resilience from self-sufficiency.",
+        "scope": "Original practice question and indicative model response; not an official IB question, markscheme or awarded grade.",
+        "bands": [
+          [
+            "1–4",
+            "Generalised description with limited relevance or evidence."
+          ],
+          [
+            "5–8",
+            "Partial argument with limited links across syllabus topics."
+          ],
+          [
+            "9–12",
+            "Developed analysis of several topics with some synthesis and evaluation."
+          ],
+          [
+            "13–16",
+            "Integrated, balanced evidence, explicit cross-topic synthesis and a justified judgement."
+          ]
+        ]
       }
     }
   ]
