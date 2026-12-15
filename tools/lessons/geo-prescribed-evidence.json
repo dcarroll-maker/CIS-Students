@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Review register based on existing catalogue paraphrases and the 2019 assessment guide. Candidate means relevant material, not certified completion; partial means more evidence is needed; gap means no suitable mapped profile. Reference aliases reconciled where an equivalent source profile exists; candidate/partial status is not upgraded by link repair. Unresolved references remain visible for editorial review.",
+  "scope": "Review register based on existing catalogue paraphrases and the 2019 assessment guide. Candidate means relevant material, not certified completion; partial means more evidence is needed; gap means no suitable mapped profile. Reference aliases reconciled where an equivalent source profile exists; candidate/partial status is not upgraded by link repair. Unresolved references remain visible for editorial review. All formerly unresolved reference IDs now resolve to source-linked profiles or equivalent existing profiles. Case-depth statuses are retained; reference resolution is not academic sufficiency.",
   "records": [
     {
       "id": "g-a-2-req-1",
@@ -127,7 +127,7 @@
       "requirement": "One conflicting coastal land-use case and stakeholder outcomes",
       "links": [
         "medmerry-realignment",
-        "venice-heritage",
+        "venice-access-fee-2026",
         "hk-mangroves-2026"
       ],
       "status": "partial",
@@ -489,9 +489,9 @@
       "links": [
         "japan-ageing-2024",
         "niger-demography-2024",
-        "hk-ageing",
+        "hk-age-structure-2025",
         "singapore-population",
-        "vietnam-development"
+        "vietnam-demographic-dividend"
       ],
       "status": "partial",
       "next": "Compare Japan and Niger's demographic structures and contrasting service needs. Obtain equivalent fertility, age, natural change and migration measures for matched years."
@@ -531,8 +531,7 @@
       "level": "SL/HL",
       "requirement": "One country benefiting from a demographic dividend",
       "links": [
-        "vietnam-demographic-dividend",
-        "vietnam-development"
+        "vietnam-demographic-dividend"
       ],
       "status": "partial",
       "next": "OECD and World Bank evidence links favourable age structure to the demographic dividend; add comparable employment, education and distributional outcomes."
