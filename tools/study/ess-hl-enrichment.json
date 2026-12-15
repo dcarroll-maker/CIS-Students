@@ -1,0 +1,2209 @@
+{
+  "version": "2026-12-15.1",
+  "scope": "Supplementary HL academic development. Public evidence sources checked on 15 December 2026. Reading pages are subtopic navigation hints, not verified per-statement ranges. Original diagrams are simplified models. Full guide and teacher approval remain outstanding.",
+  "reading": {
+    "hl-period-001": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Environmental law: purposes, justice and enforcement. Make a labelled model or comparison, then answer: Explain why environmental legislation does not necessarily achieve environmental justice."
+    },
+    "hl-period-002": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Economic systems and the environment. Make a labelled model or comparison, then answer: Explain why rising economic output may increase environmental pressure."
+    },
+    "hl-period-003": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Ethical reasoning and major moral approaches. Make a labelled model or comparison, then answer: Compare consequentialist and rights-based responses to the proposed cull."
+    },
+    "hl-period-004": {
+      "chapter": "2.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 105
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 83
+      },
+      "task": "Locate the discussion of Clades, ancestry and classification. Make a labelled model or comparison, then answer: Deduce which pair shares the more recent common ancestor and explain why rotating a branch changes no relationship."
+    },
+    "hl-period-005": {
+      "chapter": "2.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 105
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 83
+      },
+      "task": "Locate the discussion of Fundamental and realised niches. Make a labelled model or comparison, then answer: Explain the difference between the two niches in this case."
+    },
+    "hl-period-006": {
+      "chapter": "2.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 105
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 83
+      },
+      "task": "Locate the discussion of Life histories: r- and K-strategies; Human disturbance and changing life cycles. Make a labelled model or comparison, then answer: Explain how life-history traits influence recovery after repeated disturbance."
+    },
+    "hl-period-007": {
+      "chapter": "2.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 128
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 127
+      },
+      "task": "Locate the discussion of Photoautotrophs, chemoautotrophs and heterotrophs. Make a labelled model or comparison, then answer: Identify the energy source of chemosynthetic vent bacteria. [1]"
+    },
+    "hl-period-008": {
+      "chapter": "2.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 128
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 127
+      },
+      "task": "Locate the discussion of Gross and net primary productivity. Make a labelled model or comparison, then answer: Calculate NPP from the reported components. [2]"
+    },
+    "hl-period-009": {
+      "chapter": "2.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 128
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 127
+      },
+      "task": "Locate the discussion of Secondary productivity and biomass budgets. Make a labelled model or comparison, then answer: Calculate net production as a percentage of the reported available energy. [2]"
+    },
+    "hl-period-010": {
+      "chapter": "2.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 128
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 127
+      },
+      "task": "Locate the discussion of Maximum sustainable yield and food production; Ecological efficiency calculations and entropy. Make a labelled model or comparison, then answer: Calculate transfer efficiency for the two reported production values. [2]"
+    },
+    "hl-period-011": {
+      "chapter": "2.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 153
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 157
+      },
+      "task": "Locate the discussion of Long-term geological carbon stores; Limestone, shell formation and long-term carbon storage. Make a labelled model or comparison, then answer: Explain how carbonate rock formation can store carbon over geological timescales."
+    },
+    "hl-period-012": {
+      "chapter": "2.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 153
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 157
+      },
+      "task": "Locate the discussion of Fossil fuels and methane formation. Make a labelled model or comparison, then answer: Calculate the reported methane lifetime bounds. [2]"
+    },
+    "hl-period-013": {
+      "chapter": "2.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 153
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 157
+      },
+      "task": "Locate the discussion of Nitrogen stores and microbial transformations; Nitrogen fixation, denitrification and plant associations. Make a labelled model or comparison, then answer: Identify the process converting nitrate to gaseous nitrogen. [1]"
+    },
+    "hl-period-014": {
+      "chapter": "2.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 153
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 157
+      },
+      "task": "Locate the discussion of Human alteration of nitrogen cycling and fertiliser production; Nutrient enrichment and biogeochemical boundaries. Make a labelled model or comparison, then answer: Calculate the percentage by which the 2024 area exceeded the five-year mean. [2]"
+    },
+    "hl-period-015": {
+      "chapter": "2.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 174
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 175
+      },
+      "task": "Locate the discussion of Climate classifications and predicted versus actual biomes. Make a labelled model or comparison, then answer: Explain why a biome predicted from mean temperature and precipitation may differ from the actual vegetation."
+    },
+    "hl-period-016": {
+      "chapter": "2.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 174
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 175
+      },
+      "task": "Locate the discussion of Thermohaline circulation and ocean heat transfer; ENSO and changes in ocean productivity. Make a labelled model or comparison, then answer: State the expected change in eastern Pacific upwelling during El Niño. [1]"
+    },
+    "hl-period-017": {
+      "chapter": "2.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 174
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 175
+      },
+      "task": "Locate the discussion of Tropical cyclones and climate evidence. Make a labelled model or comparison, then answer: Explain why high sea-surface temperature alone is insufficient to predict a tropical cyclone or its impacts."
+    },
+    "hl-period-018": {
+      "chapter": "2.5",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 203
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 198
+      },
+      "task": "Locate the discussion of Physical and biological controls on succession; Productivity and respiration through succession; Life-history strategies in succession. Make a labelled model or comparison, then answer: Explain why higher gross productivity need not imply higher net productivity during succession."
+    },
+    "hl-period-019": {
+      "chapter": "2.5",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 203
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 198
+      },
+      "task": "Locate the discussion of Alternative stable states and managed plagioclimax. Make a labelled model or comparison, then answer: Explain how human management can maintain a plagioclimax."
+    },
+    "hl-period-020": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Instrumental and intrinsic values; moral standing. Make a labelled model or comparison, then answer: Distinguish instrumental value from intrinsic value in conservation decisions."
+    },
+    "hl-period-021": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Mutation, genetic diversity and reproductive isolation. Make a labelled model or comparison, then answer: Distinguish genetic drift from natural selection."
+    },
+    "hl-period-022": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Speciation, endemism and biodiversity distribution. Make a labelled model or comparison, then answer: Explain how geographic isolation can contribute to speciation."
+    },
+    "hl-period-023": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Human selection pressures and selective breeding. Make a labelled model or comparison, then answer: Explain one benefit and one ecological risk of selective breeding."
+    },
+    "hl-period-024": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Fossils, geological timescales and mass extinctions. Make a labelled model or comparison, then answer: Explain why the fossil record is incomplete evidence of historical biodiversity."
+    },
+    "hl-period-025": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of The Anthropocene debate. Make a labelled model or comparison, then answer: State the outcome of the March 2024 formal epoch proposal. [1]"
+    },
+    "hl-period-026": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Mutation, genetic diversity and reproductive isolation; Speciation, endemism and biodiversity distribution; Human selection pressures and selective breeding; Fossils, geological timescales and mass extinctions; The Anthropocene debate. Make a labelled model or comparison, then answer: Explain why geographic endemism and small populations can increase extinction risk."
+    },
+    "hl-period-027": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Hotspots and priority biodiversity areas. Make a labelled model or comparison, then answer: Distinguish biodiversity hotspots from Key Biodiversity Areas."
+    },
+    "hl-period-028": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Hotspots and priority biodiversity areas. Make a labelled model or comparison, then answer: Evaluate the use of KBA status for prioritising protection."
+    },
+    "hl-period-029": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Resource exploitation and conservation conflicts. Make a labelled model or comparison, then answer: Explain two pathways by which exploitation can reduce biodiversity."
+    },
+    "hl-period-030": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Indigenous stewardship and environmental justice. Make a labelled model or comparison, then answer: Evaluate how Indigenous stewardship can contribute to conservation."
+    },
+    "hl-period-031": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Biosphere integrity and systemic risk. Make a labelled model or comparison, then answer: Explain why biosphere integrity cannot be assessed from species counts alone."
+    },
+    "hl-period-032": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Comparing conservation organisations and their influence. Make a labelled model or comparison, then answer: Compare the strengths of governmental and non-governmental conservation organisations."
+    },
+    "hl-period-033": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Rewilding, restoration and positive feedback. Make a labelled model or comparison, then answer: Explain a positive feedback that may support ecosystem regeneration."
+    },
+    "hl-period-034": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Rewilding, restoration and positive feedback; Evaluating conservation outcomes and community impacts. Make a labelled model or comparison, then answer: Calculate the percentage of releases that occurred in 1996. [2]"
+    },
+    "hl-period-035": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Ecotourism: ecological and social trade-offs. Make a labelled model or comparison, then answer: Evaluate ecotourism as a conservation strategy."
+    },
+    "hl-period-036": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Comparing conservation organisations and their influence; Rewilding, restoration and positive feedback; Evaluating conservation outcomes and community impacts; Ecotourism: ecological and social trade-offs. Make a labelled model or comparison, then answer: Evaluate the evidence needed to judge whether regeneration succeeds."
+    },
+    "hl-period-037": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Rights, legislation and governance at different scales. Make a labelled model or comparison, then answer: Explain why constitutional environmental rights may not guarantee protection."
+    },
+    "hl-period-038": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Market failure, polluter pays and greenwashing. Make a labelled model or comparison, then answer: Calculate the percentage increase in the number of carbon-pricing instruments. [2]"
+    },
+    "hl-period-039": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Human, animal and ecosystem rights. Make a labelled model or comparison, then answer: Identify one legal mechanism in the source that represents the river. [1]"
+    },
+    "hl-period-040": {
+      "chapter": "4.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 341
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 336
+      },
+      "task": "Locate the discussion of Water properties, ocean carbon uptake and acidification. Make a labelled model or comparison, then answer: Calculate the approximate percentage rise in hydrogen-ion activity for a pH fall of 0.1. [2]"
+    },
+    "hl-period-041": {
+      "chapter": "4.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 341
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 336
+      },
+      "task": "Locate the discussion of Density, temperature and stratification; Thermoclines, salinity and climate change. Make a labelled model or comparison, then answer: Explain how temperature and salinity can promote ocean stratification."
+    },
+    "hl-period-042": {
+      "chapter": "4.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 341
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 336
+      },
+      "task": "Locate the discussion of Upwelling and ocean circulation. Make a labelled model or comparison, then answer: Explain how upwelling can increase marine productivity."
+    },
+    "hl-period-043": {
+      "chapter": "4.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 360
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 358
+      },
+      "task": "Locate the discussion of Freshwater boundaries and water stress; Water-stress indicators and inequalities. Make a labelled model or comparison, then answer: Explain why annual national water availability alone may conceal water insecurity."
+    },
+    "hl-period-044": {
+      "chapter": "4.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 360
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 358
+      },
+      "task": "Locate the discussion of Water footprints and virtual water; Industrial water supply and environmental impacts. Make a labelled model or comparison, then answer: Explain why equal volumetric water footprints may have different environmental impacts."
+    },
+    "hl-period-045": {
+      "chapter": "4.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 360
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 358
+      },
+      "task": "Locate the discussion of Citizen science and water monitoring; Water and sanitation inequalities. Make a labelled model or comparison, then answer: Calculate the increase in safely managed coverage between 2015 and 2024. [2]"
+    },
+    "hl-period-046": {
+      "chapter": "4.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 360
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 358
+      },
+      "task": "Locate the discussion of Water governance and transboundary disputes. Make a labelled model or comparison, then answer: Evaluate a transboundary water-sharing agreement."
+    },
+    "hl-period-047": {
+      "chapter": "4.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 391
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 389
+      },
+      "task": "Locate the discussion of Marine productivity and nutrient mixing. Make a labelled model or comparison, then answer: Explain how mixing may alter aquatic primary productivity."
+    },
+    "hl-period-048": {
+      "chapter": "4.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 391
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 389
+      },
+      "task": "Locate the discussion of Fishing effort, yield curves and stock recovery. Make a labelled model or comparison, then answer: Explain why constant total catch may conceal stock decline."
+    },
+    "hl-period-049": {
+      "chapter": "4.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 391
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 389
+      },
+      "task": "Locate the discussion of Managing uncertainty in sustainable harvests. Make a labelled model or comparison, then answer: Calculate the percentage-point difference between the two FAO categories. [2]"
+    },
+    "hl-period-050": {
+      "chapter": "4.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 391
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 389
+      },
+      "task": "Locate the discussion of Fisheries governance, exclusive economic zones and equity; Ethical perspectives on marine mammal harvesting. Make a labelled model or comparison, then answer: Explain why fishery management requires international cooperation."
+    },
+    "hl-period-051": {
+      "chapter": "4.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 424
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 416
+      },
+      "task": "Locate the discussion of Pollutant types and harmful algal blooms; Hypoxia, dead zones and interacting processes. Make a labelled model or comparison, then answer: Explain how nutrient enrichment can lead to hypoxia."
+    },
+    "hl-period-052": {
+      "chapter": "4.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 424
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 416
+      },
+      "task": "Locate the discussion of Primary, secondary and tertiary sewage treatment. Make a labelled model or comparison, then answer: Identify the treatment stage that uses microbes to reduce biodegradable organic matter. [1]"
+    },
+    "hl-period-053": {
+      "chapter": "4.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 424
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 416
+      },
+      "task": "Locate the discussion of Biological oxygen demand and biotic indices. Make a labelled model or comparison, then answer: Explain why BOD and biotic indices provide complementary evidence."
+    },
+    "hl-period-054": {
+      "chapter": "4.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 424
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 416
+      },
+      "task": "Locate the discussion of Water quality indices and drinking-water standards; Citizen action, monitoring and water pollution policy. Make a labelled model or comparison, then answer: Explain why a composite WQI cannot alone establish drinking-water safety."
+    },
+    "hl-period-055": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Transboundary pollution and international agreements. Make a labelled model or comparison, then answer: Explain why transboundary pollution is difficult to regulate using national law alone."
+    },
+    "hl-period-056": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Transboundary pollution and international agreements. Make a labelled model or comparison, then answer: Explain two limitations of international environmental agreements."
+    },
+    "hl-period-057": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of International courts, legal personhood and accountability. Make a labelled model or comparison, then answer: Explain how legal personhood may change environmental governance."
+    },
+    "hl-period-058": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Commons, collective action and resource management. Make a labelled model or comparison, then answer: Explain how common-pool resource governance can reduce overexploitation."
+    },
+    "hl-period-059": {
+      "chapter": "5.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 451
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 448
+      },
+      "task": "Locate the discussion of Soil profiles and horizon development; Soil-forming factors across biomes. Make a labelled model or comparison, then answer: Identify the master horizon commonly associated with eluviation. [1]"
+    },
+    "hl-period-060": {
+      "chapter": "5.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 451
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 448
+      },
+      "task": "Locate the discussion of Soil texture, minerals and cation exchange. Make a labelled model or comparison, then answer: Identify the charge on the exchange sites that retain nutrient cations. [1]"
+    },
+    "hl-period-061": {
+      "chapter": "5.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 451
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 448
+      },
+      "task": "Locate the discussion of Measuring soil properties and interpreting data. Make a labelled model or comparison, then answer: Explain why infiltration alone cannot diagnose soil quality."
+    },
+    "hl-period-062": {
+      "chapter": "5.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 451
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 448
+      },
+      "task": "Locate the discussion of Soil carbon and management implications. Make a labelled model or comparison, then answer: Explain why carbon concentration alone cannot quantify soil carbon stock."
+    },
+    "hl-period-063": {
+      "chapter": "5.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 470
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 492
+      },
+      "task": "Locate the discussion of Contrasting agriculture, soils and climate; Regenerative farming and permaculture. Make a labelled model or comparison, then answer: Evaluate agricultural sustainability using several indicators."
+    },
+    "hl-period-064": {
+      "chapter": "5.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 470
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 492
+      },
+      "task": "Locate the discussion of Controlled-environment agriculture and energy trade-offs. Make a labelled model or comparison, then answer: Evaluate controlled-environment agriculture as a sustainability strategy."
+    },
+    "hl-period-065": {
+      "chapter": "5.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 470
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 492
+      },
+      "task": "Locate the discussion of Food preferences, diets and environmental values; Traditional wild harvesting and sustainable food systems. Make a labelled model or comparison, then answer: Explain why food miles alone are an incomplete measure of dietary impact."
+    },
+    "hl-period-066": {
+      "chapter": "5.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 470
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 492
+      },
+      "task": "Locate the discussion of Global food distribution and malnutrition. Make a labelled model or comparison, then answer: Explain why increased agricultural output may not eliminate malnutrition."
+    },
+    "hl-period-067": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Environmental accounting, valuation and non-use values. Make a labelled model or comparison, then answer: Evaluate monetary valuation of ecosystem services."
+    },
+    "hl-period-068": {
+      "chapter": "6.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 509
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 548
+      },
+      "task": "Locate the discussion of Atmospheric dynamics, altitude and lapse rates. Make a labelled model or comparison, then answer: Distinguish the environmental lapse rate from an adiabatic lapse rate."
+    },
+    "hl-period-069": {
+      "chapter": "6.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 509
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 548
+      },
+      "task": "Locate the discussion of Orbital cycles and long-term climate variability. Make a labelled model or comparison, then answer: Calculate how many approximate obliquity cycles fit into one 100,000-year eccentricity cycle. [2]"
+    },
+    "hl-period-070": {
+      "chapter": "6.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 509
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 548
+      },
+      "task": "Locate the discussion of Atmospheric evolution and life. Make a labelled model or comparison, then answer: Explain how living organisms changed atmospheric composition."
+    },
+    "hl-period-071": {
+      "chapter": "6.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 522
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 560
+      },
+      "task": "Locate the discussion of Climate observations, proxies and evidence. Make a labelled model or comparison, then answer: Calculate the lower and upper bounds of the reported emissions estimate. [2]"
+    },
+    "hl-period-072": {
+      "chapter": "6.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 522
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 560
+      },
+      "task": "Locate the discussion of Climate models and uncertainty. Make a labelled model or comparison, then answer: Calculate the difference between central high- and low-emissions warming estimates. [2]"
+    },
+    "hl-period-073": {
+      "chapter": "6.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 522
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 560
+      },
+      "task": "Locate the discussion of Critical thresholds and interacting tipping points. Make a labelled model or comparison, then answer: Explain why interacting tipping elements may increase systemic climate risk."
+    },
+    "hl-period-074": {
+      "chapter": "6.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 522
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 560
+      },
+      "task": "Locate the discussion of Historical emissions, vulnerability and climate justice. Make a labelled model or comparison, then answer: Evaluate historical emissions as a basis for allocating climate responsibility."
+    },
+    "hl-period-075": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of Economic, legal and social responses to climate change; International climate governance and agreements. Make a labelled model or comparison, then answer: Compare regulatory and economic climate-policy instruments."
+    },
+    "hl-period-076": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of IPCC scenarios and future emissions. Make a labelled model or comparison, then answer: Explain why a climate scenario is not a prediction of one inevitable future."
+    },
+    "hl-period-077": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of Mitigation technologies and implementation barriers. Make a labelled model or comparison, then answer: Evaluate electrification as a mitigation strategy."
+    },
+    "hl-period-078": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of Geoengineering: evidence, risk and uncertainty. Make a labelled model or comparison, then answer: Distinguish carbon dioxide removal from solar radiation modification."
+    },
+    "hl-period-079": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of Stakeholders, climate perspectives and collective action. Make a labelled model or comparison, then answer: Explain how collective action and climate justice influence mitigation success."
+    },
+    "hl-period-080": {
+      "chapter": "6.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 566
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 622
+      },
+      "task": "Locate the discussion of Ozone formation and destruction reactions. Make a labelled model or comparison, then answer: State the net reaction for the two chlorine-catalysed equations. [2]"
+    },
+    "hl-period-081": {
+      "chapter": "6.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 566
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 622
+      },
+      "task": "Locate the discussion of Halogen chemistry and polar ozone depletion. Make a labelled model or comparison, then answer: Explain why severe Antarctic ozone depletion is seasonal."
+    },
+    "hl-period-082": {
+      "chapter": "6.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 566
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 622
+      },
+      "task": "Locate the discussion of Replacement refrigerants and the Kigali Amendment; Cooling demand, energy efficiency and alternatives. Make a labelled model or comparison, then answer: State the remaining percentage implied by the reported phase-out. [1]"
+    },
+    "hl-period-083": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Legal versus economic instruments: comparative evaluation. Make a labelled model or comparison, then answer: Evaluate the relative strengths of law and economics in pollution management."
+    },
+    "hl-period-084": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Market instruments, regulation and incentives. Make a labelled model or comparison, then answer: Explain how an environmental charge can address a negative externality."
+    },
+    "hl-period-085": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Environmental justice and intergenerational responsibility. Make a labelled model or comparison, then answer: Explain why environmental justice involves more than equal exposure to hazards."
+    },
+    "hl-period-086": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Managing natural capital with policy instruments. Make a labelled model or comparison, then answer: Evaluate payments for ecosystem services as a natural-capital policy."
+    },
+    "hl-period-087": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Sustainable Development Goals and resource governance. Make a labelled model or comparison, then answer: Explain why progress towards one SDG can create trade-offs with another."
+    },
+    "hl-period-088": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Environmental impact assessment and baseline evidence. Make a labelled model or comparison, then answer: State the public-comment period described for qualifying EIA reports. [1]"
+    },
+    "hl-period-089": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Public participation and evaluating development proposals. Make a labelled model or comparison, then answer: Explain how public participation can improve environmental impact assessment."
+    },
+    "hl-period-090": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Renewable resources and unsustainable extraction. Make a labelled model or comparison, then answer: Explain why exploitation of a renewable resource may be unsustainable."
+    },
+    "hl-period-091": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Resource insecurity, technology and global interdependence. Make a labelled model or comparison, then answer: Evaluate diversification as a resource-security strategy."
+    },
+    "hl-period-092": {
+      "chapter": "7.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 622
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 671
+      },
+      "task": "Locate the discussion of Fossil-fuel reserves and changing supply. Make a labelled model or comparison, then answer: Explain why proven reserves can increase without new material being created."
+    },
+    "hl-period-093": {
+      "chapter": "7.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 622
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 671
+      },
+      "task": "Locate the discussion of Nuclear energy: risks and benefits. Make a labelled model or comparison, then answer: Calculate the difference between US and global nuclear electricity shares in 2024. [2]"
+    },
+    "hl-period-094": {
+      "chapter": "7.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 622
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 671
+      },
+      "task": "Locate the discussion of Battery storage, mineral extraction and geopolitical trade-offs. Make a labelled model or comparison, then answer: Evaluate battery storage in a low-carbon energy transition."
+    },
+    "hl-period-095": {
+      "chapter": "7.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 622
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 671
+      },
+      "task": "Locate the discussion of Fossil-fuel reserves and changing supply; Nuclear energy: risks and benefits; Battery storage, mineral extraction and geopolitical trade-offs. Make a labelled model or comparison, then answer: Evaluate why no single energy technology is universally sustainable."
+    },
+    "hl-period-096": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Growth, decoupling and resource limits. Make a labelled model or comparison, then answer: Explain why relative decoupling may not reduce total environmental impact."
+    },
+    "hl-period-097": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Ecological economics, ecosystem valuation, degrowth and circular models. Make a labelled model or comparison, then answer: Explain why monetary valuation does not guarantee ecological sustainability."
+    },
+    "hl-period-098": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Applying ethical frameworks to environmental decisions. Make a labelled model or comparison, then answer: Explain why the appeal to nature is not sufficient ethical justification."
+    },
+    "hl-period-099": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Ecological economics, ecosystem valuation, degrowth and circular models. Make a labelled model or comparison, then answer: Distinguish circular economy and degrowth approaches."
+    },
+    "hl-period-100": {
+      "chapter": "8.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 671
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 715
+      },
+      "task": "Locate the discussion of Population projections and planetary pressures. Make a labelled model or comparison, then answer: Calculate the projected percentage increase from 2024 to the peak. [2]"
+    },
+    "hl-period-101": {
+      "chapter": "8.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 671
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 715
+      },
+      "task": "Locate the discussion of Population momentum and demographic futures; Comparative demographic trends. Make a labelled model or comparison, then answer: Explain why population can continue growing after fertility declines."
+    },
+    "hl-period-102": {
+      "chapter": "8.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 671
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 715
+      },
+      "task": "Locate the discussion of Environmental migration and vulnerability. Make a labelled model or comparison, then answer: Explain why environmental change does not cause a uniform migration response."
+    },
+    "hl-period-103": {
+      "chapter": "8.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 709
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 743
+      },
+      "task": "Locate the discussion of Compact cities, mixed land use and environmental justice. Make a labelled model or comparison, then answer: Evaluate compact urban form as a sustainability strategy."
+    },
+    "hl-period-104": {
+      "chapter": "8.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 709
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 743
+      },
+      "task": "Locate the discussion of Urban circular and doughnut economy models; Green architecture and construction materials. Make a labelled model or comparison, then answer: Explain how circular design can reduce urban resource demand."
+    },
+    "hl-period-105": {
+      "chapter": "8.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 740
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 778
+      },
+      "task": "Locate the discussion of Photochemical smog and secondary pollutants. Make a labelled model or comparison, then answer: Identify two precursor pollutant groups involved in ground-level ozone formation. [2]"
+    },
+    "hl-period-106": {
+      "chapter": "8.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 740
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 778
+      },
+      "task": "Locate the discussion of Temperature inversions, weather and topography. Make a labelled model or comparison, then answer: Explain how meteorology and topography influence urban air pollution."
+    },
+    "hl-period-107": {
+      "chapter": "8.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 740
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 778
+      },
+      "task": "Locate the discussion of Ozone impacts and unequal social costs. Make a labelled model or comparison, then answer: Explain why the social costs of ozone pollution are unequally distributed."
+    },
+    "hl-period-108": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Ethical reasoning and major moral approaches; Instrumental and intrinsic values; moral standing; Human, animal and ecosystem rights; Environmental justice and intergenerational responsibility; Applying ethical frameworks to environmental decisions. Make a labelled model or comparison, then answer: Evaluate the proposal using legal, economic and ethical reasoning."
+    }
+  },
+  "evidence": [
+    {
+      "id": "co2",
+      "title": "Global atmospheric CO₂",
+      "periods": [
+        12,
+        71,
+        72,
+        74
+      ],
+      "source": "NOAA Global Monitoring Laboratory",
+      "url": "https://gml.noaa.gov/ccgg/trends/global.html",
+      "date": "9 October 2026 release; July monthly means",
+      "kind": "Measured global marine-surface estimate; provisional recent data",
+      "unit": "ppm",
+      "rows": [
+        [
+          "July 2025",
+          424.09
+        ],
+        [
+          "July 2026",
+          426.1
+        ]
+      ],
+      "question": "Calculate absolute and percentage change. Why match months?",
+      "answer": "2.01 ppm; approximately 0.474%. Matching months reduces seasonal confounding.",
+      "limitation": "Concentration is not annual emissions. Two monthly means do not establish a long-term trend."
+    },
+    {
+      "id": "fish",
+      "title": "FAO fisheries sustainability: two denominators",
+      "periods": [
+        48,
+        49,
+        50,
+        90
+      ],
+      "source": "FAO SOFIA 2024",
+      "url": "https://www.fao.org/newsroom/detail/fao-report-global-fisheries-and-aquaculture-production-reaches-a-new-record-high/en",
+      "date": "2021 assessment; published 2024",
+      "kind": "Reported assessment estimates",
+      "unit": "%",
+      "rows": [
+        [
+          "Share of monitored stocks sustainably fished",
+          62.3
+        ],
+        [
+          "Production-weighted share",
+          78.9
+        ]
+      ],
+      "question": "Calculate the percentage-point difference and explain weighting.",
+      "answer": "16.6 percentage points; more productive stocks contribute more to the weighted result.",
+      "limitation": "Assessed stocks only; neither value certifies individual fisheries."
+    },
+    {
+      "id": "warming",
+      "title": "Observed warming: land and ocean",
+      "periods": [
+        71,
+        72,
+        73,
+        74,
+        76
+      ],
+      "source": "IPCC AR6 Synthesis Report SPM A.1.1",
+      "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+      "date": "2011–2020 relative to 1850–1900; 2023 report",
+      "kind": "Assessed observed warming",
+      "unit": "°C",
+      "rows": [
+        [
+          "Global",
+          1.09
+        ],
+        [
+          "Land",
+          1.59
+        ],
+        [
+          "Ocean",
+          0.88
+        ]
+      ],
+      "question": "Calculate land–ocean difference and explain a mechanism.",
+      "answer": "0.71°C; ocean heat storage and mixing contribute to slower surface warming.",
+      "limitation": "Assessed ranges: global 0.95–1.20°C, land 1.34–1.83°C, ocean 0.68–1.01°C."
+    },
+    {
+      "id": "ozone",
+      "title": "Ozone recovery projections",
+      "periods": [
+        80,
+        81,
+        82,
+        56,
+        83
+      ],
+      "source": "WMO 2025 statement, 2022 assessment",
+      "url": "https://public.wmo.int/media/news/small-and-short-lived-2025-ozone-hole-confirms-long-term-recovery-trend",
+      "date": "2022 assessment reported 2025",
+      "kind": "Conditional projections, not observed dates",
+      "unit": "years after 1980",
+      "rows": [
+        [
+          "Near-global: around 2040",
+          60
+        ],
+        [
+          "Arctic: around 2045",
+          65
+        ],
+        [
+          "Antarctic: around 2066",
+          86
+        ]
+      ],
+      "question": "Calculate difference between Antarctic and near-global dates. Why conditional?",
+      "answer": "26 years. Long-lived halogens, regional chemistry and circulation cause a lag; policies must remain in force.",
+      "limitation": "Individual years vary; projections do not mean recovery has already occurred."
+    },
+    {
+      "id": "population",
+      "title": "World population projections",
+      "periods": [
+        100,
+        101,
+        102
+      ],
+      "source": "UN DESA WPP 2024",
+      "url": "https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/",
+      "date": "2024 revision",
+      "kind": "Estimate followed by conditional projections",
+      "unit": "billion people",
+      "rows": [
+        [
+          "2024 estimate",
+          8.2
+        ],
+        [
+          "Mid-2080s projected peak",
+          10.3
+        ],
+        [
+          "2100 projection",
+          10.2
+        ]
+      ],
+      "question": "Calculate percentage growth to projected peak; explain momentum.",
+      "answer": "25.6%; large reproductive-age cohorts can sustain births despite falling fertility.",
+      "limitation": "Future fertility, survival and migration assumptions can change."
+    },
+    {
+      "id": "air",
+      "title": "Hong Kong roadside air pollution",
+      "periods": [
+        103,
+        105,
+        106,
+        107
+      ],
+      "source": "Hong Kong EPD",
+      "url": "https://www.epd.gov.hk/epd/english/environmentinhk/air/prob_solutions/cleaning_air_atroad.html",
+      "date": "2024 compared with 1999",
+      "kind": "Reported decreases in annual roadside concentrations",
+      "unit": "% decrease",
+      "rows": [
+        [
+          "PM10",
+          66
+        ],
+        [
+          "PM2.5",
+          63
+        ],
+        [
+          "NO₂",
+          34
+        ],
+        [
+          "SO₂",
+          89
+        ]
+      ],
+      "question": "Rank changes. Why does this not demonstrate falling ozone?",
+      "answer": "SO₂ > PM10 > PM2.5 > NO₂. Ozone depends on precursor chemistry, sunlight and transport.",
+      "limitation": "Relative changes do not establish absolute exposure or policy causation."
+    },
+    {
+      "id": "boundary",
+      "title": "Planetary boundaries in 2023",
+      "periods": [
+        14,
+        31
+      ],
+      "source": "Stockholm Resilience Centre",
+      "url": "https://www.stockholmresilience.org/research/research-news/2023-09-13-all-planetary-boundaries-mapped-out-for-the-first-time-six-of-nine-crossed.html/",
+      "date": "13 September 2023",
+      "kind": "Historical assessment — not latest status",
+      "unit": "number of boundaries",
+      "rows": [
+        [
+          "Assessed crossed",
+          6
+        ],
+        [
+          "Other boundaries in assessment",
+          3
+        ]
+      ],
+      "question": "Calculate fraction crossed and explain why it does not measure magnitude.",
+      "answer": "66.7%; boundaries have different control variables and risk zones.",
+      "limitation": "Use the 2023 vintage for this activity, not as the current status."
+    }
+  ],
+  "cases": [
+    {
+      "title": "Mai Po and Inner Deep Bay",
+      "place": "Hong Kong",
+      "units": [
+        "3.2",
+        "3.3",
+        "HL.a",
+        "HL.b",
+        "HL.c"
+      ],
+      "fact": "4 September 1995: approximately 1,540 ha listed as Ramsar site.",
+      "url": "https://www.afcd.gov.hk/english/conservation/con_wet/con_wet_look_des/con_wet_look_des.html",
+      "source": "AFCD",
+      "mechanism": "Wetland designation protects habitat and connectivity.",
+      "stakeholders": "Managers, communities, planners, visitors",
+      "task": "Evaluate designation against habitat quality, abundance, hydrology and costs.",
+      "limit": "Area designated alone does not demonstrate recovery."
+    },
+    {
+      "title": "Northern cod",
+      "place": "Newfoundland and Labrador, Canada",
+      "units": [
+        "4.3",
+        "7.1",
+        "HL.b",
+        "HL.a"
+      ],
+      "fact": "June 2024: commercial reopening with 18,000-tonne Canadian TAC for 2024.",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2024/06/the-government-of-canada-announces-the-historic-return-of-the-commercial-northern-cod-fishery-in-newfoundland-and-labrador.html",
+      "source": "Fisheries and Oceans Canada",
+      "mechanism": "Catch limits are decisions, not measurements of MSY.",
+      "stakeholders": "Fishers, scientists, communities, regulators",
+      "task": "Evaluate reopening using recruitment, uncertainty, livelihoods and precaution.",
+      "limit": "2024 quota is historical, not current."
+    },
+    {
+      "title": "Te Awa Tupua",
+      "place": "Whanganui River, New Zealand",
+      "units": [
+        "HL.a",
+        "HL.c",
+        "3.2",
+        "4.2"
+      ],
+      "fact": "2017 Act section 14 recognises Te Awa Tupua as a legal person.",
+      "url": "https://www.legislation.govt.nz/act/public/2017/7/en/2022-04-12/sections/DLM6831461/",
+      "source": "New Zealand legislation",
+      "mechanism": "Legal recognition creates a framework for representation and remedies.",
+      "stakeholders": "Whanganui iwi, representatives, government, river users",
+      "task": "Compare personhood and conventional discharge limits.",
+      "limit": "Legal status alone cannot prove water-quality improvement."
+    },
+    {
+      "title": "Amazon carbon balance",
+      "place": "Brazilian Amazon",
+      "units": [
+        "2.3",
+        "3.2",
+        "6.2"
+      ],
+      "fact": "Gatti et al. (2021): 590 aircraft profiles at four Amazonian locations, 2010–2018; eastern forest stress linked with deforestation and climate.",
+      "url": "https://www.nature.com/articles/s41586-021-03629-6",
+      "source": "Nature",
+      "mechanism": "Drying and land-use change can weaken uptake and increase emissions.",
+      "stakeholders": "Indigenous communities, farmers, scientists, government",
+      "task": "Explain drying–fire–carbon feedback and evaluate sampling.",
+      "limit": "Do not generalise eastern findings to all Amazon locations."
+    },
+    {
+      "title": "Singapore water security",
+      "place": "Singapore",
+      "units": [
+        "4.2",
+        "4.4",
+        "7.2"
+      ],
+      "fact": "December 2024 PUB identifies four sources: local catchment, imported water, NEWater and desalination.",
+      "url": "https://www.pub.gov.sg/Resources/News-Room/PressReleases/2024/12/From-waste-to-resource---Managing-trade-effluent-discharge",
+      "source": "PUB",
+      "mechanism": "Reuse diversifies supply but needs energy, maintenance and quality control.",
+      "stakeholders": "Households, industrial users, utility, ecosystems",
+      "task": "Compare reuse, demand management and desalination.",
+      "limit": "Four sources do not imply equal shares."
+    },
+    {
+      "title": "Montreal Protocol and recovery",
+      "place": "Global",
+      "units": [
+        "6.4",
+        "HL.a",
+        "6.3"
+      ],
+      "fact": "WMO reports 2022-assessment projections around 2040 near-globally, 2045 Arctic and 2066 Antarctic.",
+      "url": "https://public.wmo.int/media/news/small-and-short-lived-2025-ozone-hole-confirms-long-term-recovery-trend",
+      "source": "WMO, 2025",
+      "mechanism": "Controls reduce ozone-depleting substance abundance; recovery lags.",
+      "stakeholders": "Governments, cooling manufacturers, consumers, health authorities",
+      "task": "Evaluate international regulation and refrigerant trade-offs.",
+      "limit": "Conditional projections are not proof of completed recovery."
+    },
+    {
+      "title": "Great Barrier Reef bleaching",
+      "place": "Australia",
+      "units": [
+        "4.1",
+        "3.2",
+        "6.2"
+      ],
+      "fact": "8 March 2024 aerial surveys across roughly two-thirds of marine park reported widespread bleaching.",
+      "url": "https://www.gbrmpa.gov.au/news/aerial-surveys-confirm-widespread-bleaching-across-great-barrier-reef",
+      "source": "Reef Authority / AIMS",
+      "mechanism": "Heat stress can disrupt coral symbiosis; acidification is a separate chemical stressor.",
+      "stakeholders": "Traditional Owners, managers, tourism businesses, fishers",
+      "task": "Distinguish bleaching and acidification; evaluate local versus global action.",
+      "limit": "Bleaching does not necessarily mean mortality."
+    },
+    {
+      "title": "Hong Kong roadside pollution",
+      "place": "Hong Kong",
+      "units": [
+        "8.3",
+        "8.2",
+        "HL.a",
+        "HL.c"
+      ],
+      "fact": "EPD reports roadside annual mean NO₂ declined 34% from 1999 to 2024.",
+      "url": "https://www.epd.gov.hk/epd/english/environmentinhk/air/prob_solutions/cleaning_air_atroad.html",
+      "source": "Hong Kong EPD",
+      "mechanism": "Emission controls and transport changes can influence primary pollutants; ozone chemistry is regional.",
+      "stakeholders": "Roadside workers, commuters, residents, transport operators",
+      "task": "Evaluate measures using exposure, affordability, health and regional cooperation.",
+      "limit": "A concentration trend cannot isolate a policy effect."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Nitrogen cycling",
+      "periods": [
+        13,
+        14
+      ],
+      "nodes": [
+        "N₂ atmosphere",
+        "NH₄⁺ soil",
+        "NO₂⁻",
+        "NO₃⁻",
+        "Plant organic N",
+        "Detritus"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "fixation"
+        ],
+        [
+          1,
+          2,
+          "nitrification"
+        ],
+        [
+          2,
+          3,
+          "nitrification"
+        ],
+        [
+          3,
+          4,
+          "uptake"
+        ],
+        [
+          4,
+          5,
+          "death / waste"
+        ],
+        [
+          5,
+          1,
+          "ammonification"
+        ],
+        [
+          3,
+          0,
+          "denitrification"
+        ]
+      ],
+      "note": "Aerobic nitrification; denitrification favoured by low oxygen."
+    },
+    {
+      "title": "ENSO: normal and El Niño",
+      "periods": [
+        16
+      ],
+      "nodes": [
+        "Normal strong trades",
+        "Warm western Pacific",
+        "Eastern upwelling",
+        "El Niño weaker trades",
+        "Warm water extends east",
+        "Reduced eastern upwelling"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "push surface water west"
+        ],
+        [
+          0,
+          2,
+          "favours"
+        ],
+        [
+          3,
+          4,
+          "redistribution"
+        ],
+        [
+          3,
+          5,
+          "suppresses"
+        ]
+      ],
+      "note": "Simplified equatorial Pacific contrast; teleconnections vary."
+    },
+    {
+      "title": "Ocean circulation",
+      "periods": [
+        16,
+        41,
+        42
+      ],
+      "nodes": [
+        "Surface transport",
+        "High-latitude cooling",
+        "Dense water formation",
+        "Deep transport",
+        "Mixing / upwelling"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "heat exchange"
+        ],
+        [
+          1,
+          2,
+          "density increases"
+        ],
+        [
+          2,
+          3,
+          "sinking"
+        ],
+        [
+          3,
+          4,
+          "return pathways"
+        ],
+        [
+          4,
+          0,
+          "surface renewal"
+        ]
+      ],
+      "note": "Winds, mixing and density jointly drive circulation."
+    },
+    {
+      "title": "Carbonate chemistry",
+      "periods": [
+        40
+      ],
+      "nodes": [
+        "Dissolved CO₂",
+        "Carbonic acid",
+        "H⁺ + HCO₃⁻",
+        "H⁺ + CO₃²⁻",
+        "HCO₃⁻"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "hydration"
+        ],
+        [
+          1,
+          2,
+          "dissociation"
+        ],
+        [
+          3,
+          4,
+          "reaction"
+        ]
+      ],
+      "note": "Reversible equilibria; CO₂ addition generally lowers carbonate availability."
+    },
+    {
+      "title": "Ozone catalytic loss",
+      "periods": [
+        80,
+        81,
+        82
+      ],
+      "nodes": [
+        "Cl + O₃",
+        "ClO + O₂",
+        "ClO + O",
+        "Cl + O₂"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "reaction 1"
+        ],
+        [
+          2,
+          3,
+          "reaction 2"
+        ],
+        [
+          3,
+          0,
+          "Cl regenerated"
+        ]
+      ],
+      "note": "Net O₃ + O → 2O₂; other catalytic cycles exist."
+    },
+    {
+      "title": "Fisheries stocks and flows",
+      "periods": [
+        10,
+        48,
+        49
+      ],
+      "nodes": [
+        "Stock biomass",
+        "Recruitment and growth",
+        "Harvest removals",
+        "Natural mortality"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "addition"
+        ],
+        [
+          0,
+          2,
+          "removal"
+        ],
+        [
+          0,
+          3,
+          "removal"
+        ]
+      ],
+      "note": "A logistic MSY model is idealised; not a quota recommendation."
+    },
+    {
+      "title": "Ice–albedo feedback",
+      "periods": [
+        73
+      ],
+      "nodes": [
+        "Warming",
+        "Ice loss",
+        "Lower albedo",
+        "More solar absorption"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "reinforces"
+        ],
+        [
+          1,
+          2,
+          "causes"
+        ],
+        [
+          2,
+          3,
+          "causes"
+        ],
+        [
+          3,
+          0,
+          "reinforces"
+        ]
+      ],
+      "note": "Feedback alone does not establish a tipping threshold."
+    },
+    {
+      "title": "Cladogram topology",
+      "periods": [
+        4
+      ],
+      "nodes": [
+        "Shared ancestor",
+        "Clade AB ancestor",
+        "Taxon A",
+        "Taxon B",
+        "Taxon C"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "branch"
+        ],
+        [
+          1,
+          2,
+          "branch"
+        ],
+        [
+          1,
+          3,
+          "branch"
+        ],
+        [
+          0,
+          4,
+          "branch"
+        ]
+      ],
+      "note": "Sister taxa A and B share a more recent common ancestor. Branch length unscaled."
+    },
+    {
+      "title": "BOD protocol",
+      "periods": [
+        51,
+        53
+      ],
+      "nodes": [
+        "Initial DO",
+        "Five-day incubation",
+        "Final DO",
+        "Valid depletion"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "sealed / dark"
+        ],
+        [
+          1,
+          2,
+          "20°C"
+        ],
+        [
+          0,
+          3,
+          "subtract final DO"
+        ],
+        [
+          2,
+          3,
+          ""
+        ]
+      ],
+      "note": "Undiluted example only; use approved dilution and residual DO criteria."
+    },
+    {
+      "title": "Long-term carbon storage",
+      "periods": [
+        11,
+        12
+      ],
+      "nodes": [
+        "Atmospheric CO₂",
+        "Dissolved inorganic carbon",
+        "Carbonate sediment",
+        "Rock",
+        "Weathering products"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "gas exchange"
+        ],
+        [
+          1,
+          2,
+          "calcification / burial"
+        ],
+        [
+          2,
+          3,
+          "lithification"
+        ],
+        [
+          3,
+          4,
+          "weathering"
+        ],
+        [
+          4,
+          1,
+          "transport"
+        ]
+      ],
+      "note": "Stores can return carbon; fluxes simplified."
+    },
+    {
+      "title": "Photochemical smog",
+      "periods": [
+        105,
+        106,
+        107
+      ],
+      "nodes": [
+        "NOₓ and VOCs",
+        "Sunlight / radicals",
+        "Photochemical reactions",
+        "Tropospheric ozone",
+        "Exposure"
+      ],
+      "edges": [
+        [
+          0,
+          2,
+          "precursors"
+        ],
+        [
+          1,
+          2,
+          "drives"
+        ],
+        [
+          2,
+          3,
+          "net production"
+        ],
+        [
+          3,
+          4,
+          "inhalation"
+        ]
+      ],
+      "note": "NOₓ–VOC chemistry is nonlinear; ozone is secondary."
+    },
+    {
+      "title": "Soil carbon stock",
+      "periods": [
+        59,
+        61,
+        62
+      ],
+      "nodes": [
+        "Dry bulk density",
+        "Sampled depth",
+        "Carbon mass fraction",
+        "Carbon stock per area"
+      ],
+      "edges": [
+        [
+          0,
+          3,
+          "×"
+        ],
+        [
+          1,
+          3,
+          "×"
+        ],
+        [
+          2,
+          3,
+          "×"
+        ]
+      ],
+      "note": "Account for coarse fragments and consistent depths or equivalent soil masses."
+    }
+  ],
+  "deep": [
+    {
+      "period": 7,
+      "explanation": "Photoautotrophs use light energy to fix inorganic carbon. Chemoautotrophs oxidise reduced substances such as hydrogen sulfide or ammonia and also fix inorganic carbon. Heterotrophs obtain organic carbon from food. Separate energy and carbon sources. Vent food webs depend on chemosynthetic microbes and availability of substrates and electron acceptors.",
+      "question": "Classify sulfur-oxidising microbe, leaf and crab.",
+      "answer": "Chemical energy/inorganic C; light/inorganic C; organic food."
+    },
+    {
+      "period": 8,
+      "explanation": "Light bottle measures net community oxygen production; dark bottle estimates respiration. Gross oxygen production is light-minus-dark change if respiration is comparable. Divide by time, match temperature and biomass, use independent replicates. Oxygen rates require a stated conversion to estimate carbon fixation.",
+      "question": "Initial 8, light 11, dark 6 mg/L after 2 h. Calculate rates.",
+      "answer": "Gross 2.5; net 1.5; respiration 1 mg O₂/L/h."
+    },
+    {
+      "period": 9,
+      "explanation": "Ingestion enters the consumer; egestion removes unassimilated food. GSP = I − F; simplified NSP = GSP − R. A complete energy budget may separately include excretory losses. Net productivity is a rate of new biomass production, not standing biomass.",
+      "question": "I=100, F=35, R=45 kJ/day: calculate GSP and NSP.",
+      "answer": "65 and 20 kJ/day."
+    },
+    {
+      "period": 13,
+      "explanation": "Fixation makes N₂ biologically available. Ammonification releases ammonium from organic N. Nitrification oxidises ammonium to nitrite and nitrate in oxygenated conditions. Assimilation incorporates mineral nitrogen into organic molecules. Denitrification can reduce nitrate to gaseous forms under low oxygen.",
+      "question": "Trace N₂ to plant protein and back.",
+      "answer": "Fixation → assimilation → organic N → ammonification → nitrification → denitrification."
+    },
+    {
+      "period": 14,
+      "explanation": "Industrial fixation and N-fixing crops add reactive N. Excess N can leave through leaching, runoff and gaseous losses; nutrient enrichment can stimulate blooms and microbial oxygen consumption. N₂O is a greenhouse gas. Evaluate fertiliser timing, cover crops and dietary demand using yield, losses and costs.",
+      "question": "150 input, 90 crop removal and 30 other losses kg N/ha/year. Balance?",
+      "answer": "30 kg N/ha/year unaccounted; not proof of storage."
+    },
+    {
+      "period": 16,
+      "explanation": "Typical Pacific easterlies push warm surface water westward, leaving a shallow eastern thermocline and upwelling. El Niño weakens trades and shifts heat east, deepening the eastern thermocline and often reducing nutrient delivery. La Niña tends toward opposite anomalies. Regional rainfall responses differ.",
+      "question": "Predict eastern phytoplankton response if upwelling declines.",
+      "answer": "Often reduced nutrient availability and productivity, subject to other limiting factors."
+    },
+    {
+      "period": 40,
+      "explanation": "Water polarity and hydrogen bonds explain many solvent and thermal properties. Dissolved CO₂ equilibria produce bicarbonate and H⁺. Extra H⁺ shifts carbonate toward bicarbonate, reducing carbonate availability and potentially calcium carbonate saturation. Acidification means pH decline, not necessarily pH below 7.",
+      "question": "pH 8.2 to 8.1: change in H⁺ activity?",
+      "answer": "10^0.1 ≈1.259; increase 25.9%."
+    },
+    {
+      "period": 41,
+      "explanation": "Seawater density depends on temperature, salinity and pressure. Cooling and increased salinity generally increase surface density. Stable lighter-over-denser stratification restricts vertical exchange. Mixing transports nutrients and oxygen; deep-water formation depends on buoyancy loss and local conditions.",
+      "question": "Why does warm fresh water over cold salty water resist mixing?",
+      "answer": "Both gradients favour lower surface density."
+    },
+    {
+      "period": 49,
+      "explanation": "Ideal logistic growth is rB(1−B/K); peaks at B=K/2, with MSY=rK/4. Constant r and K are assumptions. Real productivity varies with recruitment, age structure, climate and interactions. Harvest at estimated maximum lacks safety margin.",
+      "question": "Illustrative K=1000 t, r=0.4/year: model MSY?",
+      "answer": "100 t/year at 500 t biomass, not a recommended quota."
+    },
+    {
+      "period": 53,
+      "explanation": "BOD measures standardised oxygen demand, not DO concentration. Valid undiluted BOD₅ equals initial minus final DO after five days in darkness at 20°C. Dilution/blank corrections follow approved protocols. Biotic indices combine taxa using a specified locally suitable method and integrate conditions over time.",
+      "question": "DO 9 to 4 mg/L; BOD and assumption?",
+      "answer": "5 mg/L; valid undiluted sample with sufficient residual oxygen."
+    },
+    {
+      "period": 60,
+      "explanation": "Clay and organic matter often have charged surfaces retaining exchangeable cations. CEC measures capacity to retain positive ions. Texture is sand/silt/clay proportion, structure aggregation. Mineralogy, organic matter, pH and compaction influence aeration, nutrient retention and infiltration.",
+      "question": "Compare equal-clay soils with differing organic matter.",
+      "answer": "CEC and infiltration may differ; measure rather than infer from texture."
+    },
+    {
+      "period": 62,
+      "explanation": "Carbon concentration is a mass fraction. Stock requires dry bulk density, depth and coarse-fragment correction if applicable. Multiply Mg/m³ × depth × C fraction × 10,000 for Mg C/ha. Loss on ignition does not directly measure carbon.",
+      "question": "1.2 Mg/m³, depth 0.1 m, carbon 2%, no coarse fragments.",
+      "answer": "24 Mg C/ha."
+    },
+    {
+      "period": 69,
+      "explanation": "Eccentricity changes orbit shape, obliquity axial tilt, and precession orientation. They redistribute insolation by season and latitude over long timescales; feedbacks amplify response. Modern attribution requires measured forcings and observations.",
+      "question": "Why not attribute current warming to orbital change alone?",
+      "answer": "Timescale and observed patterns differ; evaluate greenhouse forcing and other drivers."
+    },
+    {
+      "period": 72,
+      "explanation": "Models numerically represent physical interactions. Hindcasts assess historical performance using historical forcings, not guarantee future precision. Scenarios differ in socioeconomic and emission assumptions; ensembles characterise structural, initial-condition and scenario uncertainty.",
+      "question": "Distinguish projection from inevitable prediction.",
+      "answer": "Projection is conditional on assumptions."
+    },
+    {
+      "period": 73,
+      "explanation": "Reinforcing feedback amplifies a perturbation. Tipping elements may shift strongly or self-sustain after thresholds; cascades describe potential interactions. Ice loss lowers albedo; permafrost thaw may release GHGs. Threshold, timing and reversibility remain uncertain.",
+      "question": "Why does ice–albedo feedback not establish a tipping date?",
+      "answer": "Mechanism alone does not determine threshold, time or competing processes."
+    },
+    {
+      "period": 80,
+      "explanation": "O₂ + UV → 2O; O + O₂ + M → O₃ + M (M transfers energy). O₃ + UV → O₂ + O. Catalytic cycle: Cl + O₃ → ClO + O₂; ClO + O → Cl + O₂. Net O₃ + O → 2O₂. Chlorine is regenerated; bromine also contributes.",
+      "question": "Cancel intermediates.",
+      "answer": "Cl and ClO cancel; O₃ + O → 2O₂."
+    },
+    {
+      "period": 82,
+      "explanation": "Ozone-depletion and global warming potentials differ. CFCs contain chlorine that can reach stratosphere; HFCs generally lack chlorine/bromine but some have high climate forcing. Kigali addresses HFC phasedown. Cooling decisions require leakage, efficiency, safety and lifecycle emissions.",
+      "question": "Why not focus solely on refrigerant change?",
+      "answer": "Indirect electricity emissions and safety also matter."
+    },
+    {
+      "period": 96,
+      "explanation": "Relative decoupling: impact grows more slowly than GDP; absolute: impact falls during GDP growth. Match boundaries and periods. Territorial accounts locate emissions at production; consumption accounts attribute embodied emissions to demand. Outsourcing and rebound complicate conclusions.",
+      "question": "GDP +20%, territorial −5%, consumption +3%. Classify.",
+      "answer": "Territorial absolute; consumption relative; no proof of overall sustainability."
+    },
+    {
+      "period": 101,
+      "explanation": "Age dependency ratio = (0–14 + 65+)/15–64 × 100. It measures age structure, not employment. Large cohorts entering reproductive ages can sustain many births despite lower fertility; migration and mortality also change age structure.",
+      "question": "25 young, 60 working-age, 15 older. Ratio?",
+      "answer": "66.7 per 100 working-age people."
+    },
+    {
+      "period": 105,
+      "explanation": "NO₂ absorbs sunlight producing NO and atomic oxygen, which can form O₃. NO also consumes O₃. VOC-derived radicals can convert NO to NO₂ without consuming ozone, allowing net production. Response to controls depends on precursor ratios, weather and transport.",
+      "question": "Why does NOₓ control not guarantee proportional ozone decline?",
+      "answer": "Nonlinear VOC–NOₓ chemistry, NO titration, sunlight and regional transport."
+    }
+  ],
+  "labExtras": {
+    "primary": {
+      "technician": "Pilot temperature and interval; calibrate DO probes; prepare matched independent replicates and timed endpoint.",
+      "analysis": "Calculate each replicate rate first. Summarise group means, SD and n; paired comparison only for genuine matched pairs.",
+      "ia": "Investigate measured light intensity while controlling temperature."
+    },
+    "secondary": {
+      "technician": "Check archived approved data units, time basis, definitions and measured losses; separate ethics approval for live work.",
+      "analysis": "Calculate GSP, NSP and assimilation efficiency per sample; compare variability; negative net production may reflect reserve loss or inconsistent data.",
+      "ia": "Compare existing consumer budgets under defined comparable conditions."
+    },
+    "bod": {
+      "technician": "Reserve dark 20°C incubation and day-five endpoint; select low-risk water, confirm SOP, calibrations, blanks and dilution criteria. No sewage.",
+      "analysis": "Calculate valid replicate BOD, report rejected readings and reasons, mean and variability. Compare same method only.",
+      "ia": "Compare safe approved water categories or authentic BOD records."
+    },
+    "biotic": {
+      "technician": "Obtain locally suitable named index and keys; check permissions, weather, site safety and non-destructive return.",
+      "analysis": "Apply actual published scores; compare habitat and DO; independent reaches, not individual organisms, are site replicates.",
+      "ia": "Investigate stream gradient with comparable habitats."
+    },
+    "wqi": {
+      "technician": "Obtain named index, units, score curves and missing-data rules; calibrate tests and check reagent safety.",
+      "analysis": "Normalize, aggregate and test sensitivity to weights; inspect individual exceedances separately.",
+      "ia": "Compare WQI variation with land use using consistent method."
+    },
+    "soil": {
+      "technician": "Prepare known-volume cores, calibrated balance, labelled trays and approved oven; confirm permission and pilot ring.",
+      "analysis": "Calculate each density and infiltration rate; compare distributions and uncertainty; scatterplot association, not proof of causation.",
+      "ia": "Compare trampling or soil management with matched texture, slope and moisture."
+    }
+  }
+}
