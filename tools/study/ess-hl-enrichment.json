@@ -2054,6 +2054,24 @@
   ],
   "deep": [
     {
+      "period": 1,
+      "explanation": "Environmental law creates duties, restrictions, permissions and remedies. A regulator may set emission conditions, monitor compliance and impose sanctions or require remediation. The outcome depends on legal authority, evidence, capacity, enforcement and access to justice. Environmental justice includes fair distribution of risks, recognition of affected people and meaningful participation. Formal compliance is not equivalent to ecological success.",
+      "question": "Explain why a permitted development can still create an environmental injustice.",
+      "answer": "Permits may omit cumulative impacts or distributional burdens; monitoring and remedies may be inaccessible to affected groups."
+    },
+    {
+      "period": 2,
+      "explanation": "An economy is embedded in environmental systems: extraction supplies material and energy inputs, transformation produces goods and residual waste, and consumption produces further outputs. GDP measures monetary value added, not the physical throughput or condition of ecosystem stocks. Growth can increase demand, while changes in technology, composition and efficiency can change impact per unit output. Assess absolute impacts as well as economic activity.",
+      "question": "Explain why replacing appliances more frequently may increase GDP but reduce sustainability.",
+      "answer": "More purchases raise measured activity while extraction, production energy and discarded material can increase; GDP does not deduct all natural-capital losses."
+    },
+    {
+      "period": 3,
+      "explanation": "Consequentialist reasoning compares outcomes for entities with moral standing. Duty- or rights-based reasoning asks whether an action respects obligations and constraints even when aggregate benefits are high. Virtue ethics considers the character and practices of a responsible agent. These frameworks may reach different conclusions using the same evidence; empirical uncertainty and moral disagreement must be distinguished.",
+      "question": "Compare ethical responses to removing an invasive animal to protect an endemic plant.",
+      "answer": "A consequentialist may weigh biodiversity gain and suffering; rights-based reasoning tests duties to animals; virtue ethics considers care and responsibility. Alternatives and evidence matter."
+    },
+    {
       "period": 4,
       "explanation": "A cladogram represents a hypothesis of evolutionary relationships. A node marks a common ancestor, and a clade includes an ancestor and all its descendants. Sister groups share a more recent common ancestor than either does with an outgroup. Rotating branches around a node leaves topology unchanged. Shared derived characters or molecular sequences can help infer relationships, but sampling and model choices matter.",
       "question": "On ((A,B),C), identify sister taxa and explain why A and B remain related if the diagram is rotated.",
@@ -2088,6 +2106,12 @@
       "explanation": "Ingestion enters the consumer; egestion removes unassimilated food. GSP = I − F; simplified NSP = GSP − R. A complete energy budget may separately include excretory losses. Net productivity is a rate of new biomass production, not standing biomass.",
       "question": "I=100, F=35, R=45 kJ/day: calculate GSP and NSP.",
       "answer": "65 and 20 kJ/day."
+    },
+    {
+      "period": 10,
+      "explanation": "Energy-transfer efficiency is the percentage of productivity transferred between specified trophic levels; it varies with diet, metabolism, assimilation and ecosystem conditions. Respiration dissipates usable energy as heat, increasing entropy. Nutrients can cycle but energy requires continuing input. Harvest removes production or standing stock; sustainable yield depends on regeneration and population dynamics, not a universal transfer-efficiency value.",
+      "question": "Producer NPP is 8,000 and consumer NSP is 640 kJ m⁻² yr⁻¹. Calculate transfer efficiency.",
+      "answer": "8%. This ratio concerns the stated productivity rates, not a sustainable harvest quota."
     },
     {
       "period": 11,
@@ -2144,6 +2168,12 @@
       "answer": "Mowing cessation removes a maintaining disturbance; soil restoration may also require active intervention if recovery is constrained."
     },
     {
+      "period": 20,
+      "explanation": "Instrumental value is the worth of an entity as a means to another end, such as a forest supplying timber or flood regulation. Intrinsic value is worth independent of usefulness to others. Moral standing concerns whether an entity's interests or existence deserve direct ethical consideration. Ecocentric, anthropocentric and other ethical approaches may overlap but do not assign identical standing or priorities.",
+      "question": "Why could a species deserve conservation despite no known market value?",
+      "answer": "An intrinsic-value or moral-standing argument does not depend on saleable benefits; ecological functions and non-market benefits can also matter."
+    },
+    {
       "period": 21,
       "explanation": "Mutation generates new alleles; recombination reshuffles existing variation. Genetic drift changes allele frequencies through chance, particularly in small populations. Natural selection causes differential reproductive success associated with heritable traits. Gene flow can replenish or homogenise populations. Mutation does not occur because organisms need it.",
       "question": "Differentiate drift and selection in an isolated population.",
@@ -2174,10 +2204,28 @@
       "answer": "No; formal stratigraphic classification and empirical evidence of environmental change are separate."
     },
     {
+      "period": 26,
+      "explanation": "Evolution changes populations through mutation, recombination, selection, drift and gene flow. Isolation can lead to divergence and reproductive barriers. Biodiversity patterns reflect evolutionary history, geography and environmental change; fossils provide incomplete evidence of historical loss. Human breeding and disturbance alter selection and extinction pressures. Conservation needs to maintain habitat, populations, genetic variation and ecological function, not merely count species.",
+      "question": "Use three evolutionary mechanisms to explain conservation risk on a small fragmented island.",
+      "answer": "Reduced gene flow limits exchange; drift can remove alleles; changing selection pressures alter survival. Fragmentation and small populations increase demographic risk."
+    },
+    {
       "period": 27,
       "explanation": "Hotspots are regional prioritisation constructs using endemism and habitat loss; Key Biodiversity Areas identify sites contributing significantly to global biodiversity under standardised criteria. High richness alone does not establish either designation. Compare the criteria, data vintage and site boundaries rather than treating labels as interchangeable.",
       "question": "Which designation is useful for identifying a particular habitat site?",
       "answer": "KBA criteria can identify individual sites; hotspot provides a broader regional prioritisation context."
+    },
+    {
+      "period": 28,
+      "explanation": "A Key Biodiversity Area is identified under standardised criteria for significant contributions to global biodiversity. Compare sites by trigger species or ecosystem, criterion, boundary, assessment date, threats and management, rather than raw richness alone. KBA designation is a prioritisation tool, not proof of legal protection or conservation success. A comparison should use the current database entries and record missing evidence.",
+      "question": "What would make a comparison of two named KBAs fair?",
+      "answer": "Use the same criteria and assessment dates where possible; compare trigger features, threats and management, and acknowledge differences in survey effort."
+    },
+    {
+      "period": 29,
+      "explanation": "Habitat conversion reduces area, fragmentation separates populations, and edge effects can alter microclimate, predation and human access. Resource extraction may also support jobs and livelihoods. Conservation conflicts arise when benefits and costs fall on different groups. Compare alternatives including avoidance, corridors, co-management and livelihood support using ecological and social indicators.",
+      "question": "Explain two mechanisms linking new forest roads to biodiversity decline.",
+      "answer": "Roads divide habitat and reduce connectivity; greater access, edges or invasive species can increase mortality and disturbance."
     },
     {
       "period": 30,
@@ -2192,10 +2240,52 @@
       "answer": "Species abundance, functional roles or genetic diversity may decline even when the number of species stays constant."
     },
     {
+      "period": 32,
+      "explanation": "Governments can designate protected areas, regulate use and fund enforcement. NGOs may raise finance, provide technical expertise, conduct advocacy and cooperate with local communities. International organisations coordinate standards, agreements or funding but vary in authority. Evaluate organisations through documented actions, ecological outcomes, legitimacy and long-term capacity, not their mission statements alone.",
+      "question": "Compare the roles of a government agency and a conservation NGO.",
+      "answer": "An agency may have statutory powers; an NGO may mobilise funds, expertise and community support. Partnerships can combine strengths."
+    },
+    {
       "period": 33,
       "explanation": "Rewilding aims to restore self-sustaining ecological processes, sometimes through species reintroduction or reduced management. Reinforcing feedbacks may support regeneration, such as woody establishment reducing flammable grasses and fire. Outcomes depend on climate, grazing, disturbance, land-use conflict and competing feedbacks. Compare recovery against a baseline and reference sites.",
       "question": "Why is reintroducing a predator not automatic proof of recovery?",
       "answer": "Food-web, habitat and social responses require monitoring; other drivers and timescales affect outcomes."
+    },
+    {
+      "period": 34,
+      "explanation": "Evaluating rewilding requires a stated baseline, intended ecological processes and realistic timescale. Compare evidence such as recruitment, habitat structure, functional diversity, predator–prey interactions and disturbance regimes. Use reference sites or before–after comparisons where possible, assess costs and stakeholder outcomes, and distinguish intervention effects from weather, surrounding land use and wider trends.",
+      "question": "Why is an increase in one species insufficient evidence that rewilding succeeded?",
+      "answer": "One population can rise while other functions decline. Evaluate multiple ecological and social indicators with comparison evidence over time."
+    },
+    {
+      "period": 35,
+      "explanation": "Ecotourism can link visitor expenditure with conservation finance and local livelihoods, potentially creating an incentive to maintain ecosystems. It can also increase disturbance, transport emissions, waste, infrastructure and dependence on tourism revenue. Management options include zoning, limits, seasonal access and benefit-sharing. Evaluate actual revenue allocation and environmental outcomes rather than the label ecotourism.",
+      "question": "Evaluate imposing a visitor cap in a wildlife reserve.",
+      "answer": "It may reduce disturbance and improve experience, but reduce income or shift visitors elsewhere. Judge against monitored habitat outcomes and local livelihoods."
+    },
+    {
+      "period": 36,
+      "explanation": "An effective conservation comparison considers the aim, legal designation, management, ecological mechanisms, costs and stakeholders. Restoration and rewilding address degraded processes, while protection can prevent further disturbance; they can complement each other. Ecotourism or payments may fund action but bring trade-offs. Use indicators of function, resilience and justice, and distinguish output (hectares designated) from outcome (measured recovery).",
+      "question": "Design a three-indicator evaluation of a restored wetland.",
+      "answer": "For example water regime, native bird abundance and equitable local access; add baseline, repeat sampling, reference site and time interval."
+    },
+    {
+      "period": 37,
+      "explanation": "Environmental governance operates through constitutional principles, statutes, regulations, permits and implementation at different scales. A constitutional environmental right may guide laws or allow claims, but its effect depends on legal interpretation, enforceability and access. Local authorities may control activities under delegated powers, while national or international frameworks address wider coordination. Identify the actual jurisdiction before assuming a legal remedy.",
+      "question": "Why might a constitutional environmental right not prevent pollution?",
+      "answer": "A right needs applicable duties, institutions, evidence, remedies and enforcement; resource limitations or conflicting rules may weaken effect."
+    },
+    {
+      "period": 38,
+      "explanation": "A negative externality is a cost imposed on others that is not reflected fully in a transaction. If private production costs exclude environmental damage, market output can exceed the socially preferable level. A pollution charge may internalise part of the damage; standards can set limits. The polluter-pays principle seeks to assign pollution-related costs to those responsible. Greenwashing misrepresents environmental performance; check verified outcomes and boundaries.",
+      "question": "Explain why a pollution tax may reduce emissions.",
+      "answer": "It increases the private cost of emitting, encouraging abatement or reduced output when alternatives and enforcement exist."
+    },
+    {
+      "period": 39,
+      "explanation": "Rights-based approaches ask who has protected interests and what obligations follow. Human environmental rights can concern health, access and participation; animal-rights approaches consider duties toward individual animals; recognition of natural entities can create legal representation for ecological interests. Moral rights and legal rights are distinct, and their application can conflict. Compare actual legal provisions with ethical arguments.",
+      "question": "Distinguish animal welfare, animal rights and ecosystem legal personhood.",
+      "answer": "Welfare concerns suffering and wellbeing; rights concern protected claims; legal personhood is a jurisdiction-specific legal status allowing representation."
     },
     {
       "period": 40,
@@ -2228,10 +2318,22 @@
       "answer": "The source and local scarcity, ecological flows and pollution context differ."
     },
     {
+      "period": 45,
+      "explanation": "Water security involves reliable access to adequate safe water and sanitation. Infrastructure, quality, cost, physical access, governance and discrimination affect outcomes. Citizen science can expand spatial and temporal monitoring and public participation, but sampling design, instrument calibration, training and data validation matter. Measurements of water quality do not automatically show household access or sanitation conditions.",
+      "question": "Evaluate a citizen water-monitoring programme.",
+      "answer": "It may increase coverage and awareness; inconsistent methods or site bias reduce comparability. Pair validated measurements with access and sanitation evidence."
+    },
+    {
       "period": 46,
       "explanation": "Shared river systems link upstream decisions with downstream flow, sediment, livelihoods and habitat. Dams change timing and storage as well as total abstraction. Cooperation can improve allocation, monitoring and drought response; power asymmetries and climate change can undermine agreements. Evaluate institutions and actual implementation.",
       "question": "Explain one benefit and one risk of upstream storage.",
       "answer": "Can stabilise supply or generate energy; may alter downstream ecological flows or sediment and livelihoods."
+    },
+    {
+      "period": 47,
+      "explanation": "Marine primary productivity depends on light, nutrients, temperature and organism physiology. Stratified waters can retain phytoplankton in light but restrict nutrient resupply from below; mixing or upwelling can replenish nutrients while deep mixing may reduce average light exposure. Seasonal changes can produce blooms. Distinguish nutrient concentration from nutrient flux and productivity from biomass.",
+      "question": "Predict the effect of strong mixing in a nutrient-poor surface layer.",
+      "answer": "It may deliver nutrients and increase production, but if mixing carries cells below sufficient light the response can be limited."
     },
     {
       "period": 48,
@@ -2244,6 +2346,12 @@
       "explanation": "Ideal logistic growth is rB(1−B/K); peaks at B=K/2, with MSY=rK/4. Constant r and K are assumptions. Real productivity varies with recruitment, age structure, climate and interactions. Harvest at estimated maximum lacks safety margin.",
       "question": "Illustrative K=1000 t, r=0.4/year: model MSY?",
       "answer": "100 t/year at 500 t biomass, not a recommended quota."
+    },
+    {
+      "period": 50,
+      "explanation": "Marine stocks cross territorial boundaries and exclusive economic zones; national management and international arrangements can address mobile stocks and shared fishing effort. Effective governance requires monitoring, allocation, compliance and attention to ecosystem effects. Marine mammal harvesting raises additional ethical questions about welfare, conservation, cultural rights and livelihoods. Use the actual legal instrument and species status rather than assuming uniform law.",
+      "question": "Why can a national catch limit be insufficient for migratory fish?",
+      "answer": "Fishing outside the regulating jurisdiction may continue; shared monitoring and coordinated limits reduce displacement of effort."
     },
     {
       "period": 51,
@@ -2270,6 +2378,30 @@
       "answer": "70 under weighted mean; this is not a named standard or safety decision."
     },
     {
+      "period": 55,
+      "explanation": "Transboundary pollution occurs when sources and impacts span jurisdictions through water, air or trade-related pathways. A receiving jurisdiction may have limited power over an upstream source. Shared measurements, common rules, reporting, dispute resolution and financial support can improve management. Responsibility, enforcement and unequal negotiating power complicate agreements.",
+      "question": "Explain why cross-border water pollution requires cooperation.",
+      "answer": "Downstream harm may originate beyond domestic authority; shared standards and evidence can coordinate source control and accountability."
+    },
+    {
+      "period": 56,
+      "explanation": "International environmental agreements vary in legal obligations, membership, reporting and compliance mechanisms. Signature, ratification, entry into force and domestic implementation are different stages; a commitment does not prove action. Institutions can coordinate science, funding, monitoring and dispute resolution. Evaluate a named agreement with dates, obligations, implementation and ecological outcomes.",
+      "question": "Why might two parties to the same convention have different results?",
+      "answer": "Capacity, financing, domestic law, compliance and initial environmental conditions differ."
+    },
+    {
+      "period": 57,
+      "explanation": "Environmental courts and other remedies can clarify obligations, stop unlawful actions or address harm where jurisdiction and legal requirements allow. Compensation addresses losses but may not restore non-substitutable ecosystem functions. Te Awa Tupua illustrates a jurisdiction-specific legal-person framework for a river with representation arrangements. Outcomes depend on institutions, duties, resources and remedies.",
+      "question": "Why is legal personhood not equivalent to declaring a river free from pollution?",
+      "answer": "It establishes legal status and representation; actual environmental outcomes depend on implementation, existing powers, funding and enforcement."
+    },
+    {
+      "period": 58,
+      "explanation": "Common-pool resources have subtractable use and costly exclusion. Individual users may gain from harvesting before others, while shared depletion costs create collective-action problems. Community-defined rules, monitoring, sanctions, participation and conflict resolution can align individual incentives with regeneration. Neither privatisation nor state regulation is universally sufficient; institutional context matters.",
+      "question": "Propose a rule for a shared fishery and explain why it might work.",
+      "answer": "Agree monitored effort or catch limits and sanctions; credible participation and fair allocation can reduce incentives to overharvest."
+    },
+    {
       "period": 59,
       "explanation": "Soil development depends on parent material, climate, organisms, topography and time. Weathering releases mineral components, organic inputs form humus and water transports materials between horizons. Soil horizons reflect development and local conditions; not all soils have every horizon. Texture and profile are different descriptions.",
       "question": "Explain why two soils on similar parent material can differ.",
@@ -2282,10 +2414,22 @@
       "answer": "CEC and infiltration may differ; measure rather than infer from texture."
     },
     {
+      "period": 61,
+      "explanation": "Soil comparison needs comparable depth, parent material, slope, weather and management. Texture, structure, moisture, pH, organic matter, bulk density and infiltration describe different properties. Sample independent locations, record measurement uncertainty and use calibrated instruments. Infiltration can be affected by initial moisture and macropores; do not infer soil health from one variable.",
+      "question": "A 100 cm³ dry core weighs 125 g. Calculate bulk density.",
+      "answer": "1.25 g/cm³. Compare cores at matched depths and consider compaction and texture."
+    },
+    {
       "period": 62,
       "explanation": "Carbon concentration is a mass fraction. Stock requires dry bulk density, depth and coarse-fragment correction if applicable. Multiply Mg/m³ × depth × C fraction × 10,000 for Mg C/ha. Loss on ignition does not directly measure carbon.",
       "question": "1.2 Mg/m³, depth 0.1 m, carbon 2%, no coarse fragments.",
       "answer": "24 Mg C/ha."
+    },
+    {
+      "period": 63,
+      "explanation": "Comparing farms in the same biome reduces some climatic variation but soil, topography, crop choice, management and resources can still differ. Regenerative practices and permaculture may use diversity, cover and nutrient cycling to reduce losses and support ecological processes. Assess yield, input use, soil indicators, biodiversity, labour and income over suitable periods; avoid assuming a management label predicts success.",
+      "question": "Design a fair comparison of two agricultural systems.",
+      "answer": "Match crop, soil and climate where feasible; measure yield per area, runoff, soil cover, input and costs over multiple seasons."
     },
     {
       "period": 64,
@@ -2298,6 +2442,18 @@
       "explanation": "Food impacts arise across feed, land conversion, fertiliser, water, processing, storage, transport and waste. Food miles measure transport distance, not full lifecycle effects. Dietary transitions also involve nutrition, culture, affordability and livelihoods. Use comparable functional units and supply-chain boundaries.",
       "question": "Why might imported seasonal food have lower impact than locally heated greenhouse produce?",
       "answer": "Production energy and method can outweigh transport; actual lifecycle evidence is needed."
+    },
+    {
+      "period": 66,
+      "explanation": "Food availability concerns supply, access concerns affordability and distribution, utilisation concerns diet quality and health, and stability concerns reliability through time. Adequate national calories do not guarantee household nutrition. Malnutrition includes deficiencies and imbalances, not only hunger. Storage, waste, trade, income, conflict, health and policy interact. Evaluate interventions with nutritional and social outcomes.",
+      "question": "Explain how malnutrition can persist despite sufficient national output.",
+      "answer": "Unequal access, poverty, poor diet diversity, sanitation or unstable distribution can prevent adequate nutrition."
+    },
+    {
+      "period": 67,
+      "explanation": "Natural capital describes environmental stocks that generate benefits over time. Ecosystem-service accounts can record physical quantities and monetary estimates; replacement costs, revealed preferences and stated preferences use different assumptions. Non-use values may include existence or bequest value. Monetary aggregation can omit rights, intrinsic value or ecological thresholds; avoid double counting intermediate and final services.",
+      "question": "Why might market land price understate a wetland’s social value?",
+      "answer": "Flood regulation, habitat, recreation and non-use benefits may be unpriced; monetary estimates still have uncertainty and distributional limitations."
     },
     {
       "period": 68,
@@ -2318,6 +2474,12 @@
       "answer": "Reduced materials and other sinks consumed oxygen before net accumulation."
     },
     {
+      "period": 71,
+      "explanation": "Direct observations include instrument records of temperature, atmospheric composition and ocean conditions. Proxies such as ice-core isotopes, tree rings and sediments infer past conditions from relationships requiring calibration and dating. Different records have distinct spatial and temporal coverage. Combining independent evidence strengthens attribution and reconstruction; a short local trend cannot by itself establish global change.",
+      "question": "Explain why instrumental and proxy records are complementary.",
+      "answer": "Instruments measure recent conditions directly; proxies extend past context with calibration and dating uncertainties."
+    },
+    {
       "period": 72,
       "explanation": "Models numerically represent physical interactions. Hindcasts assess historical performance using historical forcings, not guarantee future precision. Scenarios differ in socioeconomic and emission assumptions; ensembles characterise structural, initial-condition and scenario uncertainty.",
       "question": "Distinguish projection from inevitable prediction.",
@@ -2330,10 +2492,40 @@
       "answer": "Mechanism alone does not determine threshold, time or competing processes."
     },
     {
+      "period": 74,
+      "explanation": "Climate responsibility can be assessed through cumulative, current, territorial, consumption-based or per-capita emissions; each answers a different question. Vulnerability depends on exposure, sensitivity and adaptive capacity. Historical emissions help assess contributions to warming, but financing decisions may also consider capabilities and needs. Compare explicit fairness principles and matched data.",
+      "question": "Why might a highly exposed country have low historical responsibility?",
+      "answer": "It may have contributed little cumulative emissions yet face hazards and limited adaptive capacity; responsibility and vulnerability are distinct."
+    },
+    {
+      "period": 75,
+      "explanation": "Climate policy operates through standards, taxes, emissions trading, finance, infrastructure, information and international cooperation. The Paris Agreement relies on nationally determined contributions and transparency processes; domestic implementation and investment affect actual reductions. Compare policy coverage, enforcement, distributional outcomes and measured emissions, not target announcements alone.",
+      "question": "Compare a carbon price with an efficiency standard.",
+      "answer": "Pricing changes the marginal cost of emissions; a standard sets a minimum requirement. Both depend on design, enforcement and feasible alternatives."
+    },
+    {
+      "period": 76,
+      "explanation": "Emissions scenarios describe alternative futures under specified demographic, technological, economic and policy assumptions. Climate projections are model outcomes conditional on those pathways. Compare like variables, baseline periods and uncertainty ranges; scenario labels are not probabilities of occurrence. Differences between near-term and long-term trajectories reflect emissions and system response.",
+      "question": "Why can two credible projections differ for 2100?",
+      "answer": "They may use different emissions pathways, model structures or assumptions. Conditional projections are not incompatible forecasts of a fixed future."
+    },
+    {
+      "period": 77,
+      "explanation": "Mitigation changes greenhouse-gas sources or sinks through efficiency, demand changes, electrification, low-carbon generation, land management or removal. Technology performance must be assessed across lifecycle boundaries and implementation constraints. Electricity mix, infrastructure, cost, behaviour and rebound influence realised savings. Avoid treating avoided emissions and carbon removal as identical.",
+      "question": "Why might electrifying buses reduce local emissions but yield different global climate benefits in different grids?",
+      "answer": "Direct combustion emissions decline; electricity generation and vehicle production determine lifecycle changes."
+    },
+    {
       "period": 78,
       "explanation": "Carbon dioxide removal aims to reduce atmospheric CO₂ through net durable removal. Solar radiation modification aims to alter absorbed solar energy without directly lowering atmospheric carbon concentration. It therefore does not directly address ocean acidification, and introduces governance, uneven impact and termination risks. Compare these with emissions mitigation.",
       "question": "Distinguish carbon removal and solar modification in a system diagram.",
       "answer": "CDR intervenes in carbon stocks/flows; SRM intervenes in incoming/reflected energy."
+    },
+    {
+      "period": 79,
+      "explanation": "Climate mitigation has collective benefits while costs and incentives may differ across households, companies and countries. Free-riding, limited finance and institutional trust can affect participation. Stakeholders have different values and capacities; a just transition considers affordability, employment, recognition and procedural fairness. Compare measures for ecological effectiveness and distribution.",
+      "question": "Suggest a policy addressing household concerns about a carbon charge.",
+      "answer": "Return revenue or provide targeted support and affordable low-carbon alternatives; retain incentives while reducing unequal burdens."
     },
     {
       "period": 80,
@@ -2342,16 +2534,76 @@
       "answer": "Cl and ClO cancel; O₃ + O → 2O₂."
     },
     {
+      "period": 81,
+      "explanation": "The polar stratospheric vortex limits mixing during winter. Very low temperatures permit polar stratospheric clouds on whose surfaces relatively inactive chlorine reservoirs can be converted into reactive forms. Returning sunlight initiates reactions and rapid catalytic ozone loss; bromine contributes too. Temperature, circulation and halogen abundance explain seasonal and regional variation.",
+      "question": "Why is Antarctic ozone depletion especially severe in spring?",
+      "answer": "Winter cold activates halogens on cloud surfaces; spring sunlight initiates catalytic destruction in relatively isolated air."
+    },
+    {
       "period": 82,
       "explanation": "Ozone-depletion and global warming potentials differ. CFCs contain chlorine that can reach stratosphere; HFCs generally lack chlorine/bromine but some have high climate forcing. Kigali addresses HFC phasedown. Cooling decisions require leakage, efficiency, safety and lifecycle emissions.",
       "question": "Why not focus solely on refrigerant change?",
       "answer": "Indirect electricity emissions and safety also matter."
     },
     {
+      "period": 83,
+      "explanation": "Legal instruments set enforceable restrictions, rights or liability; economic instruments change costs and benefits. Standards may protect thresholds where damage is difficult to price, while a tax or trading system can provide flexibility. Neither instrument works without adequate monitoring and governance. Compare ecological outcomes, distributional burdens, administrative capacity and uncertainty.",
+      "question": "Evaluate combining a discharge limit with a pollution charge.",
+      "answer": "A limit protects against excessive discharge while a charge incentivises reductions below it; calibration and compliance remain necessary."
+    },
+    {
+      "period": 84,
+      "explanation": "GDP aggregates monetary value added, not all welfare or environmental impacts. Supply and demand models explain how changes in costs, prices and preferences affect quantities; externalities can separate private from social costs. Taxes, subsidies, permits or standards can change behaviour, but effects depend on elasticity, information and enforcement. Use physical environmental indicators alongside economic measures.",
+      "question": "How can a pollution tax change a supply curve in a simple model?",
+      "answer": "Raising marginal private production cost shifts supply upward, generally raising price and reducing quantity, all else equal."
+    },
+    {
+      "period": 85,
+      "explanation": "Environmental justice includes distribution of environmental benefits and burdens, meaningful participation and recognition of affected groups. Intergenerational responsibility considers impacts on future people and ecosystems, including persistent pollution, resource depletion and irreversible loss. Fairness can conflict with short-term economic returns; evaluate alternatives with long-term outcomes and affected stakeholders.",
+      "question": "Why is equal access to consultation not sufficient to guarantee justice?",
+      "answer": "Different groups may face unequal exposure, resources, recognition and ability to influence decisions; outcomes and remedies also matter."
+    },
+    {
+      "period": 86,
+      "explanation": "Natural-capital policies include protected areas, regulation, environmental taxes, subsidy reform and payments for ecosystem services. Their mechanisms differ: limits restrict activities while incentives change private benefits or costs. Payment schemes require clear outcomes, additionality, verification, permanence and equitable tenure arrangements. Use physical ecological measures alongside economic costs and benefits.",
+      "question": "Why might a payment scheme fail even if all participants receive payment?",
+      "answer": "Actions may have happened anyway, outcomes may be unverified, or pressure may shift outside the scheme."
+    },
+    {
+      "period": 87,
+      "explanation": "The Sustainable Development Goals connect social, economic and environmental priorities. Resource policy can create synergies, such as efficiency improving affordability and reducing extraction, or trade-offs, such as mineral demand for energy technologies. Evaluate specific indicators, baselines, distribution and lifecycle boundaries; progress on one target does not certify the whole system.",
+      "question": "Give a possible SDG trade-off from renewable-energy expansion.",
+      "answer": "Clean energy access may improve while mining pressures water, habitat or labour conditions; safeguards and monitoring are necessary."
+    },
+    {
+      "period": 88,
+      "explanation": "Environmental impact assessment uses baseline evidence, alternatives, predicted impacts, mitigation and monitoring to inform decisions before or during development approval. The mitigation hierarchy emphasises avoiding, minimising and restoring impacts before considering compensation where appropriate. Models and expert judgement have uncertainties; cumulative effects and affected groups should be considered. Approval is not proof of zero impact.",
+      "question": "Why is baseline data essential for EIA?",
+      "answer": "It establishes existing conditions and variability, helping predict changes and compare post-development monitoring against a reference."
+    },
+    {
+      "period": 89,
+      "explanation": "Public participation can reveal local conditions, cultural values, distributional impacts and alternative designs not captured by initial studies. Effective consultation needs accessible information, sufficient time, representation and a transparent response to comments. Formal participation is not automatically meaningful influence. Compare actual legal procedures and documented decisions.",
+      "question": "Explain one way early consultation can improve environmental outcomes.",
+      "answer": "It can identify sensitive habitat or community uses before design is fixed, enabling avoidance or alternative routing."
+    },
+    {
+      "period": 90,
+      "explanation": "Renewability concerns the ability of a stock to regenerate over relevant timescales; sustainability depends on extraction, regeneration, ecological functions and uncertainty. If removals exceed replenishment the stock declines, but even apparently balanced harvest can harm age structure, habitat or biodiversity. Monitoring, buffers and adaptive management help account for variability.",
+      "question": "Forest growth 20 units/year, harvest 30. Calculate net annual change.",
+      "answer": "−10 units/year in the simplified balance. Other losses and ecological thresholds are not included."
+    },
+    {
       "period": 91,
       "explanation": "Resource security depends on availability, affordability, access and supply reliability. Concentrated suppliers, infrastructure disruptions and geopolitics create exposure; diversification, reuse, substitution and demand reduction can reduce some risks. Diversification may shift environmental burdens or leave shared hazards unchanged.",
       "question": "Evaluate relying on several suppliers instead of one.",
       "answer": "Reduces concentration risk, but cost, common disruptions, quality and environmental impacts remain."
+    },
+    {
+      "period": 92,
+      "explanation": "A geological resource is broader than an economically and technically recoverable reserve. Reserve estimates can rise through exploration, price change, technology or reclassification even during extraction; this does not create new geological material. Energy security depends on affordability, accessibility, infrastructure and reliability, not only reserve volume. Compare energy efficiency, diversified supply and substitution.",
+      "question": "Explain why rising reported reserves can coexist with depletion.",
+      "answer": "Existing resources may become economically recoverable while extraction reduces the total geological stock."
     },
     {
       "period": 93,
@@ -2366,10 +2618,28 @@
       "answer": "It stores previously generated energy and loses some through conversion; supply must come from another source."
     },
     {
+      "period": 95,
+      "explanation": "Energy decisions should compare lifecycle emissions, reliability, affordability, resource supply, infrastructure, safety, waste, land and distribution. Renewables vary geographically and temporally; storage and demand management can support balancing, while nuclear generation offers low operational emissions with fuel-cycle and long-term constraints. No technology is universally optimal; use a portfolio and local evidence.",
+      "question": "Why might a region combine renewable generation, storage and demand management?",
+      "answer": "They address complementary variability and demand problems, subject to cost, duration, losses and grid conditions."
+    },
+    {
       "period": 96,
       "explanation": "Relative decoupling: impact grows more slowly than GDP; absolute: impact falls during GDP growth. Match boundaries and periods. Territorial accounts locate emissions at production; consumption accounts attribute embodied emissions to demand. Outsourcing and rebound complicate conclusions.",
       "question": "GDP +20%, territorial −5%, consumption +3%. Classify.",
       "answer": "Territorial absolute; consumption relative; no proof of overall sustainability."
+    },
+    {
+      "period": 97,
+      "explanation": "Environmental economics often uses valuation and incentives to improve decisions where environmental effects are unpriced. Ecological economics emphasises the economy’s dependence on finite biophysical systems, scale and potentially non-substitutable natural capital. Monetary estimates may make benefits visible but cannot alone guarantee ecological thresholds or justice. Compare physical accounts, ecosystem function, social outcomes and valuation assumptions.",
+      "question": "Explain why pricing an ecosystem service does not guarantee sustainability.",
+      "answer": "Prices may omit thresholds, rights, uncertainty and non-substitutable functions; management also needs ecological limits and monitoring."
+    },
+    {
+      "period": 98,
+      "explanation": "An appeal to nature treats naturalness as sufficient evidence that an action is morally desirable. This inference is unreliable: natural processes may harm and designed interventions may benefit. Ethical conclusions require justified values, evidence and consideration of consequences, duties or virtues. Evaluate the particular intervention, alternatives and affected entities rather than a natural/artificial label.",
+      "question": "Why does an artificial wetland restoration not become unethical simply because it is artificial?",
+      "answer": "Ethical evaluation depends on outcomes, rights, responsibilities and evidence, not naturalness alone."
     },
     {
       "period": 99,
@@ -2378,10 +2648,22 @@
       "answer": "Circular redesign can reduce virgin demand; degrowth focuses on reducing excessive aggregate throughput and equitable social outcomes."
     },
     {
+      "period": 100,
+      "explanation": "Population projections combine assumptions about fertility, mortality and migration with age structure. More people can increase aggregate resource demand, but per-capita consumption, technology, distribution and governance determine actual environmental pressure. Projection ranges should be compared with planning horizons and uncertainty; demographic change alone is not a complete explanation of sustainability.",
+      "question": "Why can a smaller affluent population create greater pressure than a larger low-consuming one?",
+      "answer": "Per-capita resource use and production impacts differ; population size is only one part of total demand."
+    },
+    {
       "period": 101,
       "explanation": "Age dependency ratio = (0–14 + 65+)/15–64 × 100. It measures age structure, not employment. Large cohorts entering reproductive ages can sustain many births despite lower fertility; migration and mortality also change age structure.",
       "question": "25 young, 60 working-age, 15 older. Ratio?",
       "answer": "66.7 per 100 working-age people."
+    },
+    {
+      "period": 102,
+      "explanation": "Environmental migration can be temporary or permanent, voluntary or constrained, internal or international. Climate hazards interact with income, livelihood, networks, conflict and policy. Some households relocate, others adapt locally, and others lack resources to move. Attribution requires evidence of multiple drivers and exposure; avoid assuming every displaced person moves solely because of climate change.",
+      "question": "Explain why households exposed to the same flood may respond differently.",
+      "answer": "Resources, housing tenure, insurance, employment, networks and vulnerability differ; some can relocate while others remain or adapt."
     },
     {
       "period": 103,
@@ -2406,6 +2688,18 @@
       "explanation": "A temperature inversion has warmer air above cooler surface air, suppressing vertical mixing under stable conditions. Weak winds and enclosed topography can concentrate pollutants. Sunlight and precursor chemistry influence secondary ozone production; not every high-pollution episode is a photochemical smog event.",
       "question": "Why may a valley experience elevated pollution on a calm morning?",
       "answer": "Reduced vertical and horizontal dispersion allows emissions to accumulate near the surface."
+    },
+    {
+      "period": 107,
+      "explanation": "Tropospheric ozone can irritate respiratory systems and affect susceptible people; it can also damage vegetation and reduce crop productivity. Social costs include healthcare, lost work and crop losses, while distribution depends on exposure, occupation, age, health and access to services. Concentration data alone do not measure exposure or full damage. Consider prevention and targeted protection.",
+      "question": "Why can two communities with equal ambient ozone have different health burdens?",
+      "answer": "Outdoor activity, health vulnerability, housing and access to healthcare differ, changing exposure and consequences."
+    },
+    {
+      "period": 108,
+      "explanation": "Integrated HL evaluation combines scientific mechanisms and evidence with relevant legal, economic and ethical lenses. Law tests enforceable obligations, jurisdiction and remedies; economics analyses incentives, costs and distribution; ethics examines standing, duties, welfare and justice. Lenses may overlap but should answer distinct parts of an argument. A justified judgement identifies criteria, limitations and conditions for action rather than listing perspectives.",
+      "question": "Evaluate a proposed coastal development using all three lenses without repeating the same argument.",
+      "answer": "Law: permit duties and enforcement; economics: external habitat and livelihood costs; ethics: rights, intrinsic value and distribution. Compare alternatives and give a conditional judgement."
     }
   ],
   "labExtras": {
