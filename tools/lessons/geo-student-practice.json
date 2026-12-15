@@ -1,0 +1,631 @@
+{
+  "schema": 1,
+  "scope": "Original student practice and synthetic research exercises. Topic essay prompts are unofficial IB-style practice; indicative plans are not markschemes. EE guidance is for May 2027 onwards; IA follows Geography first assessment 2019.",
+  "topics": [
+    {
+      "id": "g-a",
+      "title": "Freshwater",
+      "summary": "Drainage basins transfer water and sediment; rainfall, infiltration and land use govern discharge. Water security requires sufficient, safe, affordable and reliable water, not merely high rainfall.",
+      "terms": [
+        "Hydrograph",
+        "Infiltration",
+        "Eutrophication",
+        "Integrated basin management"
+      ],
+      "cases": [
+        "hk-happy-valley-storage",
+        "room-for-river-nl"
+      ],
+      "comparison": "Compare temporary storage in a dense city with floodplain restoration at river-basin scale. What is each strategy designed to change?",
+      "judgement": "Storage is valuable where land is constrained; floodplain reconnection can reduce water levels while providing space for nature. Compare actual flood magnitudes and residual risk, rather than assuming capacity proves success.",
+      "questions": [
+        {
+          "prompt": "Why may urbanisation shorten a river's lag time?",
+          "answer": "Impermeable surfaces and drains reduce infiltration and transfer runoff rapidly to the channel."
+        },
+        {
+          "prompt": "Explain how fertiliser use can reduce dissolved oxygen.",
+          "answer": "Nutrients stimulate algal growth; decomposition consumes dissolved oxygen and can cause hypoxia."
+        },
+        {
+          "prompt": "Distinguish physical and economic water scarcity.",
+          "answer": "Physical scarcity reflects insufficient available water; economic scarcity reflects inadequate investment, infrastructure or access despite potential resources."
+        }
+      ],
+      "essay": {
+        "prompt": "Evaluate the effectiveness of contrasting approaches to managing freshwater flood risk. [10]",
+        "plan": "Compare structural storage and space-for-water strategies; use named evidence, scale, cost, stakeholders, residual risk and a contextual judgement."
+      }
+    },
+    {
+      "id": "g-b",
+      "title": "Oceans and coastal margins",
+      "summary": "Ocean circulation connects heat, nutrients and climate. Coastal landforms reflect sediment budgets, wave energy and geology; management creates trade-offs across sediment cells and stakeholders.",
+      "terms": [
+        "Longshore drift",
+        "Storm surge",
+        "Sediment budget",
+        "Exclusive economic zone"
+      ],
+      "cases": [
+        "gbr-zoning-outcomes",
+        "hk-mangroves-2026"
+      ],
+      "comparison": "Compare fisheries restrictions on a coral reef with conservation of intertidal mangrove habitat.",
+      "judgement": "No-take zones target extraction pressures while mangrove protection maintains habitat and tidal processes. Use measured ecological outcomes rather than protected area alone.",
+      "questions": [
+        {
+          "prompt": "Explain how longshore drift transports sediment.",
+          "answer": "Oblique swash carries sediment up the beach at an angle; backwash moves downslope under gravity, creating net alongshore transfer."
+        },
+        {
+          "prompt": "How can coastal engineering increase erosion elsewhere?",
+          "answer": "Structures that trap sediment may reduce down-drift supply, leaving beaches with a negative sediment budget."
+        },
+        {
+          "prompt": "Why can El Niño affect fisheries off western South America?",
+          "answer": "Weaker upwelling may reduce nutrient supply to surface waters and lower productivity, affecting fish availability."
+        }
+      ],
+      "essay": {
+        "prompt": "Examine the challenges of managing coastal ecosystems sustainably. [10]",
+        "plan": "Compare reef and mangrove management; evaluate local use, ecological connectivity, monitoring and climate pressures."
+      }
+    },
+    {
+      "id": "g-c",
+      "title": "Extreme environments",
+      "summary": "Cold and arid environments create distinctive constraints on settlement, transport and production. Economic opportunities depend on technology, global demand and unequal access to resources.",
+      "terms": [
+        "Permafrost",
+        "Aridity",
+        "Desertification",
+        "Resource nationalism"
+      ],
+      "cases": [
+        "diavik-mining-2026",
+        "atacama-lithium"
+      ],
+      "comparison": "Compare extraction constraints and community concerns at a cold-region diamond mine and an arid lithium-producing salar.",
+      "judgement": "Global commodity demand supports extraction but closure costs, water availability and community rights differ. Operator data need independent corroboration.",
+      "questions": [
+        {
+          "prompt": "Distinguish aridity from desertification.",
+          "answer": "Aridity is a long-term climatic moisture deficit; desertification is land degradation in drylands caused by interacting human and climatic factors."
+        },
+        {
+          "prompt": "Explain why thawing permafrost can damage infrastructure.",
+          "answer": "Loss of ground ice can cause differential settlement and instability beneath roads, pipelines and buildings."
+        },
+        {
+          "prompt": "How does irrigation cause salinisation?",
+          "answer": "Evaporation concentrates dissolved salts; insufficient drainage allows salts to accumulate in the root zone."
+        }
+      ],
+      "essay": {
+        "prompt": "Evaluate the opportunities and constraints of resource development in extreme environments. [10]",
+        "plan": "Contrast cold and arid extraction, local employment and environmental costs, then assess whose benefits persist over time."
+      }
+    },
+    {
+      "id": "g-d",
+      "title": "Geophysical hazards",
+      "summary": "A hazard's physical characteristics interact with exposure, vulnerability and response capacity. Magnitude alone cannot explain disaster impacts.",
+      "terms": [
+        "Exposure",
+        "Vulnerability",
+        "Secondary hazard",
+        "Resilience"
+      ],
+      "cases": [
+        "kilauea-2018",
+        "tonga-damage-recovery"
+      ],
+      "comparison": "Compare a hotspot eruption and submarine subduction-related eruption. Separate physical hazards from human consequences.",
+      "judgement": "Different hazard footprints and secondary hazards affect the kinds of preparation needed. Damage totals are not equivalent to vulnerability; compare exposed populations and reporting definitions.",
+      "questions": [
+        {
+          "prompt": "Why do earthquakes of similar magnitude have different human impacts?",
+          "answer": "Depth, shaking, local geology, population exposure, building quality and preparedness differ."
+        },
+        {
+          "prompt": "Explain a secondary volcanic hazard.",
+          "answer": "An eruption may melt ice or mix ash with water, generating lahars that travel down valleys beyond the vent."
+        },
+        {
+          "prompt": "Distinguish hazard prediction and preparedness.",
+          "answer": "Prediction estimates future event occurrence; preparedness develops warning, evacuation, infrastructure and response capacity despite uncertainty."
+        }
+      ],
+      "essay": {
+        "prompt": "Discuss the relative importance of physical and human factors in shaping geophysical disaster impacts. [10]",
+        "plan": "Compare event characteristics, exposure and vulnerability; evaluate preparedness and evidence comparability before reaching a judgement."
+      }
+    },
+    {
+      "id": "g-e",
+      "title": "Leisure, tourism and sport",
+      "summary": "Leisure flows link origin markets to destinations; accessibility, income, cultural preferences and infrastructure influence participation. Benefits depend on local retention and management of external costs.",
+      "terms": [
+        "Carrying capacity",
+        "Leakage",
+        "Sphere of influence",
+        "Seasonality"
+      ],
+      "cases": [
+        "paris-2024-legacy",
+        "akagera-tourism-sharing"
+      ],
+      "comparison": "Compare the distribution of economic benefits from a mega-event and a conservation tourism programme.",
+      "judgement": "Revenue or visitor spending does not establish net benefit. Compare public expenditure, local access, distribution, opportunity cost and environmental legacy.",
+      "questions": [
+        {
+          "prompt": "Explain why tourism leakage reduces local economic benefits.",
+          "answer": "Revenue leaves the destination through imported goods, overseas ownership or profit repatriation."
+        },
+        {
+          "prompt": "Why does accessibility affect a sports venue's sphere of influence?",
+          "answer": "Travel time, transport costs and connections influence how far participants and spectators can realistically travel."
+        },
+        {
+          "prompt": "Distinguish physical and social carrying capacity.",
+          "answer": "Physical capacity concerns space and infrastructure limits; social capacity concerns visitor or resident tolerance of crowding and disruption."
+        }
+      ],
+      "essay": {
+        "prompt": "Evaluate the contribution of tourism and sporting events to sustainable development. [10]",
+        "plan": "Use contrasting scales and distinguish direct revenue, leakage, resident costs and long-term outcomes."
+      }
+    },
+    {
+      "id": "g-f",
+      "title": "Food and health",
+      "summary": "Food security involves availability, access, utilisation and stability. Disease diffusion reflects transmission pathways, mobility, environmental conditions and healthcare inequality.",
+      "terms": [
+        "Food security",
+        "Nutrition transition",
+        "Vector",
+        "Epidemiological transition"
+      ],
+      "cases": [
+        "ghana-malaria-vaccine",
+        "yemen-cholera-2025"
+      ],
+      "comparison": "Compare transmission pathways and the intervention priorities of malaria and cholera.",
+      "judgement": "Vaccination, vector control and treatment complement one another for malaria; cholera requires safe water, sanitation and treatment. National case counts cannot be compared directly without denominators and surveillance context.",
+      "questions": [
+        {
+          "prompt": "Why can famine occur despite food availability elsewhere?",
+          "answer": "Loss of purchasing power, disrupted markets, conflict and restricted access can prevent households obtaining sufficient food."
+        },
+        {
+          "prompt": "Explain one environmental influence on malaria transmission.",
+          "answer": "Temperature and rainfall can affect mosquito survival and breeding habitat, modifying transmission risk alongside human controls."
+        },
+        {
+          "prompt": "Distinguish incidence and prevalence.",
+          "answer": "Incidence counts new cases over a period relative to the population at risk; prevalence describes existing cases at a specified time or period."
+        }
+      ],
+      "essay": {
+        "prompt": "Evaluate strategies for improving food security or health in contrasting places. [10]",
+        "plan": "Select a coherent food or health focus, compare named interventions, identify access inequalities and assess evidence of outcomes."
+      }
+    },
+    {
+      "id": "g-g",
+      "title": "Urban environments",
+      "summary": "Cities concentrate population, services and economic activity but also create unequal access, pollution and infrastructure pressures. Urban change reflects land value, planning and mobility.",
+      "terms": [
+        "Urban heat island",
+        "Gentrification",
+        "Urban resilience",
+        "Ecological footprint"
+      ],
+      "cases": [
+        "london-ulez-2024",
+        "singapore-kallang-park"
+      ],
+      "comparison": "Compare regulation of road emissions with multifunctional green-blue infrastructure as urban sustainability strategies.",
+      "judgement": "The policies address different environmental risks. Evaluate success against their own objectives, distributional outcomes and trade-offs, not a single unsupported sustainability ranking.",
+      "questions": [
+        {
+          "prompt": "Explain the urban heat island.",
+          "answer": "Heat-absorbing built surfaces, reduced evapotranspiration, restricted ventilation and waste heat can increase urban air temperature relative to surrounding areas."
+        },
+        {
+          "prompt": "Explain one consequence of gentrification.",
+          "answer": "Higher land values and rents can displace lower-income residents or businesses, even while investment improves some services."
+        },
+        {
+          "prompt": "Why can congestion pricing redistribute rather than eliminate traffic?",
+          "answer": "Drivers may shift routes or times instead of switching mode; total network flows and travel times need monitoring."
+        }
+      ],
+      "essay": {
+        "prompt": "Evaluate the effectiveness of strategies for making cities more sustainable and resilient. [10]",
+        "plan": "Compare specific objectives, mechanisms, social equity, outcomes and limitations across named cities."
+      }
+    },
+    {
+      "id": "g-pop",
+      "title": "Changing population",
+      "summary": "Population distribution reflects physical conditions, economic opportunity and historical development. Demographic change combines fertility, mortality and migration and changes age structure over time.",
+      "terms": [
+        "Natural increase",
+        "Dependency ratio",
+        "Population momentum",
+        "Demographic dividend"
+      ],
+      "cases": [
+        "japan-ageing-2024",
+        "niger-demography-2024"
+      ],
+      "comparison": "Compare population ageing and youthful demographic structure. Which services and policy priorities differ?",
+      "judgement": "Japan's ageing and Niger's youthful population create contrasting demands; adolescent fertility and share aged 65+ are different indicators. Use equivalent series for direct numerical comparisons.",
+      "questions": [
+        {
+          "prompt": "Distinguish natural increase from population change.",
+          "answer": "Natural increase is births minus deaths; total change also includes net migration."
+        },
+        {
+          "prompt": "Why may fertility decline not immediately halt growth?",
+          "answer": "Large cohorts entering reproductive ages can produce many births even when births per woman decline."
+        },
+        {
+          "prompt": "Why is a demographic dividend conditional?",
+          "answer": "A larger working-age share is a potential economic advantage only if jobs, education, health and productive investment are available."
+        }
+      ],
+      "essay": {
+        "prompt": "Discuss the consequences of contrasting demographic change for countries at different levels of development. [10]",
+        "plan": "Compare age structure, service demand, employment and spatial inequalities; assess policy capacity and changing conditions."
+      }
+    },
+    {
+      "id": "g-climate",
+      "title": "Global climate",
+      "summary": "Climate change alters energy flows and interconnected Earth systems. Vulnerability depends on exposure, sensitivity and adaptive capacity; mitigation and adaptation address different parts of climate risk.",
+      "terms": [
+        "Albedo",
+        "Radiative forcing",
+        "Positive feedback",
+        "Adaptive capacity"
+      ],
+      "cases": [
+        "bangladesh-evacuation-amphan",
+        "nyc-heat-vulnerability-2026"
+      ],
+      "comparison": "Compare the ways coastal cyclone preparedness and urban heat vulnerability influence climate risk.",
+      "judgement": "Different hazards and metrics prevent a direct risk ranking; compare access to warnings, shelter or cooling and social vulnerability.",
+      "questions": [
+        {
+          "prompt": "Explain the ice–albedo feedback.",
+          "answer": "Ice loss reduces reflection, increases absorbed shortwave radiation and can reinforce warming and further ice loss."
+        },
+        {
+          "prompt": "How can volcanic aerosols temporarily cool the surface?",
+          "answer": "Reflective stratospheric aerosols reduce incoming solar energy reaching the surface, increasing reflection."
+        },
+        {
+          "prompt": "Distinguish mitigation from adaptation.",
+          "answer": "Mitigation reduces emissions or increases sinks; adaptation reduces exposure or vulnerability to actual or expected impacts."
+        }
+      ],
+      "essay": {
+        "prompt": "Evaluate the effectiveness of strategies for reducing vulnerability to climate change. [10]",
+        "plan": "Compare adaptation at different scales and for different groups, distinguish mitigation, and judge evidence of risk reduction."
+      }
+    },
+    {
+      "id": "g-res",
+      "title": "Global resource consumption and security",
+      "summary": "Resource demand changes with population, income and consumption. Water, energy and food systems are interconnected; stewardship requires evaluating access, ecological limits and externalised impacts.",
+      "terms": [
+        "Water–food–energy nexus",
+        "Embedded water",
+        "Circular economy",
+        "Ecological footprint"
+      ],
+      "cases": [
+        "jordan-singapore-water-security",
+        "uk-electricity-decarbonisation"
+      ],
+      "comparison": "Compare supply diversification and decarbonisation as approaches to resource security.",
+      "judgement": "Both involve technology, infrastructure and governance. Reliable access, affordability and environmental effects may conflict; do not treat capacity or a single national indicator as total security.",
+      "questions": [
+        {
+          "prompt": "Explain one water–energy nexus interaction.",
+          "answer": "Desalination needs energy, while some power generation needs water for cooling; scarcity in one system may constrain the other."
+        },
+        {
+          "prompt": "Distinguish a circular economy from recycling alone.",
+          "answer": "A circular economy prioritises design, repair, reuse and material recovery across product life cycles; recycling is one component."
+        },
+        {
+          "prompt": "Why can a national ecological footprint externalise impacts?",
+          "answer": "Imported goods embody land, energy and water use in producing regions, so consumption effects extend beyond national borders."
+        }
+      ],
+      "essay": {
+        "prompt": "To what extent can technological innovation improve resource security sustainably? [10]",
+        "plan": "Assess water reuse, clean energy and demand management; weigh affordability, ecological impacts, energy dependence and governance."
+      }
+    },
+    {
+      "id": "g-power",
+      "title": "Power, places and networks",
+      "summary": "HL: global interactions depend on uneven influence, flows and connectivity. Trade, finance, migration, transport and data networks create interdependence and unequal value capture.",
+      "terms": [
+        "TNC",
+        "FDI",
+        "Globalisation",
+        "Network hub"
+      ],
+      "cases": [
+        "ev-supply-concentration-2025",
+        "india-diaspora"
+      ],
+      "comparison": "Compare a concentrated production network and a transnational migration network.",
+      "judgement": "Both connect places but use different forms of power and value transfer. Industry market shares do not establish individual company strategies.",
+      "questions": [
+        {
+          "prompt": "Distinguish FDI from portfolio investment.",
+          "answer": "FDI involves a lasting ownership interest and influence in overseas operations; portfolio investment usually purchases financial assets without management control."
+        },
+        {
+          "prompt": "Why do TNCs fragment supply chains geographically?",
+          "answer": "They combine labour, skills, infrastructure, markets and policy advantages across locations."
+        },
+        {
+          "prompt": "How can transport improvements alter global interactions?",
+          "answer": "Lower costs and travel times enable greater flows but may concentrate activity in well-connected hubs."
+        }
+      ],
+      "essay": {
+        "prompt": "Evaluate the extent to which global networks create unequal power relations. [16]",
+        "plan": "Build a Paper 3(b) argument across production, migration and governance; compare scales, counterarguments and conditions; sustain a judgement."
+      }
+    },
+    {
+      "id": "g-dev",
+      "title": "Human development and diversity",
+      "summary": "HL: development extends beyond income to capabilities, rights and participation. Global flows reshape culture, identity and opportunities; benefits and resistance vary within places.",
+      "terms": [
+        "HDI",
+        "Affirmative action",
+        "Diaspora",
+        "Glocalisation"
+      ],
+      "cases": [
+        "rwanda-representation",
+        "india-diaspora"
+      ],
+      "comparison": "Compare political representation and migrant cultural networks as distinct dimensions of global development and diversity.",
+      "judgement": "Representation is one dimension of empowerment; migrant stocks are not direct evidence of cultural change. Evaluate meaningful participation and documented cultural practices separately.",
+      "questions": [
+        {
+          "prompt": "Why can HDI conceal inequality?",
+          "answer": "National averages conceal variation by gender, income, region or group; the index aggregates selected dimensions rather than all capabilities."
+        },
+        {
+          "prompt": "Distinguish cultural homogenisation and glocalisation.",
+          "answer": "Homogenisation is increasing similarity; glocalisation involves adapting global influences to local contexts."
+        },
+        {
+          "prompt": "How can affirmative action address development gaps?",
+          "answer": "Targeted access or representation measures can reduce institutional barriers, but meaningful outcomes depend on implementation and wider conditions."
+        }
+      ],
+      "essay": {
+        "prompt": "Discuss the extent to which global interactions promote human development and cultural diversity. [16]",
+        "plan": "Compare enabling opportunities, unequal access and resistance; integrate named cases at multiple scales and evaluate limitations."
+      }
+    },
+    {
+      "id": "g-risk",
+      "title": "Global risks and resilience",
+      "summary": "HL: global networks transmit shocks and pollution across borders. Resilience may involve diversification, cooperation and local capacity, but risk reduction can transfer costs to others.",
+      "terms": [
+        "Supply-chain risk",
+        "Transboundary pollution",
+        "Reshoring",
+        "Civil society"
+      ],
+      "cases": [
+        "unece-acid-pollution",
+        "msf-sudan-action"
+      ],
+      "comparison": "Compare multilateral pollution governance with cross-border humanitarian action.",
+      "judgement": "Formal agreements coordinate emission controls; humanitarian networks mobilise resources and expertise. Their success depends on implementation, access and accountability, not merely existence.",
+      "questions": [
+        {
+          "prompt": "How can a concentrated supply chain amplify risk?",
+          "answer": "Failure at a critical supplier or transport node can disrupt many downstream firms with few substitutes."
+        },
+        {
+          "prompt": "Why is transboundary pollution difficult to manage nationally?",
+          "answer": "Pollutants cross borders; affected places may have limited power over sources in other jurisdictions."
+        },
+        {
+          "prompt": "How might reshoring both reduce and create risk?",
+          "answer": "It can reduce dependence on distant suppliers but concentrate production domestically, raise costs or shift environmental pressures."
+        }
+      ],
+      "essay": {
+        "prompt": "Evaluate the effectiveness of different responses to the risks associated with global interactions. [16]",
+        "plan": "Compare state, business and civil society responses; consider scale, distribution, unintended effects and long-term resilience."
+      }
+    }
+  ],
+  "workshops": [
+    {
+      "id": "ee-spatial",
+      "kind": "ee",
+      "title": "Make the question geographical",
+      "stimulus": "A broad question: 'Is Hong Kong sustainable?' A hypothetical narrower question: 'How does access to public green space vary between two defined neighbourhoods using a specified accessibility measure?'",
+      "task": "Identify the spatial unit, variable, comparison and feasible evidence; draft your own distinct question for supervisor discussion.",
+      "guidance": "The narrower version identifies a relationship or spatial pattern, but still needs named boundaries, a defensible access metric and a feasible source plan. Avoid treating the example as an approved research title.",
+      "check": [
+        "Clear spatial relationship",
+        "Manageable scope",
+        "Geographical theory",
+        "Independent research"
+      ]
+    },
+    {
+      "id": "ee-sources",
+      "kind": "ee",
+      "title": "Compare sources before choosing a method",
+      "stimulus": "A government transport map shows station entrances; a census dataset reports resident counts by district; an operator report gives network-wide ridership.",
+      "task": "Which source supports a neighbourhood accessibility analysis? Construct a source audit with date, scale, definition, reliability and limitation.",
+      "guidance": "Station entrances help locate access points, but walking networks and barriers matter. District census counts may be too aggregated; network-wide ridership cannot reveal neighbourhood access. Seek compatible geographic boundaries and dates.",
+      "check": [
+        "Source provenance",
+        "Spatial resolution",
+        "Comparable dates",
+        "Evidence gap"
+      ]
+    },
+    {
+      "id": "ee-gis",
+      "kind": "ee",
+      "title": "Spatial sampling and GIS",
+      "stimulus": "Illustrative grid cells: A 15% vegetation/35°C, B 40%/32°C, C 70%/29°C. These are invented surface-temperature values.",
+      "task": "Design an independent study of vegetation and surface temperature using remotely sensed data. Identify controls and explain what the association cannot show.",
+      "guidance": "Use same-date imagery and compatible resolution; compare similar built forms, inspect cloud/shade and spatial autocorrelation, and consider seasonal replication. Land-surface temperature is not air temperature; association does not establish causation.",
+      "check": [
+        "Units and definitions",
+        "Sampling justification",
+        "Confounders",
+        "Limitations"
+      ]
+    },
+    {
+      "id": "ee-argument",
+      "kind": "ee",
+      "title": "Build a sustained argument",
+      "stimulus": "Illustrative evidence: a transport policy reduces modelled emissions; resident interviews report affordability concerns; a separate dataset records changing traffic volumes.",
+      "task": "Write an argument map: claim, evidence, alternative explanation, counterargument and conditional judgement. Use your own research, not a ready-made essay.",
+      "guidance": "Separate measured and modelled results; explore policy timing, changing fleet or travel demand. Evaluate trade-offs and what additional evidence would change the judgement.",
+      "check": [
+        "Explicit reasoning",
+        "Counter-evidence",
+        "Connected paragraphs",
+        "Qualified judgement"
+      ]
+    },
+    {
+      "id": "ee-reflect",
+      "kind": "ee",
+      "title": "Reflect on research decisions",
+      "stimulus": "You discover that the data for one neighbourhood use different boundaries from the other.",
+      "task": "Prepare notes for a supervisor conversation: what changed, why, which alternative you chose, and what you learnt about geographical evidence.",
+      "guidance": "A strong reflection evaluates your actual decisions and learning rather than describing an invented journey. Keep authentic dated notes; do not copy this scenario into your submission.",
+      "check": [
+        "Actual decision",
+        "Evidence for change",
+        "Learning impact",
+        "Next step"
+      ]
+    },
+    {
+      "id": "ee-integrity",
+      "kind": "ee",
+      "title": "Distinguish EE and IA research",
+      "stimulus": "An IA collects primary traffic counts at six sites; a proposed EE would reuse the same dataset and argument.",
+      "task": "Explain why the research must remain independent. Suggest how to develop a genuinely different geographical investigation for supervisor approval.",
+      "guidance": "The Geography guide distinguishes the IA from the EE: the IA centres on primary field information, while an EE can use primary or secondary evidence with a sustained spatial argument. Avoid reuse of assessed work; discuss boundaries and data with the supervisor.",
+      "check": [
+        "Independent question",
+        "Independent evidence",
+        "Citation trail",
+        "Supervisor discussion"
+      ]
+    },
+    {
+      "id": "ia-a",
+      "kind": "ia",
+      "title": "Criterion A: question and spatial context",
+      "stimulus": "Weak question: 'Is this park nice?' Hypothetical improvement: 'How does afternoon air temperature vary between sampled paved and vegetated sites in a named park?'",
+      "task": "Identify a measurable variable, named field area, syllabus link and relevant process. Sketch a map with sampling sites and scale.",
+      "guidance": "A focused fieldwork question must be answerable using primary information. Link shading/evapotranspiration to urban microclimate; locate sites and justify the inquiry.",
+      "check": [
+        "Question",
+        "Geographical context",
+        "Map",
+        "Theory/syllabus link"
+      ]
+    },
+    {
+      "id": "ia-b",
+      "kind": "ia",
+      "title": "Criterion B: sampling and controls",
+      "stimulus": "A student measures one shaded site at 09:00 and one paved site at 14:00.",
+      "task": "Identify two sources of bias; redesign the sampling plan to isolate the influence of surface cover.",
+      "guidance": "Time and site differences are confounded. Pair sites, use consistent height and equipment, sample repeatedly under comparable weather, justify site selection and record exceptions.",
+      "check": [
+        "Sampling rationale",
+        "Repeatability",
+        "Controls",
+        "Safety and ethics"
+      ]
+    },
+    {
+      "id": "ia-c",
+      "kind": "ia",
+      "title": "Criterion C: treatment of information",
+      "stimulus": "Illustrative temperatures (°C): paved 34, 35, 36; vegetated 30, 31, 32.",
+      "task": "Calculate group means and ranges; choose a graph and describe its axes and units.",
+      "guidance": "Means are 35°C and 31°C; both ranges are 2°C. A labelled dot plot or box-style comparison (with adequate data) shows variation; a mapped site plot provides spatial context. These data are fictional.",
+      "check": [
+        "Accurate processing",
+        "Appropriate figure",
+        "Units",
+        "Primary data sufficiency"
+      ]
+    },
+    {
+      "id": "ia-d",
+      "kind": "ia",
+      "title": "Criterion D: geographical analysis",
+      "stimulus": "Illustrative paired readings show vegetation cover rising from 10% to 70% while air temperature falls from 35°C to 30°C; a windy low-cover site is 29°C.",
+      "task": "Explain the general relationship and anomaly using geographical processes. Evaluate whether the evidence is sufficient to support a causal conclusion.",
+      "guidance": "Shading and evapotranspiration may reduce heating; ventilation may explain the anomaly. Control site and weather variables; quantify patterns, consider sampling uncertainty and distinguish association from causation.",
+      "check": [
+        "Evidence",
+        "Mechanism",
+        "Anomaly",
+        "Research question"
+      ]
+    },
+    {
+      "id": "ia-e",
+      "kind": "ia",
+      "title": "Criterion E: a supported conclusion",
+      "stimulus": "A student writes: 'My hypothesis was correct. Plants are good.'",
+      "task": "Rewrite the conclusion as an evidence-led plan using a quantified finding and an uncertainty, without introducing new data.",
+      "guidance": "State the answer to the question, quantify the main observed contrast and explain the degree of support. Qualify the result by the sample and conditions rather than generalising to all cities.",
+      "check": [
+        "Direct answer",
+        "Quantified support",
+        "Qualification",
+        "No new evidence"
+      ]
+    },
+    {
+      "id": "ia-f",
+      "kind": "ia",
+      "title": "Criterion F: evaluate a method",
+      "stimulus": "A temperature investigation used a single afternoon and several readings near walls.",
+      "task": "Explain how each limitation could affect results and propose a realistic improvement.",
+      "guidance": "A single afternoon limits temporal generalisation; wall radiation or shade can bias readings. Repeat across comparable weather/time windows and use standard distances from walls. Explain how each improvement addresses the limitation.",
+      "check": [
+        "Specific limitation",
+        "Likely effect",
+        "Feasible improvement",
+        "Remaining uncertainty"
+      ]
+    }
+  ]
+}
