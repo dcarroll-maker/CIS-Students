@@ -1,0 +1,1050 @@
+{
+  "schema": 1,
+  "scope": "Original student-facing explanations and retrieval checks aligned to the 174 local planning statements. A starting layer, not a complete IB textbook or certification of coverage.",
+  "records": [
+    {
+      "id": "g-a-1-s1",
+      "explanation": "A basin is an open system: precipitation enters; interception, infiltration and percolation transfer water into vegetation, soil and aquifers; discharge and evapotranspiration remove it. Storage changes when inputs exceed outputs. Groundwater can cross a surface watershed.",
+      "question": "Why can river discharge continue after rainfall stops?",
+      "answer": "Groundwater and soil stores feed the channel as delayed baseflow."
+    },
+    {
+      "id": "g-a-1-s2",
+      "explanation": "Discharge equals cross-sectional area multiplied by mean velocity. Hydraulic radius is area divided by wetted perimeter; a larger radius often reduces relative friction, although slope and roughness also control velocity.",
+      "question": "A channel has area 12 m² and mean velocity 0.8 m/s. Find discharge.",
+      "answer": "9.6 m³/s."
+    },
+    {
+      "id": "g-a-1-s3",
+      "explanation": "Hydraulic action and abrasion erode beds and banks; solution removes soluble minerals. Traction, saltation, suspension and solution transport material. Falling velocity can deposit coarse particles first. Flow and sediment supply vary with storms, seasons and location.",
+      "question": "Why might suspended load increase during a storm?",
+      "answer": "Greater runoff mobilises sediment and higher discharge transports more material."
+    },
+    {
+      "id": "g-a-1-s4",
+      "explanation": "Differential erosion can produce a waterfall and retreating gorge. Secondary flow transfers sediment around meanders; overbank deposition builds floodplains and levees. At a river mouth, reduced competence may deposit sediment as a delta if supply exceeds removal.",
+      "question": "Why does a delta not develop at every river mouth?",
+      "answer": "Waves, tides and currents may remove sediment faster than the river supplies it."
+    },
+    {
+      "id": "g-a-2-s1",
+      "explanation": "A storm hydrograph plots discharge through time. Peak discharge, lag time, rising and falling limbs depend on storm duration, initial soil moisture, permeability, basin shape and vegetation.",
+      "question": "Why do saturated soils often shorten lag time?",
+      "answer": "Little storage remains, so more rainfall reaches channels quickly."
+    },
+    {
+      "id": "g-a-2-s2",
+      "explanation": "Urban paving and drains increase rapid runoff; vegetation removal can reduce interception and infiltration. Channel straightening may increase conveyance locally while transferring flood peaks downstream.",
+      "question": "Why might flood risk rise downstream of channel enlargement?",
+      "answer": "Faster transfer can deliver a larger or earlier peak to downstream reaches."
+    },
+    {
+      "id": "g-a-2-s3",
+      "explanation": "Forecasts combine rainfall predictions, gauges, topography and hydrological models. Calibrate using observed events and validate on independent events; uncertainty grows when storms exceed past experience or land use changes.",
+      "question": "Why use an ensemble rather than one rainfall forecast?",
+      "answer": "Multiple plausible inputs reveal a range of possible flows and risks."
+    },
+    {
+      "id": "g-a-2-s4",
+      "explanation": "Structural measures alter storage or conveyance; zoning reduces exposure, warnings support evacuation, and insurance distributes financial loss. Compare costs, residual risk, distributional effects and downstream consequences.",
+      "question": "Why does flood insurance not reduce the probability of flooding?",
+      "answer": "It transfers financial losses rather than changing rainfall or river processes."
+    },
+    {
+      "id": "g-a-3-s1",
+      "explanation": "Physical water scarcity reflects inadequate available supply relative to demand; economic scarcity reflects inadequate infrastructure or access. Drought may reduce quantity, while contamination reduces usable supply despite adequate volume.",
+      "question": "How can a wet country experience economic water scarcity?",
+      "answer": "Households may lack affordable treatment, distribution or reliable access."
+    },
+    {
+      "id": "g-a-3-s2",
+      "explanation": "Nitrate and phosphate runoff stimulates algae; decomposition lowers dissolved oxygen. In irrigated drylands, evaporation concentrates salts when drainage is inadequate, damaging crop roots and soil structure.",
+      "question": "Distinguish eutrophication from salinisation.",
+      "answer": "Eutrophication is nutrient enrichment and related ecological change; salinisation is salt accumulation."
+    },
+    {
+      "id": "g-a-3-s3",
+      "explanation": "Irrigation, industry and urban abstraction lower lake levels or groundwater tables when withdrawals exceed recharge. Aquifer compaction may cause subsidence, and coastal pumping can draw in seawater.",
+      "question": "Why can groundwater depletion persist even after rainfall returns?",
+      "answer": "Recharge may be slow and aquifer storage may have been irreversibly reduced by compaction."
+    },
+    {
+      "id": "g-a-3-s4",
+      "explanation": "Upstream storage, pollution and abstraction affect downstream users. International agreements can coordinate releases, information and drought responses, but enforcement depends on political relationships and power asymmetry.",
+      "question": "Why does a hydropower dam cause tension even if water is not consumed by turbines?",
+      "answer": "Storage and release timing alter downstream reliability, particularly during filling and drought."
+    },
+    {
+      "id": "g-a-4-s1",
+      "explanation": "Water security requires safe, affordable and reliable access. Metering, leak repair and reuse can reduce demand; participation can align allocation and infrastructure with users' needs. Tariffs need protection for low-income households.",
+      "question": "Why can efficient water pricing worsen inequality?",
+      "answer": "Charges may discourage essential use by households unable to afford them."
+    },
+    {
+      "id": "g-a-4-s2",
+      "explanation": "Multipurpose dams combine storage, hydropower, irrigation or flood control. Different objectives compete for reservoir space and release timing; sediment trapping and changed flows affect downstream ecosystems and livelihoods.",
+      "question": "Why may power generation and flood protection require different reservoir levels?",
+      "answer": "Generation benefits from head and stored water; flood control needs spare capacity."
+    },
+    {
+      "id": "g-a-4-s3",
+      "explanation": "Integrated basin management coordinates water allocation, land use, pollution and flood risk across administrative boundaries. It needs shared monitoring, stakeholder representation and environmental-flow rules.",
+      "question": "Why is a drainage basin a useful planning unit?",
+      "answer": "Hydrological transfers connect upstream decisions with downstream outcomes."
+    },
+    {
+      "id": "g-a-4-s4",
+      "explanation": "Wetlands store water, retain sediment, support biodiversity and may accumulate carbon. Drainage and pollution disrupt functions. Ramsar designation supports conservation and wise use but does not by itself ensure enforcement.",
+      "question": "Why can protecting only a wetland boundary be insufficient?",
+      "answer": "Upstream land use and water abstraction can change its hydrology and quality."
+    },
+    {
+      "id": "g-b-1-s1",
+      "explanation": "Winds drive surface currents; temperature and salinity affect density and deep circulation. Upwelling brings nutrients to sunlit waters. Currents redistribute energy and can influence regional climate and marine productivity.",
+      "question": "Why does upwelling support fisheries?",
+      "answer": "Nutrients stimulate phytoplankton production and food webs."
+    },
+    {
+      "id": "g-b-1-s2",
+      "explanation": "El Niño weakens normal Pacific trade-wind/upwelling patterns; La Niña generally strengthens them. Shifts in tropical ocean temperature alter atmospheric circulation and teleconnections, with uneven rainfall and fisheries impacts.",
+      "question": "Why can El Niño affect Peruvian anchovy catches?",
+      "answer": "Weaker upwelling reduces nutrient delivery and can alter fish distribution."
+    },
+    {
+      "id": "g-b-1-s3",
+      "explanation": "Tropical cyclones need warm water, moist unstable air, sufficient rotation and relatively low wind shear. Low pressure, strong onshore winds and shallow shelves can create storm surge; high tide increases total water level.",
+      "question": "Why are storm surges particularly dangerous on shallow coastal shelves?",
+      "answer": "Water driven shoreward can accumulate to greater elevations."
+    },
+    {
+      "id": "g-b-1-s4",
+      "explanation": "Oceans absorb atmospheric CO₂ through exchange, circulation and biological processes. Dissolved CO₂ changes carbonate chemistry, reducing pH and carbonate availability; calcifiers may face greater stress alongside warming.",
+      "question": "Distinguish ocean acidification from coral bleaching.",
+      "answer": "Acidification changes carbonate chemistry; bleaching is loss of symbiotic algae or pigments under stress, often heat."
+    },
+    {
+      "id": "g-b-2-s1",
+      "explanation": "Wave energy, tidal range, sediment supply and rock resistance shape coastal change. Weathering and mass movement weaken cliffs; vegetation traps sediment and stabilises some shorelines.",
+      "question": "Why might two neighbouring cliffs retreat at different rates?",
+      "answer": "Lithology, joints, wave exposure, beach protection and subaerial processes differ."
+    },
+    {
+      "id": "g-b-2-s2",
+      "explanation": "Wave erosion exploits weaknesses, developing caves, arches, stacks and platforms. Deposition creates beaches or spits where sediment supply and transport favour accumulation; changes in wave direction may recurved spits.",
+      "question": "Why can a spit grow across an estuary yet leave an open channel?",
+      "answer": "River or tidal currents may remove sediment faster than it accumulates at the mouth."
+    },
+    {
+      "id": "g-b-2-s3",
+      "explanation": "Relative sea level reflects ocean-volume change and vertical land movement. Uplift can leave former shorelines above present sea level; rising relative sea level can drown glacial valleys, producing fjords.",
+      "question": "Why is a raised beach evidence of relative rather than necessarily global sea-level change?",
+      "answer": "Land uplift can raise a shoreline without global sea-level fall."
+    },
+    {
+      "id": "g-b-2-s4",
+      "explanation": "Onshore winds move dry sand inland; pioneer vegetation traps grains, forming embryo dunes. Stabilisation and soil development allow succession, while trampling and storm erosion can reactivate dunes.",
+      "question": "Why do dunes develop behind some beaches but not others?",
+      "answer": "They need dry sediment supply, suitable wind, space and trapping obstacles or plants."
+    },
+    {
+      "id": "g-b-3-s1",
+      "explanation": "Cliff drainage and stabilisation reduce failure; sea walls and groynes modify waves or sediment; managed retreat creates space for flooding. Evaluate whole sediment cells, cost and who benefits.",
+      "question": "Why can groynes increase erosion downdrift?",
+      "answer": "They intercept sediment transported alongshore, reducing supply beyond them."
+    },
+    {
+      "id": "g-b-3-s2",
+      "explanation": "Coastal development creates employment and infrastructure but competes with conservation, recreation and livelihoods. Decisions depend on land rights, stakeholder power, ecosystem services and exposure.",
+      "question": "Why may a profitable coastal resort still be socially unsustainable?",
+      "answer": "Benefits may accrue to investors while residents bear access loss, displacement or environmental costs."
+    },
+    {
+      "id": "g-b-3-s3",
+      "explanation": "Reefs dissipate wave energy and support fisheries; mangroves trap sediment and provide nurseries. Zoning, restoration, pollution control and local participation address different pressures; warming and sea-level rise remain challenges.",
+      "question": "Why is a no-take zone not sufficient to prevent reef bleaching?",
+      "answer": "It reduces fishing pressure but does not eliminate thermal stress."
+    },
+    {
+      "id": "g-b-3-s4",
+      "explanation": "Territorial seas and exclusive economic zones allocate different maritime rights. Under UNCLOS an EEZ can extend up to 200 nautical miles, subject to boundaries and overlapping claims; navigation rights differ from resource rights.",
+      "question": "Why do islands affect maritime resource disputes?",
+      "answer": "Their legal status and location can affect maritime entitlements and overlapping claims."
+    },
+    {
+      "id": "g-b-4-s1",
+      "explanation": "Offshore hydrocarbons and seabed minerals serve energy and manufacturing demand. Extraction needs capital, specialised technology and licensing, with spill, habitat and geopolitical risks.",
+      "question": "Why does rising mineral demand not guarantee deep-sea mining is sustainable?",
+      "answer": "Ecological uncertainty, costs, regulation and alternatives must be evaluated."
+    },
+    {
+      "id": "g-b-4-s2",
+      "explanation": "Wild fisheries depend on recruitment and mortality; quotas and reserves can protect stocks if well designed and enforced. Aquaculture can increase production but create waste, disease and feed pressures.",
+      "question": "Why is a catch quota not proof of sustainable fishing?",
+      "answer": "It may exceed sustainable recruitment or be poorly enforced."
+    },
+    {
+      "id": "g-b-4-s3",
+      "explanation": "Marine pollutants travel via rivers, currents and shipping. Oil can coat wildlife; plastics fragment and enter food webs; radioactive contamination depends on isotopes and exposure. Prevention, monitoring and international cooperation differ by pollutant.",
+      "question": "Why is removing floating plastic alone insufficient?",
+      "answer": "It does not stop upstream input, submerged debris or microplastic formation."
+    },
+    {
+      "id": "g-b-4-s4",
+      "explanation": "Canals, straits and islands concentrate transport and strategic access. Choke-point disruption can reroute shipping, increasing cost and emissions; maritime power depends on legal, commercial and security relationships.",
+      "question": "Why can a distant canal disruption increase food prices elsewhere?",
+      "answer": "Rerouting or delayed imports raise transport costs and interrupt supply."
+    },
+    {
+      "id": "g-c-1-s1",
+      "explanation": "Polar environments reflect low solar angles; high mountains have altitude-related cooling; periglacial environments experience freeze-related processes; hot arid regions reflect atmospheric subsidence, rain shadows or cold currents.",
+      "question": "Why can permanent snow occur near the equator?",
+      "answer": "High elevation lowers temperature despite tropical latitude."
+    },
+    {
+      "id": "g-c-1-s2",
+      "explanation": "Extreme climates limit growing seasons and water reliability. Intense rainfall on dry, crusted or steep terrain can create rapid runoff and flash floods; cold relief can produce avalanches and unstable slopes.",
+      "question": "Why can a desert flood despite low annual rainfall?",
+      "answer": "Rain may fall in intense events exceeding infiltration capacity."
+    },
+    {
+      "id": "g-c-1-s3",
+      "explanation": "Remote terrain and extreme temperatures increase construction, transport and service costs. Settlements may specialise in extraction or tourism, but depend on reliable supply networks and adaptation.",
+      "question": "Why does mineral wealth not automatically support large permanent settlements?",
+      "answer": "High living costs, seasonal access and capital-intensive extraction limit opportunities."
+    },
+    {
+      "id": "g-c-1-s4",
+      "explanation": "Glaciers advance or retreat according to long-term mass balance; warming often shifts snowlines and reduces ice. Dryland extent depends on precipitation, evaporation and land condition; desertification is not simply desert expansion.",
+      "question": "Why is one snowy year insufficient evidence of glacier recovery?",
+      "answer": "Long-term accumulation and ablation determine mass balance."
+    },
+    {
+      "id": "g-c-2-s1",
+      "explanation": "Glaciers erode by abrasion and plucking, transport debris within and beneath ice, and deposit till as ice melts. U-shaped valleys and moraines record different processes; meltwater sorts sediment.",
+      "question": "Distinguish till from outwash.",
+      "answer": "Till is generally unsorted ice-deposited sediment; outwash is meltwater-sorted."
+    },
+    {
+      "id": "g-c-2-s2",
+      "explanation": "Freeze–thaw can widen cracks; frost heave moves material as ice lenses form. Saturated active-layer soil can move downslope over frozen ground through solifluction; patterned ground reflects sorting and frost processes.",
+      "question": "Why does solifluction occur during thaw?",
+      "answer": "Meltwater saturates surface soil above relatively impermeable frozen ground."
+    },
+    {
+      "id": "g-c-2-s3",
+      "explanation": "Arid weathering includes salt crystallisation and thermal stress; wind abrades and transports sediment. Episodic runoff can erode channels and deposit alluvial fans when flow loses competence.",
+      "question": "Why are water processes important in deserts?",
+      "answer": "Infrequent but intense runoff can move large amounts of sediment."
+    },
+    {
+      "id": "g-c-2-s4",
+      "explanation": "Dunes develop where wind loses transport capacity; wadis carry episodic runoff. Differential erosion leaves mesas and buttes capped by resistant rock; rock pedestals may reflect near-ground abrasion and differential weathering.",
+      "question": "Why are mesas often flat-topped?",
+      "answer": "Resistant horizontal caprock protects weaker underlying strata."
+    },
+    {
+      "id": "g-c-3-s1",
+      "explanation": "Arid farming is constrained by moisture deficit, not necessarily soil fertility. Irrigation supports production but evaporation and poor drainage concentrate salts. Tenure and water access influence investment and equity.",
+      "question": "Why can irrigated land become less productive over time?",
+      "answer": "Salt accumulation or waterlogging can reduce plant water uptake and root aeration."
+    },
+    {
+      "id": "g-c-3-s2",
+      "explanation": "Cold-region extraction needs specialised transport, foundations and energy. Thawing permafrost creates infrastructure risks. Resource nationalism and Indigenous rights influence licences, benefit distribution and closure.",
+      "question": "Why does mine closure require long-term planning in permafrost regions?",
+      "answer": "Disturbed frozen ground and waste may remain unstable as climate and drainage change."
+    },
+    {
+      "id": "g-c-3-s3",
+      "explanation": "Arid mineral extraction can use scarce freshwater, brines and energy. Water rights, political stability, commodity prices and transport shape feasibility; environmental monitoring is important for neighbouring ecosystems.",
+      "question": "Why should brine extraction be evaluated separately from freshwater abstraction?",
+      "answer": "They are different water stores with potentially connected but uncertain hydrological effects."
+    },
+    {
+      "id": "g-c-3-s4",
+      "explanation": "Adventure, wilderness and cultural tourism can diversify remote economies. Seasonal access, safety, waste, ecological sensitivity and revenue leakage constrain local benefits; community participation can influence management.",
+      "question": "How can tourism grow while local income gains remain limited?",
+      "answer": "External operators may retain profits and import labour or supplies."
+    },
+    {
+      "id": "g-c-4-s1",
+      "explanation": "Desertification is degradation of dryland ecosystems through climatic variation and human activity. Overgrazing, soil loss and vegetation removal can reinforce runoff and reduced productivity. Restoration needs locally suitable vegetation and land governance.",
+      "question": "Why can drought and overgrazing reinforce one another?",
+      "answer": "Drought reduces vegetation recovery while grazing pressure exposes soil and increases erosion."
+    },
+    {
+      "id": "g-c-4-s2",
+      "explanation": "Competition over water, grazing, minerals and land reflects unequal rights and power. Indigenous groups, communities, firms, states and civil society may disagree over access, compensation and environmental protection.",
+      "question": "Why is consultation not identical to community consent?",
+      "answer": "Listening to views does not necessarily transfer decision-making authority or secure agreement."
+    },
+    {
+      "id": "g-c-4-s3",
+      "explanation": "Solar power suits high insolation; desalination expands usable water but needs energy and brine management. Efficient irrigation, storage and distributed technology may reduce scarcity while creating maintenance and affordability demands.",
+      "question": "Why is desalination not a complete solution to arid water scarcity?",
+      "answer": "Energy, cost, distribution and environmental effects constrain reliable access."
+    },
+    {
+      "id": "g-c-4-s4",
+      "explanation": "Warming alters permafrost, ice and water availability; dryland rainfall changes may alter crop and grazing viability. Adaptation includes flexible livelihoods, infrastructure redesign and drought planning, constrained by resources and local knowledge.",
+      "question": "Why should adaptation be evaluated by place?",
+      "answer": "Hazards, livelihoods, institutions and available resources differ."
+    },
+    {
+      "id": "g-d-1-s1",
+      "explanation": "Earth's internal heat drives mantle dynamics; slab pull and ridge forces contribute to plate motion. Subduction generates seismicity and melting; rifting separates plates; some volcanic hotspots reflect mantle upwelling.",
+      "question": "Why does subduction produce volcanism?",
+      "answer": "Water released from the descending slab lowers melting temperatures in the overlying mantle."
+    },
+    {
+      "id": "g-d-1-s2",
+      "explanation": "Magma composition, gas and viscosity influence eruption style. Basaltic lava is often relatively fluid; more viscous magma can trap gas and produce explosive eruptions. Secondary hazards include lahars and tsunami in relevant settings.",
+      "question": "Why can viscous magma increase explosive potential?",
+      "answer": "Gas escapes less readily and pressure can accumulate."
+    },
+    {
+      "id": "g-d-1-s3",
+      "explanation": "The focus is the point of rupture initiation; epicentre lies above it. P, S and surface waves transmit energy; depth, distance, geology and rupture affect shaking. Secondary hazards include liquefaction, landslides and tsunami.",
+      "question": "Why can soft saturated sediment amplify damage?",
+      "answer": "It may amplify shaking or lose strength through liquefaction."
+    },
+    {
+      "id": "g-d-1-s4",
+      "explanation": "Mass movements transfer material downslope under gravity. Falls, slides and flows differ in motion, speed and water content. Weathering, rainfall, shaking, slope modification and loading can reduce stability.",
+      "question": "Why can intense rainfall trigger a debris flow?",
+      "answer": "Water increases pore pressure and mobilises loose sediment."
+    },
+    {
+      "id": "g-d-2-s1",
+      "explanation": "Earthquakes cluster along plate boundaries but also occur intraplate. Volcanoes occur at subduction zones, rifts and hotspots. Mass movements follow steep or unstable terrain rather than only plate margins.",
+      "question": "Why can landslide risk occur far from active plate boundaries?",
+      "answer": "Gravity, slope, geology, rainfall and human modification can trigger instability independently."
+    },
+    {
+      "id": "g-d-2-s2",
+      "explanation": "Magnitude measures event size; intensity describes local effects. Recurrence intervals are statistical estimates, not schedules. Risk planning combines probable event range, exposure and design standards.",
+      "question": "Why does a 100-year return period not mean exactly one event each century?",
+      "answer": "It describes an estimated annual exceedance probability under assumptions."
+    },
+    {
+      "id": "g-d-2-s3",
+      "explanation": "Risk arises from hazard, exposure and vulnerability. Poverty, poor building quality, insecure tenure, health and governance can increase vulnerability; warning access and resources support coping.",
+      "question": "Why may high income reduce but not eliminate disaster risk?",
+      "answer": "Resources improve preparedness, yet exposed assets and severe hazards remain."
+    },
+    {
+      "id": "g-d-2-s4",
+      "explanation": "Remote locations may lack redundant transport and communications. Timing influences occupancy, evacuation and seasonal exposure. Consequences vary by service access and hazard footprint.",
+      "question": "Why could the same earthquake have different impacts by time of day?",
+      "answer": "Occupancy of schools, workplaces and homes changes."
+    },
+    {
+      "id": "g-d-3-s1",
+      "explanation": "Compare events using consistent magnitude scales, physical processes, exposure, preparedness and impact measures. Similar magnitude does not imply equivalent damage; avoid comparing unmatched totals as direct vulnerability measures.",
+      "question": "What evidence makes an earthquake comparison more valid?",
+      "answer": "Matched measures of shaking, building exposure, damage definitions and reporting dates."
+    },
+    {
+      "id": "g-d-3-s2",
+      "explanation": "Disasters affect physical health, shelter, income, education and mental wellbeing. Secondary hazards and disrupted infrastructure can extend impacts beyond the initial event and location.",
+      "question": "Why can economic loss underestimate wellbeing impacts?",
+      "answer": "Unpaid work, displacement, health and cultural loss may be poorly monetised."
+    },
+    {
+      "id": "g-d-3-s3",
+      "explanation": "Vulnerability varies within communities by age, disability, income, housing and social networks. Risk perception depends on experience, trust and information; warnings must be accessible and actionable.",
+      "question": "Why may two residents respond differently to the same warning?",
+      "answer": "Mobility, resources, trust, language and access to safe shelter differ."
+    },
+    {
+      "id": "g-d-4-s1",
+      "explanation": "Disaster records reflect hazard occurrence, exposure, vulnerability and reporting quality. Rising losses may result from more exposed assets or better reporting, not solely more hazards. Climate-related trends differ from tectonic processes.",
+      "question": "Why compare losses relative to exposure or GDP?",
+      "answer": "Absolute losses can rise simply because more people or assets are exposed."
+    },
+    {
+      "id": "g-d-4-s2",
+      "explanation": "Zoning restricts vulnerable development; insurance shares loss; technology supports monitoring and warnings. Building standards reduce structural vulnerability, but enforcement and affordability determine outcomes.",
+      "question": "Why can insurance create unequal resilience?",
+      "answer": "Uninsured or underinsured households may lack resources to recover."
+    },
+    {
+      "id": "g-d-4-s3",
+      "explanation": "Slope drainage and retaining measures reduce instability; earthquake-resistant design reduces collapse risk; tsunami evacuation and volcanic monitoring support protective action. Prediction remains limited.",
+      "question": "Why is earthquake-resistant design more dependable than short-term prediction?",
+      "answer": "Precise event prediction is not reliable, while design reduces vulnerability across possible events."
+    },
+    {
+      "id": "g-d-4-s4",
+      "explanation": "Emergency rescue meets immediate needs; rehabilitation restores services and livelihoods; reconstruction rebuilds infrastructure. Communication technology can map damage and needs, but electricity, access and data quality matter.",
+      "question": "What does build back better mean?",
+      "answer": "Reconstruction reduces future vulnerability rather than simply restoring pre-disaster conditions."
+    },
+    {
+      "id": "g-e-1-s1",
+      "explanation": "Leisure includes discretionary time and activities. Income, working hours, transport and cultural norms affect participation; digital leisure and tourism can change the spatial distribution of demand.",
+      "question": "Why may rising incomes increase some leisure activities but not others?",
+      "answer": "Time, cultural preferences, accessibility and cost influence choices."
+    },
+    {
+      "id": "g-e-1-s2",
+      "explanation": "Tourism involves temporary travel beyond the usual environment, while sport includes participation or spectating. Classifications can distinguish domestic/international, mass/niche and active/passive activities; categories overlap.",
+      "question": "Why might a sports event be both tourism and leisure?",
+      "answer": "Visitors travel for temporary recreational or spectator activity."
+    },
+    {
+      "id": "g-e-1-s3",
+      "explanation": "Development may increase disposable income, infrastructure and access to leisure. Inequality, work patterns and health can constrain participation despite national growth.",
+      "question": "Why is GDP per capita an incomplete predictor of leisure participation?",
+      "answer": "It hides income distribution, time availability and local access."
+    },
+    {
+      "id": "g-e-1-s4",
+      "explanation": "Participation varies with cost, gender norms, age, health, residence and transport. Accessibility includes physical, financial and social barriers; preferences should not be inferred solely from group identity.",
+      "question": "Why might a new sports centre fail to increase participation equally?",
+      "answer": "Fees, transport, opening hours and perceived inclusion affect access."
+    },
+    {
+      "id": "g-e-2-s1",
+      "explanation": "Primary tourism resources are attractions such as landscapes or heritage; secondary resources support visits through accommodation and transport. Hotspots emerge where attractions, access and promotion intersect.",
+      "question": "Why can a remote scenic area receive fewer visitors than an urban attraction?",
+      "answer": "Transport, accommodation, cost and visibility may constrain access."
+    },
+    {
+      "id": "g-e-2-s2",
+      "explanation": "A facility's sphere of influence is the area from which users are drawn. Size, rarity, price, transport and competing facilities shape catchments; distance decay is not uniform.",
+      "question": "Why does a specialist stadium draw visitors from farther away than a local pitch?",
+      "answer": "Its unique events and capacity justify greater travel costs."
+    },
+    {
+      "id": "g-e-2-s3",
+      "explanation": "National leagues have spatial patterns reflecting urban markets, transport, historical clubs and investment. Travel, broadcasting and stadium location affect revenue and access.",
+      "question": "Why may teams cluster in larger cities?",
+      "answer": "Large populations and commercial networks support attendance, sponsorship and infrastructure."
+    },
+    {
+      "id": "g-e-2-s4",
+      "explanation": "Festival sites require space, accessibility, service capacity and land agreements. Temporary population surges create income and employment but also congestion, noise and waste.",
+      "question": "Why should festival impacts be assessed after the event as well as during it?",
+      "answer": "Site restoration, long-term income and resident effects may differ from immediate spending."
+    },
+    {
+      "id": "g-e-3-s1",
+      "explanation": "Niche tourism targets specific interests such as heritage, adventure or film locations. Specialisation can distinguish destinations, but dependence on a narrow market creates sensitivity to shocks.",
+      "question": "Why might niche tourism deliver high spending with lower visitor numbers?",
+      "answer": "Specialised experiences can attract higher willingness to pay, though local retention is not guaranteed."
+    },
+    {
+      "id": "g-e-3-s2",
+      "explanation": "Tourism TNCs use capital, branding and booking networks to expand destinations. Employment and infrastructure may grow while imported inputs and repatriated profits create leakage.",
+      "question": "Why does gross tourism revenue overstate local benefit?",
+      "answer": "Some income leaves through imports, external wages or profit repatriation."
+    },
+    {
+      "id": "g-e-3-s3",
+      "explanation": "National tourism strategies diversify exports and employment and may promote heritage. Costs include seasonality, infrastructure spending, cultural commodification and environmental pressure. Compare net benefits and distribution.",
+      "question": "Why might tourism dependence increase national vulnerability?",
+      "answer": "Demand is sensitive to recessions, health crises, transport disruption and changing preferences."
+    },
+    {
+      "id": "g-e-3-s4",
+      "explanation": "International sports events can promote infrastructure and reputation but require public spending and security. Legacy depends on long-term use, displacement, opportunity cost and distribution.",
+      "question": "Why does visitor spending not prove a mega-event is profitable?",
+      "answer": "Public costs, displaced spending and long-term maintenance also matter."
+    },
+    {
+      "id": "g-e-4-s1",
+      "explanation": "Carrying capacity includes physical, ecological and social thresholds. Visitor pressure can cause congestion, erosion and habitat damage; limits vary with time, infrastructure and behaviour.",
+      "question": "Why is carrying capacity not a fixed universal number?",
+      "answer": "Impacts depend on season, visitor behaviour, management and acceptable thresholds."
+    },
+    {
+      "id": "g-e-4-s2",
+      "explanation": "Sustainable tourism seeks long-term ecological, social and economic balance; ecotourism emphasises nature, conservation and local benefit. Certification needs outcome evidence rather than marketing claims.",
+      "question": "Why can a nature-based tour still be unsustainable?",
+      "answer": "It may disturb habitat, exclude residents or generate high transport emissions."
+    },
+    {
+      "id": "g-e-4-s3",
+      "explanation": "Social media can rapidly concentrate visitors; security concerns alter perceived risk; diasporas sustain visiting-friends-and-relatives flows. Demand can shift faster than infrastructure adapts.",
+      "question": "How can social media increase pressure on a small destination?",
+      "answer": "Viral visibility concentrates visits at particular sites and times."
+    },
+    {
+      "id": "g-e-4-s4",
+      "explanation": "Inclusive sport depends on accessible facilities, affordable participation, anti-discrimination and representation. International agreements and Paralympic visibility can support inclusion, but outcomes require implementation.",
+      "question": "Why is increased elite participation not proof of equitable grassroots access?",
+      "answer": "Cost, facilities and social barriers may persist for ordinary participants."
+    },
+    {
+      "id": "g-f-1-s1",
+      "explanation": "Food security comprises availability, access, utilisation and stability. Calorie intake measures energy but not dietary quality; undernutrition and obesity can coexist. Indicators must distinguish household access from national supply.",
+      "question": "Why can adequate national food supply coexist with hunger?",
+      "answer": "Poverty, conflict, distribution and unequal access prevent some households obtaining food."
+    },
+    {
+      "id": "g-f-1-s2",
+      "explanation": "Nutrition transition describes shifts towards processed, energy-dense diets and altered activity as urbanisation, incomes and food markets change. Traditional and modern diets coexist across income groups.",
+      "question": "Why can undernutrition and obesity occur in the same community?",
+      "answer": "Unequal food access and cheap energy-dense diets can coexist with nutrient deficiencies."
+    },
+    {
+      "id": "g-f-1-s3",
+      "explanation": "HALE estimates years lived in good health; mortality rates, sanitation and physician ratios describe different dimensions. Availability does not guarantee access, and national means conceal inequalities.",
+      "question": "Why is physicians per capita insufficient to measure healthcare access?",
+      "answer": "Geographical distribution, affordability, staffing and quality also matter."
+    },
+    {
+      "id": "g-f-1-s4",
+      "explanation": "Epidemiological transition describes shifting disease patterns with demographic and socioeconomic change. Infectious and non-communicable disease burdens often overlap; ageing increases some chronic risks.",
+      "question": "Why is the transition not a simple replacement of infections by chronic disease?",
+      "answer": "Poverty, outbreaks, healthcare access and ageing coexist."
+    },
+    {
+      "id": "g-f-2-s1",
+      "explanation": "Food systems connect inputs, farming, processing, distribution and consumption. Energy and water footprints include indirect inputs and vary by production conditions; waste increases resource use per meal consumed.",
+      "question": "Why does comparing food miles alone miss environmental impacts?",
+      "answer": "Production methods, storage, transport mode and waste also contribute."
+    },
+    {
+      "id": "g-f-2-s2",
+      "explanation": "Climate, soil and water shape production; income, culture, prices, marketing and trade shape consumption. Imported food can expand choices but expose households to price and supply shocks.",
+      "question": "Why do diets differ within the same climatic region?",
+      "answer": "Income, cultural preferences, accessibility and trade differ."
+    },
+    {
+      "id": "g-f-2-s3",
+      "explanation": "Diffusion can occur through contact, networks or relocation; adoption varies with perceived benefits, access and cultural fit. Distance and barriers influence spread; diffusion is rarely uniform.",
+      "question": "Distinguish expansion from relocation diffusion.",
+      "answer": "Expansion spreads from an origin while retaining it; relocation moves carriers or adopters to new locations."
+    },
+    {
+      "id": "g-f-2-s4",
+      "explanation": "Vector-borne diseases depend on hosts and vectors; waterborne diseases depend on contaminated water and sanitation. Incidence measures new cases relative to population at risk; climate, mobility and interventions alter patterns.",
+      "question": "Why is comparing raw case counts between countries misleading?",
+      "answer": "Population at risk, surveillance and reporting differ."
+    },
+    {
+      "id": "g-f-3-s1",
+      "explanation": "States regulate food and healthcare, international bodies coordinate support, and NGOs may deliver services. Outcomes depend on funding, access, trust, local capacity and accountability.",
+      "question": "Why may emergency food aid be necessary but insufficient?",
+      "answer": "It addresses immediate needs while livelihoods, access and governance may remain damaged."
+    },
+    {
+      "id": "g-f-3-s2",
+      "explanation": "Agribusiness shapes production, processing and distribution; advertising and retail alter food environments. Cheap processed products may increase access to calories while reducing diet quality.",
+      "question": "Why can consumer choice be constrained despite abundant food products?",
+      "answer": "Price, marketing, time, location and nutritional information influence available choices."
+    },
+    {
+      "id": "g-f-3-s3",
+      "explanation": "Gendered roles and unequal land, income or education access can shape food allocation, care work and health decisions. Empowerment may improve outcomes but varies across social contexts.",
+      "question": "Why can secure land rights improve food security?",
+      "answer": "They can increase control over production, income and long-term investment."
+    },
+    {
+      "id": "g-f-3-s4",
+      "explanation": "Famine involves extreme food deprivation and mortality under defined classification criteria. Conflict, displacement, market collapse and restricted aid can interact with drought or crop loss. Media coverage may influence response but not need itself.",
+      "question": "Why is drought not sufficient to explain famine?",
+      "answer": "Governance, purchasing power, access and relief determine whether food shortages become catastrophic."
+    },
+    {
+      "id": "g-f-4-s1",
+      "explanation": "Food-security strategies combine production, social protection, access, storage and waste reduction. Compare household outcomes, affordability, resilience and environmental impacts rather than tonnes alone.",
+      "question": "Why can cash transfers improve food access without increasing production?",
+      "answer": "They support purchasing power if markets function and food is available."
+    },
+    {
+      "id": "g-f-4-s2",
+      "explanation": "GM crops may alter pest resistance or yield; vertical farming controls growing conditions; cultured meat aims to change protein production. Evaluate energy, cost, regulation, acceptance and resource effects.",
+      "question": "Why does vertical farming not automatically reduce environmental impact?",
+      "answer": "Lighting and climate control can demand substantial electricity."
+    },
+    {
+      "id": "g-f-4-s3",
+      "explanation": "Prevention reduces exposure or susceptibility; treatment reduces severity and transmission in some diseases. Vaccines, sanitation, health education and access work differently across disease pathways.",
+      "question": "Why may vaccine availability not translate into coverage?",
+      "answer": "Affordability, transport, trust and delivery systems can limit uptake."
+    },
+    {
+      "id": "g-f-4-s4",
+      "explanation": "Pandemic analysis distinguishes incidence, prevalence, transmission and mortality. Travel and contact networks spread pathogens; surveillance, communication, vaccination and public health responses affect outcomes.",
+      "question": "Why must testing differences be considered when comparing reported incidence?",
+      "answer": "More testing may identify more cases even without higher underlying transmission."
+    },
+    {
+      "id": "g-g-1-s1",
+      "explanation": "Urban site describes physical location; situation describes connections. Functions, hierarchy and land uses reflect transport, planning, history and market forces. Planned and informal growth can coexist.",
+      "question": "Why do settlements at transport junctions often gain higher-order functions?",
+      "answer": "Accessibility expands markets and supports specialised services."
+    },
+    {
+      "id": "g-g-1-s2",
+      "explanation": "Land values tend to respond to accessibility and competition for space. CBDs concentrate some high-order activities, but polycentric cities distribute employment across multiple nodes; planning shapes permitted uses.",
+      "question": "Why might offices move outside a traditional CBD?",
+      "answer": "Lower rents, new transport nodes and changing business needs can favour decentralisation."
+    },
+    {
+      "id": "g-g-1-s3",
+      "explanation": "Residential patterns reflect income, housing markets, migration networks, discrimination and policy. Ethnic clustering may reflect social support or constrained choice; do not infer one explanation from maps alone.",
+      "question": "Why is a segregation map insufficient to establish its cause?",
+      "answer": "Historical policy, housing affordability and preferences require separate evidence."
+    },
+    {
+      "id": "g-g-1-s4",
+      "explanation": "Deprivation includes income, housing, education, health and service access. Informal housing and work can provide affordable access to urban opportunities but may lack tenure and protection.",
+      "question": "Why can informal settlements be economically important despite service deficits?",
+      "answer": "They house workers and support affordable enterprises linked to the wider city."
+    },
+    {
+      "id": "g-g-2-s1",
+      "explanation": "Urbanisation is a rising urban population share, not simply city growth. Natural increase, migration and reclassification affect urban growth; gentrification changes neighbourhood social and economic composition.",
+      "question": "Can urban population increase without urbanisation?",
+      "answer": "Yes, if rural and urban populations grow at the same proportional rate."
+    },
+    {
+      "id": "g-g-2-s2",
+      "explanation": "Suburbanisation shifts residents or jobs towards suburbs; counter-urbanisation moves population towards smaller settlements or rural areas. Housing prices, transport and preferences shape both.",
+      "question": "Why might suburbanisation increase commuting emissions?",
+      "answer": "Dispersed homes and jobs can lengthen trips and increase car dependence."
+    },
+    {
+      "id": "g-g-2-s3",
+      "explanation": "Infrastructure networks support transport, sanitation, energy and communication. Rapid growth can exceed capacity; unequal service provision affects productivity, health and opportunity.",
+      "question": "Why is installing a water network not enough to guarantee access?",
+      "answer": "Affordability, reliability, quality and connection coverage matter."
+    },
+    {
+      "id": "g-g-2-s4",
+      "explanation": "Deindustrialisation reflects changing technology, trade, costs and demand. Job losses can create deprivation while brownfield redevelopment offers new activities; skill mismatches affect who benefits.",
+      "question": "Why may new service jobs fail to replace lost industrial employment for former workers?",
+      "answer": "Skills, wages and locations may not match."
+    },
+    {
+      "id": "g-g-3-s1",
+      "explanation": "Urban heat islands reflect surface energy balance, reduced evapotranspiration, heat storage and waste heat. Pollution depends on emissions, weather and street geometry; exposure and health vulnerability vary spatially.",
+      "question": "Why can a park be cooler than surrounding streets?",
+      "answer": "Vegetation provides shade and evapotranspiration and stores less heat."
+    },
+    {
+      "id": "g-g-3-s2",
+      "explanation": "Congestion occurs when demand approaches network capacity. Pricing, public transit, walking and cycling can shift trips; road expansion may induce additional demand. Evaluate access and displacement effects.",
+      "question": "Why can adding lanes fail to reduce congestion in the long term?",
+      "answer": "Lower travel costs may encourage more or longer car trips."
+    },
+    {
+      "id": "g-g-3-s3",
+      "explanation": "Redevelopment reallocates land between housing, industry, transport and green space. Land value and political power shape decisions; displacement and environmental effects may be unequal.",
+      "question": "Why can neighbourhood improvements lead to displacement?",
+      "answer": "Rising rents and property values can exclude lower-income occupants."
+    },
+    {
+      "id": "g-g-3-s4",
+      "explanation": "Deprivation may reinforce itself through limited services, poor health, weak job access and stigma. Crime patterns reflect opportunity, reporting, policing and social conditions; correlation does not establish cause.",
+      "question": "Why should recorded crime be interpreted cautiously?",
+      "answer": "Reporting and policing intensity influence recorded counts."
+    },
+    {
+      "id": "g-g-4-s1",
+      "explanation": "Urban projections depend on fertility, mortality, migration and definitions. Migration destinations respond to jobs, housing, networks and climate risk. Scenarios should distinguish projections from predictions.",
+      "question": "Why do projections for 2050 differ across models?",
+      "answer": "Different demographic assumptions and urban definitions produce different results."
+    },
+    {
+      "id": "g-g-4-s2",
+      "explanation": "Resilience includes the ability to prepare, absorb, recover and adapt. Redundant networks, floodable space, emergency access and inclusive governance can address multiple hazards.",
+      "question": "Why should urban resilience be assessed across groups?",
+      "answer": "A city may recover economically while vulnerable residents remain displaced."
+    },
+    {
+      "id": "g-g-4-s3",
+      "explanation": "Eco-city strategies integrate compact land use, efficient buildings, transit, green-blue infrastructure and waste cycling. Footprints include imported resources and emissions beyond city limits.",
+      "question": "Why can a low-emission city still have a large consumption footprint?",
+      "answer": "Imported goods may embody emissions and resource use elsewhere."
+    },
+    {
+      "id": "g-g-4-s4",
+      "explanation": "Smart cities use data to manage services; new settlements can integrate efficient infrastructure, while retrofits improve existing buildings and networks. Evaluate cost, privacy, access and actual resource outcomes.",
+      "question": "Why does installing sensors not automatically make a city sustainable?",
+      "answer": "Data must inform effective decisions; infrastructure and consumption outcomes matter."
+    },
+    {
+      "id": "g-pop-1-s1",
+      "explanation": "Population distribution reflects water, relief, climate and soils alongside jobs, transport, history and policy. Density averages conceal variation across scale; compare mapped distributions and causal evidence.",
+      "question": "Why may arid coastal cities be densely populated?",
+      "answer": "Ports, desalination, employment and infrastructure can offset physical constraints."
+    },
+    {
+      "id": "g-pop-1-s2",
+      "explanation": "Development is multidimensional; income groups use defined per-capita income thresholds, while indicators of health, education and inequality capture other outcomes. Classifications change with data and exchange rates.",
+      "question": "Why do equal national incomes not imply equal development?",
+      "answer": "Health, education, distribution and public services differ."
+    },
+    {
+      "id": "g-pop-1-s3",
+      "explanation": "Core regions concentrate jobs and infrastructure, attracting migration and investment; peripheries may lose labour or gain remittances. Megacity growth reflects natural increase and migration, but national patterns vary.",
+      "question": "How can internal migration reinforce core–periphery inequality?",
+      "answer": "Labour and investment concentrate in core areas, potentially weakening peripheral services."
+    },
+    {
+      "id": "g-pop-2-s1",
+      "explanation": "Demographic transition links changing birth and death rates to population growth. Fertility, mortality and migration shape age structure; dependency ratios use age groups rather than actual employment. Transitions vary by country.",
+      "question": "Why can natural increase remain positive after fertility declines?",
+      "answer": "Large reproductive-age cohorts and low mortality can sustain more births than deaths."
+    },
+    {
+      "id": "g-pop-2-s2",
+      "explanation": "Megacity growth creates agglomeration economies and service opportunities alongside housing pressure, congestion and environmental risks. Outcomes depend on planning, employment, infrastructure and distribution.",
+      "question": "Why may rapid growth increase both productivity and inequality?",
+      "answer": "Clustering improves access for some while housing and services fail to keep pace for others."
+    },
+    {
+      "id": "g-pop-2-s3",
+      "explanation": "Forced movement results from coercion, conflict, disasters or other threats. Refugees cross borders under legal definitions; internally displaced people remain within their country. Stocks and movement flows are distinct.",
+      "question": "Why cannot refugee-stock decline be treated directly as a return count?",
+      "answer": "Status changes, resettlement, deaths and other movements also affect stocks."
+    },
+    {
+      "id": "g-pop-3-s1",
+      "explanation": "Family size and sex ratios reflect fertility preferences, policy, health, migration and social norms. Ageing follows longer survival and smaller younger cohorts; regional variation matters.",
+      "question": "Why can migration alter a local sex ratio?",
+      "answer": "Migrants may be disproportionately male or female in particular labour flows."
+    },
+    {
+      "id": "g-pop-3-s2",
+      "explanation": "Population policies affect fertility, ageing, gender equality and protection from exploitation. Evaluate rights, voluntary choice, affordability, unintended impacts and long-term cohort effects.",
+      "question": "Why may childcare support be preferable to coercive fertility targets?",
+      "answer": "It can reduce barriers to family choices while respecting individual rights."
+    },
+    {
+      "id": "g-pop-3-s3",
+      "explanation": "A demographic dividend is potential growth when working-age share increases. Education, employment, health, governance and gender inclusion determine whether that potential is realised.",
+      "question": "Why does a large working-age share not guarantee a dividend?",
+      "answer": "Productive jobs and enabling institutions are needed."
+    },
+    {
+      "id": "g-climate-1-s1",
+      "explanation": "Earth absorbs incoming shortwave radiation and emits longwave radiation. Greenhouse gases absorb and re-emit some outgoing infrared radiation, maintaining a warmer surface than without the natural greenhouse effect. Energy imbalance changes heat storage.",
+      "question": "Why does the natural greenhouse effect support life?",
+      "answer": "It maintains surface temperatures substantially warmer than a no-greenhouse atmosphere."
+    },
+    {
+      "id": "g-climate-1-s2",
+      "explanation": "Solar variability changes incoming energy. Major volcanic eruptions can inject sulphur compounds into the stratosphere, forming reflective aerosols that temporarily reduce absorbed sunlight. Effects differ in duration and mechanism from greenhouse forcing.",
+      "question": "Why is volcanic cooling often temporary?",
+      "answer": "Stratospheric aerosols eventually settle or are removed."
+    },
+    {
+      "id": "g-climate-1-s3",
+      "explanation": "Albedo is the reflected fraction of incoming radiation. Loss of bright ice exposes darker land or water; more energy is absorbed, reinforcing warming and potential ice loss. Cloud and seasonal effects complicate magnitude.",
+      "question": "Why is ice–albedo feedback positive?",
+      "answer": "An initial warming reduces reflectivity, amplifying the original warming."
+    },
+    {
+      "id": "g-climate-1-s4",
+      "explanation": "Warming can thaw permafrost and alter wetland conditions, allowing microbial decomposition to release CO₂ or methane. Methane increases greenhouse forcing; the size and timing of feedback depend on moisture, carbon stores and microbial processes.",
+      "question": "Why is thawing permafrost not always a methane-only source?",
+      "answer": "Aerobic decomposition can release CO₂; methane production depends on low-oxygen conditions."
+    },
+    {
+      "id": "g-climate-1-s5",
+      "explanation": "Human emissions enhance greenhouse forcing through fossil fuel use, land use and other activities. Territorial and consumption-based emissions differ because trade relocates production; per-capita and cumulative measures illuminate different responsibilities.",
+      "question": "Why may consumption-based emissions exceed territorial emissions?",
+      "answer": "Imports embody emissions produced outside the consuming country."
+    },
+    {
+      "id": "g-climate-2-s1",
+      "explanation": "Warming expands seawater and melts land ice, raising sea level; floating sea ice has little direct effect on sea level. Ocean, soil, biomass and permafrost carbon stores respond differently to warming.",
+      "question": "Why does land-ice melt directly raise sea level more than floating ice melt?",
+      "answer": "Land ice adds water to the ocean; floating ice already displaces water."
+    },
+    {
+      "id": "g-climate-2-s2",
+      "explanation": "Climate change alters probabilities of extreme heat, rainfall and some drought types. Attribution compares event likelihood or intensity with and without human forcing; individual weather events have multiple causes.",
+      "question": "Why distinguish event attribution from weather prediction?",
+      "answer": "Attribution estimates changed probabilities or intensity, not the exact occurrence of future events."
+    },
+    {
+      "id": "g-climate-2-s3",
+      "explanation": "Shifting temperature and rainfall can move climatic envelopes, altering biome boundaries and species ranges. Habitat fragmentation, dispersal limits and ecological interactions constrain migration; responses differ by species.",
+      "question": "Why may species fail to track a moving climatic zone?",
+      "answer": "Barriers, slow reproduction and lack of suitable habitat restrict movement."
+    },
+    {
+      "id": "g-climate-2-s4",
+      "explanation": "Temperature, water stress, extreme events and CO₂ effects influence yields; changes vary by crop and region. Soil erosion may increase with intense rainfall, drought-induced cover loss or land management.",
+      "question": "Why can warming improve some crop yields and reduce others?",
+      "answer": "Crops have different temperature and moisture requirements and starting conditions."
+    },
+    {
+      "id": "g-climate-2-s5",
+      "explanation": "Heat and disease exposure can affect health; sea-level rise and livelihood shocks can influence mobility. Reduced sea ice may change shipping opportunities while creating safety, ecological and geopolitical risks.",
+      "question": "Why is climate-related migration rarely caused by climate alone?",
+      "answer": "Housing, employment, conflict, policy and resources influence mobility decisions."
+    },
+    {
+      "id": "g-climate-3-s1",
+      "explanation": "Vulnerability combines exposure, sensitivity and adaptive capacity. Risks vary within places because housing, work, health and resources differ; perception affects action but does not replace physical evidence.",
+      "question": "Why can identical temperatures create unequal heat risk?",
+      "answer": "Housing, health, occupation and cooling access differ."
+    },
+    {
+      "id": "g-climate-3-s2",
+      "explanation": "Mitigation reduces emissions or increases sinks; adaptation reduces exposure or vulnerability. Governments coordinate standards, infrastructure and international commitments; finance and responsibility influence cooperation.",
+      "question": "Classify coastal flood protection and renewable electricity.",
+      "answer": "Flood protection is adaptation; low-carbon electricity is primarily mitigation."
+    },
+    {
+      "id": "g-climate-3-s3",
+      "explanation": "Trading creates incentives to reduce emissions; offsets claim reductions elsewhere and require additionality, permanence and verification. Geo-engineering differs by mechanism and raises governance and uncertainty issues.",
+      "question": "Why may an offset fail to reduce global emissions?",
+      "answer": "The reduction may not be additional, permanent or accurately measured."
+    },
+    {
+      "id": "g-climate-3-s4",
+      "explanation": "Civil society mobilises knowledge, advocacy and local action; businesses alter operations, supply chains and investment. Evaluate absolute emissions, accountability and distribution rather than pledges alone.",
+      "question": "Why does a corporate intensity reduction not guarantee absolute emission reductions?",
+      "answer": "Total output may grow faster than emissions per unit fall."
+    },
+    {
+      "id": "g-res-1-s1",
+      "explanation": "Poverty reduction and middle-class growth change resource demand through consumption, housing, diets and mobility. Distribution, technology and prices mediate the relationship; rising income is not uniformly resource-intensive.",
+      "question": "Why might resource demand rise faster than population?",
+      "answer": "Per-capita consumption may increase alongside income."
+    },
+    {
+      "id": "g-res-1-s2",
+      "explanation": "Ecological footprints estimate biologically productive area needed to support consumption and absorb specified wastes. Compare against biocapacity with consistent boundaries; indicator assumptions and omitted impacts matter.",
+      "question": "Why can imported products increase a country's consumption footprint?",
+      "answer": "They embody land and resource use in producing regions."
+    },
+    {
+      "id": "g-res-1-s3",
+      "explanation": "Water availability varies by climate, season and infrastructure. Embedded or virtual water describes water used in producing traded goods; green, blue and grey footprint components have different meanings.",
+      "question": "Why can importing water-intensive food relieve local scarcity yet transfer pressure?",
+      "answer": "Production uses water elsewhere, potentially in stressed catchments."
+    },
+    {
+      "id": "g-res-1-s4",
+      "explanation": "Food supply depends on productive land, water, technology and distribution. Diet shifts change crop, feed and livestock demand; land-use impacts depend on production system and waste.",
+      "question": "Why may increased meat consumption increase land demand?",
+      "answer": "Feed and grazing can require additional land compared with some plant-based diets."
+    },
+    {
+      "id": "g-res-1-s5",
+      "explanation": "Energy pathways differ in emissions, reliability, cost, land and material needs. Fossil fuels are dispatchable but emit CO₂; nuclear has low operational carbon but waste and capital issues; variable renewables need integration.",
+      "question": "Why should energy sources be compared over their lifecycle?",
+      "answer": "Construction, fuel supply, operation and disposal all have impacts."
+    },
+    {
+      "id": "g-res-2-s1",
+      "explanation": "Water, food and energy are interdependent: irrigation and desalination use energy, energy production can use water, agriculture competes for both. Security depends on reliable affordable access and resilience.",
+      "question": "Why might a drought reduce electricity production?",
+      "answer": "Hydropower flows or cooling water availability can decline."
+    },
+    {
+      "id": "g-res-2-s2",
+      "explanation": "Climate change can alter runoff, crop demand and energy use. Nexus adaptation must consider trade-offs: additional irrigation or cooling may increase water and electricity demand.",
+      "question": "Why can adapting one resource sector increase pressure on another?",
+      "answer": "An intervention may require additional energy, land or water."
+    },
+    {
+      "id": "g-res-2-s3",
+      "explanation": "Waste generation reflects consumption and product design. Recycling reduces some virgin material demand but requires collection and processing; international waste trade can shift pollution and responsibility.",
+      "question": "Why is a high recycling rate insufficient to prove waste prevention?",
+      "answer": "Total waste may still rise, and recycling is not source reduction."
+    },
+    {
+      "id": "g-res-3-s1",
+      "explanation": "Neo-Malthusian perspectives emphasise resource limits and population pressure; Boserupian approaches highlight innovation induced by demand. Stewardship incorporates ethical responsibility and sustainable management. Outcomes depend on institutions and ecology.",
+      "question": "Why can innovation not eliminate every resource limit?",
+      "answer": "Some stocks, ecosystem functions and thresholds remain finite or difficult to substitute."
+    },
+    {
+      "id": "g-res-3-s2",
+      "explanation": "Circular approaches prioritise durable design, repair, reuse and remanufacture before recycling. Material quality and energy losses limit perfect cycling; rebound effects can offset savings.",
+      "question": "Why is repair generally higher in the waste hierarchy than recycling?",
+      "answer": "It retains more embodied product value and avoids reprocessing."
+    },
+    {
+      "id": "g-res-3-s3",
+      "explanation": "SDGs provide targets and indicators for resource stewardship, but progress varies by place and metric. Evaluate trade-offs among access, economic growth and environmental protection, with dated evidence.",
+      "question": "Why does improvement in one SDG not guarantee overall sustainability?",
+      "answer": "Goals interact and progress may create costs or trade-offs elsewhere."
+    },
+    {
+      "id": "g-power-1-s1",
+      "explanation": "Globalisation indices combine economic, social and political connections. Weighting, missing data and national aggregation influence rankings; participation can be high in one dimension and low in another.",
+      "question": "Why should index rankings be interpreted with their component scores?",
+      "answer": "Aggregates conceal distinct forms of connection and weighting assumptions."
+    },
+    {
+      "id": "g-power-1-s2",
+      "explanation": "Power involves economic capacity, geopolitical influence, institutions, technology and cultural attraction. It is relational, varies by issue and region, and cannot be inferred solely from GDP.",
+      "question": "Why does a higher GDP not automatically mean greater cultural influence?",
+      "answer": "Soft power depends on language, media, education, reputation and networks."
+    },
+    {
+      "id": "g-power-1-s3",
+      "explanation": "International groupings and institutions influence trade, finance, development and energy. Membership, voting and policy instruments differ; compare formal authority with actual influence and contested legitimacy.",
+      "question": "Why are the G20 and IMF not interchangeable?",
+      "answer": "One is a forum for coordination; the IMF provides financial support and surveillance under institutional rules."
+    },
+    {
+      "id": "g-power-2-s1",
+      "explanation": "Trade networks connect resource origins, manufacturing and service markets. Comparative advantage, infrastructure, policy and firm decisions shape flows; gross trade can count components repeatedly.",
+      "question": "Why is gross export value not the same as domestic value added?",
+      "answer": "Exports may incorporate imported components and services."
+    },
+    {
+      "id": "g-power-2-s2",
+      "explanation": "Aid, loans and debt relief transfer resources under different terms. Development benefits depend on purpose, governance, conditionality and repayment; debt sustainability matters for future budgets.",
+      "question": "Distinguish a grant from a concessional loan.",
+      "answer": "A grant is not normally repaid; a concessional loan requires repayment on favourable terms."
+    },
+    {
+      "id": "g-power-2-s3",
+      "explanation": "Remittances transfer migrant earnings to households or communities. They support consumption and investment but depend on employment and exchange rates; illicit flows undermine taxation or regulation and are difficult to measure.",
+      "question": "Why can remittances support development yet increase dependence?",
+      "answer": "Households gain income but may rely on external labour markets."
+    },
+    {
+      "id": "g-power-2-s4",
+      "explanation": "FDI establishes lasting influence in overseas operations. TNCs allocate functions through subsidiaries, contracts and supply networks; cost, skills, logistics and markets shape location. Value capture varies across functions.",
+      "question": "Why can assembly employment grow without equivalent domestic value capture?",
+      "answer": "Design, branding, intellectual property and profits may be retained elsewhere."
+    },
+    {
+      "id": "g-power-3-s1",
+      "explanation": "Multi-governmental organisations and trade zones can reduce barriers among members while excluding outsiders; migration controls differentiate movement of people from goods and capital. Benefits vary by sector and bargaining power.",
+      "question": "Why can free trade coexist with restricted migration?",
+      "answer": "Agreements may liberalise goods or services without granting mobility rights."
+    },
+    {
+      "id": "g-power-3-s2",
+      "explanation": "Data cables, digital platforms, ports and transport networks lower some interaction costs. Access, capacity and regulation remain uneven; network concentration creates dependencies.",
+      "question": "Why does internet access not guarantee equal participation in digital trade?",
+      "answer": "Affordability, skills, platform access, regulation and infrastructure quality differ."
+    },
+    {
+      "id": "g-power-3-s3",
+      "explanation": "Resource endowments and remoteness affect connections. Transport costs, landlocked geography, policy and technology shape trade participation; isolation can be relative rather than absolute.",
+      "question": "Why may a remote mineral region be globally connected but locally isolated?",
+      "answer": "Specialised export infrastructure connects mines to markets without broad local service networks."
+    },
+    {
+      "id": "g-dev-1-s1",
+      "explanation": "HDI combines health, education and income; GII assesses selected gender inequalities. SDG indicators cover multiple objectives. Validity concerns whether indicators capture the intended concept; reliability concerns consistency.",
+      "question": "Why can HDI fail to reveal inequality within a country?",
+      "answer": "It aggregates national achievements and does not directly show distribution."
+    },
+    {
+      "id": "g-dev-1-s2",
+      "explanation": "Empowerment increases meaningful agency and access to decisions, resources and rights. Representation, land tenure and education can reduce barriers, but formal participation must be distinguished from actual influence.",
+      "question": "Why is parliamentary representation alone insufficient evidence of empowerment?",
+      "answer": "Decision-making authority, rights, economic access and social barriers also matter."
+    },
+    {
+      "id": "g-dev-1-s3",
+      "explanation": "Microfinance expands access to small loans or financial services; alternative trade seeks fairer producer terms; CSR describes firm commitments or actions. Evaluate debt risk, price premiums, governance and measured outcomes.",
+      "question": "Why can microcredit fail to reduce poverty?",
+      "answer": "Debt servicing, unstable incomes and limited markets may offset benefits."
+    },
+    {
+      "id": "g-dev-2-s1",
+      "explanation": "Culture includes practices, beliefs, language and identity. Migration, media and social change produce diverse and overlapping identities; avoid treating ethnic or national groups as uniform.",
+      "question": "Why is birthplace an incomplete indicator of cultural identity?",
+      "answer": "Identity can reflect multiple affiliations, experiences and languages."
+    },
+    {
+      "id": "g-dev-2-s2",
+      "explanation": "Cultural diffusion spreads traits through networks and movement. Imperialism implies asymmetric power; glocalisation adapts global forms locally; hybridity combines influences in new ways.",
+      "question": "Distinguish glocalisation from homogenisation.",
+      "answer": "Glocalisation adapts global forms to local contexts; homogenisation involves increasing similarity."
+    },
+    {
+      "id": "g-dev-2-s3",
+      "explanation": "Diasporas sustain transnational networks and shape landscapes through shops, worship, language and associations. Built landscapes reflect interaction with local planning and economic conditions.",
+      "question": "Why is migrant population size not enough to prove cultural influence?",
+      "answer": "Practices, institutions, visibility and interaction need direct evidence."
+    },
+    {
+      "id": "g-dev-3-s1",
+      "explanation": "Local sourcing and resistance to TNCs can challenge distant supply chains and seek local benefits. Anti-immigration movements involve political and social responses to perceived change; analyse evidence without stereotyping.",
+      "question": "Why may local sourcing create trade-offs?",
+      "answer": "It may support local firms but cost more or have different environmental impacts."
+    },
+    {
+      "id": "g-dev-3-s2",
+      "explanation": "Protectionism restricts trade; resource nationalism asserts state control over resources; restrictions on personal freedom limit agency. Responses vary by political context and have distributional consequences.",
+      "question": "Why can resource nationalism increase revenues but reduce some investment?",
+      "answer": "States may retain more value while firms face greater uncertainty or restrictions."
+    },
+    {
+      "id": "g-dev-3-s3",
+      "explanation": "Civil society and digital networks enable advocacy, information sharing and transnational solidarity. Internet restrictions and misinformation can limit participation; access and safety differ among groups.",
+      "question": "Why does widespread social media use not guarantee freedom of expression?",
+      "answer": "Monitoring, censorship, harassment and unequal access may restrict meaningful participation."
+    },
+    {
+      "id": "g-risk-1-s1",
+      "explanation": "Digital networks generate risks involving identity theft, surveillance and disruption. Personal data flows cross borders; governance, consent and security affect rights and resilience.",
+      "question": "Why can a security measure create a privacy trade-off?",
+      "answer": "More monitoring may reduce some risks while expanding collection of personal information."
+    },
+    {
+      "id": "g-risk-1-s2",
+      "explanation": "Supply chains face physical hazards, political restrictions, price shocks and network failures. Concentrated suppliers and just-in-time systems increase exposure to disruption; diversification and buffers change cost and resilience.",
+      "question": "Why can failure at a small supplier disrupt a global production network?",
+      "answer": "A specialised input may lack short-term substitutes."
+    },
+    {
+      "id": "g-risk-1-s3",
+      "explanation": "Profit repatriation transfers earnings to owners elsewhere; tax avoidance uses legal arrangements to reduce liabilities, unlike illegal evasion. Tax competition and TNC bargaining can constrain state revenue and policy.",
+      "question": "Why is high FDI inflow not proof of high tax revenue?",
+      "answer": "Incentives, profit allocation, operating costs and taxable income affect revenue."
+    },
+    {
+      "id": "g-risk-1-s4",
+      "explanation": "Automation, platforms and other innovations can shift employment, value chains and power. Economic insecurity may support nationalist responses, but politics and identity have multiple causes.",
+      "question": "Why can innovation create both resilience and vulnerability?",
+      "answer": "It enables alternatives yet may concentrate control in new technologies or suppliers."
+    },
+    {
+      "id": "g-risk-2-s1",
+      "explanation": "Transboundary pollution crosses national borders through air, water or trade. Shared monitoring, agreements and source controls can reduce impacts; enforcement and responsibility may be contested.",
+      "question": "Why may national controls alone fail to solve acid deposition?",
+      "answer": "Air pollutants can originate across borders."
+    },
+    {
+      "id": "g-risk-2-s2",
+      "explanation": "Shipping creates local air, noise and spill risks and contributes global emissions. Evaluate transport intensity per tonne-kilometre and absolute flows; port communities face concentrated exposure.",
+      "question": "Why can lower emissions per tonne-kilometre coexist with rising total emissions?",
+      "answer": "Transport volume may grow faster than efficiency improves."
+    },
+    {
+      "id": "g-risk-2-s3",
+      "explanation": "Industry and agribusiness can relocate environmental burdens through supply chains. Regulation, labour, land and market access shape decisions; pollution-haven effects require evidence, not assumption.",
+      "question": "Why may a country's territorial emissions fall without reducing its consumption footprint?",
+      "answer": "Production of imported goods may shift emissions overseas."
+    },
+    {
+      "id": "g-risk-3-s1",
+      "explanation": "Civil society organisations act through advocacy, humanitarian support, monitoring and partnerships. Their reach, legitimacy, funding and access affect outcomes; evaluate affected communities' perspectives.",
+      "question": "Why does a campaign's global visibility not prove local improvement?",
+      "answer": "Policy implementation and measured community outcomes may differ from publicity."
+    },
+    {
+      "id": "g-risk-3-s2",
+      "explanation": "Reshoring relocates activity closer to home; crowdsourcing mobilises dispersed knowledge or contributions. Resilience may increase through redundancy but decrease if production becomes concentrated in a new location.",
+      "question": "Why is diversification distinct from reshoring?",
+      "answer": "Diversification spreads dependence; reshoring changes location and may still concentrate it."
+    },
+    {
+      "id": "g-risk-3-s3",
+      "explanation": "Cybersecurity reduces digital disruption; e-passports support identity verification and border administration. These systems involve reliability, interoperability, access and privacy trade-offs.",
+      "question": "Why do digital border systems still require contingency plans?",
+      "answer": "Outages, errors, lost documents and unequal access can interrupt legitimate travel."
+    }
+  ]
+}
