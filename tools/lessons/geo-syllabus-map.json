@@ -1,0 +1,1554 @@
+{
+  "version": 1,
+  "scope": "Original paraphrased planning statements based on the uploaded Geography guide, first assessment 2019, pages 28–51. Local IDs are not official IB numbering. Resource links are strand-level candidates, not proof of statement-level completeness. Teachers must review against the guide, including case requirements and synthesis/skills.",
+  "records": [
+    {
+      "id": "g-a-1-s1",
+      "strand": "g-a-1",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 28,
+      "label": "Drainage basin inputs, outputs, transfers and stores",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-1-s2",
+      "strand": "g-a-1",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 28,
+      "label": "Discharge, channel form and hydraulic radius",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-1-s3",
+      "strand": "g-a-1",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 28,
+      "label": "River erosion, transport and deposition; spatial and seasonal variation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-1-s4",
+      "strand": "g-a-1",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 28,
+      "label": "Formation of waterfalls, meanders, floodplains, levees and deltas",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-2-s1",
+      "strand": "g-a-2",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 28,
+      "label": "Hydrograph characteristics and natural controls",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-2-s2",
+      "strand": "g-a-2",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 28,
+      "label": "Urbanisation, deforestation and channel changes affecting flood risk",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-2-s3",
+      "strand": "g-a-2",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 28,
+      "label": "Flood forecasting and modelling uncertainty",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-2-s4",
+      "strand": "g-a-2",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 28,
+      "label": "Structural flood measures, planning, insurance and warnings",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-3-s1",
+      "strand": "g-a-3",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 29,
+      "label": "Physical/economic scarcity, drought and water quality versus quantity",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-3-s2",
+      "strand": "g-a-3",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 29,
+      "label": "Agricultural eutrophication and salinisation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-3-s3",
+      "strand": "g-a-3",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 29,
+      "label": "Human pressure on lakes and groundwater",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-3-s4",
+      "strand": "g-a-3",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 29,
+      "label": "Shared international water resources and conflict",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-4-s1",
+      "strand": "g-a-4",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 29,
+      "label": "Community participation, efficient use and affordable safe water",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-4-s2",
+      "strand": "g-a-4",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 29,
+      "label": "Multipurpose dam expansion and trade-offs",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-4-s3",
+      "strand": "g-a-4",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 29,
+      "label": "Integrated drainage basin planning",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-a-4-s4",
+      "strand": "g-a-4",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "page": 29,
+      "label": "Wetland pressures, protection and Ramsar",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-1-s1",
+      "strand": "g-b-1",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 30,
+      "label": "Ocean currents, heat and nutrients, conveyor circulation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-1-s2",
+      "strand": "g-b-1",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 30,
+      "label": "ENSO and La Niña: climatic, ecological and economic effects",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-1-s3",
+      "strand": "g-b-1",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 30,
+      "label": "Hurricane formation, distribution and coastal surge",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-1-s4",
+      "strand": "g-b-1",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 30,
+      "label": "Ocean carbon storage, acidification and coral reefs",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-2-s1",
+      "strand": "g-b-2",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 30,
+      "label": "Waves, tides, sediment, lithology, vegetation and subaerial processes",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-2-s2",
+      "strand": "g-b-2",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 30,
+      "label": "Coastal erosion and deposition landforms: platforms, cliffs, stacks, spits and beaches",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-2-s3",
+      "strand": "g-b-2",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 30,
+      "label": "Isostatic and eustatic change; raised beaches, relict cliffs and fjords",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-2-s4",
+      "strand": "g-b-2",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 30,
+      "label": "Sand dune development through wind, sediment and vegetation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-3-s1",
+      "strand": "g-b-3",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 31,
+      "label": "Cliff stabilisation, flood management and managed retreat",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-3-s2",
+      "strand": "g-b-3",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 31,
+      "label": "Conflicts between commercial development and conservation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-3-s3",
+      "strand": "g-b-3",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 31,
+      "label": "Coral reef and mangrove management and perspectives",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-3-s4",
+      "strand": "g-b-3",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 31,
+      "label": "Territorial waters and exclusive economic zones",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-4-s1",
+      "strand": "g-b-4",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 31,
+      "label": "Ocean minerals, oil and gas demand",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-4-s2",
+      "strand": "g-b-4",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 31,
+      "label": "Biotic resources, aquaculture, reserves and quotas",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-4-s3",
+      "strand": "g-b-4",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 31,
+      "label": "Marine pollution management: radioactive materials, oil and plastics",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-b-4-s4",
+      "strand": "g-b-4",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "page": 31,
+      "label": "Ocean strategic value, islands, canals and choke points",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-1-s1",
+      "strand": "g-c-1",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 32,
+      "label": "Distribution of polar, high mountain, periglacial and hot arid environments",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-1-s2",
+      "strand": "g-c-1",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 32,
+      "label": "Relief, extreme climate, unreliable rain and flash floods",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-1-s3",
+      "strand": "g-c-1",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 32,
+      "label": "Habitation, accessibility and resource development constraints",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-1-s4",
+      "strand": "g-c-1",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 32,
+      "label": "Changing glaciers and desert distribution",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-2-s1",
+      "strand": "g-c-2",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 32,
+      "label": "Glacial erosion, transport, deposition and associated landforms",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-2-s2",
+      "strand": "g-c-2",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 32,
+      "label": "Periglacial freeze–thaw, solifluction, frost heave and landforms",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-2-s3",
+      "strand": "g-c-2",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 32,
+      "label": "Arid weathering and erosion, transport and deposition by wind and water",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-2-s4",
+      "strand": "g-c-2",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 32,
+      "label": "Dunes, wadis, rock pedestals, mesas and buttes",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-3-s1",
+      "strand": "g-c-3",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 33,
+      "label": "Arid agriculture: infertility versus aridity, irrigation, salinity and tenure",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-3-s2",
+      "strand": "g-c-3",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 33,
+      "label": "Cold-region extraction, access, permafrost and resource nationalism",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-3-s3",
+      "strand": "g-c-3",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 33,
+      "label": "Arid-region extraction and climatic/political constraints",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-3-s4",
+      "strand": "g-c-3",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 33,
+      "label": "Tourism opportunities, challenges and stakeholders",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-4-s1",
+      "strand": "g-c-4",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 33,
+      "label": "Desertification: causes, acceleration, effects and management",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-4-s2",
+      "strand": "g-c-4",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 33,
+      "label": "Competing resource access and Indigenous groups, civil society, TNCs and militias",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-4-s3",
+      "strand": "g-c-4",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 33,
+      "label": "Solar energy, desalination and sustainable technology",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-c-4-s4",
+      "strand": "g-c-4",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "page": 33,
+      "label": "Climate impacts and local adaptation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-1-s1",
+      "strand": "g-d-1",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 34,
+      "label": "Plate mechanisms: internal heat, convection, plumes, subduction and rifting",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-1-s2",
+      "strand": "g-d-1",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 34,
+      "label": "Volcano types, eruption characteristics and secondary hazards",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-1-s3",
+      "strand": "g-d-1",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 34,
+      "label": "Earthquake focus, epicentre, waves, triggers and secondary hazards",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-1-s4",
+      "strand": "g-d-1",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 34,
+      "label": "Mass movement classification by cause, speed, liquidity, duration and frequency",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-2-s1",
+      "strand": "g-d-2",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 34,
+      "label": "Spatial distribution of earthquakes, volcanoes and mass movements",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-2-s2",
+      "strand": "g-d-2",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 34,
+      "label": "Magnitude and recurrence in hazard management",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-2-s3",
+      "strand": "g-d-2",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 34,
+      "label": "Economic, social, demographic and political controls of risk",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-2-s4",
+      "strand": "g-d-2",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 34,
+      "label": "Location, isolation and timing affecting consequences",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-3-s1",
+      "strand": "g-d-3",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 35,
+      "label": "Comparative earthquake, volcanic and mass movement event profiles",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-3-s2",
+      "strand": "g-d-3",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 35,
+      "label": "Varied wellbeing impacts and secondary hazards",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-3-s3",
+      "strand": "g-d-3",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 35,
+      "label": "Between- and within-community differences in vulnerability, perception and preparedness",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-4-s1",
+      "strand": "g-d-4",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 35,
+      "label": "Disaster trends and projections",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-4-s2",
+      "strand": "g-d-4",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 35,
+      "label": "Zoning, insurance, preparedness and new technology",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-4-s3",
+      "strand": "g-d-4",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 35,
+      "label": "Pre-event strategies for slopes, earthquakes, tsunami and volcanoes",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-d-4-s4",
+      "strand": "g-d-4",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "page": 35,
+      "label": "Rescue, rehabilitation, reconstruction and communication technologies",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-1-s1",
+      "strand": "g-e-1",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 36,
+      "label": "Growth and changing purpose of leisure in contrasting societies",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-1-s2",
+      "strand": "g-e-1",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 36,
+      "label": "Tourism and sport classifications",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-1-s3",
+      "strand": "g-e-1",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 36,
+      "label": "Development and leisure participation trends",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-1-s4",
+      "strand": "g-e-1",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 36,
+      "label": "Individual participation: affluence, gender, lifecycle, personality and residence",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-2-s1",
+      "strand": "g-e-2",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 36,
+      "label": "Rural and urban tourism hotspots and primary/secondary resources",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-2-s2",
+      "strand": "g-e-2",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 36,
+      "label": "Sphere of influence of sports and tourism facilities",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-2-s3",
+      "strand": "g-e-2",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 36,
+      "label": "National sports league geography",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-2-s4",
+      "strand": "g-e-2",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 36,
+      "label": "Rural festival site factors and impacts",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-3-s1",
+      "strand": "g-e-3",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 37,
+      "label": "International tourism growth and flows",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-3-s2",
+      "strand": "g-e-3",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 37,
+      "label": "Global sporting events, host selection and costs/benefits",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-3-s3",
+      "strand": "g-e-3",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 37,
+      "label": "Global tourism and sports networks and stakeholders",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-4-s1",
+      "strand": "g-e-4",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 37,
+      "label": "Tourism carrying capacity, environmental and social pressures",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-4-s2",
+      "strand": "g-e-4",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 37,
+      "label": "Sustainable tourism and management responses",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-4-s3",
+      "strand": "g-e-4",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 37,
+      "label": "Future changes to leisure and tourism",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-1-s1",
+      "strand": "g-f-1",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 38,
+      "label": "Food security, hunger, calories and malnutrition indicators",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-1-s2",
+      "strand": "g-f-1",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 38,
+      "label": "Nutrition transition and regional diets",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-1-s3",
+      "strand": "g-f-1",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 38,
+      "label": "HALE, infant/maternal mortality, sanitation and physician ratios",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-1-s4",
+      "strand": "g-f-1",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 38,
+      "label": "Epidemiological transition, diseases of poverty/affluence and ageing",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-2-s1",
+      "strand": "g-f-2",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 38,
+      "label": "Food systems, energy efficiency and water footprints",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-2-s2",
+      "strand": "g-f-2",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 38,
+      "label": "Physical and human controls of food consumption",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-2-s3",
+      "strand": "g-f-2",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 38,
+      "label": "Diffusion, adoption, relocation and barriers",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-2-s4",
+      "strand": "g-f-2",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 38,
+      "label": "Vector-borne and waterborne incidence, diffusion and impacts",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-3-s1",
+      "strand": "g-f-3",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 39,
+      "label": "International organisations, governments and NGOs",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-3-s2",
+      "strand": "g-f-3",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 39,
+      "label": "Agribusiness and media influence on diets",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-3-s3",
+      "strand": "g-f-3",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 39,
+      "label": "Gender roles in food and health",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-3-s4",
+      "strand": "g-f-3",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 39,
+      "label": "Famine severity, governance, media and aid access",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-4-s1",
+      "strand": "g-f-4",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 39,
+      "label": "Food insecurity responses and waste reduction",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-4-s2",
+      "strand": "g-f-4",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 39,
+      "label": "GMOs, vertical farming and cultured meat trade-offs",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-4-s3",
+      "strand": "g-f-4",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 39,
+      "label": "Disease prevention and treatment, marginalisation and science",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-f-4-s4",
+      "strand": "g-f-4",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "page": 39,
+      "label": "Pandemic epidemiology, awareness, international action and media",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-1-s1",
+      "strand": "g-g-1",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 40,
+      "label": "Urban sites, functions, land uses, hierarchy and planned/spontaneous growth",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-1-s2",
+      "strand": "g-g-1",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 40,
+      "label": "Economic activity patterns, land values, CBD and planning",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-1-s3",
+      "strand": "g-g-1",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 40,
+      "label": "Residential patterns, ethnicity and planning",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-1-s4",
+      "strand": "g-g-1",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 40,
+      "label": "Poverty, deprivation and informal housing/industry",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-2-s1",
+      "strand": "g-g-2",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 40,
+      "label": "Urbanisation, natural increase, migration and gentrification",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-2-s2",
+      "strand": "g-g-2",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 40,
+      "label": "Suburbanisation and counter-urbanisation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-2-s3",
+      "strand": "g-g-2",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 40,
+      "label": "Infrastructure growth: transport, sanitation, utilities and communication",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-2-s4",
+      "strand": "g-g-2",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 40,
+      "label": "Deindustrialisation causes and consequences",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-3-s1",
+      "strand": "g-g-3",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 41,
+      "label": "Urban microclimate, heat islands and air pollution",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-3-s2",
+      "strand": "g-g-3",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 41,
+      "label": "Traffic congestion and management",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-3-s3",
+      "strand": "g-g-3",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 41,
+      "label": "Contested land use, clearance, redevelopment and green-space loss",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-3-s4",
+      "strand": "g-g-3",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 41,
+      "label": "Cycle of deprivation and geography of crime",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-4-s1",
+      "strand": "g-g-4",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 41,
+      "label": "Urban growth projections and migration to 2050",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-4-s2",
+      "strand": "g-g-4",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 41,
+      "label": "Resilient city design for climatic and geopolitical risk",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-4-s3",
+      "strand": "g-g-4",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 41,
+      "label": "Eco-city design and footprint management",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-g-4-s4",
+      "strand": "g-g-4",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "page": 41,
+      "label": "Smart cities, new settlements and retrofitting",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-pop-1-s1",
+      "strand": "g-pop-1",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "page": 42,
+      "label": "Physical and human controls of global population distribution",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-pop-1-s2",
+      "strand": "g-pop-1",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "page": 42,
+      "label": "Global development patterns and income group classifications",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-pop-1-s3",
+      "strand": "g-pop-1",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "page": 42,
+      "label": "National population distribution, core–periphery, internal migration and megacity growth",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-pop-2-s1",
+      "strand": "g-pop-2",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "page": 43,
+      "label": "Demographic transition, natural increase, fertility, life expectancy, structure and dependency",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-pop-2-s2",
+      "strand": "g-pop-2",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "page": 43,
+      "label": "Megacity growth consequences",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-pop-2-s3",
+      "strand": "g-pop-2",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "page": 43,
+      "label": "Forced migration and internal displacement",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-pop-3-s1",
+      "strand": "g-pop-3",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "page": 43,
+      "label": "Family size, sex ratios and ageing trends",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-pop-3-s2",
+      "strand": "g-pop-3",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "page": 43,
+      "label": "Ageing, pro/anti-natalist, gender equality and anti-trafficking policies",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-pop-3-s3",
+      "strand": "g-pop-3",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "page": 43,
+      "label": "Demographic dividend and population as a resource",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-1-s1",
+      "strand": "g-climate-1",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Atmospheric energy balance and natural greenhouse effect",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-1-s2",
+      "strand": "g-climate-1",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Solar variability and volcanic global dimming",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-1-s3",
+      "strand": "g-climate-1",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Terrestrial albedo and feedback",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-1-s4",
+      "strand": "g-climate-1",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Methane release and feedback",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-1-s5",
+      "strand": "g-climate-1",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Enhanced greenhouse effect; emission variation, development, trade and globalisation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-2-s1",
+      "strand": "g-climate-2",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Ice and ocean water storage, sea level and carbon stores",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-2-s2",
+      "strand": "g-climate-2",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Extreme weather frequency/severity and drought",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-2-s3",
+      "strand": "g-climate-2",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Biome, habitat and animal migration shifts",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-2-s4",
+      "strand": "g-climate-2",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Agricultural yields, cultivation limits and soil erosion",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-2-s5",
+      "strand": "g-climate-2",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 44,
+      "label": "Health, migration and ocean transport impacts",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-3-s1",
+      "strand": "g-climate-3",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 45,
+      "label": "Unequal exposure, vulnerability and risk perception",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-3-s2",
+      "strand": "g-climate-3",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 45,
+      "label": "Government adaptation and mitigation, geopolitical cooperation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-3-s3",
+      "strand": "g-climate-3",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 45,
+      "label": "Carbon offsets/trading, technology and geo-engineering",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-climate-3-s4",
+      "strand": "g-climate-3",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "page": 45,
+      "label": "Civil society and corporate responses",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-1-s1",
+      "strand": "g-res-1",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 45,
+      "label": "Poverty reduction and global middle class",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-1-s2",
+      "strand": "g-res-1",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 45,
+      "label": "Ecological footprints at individual, national and global scales",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-1-s3",
+      "strand": "g-res-1",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 45,
+      "label": "Water availability, consumption and embedded water",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-1-s4",
+      "strand": "g-res-1",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 45,
+      "label": "Food/land availability and changing diets",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-1-s5",
+      "strand": "g-res-1",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 45,
+      "label": "Energy pathways: fossil, nuclear, renewable and emerging sources",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-2-s1",
+      "strand": "g-res-2",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 46,
+      "label": "Water–food–energy nexus and national security",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-2-s2",
+      "strand": "g-res-2",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 46,
+      "label": "Climate change implications for the nexus",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-2-s3",
+      "strand": "g-res-2",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 46,
+      "label": "Consumer waste, recycling and international waste flows",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-3-s1",
+      "strand": "g-res-3",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 46,
+      "label": "Neo-Malthusian, Boserupian and stewardship perspectives",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-3-s2",
+      "strand": "g-res-3",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 46,
+      "label": "Circular economy and resource cycling",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-res-3-s3",
+      "strand": "g-res-3",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "page": 46,
+      "label": "SDGs and resource stewardship progress",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-1-s1",
+      "strand": "g-power-1",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 47,
+      "label": "Globalisation indices and participation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-1-s2",
+      "strand": "g-power-1",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 47,
+      "label": "Superpowers: economic, geopolitical and cultural influence",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-1-s3",
+      "strand": "g-power-1",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 47,
+      "label": "G7/8, G20, OECD, OPEC, IMF and NDB",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-2-s1",
+      "strand": "g-power-2",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 48,
+      "label": "Trade in materials, manufactured goods and services",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-2-s2",
+      "strand": "g-power-2",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 48,
+      "label": "Aid, loans and debt relief",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-2-s3",
+      "strand": "g-power-2",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 48,
+      "label": "Migrant remittances and illegal flows",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-2-s4",
+      "strand": "g-power-2",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 48,
+      "label": "FDI, TNC outsourcing and spatial networks",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-3-s1",
+      "strand": "g-power-3",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 48,
+      "label": "MGOs, free trade zones and migration controls",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-3-s2",
+      "strand": "g-power-3",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 48,
+      "label": "Changing data flows, transport and communications",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-power-3-s3",
+      "strand": "g-power-3",
+      "topic": "g-power",
+      "level": "HL",
+      "page": 48,
+      "label": "Resource availability and geographical isolation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-dev-1-s1",
+      "strand": "g-dev-1",
+      "topic": "g-dev",
+      "level": "HL",
+      "page": 49,
+      "label": "SDG criteria, HDI/GII reliability and validity",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-dev-1-s2",
+      "strand": "g-dev-1",
+      "topic": "g-dev",
+      "level": "HL",
+      "page": 49,
+      "label": "Empowerment of women, Indigenous and minority groups",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-dev-1-s3",
+      "strand": "g-dev-1",
+      "topic": "g-dev",
+      "level": "HL",
+      "page": 49,
+      "label": "Microfinance, alternative trade and corporate social responsibility",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-dev-2-s1",
+      "strand": "g-dev-2",
+      "topic": "g-dev",
+      "level": "HL",
+      "page": 49,
+      "label": "Cultural traits, ethnicities, identities and changing diversity",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-dev-2-s2",
+      "strand": "g-dev-2",
+      "topic": "g-dev",
+      "level": "HL",
+      "page": 49,
+      "label": "Diffusion, imperialism, glocalisation and hybridity",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-dev-2-s3",
+      "strand": "g-dev-2",
+      "topic": "g-dev",
+      "level": "HL",
+      "page": 49,
+      "label": "Built cultural landscapes and diaspora influences",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-dev-3-s1",
+      "strand": "g-dev-3",
+      "topic": "g-dev",
+      "level": "HL",
+      "page": 50,
+      "label": "Local sourcing, resistance to TNCs and anti-immigration movements",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-dev-3-s2",
+      "strand": "g-dev-3",
+      "topic": "g-dev",
+      "level": "HL",
+      "page": 50,
+      "label": "Restrictions on personal freedom, protectionism and resource nationalism",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-dev-3-s3",
+      "strand": "g-dev-3",
+      "topic": "g-dev",
+      "level": "HL",
+      "page": 50,
+      "label": "Civil society, international-mindedness, social media and internet freedom",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-1-s1",
+      "strand": "g-risk-1",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 50,
+      "label": "Hacking, identity theft, surveillance and personal freedoms",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-1-s2",
+      "strand": "g-risk-1",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 50,
+      "label": "Political, economic and physical supply-chain risks",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-1-s3",
+      "strand": "g-risk-1",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 50,
+      "label": "Profit repatriation, tax avoidance and state sovereignty",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-1-s4",
+      "strand": "g-risk-1",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 50,
+      "label": "Disruptive innovations and renewed nationalism/tribalisation",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-2-s1",
+      "strand": "g-risk-2",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 51,
+      "label": "Transboundary pollution and responses",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-2-s2",
+      "strand": "g-risk-2",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 51,
+      "label": "Localised shipping pollution and carbon footprints of global flows",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-2-s3",
+      "strand": "g-risk-2",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 51,
+      "label": "Industrial relocation, pollution and global agribusiness",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-3-s1",
+      "strand": "g-risk-3",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 51,
+      "label": "International environmental and social civil society actions",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-3-s2",
+      "strand": "g-risk-3",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 51,
+      "label": "Reshoring and crowdsourcing for resilience",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-risk-3-s3",
+      "strand": "g-risk-3",
+      "topic": "g-risk",
+      "level": "HL",
+      "page": 51,
+      "label": "Cybersecurity, e-passports and management of global flows",
+      "coverage": "review-required"
+    }
+  ]
+}
