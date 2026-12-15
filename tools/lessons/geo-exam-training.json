@@ -1,0 +1,271 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "runoff",
+      "statement": "g-a-2-s2",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain two ways urbanisation can increase downstream flood risk.",
+      "weak": "Cities have more roads and floods.",
+      "developing": "Paving stops infiltration and drains take water into rivers.",
+      "strong": "Impermeable surfaces reduce infiltration and soil storage, increasing rapid overland flow and peak discharge. Storm drains connect paved surfaces directly to channels, shortening travel time and potentially synchronising tributary peaks downstream.",
+      "checks": [
+        "Impermeability",
+        "Infiltration and peak flow",
+        "Drainage connectivity",
+        "Downstream timing"
+      ],
+      "feedback": "Develop two distinct causal chains.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "water-scarcity",
+      "statement": "g-a-3-s1",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Distinguish",
+      "prompt": "Distinguish physical water scarcity from economic water scarcity, using examples of mechanisms.",
+      "weak": "Some countries have no water and some are poor.",
+      "developing": "Physical scarcity is not enough water; economic scarcity means limited access.",
+      "strong": "Physical scarcity occurs when available usable water is insufficient relative to demand, for example abstraction exceeding recharge in a dry basin. Economic scarcity occurs when water potentially exists but investment, treatment or distribution is inadequate, preventing reliable household access.",
+      "checks": [
+        "Physical supply versus demand",
+        "Physical mechanism",
+        "Economic access",
+        "Economic mechanism"
+      ],
+      "feedback": "Distinguish resource availability from access.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "sediment",
+      "statement": "g-b-3-s1",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain how groynes can change erosion rates along a coastline.",
+      "weak": "Groynes stop erosion.",
+      "developing": "Groynes trap sand and other beaches get less.",
+      "strong": "Groynes interrupt longshore sediment transport and may increase beach width updrift, improving wave-energy dissipation. Reduced downdrift sediment supply can create a negative sediment budget, narrowing the beach and exposing the coastline to greater wave attack.",
+      "checks": [
+        "Longshore transport",
+        "Updrift retention",
+        "Downdrift deficit",
+        "Erosion implication"
+      ],
+      "feedback": "Consider the whole sediment cell.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "acidification",
+      "statement": "g-b-1-s4",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain how increasing atmospheric carbon dioxide may affect coral reef growth.",
+      "weak": "Carbon dioxide makes the ocean hot.",
+      "developing": "Carbon dioxide enters water and makes it more acidic.",
+      "strong": "Some atmospheric CO₂ dissolves in seawater, altering the carbonate system and lowering pH. Lower carbonate-ion availability can make calcium carbonate skeleton formation more difficult, potentially reducing reef-building rates. Thermal bleaching is a separate, interacting stress.",
+      "checks": [
+        "CO₂ dissolution",
+        "Lower pH",
+        "Carbonate availability",
+        "Calcification"
+      ],
+      "feedback": "Do not confuse acidification and bleaching.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "salinity",
+      "statement": "g-c-3-s1",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain how irrigation can reduce agricultural productivity in hot arid environments.",
+      "weak": "Farmers use too much water.",
+      "developing": "Water evaporates and leaves salt in soil.",
+      "strong": "High evaporation removes irrigation water while dissolved salts remain. Inadequate drainage allows salts to accumulate in the root zone. High salt concentrations reduce plants' ability to take up water and may damage soil structure, lowering yields.",
+      "checks": [
+        "Evaporation",
+        "Salt accumulation",
+        "Drainage",
+        "Plant water uptake"
+      ],
+      "feedback": "Explain why adding water may reduce production.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "permafrost",
+      "statement": "g-c-1-s3",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain two reasons cold-environment settlements face high infrastructure costs.",
+      "weak": "It is cold and far away.",
+      "developing": "Frozen ground damages roads and supplies cost more.",
+      "strong": "Thawing ground ice can cause differential settlement, so buildings and pipelines need specially designed foundations and maintenance. Remoteness and seasonal transport limitations raise the cost of bringing in materials and maintaining reliable supply routes.",
+      "checks": [
+        "Ground instability",
+        "Engineering costs",
+        "Accessibility",
+        "Transport costs"
+      ],
+      "feedback": "Link physical constraints to economic consequences.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "hazard-risk",
+      "statement": "g-d-2-s3",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain why earthquakes of similar magnitude can have different impacts on communities.",
+      "weak": "Poor countries suffer more.",
+      "developing": "Different buildings and populations change damage.",
+      "strong": "Magnitude measures event size, not local shaking intensity or exposure. Soft ground can amplify shaking, while dense settlement increases the people and assets exposed. Enforced earthquake-resistant standards and accessible emergency services may reduce vulnerability and disruption.",
+      "checks": [
+        "Magnitude versus local conditions",
+        "Exposure",
+        "Structural vulnerability",
+        "Preparedness"
+      ],
+      "feedback": "Income alone does not determine vulnerability.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "lahar",
+      "statement": "g-d-1-s2",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain how a volcanic eruption can generate a damaging secondary hazard.",
+      "weak": "A volcano causes a mudslide.",
+      "developing": "Ash mixes with water and moves downhill.",
+      "strong": "Loose volcanic debris can mix with heavy rainfall or meltwater, forming a lahar. Gravity directs the dense flow along valleys, potentially reaching settlements beyond the immediate eruption zone; sediment and water can damage bridges and block drainage.",
+      "checks": [
+        "Volcanic material",
+        "Water input",
+        "Downslope transport",
+        "Consequences"
+      ],
+      "feedback": "Trace the process from eruption to downstream impacts.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "leakage",
+      "statement": "g-e-3-s2",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain two ways international tourism revenue can leak out of a host economy.",
+      "weak": "Foreign companies get money.",
+      "developing": "Hotels import things and send profits abroad.",
+      "strong": "Hotels may import food, equipment or services, transferring part of visitor expenditure to overseas suppliers rather than local producers. Foreign-owned businesses may repatriate profits to shareholders elsewhere, reducing the share retained in the destination economy.",
+      "checks": [
+        "Imported inputs",
+        "Overseas payments",
+        "Profit repatriation",
+        "Local retention"
+      ],
+      "feedback": "Distinguish revenue generated from income retained.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "capacity",
+      "statement": "g-e-4-s1",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain why a site's tourism carrying capacity can vary over time.",
+      "weak": "Sometimes there are too many tourists.",
+      "developing": "It changes when seasons or facilities change.",
+      "strong": "During wet periods, paths and fragile vegetation may be more susceptible to trampling, lowering ecological capacity. Improved waste collection, transport or visitor management can reduce congestion at a given visitor number, changing social or infrastructural capacity.",
+      "checks": [
+        "Conditional capacity",
+        "Seasonal ecology",
+        "Management change",
+        "Capacity dimension"
+      ],
+      "feedback": "Specify which dimension of capacity changes.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "food-access",
+      "statement": "g-f-1-s1",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain why sufficient national food availability may coexist with food insecurity.",
+      "weak": "Food is not shared equally.",
+      "developing": "Poor people cannot buy the food.",
+      "strong": "Food availability measures supply, not household entitlement. Low incomes and high prices may prevent households purchasing enough nutritious food. Conflict, poor roads or disrupted markets can also prevent supplies reaching particular places, reducing physical access and stability.",
+      "checks": [
+        "Availability versus access",
+        "Economic access",
+        "Spatial access",
+        "Food security consequence"
+      ],
+      "feedback": "National production does not measure individual consumption.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "disease",
+      "statement": "g-f-2-s4",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Distinguish",
+      "prompt": "Distinguish geographical controls on vector-borne and waterborne transmission.",
+      "weak": "Both happen because places are dirty.",
+      "developing": "Mosquitoes spread one and water spreads the other.",
+      "strong": "Vector-borne transmission depends on suitable habitat and contact with an infected vector; mosquito breeding conditions vary with temperature and water availability. Waterborne transmission depends on exposure to contaminated water, so sanitation failures and disrupted safe-water networks are key spatial controls.",
+      "checks": [
+        "Vector pathway",
+        "Habitat control",
+        "Waterborne pathway",
+        "Sanitation control"
+      ],
+      "feedback": "Explain different transmission pathways.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "heat",
+      "statement": "g-g-3-s1",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain two ways urban land cover can intensify the urban heat island.",
+      "weak": "Buildings make cities hot.",
+      "developing": "Concrete stores heat and there are fewer trees.",
+      "strong": "Built surfaces absorb and store solar energy, releasing heat slowly after sunset. Reduced vegetation limits shade and evapotranspiration, so a greater share of available energy can heat surfaces and surrounding air rather than evaporate water.",
+      "checks": [
+        "Heat storage",
+        "Delayed release",
+        "Vegetation loss",
+        "Reduced latent heat transfer"
+      ],
+      "feedback": "Separate heat storage from evapotranspiration.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "congestion",
+      "statement": "g-g-3-s2",
+      "paper": "Paper 1",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain why expanding road capacity may not reduce congestion in the long term.",
+      "weak": "More roads mean more cars.",
+      "developing": "People drive more if there are roads.",
+      "strong": "Additional capacity initially reduces travel time and the perceived cost of driving. Some people switch from other modes, make additional journeys or travel farther. Induced demand can fill the new capacity, reducing the long-term congestion benefit.",
+      "checks": [
+        "Initial capacity",
+        "Reduced travel cost",
+        "Behavioural change",
+        "Induced demand"
+      ],
+      "feedback": "Complete the feedback from lower costs to congestion.",
+      "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    }
+  ]
+}
