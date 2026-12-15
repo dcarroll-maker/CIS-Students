@@ -22,11 +22,12 @@
       "level": "SL/HL",
       "requirement": "Detailed examples of agricultural water-quality issues and different stakeholders",
       "links": [
+        "gulf-hypoxia-2026",
         "gulf-hypoxia",
         "chesapeake-tmdl"
       ],
       "status": "partial",
-      "next": "Trace agricultural nutrients to downstream impacts, distinguishing farm, community and regulator perspectives; strengthen farm-specific evidence."
+      "next": "Compare measured Gulf hypoxia in 2024–26 with Chesapeake nutrient governance. Link agricultural runoff, weather and stratification; obtain farm-level costs and nutrient-load evidence."
     },
     {
       "id": "g-a-3-req-2",
@@ -113,10 +114,12 @@
       "level": "SL/HL",
       "requirement": "One coastal management decision-making case with actor perspectives",
       "links": [
+        "sand-motor-delfland",
+        "medmerry-realignment",
         "netherlands-sand-motor"
       ],
       "status": "partial",
-      "next": "Add documented decision process, competing actor positions and evaluated outcomes for the Sand Motor."
+      "next": "Compare sediment nourishment and managed realignment, including agencies, landowners, recreation and conservation. Review decision records and independent outcomes."
     },
     {
       "id": "g-b-3-req-2",
@@ -125,11 +128,12 @@
       "level": "SL/HL",
       "requirement": "One conflicting coastal land-use case and stakeholder outcomes",
       "links": [
+        "medmerry-realignment",
         "venice-heritage",
         "hk-mangroves-2026"
       ],
       "status": "partial",
-      "next": "Choose a defined contested coastal land-use decision and document outcomes for competing stakeholders."
+      "next": "Use managed realignment and changed land use; add directly documented landowner perspectives and compensation outcomes."
     },
     {
       "id": "g-b-3-req-3",
@@ -164,11 +168,12 @@
       "level": "SL/HL",
       "requirement": "Detailed examples of extreme-environment characteristics and habitation challenges",
       "links": [
+        "svalbard-tourism",
         "death-valley",
         "arctic-carbon"
       ],
       "status": "partial",
-      "next": "Compare habitation and accessibility in one named hot arid and one named cold settlement; add local infrastructure and living-condition evidence."
+      "next": "Use Svalbard's settlement and infrastructure constraints; retain a contrasting hot arid example and strengthen evidence for habitation."
     },
     {
       "id": "g-c-3-req-1",
@@ -201,10 +206,11 @@
       "level": "SL/HL",
       "requirement": "Detailed tourism examples involving local and global stakeholders",
       "links": [
+        "svalbard-tourism",
         "death-valley"
       ],
       "status": "partial",
-      "next": "Add a contrasting cold-environment tourism example and evidence of local and global operator roles."
+      "next": "Compare Svalbard's global cruise operators, local guides, seasonal employment and ecological pressures with an arid destination; obtain local retention measures."
     },
     {
       "id": "g-c-4-req-1",
@@ -213,11 +219,12 @@
       "level": "SL/HL",
       "requirement": "One desertification case with human and physical dimensions",
       "links": [
+        "loess-restoration",
         "loess-plateau",
         "aral-water-balance"
       ],
       "status": "partial",
-      "next": "Choose a dryland desertification case and distinguish climate variability from land management, soil loss and restoration outcomes."
+      "next": "Use dated Loess Plateau erosion and vegetation recovery; distinguish dryland degradation from formal desertification and obtain independent household and water outcomes."
     },
     {
       "id": "g-c-4-req-2",
@@ -238,11 +245,12 @@
       "level": "SL/HL",
       "requirement": "Two earthquakes of similar magnitude with contrasting human impacts",
       "links": [
-        "noto-earthquake",
-        "turkiye-earthquakes-2023"
+        "noto-2024",
+        "turkiye-earthquakes-2023",
+        "noto-earthquake"
       ],
       "status": "partial",
-      "next": "Compare magnitude 7.5 Noto and 7.8 Türkiye sequence; add matched local intensity, secondary hazards, wellbeing and preparedness indicators, especially for Noto."
+      "next": "Compare USGS 7.5 Noto and 7.8 Türkiye events, building exposure, secondary hazards and preparedness; match impact definitions and reporting dates."
     },
     {
       "id": "g-d-3-req-2",
@@ -467,11 +475,13 @@
       "level": "SL/HL",
       "requirement": "Two contrasting detailed examples of uneven population distribution",
       "links": [
+        "australia-population-patterns",
+        "egypt-nile-distribution",
         "hk-age-structure-2025",
         "world-population"
       ],
       "status": "partial",
-      "next": "Use two contrasting countries with subnational density maps and evidence of core–periphery processes; age composition is not density."
+      "next": "Compare metropolitan coastal concentration with Nile corridor concentration. Use ABS maps and dated Egyptian distribution evidence; add updated matched density maps."
     },
     {
       "id": "g-pop-2-req-1",
@@ -508,12 +518,14 @@
       "level": "SL/HL",
       "requirement": "At least two forced movements including environmental and political push factors and consequences",
       "links": [
+        "bangladesh-disaster-displacement",
+        "syria-forced-migration",
         "forced-displacement-2024",
         "unhcr-displacement-2026",
         "bangladesh-coastal"
       ],
       "status": "partial",
-      "next": "Develop two named displacement movements, one environmental and one political, including origin, destination and consequences; totals are context only."
+      "next": "Compare environmental internal displacement and conflict-driven cross-border movement, origins, destinations and effects. Stocks are not flows; identify individual movement corridors with additional sources."
     },
     {
       "id": "g-pop-3-req-1",
@@ -577,11 +589,12 @@
       "level": "HL",
       "requirement": "At least two actual or potential global superpowers",
       "links": [
+        "us-china-global-power",
         "china-ev",
         "ev-supply-concentration-2025"
       ],
       "status": "partial",
-      "next": "Develop China and a second actual or potential superpower using comparative economic, political and cultural power evidence."
+      "next": "Compare US and Chinese 2025 nominal GDP, then add matched diplomatic, technological and cultural evidence; economic size alone is insufficient."
     },
     {
       "id": "g-power-2-req-1",
@@ -590,10 +603,12 @@
       "level": "HL",
       "requirement": "Two contrasting TNCs: global strategies and supply chains",
       "links": [
+        "apple-global-network",
+        "toyota-production-network",
         "ev-supply-concentration-2025"
       ],
       "status": "partial",
-      "next": "Research two named TNCs with contrasting strategies, ownership, locations, suppliers and value capture; sector shares are background only."
+      "next": "Compare Apple outsourcing and Toyota regional manufacturing. Map production functions, ownership and supplier networks; add independent worker and value-capture evidence."
     },
     {
       "id": "g-dev-1-req-1",
@@ -602,10 +617,11 @@
       "level": "HL",
       "requirement": "Detailed examples of affirmative action to close development gaps",
       "links": [
+        "india-panchayat-equity",
         "rwanda-representation"
       ],
       "status": "partial",
-      "next": "Add a second affirmative-action example and compare actual outcomes beyond political representation."
+      "next": "Contrast local Indian reservation with national Rwandan representation; evaluate substantive influence and measurable service outcomes beyond seat share."
     },
     {
       "id": "g-dev-2-req-1",
