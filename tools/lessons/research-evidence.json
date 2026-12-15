@@ -3442,6 +3442,351 @@
       "source": "https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/Bishan-Ang-Mo-Kio-Park",
       "task": "Compare the mechanism of this floodplain with the Happy Valley underground storage scheme.",
       "guidance": "Both manage excess runoff, but Singapore provides room for water within a multifunctional surface landscape while Happy Valley temporarily stores stormwater below recreation land. Compare site constraints and measured effectiveness."
+    },
+    {
+      "id": "gulf-hypoxia-2026",
+      "title": "Mississippi basin and Gulf hypoxia: agricultural nutrients",
+      "topics": [
+        "g-a",
+        "g-b",
+        "g-f",
+        "g-risk"
+      ],
+      "place": "Mississippi–Atchafalaya basin and northern Gulf, USA",
+      "coords": null,
+      "date": "NOAA summer surveys 2024–2026",
+      "kind": "Reported indicators",
+      "unit": "square miles of measured bottom-water hypoxia",
+      "rows": [
+        [
+          "2024",
+          6705
+        ],
+        [
+          "2025",
+          4402
+        ],
+        [
+          "2026",
+          1332
+        ]
+      ],
+      "evidence": "NOAA's annual surveys recorded a major decline across these three summers. The basin nutrient task force aims for a five-year average below 1,900 square miles by 2035. The 2026 forecast was 7,027 square miles, much larger than the surveyed extent.",
+      "reasoning": "Nitrogen and phosphorus from farms and other sources enter streams, stimulating algal production. Decomposition consumes oxygen; freshwater stratification can limit oxygen replenishment. Fish and mobile organisms may move, while less mobile benthic organisms are exposed to oxygen stress.",
+      "stakeholders": "Farmers face fertiliser and conservation costs; fishers depend on healthy waters; downstream communities and federal/state agencies seek nutrient reductions. Weather and river flows also affect the extent.",
+      "management": "Precision fertiliser timing, cover crops, riparian buffers, wetland restoration and wastewater treatment act at different points in the basin. Compare actual nutrient loads and multi-year hypoxia measurements.",
+      "limit": "A summer survey is a spatial snapshot; storms and mixing alter extent. A small zone in one year does not establish a sustained policy effect or achievement of the five-year target. Square miles are area, not volume.",
+      "source": "https://www.noaa.gov/news-release/noaa-and-partners-find-smaller-than-anticipated-hypoxic-zone-in-gulf-of-america",
+      "task": "Calculate the percentage reduction in measured extent from 2024 to 2026 and explain why it cannot be attributed entirely to farming practices.",
+      "guidance": "(6705−1332)/6705 ×100 ≈80.1%; weather, discharge, nutrient loads and mixing also affect survey outcomes.",
+      "secondary": "https://www.noaa.gov/news-release/gulf-of-mexico-dead-zone-larger-than-average-scientists-find"
+    },
+    {
+      "id": "sand-motor-delfland",
+      "title": "Netherlands Sand Motor: sediment-based coastal management",
+      "topics": [
+        "g-b",
+        "g-climate"
+      ],
+      "place": "Delfland coast, Netherlands",
+      "coords": null,
+      "date": "Construction 2011; ten-year evaluation 2021",
+      "kind": "Reported indicators",
+      "unit": "million m³ of placed sediment",
+      "rows": [
+        [
+          "Initial nourishment",
+          21.5
+        ]
+      ],
+      "evidence": "Rijkswaterstaat and the Province of South Holland constructed an artificial sand peninsula in 2011. Deltares evaluated its first ten years for coastal maintenance, recreation, nature and learning.",
+      "reasoning": "Waves, currents and wind redistribute the sediment along the coast and into dunes. The intervention works with natural sediment transport rather than attempting to fix the shoreline everywhere.",
+      "stakeholders": "National water authority prioritises safety; province and municipalities consider public access; recreation users value beach space; ecologists assess habitat development; researchers monitor sediment movement.",
+      "management": "Compare a large one-off nourishment with frequent smaller nourishments. Monitor shoreline position, sediment volumes, dune growth, ecological change and safe recreational access.",
+      "limit": "The initial volume is not the volume remaining or a measure of avoided flood loss. The evaluation is commissioned by a project authority; suitability depends on sediment supply and local wave climate.",
+      "source": "https://www.deltares.nl/en/expertise/publications/10-years-evaluation-of-the-sand-motor-results-of-the-monitoring-and-evaluation-program-mep-for-the-period-2011-to-2021",
+      "task": "Explain why the shoreline of the constructed peninsula is expected to change rather than remain fixed.",
+      "guidance": "Redistribution by waves, currents and wind is an intended mechanism; evaluate the wider sediment cell rather than erosion of the peninsula alone.",
+      "secondary": "https://www.rijkswaterstaat.nl/en/projects/iconic-structures/the-sand-motor"
+    },
+    {
+      "id": "medmerry-realignment",
+      "title": "Medmerry: managed coastal realignment and land-use trade-offs",
+      "topics": [
+        "g-b",
+        "g-climate"
+      ],
+      "place": "West Sussex, England",
+      "coords": null,
+      "date": "Opened November 2013; Environment Agency 2011–17 report",
+      "kind": "Reported indicators",
+      "unit": "ha of intertidal habitat",
+      "rows": [
+        [
+          "Created habitat",
+          183
+        ]
+      ],
+      "evidence": "The £28 million project deliberately opened a former coastal defence and provided approximately 7 km of new embankments. The Environment Agency reports protection for nearly 350 properties; RSPB manages the habitats and access.",
+      "reasoning": "Moving the defence inland allows low-lying land to flood tidally, creating a buffer and intertidal habitat. Embankments protect selected assets while the former defended land changes use.",
+      "stakeholders": "Environment Agency, landowners and farmers, residents, holiday parks, road and wastewater operators, RSPB and visitors. Protection and access benefits must be weighed against land-use change.",
+      "management": "Compare the costs of ongoing shingle maintenance with realignment, compensation, habitat value and residual risks. Examine who loses land or changes livelihoods and who gains protection.",
+      "limit": "Protected properties are not properties demonstrably saved in a particular storm. Agency reporting emphasises benefits; obtain landowner accounts and long-term monitoring to evaluate contested outcomes.",
+      "source": "https://www.gov.uk/government/news/environment-agency-flood-risk-schemes-win-3-construction-awards",
+      "task": "Evaluate one environmental benefit and one social trade-off of managed realignment.",
+      "guidance": "Intertidal habitat and flood storage can expand, but existing agricultural land uses may be displaced; assess compensation and distribution of protection.",
+      "secondary": "https://www.nationaltrust.org.uk/our-cause/nature-climate/climate-change-sustainability/case-study-medmerry-nature-reserve"
+    },
+    {
+      "id": "loess-restoration",
+      "title": "Loess Plateau: dryland degradation and restoration",
+      "topics": [
+        "g-c",
+        "g-a",
+        "g-f"
+      ],
+      "place": "North-west China",
+      "coords": null,
+      "date": "World Bank project account, 2007",
+      "kind": "Reported indicators",
+      "unit": "% perennial vegetation cover",
+      "rows": [
+        [
+          "Before interventions",
+          17
+        ],
+        [
+          "After interventions",
+          34
+        ]
+      ],
+      "evidence": "Two watershed projects targeted heavily eroded landscapes. World Bank reports perennial vegetation cover rising from 17% to 34% through replanting and restrictions on grazing.",
+      "reasoning": "Fine loess soils are vulnerable to erosion by runoff. Cultivation on slopes and vegetation removal increase exposure; revegetation, terraces and controlled grazing can reduce runoff and sediment loss while improving soil retention.",
+      "stakeholders": "Farm households, pastoral users, local authorities, downstream water users and project funders. Restrictions can impose short-term costs while restoration may improve long-term productivity.",
+      "management": "Evaluate terrace construction, vegetation recovery, alternative livelihoods and runoff monitoring. Consider whether vegetation choices match dryland water availability.",
+      "limit": "Historical project evidence, not a current vegetation estimate. The plateau contains diverse climates; this is land-degradation evidence, not proof that all locations meet a formal desertification classification. Funder reporting requires independent ecological and household evidence.",
+      "source": "https://www.worldbank.org/en/news/feature/2007/03/15/restoring-chinas-loess-plateau",
+      "task": "Calculate the percentage-point and relative increase in perennial cover.",
+      "guidance": "17 percentage points; relative increase (34−17)/17 ×100 =100%. Distinguish vegetation change from complete soil recovery.",
+      "secondary": "https://www.worldbank.org/en/topic/environment"
+    },
+    {
+      "id": "svalbard-tourism",
+      "title": "Svalbard: Arctic settlement and tourism transition",
+      "topics": [
+        "g-c",
+        "g-e"
+      ],
+      "place": "Longyearbyen, Svalbard, Norway",
+      "coords": null,
+      "date": "Norwegian government white paper 2023–24; 2024–25 budget reporting",
+      "kind": "Reported indicators",
+      "unit": "approximate conventional cruise passenger arrivals",
+      "rows": [
+        [
+          "2023",
+          47000
+        ],
+        [
+          "2024",
+          38000
+        ]
+      ],
+      "evidence": "Svalbard had 2,993 residents at 1 January 2024. The Norwegian government seeks to retain tourism as a pillar of Longyearbyen's economy. Conventional overseas cruise arrivals declined from about 47,000 in 2023 to 38,000 in 2024.",
+      "reasoning": "Cold, darkness, permafrost and remoteness constrain housing, transport and services. Arctic landscapes attract visitors; seasonal demand links local operators to global cruise networks. Sensitive ecosystems and limited emergency capacity constrain expansion.",
+      "stakeholders": "Residents, local guides, seasonal workers, international cruise firms, Norwegian authorities and conservation groups.",
+      "management": "Manage landing sites, visitor behaviour, guide standards and emergency capacity; compare local spending retention, seasonal employment and ecological disturbance.",
+      "limit": "Cruise arrivals are visits, not unique visitors or total tourists. Passenger numbers do not measure income retained locally or environmental impacts. Distinguish permanent registered residents from seasonal workers.",
+      "source": "https://www.regjeringen.no/en/documents/meld.-st.-26-20232024/id3041130/?ch=4",
+      "task": "Calculate the approximate percentage change in conventional cruise arrivals and explain one limitation of using it to evaluate tourism.",
+      "guidance": "(38000−47000)/47000 ×100 ≈−19.1%; changes in expedition cruises, overnight stays and spending are not included.",
+      "secondary": "https://www.regjeringen.no/no/dokumenter/prop.-1-s-20252026/id3123253/?ch=2"
+    },
+    {
+      "id": "noto-2024",
+      "title": "Noto Peninsula earthquake: vulnerability in an ageing region",
+      "topics": [
+        "g-d",
+        "g-pop"
+      ],
+      "place": "Ishikawa Prefecture, Japan",
+      "coords": null,
+      "date": "1 January 2024; USGS event account and JRC early impact inventory",
+      "kind": "Reported indicators",
+      "unit": "USGS moment magnitude",
+      "rows": [
+        [
+          "Noto earthquake",
+          7.5
+        ]
+      ],
+      "evidence": "USGS identified a shallow reverse-faulting earthquake near the northern Noto Peninsula, at about 10 km depth. A JRC event inventory reported 55,649 buildings damaged or destroyed in Ishikawa at its reporting date.",
+      "reasoning": "Shallow faulting can cause intense shaking; coastal uplift, tsunami, slope failures and disrupted roads create cascading impacts. Remote peninsular settlements and older housing can complicate rescue and service access.",
+      "stakeholders": "Residents, older people, local businesses, national and prefectural emergency authorities, engineers and healthcare providers.",
+      "management": "Assess building retrofit, tsunami warning and evacuation, redundant routes, temporary housing and recovery of isolated services. Compare local shaking and building inventories with Türkiye rather than only magnitude.",
+      "limit": "Early building counts are dated and not final totals. USGS magnitude differs from some national agency scales. Damage counts need comparable building exposure, survey definitions and dates.",
+      "source": "https://www.usgs.gov/news/featured-story/new-years-day-m75-earthquake-shakes-japans-west-coast",
+      "task": "Explain why a magnitude 7.5 event may produce very different impacts from a magnitude 7.8 event in another country.",
+      "guidance": "Compare depth, shaking, site geology, settlement exposure, construction, emergency access and preparedness; magnitude is only one part of risk.",
+      "secondary": "https://enatech.jrc.ec.europa.eu/view/hazard/145"
+    },
+    {
+      "id": "australia-population-patterns",
+      "title": "Australia: uneven population distribution and urban concentration",
+      "topics": [
+        "g-pop",
+        "g-g"
+      ],
+      "place": "Australia",
+      "coords": null,
+      "date": "ABS regional population 2024–25",
+      "kind": "Reported indicators",
+      "unit": "approximate people added to capital cities",
+      "rows": [
+        [
+          "2024–25",
+          325000
+        ]
+      ],
+      "evidence": "ABS reports that capital cities collectively gained almost 325,000 residents in 2024–25. Its regional maps show substantial growth in outer suburban statistical areas.",
+      "reasoning": "Coastal climate, ports, historical settlement, employment and infrastructure concentrate population in major metropolitan regions. Aridity, water availability and distances constrain many interior settlements; mining and Indigenous communities create exceptions.",
+      "stakeholders": "Metropolitan residents, regional communities, Traditional Owners, planners, employers and service providers.",
+      "management": "Use ABS density maps to compare metropolitan corridors and remote regions; assess transport, housing, water and equitable access to services.",
+      "limit": "Population growth is not density. The ABS maps and regional tables must be used for distribution; statistical boundaries vary and sparse areas are not empty or without cultural significance.",
+      "source": "https://www.abs.gov.au/statistics/people/population/regional-population/latest-release",
+      "task": "Use the linked density maps to compare coastal metropolitan regions and the interior; explain one physical and one human factor.",
+      "guidance": "Water and climate constraints contrast with coastal access; historical ports, employment and services reinforce metropolitan concentration.",
+      "secondary": "https://www.abs.gov.au/media-centre/media-releases/capital-city-growth-slows"
+    },
+    {
+      "id": "egypt-nile-distribution",
+      "title": "Egypt: population concentration in the Nile Valley and Delta",
+      "topics": [
+        "g-pop",
+        "g-a"
+      ],
+      "place": "Egypt",
+      "coords": null,
+      "date": "World Bank country assistance strategy, 2015 historical context",
+      "kind": "Reported indicators",
+      "unit": "% share (historical estimates)",
+      "rows": [
+        [
+          "Population concentrated on occupied land",
+          95
+        ],
+        [
+          "Share of national land occupied",
+          5
+        ]
+      ],
+      "evidence": "A 2015 World Bank strategy describes a strong concentration of population and economic activity along the Nile and its delta, estimating that 95% of the population lived and worked on 5% of the land.",
+      "reasoning": "The Nile supplies water and fertile alluvial soils in an otherwise predominantly arid country. Irrigated agriculture, transport, settlement history and Cairo's economic functions reinforce linear and deltaic concentration.",
+      "stakeholders": "Farmers, urban households, water managers, planners and businesses.",
+      "management": "Compare Nile corridor and desert settlements; investigate new urban development, farmland conversion and water demand. Use contemporary census maps for updated distribution.",
+      "limit": "The figures are historical approximations and must not be used as current population shares. The land definition is broad, not a precise census density measurement.",
+      "source": "https://documents1.worldbank.org/curated/en/853671468190130279/pdf/99722-CAS-P151429-SecM2015-0287-IFC-MIGA-SecM2015-0093-Box393212B-OUO-9.pdf",
+      "task": "Explain why a national mean population density can misrepresent Egypt's settlement geography.",
+      "guidance": "It averages densely settled river corridors with extensive sparsely settled desert; regional density maps reveal unequal distribution.",
+      "secondary": "https://www.worldbank.org/en/country/egypt"
+    },
+    {
+      "id": "bangladesh-disaster-displacement",
+      "title": "Bangladesh: disaster-related internal displacement",
+      "topics": [
+        "g-pop",
+        "g-climate",
+        "g-risk"
+      ],
+      "place": "Bangladesh",
+      "coords": null,
+      "date": "IOM assessment September–October 2025; update 2026",
+      "kind": "Reported indicators",
+      "unit": "estimated internally displaced persons",
+      "rows": [
+        [
+          "Chattogram division",
+          1212461
+        ],
+        [
+          "Dhaka division",
+          795798
+        ],
+        [
+          "Rajshahi division",
+          659000
+        ]
+      ],
+      "evidence": "IOM's national disaster-displacement assessment covers all eight divisions. Chattogram held about 24% of estimated disaster-displaced people and Dhaka about 16%; an estimated 581,532 people had been displaced since April 2024 by the assessment date.",
+      "reasoning": "Cyclones, floods and riverbank erosion may damage homes, farmland and livelihoods, forcing internal relocation. Migration networks, employment and affordability influence destinations; displacement can persist long after a hazard.",
+      "stakeholders": "Displaced households, host communities, local authorities, humanitarian organisations and employers.",
+      "management": "Improve disaster preparedness, housing and livelihood recovery, portable services and safe voluntary relocation; assess needs at both origin and destination.",
+      "limit": "These are estimated stocks at assessment, not individual migration routes or event-specific flows. They include multiple disaster types and times. Do not equate evacuation with long-term displacement.",
+      "source": "https://dtm.iom.int/reports/bangladesh-estimate-internally-displaced-persons-idps-bangladesh-due-disasters-round-1",
+      "task": "Explain why disaster displacement may create new urban inequalities even after the immediate hazard ends.",
+      "guidance": "Loss of assets and employment, insecure housing and pressure on services can increase vulnerability at destinations; recovery and return depend on resources.",
+      "secondary": "https://dtm.iom.int/dtm-insights/june-2026-edition/data-update-saving-lives-and-protecting-people-move-bangladesh"
+    },
+    {
+      "id": "syria-forced-migration",
+      "title": "Syria: conflict-driven refugee movement and changing return",
+      "topics": [
+        "g-pop",
+        "g-risk",
+        "g-dev"
+      ],
+      "place": "Syria, Türkiye and other host countries",
+      "coords": null,
+      "date": "UNHCR end-2025 estimates, December 2026 report",
+      "kind": "Reported indicators",
+      "unit": "million Syrian refugees worldwide",
+      "rows": [
+        [
+          "End 2024",
+          6.12
+        ],
+        [
+          "End 2025",
+          5.02
+        ]
+      ],
+      "evidence": "UNHCR reports that conflict beginning in 2011 generated large-scale refugee movement, including to Türkiye, Jordan and Lebanon. The political change in December 2024 preceded a reduction in the worldwide Syrian refugee stock by end 2025.",
+      "reasoning": "Violence, insecurity and destruction can force people across international borders. Host-country policy, family networks and livelihood opportunities influence destinations. Return depends on safety, housing, services and individual decisions.",
+      "stakeholders": "Refugees, internally displaced people, host communities, governments and UNHCR.",
+      "management": "Evaluate access to education, work and protection in destination countries and conditions for safe, voluntary and dignified return.",
+      "limit": "Refugee stock changes do not equal returns: status changes, resettlement, births and other factors may contribute. Do not combine refugee and IDP categories or assume all areas are safe.",
+      "source": "https://www.unhcr.org/europe/publications/impact-fall-assad-regime-syrian-displacement-and-protection-europe-report",
+      "task": "Calculate the percentage decline in the refugee stock and explain why it does not prove that displacement is resolved.",
+      "guidance": "(6.12−5.02)/6.12 ×100 ≈18.0%; many remain displaced and returnees may lack housing, services or security.",
+      "secondary": "https://www.unhcr.org/where-we-work/countries/syrian-arab-republic"
+    },
+    {
+      "id": "india-panchayat-equity",
+      "title": "India: affirmative action in local government",
+      "topics": [
+        "g-dev",
+        "g-pop"
+      ],
+      "place": "India",
+      "coords": null,
+      "date": "73rd constitutional amendment 1992; government 2024–25 reporting",
+      "kind": "Reported indicators",
+      "unit": "minimum reserved share (%)",
+      "rows": [
+        [
+          "Constitutional minimum for directly elected Panchayat seats for women",
+          33.333
+        ]
+      ],
+      "evidence": "Article 243D provides a minimum one-third reservation for women in directly elected Panchayat seats and chairperson offices. Many states have adopted higher quotas. Government programmes aim to strengthen leadership capacity.",
+      "reasoning": "Reserved seats reduce formal entry barriers to political representation. Local participation may influence public-service priorities, but resources, social norms and institutional authority shape substantive power.",
+      "stakeholders": "Elected women representatives, voters, local councils, state governments and civil society.",
+      "management": "Compare electoral representation, participation in decisions, public expenditure priorities and barriers to independent leadership. Contrast the local scale with Rwanda's national parliament.",
+      "limit": "A constitutional minimum is not an observed participation rate or proof of policy effects. State rules vary. Representation and empowerment are related but not identical.",
+      "source": "https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2003196&lang=2&reg=48",
+      "task": "Compare the mechanism of India's reserved local seats with Rwanda's parliamentary representation and explain why seat share is insufficient.",
+      "guidance": "Both change formal access to decision-making at different scales; evaluate substantive influence, public-service outcomes and persistent inequalities.",
+      "secondary": "https://localgov.unwomen.org/country/IND"
     }
   ]
 }
