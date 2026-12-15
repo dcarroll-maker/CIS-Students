@@ -1,0 +1,517 @@
+{
+  "schema": 1,
+  "scope": "Original comparative learning dossiers. Facts are drawn from linked dated evidence profiles; questions and indicative responses are unofficial teaching material. Evidence links do not certify complete syllabus coverage.",
+  "records": [
+    {
+      "id": "nutrient-governance",
+      "title": "Agricultural water pollution: Mississippi–Gulf and Chesapeake",
+      "statements": [
+        "g-a-3-s2",
+        "g-a-4-s3"
+      ],
+      "cases": [
+        "gulf-hypoxia-2026",
+        "chesapeake-tmdl"
+      ],
+      "context": "Compare the physical outcome of nutrient pollution in a large receiving marine environment with a basin-scale regulatory response. Trace the movement of pollutants from farms to rivers and coastal waters.",
+      "chain": [
+        "Fertiliser and manure inputs exceed crop uptake in some places",
+        "Runoff and drainage transfer dissolved nutrients downstream",
+        "Algal production increases; decomposition and stratification can reduce dissolved oxygen",
+        "Catchment nutrient controls seek to reduce loading before it reaches receiving waters"
+      ],
+      "facts": [
+        {
+          "q": "What did NOAA measure in 2024 and 2026?",
+          "a": "6,705 and 1,332 square miles of summer hypoxia, respectively.",
+          "source": "gulf-hypoxia-2026"
+        },
+        {
+          "q": "What is the Gulf management target?",
+          "a": "A five-year average below 1,900 square miles by 2035.",
+          "source": "gulf-hypoxia-2026"
+        },
+        {
+          "q": "What does Chesapeake's TMDL regulate?",
+          "a": "Permissible nitrogen, phosphorus and sediment loading across jurisdictions, not observed concentrations.",
+          "source": "chesapeake-tmdl"
+        }
+      ],
+      "evaluation": "A measured environmental outcome is not the same as a regulatory limit. Compare multi-year nutrient inputs and oxygen conditions; weather and mixing may produce large annual differences. Farm costs and downstream benefits are distributed unequally.",
+      "question": "Explain how agricultural activities can produce water-quality problems beyond the farm. [4]",
+      "answer": "Excess fertiliser can be transported in runoff from agricultural land into rivers. In the Mississippi basin this supplies nutrients to coastal waters, stimulating algal growth. Decomposition consumes dissolved oxygen and stratification may restrict its replenishment, creating hypoxic conditions that damage aquatic habitats. NOAA measured 1,332 square miles of Gulf hypoxia in summer 2026; this is a dated outcome, not proof of sole agricultural causation."
+    },
+    {
+      "id": "coastal-decisions",
+      "title": "Coastal management: Sand Motor and Medmerry",
+      "statements": [
+        "g-b-3-s1",
+        "g-b-3-s2",
+        "g-b-2-s1"
+      ],
+      "cases": [
+        "sand-motor-delfland",
+        "medmerry-realignment"
+      ],
+      "context": "Compare two interventions that accommodate coastal processes rather than defending every existing shoreline position. Both require decisions about land use, funding and acceptable risk.",
+      "chain": [
+        "Assess sediment budget and flood exposure",
+        "Choose nourishment or inland realignment according to local constraints",
+        "Natural redistribution or tidal inundation creates a dynamic buffer",
+        "Monitor shoreline, habitat, protection and stakeholder outcomes"
+      ],
+      "facts": [
+        {
+          "q": "How much sand was placed at the Sand Motor in 2011?",
+          "a": "21.5 million m³.",
+          "source": "sand-motor-delfland"
+        },
+        {
+          "q": "How much intertidal habitat was created at Medmerry?",
+          "a": "183 ha.",
+          "source": "medmerry-realignment"
+        },
+        {
+          "q": "What assets are protected at Medmerry?",
+          "a": "Nearly 350 properties, along with infrastructure and other assets.",
+          "source": "medmerry-realignment"
+        }
+      ],
+      "evaluation": "Nourishment needs sediment and suitable waves; realignment needs space and can change land ownership or livelihoods. Neither eliminates extreme-event risk. Compare protection performance and independent accounts of affected landowners.",
+      "question": "Evaluate the effectiveness of contrasting coastal management strategies. [10]",
+      "answer": "Structure an argument around risk reduction, ecological outcomes and distributional costs. Compare the Sand Motor's intended sediment redistribution with Medmerry's deliberate tidal flooding and inland embankments. Use dated design and habitat evidence, distinguish outputs from avoided damage, and conclude that effectiveness depends on sediment supply, space and stakeholder priorities."
+    },
+    {
+      "id": "coastal-ecosystems",
+      "title": "Reef and mangrove management: Great Barrier Reef and Hong Kong",
+      "statements": [
+        "g-b-3-s3",
+        "g-a-4-s4"
+      ],
+      "cases": [
+        "gbr-zoning-outcomes",
+        "hk-mangroves-2026"
+      ],
+      "context": "Different marine ecosystems provide habitat and economic benefits; management must address the pressures particular to each system.",
+      "chain": [
+        "Identify ecological functions and users",
+        "Restrict damaging extraction or habitat loss",
+        "Monitor ecological indicators and user access",
+        "Adapt policy in response to climate and local pressures"
+      ],
+      "facts": [
+        {
+          "q": "What change did the 2004 reef rezoning introduce?",
+          "a": "No-take protection rose from less than 5% to more than 33% of the Marine Park.",
+          "source": "gbr-zoning-outcomes"
+        },
+        {
+          "q": "What outcome did AIMS report for 2006–2024?",
+          "a": "Average coral trout biomass was 81% higher in protected than fished areas.",
+          "source": "gbr-zoning-outcomes"
+        },
+        {
+          "q": "What is Hong Kong's approximate mangrove area?",
+          "a": "624 hectares across approximately 70 stands.",
+          "source": "hk-mangroves-2026"
+        }
+      ],
+      "evaluation": "Reef fish biomass is an observed ecological comparison, while mangrove area is an inventory. Neither demonstrates complete ecosystem health. No-take zones do not prevent warming-induced bleaching; mangrove protection depends on tidal connectivity and development pressures.",
+      "question": "Explain two reasons why area-based protection may not guarantee coastal ecosystem sustainability. [4]",
+      "answer": "Protection can reduce local harvesting or development but cannot remove external pressures such as ocean warming or pollutants. Designation also requires monitoring and enforcement; area alone says little about ecological condition. Contrast reef biomass evidence with Hong Kong's mangrove area inventory."
+    },
+    {
+      "id": "extreme-extraction",
+      "title": "Cold and arid resource extraction: Diavik and Atacama",
+      "statements": [
+        "g-c-3-s2",
+        "g-c-3-s3",
+        "g-c-4-s2"
+      ],
+      "cases": [
+        "diavik-mining-2026",
+        "atacama-lithium"
+      ],
+      "context": "Global demand creates economic opportunities in remote environments. Contrast cold-region access and mine closure with arid-region brine extraction and water competition.",
+      "chain": [
+        "Global demand raises the economic value of deposits",
+        "Firms invest in specialised extraction and transport",
+        "Employment and export income coexist with local environmental costs",
+        "Closure, water monitoring and consultation shape long-term outcomes"
+      ],
+      "facts": [
+        {
+          "q": "What annual employment did Diavik report?",
+          "a": "About 1,100 jobs on average, with 22% held by Northern Indigenous employees.",
+          "source": "diavik-mining-2026"
+        },
+        {
+          "q": "When did Diavik production end?",
+          "a": "March 2026.",
+          "source": "diavik-mining-2026"
+        },
+        {
+          "q": "What is the key extraction method evidenced at Atacama?",
+          "a": "Lithium-rich brine extraction associated with evaporation ponds.",
+          "source": "atacama-lithium"
+        }
+      ],
+      "evaluation": "Company employment evidence is not a comprehensive livelihood measure. Remote access and rehabilitation are important at Diavik; water balance and Indigenous rights are central at Atacama. Satellite images cannot independently establish groundwater depletion.",
+      "question": "Discuss the extent to which mineral extraction benefits communities in extreme environments. [10]",
+      "answer": "Compare jobs, infrastructure and resource revenues with water competition, land disturbance and long-term closure. Use Diavik employment and Atacama's visible evaporation ponds, acknowledging source limitations. Judge benefits according to local retention, consultation and rehabilitation rather than global commodity demand."
+    },
+    {
+      "id": "earthquake-comparison",
+      "title": "Similar magnitude, contrasting vulnerability: Noto and Türkiye",
+      "statements": [
+        "g-d-1-s3",
+        "g-d-3-s1",
+        "g-d-3-s2",
+        "g-d-3-s3"
+      ],
+      "cases": [
+        "noto-2024",
+        "turkiye-earthquakes-2023"
+      ],
+      "context": "Compare earthquakes with broadly similar moment magnitudes, while distinguishing single-event and sequence effects. Evaluate exposure, construction, settlement geography and recovery capacity.",
+      "chain": [
+        "Fault rupture releases seismic energy",
+        "Depth, distance and local geology shape shaking",
+        "Buildings and infrastructure respond differently to shaking",
+        "Secondary hazards and disrupted access compound wellbeing impacts"
+      ],
+      "facts": [
+        {
+          "q": "What were the USGS magnitudes?",
+          "a": "Noto 7.5 (2024); first major Türkiye event 7.8 (2023).",
+          "source": "noto-2024"
+        },
+        {
+          "q": "What did the early Noto inventory report?",
+          "a": "55,649 buildings damaged or destroyed in Ishikawa.",
+          "source": "noto-2024"
+        },
+        {
+          "q": "What direct physical damage did the World Bank estimate for Türkiye?",
+          "a": "US$34.2 billion in its early rapid assessment.",
+          "source": "turkiye-earthquakes-2023"
+        }
+      ],
+      "evaluation": "Building counts and monetary damage are not equivalent metrics. Türkiye's estimate covers a sequence and a different geographic extent. Compare matched intensity, population exposure and construction types before asserting the relative importance of wealth or preparedness.",
+      "question": "Examine why earthquakes of similar magnitude can have contrasting human impacts. [10]",
+      "answer": "Start with comparable magnitude but explain that local shaking differs. Contrast exposed buildings, settlement accessibility, building standards and secondary hazards. Use named dated evidence without ranking unlike metrics, then evaluate the interaction of physical intensity and socially differentiated vulnerability."
+    },
+    {
+      "id": "volcanic-comparison",
+      "title": "Contrasting volcanic settings: Kīlauea and Tonga",
+      "statements": [
+        "g-d-1-s2",
+        "g-d-3-s1",
+        "g-d-3-s2"
+      ],
+      "cases": [
+        "kilauea-2018",
+        "tonga-damage-recovery"
+      ],
+      "context": "Compare a hotspot eruption dominated by lava inundation with a submarine volcanic event in a subduction setting that generated cascading tsunami and ash impacts.",
+      "chain": [
+        "Tectonic setting influences magma and eruption characteristics",
+        "Hazard processes create contrasting spatial footprints",
+        "Exposure of housing, water supply and transport determines direct disruption",
+        "Preparedness and recovery capacity shape wellbeing over time"
+      ],
+      "facts": [
+        {
+          "q": "What area did Kīlauea lava cover in 2018?",
+          "a": "Approximately 35.5 km².",
+          "source": "kilauea-2018"
+        },
+        {
+          "q": "What was Tonga's estimated direct physical damage in 2022?",
+          "a": "US$90.4 million.",
+          "source": "tonga-damage-recovery"
+        },
+        {
+          "q": "How large was this relative to GDP?",
+          "a": "Approximately 18.5%.",
+          "source": "tonga-damage-recovery"
+        }
+      ],
+      "evaluation": "Lava area and economic loss describe different dimensions. Island isolation and damaged communications can magnify indirect consequences. Compare displaced residents, service access and recovery periods with consistent definitions.",
+      "question": "Explain two ways in which the physical characteristics of volcanic events affect human wellbeing. [4]",
+      "answer": "Lava flows can inundate housing and roads, forcing relocation, as at Kīlauea in 2018. A submarine eruption can generate tsunami and ashfall, contaminating water and damaging communications, as in Tonga in 2022. The consequences depend on the location of people and services."
+    },
+    {
+      "id": "forced-movement",
+      "title": "Forced movements: Bangladesh and Syria",
+      "statements": [
+        "g-pop-2-s3",
+        "g-climate-2-s5"
+      ],
+      "cases": [
+        "bangladesh-disaster-displacement",
+        "syria-forced-migration"
+      ],
+      "context": "Compare environmental disaster-related displacement within Bangladesh with conflict-related cross-border movement from Syria. Treat origin, destination, status and duration as distinct dimensions.",
+      "chain": [
+        "Hazard or conflict destroys safety, livelihoods or housing",
+        "Households seek safer locations through available networks",
+        "Destination access depends on legal status, affordability and services",
+        "Return, local integration or further movement depends on recovery and security"
+      ],
+      "facts": [
+        {
+          "q": "Where did IOM estimate the largest stock of disaster-displaced people in Bangladesh in 2025?",
+          "a": "Chattogram division, about 1.21 million.",
+          "source": "bangladesh-disaster-displacement"
+        },
+        {
+          "q": "What was the Syrian refugee stock at end 2025?",
+          "a": "5.02 million worldwide, down from 6.12 million at end 2024.",
+          "source": "syria-forced-migration"
+        },
+        {
+          "q": "What is the main difference in the indicators?",
+          "a": "Bangladesh data are disaster-related internal displacement estimates; Syrian figures are cross-border refugee stocks.",
+          "source": "bangladesh-disaster-displacement"
+        }
+      ],
+      "evaluation": "Neither stock represents a flow or route. Environmental and political drivers can interact with poverty and insecurity. Avoid implying return is safe or voluntary solely because refugee numbers decline.",
+      "question": "Compare the consequences of two forced population movements for origin and destination areas. [10]",
+      "answer": "Compare lost assets and labour in origins with housing, employment and service demand in destinations. Distinguish internal from international legal status and assess host-community capacity and return conditions. Use dated estimates while acknowledging different definitions."
+    },
+    {
+      "id": "population-distribution",
+      "title": "Uneven population distribution: Australia and Egypt",
+      "statements": [
+        "g-pop-1-s1",
+        "g-pop-1-s3"
+      ],
+      "cases": [
+        "australia-population-patterns",
+        "egypt-nile-distribution"
+      ],
+      "context": "Compare coastal metropolitan concentration with a narrow river-valley and delta settlement pattern. Both are shaped by water availability and economic history, but at different spatial scales.",
+      "chain": [
+        "Physical suitability and water access influence settlement",
+        "Transport, agriculture and trade concentrate activity",
+        "Employment and infrastructure reinforce urban cores",
+        "Migration and planning reshape peripheral settlement"
+      ],
+      "facts": [
+        {
+          "q": "What historical population concentration did the World Bank report in Egypt?",
+          "a": "About 95% living and working on 5% of the land in its 2015 strategy.",
+          "source": "egypt-nile-distribution"
+        },
+        {
+          "q": "How much did Australia's capital city population grow in 2024–25?",
+          "a": "Almost 325,000 residents collectively.",
+          "source": "australia-population-patterns"
+        },
+        {
+          "q": "What source should be used to distinguish growth from density?",
+          "a": "ABS regional density maps and comparable local population tables.",
+          "source": "australia-population-patterns"
+        }
+      ],
+      "evaluation": "Egypt's figures are historical and Australia's growth statistic is not a density statistic. Students should compare maps with consistent geographic resolution and distinguish physical constraints from cumulative economic advantages.",
+      "question": "Explain how physical and human factors influence uneven population distribution. [4]",
+      "answer": "In Egypt, the Nile supplies water and fertile land in an arid country, concentrating agriculture and settlement along the valley and delta. In Australia, coastal ports, employment and services reinforce metropolitan concentration, while water scarcity and remoteness constrain many interior settlements."
+    },
+    {
+      "id": "age-transition",
+      "title": "Contrasting demographic change: Japan and Niger",
+      "statements": [
+        "g-pop-2-s1",
+        "g-pop-3-s1"
+      ],
+      "cases": [
+        "japan-ageing-2024",
+        "niger-demography-2024"
+      ],
+      "context": "Compare ageing and youthful demographic structures. Focus on mechanisms and policy implications rather than treating countries as fixed stages in a deterministic model.",
+      "chain": [
+        "Fertility and survival alter cohort sizes",
+        "Age structure changes workforce and dependency patterns",
+        "Service and housing demand shift spatially",
+        "Employment, health and education policies shape demographic outcomes"
+      ],
+      "facts": [
+        {
+          "q": "What share of Japan's population was aged 65+ in October 2024?",
+          "a": "29.3%.",
+          "source": "japan-ageing-2024"
+        },
+        {
+          "q": "What was Japan's annual population change?",
+          "a": "A decline of approximately 550,000.",
+          "source": "japan-ageing-2024"
+        },
+        {
+          "q": "What did the World Bank report for Niger's adolescent birth rate in 2024?",
+          "a": "142 births per 1,000 women aged 15–19.",
+          "source": "niger-demography-2024"
+        }
+      ],
+      "evaluation": "These are different demographic indicators; compare matched fertility, age and migration series for stronger numerical analysis. A large working-age share is a potential dividend, conditional on education, health and jobs.",
+      "question": "Discuss how contrasting demographic change affects development priorities. [10]",
+      "answer": "Compare demand for care, accessible services and labour in ageing Japan with education, reproductive health and job creation in youthful Niger. Explain cohort structure and momentum, evaluate spatial inequalities, and avoid assuming age structure determines economic outcomes."
+    },
+    {
+      "id": "urban-flood-design",
+      "title": "Urban flood resilience: Happy Valley and Bishan–Ang Mo Kio",
+      "statements": [
+        "g-a-2-s4",
+        "g-g-4-s2"
+      ],
+      "cases": [
+        "hk-happy-valley-storage",
+        "singapore-kallang-park"
+      ],
+      "context": "Compare underground stormwater storage in a dense urban catchment with a naturalised river and multifunctional floodplain.",
+      "chain": [
+        "Impermeable surfaces increase rapid runoff",
+        "Storm flows exceed channel or drainage capacity",
+        "Storage or floodplain space temporarily accommodates excess water",
+        "Controlled release and maintenance reduce pressure on downstream infrastructure"
+      ],
+      "facts": [
+        {
+          "q": "What is Happy Valley's storage capacity?",
+          "a": "60,000 m³.",
+          "source": "hk-happy-valley-storage"
+        },
+        {
+          "q": "What is the approximate length of its box culvert?",
+          "a": "650 m.",
+          "source": "hk-happy-valley-storage"
+        },
+        {
+          "q": "What was altered in Bishan–Ang Mo Kio Park?",
+          "a": "A concrete channel was replaced by a naturalised river within a flood-compatible park.",
+          "source": "singapore-kallang-park"
+        }
+      ],
+      "evaluation": "Design capacity and project description are not measured avoided flood damage. Underground infrastructure can retain surface land uses, while floodplain design supports habitat and recreation but requires space and safe access management.",
+      "question": "Evaluate the effectiveness of different approaches to urban flood management. [10]",
+      "answer": "Compare dense-city storage with space for high flows, use named design evidence, discuss land availability, cost, maintenance, environmental co-benefits and residual risk. Judge effectiveness against catchment conditions and independently monitored flood outcomes."
+    },
+    {
+      "id": "urban-exposure",
+      "title": "Urban environmental inequality: London and New York",
+      "statements": [
+        "g-g-3-s1",
+        "g-climate-3-s1"
+      ],
+      "cases": [
+        "london-ulez-2024",
+        "nyc-heat-vulnerability-2026"
+      ],
+      "context": "Compare the spatial and social distribution of two urban environmental hazards: traffic-related nitrogen dioxide and extreme heat.",
+      "chain": [
+        "Urban form and activity generate or concentrate environmental stress",
+        "Exposure varies with residence, work and travel",
+        "Health and resources affect sensitivity and adaptive capacity",
+        "Targeted policies seek to reduce exposure or vulnerability"
+      ],
+      "facts": [
+        {
+          "q": "What London-wide NO₂ reduction was estimated for 2024?",
+          "a": "27% relative to a modelled no-ULEZ scenario.",
+          "source": "london-ulez-2024"
+        },
+        {
+          "q": "What central and outer London reductions were estimated?",
+          "a": "54% and 24% respectively.",
+          "source": "london-ulez-2024"
+        },
+        {
+          "q": "What were reported heat-stress death rates for Black and white New Yorkers?",
+          "a": "1.2 and 0.4 per million, respectively, age-adjusted for 2016–2025.",
+          "source": "nyc-heat-vulnerability-2026"
+        }
+      ],
+      "evaluation": "Modelled pollution change differs from measured health rates. Group-level inequalities should prompt investigation of housing, cooling access, income, exposure and other structural factors, not biological or racial assumptions.",
+      "question": "Explain why environmental hazards affect urban residents unequally. [4]",
+      "answer": "Exposure differs because people live and work near different traffic sources or heat-retaining surfaces. Sensitivity and adaptive capacity vary with health, housing quality, access to cooling and transport. NYC's unequal age-adjusted heat-stress rates illustrate patterned vulnerability, not an individual causal relationship."
+    },
+    {
+      "id": "tnc-networks",
+      "title": "Contrasting TNC strategies: Apple and Toyota",
+      "statements": [
+        "g-power-2-s4",
+        "g-risk-1-s2"
+      ],
+      "cases": [
+        "apple-global-network",
+        "toyota-production-network"
+      ],
+      "context": "Compare a contractor-led electronics manufacturing network with a regionally distributed vehicle production network. Both rely on suppliers; the distinction concerns organisation and relative control, not a binary ownership classification.",
+      "chain": [
+        "Lead firms allocate functions across production locations",
+        "Supplier clusters and market proximity shape investment",
+        "Specialisation can lower costs and improve capabilities",
+        "Concentration and disruptions create incentives for diversification and buffers"
+      ],
+      "facts": [
+        {
+          "q": "Where does Apple identify major outsourcing partners?",
+          "a": "Mainland China, India, Japan, South Korea, Taiwan and Viet Nam in its FY2025 filing.",
+          "source": "apple-global-network"
+        },
+        {
+          "q": "How many vehicles did Toyota report producing worldwide in 2025?",
+          "a": "Approximately 9.951 million.",
+          "source": "toyota-production-network"
+        },
+        {
+          "q": "What share was produced outside Japan?",
+          "a": "About 67.1%, derived from reported world and Japan production.",
+          "source": "toyota-production-network"
+        }
+      ],
+      "evaluation": "Apple's location list is not a production-volume ranking; Toyota's vehicle count does not measure value capture. Corporate accounts should be supplemented by independent supplier and worker evidence. Consider outsourcing and regional assembly as overlapping strategies.",
+      "question": "Analyse the geographical factors that influence the global strategies of TNCs. [12]",
+      "answer": "Explain location factors using Apple's outsourced component/assembly network and Toyota's regional production. Link skilled labour, supplier agglomeration, logistics, market proximity and policy to spatial decisions. Compare flexibility, dependence and control; distinguish corporate-reported production and value capture."
+    },
+    {
+      "id": "political-empowerment",
+      "title": "Affirmative action: Rwanda and India",
+      "statements": [
+        "g-dev-1-s2"
+      ],
+      "cases": [
+        "rwanda-representation",
+        "india-panchayat-equity"
+      ],
+      "context": "Contrast national parliamentary representation with local-government reservation. Formal representation is one dimension of empowerment; actual influence is a separate outcome.",
+      "chain": [
+        "Identify barriers to political participation",
+        "Introduce quotas or reserved seats",
+        "Increase formal opportunities for representation",
+        "Evaluate authority, participation and policy outcomes"
+      ],
+      "facts": [
+        {
+          "q": "How many women held Rwanda's lower-house seats after the 2024 election?",
+          "a": "51 of 80, or 63.75%.",
+          "source": "rwanda-representation"
+        },
+        {
+          "q": "What is India's constitutional minimum reservation for women in directly elected Panchayat seats?",
+          "a": "One third.",
+          "source": "india-panchayat-equity"
+        },
+        {
+          "q": "Why are these percentages not equivalent?",
+          "a": "Rwanda's figure is observed national representation; India's is a statutory local minimum.",
+          "source": "india-panchayat-equity"
+        }
+      ],
+      "evaluation": "Quotas may reduce entry barriers but do not alone establish meaningful influence, equal income or access to services. Compare different scales, enforcement and social norms; seek actual decision-making and outcome evidence.",
+      "question": "Analyse how affirmative action may reduce development inequalities. [12]",
+      "answer": "Explain how reserved seats and quotas address institutional barriers. Contrast national Rwanda and local India, use correctly labelled figures, analyse possible influence over policy and public services, and qualify conclusions using actual participation and outcome evidence."
+    }
+  ]
+}
