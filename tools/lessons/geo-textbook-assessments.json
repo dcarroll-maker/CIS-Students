@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Original end-of-chapter synthesis tasks. Not official IB examination papers or markschemes; guidance is formative.",
+  "scope": "Original end-of-chapter synthesis tasks. Not official IB examination papers or markschemes; guidance is formative. Each chapter also contains an original evidence laboratory with an explicitly constructed dataset, three guided tasks and a fieldwork or research-design extension.",
   "records": [
     {
       "topic": "g-a",
@@ -20,7 +20,71 @@
           "guidance": "Explain basin-scale coordination, competing uses and quality/quantity; compare dated cases and assess participation, enforcement and distribution.",
           "check": "Evidence-led judgement"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Flood peaks, storage and transferred risk",
+        "reading": "Flood mitigation must be assessed at basin scale. A lower peak at one gauge can conceal a longer high-flow period or a displaced peak downstream. Compare storms of comparable magnitude and examine rainfall, antecedent conditions and tributary timing before attributing changes to engineering.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Hour after peak rain",
+          "Upstream Q (m³/s)",
+          "Downstream Q before storage (m³/s)",
+          "Downstream Q with storage (m³/s)"
+        ],
+        "rows": [
+          [
+            0,
+            12,
+            15,
+            15
+          ],
+          [
+            2,
+            58,
+            40,
+            28
+          ],
+          [
+            4,
+            32,
+            84,
+            48
+          ],
+          [
+            6,
+            18,
+            60,
+            54
+          ],
+          [
+            8,
+            12,
+            35,
+            42
+          ],
+          [
+            10,
+            10,
+            20,
+            28
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Determine the change in downstream peak discharge and timing.",
+            "guidance": "Before: 84 at hour 4; with storage: 54 at hour 6. Reduction = 30 m³/s or 35.7%; peak delayed by 2 hours."
+          },
+          {
+            "prompt": "Explain why discharge remains higher at hour 8 after intervention.",
+            "guidance": "Stored water is released after the initial peak, distributing the runoff over a longer period. This may sustain high flow downstream."
+          },
+          {
+            "prompt": "Evaluate whether the intervention necessarily reduces overall flood risk.",
+            "guidance": "Consider the local bankfull threshold, duration of inundation, downstream tributaries, exposed assets, maintenance and extreme events. The table shows attenuation, not proof of reduced losses."
+          }
+        ],
+        "method": "Design a paired-gauge investigation controlling for rainfall intensity, catchment size and antecedent moisture."
+      }
     },
     {
       "topic": "g-b",
@@ -40,7 +104,65 @@
           "guidance": "Compare zoning, restoration and pollution management; use reef and mangrove evidence, ecological outcomes, stakeholders and climate pressures.",
           "check": "Ecological evidence and trade-offs"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Sediment budgets and coastal management",
+        "reading": "Coastal systems redistribute sediment across cells. Structures that trap sediment may increase beach width locally while reducing sediment supply elsewhere. Shoreline change is not a direct measure of sediment volume because beach slope and profile also vary.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Beach sector",
+          "Width before groyne (m)",
+          "Width 2 years later (m)",
+          "Mean wave exposure (relative)"
+        ],
+        "rows": [
+          [
+            "Updrift A",
+            22,
+            36,
+            "High"
+          ],
+          [
+            "Updrift B",
+            25,
+            31,
+            "Moderate"
+          ],
+          [
+            "Downdrift C",
+            27,
+            18,
+            "High"
+          ],
+          [
+            "Downdrift D",
+            30,
+            24,
+            "Moderate"
+          ],
+          [
+            "Control E",
+            28,
+            27,
+            "Moderate"
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Calculate the percentage change in width at A and C.",
+            "guidance": "A: +14/22 × 100 = +63.6%. C: −9/27 × 100 = −33.3%."
+          },
+          {
+            "prompt": "Explain the contrasting pattern on either side of the structure.",
+            "guidance": "Sediment is retained updrift, widening the beach; downdrift sediment starvation can narrow the beach and increase exposure to erosion. Wave exposure also matters."
+          },
+          {
+            "prompt": "Evaluate the evidence for using groynes as a sustainable solution.",
+            "guidance": "Local gains and downdrift losses conflict; compare nourishment, managed retreat, asset exposure and maintenance. One control and two dates cannot isolate storms or seasonal beach cycles."
+          }
+        ],
+        "method": "Use repeated cross-profiles at matched tidal stages and record sediment size and wave conditions."
+      }
     },
     {
       "topic": "g-c",
@@ -60,7 +182,71 @@
           "guidance": "Compare contrasting cold and hot environments, extraction/tourism, access, local benefits, resource competition and long-term rehabilitation.",
           "check": "Contrasting places and conditional judgement"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Water access and desertification vulnerability",
+        "reading": "Aridity is a climatic characteristic; desertification is land degradation in drylands. Grazing pressure, soil properties, vegetation cover and drought interact, so a spatial pattern alone cannot establish one cause. Recovery may be possible but can become harder as topsoil is lost.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Site",
+          "Distance to water point (km)",
+          "Vegetation cover (%)",
+          "Exposed soil (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            0.5,
+            12,
+            72
+          ],
+          [
+            "B",
+            1,
+            22,
+            60
+          ],
+          [
+            "C",
+            2,
+            36,
+            47
+          ],
+          [
+            "D",
+            3,
+            49,
+            32
+          ],
+          [
+            "E",
+            4,
+            57,
+            25
+          ],
+          [
+            "F",
+            5,
+            54,
+            30
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Describe the spatial relationship and identify an anomaly.",
+            "guidance": "Vegetation generally increases with distance (12% to 57% at 4 km), while bare soil decreases. F reverses the trend slightly."
+          },
+          {
+            "prompt": "Explain one possible mechanism behind the relationship.",
+            "guidance": "Livestock concentrate near water, removing vegetation and compacting soil. Lower infiltration and greater runoff can increase erosion; alternative explanations include soils and slope."
+          },
+          {
+            "prompt": "Evaluate a proposal to add more water points.",
+            "guidance": "It may redistribute grazing but could extend degradation into new areas. Combine controlled stocking, seasonal rest, community access rules and monitoring of vegetation and soil."
+          }
+        ],
+        "method": "Select transects in several directions from multiple water points and compare rainfall, livestock density and soil type."
+      }
     },
     {
       "topic": "g-d",
@@ -80,7 +266,59 @@
           "guidance": "Compare zoning, standards and warning with relief, rehabilitation and reconstruction; use relevant events, matched evidence, capacity and residual risk.",
           "check": "Resilience over time"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Hazard exposure, vulnerability and recovery",
+        "reading": "Magnitude describes event size, whereas local intensity depends on distance, depth, geology and other conditions. A disaster's impacts also depend on people and assets exposed and their vulnerability. Absolute damage and proportional damage can produce different priorities.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "District",
+          "Buildings exposed",
+          "Buildings severely damaged",
+          "Water restored (days)"
+        ],
+        "rows": [
+          [
+            "A",
+            1000,
+            250,
+            8
+          ],
+          [
+            "B",
+            400,
+            180,
+            21
+          ],
+          [
+            "C",
+            2500,
+            300,
+            5
+          ],
+          [
+            "D",
+            600,
+            90,
+            12
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Calculate the severe-damage rate in each district.",
+            "guidance": "A 25%; B 45%; C 12%; D 15%. C has most severely damaged buildings but B the highest proportion."
+          },
+          {
+            "prompt": "Explain why severe damage rates and recovery times may vary.",
+            "guidance": "Construction quality, local ground conditions and access to repair resources affect damage and restoration. Network failures or difficult access may delay recovery."
+          },
+          {
+            "prompt": "Justify which district should receive priority assistance.",
+            "guidance": "B has the largest proportion damaged and longest water disruption, but C has more buildings damaged. Consider people per building, critical facilities, vulnerable groups and logistical feasibility before deciding."
+          }
+        ],
+        "method": "Compare neighbourhood construction and service disruption using consistent damage criteria; avoid attributing causation without ground-condition data."
+      }
     },
     {
       "topic": "g-e",
@@ -100,7 +338,64 @@
           "guidance": "Compare caps, fees, community revenue sharing and conservation; distinguish policy design from observed outcomes and consider access.",
           "check": "Ecological, economic and social outcomes"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Visitor pressure and tourism trade-offs",
+        "reading": "Tourism carrying capacity is multidimensional: ecological thresholds, resident tolerance, infrastructure capacity and visitor experience need not coincide. Revenue may grow while local retention declines. The optimum is not automatically the highest visitor count.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Scenario",
+          "Visitors/day",
+          "Gross receipts (currency units/day)",
+          "Local retention (%)",
+          "Waste (kg/day)"
+        ],
+        "rows": [
+          [
+            "Low",
+            200,
+            10000,
+            75,
+            60
+          ],
+          [
+            "Moderate",
+            500,
+            25000,
+            68,
+            170
+          ],
+          [
+            "High",
+            900,
+            45000,
+            49,
+            390
+          ],
+          [
+            "Very high",
+            1200,
+            60000,
+            35,
+            600
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Calculate locally retained receipts for high and very high scenarios.",
+            "guidance": "High: 45,000 × 0.49 = 22,050; very high: 60,000 × 0.35 = 21,000."
+          },
+          {
+            "prompt": "Explain why visitor growth may not increase local benefits proportionally.",
+            "guidance": "External operators, imports and profit leakage may rise; infrastructure and waste costs can also grow."
+          },
+          {
+            "prompt": "Evaluate a proposed cap of 900 visitors per day.",
+            "guidance": "It retains more income than the highest scenario and produces less waste, but ecological thresholds, resident preferences, employment, seasonal variation and enforcement must be assessed."
+          }
+        ],
+        "method": "Survey residents, workers and visitors separately; use waste and water-use monitoring across peak and off-peak periods."
+      }
     },
     {
       "topic": "g-f",
@@ -120,7 +415,64 @@
           "guidance": "Choose one coherent focus; compare named interventions, target groups, implementation, sustainability and measured outcomes.",
           "check": "Intervention evidence"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Food access and nutrition inequalities",
+        "reading": "Food availability is distinct from access, utilisation and stability. A neighbourhood may have enough food shops yet face unaffordable healthy diets. Health outcomes are mediated by income, transport, knowledge, disease and care, so a single indicator is inadequate.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Area",
+          "Median weekly income (units)",
+          "Healthy food basket (units)",
+          "Travel to fresh food (min)",
+          "Child undernutrition (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            400,
+            80,
+            10,
+            4
+          ],
+          [
+            "B",
+            250,
+            75,
+            25,
+            11
+          ],
+          [
+            "C",
+            180,
+            72,
+            40,
+            18
+          ],
+          [
+            "D",
+            300,
+            100,
+            15,
+            9
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Calculate basket cost as a percentage of income for A and C.",
+            "guidance": "A: 20%; C: 40%. The cheaper nominal basket in C is less affordable."
+          },
+          {
+            "prompt": "Explain how economic and physical access may interact.",
+            "guidance": "Lower income limits purchasing power; longer journeys add costs and time, potentially limiting varied diets. Other health and household factors also matter."
+          },
+          {
+            "prompt": "Evaluate whether reducing food prices alone would address the pattern.",
+            "guidance": "Price support may improve affordability, but transport, food safety, health care, household distribution and income stability also shape nutrition. The dataset does not establish causality."
+          }
+        ],
+        "method": "Compare equal-sized baskets and household sizes, then examine access by public transport and walking at different times."
+      }
     },
     {
       "topic": "g-g",
@@ -140,7 +492,65 @@
           "guidance": "Compare named strategies, specific objectives, distributional outcomes and trade-offs; distinguish design from measured outcomes.",
           "check": "Equity and long-term outcomes"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Urban heat and unequal exposure",
+        "reading": "The urban heat island results from altered energy exchange, including reduced evapotranspiration, heat storage, urban geometry and anthropogenic heat. Temperature is only part of heat risk: humidity, duration, housing conditions and ability to cool also matter.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Site",
+          "Tree canopy (%)",
+          "Day air temp (°C)",
+          "Night air temp (°C)"
+        ],
+        "rows": [
+          [
+            "Dense street",
+            5,
+            34.8,
+            29.9
+          ],
+          [
+            "Commercial canyon",
+            8,
+            35.2,
+            30.4
+          ],
+          [
+            "Housing estate",
+            20,
+            33.6,
+            28.7
+          ],
+          [
+            "Park edge",
+            45,
+            31.9,
+            27.1
+          ],
+          [
+            "Park interior",
+            70,
+            30.5,
+            25.9
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Calculate the daytime and night-time temperature differences between the commercial canyon and park interior.",
+            "guidance": "Day: 4.7°C; night: 4.5°C."
+          },
+          {
+            "prompt": "Explain the association between canopy and temperature.",
+            "guidance": "Shade reduces solar heating; evapotranspiration transfers energy as latent heat; less impervious cover may reduce stored heat. Geometry, wind and traffic also affect temperatures."
+          },
+          {
+            "prompt": "Evaluate prioritising tree planting in the hottest street.",
+            "guidance": "It may reduce heat exposure and provide co-benefits, but space, maintenance, water, ventilation, housing quality and distribution of vulnerable residents matter. Combine trees with shade and cooling access."
+          }
+        ],
+        "method": "Use synchronised shielded air-temperature measurements at equal height, repeat at different times, and record land cover and wind."
+      }
     },
     {
       "topic": "g-pop",
@@ -160,7 +570,64 @@
           "guidance": "Compare youthful and ageing populations, services, employment, policy and spatial variation. A demographic dividend is conditional on opportunities.",
           "check": "Balanced demographic judgement"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Age structure and demographic opportunity",
+        "reading": "Dependency ratios are age-based proxies, not direct measures of economic dependence. An expanding working-age share can create a demographic dividend only if education, health, employment and institutions support productive opportunities.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Population",
+          "Aged 0–14 (%)",
+          "Aged 15–64 (%)",
+          "Aged 65+ (%)",
+          "Employment among 15–64 (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            36,
+            59,
+            5,
+            55
+          ],
+          [
+            "B",
+            22,
+            68,
+            10,
+            72
+          ],
+          [
+            "C",
+            13,
+            60,
+            27,
+            76
+          ],
+          [
+            "D",
+            28,
+            65,
+            7,
+            48
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Calculate total dependency ratios for A and C per 100 working-age people.",
+            "guidance": "A: (36+5)/59 × 100 = 69.5; C: (13+27)/60 × 100 = 66.7."
+          },
+          {
+            "prompt": "Explain why A and C may require different public spending despite similar ratios.",
+            "guidance": "A has more children needing schools and child health care; C has more older people needing pensions, care and accessible services."
+          },
+          {
+            "prompt": "Evaluate which population has the greatest potential demographic dividend.",
+            "guidance": "B has the largest working-age share and relatively high employment; D's low employment suggests underused potential. Productivity, gender equity, education and job quality are missing."
+          }
+        ],
+        "method": "Draw proportional population bars and calculate youth and old-age dependency separately before comparing policy needs."
+      }
     },
     {
       "topic": "g-climate",
@@ -180,7 +647,59 @@
           "guidance": "Compare adaptation and mitigation, exposure and capacity, time scales, named evidence, distribution and limits to risk reduction.",
           "check": "Scale, equity and evidence"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Climate feedbacks, exposure and adaptation",
+        "reading": "A forcing initiates an energy imbalance; a feedback modifies the response. Melting snow can reduce albedo and increase absorbed shortwave radiation. Thawing permafrost can release greenhouse gases, further changing the energy balance. Feedback magnitude depends on location, season and timescale.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Surface condition",
+          "Incoming shortwave (W/m²)",
+          "Albedo",
+          "Absorbed shortwave (W/m²)"
+        ],
+        "rows": [
+          [
+            "Snow-covered",
+            200,
+            0.8,
+            40
+          ],
+          [
+            "Mixed snow/ground",
+            200,
+            0.5,
+            100
+          ],
+          [
+            "Exposed dark ground",
+            200,
+            0.2,
+            160
+          ],
+          [
+            "Dark ground, less sun",
+            150,
+            0.2,
+            120
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Calculate the change in absorbed shortwave from snow to dark ground under equal incoming radiation.",
+            "guidance": "160 − 40 = 120 W/m². Absorption = incoming × (1 − albedo)."
+          },
+          {
+            "prompt": "Explain how this change can reinforce warming.",
+            "guidance": "Additional absorption can warm the surface, accelerating melt and exposing darker material; the reinforcing loop continues while conditions permit."
+          },
+          {
+            "prompt": "Evaluate whether the table demonstrates the global strength of the ice–albedo feedback.",
+            "guidance": "No. It illustrates a local mechanism under specified conditions; area, season, clouds, outgoing radiation, heat transport and other feedbacks determine global influence."
+          }
+        ],
+        "method": "Compare satellite-derived snow extent and surface albedo by season, avoiding confusion between surface temperature and air temperature."
+      }
     },
     {
       "topic": "g-res",
@@ -200,7 +719,59 @@
           "guidance": "Compare efficiency, circular economy, demand management and technological supply; assess rebound, affordability, access and ecological limits.",
           "check": "Trade-offs and outcomes"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "The water–food–energy nexus",
+        "reading": "Resource security depends on reliable access, not simply domestic production. Food, water and energy policies can transfer resource demands across sectors and borders. Efficiency gains may be offset by expanded consumption, so assess absolute resource use as well as intensity.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Food supply option",
+          "Annual food output (t)",
+          "Local water use (m³)",
+          "Local energy use (MWh)"
+        ],
+        "rows": [
+          [
+            "Rain-fed farming",
+            800,
+            80000,
+            120
+          ],
+          [
+            "Irrigated farming",
+            1200,
+            360000,
+            300
+          ],
+          [
+            "Efficient irrigation",
+            1200,
+            240000,
+            360
+          ],
+          [
+            "Imported food",
+            1200,
+            20000,
+            180
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Calculate local water use per tonne for irrigated and efficient irrigation.",
+            "guidance": "Irrigated: 300 m³/t; efficient: 200 m³/t, a 33.3% reduction."
+          },
+          {
+            "prompt": "Explain a trade-off associated with efficient irrigation.",
+            "guidance": "Water withdrawal falls but energy use rises by 60 MWh, potentially increasing costs or emissions depending on the electricity supply."
+          },
+          {
+            "prompt": "Evaluate reliance on imports as a resource security strategy.",
+            "guidance": "It reduces local water pressure but shifts virtual water demand abroad and introduces trade, price and logistics risks. Imported resource use is not included in the table."
+          }
+        ],
+        "method": "Create a system boundary diagram including embedded water, energy, trade and waste; compare life-cycle rather than only local data."
+      }
     },
     {
       "topic": "g-power",
@@ -220,7 +791,54 @@
           "guidance": "Analyse flows and uneven connectivity, formal barriers, concentration and dependency; synthesise across scales with named examples and counterarguments.",
           "check": "Synthesis across networks"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Trade networks and concentration risk",
+        "reading": "Networks create opportunities through specialisation and economies of scale, but dependence on a few suppliers or routes increases vulnerability. Economic power includes the ability to set rules, finance investments and influence where value is captured.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Supplier",
+          "Import share in year 1 (%)",
+          "Import share in year 2 (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            55,
+            35
+          ],
+          [
+            "B",
+            25,
+            25
+          ],
+          [
+            "C",
+            10,
+            20
+          ],
+          [
+            "D",
+            10,
+            20
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Determine the combined share of the two largest suppliers in each year.",
+            "guidance": "Year 1: 80%; year 2: 60%. Largest supplier share falls by 20 percentage points."
+          },
+          {
+            "prompt": "Explain how diversification can reduce some risks without eliminating them.",
+            "guidance": "More supplier options reduce dependence on a single producer, but suppliers may share ports, raw materials, finance or geopolitical exposures."
+          },
+          {
+            "prompt": "Examine whether diversification necessarily reduces unequal global power.",
+            "guidance": "It can widen opportunities and bargaining options, but lead firms may retain intellectual property, finance, contracts and profits. Examine value added and control, not just trade shares."
+          }
+        ],
+        "method": "Map supplier locations and shared transport nodes; add ownership and value-added data before inferring network resilience."
+      }
     },
     {
       "topic": "g-dev",
@@ -240,7 +858,64 @@
           "guidance": "Compare local agency, affirmative action, economic alternatives and civil society; evaluate actual influence, outcomes and unintended effects.",
           "check": "Power, agency and evaluation"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Measuring development and unequal outcomes",
+        "reading": "Human development concerns capabilities and opportunities, not income alone. National averages can conceal inequalities between regions, genders and minority groups. Indicators reflect choices about what matters and may omit political freedoms or environmental sustainability.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Region",
+          "Income per person (units)",
+          "School completion (%)",
+          "Women in paid work (%)",
+          "Life expectancy (years)"
+        ],
+        "rows": [
+          [
+            "A",
+            22000,
+            92,
+            68,
+            81
+          ],
+          [
+            "B",
+            30000,
+            76,
+            45,
+            77
+          ],
+          [
+            "C",
+            12000,
+            84,
+            70,
+            79
+          ],
+          [
+            "D",
+            8000,
+            58,
+            38,
+            69
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Compare A and B using two non-income indicators.",
+            "guidance": "A has school completion 16 percentage points higher and women in paid work 23 points higher; life expectancy is four years higher."
+          },
+          {
+            "prompt": "Explain why higher income does not necessarily produce higher human development.",
+            "guidance": "Distribution, public services, discrimination, institutions and policy affect conversion of income into opportunities."
+          },
+          {
+            "prompt": "Evaluate the usefulness of constructing a single development index from these indicators.",
+            "guidance": "A composite aids comparison but weighting and normalisation affect rankings; it can hide regional disparities and does not capture all capabilities. These are not sufficient to calculate official HDI or GII."
+          }
+        ],
+        "method": "Compare indicator rankings using different transparent weights and discuss which voices or dimensions are absent."
+      }
     },
     {
       "topic": "g-risk",
@@ -260,7 +935,59 @@
           "guidance": "Compare diversification, reshoring, redundancy, civil society and governance; consider costs, privacy where relevant, and transfer of risk across places.",
           "check": "Multi-scale resilience"
         }
-      ]
+      ],
+      "investigation": {
+        "title": "Supply-chain resilience and trade-offs",
+        "reading": "Resilience includes the capacity to absorb shocks, recover and adapt. Redundancy can reduce downtime but increase costs and environmental footprints. A short recovery time alone does not establish resilience if the costs or impacts are transferred elsewhere.",
+        "scope": "Constructed classroom dataset for geographical reasoning; not observed measurements or an official IB examination.",
+        "headers": [
+          "Strategy",
+          "Annual cost (million units)",
+          "Disruption days per scenario",
+          "Normal annual transport emissions (t CO₂e)"
+        ],
+        "rows": [
+          [
+            "Single distant supplier",
+            10,
+            30,
+            1200
+          ],
+          [
+            "Dual distant suppliers",
+            11,
+            15,
+            1450
+          ],
+          [
+            "Regional backup",
+            12,
+            7,
+            1000
+          ],
+          [
+            "Local reserve stock",
+            13,
+            4,
+            1250
+          ]
+        ],
+        "tasks": [
+          {
+            "prompt": "Calculate the cost premium and disruption-day reduction for a regional backup versus a single supplier.",
+            "guidance": "Cost +2 million (20%); disruption −23 days (76.7% reduction)."
+          },
+          {
+            "prompt": "Explain why dual sourcing may increase emissions and still leave shared risks.",
+            "guidance": "More routes or smaller shipments may increase transport intensity; suppliers may depend on the same components, ports or communications infrastructure."
+          },
+          {
+            "prompt": "Evaluate which strategy offers greatest resilience.",
+            "guidance": "Local stock minimises modelled downtime but has highest cost; regional backup has lower emissions and good recovery. Compare shock probability, inventory lifespan, labour impacts, supplier dependence and thresholds."
+          }
+        ],
+        "method": "Stress-test simultaneous transport and data failures; include inventory costs, demand uncertainty and lifecycle emissions."
+      }
     }
   ]
 }
