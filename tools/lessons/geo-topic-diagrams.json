@@ -1,0 +1,227 @@
+{
+  "schema": 1,
+  "scope": "Original conceptual process diagrams. Arrows represent simplified relationships, not measured magnitudes or universal causal laws.",
+  "records": [
+    {
+      "topic": "g-a",
+      "title": "Drainage basin response",
+      "steps": [
+        "Intense rainfall",
+        "Infiltration capacity exceeded",
+        "Rapid surface runoff",
+        "Higher and earlier discharge peak"
+      ],
+      "annotations": [
+        "Rainfall intensity and antecedent moisture",
+        "Surface permeability and drainage connections",
+        "Channel conveyance and temporary storage"
+      ],
+      "question": "Why might a wooded basin have a longer lag time?",
+      "answer": "Interception, infiltration and storage delay water reaching the channel."
+    },
+    {
+      "topic": "g-b",
+      "title": "Sediment cell",
+      "steps": [
+        "Sediment enters from cliffs and rivers",
+        "Longshore transport redistributes material",
+        "Sediment accumulates or leaves the cell",
+        "Shoreline changes"
+      ],
+      "annotations": [
+        "Wave approach and current direction",
+        "Grain size and sediment availability",
+        "Engineering can interrupt sediment flux"
+      ],
+      "question": "How can a groyne transfer erosion risk?",
+      "answer": "It can trap sediment and reduce downdrift supply."
+    },
+    {
+      "topic": "g-c",
+      "title": "Dryland degradation feedback",
+      "steps": [
+        "Vegetation loss",
+        "Exposed soil and rapid runoff",
+        "Erosion and reduced soil productivity",
+        "Further vegetation loss"
+      ],
+      "annotations": [
+        "Drought and grazing pressure",
+        "Land tenure and water management",
+        "Restoration may interrupt the reinforcing loop"
+      ],
+      "question": "Which intervention could interrupt the loop?",
+      "answer": "Locally appropriate vegetation recovery and grazing management can improve soil protection."
+    },
+    {
+      "topic": "g-d",
+      "title": "Hazard to disaster",
+      "steps": [
+        "Physical hazard",
+        "Exposed people and infrastructure",
+        "Vulnerability and capacity",
+        "Unequal impacts and recovery"
+      ],
+      "annotations": [
+        "Magnitude, intensity and footprint",
+        "Building standards and preparedness",
+        "Income, access and social networks"
+      ],
+      "question": "Why are two events of similar magnitude not necessarily equally damaging?",
+      "answer": "Exposure, local intensity, construction and preparedness differ."
+    },
+    {
+      "topic": "g-e",
+      "title": "Visitor pressure and destination management",
+      "steps": [
+        "Attractions and accessibility",
+        "Visitor demand",
+        "Pressure on sites and services",
+        "Management and visitor response"
+      ],
+      "annotations": [
+        "Seasonality and marketing",
+        "Ecological and social carrying capacity",
+        "Fees, caps, dispersal and resident access"
+      ],
+      "question": "Why could dispersal simply transfer pressure?",
+      "answer": "Alternative sites may lack capacity and receive additional visitors."
+    },
+    {
+      "topic": "g-f",
+      "title": "Food security system",
+      "steps": [
+        "Production and imports",
+        "Distribution and markets",
+        "Household access and utilisation",
+        "Nutrition and stability"
+      ],
+      "annotations": [
+        "Climate, land, inputs and water",
+        "Storage, transport and prices",
+        "Income, sanitation and diet quality"
+      ],
+      "question": "Why may food supply rise while hunger persists?",
+      "answer": "Food may remain unaffordable or inaccessible to vulnerable households."
+    },
+    {
+      "topic": "g-g",
+      "title": "Urban heat and vulnerability",
+      "steps": [
+        "Built surfaces and waste heat",
+        "Heat storage and reduced evapotranspiration",
+        "Elevated local temperature",
+        "Unequal exposure and health risk"
+      ],
+      "annotations": [
+        "Surface cover and street geometry",
+        "Weather and night-time cooling",
+        "Housing, work and cooling access"
+      ],
+      "question": "How does vegetation reduce heat risk?",
+      "answer": "Shade and evapotranspiration can lower local temperatures, though access varies."
+    },
+    {
+      "topic": "g-pop",
+      "title": "Demographic momentum",
+      "steps": [
+        "High past fertility",
+        "Large young cohorts",
+        "Many people enter reproductive ages",
+        "Births may remain above deaths"
+      ],
+      "annotations": [
+        "Changing fertility",
+        "Survival and life expectancy",
+        "Migration and age structure"
+      ],
+      "question": "Why can population continue growing after fertility falls?",
+      "answer": "Large cohorts of potential parents may sustain total births."
+    },
+    {
+      "topic": "g-climate",
+      "title": "Ice–albedo feedback",
+      "steps": [
+        "Initial warming",
+        "Reduced ice and snow cover",
+        "Lower surface albedo",
+        "Greater shortwave absorption and further warming"
+      ],
+      "annotations": [
+        "Initial climate forcing",
+        "Darker land or ocean exposed",
+        "Season, clouds and energy balance modify the effect"
+      ],
+      "question": "What makes this a positive feedback?",
+      "answer": "The process reinforces the initial warming rather than opposing it."
+    },
+    {
+      "topic": "g-res",
+      "title": "Water–food–energy nexus",
+      "steps": [
+        "Water abstraction",
+        "Energy for pumping and treatment",
+        "Water and energy used in food production",
+        "Resource demand and waste"
+      ],
+      "annotations": [
+        "Water availability and quality",
+        "Electricity price and generation mix",
+        "Diet, irrigation efficiency and waste prevention"
+      ],
+      "question": "Why can desalination shift pressure to another resource?",
+      "answer": "It requires energy and produces brine needing management."
+    },
+    {
+      "topic": "g-power",
+      "title": "Global production networks",
+      "steps": [
+        "Lead firm designs and coordinates",
+        "Suppliers provide components",
+        "Assembly and logistics connect markets",
+        "Revenue and value distributed unequally"
+      ],
+      "annotations": [
+        "Skills, costs and location decisions",
+        "Transport and regulatory conditions",
+        "Intellectual property, wages and profits"
+      ],
+      "question": "Why do gross exports not measure local value capture?",
+      "answer": "Imported inputs and foreign-owned profits may account for much of export value."
+    },
+    {
+      "topic": "g-dev",
+      "title": "Agency and development",
+      "steps": [
+        "Barriers to resources and decisions",
+        "Targeted access or representation",
+        "Potential increase in agency",
+        "Outcomes depend on implementation"
+      ],
+      "annotations": [
+        "Legal rights and informal norms",
+        "Education, employment and representation",
+        "Measure actual influence, not just participation"
+      ],
+      "question": "Why is representation an incomplete measure of empowerment?",
+      "answer": "Formal seats do not guarantee decision-making authority or resource access."
+    },
+    {
+      "topic": "g-risk",
+      "title": "Network resilience",
+      "steps": [
+        "Shock at a critical node",
+        "Disruption propagates through dependencies",
+        "Buffers and alternative suppliers respond",
+        "Recovery and adaptation"
+      ],
+      "annotations": [
+        "Concentration and correlated risks",
+        "Stock, substitution and lead times",
+        "Trade-offs between efficiency and redundancy"
+      ],
+      "question": "Why can reshoring fail to reduce risk?",
+      "answer": "Domestic production may still rely on one exposed supplier or imported inputs."
+    }
+  ]
+}
