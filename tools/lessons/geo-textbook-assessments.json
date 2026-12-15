@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Original end-of-chapter synthesis tasks. Not official IB examination papers or markschemes; guidance is formative. Each chapter also contains an original evidence laboratory with an explicitly constructed dataset, three guided tasks and a fieldwork or research-design extension. Includes original advanced readings, source-linked spatial investigations and indicative extended-response exemplars. Includes 39 original diagnostic multiple-choice checks with explanatory feedback.",
+  "scope": "Original end-of-chapter synthesis tasks. Not official IB examination papers or markschemes; guidance is formative. Each chapter also contains an original evidence laboratory with an explicitly constructed dataset, three guided tasks and a fieldwork or research-design extension. Includes original advanced readings, source-linked spatial investigations and indicative extended-response exemplars. Includes 39 original diagnostic multiple-choice checks with explanatory feedback. Each chapter includes a curated authentic visual source with interpretation and limitations; images remain hosted by the original publisher.",
   "records": [
     {
       "topic": "g-a",
@@ -190,7 +190,16 @@
           "correct": 1,
           "explanation": "Faster conveyance can transfer a flood peak downstream."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Aral Sea shoreline retreat",
+        "caseId": "aral-water-balance",
+        "provider": "NASA Earth Observatory",
+        "kind": "Satellite time series",
+        "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/aral-sea/",
+        "task": "Identify the former lake boundary, the separate basins and changes in water extent. Compare the same season and explain the role of river diversion.",
+        "limitation": "Satellite area is not water volume; the water balance and abstraction records are needed to establish causation."
+      }
     },
     {
       "topic": "g-b",
@@ -374,7 +383,16 @@
           "correct": 1,
           "explanation": "Changes in carbonate chemistry can reduce calcification."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Reef morphology and heat stress",
+        "caseId": "coral-heat-stress",
+        "provider": "NASA Earth Observatory",
+        "kind": "Satellite-derived thermal maps",
+        "url": "https://science.nasa.gov/earth/earth-observatory/heat-stress-on-the-great-barrier-reef-152561/",
+        "task": "Identify the coastal shelf, reef distribution and thermal-stress pattern. Explain why exposure varies along the reef.",
+        "limitation": "Thermal stress does not directly show observed bleaching, mortality or recovery."
+      }
     },
     {
       "topic": "g-c",
@@ -564,7 +582,16 @@
           "correct": 1,
           "explanation": "Water evaporates or is transpired while salts remain."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Death Valley: flash flooding in an arid basin",
+        "caseId": "death-valley",
+        "provider": "NASA Earth Observatory",
+        "kind": "Satellite comparison and event photography",
+        "url": "https://science.nasa.gov/earth/earth-observatory/death-valley-flash-flooding-150181/",
+        "task": "Trace drainage paths and identify roads or settlements vulnerable to runoff. Explain why an arid environment can experience sudden floods.",
+        "limitation": "The imagery is from 2022, whereas the linked heat profile reports 2024; do not treat them as one event."
+      }
     },
     {
       "topic": "g-d",
@@ -742,7 +769,16 @@
           "correct": 1,
           "explanation": "Hazard characteristics interact with exposure and vulnerability."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Kīlauea lava-flow footprint",
+        "caseId": "kilauea-2018",
+        "provider": "NASA Earth Observatory",
+        "kind": "2018 satellite image collection",
+        "url": "https://science.nasa.gov/earth/earth-observatory/kilauea-from-orbit/",
+        "task": "Locate the summit, East Rift Zone and coastal lava deposits. Annotate the relationship between topography, lava flow and exposed settlements.",
+        "limitation": "Image dates and sensor bands vary; a visible lava footprint cannot quantify all social impacts."
+      }
     },
     {
       "topic": "g-e",
@@ -925,7 +961,16 @@
           "correct": 1,
           "explanation": "Sustainability includes local benefits, resident welfare and ecological impacts."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Heron Island: coral reef tourism",
+        "caseId": "gbr-zoning-outcomes",
+        "provider": "NASA Earth Observatory",
+        "kind": "Satellite image and site description",
+        "url": "https://science.nasa.gov/earth/earth-observatory/heron-island-australia-2040/",
+        "task": "Identify the cay, surrounding reef and marine access. Explain how primary tourism resources also create environmental management challenges.",
+        "limitation": "Historical imagery cannot establish current visitor numbers, carrying capacity or conservation effectiveness."
+      }
     },
     {
       "topic": "g-f",
@@ -1108,7 +1153,16 @@
           "correct": 1,
           "explanation": "A population denominator permits more meaningful comparison."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Coastal flooding and health exposure",
+        "caseId": "bangladesh-coastal",
+        "provider": "NASA Earth Observatory",
+        "kind": "Historical before-and-after flood imagery",
+        "url": "https://science.nasa.gov/earth/earth-observatory/flooding-in-bangladesh-51441/",
+        "task": "Compare the May and July 2011 scenes. Identify inundated land and suggest how flooding could affect safe water and food access.",
+        "limitation": "Satellite water extent does not identify contamination, disease incidence or nutritional outcomes."
+      }
     },
     {
       "topic": "g-g",
@@ -1292,7 +1346,16 @@
           "correct": 1,
           "explanation": "Infrastructure provision differs from observed outcomes."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Greater Dhaka: urban growth and flood exposure",
+        "caseId": "dhaka-megacity-growth",
+        "provider": "NASA Earth Observatory",
+        "kind": "Spatial visualisation and flood-risk discussion",
+        "url": "https://science.nasa.gov/earth/earth-observatory/rising-flood-risks-in-bangladesh-150274/",
+        "task": "Identify expansion of the urban footprint and its relationship with low-lying land. Suggest how planning could reduce exposure.",
+        "limitation": "Population and land-cover boundaries differ; imagery alone does not quantify housing vulnerability."
+      }
     },
     {
       "topic": "g-pop",
@@ -1475,7 +1538,16 @@
           "correct": 1,
           "explanation": "The dividend is conditional on economic and institutional opportunities."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Dhaka: urban expansion over time",
+        "caseId": "dhaka-megacity-growth",
+        "provider": "NASA Scientific Visualization Studio",
+        "kind": "Historical satellite visualisation",
+        "url": "https://science.nasa.gov/svs/dhaka-bangladesh-urban-growth/",
+        "task": "Compare the 1972 and 2001 urban footprints. Describe direction and extent of expansion; distinguish urban land growth from population growth.",
+        "limitation": "Historical visualisation is not a current population estimate or a measure of migration."
+      }
     },
     {
       "topic": "g-climate",
@@ -1653,7 +1725,16 @@
           "correct": 1,
           "explanation": "Adaptation reduces harm from climate impacts; mitigation addresses forcing."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Arctic sea ice: seasonal and long-term change",
+        "caseId": "arctic-change-2025",
+        "provider": "NASA Earth Observatory",
+        "kind": "Annual satellite-derived maps",
+        "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/arctic-sea-ice/",
+        "task": "Compare September minima with the long-term median; identify regional contrasts and explain how changing albedo may reinforce warming.",
+        "limitation": "Extent is not thickness or volume; the maps cannot isolate the contribution of a single climate feedback."
+      }
     },
     {
       "topic": "g-res",
@@ -1831,7 +1912,16 @@
           "correct": 1,
           "explanation": "Lower cost or greater efficiency can stimulate demand."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Aral Sea: resource trade-offs and exposed lakebed",
+        "caseId": "aral-water-balance",
+        "provider": "NASA Earth Observatory",
+        "kind": "Orbital photograph and interpretation",
+        "url": "https://science.nasa.gov/earth/earth-observatory/dunes-and-desert-replace-the-aral-sea-152887/",
+        "task": "Annotate water, exposed lakebed and surrounding dryland. Connect irrigation demand with environmental costs and potential health impacts.",
+        "limitation": "Photographic evidence of landscape change cannot by itself quantify crop production, dust exposure or water allocation."
+      }
     },
     {
       "topic": "g-power",
@@ -2001,7 +2091,16 @@
           "correct": 1,
           "explanation": "Faster connections reduce travel or communication time."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Suez Canal: global network connectivity",
+        "caseId": "suez-disruption",
+        "provider": "NASA Earth Observatory",
+        "kind": "Orbital image and canal geography",
+        "url": "https://science.nasa.gov/earth/earth-observatory/suez-canal-port-said-86994/",
+        "task": "Trace canal branches, ports and approaches. Explain why a narrow transit corridor can exercise disproportionate influence over global trade.",
+        "limitation": "Historical image shows physical network structure, not the 2024 traffic disruption."
+      }
     },
     {
       "topic": "g-dev",
@@ -2181,7 +2280,16 @@
           "correct": 1,
           "explanation": "Subnational and social disparities may be hidden."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Arctic greening: environment and livelihoods",
+        "caseId": "arctic-carbon",
+        "provider": "NOAA Arctic Report Card",
+        "kind": "Mapped vegetation-index trends",
+        "url": "https://arctic.noaa.gov/report-card/report-card-2025/tundra-greenness-2025/",
+        "task": "Compare areas of greening and browning. Discuss why environmental change can affect livelihoods and cultural practices differently across communities.",
+        "limitation": "NDVI measures spectral vegetation properties; it cannot measure cultural identity, Indigenous wellbeing or political agency."
+      }
     },
     {
       "topic": "g-risk",
@@ -2356,7 +2464,16 @@
           "correct": 1,
           "explanation": "Costs may be transferred to other people or places."
         }
-      ]
+      ],
+      "visualEvidence": {
+        "title": "Suez Canal: a strategic shipping chokepoint",
+        "caseId": "suez-disruption",
+        "provider": "NASA Earth Observatory",
+        "kind": "Historical orbital photograph",
+        "url": "https://science.nasa.gov/earth/earth-observatory/ship-traffic-on-the-suez-canal-egypt-6794/",
+        "task": "Identify the narrow waterway and surrounding land. Explain how route concentration creates systemic risk; sketch alternative trade routes separately.",
+        "limitation": "The historical image is not evidence of present-day vessel positions or disruption magnitude."
+      }
     }
   ]
 }
