@@ -2416,6 +2416,209 @@
       "secondary": "https://www.dsd.gov.hk/others/HVUSSS/en/news/53.html",
       "task": "If 60,000 m³ were emptied at a constant 1.5 m³/s, estimate the time; explain why actual drawdown may differ.",
       "guidance": "40,000 seconds, about 11.1 hours. Inflow, operating rules, gravity drainage and variable pumping rates are omitted."
+    },
+    {
+      "id": "enso-2022-2023",
+      "title": "Contrasting ENSO impacts: Australia and western South America",
+      "topics": [
+        "g-b",
+        "g-climate",
+        "g-a"
+      ],
+      "place": "Eastern Australia; Ecuador and Peru",
+      "coords": null,
+      "date": "2022 La Niña and 2023 El Niño; BoM and WMO reports",
+      "kind": "Documented event or process",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "Australia's 2022 climate review describes unusually wet conditions in much of the country, including heavy rain and flooding in the east. WMO reports El Niño-related coastal floods and reduced fishing catches in Peru and Ecuador during 2023.",
+      "reasoning": "ENSO alters tropical Pacific ocean–atmosphere circulation; El Niño can weaken upwelling off western South America and shift rainfall, while La Niña increases wet-weather likelihood in eastern Australia. Other climate drivers also contribute.",
+      "stakeholders": "Farmers, fishing communities, households, emergency services and meteorological agencies.",
+      "management": "Compare seasonal forecasting, flood warnings, fisheries monitoring and livelihood support.",
+      "limit": "Not every El Niño or La Niña produces the same impacts. Australian rainfall also reflected the Indian Ocean Dipole and Southern Annular Mode; local outcomes need additional evidence.",
+      "source": "https://www.bom.gov.au/climate/current/annual/aus/2022/",
+      "task": "Compare the mechanisms and two geographically contrasting consequences of the ENSO phases.",
+      "guidance": "Link changes in circulation to rainfall and upwelling; distinguish eastern Australian flood impacts from South American fisheries and flood impacts. Acknowledge other drivers.",
+      "secondary": "https://public.wmo.int/media/press-release/el-nino-and-climate-change-impacts-slam-latin-america-and-caribbean-2023"
+    },
+    {
+      "id": "hurricane-ian-2022",
+      "title": "Hurricane Ian: coastal hazards in Florida",
+      "topics": [
+        "g-b",
+        "g-climate"
+      ],
+      "place": "Southwestern Florida, USA",
+      "coords": [
+        26.64,
+        -81.87
+      ],
+      "date": "September 2022; NOAA satellite-service account",
+      "kind": "Reported indicators",
+      "unit": "feet of reported inundation",
+      "rows": [
+        [
+          "Lower end of reported southwestern coastal inundation",
+          12
+        ],
+        [
+          "Upper end of reported southwestern coastal inundation",
+          18
+        ]
+      ],
+      "evidence": "NOAA's account reports coastal inundation of roughly 12–18 feet above ground along parts of southwestern Florida, alongside wind and rainfall hazards.",
+      "reasoning": "Storm winds push seawater towards shore; coastal configuration and bathymetry influence surge. Rainfall and impaired drainage can compound flooding.",
+      "stakeholders": "Coastal residents, businesses, emergency responders, insurers and planners.",
+      "management": "Evaluate evacuation, warning communication, building standards, land-use planning and accessible recovery support.",
+      "limit": "The range describes reported local inundation, not an average for Florida, and is not directly interchangeable with gauge surge height. Add disaggregated human-impact evidence.",
+      "source": "https://www.nesdis.noaa.gov/news/hurricane-ians-path-of-destruction",
+      "task": "Convert the reported range into metres (1 foot = 0.3048 m). Explain why impacts vary within the coastline.",
+      "guidance": "About 3.66–5.49 m; elevation, coastal configuration, building quality, exposure and preparedness vary."
+    },
+    {
+      "id": "turkiye-earthquakes-2023",
+      "title": "Türkiye earthquakes and differential vulnerability",
+      "topics": [
+        "g-d",
+        "g-g"
+      ],
+      "place": "Southern Türkiye",
+      "coords": [
+        37.2,
+        37
+      ],
+      "date": "6 February 2023; USGS and World Bank assessment 27 February 2023",
+      "kind": "Reported indicators",
+      "unit": "US$ billion estimated direct physical damage",
+      "rows": [
+        [
+          "Türkiye (early rapid assessment)",
+          34.2
+        ]
+      ],
+      "evidence": "USGS identifies a magnitude 7.8 earthquake in the sequence. A rapid World Bank assessment estimated US$34.2 billion in direct physical damage in Türkiye, with approximately 1.25 million people temporarily without homes.",
+      "reasoning": "Fault rupture causes shaking; aftershocks and vulnerable building stock compound disruption. Building design, enforcement, tenancy, service access and resources influence losses and recovery.",
+      "stakeholders": "Residents, refugees, local authorities, engineers, health and education providers.",
+      "management": "Compare code enforcement, retrofits, safe reconstruction and accessible support; use matched local shaking and damage evidence.",
+      "limit": "Damage estimates were early and cover Türkiye, not Syria or every loss category. Sequence impacts cannot be assigned solely to the first earthquake.",
+      "source": "https://www.worldbank.org/en/news/press-release/2023/02/27/earthquake-damage-in-turkiye-estimated-to-exceed-34-billion-world-bank-disaster-assessment-report",
+      "task": "Compare with Noto 2024. What evidence is needed before attributing contrasting losses to preparedness?",
+      "guidance": "Compare event profiles, shaking intensity, exposure, building stock, secondary hazards and impact definitions; magnitude alone is insufficient.",
+      "secondary": "https://www.usgs.gov/programs/earthquake-hazards/science/frequently-asked-questions-about-2023-earthquakes-turkiye"
+    },
+    {
+      "id": "kilauea-2018",
+      "title": "Kīlauea hotspot eruption and settlement impacts",
+      "topics": [
+        "g-d"
+      ],
+      "place": "Lower Puna, Hawaiʻi, USA",
+      "coords": [
+        19.4,
+        -154.9
+      ],
+      "date": "2018 eruption; USGS eruption account and response research",
+      "kind": "Reported indicators",
+      "unit": "km² of lava coverage",
+      "rows": [
+        [
+          "Approximate covered area",
+          35.5
+        ]
+      ],
+      "evidence": "USGS reports about 35.5 km² of lava coverage and extensive settlement damage, with more than 2,500 residents displaced in lower Puna according to its response study.",
+      "reasoning": "Hotspot volcanism can produce effusive lava flows that bury homes and infrastructure. Exposure depends on settlement location and flow pathways; relocation and access to resources affect recovery.",
+      "stakeholders": "Residents, emergency authorities, scientists, infrastructure providers and landowners.",
+      "management": "Evaluate hazard maps, monitoring, evacuation, temporary shelter and land-use decisions.",
+      "limit": "Lava area measures physical extent, not the distribution of vulnerability or long-term wellbeing. Compare affected populations and event reporting periods.",
+      "source": "https://www.usgs.gov/volcanoes/kilauea/science/2018-lower-east-rift-zone-eruption-and-summit-collapse",
+      "task": "Contrast this hotspot eruption with a subduction-related explosive event.",
+      "guidance": "Compare magma characteristics, primary and secondary hazards, spatial footprints and different vulnerability and response needs.",
+      "secondary": "https://www.usgs.gov/publications/results-department-interior-strategic-sciences-group-technical-support-2018-kilauea"
+    },
+    {
+      "id": "hunga-tonga-2022",
+      "title": "Hunga Tonga–Hunga Ha’apai eruption and tsunami",
+      "topics": [
+        "g-d",
+        "g-b"
+      ],
+      "place": "Tonga archipelago",
+      "coords": [
+        -20.54,
+        -175.38
+      ],
+      "date": "January 2022; USGS account",
+      "kind": "Documented event or process",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "USGS describes a major submarine eruption in January 2022 that destroyed much of the uninhabited volcanic island, generated tsunami waves and produced far-reaching atmospheric disturbances.",
+      "reasoning": "Subduction-related volcanism can create explosive submarine eruptions. Displacement of water, atmospheric coupling and other processes may generate tsunami waves. Ash deposition and coastal inundation threaten settlements beyond the vent.",
+      "stakeholders": "Island communities, emergency responders, scientists, communications and transport providers.",
+      "management": "Evaluate multi-hazard monitoring, warning systems, evacuation access and resilient communication infrastructure.",
+      "limit": "Scientific evidence describes physical processes; additional local records are needed for quantified wellbeing, recovery and vulnerability comparisons.",
+      "source": "https://www.usgs.gov/news/featured-story/massive-volcanic-eruption-and-tsunami-informs-plan-future-eruptions-sea-level",
+      "task": "Explain how an eruption can generate secondary hazards far from the vent.",
+      "guidance": "Tsunami waves can propagate across the ocean; ash and atmospheric disturbances extend the hazard footprint. Local coastal exposure and preparedness affect impacts."
+    },
+    {
+      "id": "dhaka-megacity-growth",
+      "title": "Dhaka: megacity growth and urban planning",
+      "topics": [
+        "g-pop",
+        "g-g"
+      ],
+      "place": "Dhaka, Bangladesh",
+      "coords": [
+        23.81,
+        90.41
+      ],
+      "date": "World Bank analysis published 2025; UN World Urbanization Prospects 2025",
+      "kind": "Reported indicators",
+      "unit": "million people, nationwide urban change 2011–2022",
+      "rows": [
+        [
+          "Bangladesh urban population increase",
+          11.5
+        ],
+        [
+          "Estimated net rural-to-urban migration",
+          6
+        ]
+      ],
+      "evidence": "The World Bank describes rapid urbanisation in Bangladesh from 2011 to 2022, including growth of 11.5 million in urban population and around 6 million net rural-to-urban migrants. The UN ranks Dhaka among the largest cities globally in its 2025 revision.",
+      "reasoning": "Jobs and services attract migrants; natural increase, urban expansion and changing boundaries also influence growth. Infrastructure and affordable housing may lag behind demand.",
+      "stakeholders": "Migrants, residents, employers, planners and service providers.",
+      "management": "Evaluate transport, affordable housing, drainage and employment access, including development outside the dominant city.",
+      "limit": "The two reported figures describe Bangladesh nationally, not Dhaka alone. Use consistent city boundaries and a city-level time series before calculating Dhaka's growth rate.",
+      "source": "https://blogs.worldbank.org/en/endpovertyinsouthasia/how-can-cities-in-bangladesh-become-engines-of-inclusive-growth-",
+      "task": "What fraction of the nationwide urban increase corresponds numerically to estimated net rural-to-urban migration? Why is this not Dhaka's migration rate?",
+      "guidance": "6/11.5 ≈52%; national estimates are not a city-specific rate or causal decomposition without matching definitions.",
+      "secondary": "https://www.un.org/development/desa/pd/world-urbanization-prospects-2025"
+    },
+    {
+      "id": "covid-pandemic-lessons",
+      "title": "COVID-19 pandemic: interconnected risks and lessons",
+      "topics": [
+        "g-f",
+        "g-risk",
+        "g-dev"
+      ],
+      "place": "Global",
+      "coords": null,
+      "date": "COVID-19 response; WHO preparedness review published 2023 and statement February 2026",
+      "kind": "Documented event or process",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "WHO's review identifies the importance of preparedness, cross-sector cooperation, equitable global action and adaptive responses. Its February 2026 statement stresses that progress in preparedness remains uneven.",
+      "reasoning": "Respiratory infection can spread through contact networks and mobility. Detection, public communication, healthcare capacity and access to preventive measures mediate outcomes across places.",
+      "stakeholders": "Health agencies, governments, communities, scientists, media and international organisations.",
+      "management": "Compare surveillance, risk communication, equitable access to medical interventions, adaptive policy and international cooperation.",
+      "limit": "Global lessons do not provide a country-specific epidemiological timeline or establish the effectiveness of one intervention in every setting.",
+      "source": "https://www.who.int/publications/b/72303",
+      "task": "Explain why pandemic preparedness requires action at local and international scales.",
+      "guidance": "Local surveillance and care detect and manage cases; international data sharing and equitable access reduce cross-border risks. Context and uncertainty require adaptive responses.",
+      "secondary": "https://www.who.int/palau/news/detail-global/02-02-2026-six-years-after-covid-19-s-global-alarm-is-the-world-better-prepared-for-the-next-pandemic"
     }
   ]
 }
