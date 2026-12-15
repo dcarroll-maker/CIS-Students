@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "scope": "Original end-of-chapter synthesis tasks. Not official IB examination papers or markschemes; guidance is formative. Each chapter also contains an original evidence laboratory with an explicitly constructed dataset, three guided tasks and a fieldwork or research-design extension. Includes original advanced readings, source-linked spatial investigations and indicative extended-response exemplars.",
+  "scope": "Original end-of-chapter synthesis tasks. Not official IB examination papers or markschemes; guidance is formative. Each chapter also contains an original evidence laboratory with an explicitly constructed dataset, three guided tasks and a fieldwork or research-design extension. Includes original advanced readings, source-linked spatial investigations and indicative extended-response exemplars. Includes 39 original diagnostic multiple-choice checks with explanatory feedback.",
   "records": [
     {
       "topic": "g-a",
@@ -158,7 +158,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "Which change normally increases storm runoff?",
+          "choices": [
+            "Saturated soil",
+            "A larger unsaturated soil store",
+            "Greater interception"
+          ],
+          "correct": 0,
+          "explanation": "Saturated soil has limited capacity to store additional water."
+        },
+        {
+          "prompt": "What does hydraulic radius measure?",
+          "choices": [
+            "Velocity divided by discharge",
+            "Rainfall divided by basin area",
+            "Cross-sectional area divided by wetted perimeter"
+          ],
+          "correct": 2,
+          "explanation": "It relates flow area to the channel boundary in contact with water."
+        },
+        {
+          "prompt": "Why may a downstream flood risk increase after channel straightening upstream?",
+          "choices": [
+            "Groundwater stops flowing",
+            "Water may arrive downstream more rapidly",
+            "Precipitation always increases"
+          ],
+          "correct": 1,
+          "explanation": "Faster conveyance can transfer a flood peak downstream."
+        }
+      ]
     },
     {
       "topic": "g-b",
@@ -310,7 +342,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What happens downdrift if sediment supply decreases and losses stay constant?",
+          "choices": [
+            "The sediment budget becomes more negative",
+            "Beach volume necessarily increases",
+            "Wave energy becomes zero"
+          ],
+          "correct": 0,
+          "explanation": "Less input relative to output reduces stored sediment."
+        },
+        {
+          "prompt": "What causes relative sea-level rise?",
+          "choices": [
+            "Only global ice melt",
+            "Only tides",
+            "Ocean-level rise and/or land subsidence"
+          ],
+          "correct": 2,
+          "explanation": "Relative change includes vertical movement of land."
+        },
+        {
+          "prompt": "Why does ocean acidification affect coral?",
+          "choices": [
+            "Wave height always rises",
+            "Lower carbonate ion availability can hinder calcification",
+            "All seawater becomes freshwater"
+          ],
+          "correct": 1,
+          "explanation": "Changes in carbonate chemistry can reduce calcification."
+        }
+      ]
     },
     {
       "topic": "g-c",
@@ -468,7 +532,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What distinguishes desertification from aridity?",
+          "choices": [
+            "Dryland degradation versus climatic dryness",
+            "Both are necessarily natural",
+            "Aridity measures soil fertility"
+          ],
+          "correct": 0,
+          "explanation": "Desertification concerns land degradation, not simply low rainfall."
+        },
+        {
+          "prompt": "What is the active layer?",
+          "choices": [
+            "Permanently frozen ocean water",
+            "Wind-blown desert sand",
+            "Ground that thaws seasonally above permafrost"
+          ],
+          "correct": 2,
+          "explanation": "The active layer freezes and thaws seasonally."
+        },
+        {
+          "prompt": "Why can irrigation cause salinisation?",
+          "choices": [
+            "Irrigation always lowers groundwater",
+            "Evaporation concentrates salts when drainage is poor",
+            "Rainfall removes all salts"
+          ],
+          "correct": 1,
+          "explanation": "Water evaporates or is transpired while salts remain."
+        }
+      ]
     },
     {
       "topic": "g-d",
@@ -614,7 +710,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "Which describes earthquake intensity?",
+          "choices": [
+            "Local effects of shaking",
+            "Total event energy only",
+            "Time between all earthquakes"
+          ],
+          "correct": 0,
+          "explanation": "Intensity varies by location, unlike event magnitude."
+        },
+        {
+          "prompt": "Which action mainly reduces exposure?",
+          "choices": [
+            "Strengthening existing buildings",
+            "Measuring earthquake magnitude",
+            "Preventing new settlement in a hazard zone"
+          ],
+          "correct": 2,
+          "explanation": "Zoning can keep people and assets out of hazardous areas."
+        },
+        {
+          "prompt": "Why can a lower-magnitude event cause greater damage?",
+          "choices": [
+            "All buildings respond identically",
+            "Exposure and vulnerability may be higher",
+            "Magnitude has no physical significance"
+          ],
+          "correct": 1,
+          "explanation": "Hazard characteristics interact with exposure and vulnerability."
+        }
+      ]
     },
     {
       "topic": "g-e",
@@ -765,7 +893,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What is tourism leakage?",
+          "choices": [
+            "Revenue that leaves the destination economy",
+            "All domestic visitor spending",
+            "The number of hotel rooms"
+          ],
+          "correct": 0,
+          "explanation": "Imports and externally retained profits can reduce local benefits."
+        },
+        {
+          "prompt": "Which most directly changes a facility's sphere of influence?",
+          "choices": [
+            "A change in global average temperature alone",
+            "Renaming the facility",
+            "Faster transport from surrounding settlements"
+          ],
+          "correct": 2,
+          "explanation": "Accessibility changes travel time and potential origins."
+        },
+        {
+          "prompt": "Why is a high visitor count insufficient evidence of sustainability?",
+          "choices": [
+            "High visitor counts always reduce revenue",
+            "Environmental and distributional outcomes are unknown",
+            "Visitor data have no use"
+          ],
+          "correct": 1,
+          "explanation": "Sustainability includes local benefits, resident welfare and ecological impacts."
+        }
+      ]
     },
     {
       "topic": "g-f",
@@ -916,7 +1076,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What is economic food access?",
+          "choices": [
+            "Ability to afford food",
+            "Total national crop output",
+            "Calories contained in a crop alone"
+          ],
+          "correct": 0,
+          "explanation": "Availability can be high while household purchasing power is low."
+        },
+        {
+          "prompt": "Which is a vector-borne disease?",
+          "choices": [
+            "Cholera",
+            "Scurvy",
+            "Malaria"
+          ],
+          "correct": 2,
+          "explanation": "Malaria is transmitted by infected mosquitoes."
+        },
+        {
+          "prompt": "Why compare incidence rates rather than raw case totals?",
+          "choices": [
+            "They measure mortality only",
+            "They account for population size",
+            "They remove all reporting bias"
+          ],
+          "correct": 1,
+          "explanation": "A population denominator permits more meaningful comparison."
+        }
+      ]
     },
     {
       "topic": "g-g",
@@ -1068,7 +1260,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What is suburbanisation?",
+          "choices": [
+            "Movement of population or activity towards suburban areas",
+            "Increasing national birth rates",
+            "A rise in sea level"
+          ],
+          "correct": 0,
+          "explanation": "It is a centrifugal urban process."
+        },
+        {
+          "prompt": "Which process contributes to the urban heat island?",
+          "choices": [
+            "Uniform cooling everywhere",
+            "Complete elimination of longwave radiation",
+            "Heat storage in built surfaces"
+          ],
+          "correct": 2,
+          "explanation": "Built materials store and release heat, alongside other controls."
+        },
+        {
+          "prompt": "What is a limitation of using rail length to measure sustainability?",
+          "choices": [
+            "Rail length always equals passenger numbers",
+            "It does not directly show accessibility, usage or emissions",
+            "It cannot be measured"
+          ],
+          "correct": 1,
+          "explanation": "Infrastructure provision differs from observed outcomes."
+        }
+      ]
     },
     {
       "topic": "g-pop",
@@ -1219,7 +1443,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What is natural increase?",
+          "choices": [
+            "Births minus deaths",
+            "Immigration minus emigration",
+            "Births plus immigration"
+          ],
+          "correct": 0,
+          "explanation": "Natural change excludes migration."
+        },
+        {
+          "prompt": "A population has 20% youth, 60% working-age and 20% older people. What is the total dependency ratio?",
+          "choices": [
+            "40 per 100 working-age people",
+            "150 per 100 working-age people",
+            "66.7 per 100 working-age people"
+          ],
+          "correct": 2,
+          "explanation": "(20+20)/60 × 100 = 66.7."
+        },
+        {
+          "prompt": "When can a demographic dividend occur?",
+          "choices": [
+            "Whenever fertility increases",
+            "When favourable age structure is supported by jobs and education",
+            "Whenever total population increases"
+          ],
+          "correct": 1,
+          "explanation": "The dividend is conditional on economic and institutional opportunities."
+        }
+      ]
     },
     {
       "topic": "g-climate",
@@ -1365,7 +1621,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What distinguishes a forcing from a feedback?",
+          "choices": [
+            "A forcing initiates a perturbation; a feedback modifies the response",
+            "They are always identical",
+            "A feedback cannot alter warming"
+          ],
+          "correct": 0,
+          "explanation": "Feedbacks respond to and modify an initial change."
+        },
+        {
+          "prompt": "If incoming shortwave is 200 W/m² and albedo is 0.8, how much is absorbed?",
+          "choices": [
+            "160 W/m²",
+            "200 W/m²",
+            "40 W/m²"
+          ],
+          "correct": 2,
+          "explanation": "200 × (1 − 0.8) = 40."
+        },
+        {
+          "prompt": "Which is adaptation rather than mitigation?",
+          "choices": [
+            "Reducing methane leakage",
+            "Improving flood evacuation routes",
+            "Replacing coal with wind power"
+          ],
+          "correct": 1,
+          "explanation": "Adaptation reduces harm from climate impacts; mitigation addresses forcing."
+        }
+      ]
     },
     {
       "topic": "g-res",
@@ -1511,7 +1799,39 @@
             "Focused, integrated evidence, balanced evaluation and justified conclusion."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What is virtual water?",
+          "choices": [
+            "Water used to produce traded goods and services",
+            "Water that has no physical existence",
+            "Water in household pipes only"
+          ],
+          "correct": 0,
+          "explanation": "Trade can transfer embedded water demand between places."
+        },
+        {
+          "prompt": "Which illustrates a nexus trade-off?",
+          "choices": [
+            "All water and energy use are independent",
+            "Recycling always increases virgin extraction",
+            "Desalination increases freshwater supply but requires energy"
+          ],
+          "correct": 2,
+          "explanation": "Resource systems interact across sectors."
+        },
+        {
+          "prompt": "What is a rebound effect?",
+          "choices": [
+            "A change in geographical coordinates",
+            "Efficiency gains partly offset by increased consumption",
+            "A guaranteed reduction in total resource use"
+          ],
+          "correct": 1,
+          "explanation": "Lower cost or greater efficiency can stimulate demand."
+        }
+      ]
     },
     {
       "topic": "g-power",
@@ -1649,7 +1969,39 @@
             "Integrated, balanced evidence, explicit cross-topic synthesis and a justified judgement."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What is FDI?",
+          "choices": [
+            "Investment establishing a lasting interest or influence abroad",
+            "Any tourist expenditure",
+            "A domestic cash transfer only"
+          ],
+          "correct": 0,
+          "explanation": "Foreign direct investment involves lasting ownership or influence."
+        },
+        {
+          "prompt": "Why may assembly output overstate local power?",
+          "choices": [
+            "Output cannot be counted",
+            "All suppliers own global brands",
+            "Lead firms may control intellectual property and profits elsewhere"
+          ],
+          "correct": 2,
+          "explanation": "Production volume is not equivalent to value capture or rule-setting."
+        },
+        {
+          "prompt": "What is time–space compression?",
+          "choices": [
+            "Elimination of borders",
+            "Reduced effective distance through transport and communication",
+            "Physical continents shrinking"
+          ],
+          "correct": 1,
+          "explanation": "Faster connections reduce travel or communication time."
+        }
+      ]
     },
     {
       "topic": "g-dev",
@@ -1797,7 +2149,39 @@
             "Integrated, balanced evidence, explicit cross-topic synthesis and a justified judgement."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What does the HDI combine?",
+          "choices": [
+            "Health, education and income dimensions",
+            "Only gross national income",
+            "Only political representation"
+          ],
+          "correct": 0,
+          "explanation": "HDI combines selected dimensions and omits others."
+        },
+        {
+          "prompt": "What is glocalisation?",
+          "choices": [
+            "Eliminating all local cultures",
+            "Stopping all international trade",
+            "Adapting global products or practices to local contexts"
+          ],
+          "correct": 2,
+          "explanation": "Local agency modifies global influences."
+        },
+        {
+          "prompt": "Why may a high national HDI conceal inequality?",
+          "choices": [
+            "Health and education never vary spatially",
+            "Averages mask differences within the population",
+            "HDI measures every individual separately"
+          ],
+          "correct": 1,
+          "explanation": "Subnational and social disparities may be hidden."
+        }
+      ]
     },
     {
       "topic": "g-risk",
@@ -1940,7 +2324,39 @@
             "Integrated, balanced evidence, explicit cross-topic synthesis and a justified judgement."
           ]
         ]
-      }
+      },
+      "diagnostics": [
+        {
+          "prompt": "What is systemic risk?",
+          "choices": [
+            "Disruption propagating through connected systems",
+            "Risk isolated permanently to one component",
+            "A guaranteed economic gain"
+          ],
+          "correct": 0,
+          "explanation": "Connections can transmit failures across places and sectors."
+        },
+        {
+          "prompt": "Why might dual sourcing fail to improve resilience?",
+          "choices": [
+            "Two suppliers are always geographically identical",
+            "Diversification removes all uncertainty",
+            "Suppliers may share the same critical upstream input"
+          ],
+          "correct": 2,
+          "explanation": "Shared dependencies can create correlated failures."
+        },
+        {
+          "prompt": "What is a negative environmental externality?",
+          "choices": [
+            "An increase in reported sales",
+            "A pollution cost imposed on others and not fully priced",
+            "A company's recorded wage payment"
+          ],
+          "correct": 1,
+          "explanation": "Costs may be transferred to other people or places."
+        }
+      ]
     }
   ]
 }
