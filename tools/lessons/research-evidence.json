@@ -3874,6 +3874,182 @@
       "secondary": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?most_recent_value_desc=true",
       "task": "Calculate the ratio of US to Chinese nominal GDP and explain why it is not a ratio of overall global power.",
       "guidance": "30.77/19.50 ≈1.58. Economic scale is one dimension; institutional influence, trade relationships, technology and soft power require separate evidence."
+    },
+    {
+      "id": "sahel-restoration-2026",
+      "title": "Sahel: Great Green Wall restoration programme",
+      "topics": [
+        "g-c",
+        "g-f",
+        "g-res"
+      ],
+      "place": "Nine Great Green Wall countries",
+      "coords": null,
+      "date": "UNEP announcement, 6 October 2026",
+      "kind": "Reported indicators or labelled programme targets",
+      "unit": "Programme target, hectares",
+      "rows": [
+        [
+          "Degraded land targeted for restoration",
+          270000
+        ]
+      ],
+      "evidence": "UNEP announced a US$78 million initiative targeting restoration of 270,000 hectares and improved livelihoods for five million people across nine countries. These are programme targets, not verified achieved outcomes.",
+      "reasoning": "Dryland vegetation loss can increase runoff, erosion and livelihood insecurity. Landscape restoration, grazing management and water harvesting can improve soil protection and resilience when adapted to local ecology.",
+      "stakeholders": "Pastoralists, farmers, local authorities, national governments and international funders.",
+      "management": "Evaluate plant survival, land tenure, soil condition, water use and household livelihoods over time.",
+      "limit": "Announced funding and hectares targeted do not demonstrate restoration success. The programme covers different landscapes and countries; do not assume one intervention works everywhere.",
+      "source": "https://www.unep.org/en/news-and-stories/press-release/new-us78-million-initiative-restore-land-improve-livelihoods-across",
+      "task": "Explain why hectares targeted cannot be used as evidence of actual improvement in dryland productivity.",
+      "guidance": "A target is an intention. Repeated vegetation, soil, water and livelihood measurements are needed to establish outcomes.",
+      "secondary": "https://www.unep.org/en/publications/report/restoration-progress-report-natures-comeback-scaling-ecosystem-restoration"
+    },
+    {
+      "id": "bangladesh-offgrid-solar",
+      "title": "Bangladesh: decentralised solar energy access",
+      "topics": [
+        "g-res",
+        "g-climate",
+        "g-dev"
+      ],
+      "place": "Rural and remote Bangladesh",
+      "coords": null,
+      "date": "World Bank review, 2021; installations to 2018",
+      "kind": "Reported indicators or labelled programme targets",
+      "unit": "million solar home systems",
+      "rows": [
+        [
+          "Installed/sold by 2018 (over)",
+          4.1
+        ]
+      ],
+      "evidence": "The World Bank reports more than 4.1 million solar home systems sold by 2018, providing electricity services to around 20 million people. The programme supported households beyond existing grid connections.",
+      "reasoning": "Distributed solar can avoid extending long transmission lines to remote settlements, support lighting and basic services, and reduce reliance on kerosene. Finance and local maintenance determine affordability and continuity.",
+      "stakeholders": "Rural households, installation firms, lenders, government and energy agencies.",
+      "management": "Assess functioning systems, replacement battery costs, service quality, finance and end-of-life waste. Compare decentralised access with grid electrification.",
+      "limit": "Historical cumulative installations are not current functioning systems or electricity generation. Household connections do not measure adequate power for all activities.",
+      "source": "https://www.worldbank.org/en/news/feature/2021/04/08/a-game-changer-in-bangladesh-growth-story-solar-home-systems",
+      "task": "Explain one reason distributed solar may improve energy security in remote settlements and one limitation.",
+      "guidance": "Avoids costly grid extension and offers local supply; storage, maintenance, affordability and capacity can limit reliability.",
+      "secondary": "https://blogs.worldbank.org/en/endpovertyinsouthasia/bangladesh-shows-why-results-must-outlast-projects"
+    },
+    {
+      "id": "singapore-water-loop",
+      "title": "Singapore: closed-loop water management and demand",
+      "topics": [
+        "g-a",
+        "g-res",
+        "g-c"
+      ],
+      "place": "Singapore",
+      "coords": null,
+      "date": "PUB demand projection, March 2026",
+      "kind": "Reported indicators or labelled programme targets",
+      "unit": "Non-domestic share of water demand (%)",
+      "rows": [
+        [
+          "At time of announcement (approx.)",
+          55
+        ],
+        [
+          "2065 projection (approx.)",
+          66.7
+        ]
+      ],
+      "evidence": "PUB projects total water demand could nearly double by 2065, with non-domestic users accounting for around two-thirds compared with about 55% in 2026. Reclamation, NEWater and desalination support water supply diversification.",
+      "reasoning": "Treatment and reuse connect wastewater collection with industrial and potable supply pathways. Diversifying sources improves reliability but energy-intensive treatment links water security to energy costs and emissions.",
+      "stakeholders": "PUB, households, industrial users, government and technology providers.",
+      "management": "Combine reuse, desalination, catchment protection, efficiency and equitable pricing. Assess energy use and reliability alongside supply.",
+      "limit": "The 2065 shares and demand are projections, not observed outcomes. Water reuse still requires treatment, energy and infrastructure.",
+      "source": "https://www.pub.gov.sg/Resources/News-Room/PressReleases/2026/03/Its-Everyones-Business-to-Make-Every-Drop-Count",
+      "task": "Calculate the approximate percentage-point change in non-domestic water-demand share. Explain an implication for water security.",
+      "guidance": "About 11.7 percentage points. Industrial water efficiency and reliable non-domestic supply become increasingly important.",
+      "secondary": "https://www.pub.gov.sg/Public/WaterLoop/"
+    },
+    {
+      "id": "morocco-noor-solar",
+      "title": "Morocco: Noor Ouarzazate solar complex",
+      "topics": [
+        "g-c",
+        "g-res",
+        "g-climate"
+      ],
+      "place": "Ouarzazate, Morocco",
+      "coords": null,
+      "date": "World Bank account, 2022",
+      "kind": "Reported indicators or labelled programme targets",
+      "unit": "Installed power capacity (MW)",
+      "rows": [
+        [
+          "Noor solar complex",
+          580
+        ]
+      ],
+      "evidence": "The World Bank described the Noor Ouarzazate complex as covering around 3,000 hectares and having a total installed capacity of 580 MW.",
+      "reasoning": "High insolation supports solar generation. Concentrated solar systems can use thermal storage to extend electricity generation after sunset, but construction, cooling choices, grid connections and finance affect viability.",
+      "stakeholders": "Electricity consumers, nearby communities, utilities, government and investors.",
+      "management": "Compare solar technologies, land and water demand, generation profiles and costs against conventional energy sources.",
+      "limit": "Installed capacity is not annual generation, avoided emissions or household electricity access. The source is a dated project account and should be complemented by operating data.",
+      "source": "https://blogs.worldbank.org/en/energy/renewables-are-key-green-secure-affordable-energy",
+      "task": "Explain why high solar irradiance is an advantage but does not guarantee sustainable energy development.",
+      "guidance": "It improves potential generation; finance, water, land, grid integration and benefit distribution still matter.",
+      "secondary": "https://blogs.worldbank.org/en/energy/renewables-are-key-green-secure-affordable-energy"
+    },
+    {
+      "id": "venice-access-fee-2026",
+      "title": "Venice: managing day-visitor pressure through access fees",
+      "topics": [
+        "g-e",
+        "g-g"
+      ],
+      "place": "Historic centre, Venice, Italy",
+      "coords": null,
+      "date": "Official 2026 trial rules",
+      "kind": "Reported indicators or labelled programme targets",
+      "unit": "EUR per eligible day visitor",
+      "rows": [
+        [
+          "Early payment",
+          5
+        ],
+        [
+          "Later payment",
+          10
+        ]
+      ],
+      "evidence": "The city's official 2026 scheme applied on specified dates and times, with exemptions and exclusions; eligible visitors paid €5 in advance or €10 closer to the visit. The 2026 trial ended after 26 July.",
+      "reasoning": "Price and registration can influence visit timing or demand, while receipts may support management. Low price elasticity or displacement to other dates may reduce the effect on crowding.",
+      "stakeholders": "Residents, day visitors, accommodation providers, local businesses and municipal authorities.",
+      "management": "Compare visitor counts on comparable dates, congestion, resident satisfaction and net revenue. Consider exemptions and accessibility.",
+      "limit": "Fee levels and trial dates describe the policy design, not proof it reduced visitor numbers. Weather, events and seasonal demand confound before–after comparisons.",
+      "source": "https://www.veneziaunica.it/en/things-to-do-in-venice/events/contributo-di-accesso-2026",
+      "task": "Evaluate two indicators that could establish whether access fees reduce tourism pressure.",
+      "guidance": "Matched pedestrian counts at peak sites/times and resident-reported congestion; control for seasonality and displacement.",
+      "secondary": "https://cda.veneziaunica.it/en"
+    },
+    {
+      "id": "kenya-mobile-finance",
+      "title": "Kenya: mobile money and digital financial inclusion",
+      "topics": [
+        "g-dev",
+        "g-power",
+        "g-risk"
+      ],
+      "place": "Kenya",
+      "coords": null,
+      "date": "M-Pesa introduced 2007; World Bank historical analysis and Findex 2024 survey",
+      "kind": "Documented programme",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "The World Bank documents M-Pesa's launch in 2007 and the development of mobile transfers and savings. Its Global Findex dataset tracks account ownership and use, including mobile money.",
+      "reasoning": "Mobile networks and agent systems lower distance barriers to transfers and payment services. This can support remittances and small enterprises, but digital literacy, fees, connectivity and consumer protection shape access.",
+      "stakeholders": "Households, migrants, agents, telecom operators, banks and regulators.",
+      "management": "Compare account ownership with actual use, affordability, rural access and gender differences. Investigate privacy and resilience to network outages.",
+      "limit": "Account ownership is not proof of poverty reduction, and mobile payments are not identical to microcredit. Avoid attributing all development change to one technology.",
+      "source": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/900911468047101453",
+      "task": "Explain how mobile money can reduce the friction of distance while creating new vulnerabilities.",
+      "guidance": "Agents and phone networks enable transfers without travel, but users depend on network availability, security and affordable access.",
+      "secondary": "https://data.worldbank.org/indicator/FX.OWN.TOTL.ZS?locations=KE"
     }
   ]
 }
