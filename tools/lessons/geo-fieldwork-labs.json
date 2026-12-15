@@ -1,0 +1,212 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "urban-heat-transect",
+      "topic": "g-g",
+      "title": "Urban heat island transect",
+      "kind": "simulated",
+      "context": "A hypothetical 4 × 4 city grid of afternoon air-temperature observations. Each cell represents a site 100 m apart; coordinates are local grid references, not real locations.",
+      "unit": "°C",
+      "grid": [
+        [
+          35.8,
+          35.2,
+          34.9,
+          33.8
+        ],
+        [
+          35.3,
+          36.1,
+          34.2,
+          32.9
+        ],
+        [
+          34.6,
+          34.1,
+          31.8,
+          31.4
+        ],
+        [
+          33.7,
+          32.9,
+          31.2,
+          30.8
+        ]
+      ],
+      "task": "Compare a north–south transect with a west–east transect. Select sites representing the range of conditions and justify a sampling strategy.",
+      "guidance": "The warmest values are towards the north-west and cooler values towards the south-east. A stratified sample across land-use categories may be more representative than a convenience sample. Repeat observations, standardise height and time, and record weather and shade.",
+      "fieldwork": "Research question: How does air temperature vary with land cover? Use a shaded thermometer at a consistent height, with a fixed acclimatisation time. Repeat at paired sites under comparable weather; obtain permission and avoid road hazards."
+    },
+    {
+      "id": "flood-exposure-grid",
+      "topic": "g-a",
+      "title": "Overlay flood depth and exposed households",
+      "kind": "simulated",
+      "context": "Two fictional 4 × 4 raster layers with equal-area cells. The first is modelled flood depth; the second is household counts. This is a simplified overlay, not a real flood map.",
+      "unit": "m",
+      "grid": [
+        [
+          0,
+          0,
+          0.2,
+          0.4
+        ],
+        [
+          0,
+          0.3,
+          0.8,
+          1.1
+        ],
+        [
+          0.1,
+          0.7,
+          1.4,
+          1.7
+        ],
+        [
+          0.2,
+          0.9,
+          1.6,
+          2
+        ]
+      ],
+      "secondUnit": "households",
+      "second": [
+        [
+          10,
+          20,
+          30,
+          40
+        ],
+        [
+          15,
+          45,
+          65,
+          75
+        ],
+        [
+          20,
+          35,
+          80,
+          90
+        ],
+        [
+          10,
+          25,
+          55,
+          60
+        ]
+      ],
+      "task": "Select cells exceeding 0.5 m and calculate the household count exposed. Change the threshold and compare outcomes.",
+      "guidance": "Depth greater than 0.5 m selects eight cells; their household counts sum to 485. Threshold choice, model uncertainty and occupancy affect results. Exposure does not measure vulnerability or damage.",
+      "fieldwork": "Use published flood maps and safe public viewpoints; never enter floodwater. Compare historical extent and present land use using matching scales and dates."
+    },
+    {
+      "id": "vegetation-satellite-proxy",
+      "topic": "g-res",
+      "title": "Virtual remote-sensing classification",
+      "kind": "simulated",
+      "context": "Synthetic NDVI values from a hypothetical equal-area image grid; values are not satellite observations. NDVI = (NIR − red)/(NIR + red), with valid ratios generally between −1 and +1.",
+      "unit": "NDVI",
+      "grid": [
+        [
+          -0.2,
+          0.05,
+          0.1,
+          0.2
+        ],
+        [
+          -0.1,
+          0.12,
+          0.32,
+          0.5
+        ],
+        [
+          0.04,
+          0.21,
+          0.56,
+          0.67
+        ],
+        [
+          0.1,
+          0.43,
+          0.72,
+          0.81
+        ]
+      ],
+      "task": "Choose a threshold for likely dense vegetation and calculate the proportion of selected cells. Explain ambiguity in interpreting low or negative NDVI.",
+      "guidance": "At NDVI > 0.4, five of 16 cells (31.25%) qualify. Water, bare soil, buildings, shadows and clouds can have low values. Thresholds depend on sensor, season, vegetation type and ground validation.",
+      "fieldwork": "Compare a dated true-colour Sentinel-2 scene with an NDVI product in EO Browser. Record acquisition date, cloud cover, resolution and coordinate extent; validate against independent imagery or safe observations."
+    },
+    {
+      "id": "coastal-beach-profile",
+      "topic": "g-b",
+      "title": "Virtual beach profile survey",
+      "kind": "series",
+      "context": "Illustrative measurements along two beach transects. Elevation is relative to an arbitrary local datum.",
+      "headers": [
+        "Distance inland (m)",
+        "Transect A elevation (m)",
+        "Transect B elevation (m)"
+      ],
+      "rows": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          5,
+          0.3,
+          0.1
+        ],
+        [
+          10,
+          0.8,
+          0.25
+        ],
+        [
+          15,
+          1.2,
+          0.45
+        ],
+        [
+          20,
+          2,
+          0.8
+        ],
+        [
+          25,
+          2.4,
+          1.2
+        ]
+      ],
+      "task": "Plot both profiles and calculate mean gradient from 0 to 25 m. Explain what additional evidence is needed to infer wave processes.",
+      "guidance": "A gradient = 2.4/25 ×100 =9.6%; B=1.2/25 ×100=4.8%. Sediment size, tide, recent storms, exposure and repeated profiles are needed.",
+      "fieldwork": "Use ranging poles, clinometer and tape only on a safe accessible beach at a suitable tide. Record location, tide, distance and elevation method; repeat transects and avoid cliffs or surf."
+    },
+    {
+      "id": "co2-time-series",
+      "topic": "g-climate",
+      "title": "Authentic atmospheric CO₂ time series",
+      "kind": "source",
+      "evidenceId": "noaa-mlo-co2",
+      "context": "Use the existing NOAA Mauna Loa annual mean record, with dated original source and uncertainty metadata.",
+      "task": "Select a start and end year; calculate absolute and relative change, then evaluate what a single station can and cannot tell us about global climate.",
+      "guidance": "Use the chosen endpoints, compare equivalent annual means and distinguish concentration from emissions. A long record supports trend analysis, but location, variability and other forcings matter for attribution.",
+      "fieldwork": "This is secondary-data research. Record source, units, station, aggregation period and data revisions; compare with an independent global series."
+    },
+    {
+      "id": "hk-demographic-investigation",
+      "topic": "g-pop",
+      "title": "Authentic Hong Kong age structure",
+      "kind": "source",
+      "evidenceId": "hk-age-structure-2025",
+      "context": "Use the existing mid-2025 Hong Kong age-structure dataset. Age groups have different widths at the upper end; the total series is not a sex-disaggregated pyramid.",
+      "task": "Select two age groups and compare counts. Open the full evidence profile for the male/female pyramid; distinguish demographic age structure from economic dependency.",
+      "guidance": "Quantify the selected contrast. Larger cohorts may reflect past births, survival and migration; these data alone cannot identify causes or employment. Use compatible age boundaries and denominators for dependency ratios.",
+      "fieldwork": "Use census data rather than collecting sensitive individual details. Compare consistent age bands and dates and consider whether migration and cohort effects explain the observed pattern."
+    }
+  ]
+}
