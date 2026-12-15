@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "scope": "Original end-of-chapter synthesis tasks. Not official IB examination papers or markschemes; guidance is formative.",
+  "records": [
+    {
+      "topic": "g-a",
+      "questions": [
+        {
+          "prompt": "Describe the three main pathways by which rainfall reaches a river.",
+          "guidance": "Overland flow is rapid, throughflow moves through soil, and groundwater supplies delayed baseflow. Link each to soil, geology and saturation.",
+          "check": "Flow pathways and timing"
+        },
+        {
+          "prompt": "Compare two strategies for reducing flood risk in a densely populated basin.",
+          "guidance": "Compare storage and zoning: storage changes flood peaks; zoning reduces exposure. Use named evidence, cost, land availability, residual and downstream risk.",
+          "check": "Different risk mechanisms"
+        },
+        {
+          "prompt": "Evaluate how integrated basin management can improve water security.",
+          "guidance": "Explain basin-scale coordination, competing uses and quality/quantity; compare dated cases and assess participation, enforcement and distribution.",
+          "check": "Evidence-led judgement"
+        }
+      ]
+    },
+    {
+      "topic": "g-b",
+      "questions": [
+        {
+          "prompt": "Explain how an interruption to longshore transport changes a sediment budget.",
+          "guidance": "Sediment retained updrift can reduce downdrift supply, narrowing beaches and increasing exposure to wave energy.",
+          "check": "Sediment input/output"
+        },
+        {
+          "prompt": "Distinguish relative sea-level change from global sea-level change.",
+          "guidance": "Relative change includes vertical land movement as well as ocean volume change; raised beaches may reflect uplift.",
+          "check": "Isostatic versus eustatic change"
+        },
+        {
+          "prompt": "Evaluate strategies to protect coastal ecosystems.",
+          "guidance": "Compare zoning, restoration and pollution management; use reef and mangrove evidence, ecological outcomes, stakeholders and climate pressures.",
+          "check": "Ecological evidence and trade-offs"
+        }
+      ]
+    },
+    {
+      "topic": "g-c",
+      "questions": [
+        {
+          "prompt": "Explain how freeze–thaw and solifluction differ.",
+          "guidance": "Freeze–thaw enlarges rock fractures; solifluction is downslope movement of saturated active-layer material over less permeable frozen ground.",
+          "check": "Process distinction"
+        },
+        {
+          "prompt": "Explain why a hot desert may experience flash floods.",
+          "guidance": "Intense rain can exceed infiltration and quickly flow along dry channels; slope, soil crust and vegetation affect response.",
+          "check": "Runoff mechanisms"
+        },
+        {
+          "prompt": "Discuss opportunities and constraints of development in extreme environments.",
+          "guidance": "Compare contrasting cold and hot environments, extraction/tourism, access, local benefits, resource competition and long-term rehabilitation.",
+          "check": "Contrasting places and conditional judgement"
+        }
+      ]
+    },
+    {
+      "topic": "g-d",
+      "questions": [
+        {
+          "prompt": "Distinguish earthquake magnitude and intensity.",
+          "guidance": "Magnitude measures event size; intensity records local shaking effects and varies spatially.",
+          "check": "Magnitude versus local effects"
+        },
+        {
+          "prompt": "Explain why disaster damage can continue after the initial event.",
+          "guidance": "Secondary hazards and disrupted transport, healthcare and utilities can prolong exposure, displacement and livelihood loss.",
+          "check": "Cascading impacts"
+        },
+        {
+          "prompt": "Evaluate the relative importance of pre-event and post-event strategies.",
+          "guidance": "Compare zoning, standards and warning with relief, rehabilitation and reconstruction; use relevant events, matched evidence, capacity and residual risk.",
+          "check": "Resilience over time"
+        }
+      ]
+    },
+    {
+      "topic": "g-e",
+      "questions": [
+        {
+          "prompt": "Explain how a facility's sphere of influence may change.",
+          "guidance": "Improved transport, specialist attractions, prices or competing facilities change origins and travel times.",
+          "check": "Accessibility"
+        },
+        {
+          "prompt": "Distinguish tourism leakage from local expenditure.",
+          "guidance": "Local spending is expenditure in the destination; leakage is the share transferred away via imports, external profits or other payments.",
+          "check": "Revenue retention"
+        },
+        {
+          "prompt": "Evaluate the effectiveness of sustainable tourism management.",
+          "guidance": "Compare caps, fees, community revenue sharing and conservation; distinguish policy design from observed outcomes and consider access.",
+          "check": "Ecological, economic and social outcomes"
+        }
+      ]
+    },
+    {
+      "topic": "g-f",
+      "questions": [
+        {
+          "prompt": "Distinguish food availability and food access.",
+          "guidance": "Availability is supply; access concerns whether households can physically and economically obtain food.",
+          "check": "Food security dimensions"
+        },
+        {
+          "prompt": "Compare two pathways of disease diffusion.",
+          "guidance": "Vector-borne diffusion depends on vectors, habitat and contact; waterborne transmission depends on contaminated water and sanitation. Mobility and interventions matter.",
+          "check": "Transmission and geography"
+        },
+        {
+          "prompt": "Evaluate strategies to improve food or health security.",
+          "guidance": "Choose one coherent focus; compare named interventions, target groups, implementation, sustainability and measured outcomes.",
+          "check": "Intervention evidence"
+        }
+      ]
+    },
+    {
+      "topic": "g-g",
+      "questions": [
+        {
+          "prompt": "Distinguish urbanisation and urban growth.",
+          "guidance": "Urbanisation is rising urban population share; urban growth is an increase in number of urban residents.",
+          "check": "Correct demographic measures"
+        },
+        {
+          "prompt": "Explain two mechanisms of urban heat islands.",
+          "guidance": "Built materials store and release heat; limited vegetation reduces shading and evapotranspiration. Waste heat and street geometry also influence conditions.",
+          "check": "Energy-balance mechanisms"
+        },
+        {
+          "prompt": "Evaluate strategies for making cities more resilient and sustainable.",
+          "guidance": "Compare named strategies, specific objectives, distributional outcomes and trade-offs; distinguish design from measured outcomes.",
+          "check": "Equity and long-term outcomes"
+        }
+      ]
+    },
+    {
+      "topic": "g-pop",
+      "questions": [
+        {
+          "prompt": "Explain why population density differs within a country.",
+          "guidance": "Water, relief and climate interact with historic settlement, jobs, transport and infrastructure; use named spatial patterns.",
+          "check": "Physical and human controls"
+        },
+        {
+          "prompt": "Explain how population momentum can sustain growth.",
+          "guidance": "Large reproductive-age cohorts can sustain births despite declining fertility; growth depends on births, deaths and migration.",
+          "check": "Cohort mechanism"
+        },
+        {
+          "prompt": "Discuss the importance of population structure for development.",
+          "guidance": "Compare youthful and ageing populations, services, employment, policy and spatial variation. A demographic dividend is conditional on opportunities.",
+          "check": "Balanced demographic judgement"
+        }
+      ]
+    },
+    {
+      "topic": "g-climate",
+      "questions": [
+        {
+          "prompt": "Distinguish incoming shortwave and outgoing longwave radiation.",
+          "guidance": "Shortwave solar radiation enters the system, some is reflected; Earth emits thermal infrared longwave radiation, partly absorbed and re-emitted by greenhouse gases.",
+          "check": "Energy balance"
+        },
+        {
+          "prompt": "Explain two reinforcing climate feedbacks.",
+          "guidance": "Ice loss reduces albedo and increases absorption; thaw exposes organic material to decomposition, releasing greenhouse gases. Close both feedback loops and qualify methane conditions.",
+          "check": "Completed feedback mechanisms"
+        },
+        {
+          "prompt": "Evaluate approaches to reducing climate vulnerability.",
+          "guidance": "Compare adaptation and mitigation, exposure and capacity, time scales, named evidence, distribution and limits to risk reduction.",
+          "check": "Scale, equity and evidence"
+        }
+      ]
+    },
+    {
+      "topic": "g-res",
+      "questions": [
+        {
+          "prompt": "Explain how consumption transfers environmental pressure between places.",
+          "guidance": "Imports embody resources used elsewhere; consumption footprints capture some externalised impacts that territorial measures omit.",
+          "check": "Embedded resources"
+        },
+        {
+          "prompt": "Explain two interactions within the water–food–energy nexus.",
+          "guidance": "Water for irrigation supports food production; water treatment requires energy, and energy production may require water. Show two explicit pathways.",
+          "check": "Interdependence"
+        },
+        {
+          "prompt": "Evaluate resource stewardship strategies.",
+          "guidance": "Compare efficiency, circular economy, demand management and technological supply; assess rebound, affordability, access and ecological limits.",
+          "check": "Trade-offs and outcomes"
+        }
+      ]
+    },
+    {
+      "topic": "g-power",
+      "questions": [
+        {
+          "prompt": "Explain why economic size does not fully determine global power.",
+          "guidance": "Influence also depends on institutions, technology, diplomatic relationships and cultural reach; dimensions vary by issue and region.",
+          "check": "Multidimensional power"
+        },
+        {
+          "prompt": "Analyse how TNC networks affect the distribution of value.",
+          "guidance": "Use named production networks; distinguish assembly jobs, ownership, imported inputs, profits and intellectual property. Consider upgrading and bargaining.",
+          "check": "Value capture"
+        },
+        {
+          "prompt": "Discuss how transport, communications and institutions shape global interactions.",
+          "guidance": "Analyse flows and uneven connectivity, formal barriers, concentration and dependency; synthesise across scales with named examples and counterarguments.",
+          "check": "Synthesis across networks"
+        }
+      ]
+    },
+    {
+      "topic": "g-dev",
+      "questions": [
+        {
+          "prompt": "Explain why a single development index cannot reveal all inequalities.",
+          "guidance": "National composite averages omit distribution, dimensions and group differences; compare valid and reliable indicators.",
+          "check": "Indicator limitations"
+        },
+        {
+          "prompt": "Analyse how cultural diffusion can create both similarity and diversity.",
+          "guidance": "Explain diffusion, glocalisation, hybridity and unequal power. Use specific landscape or practice evidence rather than assumptions about cultural groups.",
+          "check": "Cultural mechanisms"
+        },
+        {
+          "prompt": "Discuss the effectiveness of responses to unequal global interactions.",
+          "guidance": "Compare local agency, affirmative action, economic alternatives and civil society; evaluate actual influence, outcomes and unintended effects.",
+          "check": "Power, agency and evaluation"
+        }
+      ]
+    },
+    {
+      "topic": "g-risk",
+      "questions": [
+        {
+          "prompt": "Explain why a concentrated supply chain may be vulnerable.",
+          "guidance": "Specialised nodes and limited alternatives transmit disruption downstream; inventories, substitution and correlated risks matter.",
+          "check": "Network dependency"
+        },
+        {
+          "prompt": "Analyse why transboundary environmental problems require cooperation.",
+          "guidance": "Air, water and trade cross borders; source responsibility, exposure and enforcement differ. Use named evidence and matched indicators.",
+          "check": "Scale mismatch"
+        },
+        {
+          "prompt": "Evaluate strategies for enhancing resilience in global networks.",
+          "guidance": "Compare diversification, reshoring, redundancy, civil society and governance; consider costs, privacy where relevant, and transfer of risk across places.",
+          "check": "Multi-scale resilience"
+        }
+      ]
+    }
+  ]
+}
