@@ -647,7 +647,7 @@
       "topic": "g-e",
       "level": "SL/HL",
       "page": 37,
-      "label": "International tourism growth and flows",
+      "label": "Niche national tourism: adventure, film locations and heritage",
       "coverage": "review-required"
     },
     {
@@ -656,7 +656,7 @@
       "topic": "g-e",
       "level": "SL/HL",
       "page": 37,
-      "label": "Global sporting events, host selection and costs/benefits",
+      "label": "TNC expansion of international destinations and stakeholder trade-offs",
       "coverage": "review-required"
     },
     {
@@ -665,7 +665,16 @@
       "topic": "g-e",
       "level": "SL/HL",
       "page": 37,
-      "label": "Global tourism and sports networks and stakeholders",
+      "label": "Tourism as a national development strategy: economic and cultural costs and benefits",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-3-s4",
+      "strand": "g-e-3",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 37,
+      "label": "Hosting international sport: political, economic and cultural influences",
       "coverage": "review-required"
     },
     {
@@ -674,7 +683,7 @@
       "topic": "g-e",
       "level": "SL/HL",
       "page": 37,
-      "label": "Tourism carrying capacity, environmental and social pressures",
+      "label": "Unsustainable tourism, carrying capacity and site resilience",
       "coverage": "review-required"
     },
     {
@@ -683,7 +692,7 @@
       "topic": "g-e",
       "level": "SL/HL",
       "page": 37,
-      "label": "Sustainable tourism and management responses",
+      "label": "Sustainable tourism and ecotourism",
       "coverage": "review-required"
     },
     {
@@ -692,7 +701,16 @@
       "topic": "g-e",
       "level": "SL/HL",
       "page": 37,
-      "label": "Future changes to leisure and tourism",
+      "label": "Future tourism: social media, security and diasporas",
+      "coverage": "review-required"
+    },
+    {
+      "id": "g-e-4-s4",
+      "strand": "g-e-4",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "page": 37,
+      "label": "Sport participation: international agreements, gender inclusion and Paralympics",
       "coverage": "review-required"
     },
     {
