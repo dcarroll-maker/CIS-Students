@@ -512,6 +512,162 @@
       "evaluation": "Quotas may reduce entry barriers but do not alone establish meaningful influence, equal income or access to services. Compare different scales, enforcement and social norms; seek actual decision-making and outcome evidence.",
       "question": "Analyse how affirmative action may reduce development inequalities. [12]",
       "answer": "Explain how reserved seats and quotas address institutional barriers. Contrast national Rwanda and local India, use correctly labelled figures, analyse possible influence over policy and public services, and qualify conclusions using actual participation and outcome evidence."
+    },
+    {
+      "id": "dryland-restoration-comparison",
+      "title": "Restoring drylands: Loess Plateau and Great Green Wall",
+      "statements": [
+        "g-c-4-s1",
+        "g-c-4-s4"
+      ],
+      "cases": [
+        "loess-restoration",
+        "sahel-restoration-2026"
+      ],
+      "context": "Compare a historical reported vegetation change in China with a newly announced restoration initiative across nine Sahel countries. Distinguish outcomes from targets and explore the role of livelihoods.",
+      "chain": [
+        "Vegetation loss exposes vulnerable soil",
+        "Runoff and erosion reduce productive capacity",
+        "Restoration and grazing management protect soil",
+        "Monitoring tests ecological recovery and livelihood outcomes"
+      ],
+      "facts": [
+        {
+          "q": "What was the reported change in perennial cover on the Loess Plateau?",
+          "a": "17% to 34%, or 17 percentage points.",
+          "source": "loess-restoration"
+        },
+        {
+          "q": "What area does the 2026 Sahel programme target?",
+          "a": "270,000 hectares; this is a target.",
+          "source": "sahel-restoration-2026"
+        },
+        {
+          "q": "What scale of funding was announced?",
+          "a": "US$78 million, across nine countries.",
+          "source": "sahel-restoration-2026"
+        }
+      ],
+      "evaluation": "Vegetation recovery is not synonymous with long-term restoration or equitable livelihood improvement. Compare rainfall, soil moisture, survival and land access over time. Do not equate hectares targeted in the Sahel with measured vegetation outcomes in China.",
+      "question": "Evaluate strategies to manage dryland degradation. [10]",
+      "answer": "Compare vegetation restoration and grazing management through their effects on runoff, erosion and productivity. Use the Loess reported change and distinguish it from the Sahel's announced target. Evaluate suitability, tenure, water demand and long-term maintenance. Reach a contextual judgement based on measured outcomes and local livelihoods."
+    },
+    {
+      "id": "solar-pathways-comparison",
+      "title": "Solar energy access: Bangladesh and Morocco",
+      "statements": [
+        "g-res-1-s5",
+        "g-climate-3-s2"
+      ],
+      "cases": [
+        "bangladesh-offgrid-solar",
+        "morocco-noor-solar"
+      ],
+      "context": "Compare decentralised rural home systems with a large grid-connected solar complex. Both harness solar energy, but serve different demands, operate at different scales and require different infrastructure.",
+      "chain": [
+        "Solar radiation provides energy input",
+        "Technology converts radiation into usable electricity",
+        "Storage or grid integration modifies reliability",
+        "Finance, access and maintenance shape benefits"
+      ],
+      "facts": [
+        {
+          "q": "How many solar home systems had been sold in Bangladesh by 2018?",
+          "a": "More than 4.1 million.",
+          "source": "bangladesh-offgrid-solar"
+        },
+        {
+          "q": "How many people received electricity services?",
+          "a": "Around 20 million, according to the World Bank historical account.",
+          "source": "bangladesh-offgrid-solar"
+        },
+        {
+          "q": "What installed capacity was reported for Noor?",
+          "a": "580 MW in the 2022 account.",
+          "source": "morocco-noor-solar"
+        }
+      ],
+      "evaluation": "Connections and megawatts describe different outputs. Neither establishes annual generation or emissions avoided. Compare maintenance, affordability, storage, lifecycle impacts and whether the power delivered meets users' needs.",
+      "question": "Evaluate the contribution of contrasting renewable energy strategies to resource security. [10]",
+      "answer": "Explain how distributed solar can bypass expensive grid extension, whereas utility-scale solar can supply larger interconnected demand. Use dated evidence for each case; distinguish access from capacity. Evaluate reliability, financing and environmental trade-offs. Judge success against actual energy services, affordability and local demand."
+    },
+    {
+      "id": "visitor-management-comparison",
+      "title": "Tourism pressure and local benefit: Venice and Akagera",
+      "statements": [
+        "g-e-4-s1",
+        "g-e-4-s2"
+      ],
+      "cases": [
+        "venice-access-fee-2026",
+        "akagera-tourism-sharing"
+      ],
+      "context": "Compare demand management in a historic city with revenue-sharing around a protected area. Both use tourism payments, but differ in their objectives, ecological context and affected communities.",
+      "chain": [
+        "Visitor demand creates revenue and pressure",
+        "Fees or revenue allocation shape incentives",
+        "Management may alter access and local benefits",
+        "Monitoring tests congestion, conservation and equity"
+      ],
+      "facts": [
+        {
+          "q": "What were Venice's eligible day-visitor fee levels in 2026?",
+          "a": "€5 for earlier payment or €10 closer to the visit.",
+          "source": "venice-access-fee-2026"
+        },
+        {
+          "q": "What share of Rwandan park tourism revenue is allocated to adjacent-community development?",
+          "a": "10%.",
+          "source": "akagera-tourism-sharing"
+        },
+        {
+          "q": "What additional allocation addresses human–wildlife conflict?",
+          "a": "5%.",
+          "source": "akagera-tourism-sharing"
+        }
+      ],
+      "evaluation": "Fees and allocation percentages are policy design, not proof of reduced crowding or improved biodiversity. Examine resident access, matched visitor counts, actual project benefits and wildlife outcomes. Venice is not a substitute for the prescribed low-income-country tourism case.",
+      "question": "Evaluate the effectiveness of contrasting approaches to sustainable tourism. [10]",
+      "answer": "Compare the mechanism of visitor fees with the distribution of tourism income. Assess price sensitivity, displacement across dates, community participation and conservation. Use the named figures as evidence of policy design rather than outcomes, and explain which indicators would support a judgement."
+    },
+    {
+      "id": "water-demand-comparison",
+      "title": "Water security: Jordan and Singapore's water loop",
+      "statements": [
+        "g-a-4-s1",
+        "g-res-2-s1"
+      ],
+      "cases": [
+        "jordan-singapore-water-security",
+        "singapore-water-loop"
+      ],
+      "context": "Compare a water-scarce national context with Singapore's demand projections and diversified water supply. Focus on the interdependence of water availability, energy inputs, economic activity and reliable access.",
+      "chain": [
+        "Water demand places pressure on available supplies",
+        "Diversification and reuse increase usable supply",
+        "Treatment and pumping require energy and investment",
+        "Efficiency and affordability shape long-term security"
+      ],
+      "facts": [
+        {
+          "q": "What annual water availability per person was reported for Jordan in 2023?",
+          "a": "97 m³ per person.",
+          "source": "jordan-singapore-water-security"
+        },
+        {
+          "q": "What four supply sources does Singapore use?",
+          "a": "Local catchments, imports, NEWater and desalination.",
+          "source": "jordan-singapore-water-security"
+        },
+        {
+          "q": "What share of Singapore's water demand is projected to be non-domestic in 2065?",
+          "a": "Around two-thirds, a projection rather than an observed share.",
+          "source": "singapore-water-loop"
+        }
+      ],
+      "evaluation": "Per-capita water availability and demand shares cannot be directly compared. Water reuse and desalination may strengthen security but introduce energy and cost dependencies. Compare service reliability, affordability, consumption and environmental consequences under drought conditions.",
+      "question": "Discuss the importance of technology and demand management in improving water security. [10]",
+      "answer": "Use Jordan to establish the physical scarcity challenge and Singapore to explain diversification and reuse. Analyse energy and financial trade-offs, rising industrial demand and equitable access. Evaluate whether interventions reduce vulnerability under different climate and demand conditions rather than merely increasing infrastructure."
     }
   ]
 }
