@@ -72,7 +72,27 @@
         "Enforcement / remedy",
         "Ecological outcome"
       ],
-      "diagramKind": "Conceptual process sequence"
+      "diagramKind": "Conceptual process sequence",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why environmental legislation does not necessarily achieve environmental justice.",
+          "marks": 4,
+          "guidance": "A law may set an enforceable duty but limited inspection or enforcement weakens compliance; unequal access to evidence, representation and remedies can leave affected communities without protection."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how legal requirements, monitoring and remedies can influence environmental behaviour.",
+          "marks": 7,
+          "guidance": "Trace enforceable duties, inspections, sanctions, access to courts and incentives; distinguish adoption from implementation and connect to ecological outcomes."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the effectiveness of environmental law in promoting environmental justice.",
+          "marks": 9,
+          "guidance": "Compare enforceability and accountability with uneven access to remedies, funding, enforcement and distribution; use a named example and explain conditions for effectiveness."
+        }
+      ]
     },
     {
       "id": "hl-period-002",
@@ -211,7 +231,27 @@
           "guidance": "Consequentialism weighs aggregate outcomes and harms; a rights-based approach asks whether duties or rights constrain the action even if its net benefits are positive."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Compare consequentialist and rights-based responses to the proposed cull.",
+          "marks": 4,
+          "guidance": "Consequentialism weighs aggregate outcomes and harms; a rights-based approach asks whether duties or rights constrain the action even if its net benefits are positive."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how contrasting ethical frameworks may lead to different conservation decisions.",
+          "marks": 7,
+          "guidance": "Apply consequentialism to outcomes, rights-based reasoning to duties and virtue ethics to character; distinguish moral standing and empirical uncertainty."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the ethical justification of interventions that harm some organisms to protect ecosystems.",
+          "marks": 9,
+          "guidance": "Compare welfare, duties, integrity, alternatives and uncertainty; identify stakeholders and conflicts, use named evidence and reach a conditional judgement."
+        }
+      ]
     },
     {
       "id": "hl-period-004",
@@ -275,7 +315,27 @@
           "guidance": "A and B are sister taxa; the node specifies shared ancestry, not position on a page. Rotation preserves branching order. Branch length has meaning only if a scale is given."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Deduce which pair shares the more recent common ancestor and explain why rotating a branch changes no relationship.",
+          "marks": 4,
+          "guidance": "A and B are sister taxa; the node specifies shared ancestry, not position on a page. Rotation preserves branching order. Branch length has meaning only if a scale is given."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how a cladogram may help conservation planners assess evolutionary relationships.",
+          "marks": 7,
+          "guidance": "Interpret nodes, sister groups and clades; distinguish topology from branch length; connect evolutionary diversity to prioritisation; note uncertainty in phylogenetic evidence."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the use of evolutionary relationships in setting conservation priorities.",
+          "marks": 9,
+          "guidance": "Assess distinct lineages and evolutionary history against threat, ecological function, cost and feasibility; do not assume relatedness alone determines priority; support a judgement."
+        }
+      ]
     },
     {
       "id": "hl-period-005",
@@ -501,6 +561,26 @@
       "exemplars": [
         "There must be plants at the bottom of every food chain. This overlooks chemosynthesis.",
         "Vent microbes fix inorganic carbon using energy from chemical reactions. Their production supplies organic matter to other organisms, so a vent food web can persist without local sunlight. Energy still enters and dissipates through the system."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain two differences between a photoautotroph and a heterotroph. [4]",
+          "marks": 4,
+          "guidance": "Photoautotroph uses light for energy and inorganic carbon for organic synthesis; heterotroph derives carbon from organic compounds and gains energy through metabolism of organic matter. Credit two explained differences."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how primary producers support food webs in contrasting energy environments.",
+          "marks": 7,
+          "guidance": "Distinguish energy and carbon sources of photoautotrophs and chemoautotrophs; connect carbon fixation, organic matter, consumers and limiting factors."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the usefulness and limitations of models of ecosystem energy flow.",
+          "marks": 9,
+          "guidance": "Compare light-based and chemosynthetic examples; address energy transfers, respiration, boundaries and real complexity; use evidence and a supported conclusion."
+        }
       ]
     },
     {
@@ -702,6 +782,26 @@
       "exemplars": [
         "The missing 2,270 units must all be respiration. The source does not support this attribution.",
         "Net production is about 32.7% of the reported available energy. Without separate measures of consumption and egestion, the difference cannot be partitioned into faecal loss and respiration."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how egestion and respiration affect secondary productivity. [4]",
+          "marks": 4,
+          "guidance": "Egestion removes unassimilated food; assimilation is reduced; respiration metabolises assimilated material and disperses heat; net production is remaining new biomass."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain the factors that determine net secondary productivity.",
+          "marks": 7,
+          "guidance": "Distinguish ingestion, egestion, assimilation, respiration and other losses; connect rate units, diet and metabolic conditions; explain how losses affect subsequent trophic levels."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the usefulness of productivity measures in assessing the sustainability of harvesting animals.",
+          "marks": 9,
+          "guidance": "Compare net production and harvest with population dynamics, uncertainty, seasonal variability, habitat impacts and management; use a named context and conditions."
+        }
       ]
     },
     {
@@ -898,7 +998,27 @@
         "Buried carbonate sediment",
         "Carbonate rock"
       ],
-      "diagramKind": "Conceptual process sequence"
+      "diagramKind": "Conceptual process sequence",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how carbonate rock formation can store carbon over geological timescales.",
+          "marks": 4,
+          "guidance": "Calcifying organisms incorporate carbonate into shells; buried carbonate sediments may lithify. Weathering, tectonic processes and dissolution can return carbon; the stock is not permanently inaccessible."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how geological processes move carbon between marine and terrestrial stores.",
+          "marks": 7,
+          "guidance": "Trace dissolved carbon into carbonate sediments, lithification, weathering and tectonic return; compare residence time and rapid biological fluxes."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the importance of long-term geological carbon cycling in understanding human-induced climate change.",
+          "marks": 9,
+          "guidance": "Compare large stocks with slow natural fluxes, rapid combustion and ocean chemistry; consider timescales and uncertainty; explain why long-term storage does not offset rapid emissions automatically."
+        }
+      ]
     },
     {
       "id": "hl-period-012",
@@ -1110,6 +1230,26 @@
       "exemplars": [
         "Fixation turns nitrate back into nitrogen gas. This reverses the processes.",
         "Fixation provides reactive nitrogen from atmospheric N₂; denitrification reduces nitrate and returns gaseous nitrogen. Oxygen conditions affect the balance, so management must consider both losses to water and gases."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how microbial nitrogen transformations depend on oxygen availability. [4]",
+          "marks": 4,
+          "guidance": "Nitrification involves oxidation of ammonium through nitrite to nitrate in oxygenated conditions; low oxygen can allow microbes to use nitrate as an alternative electron acceptor; denitrification releases nitrogen gases."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how microbial processes transfer nitrogen among atmospheric, soil and organism stores.",
+          "marks": 7,
+          "guidance": "Describe fixation, ammonification, nitrification and denitrification with relevant forms; distinguish aerobic and low-oxygen processes and plant uptake; draw a coherent cycle."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the usefulness of the nitrogen cycle as a model for managing agricultural ecosystems.",
+          "marks": 9,
+          "guidance": "Connect fertiliser inputs, crop uptake and losses to food production, pollution, N₂O and ecosystem thresholds; consider measurement and system boundaries; justify management."
+        }
       ]
     },
     {
@@ -1229,6 +1369,26 @@
       "exemplars": [
         "Fertiliser makes algae grow and oxygen falls. This identifies a direction but omits transport, decomposition and evidence.",
         "Reducing surplus nitrogen upstream addresses the source of enrichment; however, stratification can maintain hypoxia even after loads fall. The 2024 area was 56% above the reported five-year mean, but this alone cannot establish policy failure. Repeated load and oxygen measurements are needed. This response links mechanisms, evidence and limitations."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how fertiliser losses can produce hypoxia. [4]",
+          "marks": 4,
+          "guidance": "Credit distinct links: nitrogen transported to water; nutrient enrichment increases production; organic matter decomposes; microbial respiration consumes oxygen faster than replenishment."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how industrial fixation and agricultural practices alter the nitrogen cycle.",
+          "marks": 7,
+          "guidance": "Trace industrial fixation and fertiliser inputs, crop uptake, surplus, leaching, gaseous losses and eutrophication; relate to biogeochemical boundaries."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate strategies to reduce reactive nitrogen pollution while maintaining food production.",
+          "marks": 9,
+          "guidance": "Compare targeted fertiliser use, rotations, buffers and demand changes; address yield, costs, equity, measurement and trade-offs; use evidence and a supported judgement."
+        }
       ]
     },
     {
@@ -1405,6 +1565,26 @@
       "exemplars": [
         "Warm water means more photosynthesis everywhere. This overlooks nutrient limitation.",
         "During El Niño the eastern thermocline can deepen, restricting nutrient supply to the photic zone. The response of fish catches also depends on species, fishing effort and other environmental factors."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how weakened trade winds can affect marine primary production. [4]",
+          "marks": 4,
+          "guidance": "Weaker winds alter equatorial surface transport; eastern thermocline deepens/upwelling declines; fewer nutrients reach illuminated waters; nutrient limitation can reduce primary productivity."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how changes in ocean–atmosphere circulation during ENSO may affect marine productivity and weather.",
+          "marks": 7,
+          "guidance": "Connect trade winds, thermocline, upwelling, nutrients and surface temperatures; distinguish regional teleconnections and variability."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the value of ocean–atmosphere models for preparing societies for climate-related hazards.",
+          "marks": 9,
+          "guidance": "Weigh mechanism understanding and seasonal outlooks against uncertainty, local exposure, limits of forecasts and response capacity; use a documented ENSO case."
+        }
       ]
     },
     {
@@ -1629,7 +1809,27 @@
         "Woody seedlings removed",
         "Grass-dominated state maintained"
       ],
-      "diagramKind": "Conceptual process sequence"
+      "diagramKind": "Conceptual process sequence",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how human management can maintain a plagioclimax.",
+          "marks": 4,
+          "guidance": "Repeated mowing removes woody recruits and maintains conditions favouring grasses. Removing the disturbance may allow succession, but seed supply, soil and feedbacks affect the trajectory."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how feedbacks and disturbance can maintain contrasting ecosystem states.",
+          "marks": 7,
+          "guidance": "Trace disturbance, regeneration, competition and feedbacks; distinguish plagioclimax from an alternative stable state and explain recovery limits."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the effectiveness of management strategies that aim to restore a former ecosystem state.",
+          "marks": 9,
+          "guidance": "Compare removing disturbance, active restoration and monitoring; assess thresholds, historical conditions, climate, livelihoods and uncertainty; use a named case."
+        }
+      ]
     },
     {
       "id": "hl-period-020",
@@ -1760,7 +1960,27 @@
           "guidance": "Drift is stochastic allele-frequency change, often pronounced in small populations; selection is nonrandom differential reproductive success associated with heritable traits. Mutation introduces variation."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Distinguish genetic drift from natural selection.",
+          "marks": 4,
+          "guidance": "Drift is stochastic allele-frequency change, often pronounced in small populations; selection is nonrandom differential reproductive success associated with heritable traits. Mutation introduces variation."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how genetic processes can change diversity within a small isolated population.",
+          "marks": 7,
+          "guidance": "Distinguish mutation, recombination, selection and drift; connect reduced gene flow, allele loss and adaptive potential; avoid purposeful mutation."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the importance of genetic diversity in biodiversity conservation.",
+          "marks": 9,
+          "guidance": "Consider adaptive capacity, inbreeding and demographic risk, versus habitat, species interactions and management feasibility; use evidence and a reasoned priority."
+        }
+      ]
     },
     {
       "id": "hl-period-022",
@@ -1961,7 +2181,27 @@
           "guidance": "Preservation depends on organism traits, burial and geological conditions; sampling and erosion remove evidence. Multiple geographically distributed records strengthen inference."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why the fossil record is incomplete evidence of historical biodiversity.",
+          "marks": 4,
+          "guidance": "Preservation depends on organism traits, burial and geological conditions; sampling and erosion remove evidence. Multiple geographically distributed records strengthen inference."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how fossil and geological evidence can be used to investigate past biodiversity changes.",
+          "marks": 7,
+          "guidance": "Explain preservation, stratigraphy, dating and correlations; distinguish genuine extinction from sampling effects; compare independent lines of evidence."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the fossil record as a basis for assessing modern biodiversity loss.",
+          "marks": 9,
+          "guidance": "Compare timescales, preservation biases and extinction-rate estimates with contemporary monitoring; avoid assuming equal data quality; reach a qualified conclusion."
+        }
+      ]
     },
     {
       "id": "hl-period-025",
@@ -2240,7 +2480,27 @@
           "guidance": "Hotspots combine high plant endemism and historical habitat loss at regional scale; KBAs identify sites making significant contributions to global biodiversity under standardised criteria. High richness alone is insufficient."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Distinguish biodiversity hotspots from Key Biodiversity Areas.",
+          "marks": 4,
+          "guidance": "Hotspots combine high plant endemism and historical habitat loss at regional scale; KBAs identify sites making significant contributions to global biodiversity under standardised criteria. High richness alone is insufficient."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how biodiversity hotspots and Key Biodiversity Areas support conservation planning.",
+          "marks": 7,
+          "guidance": "Distinguish regional hotspot and site-based KBA criteria; link endemism, habitat loss, significant biodiversity features and evidence; explain complementary roles."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the use of geographical prioritisation schemes in biodiversity conservation.",
+          "marks": 9,
+          "guidance": "Assess transparent criteria and efficient targeting against incomplete data, non-priority ecosystems, connectivity, rights and implementation; use named sites."
+        }
+      ]
     },
     {
       "id": "hl-period-028",
@@ -2447,7 +2707,27 @@
           "guidance": "Place-based knowledge and institutions may support monitoring and sustainable use; tenure, consent, resources and local context determine outcomes. Displacement can harm rights and undermine trust."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Evaluate how Indigenous stewardship can contribute to conservation.",
+          "marks": 4,
+          "guidance": "Place-based knowledge and institutions may support monitoring and sustainable use; tenure, consent, resources and local context determine outcomes. Displacement can harm rights and undermine trust."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how conservation policies can affect Indigenous communities and ecological outcomes.",
+          "marks": 7,
+          "guidance": "Connect tenure, access, knowledge, participation and consent with management; explain both opportunities and displacement risks; avoid generalisation."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the contribution of rights-based conservation to protecting biodiversity.",
+          "marks": 9,
+          "guidance": "Compare co-management, protected areas and Indigenous stewardship; consider ecological evidence, governance, consent, benefits and conflicts; use a named context and qualified judgement."
+        }
+      ]
     },
     {
       "id": "hl-period-031",
@@ -2653,7 +2933,27 @@
         "Fire pressure may decline",
         "Woody establishment increases"
       ],
-      "diagramKind": "Conceptual process sequence"
+      "diagramKind": "Conceptual process sequence",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain a positive feedback that may support ecosystem regeneration.",
+          "marks": 4,
+          "guidance": "More woody cover may lower flammable grass and fire, enabling additional woody establishment. Feedback is reinforcing, but outcomes depend on climate, species, grazing and disturbance."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how reinforcing feedbacks may influence rewilding outcomes.",
+          "marks": 7,
+          "guidance": "Trace changes in species interactions, habitat structure or disturbance; explain mechanisms that promote recovery and competing feedbacks; distinguish possibility from proof."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the effectiveness of rewilding as a biodiversity strategy.",
+          "marks": 9,
+          "guidance": "Assess ecological function, recovery time, baselines, costs, land-use conflict and stakeholder outcomes; compare active and passive measures with named evidence."
+        }
+      ]
     },
     {
       "id": "hl-period-034",
@@ -3104,6 +3404,26 @@
       "exemplars": [
         "There are 80 schemes, so global emissions have fallen. The data do not establish this.",
         "A carbon tax can internalise some external costs, but the report's 28% coverage says nothing by itself about the strength of the incentive or tonnes avoided. Compare emissions trends, policy design and distributional impacts."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how a carbon tax may reduce a negative externality. [4]",
+          "marks": 4,
+          "guidance": "Tax raises private emitting costs; lower-cost abatement becomes attractive; consumption or production may shift; resulting emissions reduction lowers external climate costs if the policy is effective."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how a pollution charge and a regulatory standard could alter producer behaviour in different ways.",
+          "marks": 7,
+          "guidance": "Distinguish a price on emissions from a legal limit; explain marginal abatement incentives, compliance costs, monitoring and how design affects the outcome."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the use of market-based instruments to address environmental degradation.",
+          "marks": 9,
+          "guidance": "Balance internalising costs and flexible abatement against uncertain damage estimates, unequal burdens, evasion and ecological limits; compare standards and enforcement; use a named case and justify a combined approach."
+        }
       ]
     },
     {
@@ -3284,6 +3604,26 @@
       "exemplars": [
         "The sea becomes acid because pH is less than seven. The reported average is still alkaline.",
         "A pH decrease of 0.1 implies about 26% greater hydrogen-ion activity. Carbonate availability falls, potentially increasing stress on shell-building organisms even while average seawater remains alkaline."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how increased dissolved CO₂ may reduce calcification. [4]",
+          "marks": 4,
+          "guidance": "Dissolved CO₂ alters carbonate equilibria; H⁺ increases; H⁺ combines with carbonate to form bicarbonate; less carbonate is available for calcium carbonate structures."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how the chemical properties of water and dissolved carbon influence marine ecosystems.",
+          "marks": 7,
+          "guidance": "Link polarity and hydrogen bonding to properties; explain dissolved carbon equilibrium, increasing hydrogen-ion activity and carbonate availability; connect to organisms."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the ecological and societal consequences of ocean acidification.",
+          "marks": 9,
+          "guidance": "Compare organisms and ecosystems, food webs, fisheries and livelihoods; consider adaptation, other stressors and uncertainty; distinguish local responses from emissions mitigation."
+        }
       ]
     },
     {
@@ -3367,7 +3707,27 @@
         "Thermocline / halocline",
         "Deep: cooler / potentially saltier water"
       ],
-      "diagramKind": "Comparison / conceptual representation"
+      "diagramKind": "Comparison / conceptual representation",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how temperature and salinity can promote ocean stratification.",
+          "marks": 4,
+          "guidance": "Warmer seawater generally has lower density and greater salinity generally increases density; stable lighter-over-denser layers inhibit vertical mixing. Actual density depends on both variables and pressure."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how temperature and salinity affect density and vertical mixing in oceans.",
+          "marks": 7,
+          "guidance": "Explain density differences and stable stratification; distinguish thermocline and halocline; connect mixing, oxygen and nutrients, with pressure and local conditions."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the significance of changing ocean stratification for marine ecosystems and societies.",
+          "marks": 9,
+          "guidance": "Assess productivity, oxygen, carbon cycling and fisheries; consider geographic and seasonal variation, interacting drivers and model uncertainty; use documented evidence."
+        }
+      ]
     },
     {
       "id": "hl-period-042",
@@ -3524,7 +3884,27 @@
           "guidance": "Temporal and spatial mismatch and ecological flow requirements reduce usable supply; infrastructure, affordability and unequal rights affect access. The simple ratio is 60%, not an official water-stress calculation."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why annual national water availability alone may conceal water insecurity.",
+          "marks": 4,
+          "guidance": "Temporal and spatial mismatch and ecological flow requirements reduce usable supply; infrastructure, affordability and unequal rights affect access. The simple ratio is 60%, not an official water-stress calculation."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain why freshwater stress can vary between places with similar annual renewable water resources.",
+          "marks": 7,
+          "guidance": "Connect withdrawal, environmental flows, seasonality, location, pollution and access; distinguish simple ratios from standard indicators; use matched data."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate strategies for improving water security without exceeding ecological limits.",
+          "marks": 9,
+          "guidance": "Compare demand management, reuse, supply expansion, governance and equity; consider energy, costs, ecosystem flows and drought; use named examples and a reasoned judgement."
+        }
+      ]
     },
     {
       "id": "hl-period-044",
@@ -3785,7 +4165,27 @@
           "guidance": "Agreements may improve coordination and predictability but require credible data, equitable allocation, enforcement, drought provisions and trust. Political power and changing climate can weaken performance."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Evaluate a transboundary water-sharing agreement.",
+          "marks": 4,
+          "guidance": "Agreements may improve coordination and predictability but require credible data, equitable allocation, enforcement, drought provisions and trust. Political power and changing climate can weaken performance."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how upstream water development may create downstream environmental and social impacts.",
+          "marks": 7,
+          "guidance": "Trace storage, abstraction, timing, sediment and ecological flows; explain livelihoods, unequal access and institutional conflict; distinguish quantity and timing."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate international cooperation in the management of transboundary water resources.",
+          "marks": 9,
+          "guidance": "Assess agreements, shared monitoring, drought allocation and dispute resolution against unequal power, changing climate and enforcement; use named basin evidence."
+        }
+      ]
     },
     {
       "id": "hl-period-047",
@@ -4021,6 +4421,26 @@
       "exemplars": [
         "37.7% of the fish caught were unsustainable. The denominator is incorrect.",
         "In 2021, 37.7% of FAO-assessed stocks were classified as unsustainably fished. This stock count is not a catch-weighted percentage; management must consider each stock's evidence and recruitment."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why a fixed quota based on maximum sustainable yield may be risky. [4]",
+          "marks": 4,
+          "guidance": "Recruitment varies; estimates have uncertainty; carrying capacity and food webs change; actual catches/enforcement can differ, so the quota can exceed replenishment."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain why harvesting at maximum sustainable yield can be risky in real fisheries.",
+          "marks": 7,
+          "guidance": "Explain model assumptions, stock growth, variable recruitment, uncertainty and ecosystem interactions; connect catch effort, monitoring and precaution."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate strategies for managing fisheries sustainably.",
+          "marks": 9,
+          "guidance": "Compare quotas, effort limits, protected areas, co-management and international governance; weigh ecological, economic and ethical outcomes; use named evidence."
+        }
       ]
     },
     {
@@ -4349,7 +4769,27 @@
         "Final dissolved oxygen",
         "BOD₅ from valid difference"
       ],
-      "diagramKind": "Conceptual process sequence"
+      "diagramKind": "Conceptual process sequence",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why BOD and biotic indices provide complementary evidence.",
+          "marks": 4,
+          "guidance": "BOD is 4.5 mg/L for a valid undiluted sample and indicates oxygen demand; assemblages integrate conditions over time but respond to habitat too. Both require valid methods."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how BOD measurement and biotic indices can be used together to assess freshwater conditions.",
+          "marks": 7,
+          "guidance": "Describe initial/final DO, valid incubation and correction requirements; explain taxon sensitivity, sampling and habitat confounding; distinguish immediate and integrated evidence."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the usefulness of biological and chemical indicators for freshwater management.",
+          "marks": 9,
+          "guidance": "Compare sensitivity, temporal coverage, specificity, feasibility, standards and local validation; explain why neither alone establishes safety; use a documented or teacher-measured case."
+        }
+      ]
     },
     {
       "id": "hl-period-054",
@@ -4618,7 +5058,27 @@
           "guidance": "A legal entity can have interests represented through authorised guardians or representatives; implementation still depends on powers, resources, applicable law and conflict resolution."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how legal personhood may change environmental governance.",
+          "marks": 4,
+          "guidance": "A legal entity can have interests represented through authorised guardians or representatives; implementation still depends on powers, resources, applicable law and conflict resolution."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how legal personhood may influence the representation and protection of an ecosystem.",
+          "marks": 7,
+          "guidance": "Distinguish legal status, representatives, enforceable powers, duties and remedies; use the actual legal framework of a named example; note implementation limits."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate legal personhood as a strategy for environmental protection.",
+          "marks": 9,
+          "guidance": "Consider representation and accountability versus conflicts, finance, enforcement and existing law; compare with conventional regulation and include affected communities."
+        }
+      ]
     },
     {
       "id": "hl-period-058",
@@ -4788,6 +5248,26 @@
       "exemplars": [
         "All soils have five layers. The classification is not a universal profile.",
         "An E horizon can develop when material is removed from a mineral layer, but drainage, parent material and biological activity influence whether such a horizon is expressed. The profile must be observed rather than assumed."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how climate and organisms influence soil profile development. [4]",
+          "marks": 4,
+          "guidance": "Climate affects water movement, weathering and decomposition; organisms add organic matter, mix soil and affect chemical/physical processes. Credit two linked explanations."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how soil-forming factors influence the development of contrasting soil profiles.",
+          "marks": 7,
+          "guidance": "Link parent material, climate, organisms, relief and time to weathering, organic inputs, leaching and horizon formation; distinguish profile from texture."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the significance of soil properties for agricultural sustainability.",
+          "marks": 9,
+          "guidance": "Compare nutrient retention, drainage, aeration, biological activity and management; consider local climate, degradation and productivity; use contrasting named examples."
+        }
       ]
     },
     {
@@ -5147,7 +5627,27 @@
           "guidance": "Water recycling and controlled conditions may reduce losses and land demand; energy and infrastructure can increase emissions or costs. Results depend on energy source, crop and system boundary."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Evaluate controlled-environment agriculture as a sustainability strategy.",
+          "marks": 4,
+          "guidance": "Water recycling and controlled conditions may reduce losses and land demand; energy and infrastructure can increase emissions or costs. Results depend on energy source, crop and system boundary."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how regenerative and controlled-environment agricultural approaches may alter resource flows.",
+          "marks": 7,
+          "guidance": "Compare soil cover, diversity, nutrient cycling and erosion with controlled water, electricity and materials; connect yields and lifecycle boundaries."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate alternative farming systems as approaches to sustainable food production.",
+          "marks": 9,
+          "guidance": "Weigh yield, soil, biodiversity, water, energy, cost and livelihoods; compare contexts and evidence, avoid one-size-fits-all claims; give a conditional judgement."
+        }
+      ]
     },
     {
       "id": "hl-period-065",
@@ -5224,7 +5724,27 @@
           "guidance": "Production method, land-use change, feed, energy, refrigeration and waste may dominate transport. Nutritional quality, livelihoods and cultural acceptability also affect sustainability."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why food miles alone are an incomplete measure of dietary impact.",
+          "marks": 4,
+          "guidance": "Production method, land-use change, feed, energy, refrigeration and waste may dominate transport. Nutritional quality, livelihoods and cultural acceptability also affect sustainability."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how food consumption choices influence environmental systems beyond the place of consumption.",
+          "marks": 7,
+          "guidance": "Trace production, feed, land, water, processing, storage, transport and waste; connect trade, nutrition and cultural context."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate changing diets as a strategy for reducing environmental impacts.",
+          "marks": 9,
+          "guidance": "Compare lifecycle impacts, land use, nutrition, affordability, livelihoods, culture and waste; use credible comparative data and avoid food-mile-only conclusions."
+        }
+      ]
     },
     {
       "id": "hl-period-066",
@@ -5349,7 +5869,27 @@
           "guidance": "Valuation may make overlooked benefits visible in decisions; non-market estimates depend on assumptions and may exclude rights, intrinsic value or unequal ability to pay. Use complementary physical and social measures."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Evaluate monetary valuation of ecosystem services.",
+          "marks": 4,
+          "guidance": "Valuation may make overlooked benefits visible in decisions; non-market estimates depend on assumptions and may exclude rights, intrinsic value or unequal ability to pay. Use complementary physical and social measures."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how accounting for natural capital and ecosystem services may change a development decision.",
+          "marks": 7,
+          "guidance": "Compare financial returns with unpriced services; use physical accounts and valuation methods; distinguish use and non-use values; explain double counting and assumptions."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate whether monetary valuation of ecosystems is desirable.",
+          "marks": 9,
+          "guidance": "Consider visibility in decision-making and opportunity costs versus intrinsic value, distribution, uncertainty and non-substitutable stocks; compare non-monetary indicators; conclude using a named example."
+        }
+      ]
     },
     {
       "id": "hl-period-068",
@@ -5523,6 +6063,26 @@
       "exemplars": [
         "Orbital cycles explain all warming because they affect solar radiation. This does not establish modern attribution.",
         "Orbital changes redistribute insolation over millennia, with ice feedbacks affecting long-term climate. Modern attribution requires independent forcing evidence and must account for the much shorter recent warming timescale."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how orbital changes may influence ice-sheet development. [4]",
+          "marks": 4,
+          "guidance": "Orbital changes alter seasonal/latitudinal insolation; cooler summers can reduce melting; snow and ice persist; higher albedo reduces absorbed solar energy and reinforces cooling."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how orbital variations can change the distribution of incoming solar radiation over long timescales.",
+          "marks": 7,
+          "guidance": "Distinguish eccentricity, obliquity and precession; connect seasonal and latitudinal insolation to feedbacks; separate orbital timescales from contemporary warming."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the use of natural climate variability as an explanation of recent climate change.",
+          "marks": 9,
+          "guidance": "Compare orbital forcing, solar and volcanic influences with observed greenhouse forcing and timescales; assess evidence and uncertainty; reach a supported conclusion."
+        }
       ]
     },
     {
@@ -5796,6 +6356,26 @@
       "exemplars": [
         "The IPCC predicts exactly 4.4°C. This treats one scenario's central estimate as certainty.",
         "The high and low scenarios differ by 3.0°C in assessed central estimates for 2081–2100. The difference illustrates the importance of emissions assumptions; uncertainty ranges also reflect limitations of climate response estimates."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain two reasons future climate projections differ. [4]",
+          "marks": 4,
+          "guidance": "Different emissions assumptions produce different radiative forcing; differences in model representation/internal variability produce differing responses even for a similar pathway. Credit linked explanations."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how climate models and scenarios can be used to investigate possible future climate conditions.",
+          "marks": 7,
+          "guidance": "Distinguish physical processes, initial and boundary conditions, hindcasting, scenario assumptions and uncertainty; interpret conditional projections."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the reliability and usefulness of climate models in environmental decision-making.",
+          "marks": 9,
+          "guidance": "Weigh tested mechanisms, multiple models and scenario ranges against regional uncertainty, structural limits and future emissions; judge usefulness for risk management rather than exact predictions."
+        }
       ]
     },
     {
@@ -5870,7 +6450,27 @@
         "More absorbed solar radiation",
         "Further warming"
       ],
-      "diagramKind": "Conceptual process sequence"
+      "diagramKind": "Conceptual process sequence",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why interacting tipping elements may increase systemic climate risk.",
+          "marks": 4,
+          "guidance": "A change in one element can alter conditions affecting another through feedbacks; thresholds and timescales are uncertain, so interaction increases potential risk without proving an inevitable cascade."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how reinforcing feedbacks and interacting tipping elements can amplify climate-system change.",
+          "marks": 7,
+          "guidance": "Trace ice–albedo and carbon-cycle mechanisms, thresholds, timescales and potential interactions; distinguish feedback from proof of irreversible tipping."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the implications of climate tipping risks for mitigation and adaptation strategies.",
+          "marks": 9,
+          "guidance": "Assess precaution, uncertainty, potential non-linear impacts, mitigation speed and adaptation limits; compare costs and justice; use credible evidence."
+        }
+      ]
     },
     {
       "id": "hl-period-074",
@@ -6011,7 +6611,27 @@
           "guidance": "Standards impose requirements; carbon pricing changes the cost of emitting and can encourage cheaper abatement. Effectiveness depends on design, coverage, enforcement, distribution and alternatives."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Compare regulatory and economic climate-policy instruments.",
+          "marks": 4,
+          "guidance": "Standards impose requirements; carbon pricing changes the cost of emitting and can encourage cheaper abatement. Effectiveness depends on design, coverage, enforcement, distribution and alternatives."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how international agreements and domestic policies can influence greenhouse gas emissions.",
+          "marks": 7,
+          "guidance": "Connect commitments, implementation, standards, pricing, investment, monitoring and capacity; distinguish goals from measured outcomes."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the effectiveness of international climate governance.",
+          "marks": 9,
+          "guidance": "Compare coordination, transparency and finance with compliance, unequal responsibility, domestic implementation and changing politics; use dated evidence and a reasoned judgement."
+        }
+      ]
     },
     {
       "id": "hl-period-076",
@@ -6210,7 +6830,27 @@
         "Carbon removal: net CO₂ removed",
         "Solar modification: less absorbed sunlight"
       ],
-      "diagramKind": "Comparison / conceptual representation"
+      "diagramKind": "Comparison / conceptual representation",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Distinguish carbon dioxide removal from solar radiation modification.",
+          "marks": 4,
+          "guidance": "CDR reduces atmospheric CO₂ if net removal is durable; SRM changes radiative balance without directly reducing CO₂ or ocean acidification, and creates governance and termination risks."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain the differences between carbon dioxide removal and solar radiation modification.",
+          "marks": 7,
+          "guidance": "Identify intervention points in carbon and energy systems; discuss permanence, emissions, acidification, side effects and governance; distinguish removal from avoided emissions."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate geoengineering as a response to climate change.",
+          "marks": 9,
+          "guidance": "Compare potential risk reduction with uncertainty, moral hazard, unequal impacts, termination risk and governance; distinguish CDR and SRM and assess alongside emissions reduction."
+        }
+      ]
     },
     {
       "id": "hl-period-079",
@@ -6368,6 +7008,26 @@
       "exemplars": [
         "Chlorine is used up in each ozone reaction. This omits regeneration.",
         "Cl forms ClO when it reacts with O₃; the next reaction reforms Cl. Because chlorine is regenerated, net ozone loss can occur repeatedly while the catalyst persists."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how chlorine catalyses ozone destruction. [4]",
+          "marks": 4,
+          "guidance": "Cl reacts with O₃ to form ClO and O₂; ClO reacts with O; chlorine is regenerated; the catalyst can react again, removing further ozone."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how photochemical reactions and catalytic halogen cycles affect stratospheric ozone.",
+          "marks": 7,
+          "guidance": "Use balanced oxygen/ozone formation and destruction equations as required; show radical regeneration and connect UV and catalytic cycles; distinguish tropospheric ozone."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the effectiveness of international management of ozone-depleting substances.",
+          "marks": 9,
+          "guidance": "Use Montreal Protocol evidence, monitoring, compliance and substitutes; consider recovery lag, illegal emissions and climate impacts of refrigerants; reach a judgement."
+        }
       ]
     },
     {
@@ -6955,6 +7615,26 @@
       "exemplars": [
         "The EIA was approved so the environment is safe. Approval is not outcome evidence.",
         "The statutory 30-day public-comment stage provides a route for scrutiny, but the quality of baseline data, enforceable mitigation and follow-up monitoring determine whether predicted impacts are adequately addressed."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain two reasons baseline evidence is important in an EIA. [4]",
+          "marks": 4,
+          "guidance": "It characterises existing environmental conditions to distinguish pre-existing pressures from project impacts; it provides a comparator for prediction and later monitoring. Credit two linked functions."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how baseline evidence, prediction and mitigation are used in environmental impact assessment.",
+          "marks": 7,
+          "guidance": "Distinguish baseline, alternatives, likely impacts, mitigation hierarchy and monitoring; link uncertainty, consultation and legal process."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate environmental impact assessment as a tool for sustainable development.",
+          "marks": 9,
+          "guidance": "Assess early avoidance, transparency and monitoring versus prediction uncertainty, scope, enforcement and competing priorities; use named project evidence."
+        }
       ]
     },
     {
@@ -7160,7 +7840,27 @@
           "guidance": "Multiple suppliers may reduce concentration risk but cannot eliminate shared hazards or environmental impacts. Cost, substitute quality, infrastructure and geopolitical conditions matter."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Evaluate diversification as a resource-security strategy.",
+          "marks": 4,
+          "guidance": "Multiple suppliers may reduce concentration risk but cannot eliminate shared hazards or environmental impacts. Cost, substitute quality, infrastructure and geopolitical conditions matter."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how global interdependence can create resource-security risks.",
+          "marks": 7,
+          "guidance": "Trace concentrated supply, trade, infrastructure and geopolitical exposure; discuss substitution, recycling, stockpiles and demand reduction; connect environmental impacts."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate approaches to improving resource security in a sustainable way.",
+          "marks": 9,
+          "guidance": "Compare diversification, efficiency, recycling, substitution and domestic supply; assess cost, ecological pressure, justice, reliability and shared risks; use named resources."
+        }
+      ]
     },
     {
       "id": "hl-period-092",
@@ -7324,6 +8024,26 @@
       "exemplars": [
         "Nuclear is completely clean. This ignores lifecycle impacts and waste.",
         "Nuclear provided 18% of US electricity in 2024 compared with 9% globally. It can supply firm low-carbon generation, but a decision requires lifecycle evidence, costs, waste arrangements and comparison with renewable-based alternatives."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain two advantages and two limitations of nuclear electricity. [4]",
+          "marks": 4,
+          "guidance": "Possible advantages: firm output and low operational greenhouse-gas emissions. Limitations: radioactive waste, capital and construction requirements, accident risk or fuel supply. Credit distinct accurate points."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how nuclear energy can contribute to a low-carbon electricity system and what constraints affect its role.",
+          "marks": 7,
+          "guidance": "Explain low operational emissions, continuous generation, fuel cycle, waste, safety, construction cost and grid context; distinguish lifecycle emissions."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate nuclear power as part of a sustainable energy transition.",
+          "marks": 9,
+          "guidance": "Compare climate, reliability, safety, waste, cost and alternatives; address lifecycle and governance, use contrasting country evidence and a conditional judgement."
+        }
       ]
     },
     {
@@ -7544,7 +8264,27 @@
         "Impact +8%: relative decoupling",
         "Impact −5%: absolute decoupling"
       ],
-      "diagramKind": "Comparison / conceptual representation"
+      "diagramKind": "Comparison / conceptual representation",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why relative decoupling may not reduce total environmental impact.",
+          "marks": 4,
+          "guidance": "Impact rises 8% while GDP rises 20%, so intensity falls but total impact increases. An impact fall to 95 with GDP growth is absolute decoupling under the stated boundary."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain why relative decoupling of GDP from emissions may not reduce total environmental pressure.",
+          "marks": 7,
+          "guidance": "Distinguish intensity and absolute change; connect production and consumption boundaries, embodied impacts, rebound and other resource flows; use actual data where available."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate whether economic growth can be compatible with ecological sustainability.",
+          "marks": 9,
+          "guidance": "Distinguish relative and absolute decoupling, pace and scale; weigh technological change and policy against material limits, displacement and rebound; use contrasting evidence and justified criteria."
+        }
+      ]
     },
     {
       "id": "hl-period-097",
@@ -7680,7 +8420,27 @@
           "guidance": "Natural processes can be harmful and artificial interventions beneficial; moral conclusions need justified principles and evidence rather than naturalness alone."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why the appeal to nature is not sufficient ethical justification.",
+          "marks": 4,
+          "guidance": "Natural processes can be harmful and artificial interventions beneficial; moral conclusions need justified principles and evidence rather than naturalness alone."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain why claims about the naturalness of an intervention are insufficient grounds for ethical conclusions.",
+          "marks": 7,
+          "guidance": "Distinguish facts from value judgements; compare consequences, rights and virtues; identify empirical assumptions and moral principles."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate competing ethical arguments concerning a controversial environmental intervention.",
+          "marks": 9,
+          "guidance": "Use a named example; compare welfare, rights, ecosystem value and justice; challenge unsupported naturalness claims, evaluate evidence and justify a conditional conclusion."
+        }
+      ]
     },
     {
       "id": "hl-period-099",
@@ -7928,7 +8688,27 @@
           "guidance": "A large reproductive-age cohort can produce many births even at lower fertility; age structure and mortality create demographic momentum. The illustrative ratio is 66.7 dependants per 100 working-age people."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain why population can continue growing after fertility declines.",
+          "marks": 4,
+          "guidance": "A large reproductive-age cohort can produce many births even at lower fertility; age structure and mortality create demographic momentum. The illustrative ratio is 66.7 dependants per 100 working-age people."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how age structure and changing fertility affect dependency ratios and population momentum.",
+          "marks": 7,
+          "guidance": "Calculate dependency using defined age groups; explain large cohorts entering reproductive ages, survival and fertility; distinguish age dependency from economic activity."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate the usefulness of population projections for environmental resource planning.",
+          "marks": 9,
+          "guidance": "Consider cohort structure, fertility, migration, scenarios and uncertainty; connect resource demand, consumption and policy; use dated comparative evidence."
+        }
+      ]
     },
     {
       "id": "hl-period-102",
@@ -8140,7 +8920,27 @@
         "Repair and component reuse",
         "Reduced demand for virgin materials"
       ],
-      "diagramKind": "Conceptual process sequence"
+      "diagramKind": "Conceptual process sequence",
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how circular design can reduce urban resource demand.",
+          "marks": 4,
+          "guidance": "Durable, repairable and reusable components reduce virgin extraction and waste; passive design can reduce operational energy. Rebound, embodied impacts and actual recovery rates affect results."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how urban circular systems and green architecture may reduce environmental pressure.",
+          "marks": 7,
+          "guidance": "Trace material reuse, waste prevention and passive design, embodied and operational impacts; connect social needs and ecological ceilings; identify rebound."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate urban design as a means of achieving sustainable resource use.",
+          "marks": 9,
+          "guidance": "Compare compactness, green design, circularity, affordability, climate and governance; use contrasting named urban examples, assess total and per-capita impacts."
+        }
+      ]
     },
     {
       "id": "hl-period-105",
@@ -8230,6 +9030,26 @@
       "exemplars": [
         "Vehicles emit ozone directly. Ground-level ozone is a secondary pollutant.",
         "NOₓ and VOC emissions provide precursors; sunlight-driven reactions form ozone. The highest ozone concentration may occur downwind, so emission inventories and matched air-quality and weather observations are needed to evaluate controls."
+      ],
+      "essay": [
+        {
+          "paper": "Section B · part (a)",
+          "prompt": "Explain how photochemical smog can form in an urban airshed. [4]",
+          "marks": 4,
+          "guidance": "NOₓ and VOCs are emitted; sunlight drives NO₂ photolysis; oxygen atoms form ozone; VOC radical chemistry can support net ozone accumulation, with mixing/weather affecting concentration."
+        },
+        {
+          "paper": "Section B · part (b)",
+          "prompt": "Explain how primary pollutants and meteorological conditions contribute to photochemical smog.",
+          "marks": 7,
+          "guidance": "Distinguish NOx/VOCs, sunlight-driven ozone production and secondary pollutants; connect mixing, inversion and weather; explain nonlinear chemistry and exposure."
+        },
+        {
+          "paper": "Section B · part (c)",
+          "prompt": "Evaluate strategies to reduce photochemical smog in urban areas.",
+          "marks": 9,
+          "guidance": "Compare emission standards, transport, fuel and land-use measures; consider precursor chemistry, regional transport, health equity, costs and monitoring; use named evidence."
+        }
       ]
     },
     {

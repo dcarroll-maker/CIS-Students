@@ -4,3 +4,5 @@ test("duration totals and unapproved transfer",()=>{const p=D.records[12];for(co
 test("laboratory plans include method and safety",()=>{a.equal(D.labs.length,6);for(const l of D.labs)a.ok(l.method.length>=5&&l.safety&&l.prep&&l.evaluation&&l.headers.length>3)});
 test("calculations and input guards",()=>{a.ok(Math.abs(M.ph(8.2,8.1)-25.89254118)<.00001);a.equal(M.nitrogen(150,90,30),30);a.deepEqual(M.secondary(100,35,45),{gross:65,net:20});a.ok(Math.abs(M.carbon(1.2,.1,2)-24)<1e-10);a.equal(M.lapse(24,18,1000),6);a.equal(M.cpue(100,20),5);a.throws(()=>M.cpue(1,0));a.throws(()=>M.secondary(10,11,0));a.throws(()=>M.carbon(1,.1,110))});
 test("search, lenses and self-ratings",()=>{a.equal(M.choose(D,{delivery:"lead"}).length,41);a.equal(M.choose(D,{prepared:true}).length,27);a.ok(M.choose(D,{query:"6.4.13"}).length);a.equal(M.priority(D,{"hl-period-108":"Revisit"})[0].period,108)});
+
+test("each proposed standalone lead includes 4+7+9 original essay practice",()=>{const p=D.records.filter(x=>x.lead);a.equal(p.length,41);for(const l of p){a.deepEqual(l.essay.map(q=>q.marks),[4,7,9]);a.ok(l.essay.every(q=>q.prompt&&q.guidance));}});
