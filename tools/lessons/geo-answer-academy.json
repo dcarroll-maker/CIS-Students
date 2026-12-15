@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "topic": "g-a",
+      "prompt": "Evaluate the relative merits of flood storage and channel enlargement.",
+      "marks": 10,
+      "weak": "Dams hold water and bigger rivers can hold more. Both are good.",
+      "developing": "Storage holds stormwater, reducing the downstream peak. Enlarging a channel increases conveyance but can move the peak downstream. Storage requires land.",
+      "feedback": "Identify what is stored; explain timing and downstream risk. Add cost, site constraints and evidence rather than describing two benefits.",
+      "extension": "Test the judgement against catchment-wide risk, not merely local channel capacity.",
+      "strong": [
+        "Flood storage and channel enlargement both aim to reduce flood probability, but act on different parts of a drainage basin. Storage temporarily retains water and spreads discharge over a longer period, whereas enlargement increases the volume that can pass through a channel before bankfull conditions are exceeded.",
+        "Storage is particularly valuable where downstream exposure is high. Retaining water upstream can reduce synchronisation of tributary peaks and, if designed as a floodplain or wetland, can also provide habitat. The opportunity cost of land, however, can be high in dense cities. Hong Kong's Observatory recorded 158.1 mm of rain in one hour in September 2023; this demonstrates the magnitude of rainfall that urban flood systems may need to manage, but not the effectiveness of any one scheme.",
+        "Channel enlargement can reduce local overtopping where a bottleneck limits conveyance and space is available. It may be effective at a highly exposed urban reach, but faster conveyance may move risk downstream, and enlargement can disturb habitats or encourage further development in areas that remain vulnerable to extreme events.",
+        "At catchment scale, storage has the stronger potential to reduce peak flows rather than merely redistribute them. Nevertheless, a densely built reach with limited land may require targeted enlargement alongside upstream storage, warning and land-use planning. Judgement should be based on design-storm performance, downstream effects and residual risk, not the size of the structure alone."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-b",
+      "prompt": "Evaluate hard and soft engineering for coastal protection.",
+      "marks": 10,
+      "weak": "Sea walls are strong. Beaches look nicer.",
+      "developing": "A sea wall protects developed land from wave attack, while nourishment increases beach sediment and dissipates wave energy. Nourishment needs replenishment.",
+      "feedback": "Develop the difference in mechanism; include reflection, sediment budget and downdrift effects. Avoid assuming one approach always wins.",
+      "extension": "Compare effectiveness over different time scales and whole sediment cells.",
+      "strong": [
+        "Hard engineering such as seawalls fixes the position of a defence and can protect concentrated assets against wave attack. Its immediate local benefit can justify high capital cost where retreat would displace many people. However, reflective structures may increase scour; groynes that trap sediment can starve downdrift beaches. A local reduction in erosion can therefore transfer costs within a sediment cell.",
+        "Soft engineering works more directly with sediment movement. The Netherlands' Sand Motor, built in 2011 using 21.5 million cubic metres of sand, is designed to redistribute sediment naturally. Nourishment can maintain a buffer against wave attack while supporting recreational and ecological functions. It requires suitable sediment and may need replenishment; construction volume alone does not demonstrate a measured reduction in flood probability.",
+        "Managed realignment offers another possibility where land is available, allowing habitats and sediment processes to adjust. Its benefits may be uneven: landowners can bear significant losses while wider communities gain protection. Hard defences may be more defensible where high-value infrastructure cannot move, although maintenance and overtopping risk remain.",
+        "Overall, soft engineering is often preferable where sediment supply and space permit adaptation at coastal-cell scale. Hard structures retain an important role in exposed, densely developed locations. The most sustainable choice depends on sediment budgets, sea-level scenarios, land ownership and distribution of costs, rather than a universal preference for either method."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-c",
+      "prompt": "Evaluate economic development in extreme environments.",
+      "marks": 10,
+      "weak": "Mining and tourism create jobs but damage nature.",
+      "developing": "Extractive industries and tourism can create income, but remoteness raises costs. Water scarcity and permafrost instability constrain development in contrasting environments.",
+      "feedback": "Explain the geographical constraints and distinguish local benefits from national or corporate income.",
+      "extension": "Evaluate community consent, environmental limits and dependence on outside markets.",
+      "strong": [
+        "Economic development in extreme environments can diversify livelihoods, create employment and generate government revenue, especially where limited agricultural potential constrains other activities. Mineral extraction may attract investment in roads, communications and services. Yet these benefits depend on whether employment and revenue are retained locally rather than captured by distant companies.",
+        "Cold environments impose substantial costs. Seasonal inaccessibility, specialised construction and unstable ground raise transport and maintenance requirements. NOAA's 2024 Arctic Report Card reported exceptionally warm Alaskan permafrost conditions and a regional tundra carbon balance affected by wildfire emissions. This evidence demonstrates changing environmental constraints, although it does not measure the profitability or impact of any particular mine.",
+        "Tourism and renewable-energy development may offer alternatives, but are not automatically sustainable: seasonal demand, disturbance of fragile habitats and imported supplies may limit local benefits. In both hot arid and cold environments, resource extraction can create long-lived pollution or water conflicts, and affected communities may have less bargaining power than investors.",
+        "Development is most defensible when Indigenous and local communities participate meaningfully, environmental limits and rehabilitation obligations are enforced, and revenues support diversified livelihoods. Where irreversible ecological damage or high adaptation costs outweigh credible local benefits, restricting development may be preferable. The appropriate balance varies by environment, technology and ownership."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-d",
+      "prompt": "Evaluate preparedness strategies for geophysical hazards.",
+      "marks": 10,
+      "weak": "Warnings and stronger buildings save lives.",
+      "developing": "Building standards reduce collapse during shaking; warnings can support evacuation from tsunami or volcanic hazards. Both require effective implementation.",
+      "feedback": "Match intervention to hazard and distinguish preparedness from prediction. Add contrasting vulnerability and evidence.",
+      "extension": "Consider who can act on warnings and whether the intervention remains effective during extreme events.",
+      "strong": [
+        "Preparedness reduces vulnerability and exposure before a hazardous event, rather than eliminating the geophysical process. Building codes and retrofits can reduce collapse during shaking by increasing structural resistance and ductility. Their effectiveness depends on enforcement, affordability and the existing building stock.",
+        "The magnitude 7.5 Noto Peninsula earthquake in Japan in January 2024 illustrates that damaging seismic events remain possible even in places with substantial technical capacity. Magnitude and focal depth alone cannot establish local losses or how well a specific preparedness measure performed. Local shaking, ground conditions and building quality must also be assessed.",
+        "Warning systems and drills can improve protective action where warning time is sufficient. Earthquake early warning may allow automated shutdowns, while tsunami evacuation planning can reduce exposure after offshore earthquakes. However, warnings do not prevent building collapse, and people with mobility constraints may struggle to reach safety. Land-use planning and accessible evacuation routes can address some of these limitations.",
+        "Structural measures are especially important for hazards with little warning, while evacuation planning is critical where people can move away from secondary hazards. A combination is more robust than a single strategy, provided maintenance, communication and access are equitable. Preparedness should be judged by reduced vulnerability and recovery capacity, not whether all losses were prevented."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-e",
+      "prompt": "Evaluate two strategies for managing visitor pressure.",
+      "marks": 10,
+      "weak": "Limit tourists or charge them more.",
+      "developing": "Visitor caps can reduce crowding at sensitive sites, while fees may fund conservation and manage demand. Caps can shift pressure elsewhere; charges can exclude low-income visitors.",
+      "feedback": "Explain price sensitivity and displacement rather than assuming fewer visitors always means sustainability.",
+      "extension": "Compare ecological outcomes, access, enforcement and local income.",
+      "strong": [
+        "Timed entry and spatial dispersal address different dimensions of visitor pressure. Timed entry limits numbers at particular times, whereas dispersal redirects visitors towards less congested places. Both can help protect amenities, but neither necessarily reduces total tourism impacts.",
+        "Hong Kong recorded approximately 49.9 million visitor arrivals in 2025, compared with 44.5 million in 2024. This increase demonstrates the importance of planning for changing demand. Arrival counts do not measure pressure at individual attractions, so site-level visitor counts, waste, trail condition and resident surveys are required before setting limits.",
+        "Timed reservations can reduce peak congestion at sensitive sites and improve the visitor experience. However, restrictions may reduce access for spontaneous or lower-income visitors, particularly if pricing accompanies reservations. Enforcement and accessible booking alternatives matter. Spatial dispersal can distribute economic benefits to additional neighbourhoods and reduce crowding at established hotspots, but it can also transfer disruption to communities or habitats that lack capacity.",
+        "The strongest approach is to apply timed limits at demonstrably congested sites while offering attractive, accessible alternatives where residents and environmental assessments support additional visits. Success should be measured using site-specific indicators and distribution of benefits, rather than an increase in visitor totals alone."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-f",
+      "prompt": "Evaluate strategies to improve food security.",
+      "marks": 10,
+      "weak": "Grow more food and give people food.",
+      "developing": "Improving production can increase supply, while cash transfers improve access when markets function. Storage and waste reduction improve stability.",
+      "feedback": "Separate availability from access and utilisation. Explain why food may be available but unaffordable.",
+      "extension": "Assess immediate relief against long-term livelihood resilience and environmental impacts.",
+      "strong": [
+        "Food security requires reliable access to sufficient, safe and nutritious food; increasing production addresses availability but may not address affordability. Improved seeds, efficient irrigation and soil conservation can raise yields or reduce losses during drought. These approaches are valuable where supply is constrained, but high input costs may exclude poorer farmers and intensive production may worsen water scarcity.",
+        "Regional FAO estimates in the existing evidence library show undernourishment is uneven: 20% in Africa compared with 6% in Asia and 4.8% in Latin America and the Caribbean. These regional aggregates indicate differing challenges but conceal local inequalities and cannot identify the cause of food insecurity in individual households.",
+        "Social protection, such as cash transfers or school meals, can improve access directly by increasing purchasing power or providing nutritious food. Such approaches may be effective when markets function but incomes are inadequate. In disrupted markets, cash may not secure supplies, and food delivery, storage and transport may be more important. Reducing post-harvest losses can strengthen both availability and stability without expanding cultivated land.",
+        "The most effective mix depends on the limiting dimension of food security. Sustainable production and storage are important where supplies are unreliable, while targeted income and nutrition support address unequal access. Long-term improvement requires both, with attention to environmental costs, governance and the needs of the most vulnerable groups."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-g",
+      "prompt": "Evaluate strategies to improve urban sustainability.",
+      "marks": 10,
+      "weak": "More parks and buses make cities green.",
+      "developing": "Public transit can replace car trips and reduce emissions if it is accessible. Green infrastructure provides shade and flood storage, though land is scarce.",
+      "feedback": "Explain the two distinct mechanisms; assess who benefits and how outcomes are measured.",
+      "extension": "Use absolute emissions, access, health and resilience rather than a single sustainability label.",
+      "strong": [
+        "Urban sustainability requires reducing environmental burdens while maintaining equitable access to housing, employment and services. Compact mixed-use development around public transport can reduce travel distances and dependence on private vehicles. High-capacity transit can lower per-passenger emissions, although results depend on occupancy, energy sources and affordability.",
+        "Hong Kong's 2025 air-quality review reports substantial reductions in several ambient and roadside pollutant concentrations compared with 2004. The figures indicate improvement in measured air quality but cannot isolate the effect of transport policy or establish equal exposure across neighbourhoods. Regional pollution, vehicle standards and industrial changes also influence outcomes.",
+        "Green infrastructure can provide shade, evapotranspirative cooling and stormwater storage, improving resilience to heat and intense rainfall. However, land is expensive in compact cities, and poorly planned greening can raise property values and displace lower-income residents. Maintenance and equitable spatial distribution matter as much as total green area.",
+        "Transport-oriented development is particularly valuable where car dependence and emissions are high, while targeted greening and affordable housing address heat and social vulnerability. No single indicator captures sustainability. A combined strategy is preferable if it demonstrably reduces emissions and exposure without transferring costs to disadvantaged groups or other places."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-pop",
+      "prompt": "Evaluate one policy response to population ageing.",
+      "marks": 10,
+      "weak": "Governments should make people have more children.",
+      "developing": "Childcare support can reduce the cost of raising families and may increase fertility. Its effect on the workforce is delayed and not guaranteed.",
+      "feedback": "Explain cohort timing and distinguish fertility policy from short-term labour or care responses.",
+      "extension": "Consider affordability, voluntary choice and complementary responses to ageing.",
+      "strong": [
+        "Increasing the effective retirement age is a policy response that aims to manage the economic consequences of ageing by enabling older adults to remain in paid work. It does not reverse the age structure itself. In Hong Kong, the census recorded an increase in the population aged 65 or above from 13% in 2011 to 20% in 2021, suggesting growing demand for age-related services. The statistic does not establish how many older people are economically dependent.",
+        "Allowing and supporting later working life can increase labour supply and tax revenue, retain experienced workers and delay some pension expenditure. Compared with pronatalist incentives, it may affect the workforce sooner, since additional births do not translate into working-age adults for many years.",
+        "However, older people differ greatly in health, occupation and caring responsibilities. Raising retirement ages without flexible work or adequate protection may disproportionately disadvantage manual workers, people with disabilities or those who cannot find suitable employment. Employers may also discriminate against older applicants, so legal change alone may have little impact on actual participation.",
+        "A flexible later-working-life policy is most defensible when accompanied by reskilling, anti-discrimination measures and adequate pensions for those unable to work. It can mitigate fiscal and labour-market pressures relatively quickly but cannot meet all care needs. Its effectiveness should therefore be evaluated using employment, poverty, health and wellbeing outcomes rather than age-dependency ratios alone."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-climate",
+      "prompt": "Evaluate the relative importance of mitigation and adaptation in reducing climate risk.",
+      "marks": 10,
+      "weak": "Mitigation stops climate change and adaptation protects us.",
+      "developing": "Mitigation reduces greenhouse forcing through emission cuts; adaptation reduces vulnerability to impacts already occurring. Adaptation can provide immediate local benefits, while mitigation affects long-term global risk.",
+      "feedback": "Avoid absolute claims; explain scale and time, and consider limits to adaptation and unequal finance.",
+      "extension": "Make a conditional judgement about complementarity rather than choosing a universal winner.",
+      "strong": [
+        "Mitigation reduces the causes of anthropogenic climate change, while adaptation reduces vulnerability and exposure to its effects. Their relative importance varies with timescale, responsibility and the capacity of affected societies.",
+        "Mitigation through lower-carbon electricity, energy efficiency and reduced deforestation limits additional greenhouse forcing. Its benefits are global and accumulate over time, including reduced risk of crossing thresholds or intensifying feedbacks. NOAA's 2024 Arctic Report Card documents changing permafrost conditions and a tundra carbon balance influenced by wildfire emissions. Such processes strengthen the case for limiting warming, although regional carbon observations do not quantify the benefit of any specific mitigation policy.",
+        "Adaptation is essential because some impacts are already occurring or unavoidable over short timescales. Flood storage, heat action plans and infrastructure designed for changing ground conditions can reduce local losses. Benefits can be more immediate, especially for vulnerable populations, but adaptation has financial and physical limits. Repeatedly raising defences, for example, may become increasingly expensive or transfer risk elsewhere.",
+        "Mitigation is fundamental to limiting long-term global risk, while adaptation is often the immediate priority for exposed communities. Neither is sufficient independently. A fair and effective response combines rapid emissions reduction with targeted adaptation finance, particularly where those most vulnerable have contributed relatively little to historical emissions."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-res",
+      "prompt": "Evaluate strategies for improving resource security.",
+      "marks": 10,
+      "weak": "Renewables and recycling solve resource problems.",
+      "developing": "Renewable energy diversifies supply but needs grid integration. Recycling reduces virgin material demand, although it requires collection and processing.",
+      "feedback": "Define security in terms of access, reliability and affordability; distinguish waste reduction from recycling.",
+      "extension": "Analyse nexus trade-offs and compare outcomes rather than installed capacity alone.",
+      "strong": [
+        "Resource security concerns reliable, affordable access to adequate resources over time. Supply diversification and demand management can both reduce insecurity, but their environmental and social effects differ.",
+        "Hong Kong's Water Supplies Department reports that Dongjiang imports accounted for 60% of total water consumption in 2024, while local catchments, desalination and seawater flushing contributed other shares. This demonstrates dependence on transboundary supply, though the figures include non-freshwater flushing and cannot be interpreted as freshwater-only proportions. Diversifying through desalination and reuse can reduce reliance on one source, but desalination requires energy and produces concentrated brine.",
+        "Demand management through leakage reduction, efficient appliances and targeted pricing can conserve existing supplies and delay costly infrastructure. It may be particularly effective where avoidable losses are substantial. Higher prices, however, can disadvantage low-income households unless basic access is protected. Efficiency gains may also be offset by growing total consumption.",
+        "A combination of conservation, equitable access and diversified supply is more resilient than expanding supply alone. In resource-scarce places, prioritising avoidable demand can limit environmental costs, while well-governed trade and alternative sources provide a buffer against shocks. Judgement should consider the wider water–food–energy nexus and the distribution of costs across places."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-power",
+      "prompt": "Evaluate the role of global networks in redistributing power between places.",
+      "marks": 16,
+      "weak": "Globalisation makes powerful countries richer.",
+      "developing": "TNC networks concentrate some high-value functions in lead firms, while manufacturing investment can create jobs elsewhere. Value capture and bargaining power vary between locations.",
+      "feedback": "Distinguish trade value, ownership and profits. Explain how specific networks redistribute power rather than merely wealth.",
+      "extension": "Evaluate counterexamples, state policy and the different economic, political and cultural dimensions of power.",
+      "strong": [
+        "Global networks redistribute power through flows of capital, goods, information and people, but participation does not automatically confer control. Power includes the ability to set rules, capture value and influence decisions across scales.",
+        "Foreign investment can create employment, infrastructure and access to international markets in previously peripheral locations. Supplier upgrading may allow firms to gain technological capabilities and bargain more effectively. Yet transnational corporations controlling intellectual property, finance or marketing can retain a disproportionate share of value. The location of manufacturing is therefore not equivalent to ownership or strategic control.",
+        "The IEA's Global EV Outlook 2026 reports that China accounted for 70% of global electric-car production and approximately 85% of cathode active material production in 2025. Concentration of interconnected stages can confer economic influence and create dependencies for importing economies. However, production shares do not measure political power directly: access to markets, trade rules, patents and alternative suppliers also shape bargaining positions.",
+        "Transport networks provide a further dimension. UNCTAD reported a 42% fall in Suez Canal transits relative to their peak in February 2024. Disruption at a strategic node can affect trade costs across distant places, demonstrating the importance of spatial connectivity. Alternative routes can reduce dependence but increase distance and cost. The reported transit change does not establish how much power any particular government gained.",
+        "Global networks can simultaneously empower states or firms at strategic nodes and expose workers, small suppliers or peripheral regions to decisions made elsewhere. Outcomes depend on the ability to diversify, regulate and capture value, rather than network integration alone. Overall, networks redistribute power unevenly; ownership, substitutability and institutions determine whether increased connectivity produces autonomy or dependency."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-dev",
+      "prompt": "Evaluate local responses to uneven global development.",
+      "marks": 16,
+      "weak": "Local people should resist big companies.",
+      "developing": "Local sourcing can retain income and strengthen community firms, while collective action may challenge unequal labour or land arrangements. Outcomes depend on access to markets and decision-making.",
+      "feedback": "Connect strategies to capabilities and structural inequalities; identify who gains and who remains excluded.",
+      "extension": "Compare scale, agency, effectiveness and unintended costs using named evidence.",
+      "strong": [
+        "Local responses seek to improve capabilities and agency where global economic processes distribute opportunities unevenly. Community enterprises, labour organisations and local public services can influence outcomes, although their effectiveness depends on wider political and economic structures.",
+        "Cooperatives and alternative trading networks can pool producers' bargaining power, improve market access and retain more revenue locally. They may also support skills and participation among marginalised groups. Nevertheless, certification, transport and marketing costs can exclude small producers, and a cooperative remains exposed to international demand and price changes. Local control is therefore not equivalent to independence.",
+        "Public investment in education, healthcare and infrastructure can help households convert income into wider capabilities. The World Bank's 2022 Viet Nam assessment reported poverty at its then lower-middle-income threshold falling from 16.8% in 2010 to 5% in 2020. This national evidence indicates progress but cannot establish which local intervention caused the change or whether gains were distributed equally. Local access, gender and ethnic disparities require separate evidence.",
+        "Civil society and cultural initiatives may challenge exclusion or adapt global influences to local priorities. Local sourcing can strengthen community networks, while international advocacy can amplify voices beyond the locality. However, outcomes depend on freedom to organise, access to finance and the ability to influence larger institutions; local action may have limited power against structural inequality or national trade policy.",
+        "Local responses are valuable when they strengthen agency, retain benefits and reach excluded groups, but their impact is greatest when supported by enabling national institutions and fair international arrangements. Evaluation should examine who participates, who benefits and whether changes persist, rather than treating local resistance or economic integration as inherently beneficial."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    },
+    {
+      "topic": "g-risk",
+      "prompt": "Evaluate strategies to build resilience in global networks.",
+      "marks": 16,
+      "weak": "Countries should make everything at home.",
+      "developing": "Diversifying suppliers can reduce dependence on single nodes, while reshoring may reduce some transport exposure but create new concentration. Inventory buffers improve continuity at a cost.",
+      "feedback": "Identify the specific shock and distinguish redundancy from geographical relocation.",
+      "extension": "Evaluate costs, correlated risks, environmental consequences and resilience at different scales.",
+      "strong": [
+        "Resilience is the capacity of a network to withstand, adapt to and recover from disruptions. Strategies such as supplier diversification, inventories, route alternatives and international cooperation can reduce vulnerability, but often trade efficiency for redundancy.",
+        "Diversifying suppliers can reduce dependence on a single region or firm. The IEA reports China produced 70% of global electric cars and more than 80% of battery cells in 2025, illustrating concentration at distinct stages of a production network. Developing alternatives may improve substitution, yet requires capital, expertise and time. Shared upstream material sources can leave apparently diversified firms exposed to correlated shocks.",
+        "Strategic inventories and flexible production can buffer short interruptions and allow time to find alternative inputs. Their benefits are especially important for specialised components in just-in-time systems. However, storage ties up capital, creates waste or obsolescence risk and may be inaccessible to smaller firms. Reshoring may shorten transport chains but can concentrate risks domestically and increase costs.",
+        "Transport alternatives can also reduce exposure to strategic choke points. In February 2024 UNCTAD estimated a 42% reduction in Suez Canal transits compared with their peak, illustrating how a local disruption can affect flows between regions. Alternative shipping routes maintain connectivity but can increase fuel use, travel times and emissions, transferring environmental and financial costs.",
+        "International coordination, information sharing and compatible standards can support recovery, but geopolitical rivalry and unequal bargaining power may limit cooperation. Large firms can finance buffers more readily than smaller suppliers or lower-income states. Overall, resilience is strongest when multiple strategies address distinct risks, including correlated failures. It should be judged by recovery time, service continuity, distribution of costs and environmental consequences, not simply the number of suppliers."
+      ],
+      "scope": "Original teaching comparison. Weak and developing are deliberately short extracts, not complete exam scripts; no numeric mark is assigned. Strong model is indicative, not an official IB markscheme."
+    }
+  ]
+}
