@@ -4112,6 +4112,601 @@
         ]
       ],
       "level": "HL"
+    },
+    {
+      "id": "geo-hk-storage-section",
+      "topic": "g-a",
+      "title": "Urban flood storage beneath recreational land",
+      "kind": "cross-section",
+      "explanation": "A conceptual cross-section inspired by Happy Valley's scheme: stormwater enters underground storage when downstream drainage capacity is constrained; managed release follows the event. The diagram does not depict actual engineering dimensions.",
+      "question": "Explain how underground storage can reduce peak downstream discharge. [4]",
+      "guidance": "Temporary storage holds runoff during the peak; controlled later discharge spreads flow over time, lowering peak loading. Capacity, storm inflow and operating rules constrain effectiveness.",
+      "shapes": [
+        [
+          "rect",
+          0,
+          110,
+          640,
+          220,
+          "soil"
+        ],
+        [
+          "rect",
+          110,
+          90,
+          420,
+          20,
+          "green"
+        ],
+        [
+          "rect",
+          170,
+          190,
+          300,
+          105,
+          "water"
+        ],
+        [
+          "rect",
+          20,
+          130,
+          165,
+          40,
+          "slab"
+        ],
+        [
+          "rect",
+          460,
+          230,
+          180,
+          35,
+          "slab"
+        ],
+        [
+          "arrow",
+          75,
+          145,
+          185,
+          210
+        ],
+        [
+          "arrow",
+          440,
+          250,
+          610,
+          247
+        ]
+      ],
+      "labels": [
+        [
+          195,
+          75,
+          310,
+          100,
+          "Surface recreation"
+        ],
+        [
+          40,
+          50,
+          80,
+          145,
+          "Stormwater inlet"
+        ],
+        [
+          205,
+          165,
+          280,
+          230,
+          "Temporary storage"
+        ],
+        [
+          490,
+          200,
+          540,
+          248,
+          "Controlled release"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "geo-urban-transect",
+      "topic": "g-g",
+      "title": "Urban microclimate transect and sampling",
+      "kind": "cross-section",
+      "explanation": "A simplified transect between compact buildings and a vegetated public space. Building geometry, shading, heat storage, wind and evapotranspiration influence local air temperatures. Repeated observations are necessary.",
+      "question": "Explain two controls on urban air-temperature contrasts. [4]",
+      "guidance": "Built surfaces store and release heat; vegetation shades and transfers energy through evapotranspiration. Ventilation and time of observation can modify the contrast.",
+      "shapes": [
+        [
+          "rect",
+          0,
+          265,
+          640,
+          45,
+          "soil"
+        ],
+        [
+          "rect",
+          20,
+          80,
+          100,
+          185,
+          "slab"
+        ],
+        [
+          "rect",
+          155,
+          125,
+          110,
+          140,
+          "slab"
+        ],
+        [
+          "rect",
+          300,
+          245,
+          340,
+          20,
+          "green"
+        ],
+        [
+          "rect",
+          420,
+          200,
+          12,
+          65,
+          "soil"
+        ],
+        [
+          "circle",
+          426,
+          185,
+          45,
+          "green"
+        ],
+        [
+          "circle",
+          550,
+          190,
+          35,
+          "green"
+        ],
+        [
+          "rect",
+          545,
+          215,
+          10,
+          50,
+          "soil"
+        ],
+        [
+          "arrow",
+          300,
+          150,
+          300,
+          230
+        ],
+        [
+          "arrow",
+          425,
+          180,
+          425,
+          115
+        ]
+      ],
+      "labels": [
+        [
+          26,
+          60,
+          70,
+          100,
+          "Compact built form"
+        ],
+        [
+          150,
+          112,
+          208,
+          210,
+          "Stored heat"
+        ],
+        [
+          313,
+          125,
+          300,
+          230,
+          "Air sampling height"
+        ],
+        [
+          490,
+          85,
+          430,
+          155,
+          "Evapotranspiration"
+        ],
+        [
+          465,
+          290,
+          495,
+          250,
+          "Vegetated surface"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "geo-mangrove-zonation",
+      "topic": "g-b",
+      "title": "Intertidal mangrove cross-section",
+      "kind": "cross-section",
+      "explanation": "Mangroves occupy suitable intertidal environments where inundation, sediment, salinity and species tolerances shape zonation. Their roots can slow water and trap sediment; they are not a complete defence against all storms.",
+      "question": "Explain how mangroves can contribute to coastal protection. [4]",
+      "guidance": "Roots and stems increase hydraulic roughness and can reduce flow energy; sediment trapping may support accretion. Effectiveness varies with forest width, density and storm conditions.",
+      "shapes": [
+        [
+          "path",
+          "M 0 280 L 640 125 L 640 330 L 0 330 Z",
+          "sand"
+        ],
+        [
+          "path",
+          "M 0 180 L 415 180 L 0 280 Z",
+          "water"
+        ],
+        [
+          "rect",
+          355,
+          95,
+          12,
+          100,
+          "soil"
+        ],
+        [
+          "circle",
+          361,
+          78,
+          43,
+          "green"
+        ],
+        [
+          "rect",
+          450,
+          65,
+          14,
+          100,
+          "soil"
+        ],
+        [
+          "circle",
+          457,
+          53,
+          43,
+          "green"
+        ],
+        [
+          "line",
+          361,
+          180,
+          310,
+          225
+        ],
+        [
+          "line",
+          361,
+          180,
+          395,
+          205
+        ],
+        [
+          "line",
+          457,
+          153,
+          418,
+          190
+        ],
+        [
+          "line",
+          457,
+          153,
+          495,
+          172
+        ],
+        [
+          "arrow",
+          65,
+          150,
+          260,
+          150
+        ]
+      ],
+      "labels": [
+        [
+          35,
+          125,
+          170,
+          180,
+          "Tidal water"
+        ],
+        [
+          230,
+          260,
+          360,
+          208,
+          "Root network"
+        ],
+        [
+          465,
+          118,
+          470,
+          140,
+          "Mangrove trees"
+        ],
+        [
+          500,
+          285,
+          520,
+          170,
+          "Sediment platform"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "geo-density-choropleth",
+      "topic": "g-pop",
+      "title": "Choropleth interpretation: fictional population density",
+      "kind": "plan",
+      "explanation": "Six fictional equal-area districts illustrate an urban core and lower-density periphery. Shade represents people per square kilometre, not total population. Real district area and classification boundaries influence choropleth interpretation.",
+      "question": "Explain two limitations of choropleth population-density maps. [4]",
+      "guidance": "Average values conceal within-area variation; classification boundaries can change perceived contrasts. Density should not be confused with total population.",
+      "shapes": [
+        [
+          "rect",
+          60,
+          45,
+          145,
+          110,
+          "pale"
+        ],
+        [
+          "rect",
+          205,
+          45,
+          145,
+          110,
+          "green"
+        ],
+        [
+          "rect",
+          350,
+          45,
+          145,
+          110,
+          "pale"
+        ],
+        [
+          "rect",
+          60,
+          155,
+          145,
+          110,
+          "green"
+        ],
+        [
+          "rect",
+          205,
+          155,
+          145,
+          110,
+          "rust"
+        ],
+        [
+          "rect",
+          350,
+          155,
+          145,
+          110,
+          "green"
+        ],
+        [
+          "rect",
+          510,
+          85,
+          24,
+          20,
+          "pale"
+        ],
+        [
+          "rect",
+          510,
+          130,
+          24,
+          20,
+          "green"
+        ],
+        [
+          "rect",
+          510,
+          175,
+          24,
+          20,
+          "rust"
+        ]
+      ],
+      "labels": [
+        [
+          83,
+          80,
+          83,
+          80,
+          "Peripheral district"
+        ],
+        [
+          230,
+          194,
+          230,
+          194,
+          "Dense core"
+        ],
+        [
+          545,
+          100,
+          545,
+          100,
+          "Low"
+        ],
+        [
+          545,
+          145,
+          545,
+          145,
+          "Medium"
+        ],
+        [
+          545,
+          190,
+          545,
+          190,
+          "High"
+        ]
+      ],
+      "level": "SL/HL"
+    },
+    {
+      "id": "geo-harbour-connectivity",
+      "topic": "g-g",
+      "title": "Cross-harbour transport network schematic",
+      "kind": "plan",
+      "explanation": "An abstract network with three parallel crossings between two shores. Pricing and capacity influence route choice, time of departure and modal substitution. This is a topology diagram, not a geographically accurate map.",
+      "question": "Explain how variable tolls might redistribute traffic. [4]",
+      "guidance": "Higher peak tolls increase generalised travel cost; drivers may shift departure time or use alternative routes or public transport. Effects depend on capacity and elasticity.",
+      "shapes": [
+        [
+          "rect",
+          0,
+          0,
+          640,
+          100,
+          "land"
+        ],
+        [
+          "rect",
+          0,
+          100,
+          640,
+          150,
+          "water"
+        ],
+        [
+          "rect",
+          0,
+          250,
+          640,
+          80,
+          "land"
+        ],
+        [
+          "line",
+          145,
+          75,
+          145,
+          280
+        ],
+        [
+          "line",
+          320,
+          75,
+          320,
+          280
+        ],
+        [
+          "line",
+          495,
+          75,
+          495,
+          280
+        ],
+        [
+          "circle",
+          145,
+          75,
+          12,
+          "rust"
+        ],
+        [
+          "circle",
+          320,
+          75,
+          12,
+          "rust"
+        ],
+        [
+          "circle",
+          495,
+          75,
+          12,
+          "rust"
+        ],
+        [
+          "arrow",
+          145,
+          125,
+          145,
+          220
+        ],
+        [
+          "arrow",
+          320,
+          125,
+          320,
+          220
+        ],
+        [
+          "arrow",
+          495,
+          125,
+          495,
+          220
+        ]
+      ],
+      "labels": [
+        [
+          35,
+          35,
+          100,
+          60,
+          "Northern shore"
+        ],
+        [
+          80,
+          115,
+          145,
+          145,
+          "Western crossing"
+        ],
+        [
+          252,
+          115,
+          320,
+          145,
+          "Central crossing"
+        ],
+        [
+          455,
+          115,
+          495,
+          145,
+          "Eastern crossing"
+        ],
+        [
+          35,
+          305,
+          100,
+          280,
+          "Southern shore"
+        ]
+      ],
+      "level": "SL/HL"
     }
   ]
 }
