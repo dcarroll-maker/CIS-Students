@@ -1,0 +1,617 @@
+{
+  "version": 1,
+  "scope": "Review register based on existing catalogue paraphrases and the 2019 assessment guide. Candidate means relevant material, not certified completion; partial means more evidence is needed; gap means no suitable mapped profile.",
+  "records": [
+    {
+      "id": "g-a-2-req-1",
+      "strand": "g-a-2",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "requirement": "Two contrasting detailed examples of drainage-basin flood mitigation",
+      "links": [
+        "room-for-river",
+        "thames-barrier",
+        "hk-rainstorm"
+      ],
+      "status": "partial",
+      "next": "Compare Dutch floodplain reconnection with a contrasting basin engineering scheme; Thames evidence is tidal, so verify a river-basin mitigation case and outcomes."
+    },
+    {
+      "id": "g-a-3-req-1",
+      "strand": "g-a-3",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "requirement": "Detailed examples of agricultural water-quality issues and different stakeholders",
+      "links": [
+        "gulf-hypoxia",
+        "chesapeake-tmdl"
+      ],
+      "status": "partial",
+      "next": "Trace agricultural nutrients to downstream impacts, distinguishing farm, community and regulator perspectives; strengthen farm-specific evidence."
+    },
+    {
+      "id": "g-a-3-req-2",
+      "strand": "g-a-3",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "requirement": "One internationally shared water resource conflict and attempts at resolution",
+      "links": [
+        "mekong-consultation",
+        "aral-water-balance"
+      ],
+      "status": "partial",
+      "next": "Develop the Mekong dispute with named riparian positions, project outcomes and evidence of resolution attempts."
+    },
+    {
+      "id": "g-a-4-req-1",
+      "strand": "g-a-4",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "requirement": "One contemporary major drainage-basin dam expansion",
+      "links": [
+        "mekong-consultation"
+      ],
+      "status": "partial",
+      "next": "Select a named major basin dam expansion and verify construction dates, capacity, displacement and impacts."
+    },
+    {
+      "id": "g-a-4-req-2",
+      "strand": "g-a-4",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "requirement": "One recent integrated drainage-basin management plan",
+      "links": [
+        "room-for-river-nl",
+        "chesapeake-tmdl"
+      ],
+      "status": "partial",
+      "next": "Identify a recent integrated basin plan and substantiate coordination across sectors, spatial scale and outcomes."
+    },
+    {
+      "id": "g-a-4-req-3",
+      "strand": "g-a-4",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "requirement": "One wetland and future management possibilities",
+      "links": [
+        "mai-po-ramsar",
+        "hk-mangroves-2026"
+      ],
+      "status": "candidate",
+      "next": "Evaluate management alternatives for Mai Po/Inner Deep Bay using habitat condition, stakeholder trade-offs and future monitoring."
+    },
+    {
+      "id": "g-b-1-req-1",
+      "strand": "g-b-1",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "requirement": "Detailed examples of El Niño and La Niña impacts",
+      "links": [],
+      "status": "gap",
+      "next": "Research contrasting El Niño and La Niña episodes with location-specific rainfall, fisheries and hazard impacts; use NOAA and national meteorological services."
+    },
+    {
+      "id": "g-b-1-req-2",
+      "strand": "g-b-1",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "requirement": "One hurricane and impacts on coastal places and people",
+      "links": [],
+      "status": "gap",
+      "next": "Select a named hurricane and use meteorological and local recovery reports for storm surge, livelihoods and differentiated impacts."
+    },
+    {
+      "id": "g-b-3-req-1",
+      "strand": "g-b-3",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "requirement": "One coastal management decision-making case with actor perspectives",
+      "links": [
+        "netherlands-sand-motor"
+      ],
+      "status": "partial",
+      "next": "Add documented decision process, competing actor positions and evaluated outcomes for the Sand Motor."
+    },
+    {
+      "id": "g-b-3-req-2",
+      "strand": "g-b-3",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "requirement": "One conflicting coastal land-use case and stakeholder outcomes",
+      "links": [
+        "venice-heritage",
+        "hk-mangroves-2026"
+      ],
+      "status": "partial",
+      "next": "Choose a defined contested coastal land-use decision and document outcomes for competing stakeholders."
+    },
+    {
+      "id": "g-b-3-req-3",
+      "strand": "g-b-3",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "requirement": "Detailed examples of both coral reef and mangrove management",
+      "links": [
+        "coral-heat-stress",
+        "hk-mangroves-2026"
+      ],
+      "status": "partial",
+      "next": "Add a named coral reef management programme and evaluate ecological outcomes alongside mangrove management."
+    },
+    {
+      "id": "g-b-4-req-1",
+      "strand": "g-b-4",
+      "topic": "g-b",
+      "level": "SL/HL",
+      "requirement": "One contemporary geopolitical case of a contested ocean area",
+      "links": [],
+      "status": "gap",
+      "next": "Research a contemporary contested ocean area such as South China Sea maritime claims; distinguish claims, legal rulings, resources and actor perspectives using primary sources."
+    },
+    {
+      "id": "g-c-1-req-1",
+      "strand": "g-c-1",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "requirement": "Detailed examples of extreme-environment characteristics and habitation challenges",
+      "links": [
+        "death-valley",
+        "arctic-carbon"
+      ],
+      "status": "partial",
+      "next": "Compare habitation and accessibility in one named hot arid and one named cold settlement; add local infrastructure and living-condition evidence."
+    },
+    {
+      "id": "g-c-3-req-1",
+      "strand": "g-c-3",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "requirement": "One cold environment mineral extraction case",
+      "links": [],
+      "status": "gap",
+      "next": "Research a named Arctic or subarctic mine; collect extraction, transport, livelihoods, Indigenous rights and rehabilitation evidence."
+    },
+    {
+      "id": "g-c-3-req-2",
+      "strand": "g-c-3",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "requirement": "One arid environment mineral extraction case",
+      "links": [],
+      "status": "gap",
+      "next": "Research a named arid mine, such as a lithium extraction site; examine water demand, employment and affected communities."
+    },
+    {
+      "id": "g-c-3-req-3",
+      "strand": "g-c-3",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "requirement": "Detailed tourism examples involving local and global stakeholders",
+      "links": [
+        "death-valley"
+      ],
+      "status": "partial",
+      "next": "Add a contrasting cold-environment tourism example and evidence of local and global operator roles."
+    },
+    {
+      "id": "g-c-4-req-1",
+      "strand": "g-c-4",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "requirement": "One desertification case with human and physical dimensions",
+      "links": [
+        "loess-plateau",
+        "aral-water-balance"
+      ],
+      "status": "partial",
+      "next": "Choose a dryland desertification case and distinguish climate variability from land management, soil loss and restoration outcomes."
+    },
+    {
+      "id": "g-c-4-req-2",
+      "strand": "g-c-4",
+      "topic": "g-c",
+      "level": "SL/HL",
+      "requirement": "One case of competition for extreme-environment resources",
+      "links": [],
+      "status": "gap",
+      "next": "Research competing claims over a named extreme-environment resource and the role of local and external actors."
+    },
+    {
+      "id": "g-d-3-req-1",
+      "strand": "g-d-3",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "requirement": "Two earthquakes of similar magnitude with contrasting human impacts",
+      "links": [
+        "noto-earthquake"
+      ],
+      "status": "partial",
+      "next": "Select a second contemporary earthquake of comparable magnitude; compare event profile, secondary hazards, wellbeing, vulnerability and preparedness."
+    },
+    {
+      "id": "g-d-3-req-2",
+      "strand": "g-d-3",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "requirement": "Two volcanic events in contrasting plate-boundary locations",
+      "links": [
+        "st-helens-1980"
+      ],
+      "status": "partial",
+      "next": "Add a contemporary contrasting volcanic case at a different plate-boundary setting; historical St Helens alone is insufficient."
+    },
+    {
+      "id": "g-d-3-req-3",
+      "strand": "g-d-3",
+      "topic": "g-d",
+      "level": "SL/HL",
+      "requirement": "Two mass movements with contrasting physical characteristics",
+      "links": [],
+      "status": "gap",
+      "next": "Research two contemporary mass movement events with contrasting physical characteristics, secondary effects, wellbeing impacts and vulnerability."
+    },
+    {
+      "id": "g-e-1-req-1",
+      "strand": "g-e-1",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "requirement": "Recent leisure participation changes in at least two societies at contrasting development levels",
+      "links": [],
+      "status": "gap",
+      "next": "Find comparable leisure-participation surveys from two societies at contrasting development levels; check survey definitions and dates."
+    },
+    {
+      "id": "g-e-2-req-1",
+      "strand": "g-e-2",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "requirement": "One national sports league",
+      "links": [],
+      "status": "gap",
+      "next": "Choose a national sports league; map clubs, catchments, revenue, media and spatial inequalities."
+    },
+    {
+      "id": "g-e-2-req-2",
+      "strand": "g-e-2",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "requirement": "One rural festival: site factors and geographical impacts",
+      "links": [],
+      "status": "gap",
+      "next": "Choose a rural festival and investigate site factors, seasonality, employment, traffic and environmental impacts."
+    },
+    {
+      "id": "g-e-3-req-1",
+      "strand": "g-e-3",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "requirement": "One country hosting an international sporting event: costs and benefits",
+      "links": [],
+      "status": "gap",
+      "next": "Research a recent host country and event; distinguish capital costs, operating costs, opportunity costs and legacy benefits."
+    },
+    {
+      "id": "g-e-4-req-1",
+      "strand": "g-e-4",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "requirement": "One sustainable tourism case in a low-income country",
+      "links": [],
+      "status": "gap",
+      "next": "Select a sustainable tourism programme in a country classified low-income for the relevant period; verify local benefit and conservation outcomes."
+    },
+    {
+      "id": "g-f-2-req-1",
+      "strand": "g-f-2",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "requirement": "One vector-borne disease and one water-borne disease",
+      "links": [
+        "ghana-malaria-vaccine",
+        "yemen-cholera-2025"
+      ],
+      "status": "candidate",
+      "next": "Compare vector and waterborne transmission, spatial diffusion, demographic and economic impacts, and prevention; add subnational incidence where needed."
+    },
+    {
+      "id": "g-f-3-req-1",
+      "strand": "g-f-3",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "requirement": "One famine-stricken country or area",
+      "links": [
+        "sudan-famine-2025"
+      ],
+      "status": "candidate",
+      "next": "Analyse dated IPC classification, conflict, markets, humanitarian access and governance; distinguish famine locations from national conditions."
+    },
+    {
+      "id": "g-f-4-req-1",
+      "strand": "g-f-4",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "requirement": "One attempt to tackle food insecurity",
+      "links": [
+        "sudan-famine-2025",
+        "global-food-waste-2022"
+      ],
+      "status": "partial",
+      "next": "Add a named intervention with measurable food-security outcomes, not simply assistance reach."
+    },
+    {
+      "id": "g-f-4-req-2",
+      "strand": "g-f-4",
+      "topic": "g-f",
+      "level": "SL/HL",
+      "requirement": "One contemporary pandemic and management lessons",
+      "links": [],
+      "status": "gap",
+      "next": "Research COVID-19 in a named setting, including diffusion, preparedness, international action, media and lessons."
+    },
+    {
+      "id": "g-g-2-req-1",
+      "strand": "g-g-2",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "requirement": "Infrastructure growth over time in one city",
+      "links": [
+        "hk-rail-growth-2026"
+      ],
+      "status": "candidate",
+      "next": "Use rail opening milestones and route extent to explain urban connectivity; add station catchment and before/after passenger data."
+    },
+    {
+      "id": "g-g-3-req-1",
+      "strand": "g-g-3",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "requirement": "One city air pollution case and unequal impacts",
+      "links": [
+        "hk-air"
+      ],
+      "status": "partial",
+      "next": "Add spatially differentiated roadside exposure and evidence for health impacts on particular groups."
+    },
+    {
+      "id": "g-g-3-req-2",
+      "strand": "g-g-3",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "requirement": "One city traffic congestion case and management",
+      "links": [
+        "hk-harbour-tolls"
+      ],
+      "status": "candidate",
+      "next": "Explain congestion management objectives; investigate observed pre/post flows and travel times to judge effectiveness."
+    },
+    {
+      "id": "g-g-3-req-3",
+      "strand": "g-g-3",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "requirement": "Two contrasting neighbourhoods affected by contested land-use change",
+      "links": [],
+      "status": "gap",
+      "next": "Select two neighbourhoods affected by contested redevelopment, clearance or green-space loss; document the populations and outcomes."
+    },
+    {
+      "id": "g-g-4-req-1",
+      "strand": "g-g-4",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "requirement": "Two detailed resilient-city strategy examples",
+      "links": [
+        "bangladesh-coastal",
+        "thames-barrier",
+        "room-for-river"
+      ],
+      "status": "partial",
+      "next": "Identify two specific urban resilience strategies and evaluate city-level outcomes; national or regional cases need localisation."
+    },
+    {
+      "id": "g-g-4-req-2",
+      "strand": "g-g-4",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "requirement": "Two detailed eco-city environmental strategy examples",
+      "links": [
+        "hk-rail-growth-2026",
+        "singapore-waste"
+      ],
+      "status": "partial",
+      "next": "Develop two named city-scale environmental strategies using measured footprint outcomes and displaced impacts."
+    },
+    {
+      "id": "g-pop-1-req-1",
+      "strand": "g-pop-1",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "requirement": "Two contrasting detailed examples of uneven population distribution",
+      "links": [
+        "hk-age-structure-2025",
+        "world-population"
+      ],
+      "status": "partial",
+      "next": "Use two contrasting countries with subnational density maps and evidence of core–periphery processes; age composition is not density."
+    },
+    {
+      "id": "g-pop-2-req-1",
+      "strand": "g-pop-2",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "requirement": "Demographic change in at least two contrasting countries",
+      "links": [
+        "hk-ageing",
+        "singapore-population",
+        "vietnam-development"
+      ],
+      "status": "partial",
+      "next": "Choose two countries with comparable births, deaths, migration and age-series evidence; Hong Kong is not a country."
+    },
+    {
+      "id": "g-pop-2-req-2",
+      "strand": "g-pop-2",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "requirement": "One contemporary rapidly growing megacity",
+      "links": [],
+      "status": "gap",
+      "next": "Select a rapidly growing megacity and verify comparable urban boundary, population change and drivers."
+    },
+    {
+      "id": "g-pop-2-req-3",
+      "strand": "g-pop-2",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "requirement": "At least two forced movements including environmental and political push factors and consequences",
+      "links": [
+        "forced-displacement-2024",
+        "unhcr-displacement-2026",
+        "bangladesh-coastal"
+      ],
+      "status": "partial",
+      "next": "Develop two named displacement movements, one environmental and one political, including origin, destination and consequences; totals are context only."
+    },
+    {
+      "id": "g-pop-3-req-1",
+      "strand": "g-pop-3",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "requirement": "One country benefiting from a demographic dividend",
+      "links": [
+        "vietnam-development"
+      ],
+      "status": "partial",
+      "next": "Demonstrate a named country's changing working-age share, employment and education outcomes; poverty reduction alone is insufficient."
+    },
+    {
+      "id": "g-climate-3-req-1",
+      "strand": "g-climate-3",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "requirement": "At least two societies with contrasting vulnerability",
+      "links": [
+        "bangladesh-coastal",
+        "hk-rainfall-2025",
+        "arctic-change-2025"
+      ],
+      "status": "partial",
+      "next": "Compare named societies using equivalent exposure, sensitivity and adaptive-capacity indicators; physical hazard alone is not vulnerability."
+    },
+    {
+      "id": "g-climate-3-req-2",
+      "strand": "g-climate-3",
+      "topic": "g-climate",
+      "level": "SL/HL",
+      "requirement": "One country's climate response focusing on non-governmental stakeholders",
+      "links": [
+        "costa-rica-forest-finance"
+      ],
+      "status": "partial",
+      "next": "Identify named civil society or corporate actors in one country and evaluate their documented climate actions."
+    },
+    {
+      "id": "g-res-2-req-1",
+      "strand": "g-res-2",
+      "topic": "g-res",
+      "level": "SL/HL",
+      "requirement": "Two countries with contrasting resource security",
+      "links": [
+        "hk-water",
+        "electricity-access-2023",
+        "uk-electricity-decarbonisation"
+      ],
+      "status": "partial",
+      "next": "Select two countries and compare the same water, food or energy security indicators; Hong Kong is not a country."
+    },
+    {
+      "id": "g-power-1-req-1",
+      "strand": "g-power-1",
+      "topic": "g-power",
+      "level": "HL",
+      "requirement": "At least two actual or potential global superpowers",
+      "links": [
+        "china-ev",
+        "ev-supply-concentration-2025"
+      ],
+      "status": "partial",
+      "next": "Develop China and a second actual or potential superpower using comparative economic, political and cultural power evidence."
+    },
+    {
+      "id": "g-power-2-req-1",
+      "strand": "g-power-2",
+      "topic": "g-power",
+      "level": "HL",
+      "requirement": "Two contrasting TNCs: global strategies and supply chains",
+      "links": [
+        "ev-supply-concentration-2025"
+      ],
+      "status": "partial",
+      "next": "Research two named TNCs with contrasting strategies, ownership, locations, suppliers and value capture; sector shares are background only."
+    },
+    {
+      "id": "g-dev-1-req-1",
+      "strand": "g-dev-1",
+      "topic": "g-dev",
+      "level": "HL",
+      "requirement": "Detailed examples of affirmative action to close development gaps",
+      "links": [],
+      "status": "gap",
+      "next": "Research documented affirmative-action examples addressing gender, Indigenous or minority inequalities; compare outcomes and limitations."
+    },
+    {
+      "id": "g-dev-2-req-1",
+      "strand": "g-dev-2",
+      "topic": "g-dev",
+      "level": "HL",
+      "requirement": "One global diaspora population and its culture(s)",
+      "links": [],
+      "status": "gap",
+      "next": "Choose a named global diaspora and investigate origins, destinations, cultural practices, hybridity and transnational networks."
+    },
+    {
+      "id": "g-dev-3-req-1",
+      "strand": "g-dev-3",
+      "topic": "g-dev",
+      "level": "HL",
+      "requirement": "Two places where restricted freedoms have been challenged",
+      "links": [],
+      "status": "gap",
+      "next": "Research two documented places where civil society challenged restrictions on freedoms; compare actors, methods and outcomes."
+    },
+    {
+      "id": "g-risk-1-req-1",
+      "strand": "g-risk-1",
+      "topic": "g-risk",
+      "level": "HL",
+      "requirement": "Two detailed examples of geopolitical tension or conflict",
+      "links": [
+        "suez-disruption"
+      ],
+      "status": "partial",
+      "next": "Add two named cases of geopolitical tension/conflict, distinguishing conflict drivers, network effects and actor perspectives."
+    },
+    {
+      "id": "g-risk-2-req-1",
+      "strand": "g-risk-2",
+      "topic": "g-risk",
+      "level": "HL",
+      "requirement": "One transboundary pollution case: consequences and possible responses",
+      "links": [
+        "unece-acid-pollution"
+      ],
+      "status": "candidate",
+      "next": "Explain transboundary atmospheric transport, acidification, cooperative responses and evidence limitations; add country-level receptor/source comparisons."
+    },
+    {
+      "id": "g-risk-3-req-1",
+      "strand": "g-risk-3",
+      "topic": "g-risk",
+      "level": "HL",
+      "requirement": "One environmental and one social civil society organisation action",
+      "links": [],
+      "status": "gap",
+      "next": "Select one named environmental and one named social civil society organisation action; evaluate awareness, outcomes, scale and limits."
+    }
+  ]
+}
