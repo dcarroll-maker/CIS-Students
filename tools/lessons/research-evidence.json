@@ -4050,6 +4050,354 @@
       "task": "Explain how mobile money can reduce the friction of distance while creating new vulnerabilities.",
       "guidance": "Agents and phone networks enable transfers without travel, but users depend on network availability, security and affordable access.",
       "secondary": "https://data.worldbank.org/indicator/FX.OWN.TOTL.ZS?locations=KE"
+    },
+    {
+      "id": "coral-heat-stress",
+      "title": "Global coral bleaching: satellite heat stress",
+      "topics": [
+        "g-b",
+        "g-climate"
+      ],
+      "place": "Tropical reef regions worldwide",
+      "date": "2014–2017 versus January 2023–September 2025; NOAA update June 2026",
+      "kind": "Reef area exposed to bleaching-level heat stress",
+      "unit": "%",
+      "rows": [
+        [
+          "2014–2017",
+          68.2
+        ],
+        [
+          "2023–2025",
+          84.4
+        ]
+      ],
+      "evidence": "NOAA Coral Reef Watch reports heat stress sufficient for bleaching across about 84.4% of global reef area in the fourth event, versus 68.2% in the third.",
+      "reasoning": "Prolonged anomalous temperatures disrupt the coral–algal symbiosis; bleaching reduces energy supply and can lead to mortality if stress persists.",
+      "stakeholders": "Reef-dependent fishers, tourism operators, conservation agencies and scientists.",
+      "management": "Reduce local pollution and fishing pressures, monitor thermal stress and support emissions mitigation; local zoning cannot eliminate ocean warming.",
+      "limit": "Satellite heat stress is not observed bleaching or mortality. Events differ in duration and geography.",
+      "source": "https://coralreefwatch.noaa.gov/satellite/research/coral_bleaching_report.php",
+      "task": "Calculate the percentage-point increase and explain why it is not the percentage of corals killed.",
+      "guidance": "16.2 percentage points; exposure measures potential thermal stress, not mortality."
+    },
+    {
+      "id": "death-valley",
+      "title": "Death Valley: extreme heat, access and tourism",
+      "topics": [
+        "g-c"
+      ],
+      "place": "California, United States",
+      "coords": [
+        36.46,
+        -116.87
+      ],
+      "date": "Summer 2024; US National Park Service",
+      "kind": "Summer heat indicators",
+      "unit": "°C",
+      "rows": [
+        [
+          "Mean daily maximum",
+          47.3
+        ],
+        [
+          "Threshold exceeded on 37 days",
+          48.9
+        ]
+      ],
+      "evidence": "The National Park Service records a summer mean daily maximum of 47.3°C in 2024 and 37 days above 48.9°C.",
+      "reasoning": "Very high temperatures and evaporative demand constrain outdoor activity and settlement; remoteness magnifies the consequences of vehicle breakdown or water shortages.",
+      "stakeholders": "National Park Service, visitors, tourism operators, park staff and emergency services.",
+      "management": "Provide safety information, regulate access during hazardous conditions and adapt activity timing and water provision.",
+      "limit": "Temperature statistics describe climatic exposure, not visitor expenditure or resident vulnerability. The threshold is not a second mean.",
+      "source": "https://www.nps.gov/deva/planyourvisit/summer.htm",
+      "task": "Contrast heat-related visitor constraints with those in Svalbard.",
+      "guidance": "Both require specialised preparation and access infrastructure; heat and water scarcity contrast with cold, ice and seasonal accessibility."
+    },
+    {
+      "id": "arctic-carbon",
+      "title": "Arctic tundra: thaw, carbon and environmental change",
+      "topics": [
+        "g-c",
+        "g-climate"
+      ],
+      "place": "Circumpolar Arctic",
+      "date": "NOAA Arctic Report Card 2024",
+      "kind": "Regional carbon-cycle synthesis",
+      "unit": "qualitative",
+      "rows": [],
+      "evidence": "NOAA's 2024 synthesis identifies the Arctic tundra as a net CO₂ source when wildfire emissions are included and a persistent methane source.",
+      "reasoning": "Thaw allows microbial decomposition of previously frozen organic matter; waterlogging can favour methane production, while wildfire releases stored carbon.",
+      "stakeholders": "Indigenous communities, infrastructure managers, researchers and climate policymakers.",
+      "management": "Monitor ground temperature, carbon fluxes and fire; adapt infrastructure to changing ground conditions.",
+      "limit": "Regional net flux depends on system boundaries, fire and time period; it does not mean every tundra site emits more CO₂ than it absorbs.",
+      "source": "https://arctic.noaa.gov/report-card/report-card-2024/arctic-terrestrial-carbon-cycling/",
+      "task": "Explain how thaw can reinforce warming and why wetness influences the emitted gas.",
+      "guidance": "Decomposition releases greenhouse gases; oxygen-poor wet soils favour methane production. Fluxes vary spatially."
+    },
+    {
+      "id": "hk-air",
+      "title": "Hong Kong roadside air pollution and emissions controls",
+      "topics": [
+        "g-g"
+      ],
+      "place": "Hong Kong SAR, China",
+      "coords": [
+        22.3193,
+        114.1694
+      ],
+      "date": "1999–2024 comparison; Environmental Protection Department",
+      "kind": "Decline in annual mean roadside concentrations",
+      "unit": "%",
+      "rows": [
+        [
+          "PM₁₀",
+          66
+        ],
+        [
+          "PM₂.₅",
+          63
+        ],
+        [
+          "NO₂",
+          34
+        ],
+        [
+          "SO₂",
+          89
+        ]
+      ],
+      "evidence": "EPD reports that roadside annual mean concentrations fell between 1999 and 2024, including a 34% fall for NO₂ and 63% for fine particulates.",
+      "reasoning": "Vehicle emissions and street geometry affect exposure; fuel and vehicle standards can reduce emissions, but dispersion and regional pollution also matter.",
+      "stakeholders": "Pedestrians, roadside workers, residents, transport operators and EPD.",
+      "management": "Evaluate vehicle standards, electrification and monitoring; compare roadside and background exposure.",
+      "limit": "Station trends do not directly measure personal exposure, unequal health effects or the isolated impact of one policy.",
+      "source": "https://www.epd.gov.hk/epd/english/environmentinhk/air/prob_solutions/cleaning_air_atroad.html",
+      "task": "Which pollutant shows the smallest percentage reduction? Suggest how to investigate unequal exposure.",
+      "guidance": "NO₂ (34%); compare matched monitoring data and population exposure by street, work and housing conditions."
+    },
+    {
+      "id": "bangladesh-coastal",
+      "title": "Bangladesh: integrated coastal climate resilience",
+      "topics": [
+        "g-a",
+        "g-g",
+        "g-pop",
+        "g-climate"
+      ],
+      "place": "Coastal Bangladesh",
+      "coords": [
+        22.3,
+        90.2
+      ],
+      "date": "World Bank project results, August 2022",
+      "kind": "Adaptation strategy evidence",
+      "unit": "qualitative",
+      "rows": [],
+      "evidence": "World Bank reporting describes a combined approach using cyclone shelters, stronger embankments, nature-based measures and warning systems in the coastal zone.",
+      "reasoning": "Low elevation and storm surge create exposure; limited transport and livelihood security can constrain evacuation and recovery. Multiple interventions act on different risk components.",
+      "stakeholders": "Coastal residents, government agencies, World Bank, shelter users and local organisations.",
+      "management": "Combine flood protection, warnings, accessible shelters and nature-based buffers; maintain facilities and plan for residual risk.",
+      "limit": "Project descriptions establish measures, not a controlled estimate of avoided losses. City-scale and migration-specific claims need separate data.",
+      "source": "https://www.worldbank.org/en/results/2022/08/29/building-coastal-resilience-to-protect-lives-and-livelihoods-in-bangladesh",
+      "task": "Distinguish measures that reduce hazard, exposure and vulnerability.",
+      "guidance": "Embankments alter flood hazard; shelters relocate people during events; warnings and accessible facilities reduce vulnerability."
+    },
+    {
+      "id": "thames-barrier",
+      "title": "London: Thames Barrier and long-term flood adaptation",
+      "topics": [
+        "g-a",
+        "g-g",
+        "g-climate"
+      ],
+      "place": "London, United Kingdom",
+      "coords": [
+        51.497,
+        0.037
+      ],
+      "date": "Barrier operational from 1982; Environment Agency monitoring review 2026",
+      "kind": "Flood-defence closures in review period",
+      "unit": "closures",
+      "rows": [
+        [
+          "1982–2025 monitoring review",
+          211
+        ]
+      ],
+      "evidence": "The 2026 Thames Estuary 2100 monitoring review records 211 flood-defence closures during 1982–2025.",
+      "reasoning": "A movable barrier limits upstream tidal flooding during hazardous conditions; relative sea-level rise and river discharge influence future protection needs.",
+      "stakeholders": "Environment Agency, London residents, navigation users, businesses and local authorities.",
+      "management": "Maintain the barrier and complementary defences, monitor sea-level change and plan upgrades through Thames Estuary 2100.",
+      "limit": "Closure totals depend on reporting period and definitions; closure frequency is not a direct measure of avoided damage.",
+      "source": "https://www.gov.uk/government/publications/thames-estuary-2100-15-year-monitoring-review-non-technical-summary/thames-estuary-2100-15-year-monitoring-review-2026",
+      "task": "Explain why closure frequency alone cannot establish future resilience.",
+      "guidance": "It reflects operating rules and hazards; future risk also depends on sea-level rise, defence reliability, exposure and maintenance."
+    },
+    {
+      "id": "singapore-waste",
+      "title": "Singapore: waste reduction and recycling",
+      "topics": [
+        "g-g",
+        "g-res"
+      ],
+      "place": "Singapore",
+      "coords": [
+        1.3521,
+        103.8198
+      ],
+      "date": "2014 and 2024; NEA release July 2025",
+      "kind": "Food waste recycling rate",
+      "unit": "%",
+      "rows": [
+        [
+          "2014",
+          13
+        ],
+        [
+          "2024",
+          18
+        ]
+      ],
+      "evidence": "NEA reports an increase in food waste recycling from 13% in 2014 to 18% in 2024.",
+      "reasoning": "Source separation and treatment can divert organic waste, but prevention reduces upstream resource demand and processing requirements.",
+      "stakeholders": "Households, food businesses, waste operators and NEA.",
+      "management": "Compare prevention, separation, recycling and treatment alongside measures of absolute waste generation.",
+      "limit": "Recycling rate is not the total material footprint; the remaining waste and exported impacts must be considered.",
+      "source": "https://www.nea.gov.sg/media/news/news/index/waste-generation-rate-continues-to-trend-downwards-in-2024",
+      "task": "Calculate the percentage-point change and explain why it is insufficient to demonstrate an eco-city.",
+      "guidance": "5 percentage points; total waste, energy, emissions and resource consumption also matter."
+    },
+    {
+      "id": "world-population",
+      "title": "Global population: dated UN demographic estimates",
+      "topics": [
+        "g-pop"
+      ],
+      "place": "World",
+      "date": "2024 revision of UN World Population Prospects; mid-year estimate series",
+      "kind": "World population, 2024",
+      "unit": "people",
+      "rows": [
+        [
+          "2024",
+          8161972573
+        ]
+      ],
+      "evidence": "The UN 2024 revision provides a world population estimate/projection series, with about 8.16 billion people in 2024 in the published data portal.",
+      "reasoning": "Population totals combine fertility, mortality and age structure; national patterns vary considerably and density depends on spatial distribution.",
+      "stakeholders": "National statistical offices, UN demographers and planning authorities.",
+      "management": "Use consistent years and geographic definitions to compare country-level population and density.",
+      "limit": "A global total cannot show uneven distribution within a country; values from different UN revisions may differ.",
+      "source": "https://population.un.org/dataportal/data/indicators/49/locations/900/start/2024/end/2025/table",
+      "task": "Why cannot a global population total satisfy a question about uneven national population distribution?",
+      "guidance": "It lacks spatial disaggregation; compare actual subnational maps and densities in two countries."
+    },
+    {
+      "id": "singapore-population",
+      "title": "Singapore: ageing and resident population structure",
+      "topics": [
+        "g-pop"
+      ],
+      "place": "Singapore",
+      "coords": [
+        1.3521,
+        103.8198
+      ],
+      "date": "2016 and 2026; Department of Statistics Population Trends 2026",
+      "kind": "Residents aged 65 and over",
+      "unit": "%",
+      "rows": [
+        [
+          "2016",
+          12.4
+        ],
+        [
+          "2026",
+          19.5
+        ]
+      ],
+      "evidence": "Singapore's Department of Statistics reports an increase in the resident population aged 65 or above from 12.4% in 2016 to 19.5% in 2026.",
+      "reasoning": "Past fertility decline and survival into older ages change age structure; migration and residency definitions also affect the measured population.",
+      "stakeholders": "Older residents, families, healthcare providers, employers and government.",
+      "management": "Compare retirement, healthcare, employment and housing responses to ageing.",
+      "limit": "Residents are not identical to all people living in Singapore; the percentage alone does not quantify dependency or employment.",
+      "source": "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
+      "task": "Calculate the percentage-point change and suggest one service implication.",
+      "guidance": "7.1 points; increased demand for accessible healthcare or housing is plausible, depending on health and household structure."
+    },
+    {
+      "id": "hk-water",
+      "title": "Hong Kong: diversified water supply and external dependence",
+      "topics": [
+        "g-a",
+        "g-res"
+      ],
+      "place": "Hong Kong SAR, China",
+      "coords": [
+        22.3193,
+        114.1694
+      ],
+      "date": "Calendar year 2024; Water Supplies Department",
+      "kind": "Share of total water consumption, including flushing water",
+      "unit": "%",
+      "rows": [
+        [
+          "Local rainwater",
+          17
+        ],
+        [
+          "Dongjiang imported water",
+          60
+        ],
+        [
+          "Desalinated water",
+          1
+        ],
+        [
+          "Seawater flushing",
+          22
+        ]
+      ],
+      "evidence": "WSD reports total water use of 1,368 million m³ in 2024, supplied through four pathways; imported Dongjiang water accounted for 60%.",
+      "reasoning": "External transfers address local water limitations; seawater flushing reduces freshwater demand and desalination diversifies supply but uses energy.",
+      "stakeholders": "Hong Kong and Guangdong authorities, households, businesses and water utilities.",
+      "management": "Maintain cross-boundary supply agreements, manage demand, diversify sources and assess desalination energy requirements.",
+      "limit": "Shares include seawater used for flushing, not only potable water; do not compare directly with freshwater-only figures.",
+      "source": "https://www.wsd.gov.hk/en/core-businesses/water-resources/index.html",
+      "task": "Estimate imported water volume from the rounded share and explain one nexus trade-off.",
+      "guidance": "About 821 million m³ (60% of 1,368); desalination can increase water security while raising energy demand."
+    },
+    {
+      "id": "suez-disruption",
+      "title": "Red Sea disruption: Suez trade and network resilience",
+      "topics": [
+        "g-b",
+        "g-power",
+        "g-risk"
+      ],
+      "place": "Suez Canal, Egypt; Red Sea shipping corridor",
+      "coords": [
+        30.46,
+        32.35
+      ],
+      "date": "January–February 2024; IMF PortWatch analysis March 2024",
+      "kind": "Year-on-year change in trade volume",
+      "unit": "%",
+      "rows": [
+        [
+          "Suez Canal",
+          -50
+        ]
+      ],
+      "evidence": "IMF analysis records a roughly 50% year-on-year fall in Suez Canal trade volume during the first two months of 2024 amid Red Sea disruptions.",
+      "reasoning": "Rerouting changes voyage distance, costs, delivery times and emissions; dependence on chokepoints transmits shocks across distant production networks.",
+      "stakeholders": "Shipping firms, exporters, importers, canal authorities, governments and consumers.",
+      "management": "Diversify routing and supply options, maintain buffers and assess the costs of longer voyages.",
+      "limit": "A two-month trade-volume comparison is not annual throughput or a complete measure of geopolitical causes or costs.",
+      "source": "https://www.imf.org/en/Blogs/Articles/2024/03/07/red-sea-attacks-disrupt-global-trade",
+      "task": "Explain how a local shipping disruption can affect distant manufacturers.",
+      "guidance": "Rerouting delays intermediate inputs, increases transport costs and can interrupt just-in-time production."
     }
   ]
 }
