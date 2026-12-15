@@ -400,10 +400,11 @@
       "level": "SL/HL",
       "requirement": "One city air pollution case and unequal impacts",
       "links": [
+        "london-ulez-2024",
         "hk-air"
       ],
       "status": "partial",
-      "next": "Add spatially differentiated roadside exposure and evidence for health impacts on particular groups."
+      "next": "Evaluate modelled NO₂ reductions by London zone and examine unequal exposure, health vulnerability and distributional costs with population-weighted data."
     },
     {
       "id": "g-g-3-req-2",
@@ -436,13 +437,15 @@
       "level": "SL/HL",
       "requirement": "Two detailed resilient-city strategy examples",
       "links": [
+        "singapore-kallang-park",
+        "nyc-heat-vulnerability-2026",
         "bangladesh-coastal",
         "thames-barrier",
         "room-for-river",
         "hk-happy-valley-storage"
       ],
       "status": "partial",
-      "next": "Identify two specific urban resilience strategies and evaluate city-level outcomes; national or regional cases need localisation."
+      "next": "Compare Singapore flood-compatible landscape design with NYC vulnerability mapping and targeted cooling measures; gather measured outcomes for both."
     },
     {
       "id": "g-g-4-req-2",
@@ -477,12 +480,14 @@
       "level": "SL/HL",
       "requirement": "Demographic change in at least two contrasting countries",
       "links": [
+        "japan-ageing-2024",
+        "niger-demography-2024",
         "hk-ageing",
         "singapore-population",
         "vietnam-development"
       ],
       "status": "partial",
-      "next": "Choose two countries with comparable births, deaths, migration and age-series evidence; Hong Kong is not a country."
+      "next": "Compare Japan and Niger's demographic structures and contrasting service needs. Obtain equivalent fertility, age, natural change and migration measures for matched years."
     },
     {
       "id": "g-pop-2-req-2",
@@ -530,12 +535,13 @@
       "level": "SL/HL",
       "requirement": "At least two societies with contrasting vulnerability",
       "links": [
+        "nyc-heat-vulnerability-2026",
         "bangladesh-coastal",
         "hk-rainfall-2025",
         "arctic-change-2025"
       ],
       "status": "partial",
-      "next": "Compare named societies using equivalent exposure, sensitivity and adaptive-capacity indicators; physical hazard alone is not vulnerability."
+      "next": "Use NYC's differentiated heat-risk evidence alongside contrasting societies; match exposure, sensitivity and adaptive-capacity indicators before comparison."
     },
     {
       "id": "g-climate-3-req-2",
