@@ -2384,6 +2384,38 @@
       "source": "https://unece.org/environmental-policy/air/convention-and-its-achievements",
       "task": "Explain why an international treaty is relevant to pollution in a country with limited domestic emissions.",
       "guidance": "Atmospheric transport connects sources and receptors across borders; shared targets, monitoring and coordination can reduce imported deposition."
+    },
+    {
+      "id": "hk-happy-valley-storage",
+      "title": "Happy Valley underground stormwater storage",
+      "topics": [
+        "g-a",
+        "g-g",
+        "g-climate"
+      ],
+      "place": "Happy Valley Recreation Ground, Hong Kong",
+      "coords": [
+        22.27,
+        114.18
+      ],
+      "date": "Construction began 2012; DSD project overview and commissioning report",
+      "kind": "Reported design storage volume",
+      "unit": "m³",
+      "rows": [
+        [
+          "Underground storage capacity",
+          60000
+        ]
+      ],
+      "evidence": "DSD describes a 60,000 m³ storage tank beneath the recreation ground, with a roughly 650 m box culvert and pump house rated at 1.5 m³/s peak flow.",
+      "reasoning": "Temporary stormwater storage reduces the flow entering downstream drains during heavy rain. Co-use of land preserves surface recreational space.",
+      "stakeholders": "Drainage authority, residents, recreation users and maintenance teams.",
+      "management": "Compare storage with channel conveyance, upstream permeable surfaces and flood warnings. Monitor inflow, peak attenuation and residual risks.",
+      "limit": "Design capacity is not measured flood reduction; pumping at peak rating is not a continuous guaranteed discharge. Actual operation and storm inflows determine performance.",
+      "source": "https://www.dsd.gov.hk/EN/HTML/20515.html",
+      "secondary": "https://www.dsd.gov.hk/others/HVUSSS/en/news/53.html",
+      "task": "If 60,000 m³ were emptied at a constant 1.5 m³/s, estimate the time; explain why actual drawdown may differ.",
+      "guidance": "40,000 seconds, about 11.1 hours. Inflow, operating rules, gravity drainage and variable pumping rates are omitted."
     }
   ]
 }
