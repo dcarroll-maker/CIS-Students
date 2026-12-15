@@ -147,9 +147,11 @@
       "topic": "g-b",
       "level": "SL/HL",
       "requirement": "One contemporary geopolitical case of a contested ocean area",
-      "links": [],
-      "status": "gap",
-      "next": "Research a contemporary contested ocean area such as South China Sea maritime claims; distinguish claims, legal rulings, resources and actor perspectives using primary sources."
+      "links": [
+        "south-china-sea-arbitration"
+      ],
+      "status": "partial",
+      "next": "Use the 2016 arbitration as legal background; add recent official positions and developments, including resources, marine protection and navigation, without conflating sovereignty and maritime entitlements."
     },
     {
       "id": "g-c-1-req-1",
@@ -170,9 +172,11 @@
       "topic": "g-c",
       "level": "SL/HL",
       "requirement": "One cold environment mineral extraction case",
-      "links": [],
-      "status": "gap",
-      "next": "Research a named Arctic or subarctic mine; collect extraction, transport, livelihoods, Indigenous rights and rehabilitation evidence."
+      "links": [
+        "diavik-mining-2026"
+      ],
+      "status": "candidate",
+      "next": "Evaluate extraction and closure through environmental constraints, livelihoods, Indigenous participation and independent outcome evidence."
     },
     {
       "id": "g-c-3-req-2",
@@ -180,9 +184,11 @@
       "topic": "g-c",
       "level": "SL/HL",
       "requirement": "One arid environment mineral extraction case",
-      "links": [],
-      "status": "gap",
-      "next": "Research a named arid mine, such as a lithium extraction site; examine water demand, employment and affected communities."
+      "links": [
+        "atacama-lithium"
+      ],
+      "status": "candidate",
+      "next": "Use USGS imagery and mining context; add community and regulator evidence and measured hydrological effects."
     },
     {
       "id": "g-c-3-req-3",
@@ -215,9 +221,11 @@
       "topic": "g-c",
       "level": "SL/HL",
       "requirement": "One case of competition for extreme-environment resources",
-      "links": [],
-      "status": "gap",
-      "next": "Research competing claims over a named extreme-environment resource and the role of local and external actors."
+      "links": [
+        "atacama-lithium"
+      ],
+      "status": "partial",
+      "next": "Investigate competing resource uses, named actors and documented water allocation or conflict outcomes."
     },
     {
       "id": "g-d-3-req-1",
@@ -251,9 +259,11 @@
       "topic": "g-d",
       "level": "SL/HL",
       "requirement": "Two mass movements with contrasting physical characteristics",
-      "links": [],
-      "status": "gap",
-      "next": "Research two contemporary mass movement events with contrasting physical characteristics, secondary effects, wellbeing impacts and vulnerability."
+      "links": [
+        "oso-montecito-mass-movement"
+      ],
+      "status": "partial",
+      "next": "Compare physical event profiles and add recent contrasting events or demonstrate the suitability of these historical cases; verify varied wellbeing impacts and preparedness."
     },
     {
       "id": "g-e-1-req-1",
@@ -596,10 +606,11 @@
       "level": "HL",
       "requirement": "Two detailed examples of geopolitical tension or conflict",
       "links": [
-        "suez-disruption"
+        "suez-disruption",
+        "south-china-sea-arbitration"
       ],
       "status": "partial",
-      "next": "Add two named cases of geopolitical tension/conflict, distinguishing conflict drivers, network effects and actor perspectives."
+      "next": "Develop two named geopolitical tension cases, using recent official positions, conflict drivers, network effects and contrasting perspectives; the 2016 ruling is background only."
     },
     {
       "id": "g-risk-2-req-1",
