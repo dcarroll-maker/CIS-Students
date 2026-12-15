@@ -266,6 +266,234 @@
       ],
       "feedback": "Complete the feedback from lower costs to congestion.",
       "scope": "Original short-response practice; indicative answer and self-review checks, not an official markscheme."
+    },
+    {
+      "id": "momentum",
+      "statement": "g-pop-2-s1",
+      "paper": "Paper 2",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain how population momentum can sustain growth after a decline in fertility.",
+      "weak": "There are still lots of children.",
+      "developing": "Young people have babies even when fertility falls.",
+      "strong": "Past high fertility creates large cohorts of young people. As they enter reproductive ages, the number of potential parents increases. Total births may remain high even if births per woman decline; where births exceed deaths, natural increase continues.",
+      "checks": [
+        "Large cohorts",
+        "Reproductive age",
+        "Fertility versus total births",
+        "Natural increase"
+      ],
+      "feedback": "Fertility itself does not need to rise.",
+      "scope": "Original short-response practice; indicative answer, not an official markscheme."
+    },
+    {
+      "id": "ageing",
+      "statement": "g-pop-3-s1",
+      "paper": "Paper 2",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain two consequences of population ageing for public services.",
+      "weak": "Old people need hospitals and money.",
+      "developing": "There is more demand for healthcare and pensions.",
+      "strong": "A larger older population may increase demand for treatment of chronic conditions and long-term care, requiring more specialised staff and facilities. A smaller working-age share may constrain the tax base relative to pension and care expenditure, creating funding pressures; employment and health patterns affect the outcome.",
+      "checks": [
+        "Care demand",
+        "Staff or facilities",
+        "Working-age share",
+        "Funding pressure"
+      ],
+      "feedback": "Chronological age alone does not determine dependency.",
+      "scope": "Original short-response practice; indicative answer, not an official markscheme."
+    },
+    {
+      "id": "albedo",
+      "statement": "g-climate-1-s3",
+      "paper": "Paper 2",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain how changes in terrestrial albedo can produce a positive climate feedback loop.",
+      "weak": "Ice melts and the Earth warms.",
+      "developing": "Melting ice exposes darker surfaces that absorb more energy.",
+      "strong": "Initial warming melts snow and ice, exposing darker land or water with lower albedo. A smaller fraction of incoming shortwave radiation is reflected and more is absorbed. This increases warming and promotes further ice loss, amplifying the original change.",
+      "checks": [
+        "Initial warming and ice loss",
+        "Lower albedo",
+        "Reflection and absorption",
+        "Reinforcing loop"
+      ],
+      "feedback": "A one-way chain is not a complete feedback explanation.",
+      "scope": "Original short-response practice; indicative answer, not an official markscheme."
+    },
+    {
+      "id": "methane",
+      "statement": "g-climate-1-s4",
+      "paper": "Paper 2",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain how thawing permafrost can amplify global warming.",
+      "weak": "Ice releases gas and it gets hotter.",
+      "developing": "Thawing ground releases methane which is a greenhouse gas.",
+      "strong": "Warming thaws frozen ground, making previously frozen organic material accessible to microbes. Decomposition releases greenhouse gases; methane can be produced under oxygen-poor conditions. Additional atmospheric methane increases greenhouse forcing, contributing to further warming and potentially further thaw.",
+      "checks": [
+        "Organic matter",
+        "Microbial decomposition",
+        "Methane production conditions",
+        "Reinforcing feedback"
+      ],
+      "feedback": "Distinguish the frozen carbon store from the decomposition process.",
+      "scope": "Original short-response practice; indicative answer, not an official markscheme."
+    },
+    {
+      "id": "nexus",
+      "statement": "g-res-2-s1",
+      "paper": "Paper 2",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain two ways water insecurity can affect energy or food security.",
+      "weak": "Water is needed for everything.",
+      "developing": "Drought reduces electricity and crops.",
+      "strong": "Reduced river discharge can limit water available for hydropower, lowering generation during drought. Scarcer irrigation water can restrict crop growth and yields, decreasing food availability or raising prices. The strength of each effect depends on technology and alternative supplies.",
+      "checks": [
+        "Water constraint",
+        "Energy effect",
+        "Agricultural effect",
+        "Access or affordability"
+      ],
+      "feedback": "Use separate nexus pathways.",
+      "scope": "Original short-response practice; indicative answer, not an official markscheme."
+    },
+    {
+      "id": "circular",
+      "statement": "g-res-3-s2",
+      "paper": "Paper 2",
+      "marks": 4,
+      "command": "Explain",
+      "prompt": "Explain why a circular economy involves more than recycling.",
+      "weak": "It reuses things.",
+      "developing": "It repairs products before recycling them.",
+      "strong": "A circular economy designs products for durability, repair and reuse, keeping products and components in service for longer and reducing demand for new materials. Recycling recovers materials after use but can consume energy and lose material quality. Prevention and remanufacture reduce waste earlier in the lifecycle.",
+      "checks": [
+        "Durability or repair",
+        "Reduced virgin demand",
+        "Limits of recycling",
+        "Upstream prevention"
+      ],
+      "feedback": "Explain why recycling alone is insufficient.",
+      "scope": "Original short-response practice; indicative answer, not an official markscheme."
+    },
+    {
+      "id": "tnc-location",
+      "statement": "g-power-2-s4",
+      "paper": "Paper 3(a)",
+      "marks": 12,
+      "command": "Analyse",
+      "prompt": "Analyse how TNC outsourcing can alter the spatial distribution of economic power.",
+      "weak": "Companies move factories to cheap countries.",
+      "developing": "Outsourcing creates jobs abroad, but profits return to headquarters.",
+      "strong": "Plan: distinguish spatial allocation of production from ownership and control. Explain labour, suppliers, logistics and policy as location factors. Analyse how assembly employment may grow in host regions while design, intellectual property and profits remain concentrated elsewhere. Consider supplier upgrading and state bargaining; use named TNC evidence and distinguish export values from local value added.",
+      "checks": [
+        "Location decisions",
+        "Unequal value capture",
+        "Upgrading or bargaining",
+        "Named evidence at multiple scales"
+      ],
+      "feedback": "Build several developed relationships, not just cheap labour.",
+      "scope": "Illustrative HL response plan and extracts, not a complete 12-mark script. Develop each argument with appropriate named evidence."
+    },
+    {
+      "id": "global-connections",
+      "statement": "g-power-3-s2",
+      "paper": "Paper 3(a)",
+      "marks": 12,
+      "command": "Analyse",
+      "prompt": "Analyse how changing transport and communications networks influence global interactions.",
+      "weak": "Technology connects everyone.",
+      "developing": "Faster transport helps trade but some places are left out.",
+      "strong": "Plan: connect lower transport costs and digital communication to greater movement of goods, services and data. Analyse hub concentration, infrastructure investment and uneven access to markets and skills. Explain how dependency on ports, cables and platforms creates vulnerability. Compare contrasting places, considering regulation and affordability.",
+      "checks": [
+        "Transport and flows",
+        "Communication networks",
+        "Spatial inequality",
+        "Contrasting evidence"
+      ],
+      "feedback": "Analyse enabling conditions as well as constraints.",
+      "scope": "Illustrative HL response plan and extracts, not a complete 12-mark script. Develop each argument with appropriate named evidence."
+    },
+    {
+      "id": "development-measures",
+      "statement": "g-dev-1-s1",
+      "paper": "Paper 3(a)",
+      "marks": 12,
+      "command": "Analyse",
+      "prompt": "Analyse the usefulness and limitations of development indicators in comparing places.",
+      "weak": "HDI tells us which country is better.",
+      "developing": "HDI includes education, health and income but averages hide poverty.",
+      "strong": "Plan: explain what HDI and a gender inequality indicator capture. Analyse how national aggregation hides spatial and social variation, and how definitions, dates and data quality affect comparisons. Distinguish validity from reliability. Use matched country or regional data, then explain why complementary indicators strengthen comparisons.",
+      "checks": [
+        "Indicator dimensions",
+        "Aggregation and inequality",
+        "Validity and reliability",
+        "Comparable evidence"
+      ],
+      "feedback": "One ranking does not capture all human development.",
+      "scope": "Illustrative HL response plan and extracts, not a complete 12-mark script. Develop each argument with appropriate named evidence."
+    },
+    {
+      "id": "culture",
+      "statement": "g-dev-2-s2",
+      "paper": "Paper 3(a)",
+      "marks": 12,
+      "command": "Analyse",
+      "prompt": "Analyse how global cultural interactions can produce both homogenisation and diversity.",
+      "weak": "Globalisation makes people the same.",
+      "developing": "Global brands spread but local people change them.",
+      "strong": "Plan: explain diffusion through media, migration and commercial networks. Analyse homogenising influences through widely distributed products and practices. Contrast glocalisation and hybrid identities, showing adaptation and agency rather than passive acceptance. Consider unequal power and resistance; use named examples of cultural landscapes or adaptations.",
+      "checks": [
+        "Diffusion mechanisms",
+        "Homogenisation",
+        "Glocalisation or hybridity",
+        "Agency and examples"
+      ],
+      "feedback": "Avoid presenting cultural groups as uniform.",
+      "scope": "Illustrative HL response plan and extracts, not a complete 12-mark script. Develop each argument with appropriate named evidence."
+    },
+    {
+      "id": "chain-risk",
+      "statement": "g-risk-1-s2",
+      "paper": "Paper 3(a)",
+      "marks": 12,
+      "command": "Analyse",
+      "prompt": "Analyse how the organisation of global supply chains creates vulnerability to disruption.",
+      "weak": "Trade can stop when there is a disaster.",
+      "developing": "Just-in-time production means a missing part stops factories.",
+      "strong": "Plan: explain how specialised suppliers and just-in-time inventories lower costs but reduce short-term substitution. Analyse physical, political and economic disruptions transmitted across connected regions. Distinguish supplier concentration from distance and consider correlated risks. Use a named example and analyse diversification, alternative routes and inventory trade-offs.",
+      "checks": [
+        "Network dependence",
+        "Transmission across places",
+        "Concentration and distance",
+        "Responses and evidence"
+      ],
+      "feedback": "Identify the node, dependency and consequences.",
+      "scope": "Illustrative HL response plan and extracts, not a complete 12-mark script. Develop each argument with appropriate named evidence."
+    },
+    {
+      "id": "pollution",
+      "statement": "g-risk-2-s1",
+      "paper": "Paper 3(a)",
+      "marks": 12,
+      "command": "Analyse",
+      "prompt": "Analyse why transboundary pollution is difficult to manage through national policies alone.",
+      "weak": "Pollution crosses borders so countries must cooperate.",
+      "developing": "Wind and rivers carry pollution and governments disagree.",
+      "strong": "Plan: explain atmospheric, river or trade-related transport beyond political boundaries. Analyse upstream/downstream differences in responsibility, exposure and regulatory capacity. Examine collective-action problems, comparable data and enforcement. Use a named case and explain shared monitoring, negotiated source controls and agreements while recognising uneven costs.",
+      "checks": [
+        "Cross-border pathway",
+        "Unequal responsibility and exposure",
+        "Governance difficulty",
+        "Named evidence and cooperation"
+      ],
+      "feedback": "Link physical scale with political scale.",
+      "scope": "Illustrative HL response plan and extracts, not a complete 12-mark script. Develop each argument with appropriate named evidence."
     }
   ]
 }
