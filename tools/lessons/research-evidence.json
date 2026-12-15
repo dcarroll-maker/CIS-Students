@@ -3787,6 +3787,93 @@
       "task": "Compare the mechanism of India's reserved local seats with Rwanda's parliamentary representation and explain why seat share is insufficient.",
       "guidance": "Both change formal access to decision-making at different scales; evaluate substantive influence, public-service outcomes and persistent inequalities.",
       "secondary": "https://localgov.unwomen.org/country/IND"
+    },
+    {
+      "id": "apple-global-network",
+      "title": "Apple: outsourced electronics production and value-chain power",
+      "topics": [
+        "g-power",
+        "g-risk"
+      ],
+      "place": "United States and Asian manufacturing locations",
+      "coords": null,
+      "date": "Apple fiscal year 2025 Form 10-K",
+      "kind": "Documented corporate strategy",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "Apple's FY2025 filing identifies outsourcing partners primarily in mainland China, India, Japan, South Korea, Taiwan and Viet Nam for hardware manufacturing. It also describes dependence on suppliers, capacity constraints and logistical disruption.",
+      "reasoning": "A lead firm can coordinate design, intellectual property, branding and distribution while contractors specialise in component production and assembly. Clustering around skilled labour, component ecosystems and logistics reduces coordination costs but creates concentration risk.",
+      "stakeholders": "Apple, manufacturing partners, component suppliers, workers, governments, consumers and regulators.",
+      "management": "Compare supplier diversification, labour and environmental standards, inventory and sourcing decisions. Map sites by production function rather than assuming every listed country assembles final products.",
+      "limit": "Corporate disclosure is an interested-party account and does not provide production volumes or value added by every location. Outsourcing does not mean Apple has no owned facilities. Seek independent labour and supplier evidence.",
+      "source": "https://www.sec.gov/Archives/edgar/data/320193/000032019325000079/aapl-20250927.htm",
+      "task": "Explain how outsourcing can increase both geographical flexibility and supply-chain vulnerability.",
+      "guidance": "Specialised partners enable access to skills and capacity; dependence on concentrated networks can transmit disruption. Diversification may reduce some risks but introduces coordination costs.",
+      "secondary": "https://www.sec.gov/Archives/edgar/data/320193/000114036125012359/ef20046400_ex1-01.htm"
+    },
+    {
+      "id": "toyota-production-network",
+      "title": "Toyota: regional production networks and global manufacturing",
+      "topics": [
+        "g-power",
+        "g-risk"
+      ],
+      "place": "Japan and overseas production regions",
+      "coords": null,
+      "date": "Toyota calendar year 2025 production reporting",
+      "kind": "Reported corporate indicators",
+      "unit": "million vehicles produced (approximate, Toyota reporting)",
+      "rows": [
+        [
+          "Japan",
+          3.276
+        ],
+        [
+          "Outside Japan (derived)",
+          6.675
+        ]
+      ],
+      "evidence": "Toyota reports approximately 9.951 million vehicles produced worldwide in 2025, including 3.276 million in Japan. The overseas value is derived by subtraction, not separately reported here.",
+      "reasoning": "Automotive production requires large assembly plants, supplier clusters, skilled workers and logistics networks. Locating factories near markets can reduce transport and tariff exposure; coordination with regional suppliers can support just-in-time production but also transmit shocks.",
+      "stakeholders": "Toyota and affiliated manufacturing operations, component suppliers, workers, local governments, dealers and consumers.",
+      "management": "Compare regional assembly, supplier localisation, inventory buffers and diversification. Assess local employment, supplier dependencies and environmental footprint.",
+      "limit": "The reported production scope must not be mixed with Toyota Group totals including subsidiaries unless definitions match. Vehicle counts do not measure profitability, value capture or local labour conditions.",
+      "source": "https://global.toyota/en/company/profile/production-sales-figures/202512.html",
+      "secondary": "https://global.toyota/jp/kids/faq/production/001.html",
+      "task": "Calculate the share of production outside Japan and contrast regional manufacturing with Apple's outsourcing model.",
+      "guidance": "6.675/9.951 ×100 ≈67.1%. Toyota's regional assembly networks and Apple's contractor-led hardware network differ in organisation; neither is wholly vertically integrated or wholly outsourced."
+    },
+    {
+      "id": "us-china-global-power",
+      "title": "United States and China: contrasting global power",
+      "topics": [
+        "g-power",
+        "g-risk"
+      ],
+      "place": "United States and China",
+      "coords": null,
+      "date": "World Bank GDP, 2025; comparative indicators",
+      "kind": "Reported indicators",
+      "unit": "US$ trillion nominal GDP (rounded)",
+      "rows": [
+        [
+          "United States",
+          30.77
+        ],
+        [
+          "China",
+          19.5
+        ]
+      ],
+      "evidence": "World Bank national accounts report approximately US$30.77 trillion for the United States and US$19.50 trillion for China in 2025 at current exchange rates. Both countries exercise influence through trade, investment, international institutions and cultural networks.",
+      "reasoning": "Economic scale can support investment, technological development and diplomatic influence. The United States has extensive alliances and financial and cultural networks; China has major manufacturing and trade connections. Influence varies by region, institution and issue.",
+      "stakeholders": "National governments, businesses, trading partners, international organisations and populations affected by policy decisions.",
+      "management": "Compare nominal GDP with purchasing power, trade shares, technology, international institutional roles and cultural reach. Evaluate multiple dimensions rather than ranking power from one statistic.",
+      "limit": "Nominal GDP is exchange-rate sensitive and does not measure geopolitical or cultural influence directly. National aggregates conceal internal variation; avoid assuming economic size guarantees political outcomes.",
+      "source": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?locations=US-CN",
+      "secondary": "https://data.worldbank.org/indicator/NY.GDP.MKTP.CD?most_recent_value_desc=true",
+      "task": "Calculate the ratio of US to Chinese nominal GDP and explain why it is not a ratio of overall global power.",
+      "guidance": "30.77/19.50 ≈1.58. Economic scale is one dimension; institutional influence, trade relationships, technology and soft power require separate evidence."
     }
   ]
 }
