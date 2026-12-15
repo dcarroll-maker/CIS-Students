@@ -1,0 +1,607 @@
+{
+  "schema": 1,
+  "scope": "Editorial statement-level relevance mapping. IDs refer to local paraphrases of the uploaded 2019 assessment guide, not official IB numbering. A link identifies usable evidence, not proof of full statement or case requirement coverage.",
+  "records": [
+    {
+      "id": "st-helens-1980",
+      "statements": [
+        "g-d-1-s2",
+        "g-d-3-s1",
+        "g-d-3-s2"
+      ]
+    },
+    {
+      "id": "mai-po-ramsar",
+      "statements": [
+        "g-a-4-s4"
+      ]
+    },
+    {
+      "id": "forced-displacement-2024",
+      "statements": [
+        "g-pop-2-s3"
+      ]
+    },
+    {
+      "id": "aquaculture-production-2022",
+      "statements": [
+        "g-b-4-s2"
+      ]
+    },
+    {
+      "id": "sanitation-service-gap",
+      "statements": [
+        "g-f-1-s3",
+        "g-a-4-s1"
+      ]
+    },
+    {
+      "id": "carbon-price-coverage",
+      "statements": [
+        "g-climate-3-s3"
+      ]
+    },
+    {
+      "id": "hk-disposal-trend",
+      "statements": [
+        "g-res-2-s3",
+        "g-res-3-s2"
+      ]
+    },
+    {
+      "id": "global-food-waste-2022",
+      "statements": [
+        "g-f-4-s1",
+        "g-res-2-s3"
+      ]
+    },
+    {
+      "id": "electricity-access-2023",
+      "statements": [
+        "g-res-1-s5"
+      ]
+    },
+    {
+      "id": "hk-tourism-recovery-2025",
+      "statements": [
+        "g-e-2-s1",
+        "g-e-3-s3"
+      ]
+    },
+    {
+      "id": "malaria-2022-23",
+      "statements": [
+        "g-f-2-s4"
+      ]
+    },
+    {
+      "id": "ev-manufacture-2024",
+      "statements": [
+        "g-power-2-s4",
+        "g-risk-1-s2"
+      ]
+    },
+    {
+      "id": "water-withdrawal-context",
+      "statements": [
+        "g-res-1-s3",
+        "g-a-3-s1"
+      ]
+    },
+    {
+      "id": "bangladesh-evacuation-amphan",
+      "statements": [
+        "g-b-1-s3",
+        "g-climate-3-s1",
+        "g-climate-3-s2"
+      ]
+    },
+    {
+      "id": "noaa-mlo-co2",
+      "statements": [
+        "g-climate-1-s5"
+      ]
+    },
+    {
+      "id": "noaa-global-n2o",
+      "statements": [
+        "g-climate-1-s5"
+      ]
+    },
+    {
+      "id": "aral-water-balance",
+      "statements": [
+        "g-a-3-s3",
+        "g-a-3-s4",
+        "g-c-3-s1"
+      ]
+    },
+    {
+      "id": "costa-rica-forest-finance",
+      "statements": [
+        "g-climate-3-s3",
+        "g-climate-3-s4"
+      ]
+    },
+    {
+      "id": "rwanda-plastics-law",
+      "statements": [
+        "g-res-2-s3",
+        "g-res-3-s2"
+      ]
+    },
+    {
+      "id": "whanganui-legal-person",
+      "statements": [
+        "g-a-4-s1"
+      ]
+    },
+    {
+      "id": "chesapeake-tmdl",
+      "statements": [
+        "g-a-3-s2",
+        "g-a-4-s3"
+      ]
+    },
+    {
+      "id": "room-for-river-nl",
+      "statements": [
+        "g-a-2-s4",
+        "g-a-4-s3"
+      ]
+    },
+    {
+      "id": "hk-age-structure-2025",
+      "statements": [
+        "g-pop-2-s1",
+        "g-pop-3-s1"
+      ]
+    },
+    {
+      "id": "hk-population-change-2021-25",
+      "statements": [
+        "g-pop-2-s1"
+      ]
+    },
+    {
+      "id": "amazon-deforestation-states",
+      "statements": [
+        "g-climate-1-s5",
+        "g-climate-2-s3"
+      ]
+    },
+    {
+      "id": "uk-electricity-decarbonisation",
+      "statements": [
+        "g-res-1-s5",
+        "g-climate-3-s2"
+      ]
+    },
+    {
+      "id": "ev-supply-concentration-2025",
+      "statements": [
+        "g-power-2-s4",
+        "g-risk-1-s2"
+      ]
+    },
+    {
+      "id": "unhcr-displacement-2026",
+      "statements": [
+        "g-pop-2-s3"
+      ]
+    },
+    {
+      "id": "hk-tourism-2025-mix",
+      "statements": [
+        "g-e-2-s1",
+        "g-e-3-s3"
+      ]
+    },
+    {
+      "id": "arctic-change-2025",
+      "statements": [
+        "g-climate-1-s3",
+        "g-climate-2-s1",
+        "g-climate-2-s5"
+      ]
+    },
+    {
+      "id": "hk-rail-growth-2026",
+      "statements": [
+        "g-g-2-s3",
+        "g-g-3-s2"
+      ]
+    },
+    {
+      "id": "hk-harbour-tolls",
+      "statements": [
+        "g-g-3-s2"
+      ]
+    },
+    {
+      "id": "hk-rainfall-2025",
+      "statements": [
+        "g-a-2-s1",
+        "g-climate-2-s2"
+      ]
+    },
+    {
+      "id": "hk-mangroves-2026",
+      "statements": [
+        "g-b-3-s3",
+        "g-a-4-s4"
+      ]
+    },
+    {
+      "id": "ghana-malaria-vaccine",
+      "statements": [
+        "g-f-2-s4",
+        "g-f-4-s3"
+      ]
+    },
+    {
+      "id": "yemen-cholera-2025",
+      "statements": [
+        "g-f-2-s4",
+        "g-f-4-s3"
+      ]
+    },
+    {
+      "id": "sudan-famine-2025",
+      "statements": [
+        "g-f-3-s4",
+        "g-f-1-s1"
+      ]
+    },
+    {
+      "id": "mekong-consultation",
+      "statements": [
+        "g-a-3-s4",
+        "g-a-4-s2"
+      ]
+    },
+    {
+      "id": "unece-acid-pollution",
+      "statements": [
+        "g-risk-2-s1"
+      ]
+    },
+    {
+      "id": "hk-happy-valley-storage",
+      "statements": [
+        "g-a-2-s2",
+        "g-a-2-s4",
+        "g-g-4-s2"
+      ]
+    },
+    {
+      "id": "enso-2022-2023",
+      "statements": [
+        "g-b-1-s2"
+      ]
+    },
+    {
+      "id": "hurricane-ian-2022",
+      "statements": [
+        "g-b-1-s3",
+        "g-climate-3-s1"
+      ]
+    },
+    {
+      "id": "turkiye-earthquakes-2023",
+      "statements": [
+        "g-d-1-s3",
+        "g-d-3-s1",
+        "g-d-3-s3"
+      ]
+    },
+    {
+      "id": "kilauea-2018",
+      "statements": [
+        "g-d-1-s1",
+        "g-d-1-s2",
+        "g-d-3-s1"
+      ]
+    },
+    {
+      "id": "hunga-tonga-2022",
+      "statements": [
+        "g-d-1-s2",
+        "g-d-3-s1"
+      ]
+    },
+    {
+      "id": "dhaka-megacity-growth",
+      "statements": [
+        "g-pop-2-s2",
+        "g-g-2-s1"
+      ]
+    },
+    {
+      "id": "covid-pandemic-lessons",
+      "statements": [
+        "g-f-4-s4",
+        "g-f-2-s3"
+      ]
+    },
+    {
+      "id": "diavik-mining-2026",
+      "statements": [
+        "g-c-3-s2",
+        "g-c-4-s2"
+      ]
+    },
+    {
+      "id": "atacama-lithium",
+      "statements": [
+        "g-c-3-s3",
+        "g-c-4-s2"
+      ]
+    },
+    {
+      "id": "south-china-sea-arbitration",
+      "statements": [
+        "g-b-3-s4",
+        "g-b-4-s4",
+        "g-risk-1-s2"
+      ]
+    },
+    {
+      "id": "oso-montecito-mass-movement",
+      "statements": [
+        "g-d-1-s4",
+        "g-d-3-s1",
+        "g-d-4-s3"
+      ]
+    },
+    {
+      "id": "england-active-lives",
+      "statements": [
+        "g-e-1-s3",
+        "g-e-1-s4"
+      ]
+    },
+    {
+      "id": "premier-league-geography",
+      "statements": [
+        "g-e-2-s3"
+      ]
+    },
+    {
+      "id": "glastonbury-rural-festival",
+      "statements": [
+        "g-e-2-s4"
+      ]
+    },
+    {
+      "id": "paris-2024-legacy",
+      "statements": [
+        "g-e-3-s4"
+      ]
+    },
+    {
+      "id": "akagera-tourism-sharing",
+      "statements": [
+        "g-e-4-s2",
+        "g-e-3-s3"
+      ]
+    },
+    {
+      "id": "rwanda-representation",
+      "statements": [
+        "g-dev-1-s2"
+      ]
+    },
+    {
+      "id": "msf-sudan-action",
+      "statements": [
+        "g-risk-3-s1",
+        "g-f-3-s1"
+      ]
+    },
+    {
+      "id": "hk-contested-redevelopment",
+      "statements": [
+        "g-g-3-s3",
+        "g-g-2-s1"
+      ]
+    },
+    {
+      "id": "india-diaspora",
+      "statements": [
+        "g-dev-2-s3"
+      ]
+    },
+    {
+      "id": "internet-freedom-challenges",
+      "statements": [
+        "g-dev-3-s2",
+        "g-dev-3-s3",
+        "g-risk-1-s1"
+      ]
+    },
+    {
+      "id": "gbr-zoning-outcomes",
+      "statements": [
+        "g-b-3-s3"
+      ]
+    },
+    {
+      "id": "vietnam-demographic-dividend",
+      "statements": [
+        "g-pop-3-s3"
+      ]
+    },
+    {
+      "id": "jordan-singapore-water-security",
+      "statements": [
+        "g-res-2-s1",
+        "g-a-3-s1",
+        "g-a-4-s1"
+      ]
+    },
+    {
+      "id": "tarbela-expansion",
+      "statements": [
+        "g-a-4-s2"
+      ]
+    },
+    {
+      "id": "murray-darling-integrated-plan",
+      "statements": [
+        "g-a-4-s3"
+      ]
+    },
+    {
+      "id": "gerd-nile-negotiations",
+      "statements": [
+        "g-a-3-s4",
+        "g-a-4-s2"
+      ]
+    },
+    {
+      "id": "ethiopia-psnp-food-security",
+      "statements": [
+        "g-f-4-s1"
+      ]
+    },
+    {
+      "id": "tonga-damage-recovery",
+      "statements": [
+        "g-d-3-s2",
+        "g-d-4-s4"
+      ]
+    },
+    {
+      "id": "japan-ageing-2024",
+      "statements": [
+        "g-pop-2-s1",
+        "g-pop-3-s1"
+      ]
+    },
+    {
+      "id": "niger-demography-2024",
+      "statements": [
+        "g-pop-2-s1"
+      ]
+    },
+    {
+      "id": "london-ulez-2024",
+      "statements": [
+        "g-g-3-s1"
+      ]
+    },
+    {
+      "id": "nyc-heat-vulnerability-2026",
+      "statements": [
+        "g-climate-3-s1",
+        "g-g-3-s1"
+      ]
+    },
+    {
+      "id": "singapore-kallang-park",
+      "statements": [
+        "g-g-4-s2",
+        "g-a-2-s4"
+      ]
+    },
+    {
+      "id": "gulf-hypoxia-2026",
+      "statements": [
+        "g-a-3-s2",
+        "g-a-4-s3"
+      ]
+    },
+    {
+      "id": "sand-motor-delfland",
+      "statements": [
+        "g-b-2-s1",
+        "g-b-3-s1"
+      ]
+    },
+    {
+      "id": "medmerry-realignment",
+      "statements": [
+        "g-b-3-s1",
+        "g-b-3-s2"
+      ]
+    },
+    {
+      "id": "loess-restoration",
+      "statements": [
+        "g-c-4-s1",
+        "g-a-3-s2"
+      ]
+    },
+    {
+      "id": "svalbard-tourism",
+      "statements": [
+        "g-c-1-s3",
+        "g-c-3-s4",
+        "g-e-3-s1"
+      ]
+    },
+    {
+      "id": "noto-2024",
+      "statements": [
+        "g-d-1-s3",
+        "g-d-3-s1",
+        "g-d-3-s2",
+        "g-d-3-s3"
+      ]
+    },
+    {
+      "id": "australia-population-patterns",
+      "statements": [
+        "g-pop-1-s1",
+        "g-pop-1-s3"
+      ]
+    },
+    {
+      "id": "egypt-nile-distribution",
+      "statements": [
+        "g-pop-1-s1",
+        "g-pop-1-s3"
+      ]
+    },
+    {
+      "id": "bangladesh-disaster-displacement",
+      "statements": [
+        "g-pop-2-s3",
+        "g-climate-2-s5"
+      ]
+    },
+    {
+      "id": "syria-forced-migration",
+      "statements": [
+        "g-pop-2-s3"
+      ]
+    },
+    {
+      "id": "india-panchayat-equity",
+      "statements": [
+        "g-dev-1-s2"
+      ]
+    },
+    {
+      "id": "apple-global-network",
+      "statements": [
+        "g-power-2-s4",
+        "g-risk-1-s2"
+      ]
+    },
+    {
+      "id": "toyota-production-network",
+      "statements": [
+        "g-power-2-s4",
+        "g-risk-1-s2"
+      ]
+    },
+    {
+      "id": "us-china-global-power",
+      "statements": [
+        "g-power-1-s2"
+      ]
+    }
+  ]
+}
