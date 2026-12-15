@@ -85,9 +85,11 @@
       "topic": "g-b",
       "level": "SL/HL",
       "requirement": "Detailed examples of El Niño and La Niña impacts",
-      "links": [],
-      "status": "gap",
-      "next": "Research contrasting El Niño and La Niña episodes with location-specific rainfall, fisheries and hazard impacts; use NOAA and national meteorological services."
+      "links": [
+        "enso-2022-2023"
+      ],
+      "status": "candidate",
+      "next": "Compare eastern Australian La Niña rainfall with El Niño-related coastal flood and fishing effects in Peru/Ecuador; distinguish additional drivers and use locality-specific impact data."
     },
     {
       "id": "g-b-1-req-2",
@@ -95,9 +97,11 @@
       "topic": "g-b",
       "level": "SL/HL",
       "requirement": "One hurricane and impacts on coastal places and people",
-      "links": [],
-      "status": "gap",
-      "next": "Select a named hurricane and use meteorological and local recovery reports for storm surge, livelihoods and differentiated impacts."
+      "links": [
+        "hurricane-ian-2022"
+      ],
+      "status": "candidate",
+      "next": "Use Florida surge, rainfall and wind evidence; add differentiated human impacts, livelihoods and recovery evidence."
     },
     {
       "id": "g-b-3-req-1",
@@ -222,10 +226,11 @@
       "level": "SL/HL",
       "requirement": "Two earthquakes of similar magnitude with contrasting human impacts",
       "links": [
-        "noto-earthquake"
+        "noto-earthquake",
+        "turkiye-earthquakes-2023"
       ],
       "status": "partial",
-      "next": "Select a second contemporary earthquake of comparable magnitude; compare event profile, secondary hazards, wellbeing, vulnerability and preparedness."
+      "next": "Compare magnitude 7.5 Noto and 7.8 Türkiye sequence; add matched local intensity, secondary hazards, wellbeing and preparedness indicators, especially for Noto."
     },
     {
       "id": "g-d-3-req-2",
@@ -234,10 +239,11 @@
       "level": "SL/HL",
       "requirement": "Two volcanic events in contrasting plate-boundary locations",
       "links": [
-        "st-helens-1980"
+        "kilauea-2018",
+        "hunga-tonga-2022"
       ],
       "status": "partial",
-      "next": "Add a contemporary contrasting volcanic case at a different plate-boundary setting; historical St Helens alone is insufficient."
+      "next": "Compare hotspot and subduction volcanism using physical event profiles and secondary hazards; add quantified local wellbeing and vulnerability evidence for Tonga."
     },
     {
       "id": "g-d-3-req-3",
@@ -343,9 +349,11 @@
       "topic": "g-f",
       "level": "SL/HL",
       "requirement": "One contemporary pandemic and management lessons",
-      "links": [],
-      "status": "gap",
-      "next": "Research COVID-19 in a named setting, including diffusion, preparedness, international action, media and lessons."
+      "links": [
+        "covid-pandemic-lessons"
+      ],
+      "status": "partial",
+      "next": "Use WHO global lessons, then build a named country's epidemiological timeline, local preparedness and communication evidence."
     },
     {
       "id": "g-g-2-req-1",
@@ -454,9 +462,11 @@
       "topic": "g-pop",
       "level": "SL/HL",
       "requirement": "One contemporary rapidly growing megacity",
-      "links": [],
-      "status": "gap",
-      "next": "Select a rapidly growing megacity and verify comparable urban boundary, population change and drivers."
+      "links": [
+        "dhaka-megacity-growth"
+      ],
+      "status": "candidate",
+      "next": "Investigate Dhaka's growth using comparable UN city boundaries and dates; national urbanisation figures are context, not city-specific rates."
     },
     {
       "id": "g-pop-2-req-3",
