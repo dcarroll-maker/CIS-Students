@@ -10,11 +10,10 @@
       "requirement": "Two contrasting detailed examples of drainage-basin flood mitigation",
       "links": [
         "room-for-river",
-        "thames-barrier",
-        "hk-rainstorm"
+        "hk-happy-valley-storage"
       ],
-      "status": "partial",
-      "next": "Compare Dutch floodplain reconnection with a contrasting basin engineering scheme; Thames evidence is tidal, so verify a river-basin mitigation case and outcomes."
+      "status": "candidate",
+      "next": "Compare floodplain reconnection in the Netherlands with underground stormwater storage in Hong Kong; compare scale, design, stakeholders and measured outcomes where available."
     },
     {
       "id": "g-a-3-req-1",
@@ -403,7 +402,8 @@
       "links": [
         "bangladesh-coastal",
         "thames-barrier",
-        "room-for-river"
+        "room-for-river",
+        "hk-happy-valley-storage"
       ],
       "status": "partial",
       "next": "Identify two specific urban resilience strategies and evaluate city-level outcomes; national or regional cases need localisation."
