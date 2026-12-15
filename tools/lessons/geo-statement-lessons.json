@@ -12,7 +12,7 @@
       "id": "g-a-1-s2",
       "explanation": "Discharge equals cross-sectional area multiplied by mean velocity. Hydraulic radius is area divided by wetted perimeter; a larger radius often reduces relative friction, although slope and roughness also control velocity.",
       "question": "A channel has area 12 m² and mean velocity 0.8 m/s. Find discharge.",
-      "answer": "9.6 m³/s."
+      "answer": "Discharge = 12 × 0.8 = 9.6 m³/s. Multiply cross-sectional area by mean flow velocity."
     },
     {
       "id": "g-a-1-s3",
