@@ -1,0 +1,2737 @@
+{
+  "version": "2026-12-15.1",
+  "scope": "Supplementary HL academic development. Public evidence sources checked on 15 December 2026. Reading pages are subtopic navigation hints, not verified per-statement ranges. Original diagrams are simplified models. Full guide and teacher approval remain outstanding.",
+  "reading": {
+    "hl-period-001": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Environmental law: purposes, justice and enforcement. Make a labelled model or comparison, then answer: Explain why environmental legislation does not necessarily achieve environmental justice."
+    },
+    "hl-period-002": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Economic systems and the environment. Make a labelled model or comparison, then answer: Explain why rising economic output may increase environmental pressure."
+    },
+    "hl-period-003": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Ethical reasoning and major moral approaches. Make a labelled model or comparison, then answer: Compare consequentialist and rights-based responses to the proposed cull."
+    },
+    "hl-period-004": {
+      "chapter": "2.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 105
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 83
+      },
+      "task": "Locate the discussion of Clades, ancestry and classification. Make a labelled model or comparison, then answer: Deduce which pair shares the more recent common ancestor and explain why rotating a branch changes no relationship."
+    },
+    "hl-period-005": {
+      "chapter": "2.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 105
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 83
+      },
+      "task": "Locate the discussion of Fundamental and realised niches. Make a labelled model or comparison, then answer: Explain the difference between the two niches in this case."
+    },
+    "hl-period-006": {
+      "chapter": "2.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 105
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 83
+      },
+      "task": "Locate the discussion of Life histories: r- and K-strategies; Human disturbance and changing life cycles. Make a labelled model or comparison, then answer: Explain how life-history traits influence recovery after repeated disturbance."
+    },
+    "hl-period-007": {
+      "chapter": "2.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 128
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 127
+      },
+      "task": "Locate the discussion of Photoautotrophs, chemoautotrophs and heterotrophs. Make a labelled model or comparison, then answer: Identify the energy source of chemosynthetic vent bacteria. [1]"
+    },
+    "hl-period-008": {
+      "chapter": "2.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 128
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 127
+      },
+      "task": "Locate the discussion of Gross and net primary productivity. Make a labelled model or comparison, then answer: Calculate NPP from the reported components. [2]"
+    },
+    "hl-period-009": {
+      "chapter": "2.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 128
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 127
+      },
+      "task": "Locate the discussion of Secondary productivity and biomass budgets. Make a labelled model or comparison, then answer: Calculate net production as a percentage of the reported available energy. [2]"
+    },
+    "hl-period-010": {
+      "chapter": "2.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 128
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 127
+      },
+      "task": "Locate the discussion of Maximum sustainable yield and food production; Ecological efficiency calculations and entropy. Make a labelled model or comparison, then answer: Calculate transfer efficiency for the two reported production values. [2]"
+    },
+    "hl-period-011": {
+      "chapter": "2.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 153
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 157
+      },
+      "task": "Locate the discussion of Long-term geological carbon stores; Limestone, shell formation and long-term carbon storage. Make a labelled model or comparison, then answer: Explain how carbonate rock formation can store carbon over geological timescales."
+    },
+    "hl-period-012": {
+      "chapter": "2.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 153
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 157
+      },
+      "task": "Locate the discussion of Fossil fuels and methane formation. Make a labelled model or comparison, then answer: Calculate the reported methane lifetime bounds. [2]"
+    },
+    "hl-period-013": {
+      "chapter": "2.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 153
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 157
+      },
+      "task": "Locate the discussion of Nitrogen stores and microbial transformations; Nitrogen fixation, denitrification and plant associations. Make a labelled model or comparison, then answer: Identify the process converting nitrate to gaseous nitrogen. [1]"
+    },
+    "hl-period-014": {
+      "chapter": "2.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 153
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 157
+      },
+      "task": "Locate the discussion of Human alteration of nitrogen cycling and fertiliser production; Nutrient enrichment and biogeochemical boundaries. Make a labelled model or comparison, then answer: Calculate the percentage by which the 2024 area exceeded the five-year mean. [2]"
+    },
+    "hl-period-015": {
+      "chapter": "2.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 174
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 175
+      },
+      "task": "Locate the discussion of Climate classifications and predicted versus actual biomes. Make a labelled model or comparison, then answer: Explain why a biome predicted from mean temperature and precipitation may differ from the actual vegetation."
+    },
+    "hl-period-016": {
+      "chapter": "2.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 174
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 175
+      },
+      "task": "Locate the discussion of Thermohaline circulation and ocean heat transfer; ENSO and changes in ocean productivity. Make a labelled model or comparison, then answer: State the expected change in eastern Pacific upwelling during El Niño. [1]"
+    },
+    "hl-period-017": {
+      "chapter": "2.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 174
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 175
+      },
+      "task": "Locate the discussion of Tropical cyclones and climate evidence. Make a labelled model or comparison, then answer: Explain why high sea-surface temperature alone is insufficient to predict a tropical cyclone or its impacts."
+    },
+    "hl-period-018": {
+      "chapter": "2.5",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 203
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 198
+      },
+      "task": "Locate the discussion of Physical and biological controls on succession; Productivity and respiration through succession; Life-history strategies in succession. Make a labelled model or comparison, then answer: Explain why higher gross productivity need not imply higher net productivity during succession."
+    },
+    "hl-period-019": {
+      "chapter": "2.5",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G/view",
+        "page": 203
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/16ZmUfAFVx_Y8p9WHOVo8N6Lqocdb__Hu/view",
+        "page": 198
+      },
+      "task": "Locate the discussion of Alternative stable states and managed plagioclimax. Make a labelled model or comparison, then answer: Explain how human management can maintain a plagioclimax."
+    },
+    "hl-period-020": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Instrumental and intrinsic values; moral standing. Make a labelled model or comparison, then answer: Distinguish instrumental value from intrinsic value in conservation decisions."
+    },
+    "hl-period-021": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Mutation, genetic diversity and reproductive isolation. Make a labelled model or comparison, then answer: Distinguish genetic drift from natural selection."
+    },
+    "hl-period-022": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Speciation, endemism and biodiversity distribution. Make a labelled model or comparison, then answer: Explain how geographic isolation can contribute to speciation."
+    },
+    "hl-period-023": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Human selection pressures and selective breeding. Make a labelled model or comparison, then answer: Explain one benefit and one ecological risk of selective breeding."
+    },
+    "hl-period-024": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Fossils, geological timescales and mass extinctions. Make a labelled model or comparison, then answer: Explain why the fossil record is incomplete evidence of historical biodiversity."
+    },
+    "hl-period-025": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of The Anthropocene debate. Make a labelled model or comparison, then answer: State the outcome of the March 2024 formal epoch proposal. [1]"
+    },
+    "hl-period-026": {
+      "chapter": "3.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 251
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Mutation, genetic diversity and reproductive isolation; Speciation, endemism and biodiversity distribution; Human selection pressures and selective breeding; Fossils, geological timescales and mass extinctions; The Anthropocene debate. Make a labelled model or comparison, then answer: Explain why geographic endemism and small populations can increase extinction risk."
+    },
+    "hl-period-027": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Hotspots and priority biodiversity areas. Make a labelled model or comparison, then answer: Distinguish biodiversity hotspots from Key Biodiversity Areas."
+    },
+    "hl-period-028": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Hotspots and priority biodiversity areas. Make a labelled model or comparison, then answer: Evaluate the use of KBA status for prioritising protection."
+    },
+    "hl-period-029": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Resource exploitation and conservation conflicts. Make a labelled model or comparison, then answer: Explain two pathways by which exploitation can reduce biodiversity."
+    },
+    "hl-period-030": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Indigenous stewardship and environmental justice. Make a labelled model or comparison, then answer: Evaluate how Indigenous stewardship can contribute to conservation."
+    },
+    "hl-period-031": {
+      "chapter": "3.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 277
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Biosphere integrity and systemic risk. Make a labelled model or comparison, then answer: Explain why biosphere integrity cannot be assessed from species counts alone."
+    },
+    "hl-period-032": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Comparing conservation organisations and their influence. Make a labelled model or comparison, then answer: Compare the strengths of governmental and non-governmental conservation organisations."
+    },
+    "hl-period-033": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Rewilding, restoration and positive feedback. Make a labelled model or comparison, then answer: Explain a positive feedback that may support ecosystem regeneration."
+    },
+    "hl-period-034": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Rewilding, restoration and positive feedback; Evaluating conservation outcomes and community impacts. Make a labelled model or comparison, then answer: Calculate the percentage of releases that occurred in 1996. [2]"
+    },
+    "hl-period-035": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Ecotourism: ecological and social trade-offs. Make a labelled model or comparison, then answer: Evaluate ecotourism as a conservation strategy."
+    },
+    "hl-period-036": {
+      "chapter": "3.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4/view",
+        "page": 307
+      },
+      "pearson": null,
+      "task": "Locate the discussion of Comparing conservation organisations and their influence; Rewilding, restoration and positive feedback; Evaluating conservation outcomes and community impacts; Ecotourism: ecological and social trade-offs. Make a labelled model or comparison, then answer: Evaluate the evidence needed to judge whether regeneration succeeds."
+    },
+    "hl-period-037": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Rights, legislation and governance at different scales. Make a labelled model or comparison, then answer: Explain why constitutional environmental rights may not guarantee protection."
+    },
+    "hl-period-038": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Market failure, polluter pays and greenwashing. Make a labelled model or comparison, then answer: Calculate the percentage increase in the number of carbon-pricing instruments. [2]"
+    },
+    "hl-period-039": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Human, animal and ecosystem rights. Make a labelled model or comparison, then answer: Identify one legal mechanism in the source that represents the river. [1]"
+    },
+    "hl-period-040": {
+      "chapter": "4.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 341
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 336
+      },
+      "task": "Locate the discussion of Water properties, ocean carbon uptake and acidification. Make a labelled model or comparison, then answer: Calculate the approximate percentage rise in hydrogen-ion activity for a pH fall of 0.1. [2]"
+    },
+    "hl-period-041": {
+      "chapter": "4.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 341
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 336
+      },
+      "task": "Locate the discussion of Density, temperature and stratification; Thermoclines, salinity and climate change. Make a labelled model or comparison, then answer: Explain how temperature and salinity can promote ocean stratification."
+    },
+    "hl-period-042": {
+      "chapter": "4.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 341
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 336
+      },
+      "task": "Locate the discussion of Upwelling and ocean circulation. Make a labelled model or comparison, then answer: Explain how upwelling can increase marine productivity."
+    },
+    "hl-period-043": {
+      "chapter": "4.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 360
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 358
+      },
+      "task": "Locate the discussion of Freshwater boundaries and water stress; Water-stress indicators and inequalities. Make a labelled model or comparison, then answer: Explain why annual national water availability alone may conceal water insecurity."
+    },
+    "hl-period-044": {
+      "chapter": "4.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 360
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 358
+      },
+      "task": "Locate the discussion of Water footprints and virtual water; Industrial water supply and environmental impacts. Make a labelled model or comparison, then answer: Explain why equal volumetric water footprints may have different environmental impacts."
+    },
+    "hl-period-045": {
+      "chapter": "4.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 360
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 358
+      },
+      "task": "Locate the discussion of Citizen science and water monitoring; Water and sanitation inequalities. Make a labelled model or comparison, then answer: Calculate the increase in safely managed coverage between 2015 and 2024. [2]"
+    },
+    "hl-period-046": {
+      "chapter": "4.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 360
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 358
+      },
+      "task": "Locate the discussion of Water governance and transboundary disputes. Make a labelled model or comparison, then answer: Evaluate a transboundary water-sharing agreement."
+    },
+    "hl-period-047": {
+      "chapter": "4.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 391
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 389
+      },
+      "task": "Locate the discussion of Marine productivity and nutrient mixing. Make a labelled model or comparison, then answer: Explain how mixing may alter aquatic primary productivity."
+    },
+    "hl-period-048": {
+      "chapter": "4.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 391
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 389
+      },
+      "task": "Locate the discussion of Fishing effort, yield curves and stock recovery. Make a labelled model or comparison, then answer: Explain why constant total catch may conceal stock decline."
+    },
+    "hl-period-049": {
+      "chapter": "4.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 391
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 389
+      },
+      "task": "Locate the discussion of Managing uncertainty in sustainable harvests. Make a labelled model or comparison, then answer: Calculate the percentage-point difference between the two FAO categories. [2]"
+    },
+    "hl-period-050": {
+      "chapter": "4.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 391
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 389
+      },
+      "task": "Locate the discussion of Fisheries governance, exclusive economic zones and equity; Ethical perspectives on marine mammal harvesting. Make a labelled model or comparison, then answer: Explain why fishery management requires international cooperation."
+    },
+    "hl-period-051": {
+      "chapter": "4.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 424
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 416
+      },
+      "task": "Locate the discussion of Pollutant types and harmful algal blooms; Hypoxia, dead zones and interacting processes. Make a labelled model or comparison, then answer: Explain how nutrient enrichment can lead to hypoxia."
+    },
+    "hl-period-052": {
+      "chapter": "4.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 424
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 416
+      },
+      "task": "Locate the discussion of Primary, secondary and tertiary sewage treatment. Make a labelled model or comparison, then answer: Identify the treatment stage that uses microbes to reduce biodegradable organic matter. [1]"
+    },
+    "hl-period-053": {
+      "chapter": "4.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 424
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 416
+      },
+      "task": "Locate the discussion of Biological oxygen demand and biotic indices. Make a labelled model or comparison, then answer: Explain why BOD and biotic indices provide complementary evidence."
+    },
+    "hl-period-054": {
+      "chapter": "4.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE/view",
+        "page": 424
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XTXritcztC5XFGvpjd5PoZOBF2-oNOou/view",
+        "page": 416
+      },
+      "task": "Locate the discussion of Water quality indices and drinking-water standards; Citizen action, monitoring and water pollution policy. Make a labelled model or comparison, then answer: Explain why a composite WQI cannot alone establish drinking-water safety."
+    },
+    "hl-period-055": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Transboundary pollution and international agreements. Make a labelled model or comparison, then answer: Explain why transboundary pollution is difficult to regulate using national law alone."
+    },
+    "hl-period-056": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Transboundary pollution and international agreements. Make a labelled model or comparison, then answer: Explain two limitations of international environmental agreements."
+    },
+    "hl-period-057": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of International courts, legal personhood and accountability. Make a labelled model or comparison, then answer: Explain how legal personhood may change environmental governance."
+    },
+    "hl-period-058": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Commons, collective action and resource management. Make a labelled model or comparison, then answer: Explain how common-pool resource governance can reduce overexploitation."
+    },
+    "hl-period-059": {
+      "chapter": "5.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 451
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 448
+      },
+      "task": "Locate the discussion of Soil profiles and horizon development; Soil-forming factors across biomes. Make a labelled model or comparison, then answer: Identify the master horizon commonly associated with eluviation. [1]"
+    },
+    "hl-period-060": {
+      "chapter": "5.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 451
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 448
+      },
+      "task": "Locate the discussion of Soil texture, minerals and cation exchange. Make a labelled model or comparison, then answer: Identify the charge on the exchange sites that retain nutrient cations. [1]"
+    },
+    "hl-period-061": {
+      "chapter": "5.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 451
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 448
+      },
+      "task": "Locate the discussion of Measuring soil properties and interpreting data. Make a labelled model or comparison, then answer: Explain why infiltration alone cannot diagnose soil quality."
+    },
+    "hl-period-062": {
+      "chapter": "5.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 451
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 448
+      },
+      "task": "Locate the discussion of Soil carbon and management implications. Make a labelled model or comparison, then answer: Explain why carbon concentration alone cannot quantify soil carbon stock."
+    },
+    "hl-period-063": {
+      "chapter": "5.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 470
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 492
+      },
+      "task": "Locate the discussion of Contrasting agriculture, soils and climate; Regenerative farming and permaculture. Make a labelled model or comparison, then answer: Evaluate agricultural sustainability using several indicators."
+    },
+    "hl-period-064": {
+      "chapter": "5.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 470
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 492
+      },
+      "task": "Locate the discussion of Controlled-environment agriculture and energy trade-offs. Make a labelled model or comparison, then answer: Evaluate controlled-environment agriculture as a sustainability strategy."
+    },
+    "hl-period-065": {
+      "chapter": "5.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 470
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 492
+      },
+      "task": "Locate the discussion of Food preferences, diets and environmental values; Traditional wild harvesting and sustainable food systems. Make a labelled model or comparison, then answer: Explain why food miles alone are an incomplete measure of dietary impact."
+    },
+    "hl-period-066": {
+      "chapter": "5.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1L4B7p58b7q5a48VZ8dWEJ9vP06sh0YWH/view",
+        "page": 470
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/163uVSB0h5DQjNj6MAijhB7u66zjm3mJL/view",
+        "page": 492
+      },
+      "task": "Locate the discussion of Global food distribution and malnutrition. Make a labelled model or comparison, then answer: Explain why increased agricultural output may not eliminate malnutrition."
+    },
+    "hl-period-067": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Environmental accounting, valuation and non-use values. Make a labelled model or comparison, then answer: Evaluate monetary valuation of ecosystem services."
+    },
+    "hl-period-068": {
+      "chapter": "6.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 509
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 548
+      },
+      "task": "Locate the discussion of Atmospheric dynamics, altitude and lapse rates. Make a labelled model or comparison, then answer: Distinguish the environmental lapse rate from an adiabatic lapse rate."
+    },
+    "hl-period-069": {
+      "chapter": "6.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 509
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 548
+      },
+      "task": "Locate the discussion of Orbital cycles and long-term climate variability. Make a labelled model or comparison, then answer: Calculate how many approximate obliquity cycles fit into one 100,000-year eccentricity cycle. [2]"
+    },
+    "hl-period-070": {
+      "chapter": "6.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 509
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 548
+      },
+      "task": "Locate the discussion of Atmospheric evolution and life. Make a labelled model or comparison, then answer: Explain how living organisms changed atmospheric composition."
+    },
+    "hl-period-071": {
+      "chapter": "6.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 522
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 560
+      },
+      "task": "Locate the discussion of Climate observations, proxies and evidence. Make a labelled model or comparison, then answer: Calculate the lower and upper bounds of the reported emissions estimate. [2]"
+    },
+    "hl-period-072": {
+      "chapter": "6.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 522
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 560
+      },
+      "task": "Locate the discussion of Climate models and uncertainty. Make a labelled model or comparison, then answer: Calculate the difference between central high- and low-emissions warming estimates. [2]"
+    },
+    "hl-period-073": {
+      "chapter": "6.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 522
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 560
+      },
+      "task": "Locate the discussion of Critical thresholds and interacting tipping points. Make a labelled model or comparison, then answer: Explain why interacting tipping elements may increase systemic climate risk."
+    },
+    "hl-period-074": {
+      "chapter": "6.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 522
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 560
+      },
+      "task": "Locate the discussion of Historical emissions, vulnerability and climate justice. Make a labelled model or comparison, then answer: Evaluate historical emissions as a basis for allocating climate responsibility."
+    },
+    "hl-period-075": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of Economic, legal and social responses to climate change; International climate governance and agreements. Make a labelled model or comparison, then answer: Compare regulatory and economic climate-policy instruments."
+    },
+    "hl-period-076": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of IPCC scenarios and future emissions. Make a labelled model or comparison, then answer: Explain why a climate scenario is not a prediction of one inevitable future."
+    },
+    "hl-period-077": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of Mitigation technologies and implementation barriers. Make a labelled model or comparison, then answer: Evaluate electrification as a mitigation strategy."
+    },
+    "hl-period-078": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of Geoengineering: evidence, risk and uncertainty. Make a labelled model or comparison, then answer: Distinguish carbon dioxide removal from solar radiation modification."
+    },
+    "hl-period-079": {
+      "chapter": "6.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 546
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 594
+      },
+      "task": "Locate the discussion of Stakeholders, climate perspectives and collective action. Make a labelled model or comparison, then answer: Explain how collective action and climate justice influence mitigation success."
+    },
+    "hl-period-080": {
+      "chapter": "6.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 566
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 622
+      },
+      "task": "Locate the discussion of Ozone formation and destruction reactions. Make a labelled model or comparison, then answer: State the net reaction for the two chlorine-catalysed equations. [2]"
+    },
+    "hl-period-081": {
+      "chapter": "6.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 566
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 622
+      },
+      "task": "Locate the discussion of Halogen chemistry and polar ozone depletion. Make a labelled model or comparison, then answer: Explain why severe Antarctic ozone depletion is seasonal."
+    },
+    "hl-period-082": {
+      "chapter": "6.4",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FGtFGHcNAsxpJHbKAV6V5mVBpvjlF_a3/view",
+        "page": 566
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18JAaH_07dryWqaOOTj3JDjMr5it4BIYN/view",
+        "page": 622
+      },
+      "task": "Locate the discussion of Replacement refrigerants and the Kigali Amendment; Cooling demand, energy efficiency and alternatives. Make a labelled model or comparison, then answer: State the remaining percentage implied by the reported phase-out. [1]"
+    },
+    "hl-period-083": {
+      "chapter": "HL.a",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1wqK-gjt_xvqY3PvbLAuM3GMj3TQ4TR8i/view",
+        "page": 71
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1a0YMr4xvlMMF3-8cvjsfLTeaXFgiB5S6/view",
+        "page": 807
+      },
+      "task": "Locate the discussion of Legal versus economic instruments: comparative evaluation. Make a labelled model or comparison, then answer: Evaluate the relative strengths of law and economics in pollution management."
+    },
+    "hl-period-084": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Market instruments, regulation and incentives. Make a labelled model or comparison, then answer: Explain how an environmental charge can address a negative externality."
+    },
+    "hl-period-085": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Environmental justice and intergenerational responsibility. Make a labelled model or comparison, then answer: Explain why environmental justice involves more than equal exposure to hazards."
+    },
+    "hl-period-086": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Managing natural capital with policy instruments. Make a labelled model or comparison, then answer: Evaluate payments for ecosystem services as a natural-capital policy."
+    },
+    "hl-period-087": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Sustainable Development Goals and resource governance. Make a labelled model or comparison, then answer: Explain why progress towards one SDG can create trade-offs with another."
+    },
+    "hl-period-088": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Environmental impact assessment and baseline evidence. Make a labelled model or comparison, then answer: State the public-comment period described for qualifying EIA reports. [1]"
+    },
+    "hl-period-089": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Public participation and evaluating development proposals. Make a labelled model or comparison, then answer: Explain how public participation can improve environmental impact assessment."
+    },
+    "hl-period-090": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Renewable resources and unsustainable extraction. Make a labelled model or comparison, then answer: Explain why exploitation of a renewable resource may be unsustainable."
+    },
+    "hl-period-091": {
+      "chapter": "7.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 587
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 638
+      },
+      "task": "Locate the discussion of Resource insecurity, technology and global interdependence. Make a labelled model or comparison, then answer: Evaluate diversification as a resource-security strategy."
+    },
+    "hl-period-092": {
+      "chapter": "7.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 622
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 671
+      },
+      "task": "Locate the discussion of Fossil-fuel reserves and changing supply. Make a labelled model or comparison, then answer: Explain why proven reserves can increase without new material being created."
+    },
+    "hl-period-093": {
+      "chapter": "7.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 622
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 671
+      },
+      "task": "Locate the discussion of Nuclear energy: risks and benefits. Make a labelled model or comparison, then answer: Calculate the difference between US and global nuclear electricity shares in 2024. [2]"
+    },
+    "hl-period-094": {
+      "chapter": "7.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 622
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 671
+      },
+      "task": "Locate the discussion of Battery storage, mineral extraction and geopolitical trade-offs. Make a labelled model or comparison, then answer: Evaluate battery storage in a low-carbon energy transition."
+    },
+    "hl-period-095": {
+      "chapter": "7.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1iYvFoZqaEj7h8LJ5eUun7YIX6psuMvPp/view",
+        "page": 622
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/18N-1S2JvwFAG9Nc6wE_OYzSx29yvkUwW/view",
+        "page": 671
+      },
+      "task": "Locate the discussion of Fossil-fuel reserves and changing supply; Nuclear energy: risks and benefits; Battery storage, mineral extraction and geopolitical trade-offs. Make a labelled model or comparison, then answer: Evaluate why no single energy technology is universally sustainable."
+    },
+    "hl-period-096": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Growth, decoupling and resource limits. Make a labelled model or comparison, then answer: Explain why relative decoupling may not reduce total environmental impact."
+    },
+    "hl-period-097": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Ecological economics, ecosystem valuation, degrowth and circular models. Make a labelled model or comparison, then answer: Explain why monetary valuation does not guarantee ecological sustainability."
+    },
+    "hl-period-098": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Applying ethical frameworks to environmental decisions. Make a labelled model or comparison, then answer: Explain why the appeal to nature is not sufficient ethical justification."
+    },
+    "hl-period-099": {
+      "chapter": "HL.b",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/13r1h62c1HlTEDkA1Dj70nLw59hiqvBrt/view",
+        "page": 84
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1XroBX6LAsxKGMYK5ENg5WIeN68XiFmT9/view",
+        "page": 831
+      },
+      "task": "Locate the discussion of Ecological economics, ecosystem valuation, degrowth and circular models. Make a labelled model or comparison, then answer: Distinguish circular economy and degrowth approaches."
+    },
+    "hl-period-100": {
+      "chapter": "8.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 671
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 715
+      },
+      "task": "Locate the discussion of Population projections and planetary pressures. Make a labelled model or comparison, then answer: Calculate the projected percentage increase from 2024 to the peak. [2]"
+    },
+    "hl-period-101": {
+      "chapter": "8.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 671
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 715
+      },
+      "task": "Locate the discussion of Population momentum and demographic futures; Comparative demographic trends. Make a labelled model or comparison, then answer: Explain why population can continue growing after fertility declines."
+    },
+    "hl-period-102": {
+      "chapter": "8.1",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 671
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 715
+      },
+      "task": "Locate the discussion of Environmental migration and vulnerability. Make a labelled model or comparison, then answer: Explain why environmental change does not cause a uniform migration response."
+    },
+    "hl-period-103": {
+      "chapter": "8.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 709
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 743
+      },
+      "task": "Locate the discussion of Compact cities, mixed land use and environmental justice. Make a labelled model or comparison, then answer: Evaluate compact urban form as a sustainability strategy."
+    },
+    "hl-period-104": {
+      "chapter": "8.2",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 709
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 743
+      },
+      "task": "Locate the discussion of Urban circular and doughnut economy models; Green architecture and construction materials. Make a labelled model or comparison, then answer: Explain how circular design can reduce urban resource demand."
+    },
+    "hl-period-105": {
+      "chapter": "8.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 740
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 778
+      },
+      "task": "Locate the discussion of Photochemical smog and secondary pollutants. Make a labelled model or comparison, then answer: Identify two precursor pollutant groups involved in ground-level ozone formation. [2]"
+    },
+    "hl-period-106": {
+      "chapter": "8.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 740
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 778
+      },
+      "task": "Locate the discussion of Temperature inversions, weather and topography. Make a labelled model or comparison, then answer: Explain how meteorology and topography influence urban air pollution."
+    },
+    "hl-period-107": {
+      "chapter": "8.3",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1IOrl0lcWNeP09Le_nFbuF157LV15N1Ew/view",
+        "page": 740
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1VekdsHQ-H2DWNiF12uAW6acHJRPg_yBw/view",
+        "page": 778
+      },
+      "task": "Locate the discussion of Ozone impacts and unequal social costs. Make a labelled model or comparison, then answer: Explain why the social costs of ozone pollution are unequally distributed."
+    },
+    "hl-period-108": {
+      "chapter": "HL.c",
+      "oxford": {
+        "url": "https://drive.google.com/file/d/1FojAd6u7FAWO_DCPnLpVY6BDMu0eQ3aH/view",
+        "page": 96
+      },
+      "pearson": {
+        "url": "https://drive.google.com/file/d/1aFudH7f3wNOScVgFiTnR4CfmochYcDN0/view",
+        "page": 853
+      },
+      "task": "Locate the discussion of Ethical reasoning and major moral approaches; Instrumental and intrinsic values; moral standing; Human, animal and ecosystem rights; Environmental justice and intergenerational responsibility; Applying ethical frameworks to environmental decisions. Make a labelled model or comparison, then answer: Evaluate the proposal using legal, economic and ethical reasoning."
+    }
+  },
+  "evidence": [
+    {
+      "id": "co2",
+      "title": "Global atmospheric CO₂",
+      "periods": [
+        12,
+        71,
+        72,
+        74
+      ],
+      "source": "NOAA Global Monitoring Laboratory",
+      "url": "https://gml.noaa.gov/ccgg/trends/global.html",
+      "date": "9 October 2026 release; July monthly means",
+      "kind": "Measured global marine-surface estimate; provisional recent data",
+      "unit": "ppm",
+      "rows": [
+        [
+          "July 2025",
+          424.09
+        ],
+        [
+          "July 2026",
+          426.1
+        ]
+      ],
+      "question": "Calculate absolute and percentage change. Why match months?",
+      "answer": "2.01 ppm; approximately 0.474%. Matching months reduces seasonal confounding.",
+      "limitation": "Concentration is not annual emissions. Two monthly means do not establish a long-term trend."
+    },
+    {
+      "id": "fish",
+      "title": "FAO fisheries sustainability: two denominators",
+      "periods": [
+        48,
+        49,
+        50,
+        90
+      ],
+      "source": "FAO SOFIA 2024",
+      "url": "https://www.fao.org/newsroom/detail/fao-report-global-fisheries-and-aquaculture-production-reaches-a-new-record-high/en",
+      "date": "2021 assessment; published 2024",
+      "kind": "Reported assessment estimates",
+      "unit": "%",
+      "rows": [
+        [
+          "Share of monitored stocks sustainably fished",
+          62.3
+        ],
+        [
+          "Production-weighted share",
+          78.9
+        ]
+      ],
+      "question": "Calculate the percentage-point difference and explain weighting.",
+      "answer": "16.6 percentage points; more productive stocks contribute more to the weighted result.",
+      "limitation": "Assessed stocks only; neither value certifies individual fisheries."
+    },
+    {
+      "id": "warming",
+      "title": "Observed warming: land and ocean",
+      "periods": [
+        71,
+        72,
+        73,
+        74,
+        76
+      ],
+      "source": "IPCC AR6 Synthesis Report SPM A.1.1",
+      "url": "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/",
+      "date": "2011–2020 relative to 1850–1900; 2023 report",
+      "kind": "Assessed observed warming",
+      "unit": "°C",
+      "rows": [
+        [
+          "Global",
+          1.09
+        ],
+        [
+          "Land",
+          1.59
+        ],
+        [
+          "Ocean",
+          0.88
+        ]
+      ],
+      "question": "Calculate land–ocean difference and explain a mechanism.",
+      "answer": "0.71°C; ocean heat storage and mixing contribute to slower surface warming.",
+      "limitation": "Assessed ranges: global 0.95–1.20°C, land 1.34–1.83°C, ocean 0.68–1.01°C."
+    },
+    {
+      "id": "ozone",
+      "title": "Ozone recovery projections",
+      "periods": [
+        80,
+        81,
+        82,
+        56,
+        83
+      ],
+      "source": "WMO 2025 statement, 2022 assessment",
+      "url": "https://public.wmo.int/media/news/small-and-short-lived-2025-ozone-hole-confirms-long-term-recovery-trend",
+      "date": "2022 assessment reported 2025",
+      "kind": "Conditional projections, not observed dates",
+      "unit": "years after 1980",
+      "rows": [
+        [
+          "Near-global: around 2040",
+          60
+        ],
+        [
+          "Arctic: around 2045",
+          65
+        ],
+        [
+          "Antarctic: around 2066",
+          86
+        ]
+      ],
+      "question": "Calculate difference between Antarctic and near-global dates. Why conditional?",
+      "answer": "26 years. Long-lived halogens, regional chemistry and circulation cause a lag; policies must remain in force.",
+      "limitation": "Individual years vary; projections do not mean recovery has already occurred."
+    },
+    {
+      "id": "population",
+      "title": "World population projections",
+      "periods": [
+        100,
+        101,
+        102
+      ],
+      "source": "UN DESA WPP 2024",
+      "url": "https://www.un.org/sustainabledevelopment/blog/2024/07/press-release-wpp2024/",
+      "date": "2024 revision",
+      "kind": "Estimate followed by conditional projections",
+      "unit": "billion people",
+      "rows": [
+        [
+          "2024 estimate",
+          8.2
+        ],
+        [
+          "Mid-2080s projected peak",
+          10.3
+        ],
+        [
+          "2100 projection",
+          10.2
+        ]
+      ],
+      "question": "Calculate percentage growth to projected peak; explain momentum.",
+      "answer": "25.6%; large reproductive-age cohorts can sustain births despite falling fertility.",
+      "limitation": "Future fertility, survival and migration assumptions can change."
+    },
+    {
+      "id": "air",
+      "title": "Hong Kong roadside air pollution",
+      "periods": [
+        103,
+        105,
+        106,
+        107
+      ],
+      "source": "Hong Kong EPD",
+      "url": "https://www.epd.gov.hk/epd/english/environmentinhk/air/prob_solutions/cleaning_air_atroad.html",
+      "date": "2024 compared with 1999",
+      "kind": "Reported decreases in annual roadside concentrations",
+      "unit": "% decrease",
+      "rows": [
+        [
+          "PM10",
+          66
+        ],
+        [
+          "PM2.5",
+          63
+        ],
+        [
+          "NO₂",
+          34
+        ],
+        [
+          "SO₂",
+          89
+        ]
+      ],
+      "question": "Rank changes. Why does this not demonstrate falling ozone?",
+      "answer": "SO₂ > PM10 > PM2.5 > NO₂. Ozone depends on precursor chemistry, sunlight and transport.",
+      "limitation": "Relative changes do not establish absolute exposure or policy causation."
+    },
+    {
+      "id": "boundary",
+      "title": "Planetary boundaries in 2023",
+      "periods": [
+        14,
+        31
+      ],
+      "source": "Stockholm Resilience Centre",
+      "url": "https://www.stockholmresilience.org/research/research-news/2023-09-13-all-planetary-boundaries-mapped-out-for-the-first-time-six-of-nine-crossed.html/",
+      "date": "13 September 2023",
+      "kind": "Historical assessment — not latest status",
+      "unit": "number of boundaries",
+      "rows": [
+        [
+          "Assessed crossed",
+          6
+        ],
+        [
+          "Other boundaries in assessment",
+          3
+        ]
+      ],
+      "question": "Calculate fraction crossed and explain why it does not measure magnitude.",
+      "answer": "66.7%; boundaries have different control variables and risk zones.",
+      "limitation": "Use the 2023 vintage for this activity, not as the current status."
+    }
+  ],
+  "cases": [
+    {
+      "title": "Mai Po and Inner Deep Bay",
+      "place": "Hong Kong",
+      "units": [
+        "3.2",
+        "3.3",
+        "HL.a",
+        "HL.b",
+        "HL.c"
+      ],
+      "fact": "4 September 1995: approximately 1,540 ha listed as Ramsar site.",
+      "url": "https://www.afcd.gov.hk/english/conservation/con_wet/con_wet_look_des/con_wet_look_des.html",
+      "source": "AFCD",
+      "mechanism": "Wetland designation protects habitat and connectivity.",
+      "stakeholders": "Managers, communities, planners, visitors",
+      "task": "Evaluate designation against habitat quality, abundance, hydrology and costs.",
+      "limit": "Area designated alone does not demonstrate recovery."
+    },
+    {
+      "title": "Northern cod",
+      "place": "Newfoundland and Labrador, Canada",
+      "units": [
+        "4.3",
+        "7.1",
+        "HL.b",
+        "HL.a"
+      ],
+      "fact": "June 2024: commercial reopening with 18,000-tonne Canadian TAC for 2024.",
+      "url": "https://www.canada.ca/en/fisheries-oceans/news/2024/06/the-government-of-canada-announces-the-historic-return-of-the-commercial-northern-cod-fishery-in-newfoundland-and-labrador.html",
+      "source": "Fisheries and Oceans Canada",
+      "mechanism": "Catch limits are decisions, not measurements of MSY.",
+      "stakeholders": "Fishers, scientists, communities, regulators",
+      "task": "Evaluate reopening using recruitment, uncertainty, livelihoods and precaution.",
+      "limit": "2024 quota is historical, not current."
+    },
+    {
+      "title": "Te Awa Tupua",
+      "place": "Whanganui River, New Zealand",
+      "units": [
+        "HL.a",
+        "HL.c",
+        "3.2",
+        "4.2"
+      ],
+      "fact": "2017 Act section 14 recognises Te Awa Tupua as a legal person.",
+      "url": "https://www.legislation.govt.nz/act/public/2017/7/en/2022-04-12/sections/DLM6831461/",
+      "source": "New Zealand legislation",
+      "mechanism": "Legal recognition creates a framework for representation and remedies.",
+      "stakeholders": "Whanganui iwi, representatives, government, river users",
+      "task": "Compare personhood and conventional discharge limits.",
+      "limit": "Legal status alone cannot prove water-quality improvement."
+    },
+    {
+      "title": "Amazon carbon balance",
+      "place": "Brazilian Amazon",
+      "units": [
+        "2.3",
+        "3.2",
+        "6.2"
+      ],
+      "fact": "Gatti et al. (2021): 590 aircraft profiles at four Amazonian locations, 2010–2018; eastern forest stress linked with deforestation and climate.",
+      "url": "https://www.nature.com/articles/s41586-021-03629-6",
+      "source": "Nature",
+      "mechanism": "Drying and land-use change can weaken uptake and increase emissions.",
+      "stakeholders": "Indigenous communities, farmers, scientists, government",
+      "task": "Explain drying–fire–carbon feedback and evaluate sampling.",
+      "limit": "Do not generalise eastern findings to all Amazon locations."
+    },
+    {
+      "title": "Singapore water security",
+      "place": "Singapore",
+      "units": [
+        "4.2",
+        "4.4",
+        "7.2"
+      ],
+      "fact": "December 2024 PUB identifies four sources: local catchment, imported water, NEWater and desalination.",
+      "url": "https://www.pub.gov.sg/Resources/News-Room/PressReleases/2024/12/From-waste-to-resource---Managing-trade-effluent-discharge",
+      "source": "PUB",
+      "mechanism": "Reuse diversifies supply but needs energy, maintenance and quality control.",
+      "stakeholders": "Households, industrial users, utility, ecosystems",
+      "task": "Compare reuse, demand management and desalination.",
+      "limit": "Four sources do not imply equal shares."
+    },
+    {
+      "title": "Montreal Protocol and recovery",
+      "place": "Global",
+      "units": [
+        "6.4",
+        "HL.a",
+        "6.3"
+      ],
+      "fact": "WMO reports 2022-assessment projections around 2040 near-globally, 2045 Arctic and 2066 Antarctic.",
+      "url": "https://public.wmo.int/media/news/small-and-short-lived-2025-ozone-hole-confirms-long-term-recovery-trend",
+      "source": "WMO, 2025",
+      "mechanism": "Controls reduce ozone-depleting substance abundance; recovery lags.",
+      "stakeholders": "Governments, cooling manufacturers, consumers, health authorities",
+      "task": "Evaluate international regulation and refrigerant trade-offs.",
+      "limit": "Conditional projections are not proof of completed recovery."
+    },
+    {
+      "title": "Great Barrier Reef bleaching",
+      "place": "Australia",
+      "units": [
+        "4.1",
+        "3.2",
+        "6.2"
+      ],
+      "fact": "8 March 2024 aerial surveys across roughly two-thirds of marine park reported widespread bleaching.",
+      "url": "https://www.gbrmpa.gov.au/news/aerial-surveys-confirm-widespread-bleaching-across-great-barrier-reef",
+      "source": "Reef Authority / AIMS",
+      "mechanism": "Heat stress can disrupt coral symbiosis; acidification is a separate chemical stressor.",
+      "stakeholders": "Traditional Owners, managers, tourism businesses, fishers",
+      "task": "Distinguish bleaching and acidification; evaluate local versus global action.",
+      "limit": "Bleaching does not necessarily mean mortality."
+    },
+    {
+      "title": "Hong Kong roadside pollution",
+      "place": "Hong Kong",
+      "units": [
+        "8.3",
+        "8.2",
+        "HL.a",
+        "HL.c"
+      ],
+      "fact": "EPD reports roadside annual mean NO₂ declined 34% from 1999 to 2024.",
+      "url": "https://www.epd.gov.hk/epd/english/environmentinhk/air/prob_solutions/cleaning_air_atroad.html",
+      "source": "Hong Kong EPD",
+      "mechanism": "Emission controls and transport changes can influence primary pollutants; ozone chemistry is regional.",
+      "stakeholders": "Roadside workers, commuters, residents, transport operators",
+      "task": "Evaluate measures using exposure, affordability, health and regional cooperation.",
+      "limit": "A concentration trend cannot isolate a policy effect."
+    }
+  ],
+  "visuals": [
+    {
+      "title": "Nitrogen cycling",
+      "periods": [
+        13,
+        14
+      ],
+      "nodes": [
+        "N₂ atmosphere",
+        "NH₄⁺ soil",
+        "NO₂⁻",
+        "NO₃⁻",
+        "Plant organic N",
+        "Detritus"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "fixation"
+        ],
+        [
+          1,
+          2,
+          "nitrification"
+        ],
+        [
+          2,
+          3,
+          "nitrification"
+        ],
+        [
+          3,
+          4,
+          "uptake"
+        ],
+        [
+          4,
+          5,
+          "death / waste"
+        ],
+        [
+          5,
+          1,
+          "ammonification"
+        ],
+        [
+          3,
+          0,
+          "denitrification"
+        ]
+      ],
+      "note": "Aerobic nitrification; denitrification favoured by low oxygen."
+    },
+    {
+      "title": "ENSO: normal and El Niño",
+      "periods": [
+        16
+      ],
+      "nodes": [
+        "Normal strong trades",
+        "Warm western Pacific",
+        "Eastern upwelling",
+        "El Niño weaker trades",
+        "Warm water extends east",
+        "Reduced eastern upwelling"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "push surface water west"
+        ],
+        [
+          0,
+          2,
+          "favours"
+        ],
+        [
+          3,
+          4,
+          "redistribution"
+        ],
+        [
+          3,
+          5,
+          "suppresses"
+        ]
+      ],
+      "note": "Simplified equatorial Pacific contrast; teleconnections vary."
+    },
+    {
+      "title": "Ocean circulation",
+      "periods": [
+        16,
+        41,
+        42
+      ],
+      "nodes": [
+        "Surface transport",
+        "High-latitude cooling",
+        "Dense water formation",
+        "Deep transport",
+        "Mixing / upwelling"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "heat exchange"
+        ],
+        [
+          1,
+          2,
+          "density increases"
+        ],
+        [
+          2,
+          3,
+          "sinking"
+        ],
+        [
+          3,
+          4,
+          "return pathways"
+        ],
+        [
+          4,
+          0,
+          "surface renewal"
+        ]
+      ],
+      "note": "Winds, mixing and density jointly drive circulation."
+    },
+    {
+      "title": "Carbonate chemistry",
+      "periods": [
+        40
+      ],
+      "nodes": [
+        "Dissolved CO₂",
+        "Carbonic acid",
+        "H⁺ + HCO₃⁻",
+        "H⁺ + CO₃²⁻",
+        "HCO₃⁻"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "hydration"
+        ],
+        [
+          1,
+          2,
+          "dissociation"
+        ],
+        [
+          3,
+          4,
+          "reaction"
+        ]
+      ],
+      "note": "Reversible equilibria; CO₂ addition generally lowers carbonate availability."
+    },
+    {
+      "title": "Ozone catalytic loss",
+      "periods": [
+        80,
+        81,
+        82
+      ],
+      "nodes": [
+        "Cl + O₃",
+        "ClO + O₂",
+        "ClO + O",
+        "Cl + O₂"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "reaction 1"
+        ],
+        [
+          2,
+          3,
+          "reaction 2"
+        ],
+        [
+          3,
+          0,
+          "Cl regenerated"
+        ]
+      ],
+      "note": "Net O₃ + O → 2O₂; other catalytic cycles exist."
+    },
+    {
+      "title": "Fisheries stocks and flows",
+      "periods": [
+        10,
+        48,
+        49
+      ],
+      "nodes": [
+        "Stock biomass",
+        "Recruitment and growth",
+        "Harvest removals",
+        "Natural mortality"
+      ],
+      "edges": [
+        [
+          1,
+          0,
+          "addition"
+        ],
+        [
+          0,
+          2,
+          "removal"
+        ],
+        [
+          0,
+          3,
+          "removal"
+        ]
+      ],
+      "note": "A logistic MSY model is idealised; not a quota recommendation."
+    },
+    {
+      "title": "Ice–albedo feedback",
+      "periods": [
+        73
+      ],
+      "nodes": [
+        "Warming",
+        "Ice loss",
+        "Lower albedo",
+        "More solar absorption"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "reinforces"
+        ],
+        [
+          1,
+          2,
+          "causes"
+        ],
+        [
+          2,
+          3,
+          "causes"
+        ],
+        [
+          3,
+          0,
+          "reinforces"
+        ]
+      ],
+      "note": "Feedback alone does not establish a tipping threshold."
+    },
+    {
+      "title": "Cladogram topology",
+      "periods": [
+        4
+      ],
+      "nodes": [
+        "Shared ancestor",
+        "Clade AB ancestor",
+        "Taxon A",
+        "Taxon B",
+        "Taxon C"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "branch"
+        ],
+        [
+          1,
+          2,
+          "branch"
+        ],
+        [
+          1,
+          3,
+          "branch"
+        ],
+        [
+          0,
+          4,
+          "branch"
+        ]
+      ],
+      "note": "Sister taxa A and B share a more recent common ancestor. Branch length unscaled."
+    },
+    {
+      "title": "BOD protocol",
+      "periods": [
+        51,
+        53
+      ],
+      "nodes": [
+        "Initial DO",
+        "Five-day incubation",
+        "Final DO",
+        "Valid depletion"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "sealed / dark"
+        ],
+        [
+          1,
+          2,
+          "20°C"
+        ],
+        [
+          0,
+          3,
+          "subtract final DO"
+        ],
+        [
+          2,
+          3,
+          ""
+        ]
+      ],
+      "note": "Undiluted example only; use approved dilution and residual DO criteria."
+    },
+    {
+      "title": "Long-term carbon storage",
+      "periods": [
+        11,
+        12
+      ],
+      "nodes": [
+        "Atmospheric CO₂",
+        "Dissolved inorganic carbon",
+        "Carbonate sediment",
+        "Rock",
+        "Weathering products"
+      ],
+      "edges": [
+        [
+          0,
+          1,
+          "gas exchange"
+        ],
+        [
+          1,
+          2,
+          "calcification / burial"
+        ],
+        [
+          2,
+          3,
+          "lithification"
+        ],
+        [
+          3,
+          4,
+          "weathering"
+        ],
+        [
+          4,
+          1,
+          "transport"
+        ]
+      ],
+      "note": "Stores can return carbon; fluxes simplified."
+    },
+    {
+      "title": "Photochemical smog",
+      "periods": [
+        105,
+        106,
+        107
+      ],
+      "nodes": [
+        "NOₓ and VOCs",
+        "Sunlight / radicals",
+        "Photochemical reactions",
+        "Tropospheric ozone",
+        "Exposure"
+      ],
+      "edges": [
+        [
+          0,
+          2,
+          "precursors"
+        ],
+        [
+          1,
+          2,
+          "drives"
+        ],
+        [
+          2,
+          3,
+          "net production"
+        ],
+        [
+          3,
+          4,
+          "inhalation"
+        ]
+      ],
+      "note": "NOₓ–VOC chemistry is nonlinear; ozone is secondary."
+    },
+    {
+      "title": "Soil carbon stock",
+      "periods": [
+        59,
+        61,
+        62
+      ],
+      "nodes": [
+        "Dry bulk density",
+        "Sampled depth",
+        "Carbon mass fraction",
+        "Carbon stock per area"
+      ],
+      "edges": [
+        [
+          0,
+          3,
+          "×"
+        ],
+        [
+          1,
+          3,
+          "×"
+        ],
+        [
+          2,
+          3,
+          "×"
+        ]
+      ],
+      "note": "Account for coarse fragments and consistent depths or equivalent soil masses."
+    }
+  ],
+  "deep": [
+    {
+      "period": 1,
+      "explanation": "Environmental law creates duties, restrictions, permissions and remedies. A regulator may set emission conditions, monitor compliance and impose sanctions or require remediation. The outcome depends on legal authority, evidence, capacity, enforcement and access to justice. Environmental justice includes fair distribution of risks, recognition of affected people and meaningful participation. Formal compliance is not equivalent to ecological success.",
+      "question": "Explain why a permitted development can still create an environmental injustice.",
+      "answer": "Permits may omit cumulative impacts or distributional burdens; monitoring and remedies may be inaccessible to affected groups."
+    },
+    {
+      "period": 2,
+      "explanation": "An economy is embedded in environmental systems: extraction supplies material and energy inputs, transformation produces goods and residual waste, and consumption produces further outputs. GDP measures monetary value added, not the physical throughput or condition of ecosystem stocks. Growth can increase demand, while changes in technology, composition and efficiency can change impact per unit output. Assess absolute impacts as well as economic activity.",
+      "question": "Explain why replacing appliances more frequently may increase GDP but reduce sustainability.",
+      "answer": "More purchases raise measured activity while extraction, production energy and discarded material can increase; GDP does not deduct all natural-capital losses."
+    },
+    {
+      "period": 3,
+      "explanation": "Consequentialist reasoning compares outcomes for entities with moral standing. Duty- or rights-based reasoning asks whether an action respects obligations and constraints even when aggregate benefits are high. Virtue ethics considers the character and practices of a responsible agent. These frameworks may reach different conclusions using the same evidence; empirical uncertainty and moral disagreement must be distinguished.",
+      "question": "Compare ethical responses to removing an invasive animal to protect an endemic plant.",
+      "answer": "A consequentialist may weigh biodiversity gain and suffering; rights-based reasoning tests duties to animals; virtue ethics considers care and responsibility. Alternatives and evidence matter."
+    },
+    {
+      "period": 4,
+      "explanation": "A cladogram represents a hypothesis of evolutionary relationships. A node marks a common ancestor, and a clade includes an ancestor and all its descendants. Sister groups share a more recent common ancestor than either does with an outgroup. Rotating branches around a node leaves topology unchanged. Shared derived characters or molecular sequences can help infer relationships, but sampling and model choices matter.",
+      "question": "On ((A,B),C), identify sister taxa and explain why A and B remain related if the diagram is rotated.",
+      "answer": "A and B; their shared node and branching order are unchanged."
+    },
+    {
+      "period": 5,
+      "explanation": "The fundamental niche represents a species’ potential range of environmental conditions and resources in the absence of restrictive biotic interactions. The realised niche may be narrowed by competition, predation or other constraints. Facilitating interactions can also alter observed distributions. Test a competition hypothesis by comparing establishment in matched plots with and without a competitor, not by comparing unequal habitats.",
+      "question": "Predict how a competing intertidal species could alter another species’ zonation.",
+      "answer": "Competitive exclusion from part of the tolerable shore restricts observed distribution; removal may permit expansion."
+    },
+    {
+      "period": 6,
+      "explanation": "Life history describes timing and allocation of energy to growth, reproduction and survival. Early maturity and many offspring can permit rapid recovery when resources are available; delayed reproduction and greater investment per offspring may favour survival in stable conditions. r/K are simplified endpoints rather than fixed species categories. Disturbance that repeatedly occurs before breeding may reduce recruitment.",
+      "question": "Explain why a recurring disturbance can reduce population renewal.",
+      "answer": "If individuals are removed before reproducing, fewer offspring enter the next cohort; the effect depends on life history and disturbance timing."
+    },
+    {
+      "period": 7,
+      "explanation": "Photoautotrophs use light energy to fix inorganic carbon. Chemoautotrophs oxidise reduced substances such as hydrogen sulfide or ammonia and also fix inorganic carbon. Heterotrophs obtain organic carbon from food. Separate energy and carbon sources. Vent food webs depend on chemosynthetic microbes and availability of substrates and electron acceptors.",
+      "question": "Classify sulfur-oxidising microbe, leaf and crab.",
+      "answer": "Chemical energy/inorganic C; light/inorganic C; organic food."
+    },
+    {
+      "period": 8,
+      "explanation": "Light bottle measures net community oxygen production; dark bottle estimates respiration. Gross oxygen production is light-minus-dark change if respiration is comparable. Divide by time, match temperature and biomass, use independent replicates. Oxygen rates require a stated conversion to estimate carbon fixation.",
+      "question": "Initial 8, light 11, dark 6 mg/L after 2 h. Calculate rates.",
+      "answer": "Gross 2.5; net 1.5; respiration 1 mg O₂/L/h."
+    },
+    {
+      "period": 9,
+      "explanation": "Ingestion enters the consumer; egestion removes unassimilated food. GSP = I − F; simplified NSP = GSP − R. A complete energy budget may separately include excretory losses. Net productivity is a rate of new biomass production, not standing biomass.",
+      "question": "I=100, F=35, R=45 kJ/day: calculate GSP and NSP.",
+      "answer": "65 and 20 kJ/day."
+    },
+    {
+      "period": 10,
+      "explanation": "Energy-transfer efficiency is the percentage of productivity transferred between specified trophic levels; it varies with diet, metabolism, assimilation and ecosystem conditions. Respiration dissipates usable energy as heat, increasing entropy. Nutrients can cycle but energy requires continuing input. Harvest removes production or standing stock; sustainable yield depends on regeneration and population dynamics, not a universal transfer-efficiency value.",
+      "question": "Producer NPP is 8,000 and consumer NSP is 640 kJ m⁻² yr⁻¹. Calculate transfer efficiency.",
+      "answer": "8%. This ratio concerns the stated productivity rates, not a sustainable harvest quota."
+    },
+    {
+      "period": 11,
+      "explanation": "Long-term carbon cycling connects ocean dissolved inorganic carbon, sedimentary carbonates, organic deposits and rock. Carbonate shells may settle and become sedimentary rock; weathering and geological processes return carbon to water or air. Organic carbon buried in low-oxygen sediments may be preserved and eventually transformed. Stock sizes and flux rates are distinct; geological storage is long-lived, not permanent.",
+      "question": "Why cannot rapid fossil carbon release be balanced automatically by natural rock formation?",
+      "answer": "The release flux is rapid relative to geological sequestration and weathering rates; timescales and rate balance matter."
+    },
+    {
+      "period": 12,
+      "explanation": "Methanogenesis is performed by archaea in oxygen-depleted environments, including some wetlands, sediments and animal digestive systems. Methane can be oxidised by microbes or in the atmosphere, ultimately yielding CO₂. Warming and wetting can change production, whereas drying may increase oxygen penetration and oxidation; net exchange depends on both processes. Methane has stronger radiative effect per unit mass over specified time horizons than CO₂, but shorter atmospheric lifetime.",
+      "question": "Distinguish a methane flux from a methane atmospheric stock.",
+      "answer": "Flux is emission or removal per time; stock is amount present. Lifetime and sinks determine accumulation."
+    },
+    {
+      "period": 13,
+      "explanation": "Fixation makes N₂ biologically available. Ammonification releases ammonium from organic N. Nitrification oxidises ammonium to nitrite and nitrate in oxygenated conditions. Assimilation incorporates mineral nitrogen into organic molecules. Denitrification can reduce nitrate to gaseous forms under low oxygen.",
+      "question": "Trace N₂ to plant protein and back.",
+      "answer": "Fixation → assimilation → organic N → ammonification → nitrification → denitrification."
+    },
+    {
+      "period": 14,
+      "explanation": "Industrial fixation and N-fixing crops add reactive N. Excess N can leave through leaching, runoff and gaseous losses; nutrient enrichment can stimulate blooms and microbial oxygen consumption. N₂O is a greenhouse gas. Evaluate fertiliser timing, cover crops and dietary demand using yield, losses and costs.",
+      "question": "150 input, 90 crop removal and 30 other losses kg N/ha/year. Balance?",
+      "answer": "30 kg N/ha/year unaccounted; not proof of storage."
+    },
+    {
+      "period": 15,
+      "explanation": "Biome maps use climatic controls as broad predictors. Annual averages can obscure seasonality, moisture deficits and extreme temperatures. Elevation changes temperature and precipitation; soils alter water and nutrient availability; fire and grazing can maintain vegetation states. Compare actual vegetation with a climate-model prediction, not simply two map colours.",
+      "question": "Two regions share annual precipitation but one has a long dry season. Explain why vegetation may differ.",
+      "answer": "Seasonal water stress and fire risk influence establishment and productivity despite the same annual total."
+    },
+    {
+      "period": 16,
+      "explanation": "Typical Pacific easterlies push warm surface water westward, leaving a shallow eastern thermocline and upwelling. El Niño weakens trades and shifts heat east, deepening the eastern thermocline and often reducing nutrient delivery. La Niña tends toward opposite anomalies. Regional rainfall responses differ.",
+      "question": "Predict eastern phytoplankton response if upwelling declines.",
+      "answer": "Often reduced nutrient availability and productivity, subject to other limiting factors."
+    },
+    {
+      "period": 17,
+      "explanation": "Tropical cyclone development requires a favourable combination of ocean heat, moist unstable air, sufficient planetary rotation and relatively low vertical wind shear. Warm water provides latent heat through evaporation and condensation. Strong shear can disrupt vertical organisation. Hazard intensity is not equal to disaster risk: exposure, building quality, warnings and vulnerability influence losses.",
+      "question": "Why is sea surface temperature insufficient to predict cyclone damage?",
+      "answer": "Storm formation and intensity require other atmospheric conditions; social exposure and vulnerability govern impacts."
+    },
+    {
+      "period": 18,
+      "explanation": "Succession changes species composition, productivity, biomass and nutrient retention as organisms modify their environment. GPP can increase while respiration also rises as living biomass grows. NPP may therefore rise, fall or fluctuate; do not assume one universal trajectory. Disturbance, climate, dispersal, competition and soil development shape pathways.",
+      "question": "Early GPP=30, R=12; later GPP=50, R=45. Compare NPP.",
+      "answer": "18 versus 5 in consistent rate units; later respiration consumes a larger share."
+    },
+    {
+      "period": 19,
+      "explanation": "Repeated human disturbance may maintain a plagioclimax, such as mown grassland or grazed vegetation, by removing establishing species. An alternative stable state is a different concept: feedbacks can maintain contrasting states under similar external conditions. Removing a disturbance does not guarantee restoration because seed sources, soil and feedbacks may have changed.",
+      "question": "Compare ending mowing with restoring a degraded soil system.",
+      "answer": "Mowing cessation removes a maintaining disturbance; soil restoration may also require active intervention if recovery is constrained."
+    },
+    {
+      "period": 20,
+      "explanation": "Instrumental value is the worth of an entity as a means to another end, such as a forest supplying timber or flood regulation. Intrinsic value is worth independent of usefulness to others. Moral standing concerns whether an entity's interests or existence deserve direct ethical consideration. Ecocentric, anthropocentric and other ethical approaches may overlap but do not assign identical standing or priorities.",
+      "question": "Why could a species deserve conservation despite no known market value?",
+      "answer": "An intrinsic-value or moral-standing argument does not depend on saleable benefits; ecological functions and non-market benefits can also matter."
+    },
+    {
+      "period": 21,
+      "explanation": "Mutation generates new alleles; recombination reshuffles existing variation. Genetic drift changes allele frequencies through chance, particularly in small populations. Natural selection causes differential reproductive success associated with heritable traits. Gene flow can replenish or homogenise populations. Mutation does not occur because organisms need it.",
+      "question": "Differentiate drift and selection in an isolated population.",
+      "answer": "Drift is stochastic; selection is nonrandom differential reproductive success linked to traits."
+    },
+    {
+      "period": 22,
+      "explanation": "Geographic isolation reduces gene flow; populations may diverge through selection, drift and mutation. Reproductive barriers can arise through timing, behaviour, morphology or genetic incompatibility. Geographic separation is not itself proof of speciation. Endemism describes restricted occurrence, which can raise vulnerability to localized disturbance.",
+      "question": "Explain why an island endemic may have high extinction risk.",
+      "answer": "Restricted distribution and often small population size can expose most individuals to one disturbance; genetic and demographic risks may compound."
+    },
+    {
+      "period": 23,
+      "explanation": "Artificial selection changes inherited characteristics through deliberate breeding choices. It can improve traits such as yield or resistance but may narrow genetic diversity if a few lineages dominate. Monoculture vulnerability depends on genetic uniformity, pathogens and management; diversity can improve resilience but does not guarantee protection.",
+      "question": "Suggest a strategy to retain crop genetic diversity.",
+      "answer": "Maintain multiple varieties, seed banks and breeding lines; monitor disease resistance and yield."
+    },
+    {
+      "period": 24,
+      "explanation": "The fossil record samples past organisms unevenly. Preservation depends on hard parts, burial and environmental conditions; rock exposure, sampling and dating affect reconstruction. Mass extinction refers to extensive biodiversity loss across a geologically short interval, not every local disappearance. Compare several regions and independent dating methods.",
+      "question": "Why could a fossil disappear from one sequence without becoming extinct?",
+      "answer": "Habitat shift, erosion, preservation or sampling can explain local absence."
+    },
+    {
+      "period": 25,
+      "explanation": "Anthropocene is used informally to discuss the scale of human effects on Earth systems. Its proposed formal epoch status was not adopted in 2024. Evidence includes industrial particles, radionuclides, greenhouse gases, habitat and biotic changes. Distinguish a proposed stratigraphic boundary from scientific evidence of human impacts.",
+      "question": "Does rejecting formal epoch status refute human-driven change?",
+      "answer": "No; formal stratigraphic classification and empirical evidence of environmental change are separate."
+    },
+    {
+      "period": 26,
+      "explanation": "Evolution changes populations through mutation, recombination, selection, drift and gene flow. Isolation can lead to divergence and reproductive barriers. Biodiversity patterns reflect evolutionary history, geography and environmental change; fossils provide incomplete evidence of historical loss. Human breeding and disturbance alter selection and extinction pressures. Conservation needs to maintain habitat, populations, genetic variation and ecological function, not merely count species.",
+      "question": "Use three evolutionary mechanisms to explain conservation risk on a small fragmented island.",
+      "answer": "Reduced gene flow limits exchange; drift can remove alleles; changing selection pressures alter survival. Fragmentation and small populations increase demographic risk."
+    },
+    {
+      "period": 27,
+      "explanation": "Hotspots are regional prioritisation constructs using endemism and habitat loss; Key Biodiversity Areas identify sites contributing significantly to global biodiversity under standardised criteria. High richness alone does not establish either designation. Compare the criteria, data vintage and site boundaries rather than treating labels as interchangeable.",
+      "question": "Which designation is useful for identifying a particular habitat site?",
+      "answer": "KBA criteria can identify individual sites; hotspot provides a broader regional prioritisation context."
+    },
+    {
+      "period": 28,
+      "explanation": "A Key Biodiversity Area is identified under standardised criteria for significant contributions to global biodiversity. Compare sites by trigger species or ecosystem, criterion, boundary, assessment date, threats and management, rather than raw richness alone. KBA designation is a prioritisation tool, not proof of legal protection or conservation success. A comparison should use the current database entries and record missing evidence.",
+      "question": "What would make a comparison of two named KBAs fair?",
+      "answer": "Use the same criteria and assessment dates where possible; compare trigger features, threats and management, and acknowledge differences in survey effort."
+    },
+    {
+      "period": 29,
+      "explanation": "Habitat conversion reduces area, fragmentation separates populations, and edge effects can alter microclimate, predation and human access. Resource extraction may also support jobs and livelihoods. Conservation conflicts arise when benefits and costs fall on different groups. Compare alternatives including avoidance, corridors, co-management and livelihood support using ecological and social indicators.",
+      "question": "Explain two mechanisms linking new forest roads to biodiversity decline.",
+      "answer": "Roads divide habitat and reduce connectivity; greater access, edges or invasive species can increase mortality and disturbance."
+    },
+    {
+      "period": 30,
+      "explanation": "Rights-based conservation considers tenure, participation, knowledge, access and benefit sharing. Indigenous stewardship practices vary by community and place. Co-management can combine monitoring and local knowledge; exclusion without consent can cause displacement or undermine legitimacy. Assess ecological results together with justice and community-defined outcomes.",
+      "question": "Evaluate a reserve that excludes customary land users.",
+      "answer": "It may reduce some extraction but can harm rights and livelihoods; compare participatory options and ecological evidence."
+    },
+    {
+      "period": 31,
+      "explanation": "Biosphere integrity concerns biological diversity and ecosystem functioning, not only species counts. Genetic variation, abundance, functional roles and interaction networks can affect resilience. Global planetary boundaries are risk frameworks with control variables; they cannot be converted directly into a safe threshold for every local ecosystem.",
+      "question": "Why may unchanged richness conceal loss of resilience?",
+      "answer": "Species abundance, functional roles or genetic diversity may decline even when the number of species stays constant."
+    },
+    {
+      "period": 32,
+      "explanation": "Governments can designate protected areas, regulate use and fund enforcement. NGOs may raise finance, provide technical expertise, conduct advocacy and cooperate with local communities. International organisations coordinate standards, agreements or funding but vary in authority. Evaluate organisations through documented actions, ecological outcomes, legitimacy and long-term capacity, not their mission statements alone.",
+      "question": "Compare the roles of a government agency and a conservation NGO.",
+      "answer": "An agency may have statutory powers; an NGO may mobilise funds, expertise and community support. Partnerships can combine strengths."
+    },
+    {
+      "period": 33,
+      "explanation": "Rewilding aims to restore self-sustaining ecological processes, sometimes through species reintroduction or reduced management. Reinforcing feedbacks may support regeneration, such as woody establishment reducing flammable grasses and fire. Outcomes depend on climate, grazing, disturbance, land-use conflict and competing feedbacks. Compare recovery against a baseline and reference sites.",
+      "question": "Why is reintroducing a predator not automatic proof of recovery?",
+      "answer": "Food-web, habitat and social responses require monitoring; other drivers and timescales affect outcomes."
+    },
+    {
+      "period": 34,
+      "explanation": "Evaluating rewilding requires a stated baseline, intended ecological processes and realistic timescale. Compare evidence such as recruitment, habitat structure, functional diversity, predator–prey interactions and disturbance regimes. Use reference sites or before–after comparisons where possible, assess costs and stakeholder outcomes, and distinguish intervention effects from weather, surrounding land use and wider trends.",
+      "question": "Why is an increase in one species insufficient evidence that rewilding succeeded?",
+      "answer": "One population can rise while other functions decline. Evaluate multiple ecological and social indicators with comparison evidence over time."
+    },
+    {
+      "period": 35,
+      "explanation": "Ecotourism can link visitor expenditure with conservation finance and local livelihoods, potentially creating an incentive to maintain ecosystems. It can also increase disturbance, transport emissions, waste, infrastructure and dependence on tourism revenue. Management options include zoning, limits, seasonal access and benefit-sharing. Evaluate actual revenue allocation and environmental outcomes rather than the label ecotourism.",
+      "question": "Evaluate imposing a visitor cap in a wildlife reserve.",
+      "answer": "It may reduce disturbance and improve experience, but reduce income or shift visitors elsewhere. Judge against monitored habitat outcomes and local livelihoods."
+    },
+    {
+      "period": 36,
+      "explanation": "An effective conservation comparison considers the aim, legal designation, management, ecological mechanisms, costs and stakeholders. Restoration and rewilding address degraded processes, while protection can prevent further disturbance; they can complement each other. Ecotourism or payments may fund action but bring trade-offs. Use indicators of function, resilience and justice, and distinguish output (hectares designated) from outcome (measured recovery).",
+      "question": "Design a three-indicator evaluation of a restored wetland.",
+      "answer": "For example water regime, native bird abundance and equitable local access; add baseline, repeat sampling, reference site and time interval."
+    },
+    {
+      "period": 37,
+      "explanation": "Environmental governance operates through constitutional principles, statutes, regulations, permits and implementation at different scales. A constitutional environmental right may guide laws or allow claims, but its effect depends on legal interpretation, enforceability and access. Local authorities may control activities under delegated powers, while national or international frameworks address wider coordination. Identify the actual jurisdiction before assuming a legal remedy.",
+      "question": "Why might a constitutional environmental right not prevent pollution?",
+      "answer": "A right needs applicable duties, institutions, evidence, remedies and enforcement; resource limitations or conflicting rules may weaken effect."
+    },
+    {
+      "period": 38,
+      "explanation": "A negative externality is a cost imposed on others that is not reflected fully in a transaction. If private production costs exclude environmental damage, market output can exceed the socially preferable level. A pollution charge may internalise part of the damage; standards can set limits. The polluter-pays principle seeks to assign pollution-related costs to those responsible. Greenwashing misrepresents environmental performance; check verified outcomes and boundaries.",
+      "question": "Explain why a pollution tax may reduce emissions.",
+      "answer": "It increases the private cost of emitting, encouraging abatement or reduced output when alternatives and enforcement exist."
+    },
+    {
+      "period": 39,
+      "explanation": "Rights-based approaches ask who has protected interests and what obligations follow. Human environmental rights can concern health, access and participation; animal-rights approaches consider duties toward individual animals; recognition of natural entities can create legal representation for ecological interests. Moral rights and legal rights are distinct, and their application can conflict. Compare actual legal provisions with ethical arguments.",
+      "question": "Distinguish animal welfare, animal rights and ecosystem legal personhood.",
+      "answer": "Welfare concerns suffering and wellbeing; rights concern protected claims; legal personhood is a jurisdiction-specific legal status allowing representation."
+    },
+    {
+      "period": 40,
+      "explanation": "Water polarity and hydrogen bonds explain many solvent and thermal properties. Dissolved CO₂ equilibria produce bicarbonate and H⁺. Extra H⁺ shifts carbonate toward bicarbonate, reducing carbonate availability and potentially calcium carbonate saturation. Acidification means pH decline, not necessarily pH below 7.",
+      "question": "pH 8.2 to 8.1: change in H⁺ activity?",
+      "answer": "10^0.1 ≈1.259; increase 25.9%."
+    },
+    {
+      "period": 41,
+      "explanation": "Seawater density depends on temperature, salinity and pressure. Cooling and increased salinity generally increase surface density. Stable lighter-over-denser stratification restricts vertical exchange. Mixing transports nutrients and oxygen; deep-water formation depends on buoyancy loss and local conditions.",
+      "question": "Why does warm fresh water over cold salty water resist mixing?",
+      "answer": "Both gradients favour lower surface density."
+    },
+    {
+      "period": 42,
+      "explanation": "Wind-driven coastal upwelling can replace displaced surface water with deeper nutrient-rich water. Nutrient delivery to the photic zone may increase phytoplankton production if light and other resources are sufficient. Density-driven overturning and wind-driven circulation interact but should not be treated as identical. Changes in stratification can alter nutrient and oxygen exchange.",
+      "question": "Explain why nutrient-rich deep water does not itself guarantee photosynthesis.",
+      "answer": "Light is required by photoautotrophs; upwelling transports nutrients into illuminated layers."
+    },
+    {
+      "period": 43,
+      "explanation": "A national annual water-resource total hides spatial and temporal mismatch. Withdrawal, ecological flow needs, quality, storage, infrastructure and affordability influence access. A simple withdrawal-to-supply ratio is not automatically equivalent to a published water-stress indicator; inspect denominator and environmental flow adjustment.",
+      "question": "A fictional catchment withdraws 60 of 100 renewable units. Interpret carefully.",
+      "answer": "Simple ratio 60%; usable supply and environmental flow requirements are not specified."
+    },
+    {
+      "period": 44,
+      "explanation": "Blue water refers to surface and groundwater use, green water to rainwater consumed by production, grey water to a defined pollution-assimilation volume. A footprint is not identical to local impact: location, scarcity, season and quality matter. Virtual water trade transfers demand through products rather than physically transporting the water used.",
+      "question": "Why can two equal-volume water footprints have unequal impacts?",
+      "answer": "The source and local scarcity, ecological flows and pollution context differ."
+    },
+    {
+      "period": 45,
+      "explanation": "Water security involves reliable access to adequate safe water and sanitation. Infrastructure, quality, cost, physical access, governance and discrimination affect outcomes. Citizen science can expand spatial and temporal monitoring and public participation, but sampling design, instrument calibration, training and data validation matter. Measurements of water quality do not automatically show household access or sanitation conditions.",
+      "question": "Evaluate a citizen water-monitoring programme.",
+      "answer": "It may increase coverage and awareness; inconsistent methods or site bias reduce comparability. Pair validated measurements with access and sanitation evidence."
+    },
+    {
+      "period": 46,
+      "explanation": "Shared river systems link upstream decisions with downstream flow, sediment, livelihoods and habitat. Dams change timing and storage as well as total abstraction. Cooperation can improve allocation, monitoring and drought response; power asymmetries and climate change can undermine agreements. Evaluate institutions and actual implementation.",
+      "question": "Explain one benefit and one risk of upstream storage.",
+      "answer": "Can stabilise supply or generate energy; may alter downstream ecological flows or sediment and livelihoods."
+    },
+    {
+      "period": 47,
+      "explanation": "Marine primary productivity depends on light, nutrients, temperature and organism physiology. Stratified waters can retain phytoplankton in light but restrict nutrient resupply from below; mixing or upwelling can replenish nutrients while deep mixing may reduce average light exposure. Seasonal changes can produce blooms. Distinguish nutrient concentration from nutrient flux and productivity from biomass.",
+      "question": "Predict the effect of strong mixing in a nutrient-poor surface layer.",
+      "answer": "It may deliver nutrients and increase production, but if mixing carries cells below sufficient light the response can be limited."
+    },
+    {
+      "period": 48,
+      "explanation": "Catch per unit effort is catch divided by a consistently defined fishing effort. It may index abundance if catchability is comparable. Technology, gear, targeting, location and reporting can change catchability; constant catches with rising effort can mask depletion. Assess CPUE with independent stock surveys and uncertainty.",
+      "question": "Catch remains 100 t; effort grows 20 to 40 vessel-days. Compare CPUE.",
+      "answer": "5 to 2.5 t/vessel-day; possible depletion, but catchability changes may confound."
+    },
+    {
+      "period": 49,
+      "explanation": "Ideal logistic growth is rB(1−B/K); peaks at B=K/2, with MSY=rK/4. Constant r and K are assumptions. Real productivity varies with recruitment, age structure, climate and interactions. Harvest at estimated maximum lacks safety margin.",
+      "question": "Illustrative K=1000 t, r=0.4/year: model MSY?",
+      "answer": "100 t/year at 500 t biomass, not a recommended quota."
+    },
+    {
+      "period": 50,
+      "explanation": "Marine stocks cross territorial boundaries and exclusive economic zones; national management and international arrangements can address mobile stocks and shared fishing effort. Effective governance requires monitoring, allocation, compliance and attention to ecosystem effects. Marine mammal harvesting raises additional ethical questions about welfare, conservation, cultural rights and livelihoods. Use the actual legal instrument and species status rather than assuming uniform law.",
+      "question": "Why can a national catch limit be insufficient for migratory fish?",
+      "answer": "Fishing outside the regulating jurisdiction may continue; shared monitoring and coordinated limits reduce displacement of effort."
+    },
+    {
+      "period": 51,
+      "explanation": "Organic pollution directly supplies decomposable matter. Nutrient pollution can stimulate algal growth; later decomposition increases oxygen demand, potentially causing hypoxia when replenishment is insufficient. Some blooms produce toxins, but bloom toxicity and hypoxia are distinct. Water residence time, temperature and stratification influence outcomes.",
+      "question": "Explain why a bloom can cause low DO after it dies.",
+      "answer": "Microbial decomposition consumes oxygen; consumption may exceed replenishment."
+    },
+    {
+      "period": 52,
+      "explanation": "Primary sewage treatment removes settleable solids and suspended material. Secondary biological treatment uses microbial processes to reduce biodegradable organic matter, followed by separation. Additional treatment may target nutrients, pathogens or contaminants depending on design and discharge requirements. Compare performance using influent and effluent values, not simply the number of treatment stages.",
+      "question": "Why might secondary treatment reduce BOD but not all nutrient or pathogen risks?",
+      "answer": "Biodegradable organic matter is reduced, while specific nutrient removal and disinfection may require additional processes."
+    },
+    {
+      "period": 53,
+      "explanation": "BOD measures standardised oxygen demand, not DO concentration. Valid undiluted BOD₅ equals initial minus final DO after five days in darkness at 20°C. Dilution/blank corrections follow approved protocols. Biotic indices combine taxa using a specified locally suitable method and integrate conditions over time.",
+      "question": "DO 9 to 4 mg/L; BOD and assumption?",
+      "answer": "5 mg/L; valid undiluted sample with sufficient residual oxygen."
+    },
+    {
+      "period": 54,
+      "explanation": "A water-quality index aggregates selected measurements after converting them to comparable scores. Weighting reflects index design and missing data must follow a stated rule. Raw concentrations of nitrate, DO and pH cannot be averaged. A favourable composite may conceal an individual exceedance; drinking water requires relevant standards and microbiological checks.",
+      "question": "Scores 80 and 50; weights 2 and 1. Find illustrative WQI.",
+      "answer": "70 under weighted mean; this is not a named standard or safety decision."
+    },
+    {
+      "period": 55,
+      "explanation": "Transboundary pollution occurs when sources and impacts span jurisdictions through water, air or trade-related pathways. A receiving jurisdiction may have limited power over an upstream source. Shared measurements, common rules, reporting, dispute resolution and financial support can improve management. Responsibility, enforcement and unequal negotiating power complicate agreements.",
+      "question": "Explain why cross-border water pollution requires cooperation.",
+      "answer": "Downstream harm may originate beyond domestic authority; shared standards and evidence can coordinate source control and accountability."
+    },
+    {
+      "period": 56,
+      "explanation": "International environmental agreements vary in legal obligations, membership, reporting and compliance mechanisms. Signature, ratification, entry into force and domestic implementation are different stages; a commitment does not prove action. Institutions can coordinate science, funding, monitoring and dispute resolution. Evaluate a named agreement with dates, obligations, implementation and ecological outcomes.",
+      "question": "Why might two parties to the same convention have different results?",
+      "answer": "Capacity, financing, domestic law, compliance and initial environmental conditions differ."
+    },
+    {
+      "period": 57,
+      "explanation": "Environmental courts and other remedies can clarify obligations, stop unlawful actions or address harm where jurisdiction and legal requirements allow. Compensation addresses losses but may not restore non-substitutable ecosystem functions. Te Awa Tupua illustrates a jurisdiction-specific legal-person framework for a river with representation arrangements. Outcomes depend on institutions, duties, resources and remedies.",
+      "question": "Why is legal personhood not equivalent to declaring a river free from pollution?",
+      "answer": "It establishes legal status and representation; actual environmental outcomes depend on implementation, existing powers, funding and enforcement."
+    },
+    {
+      "period": 58,
+      "explanation": "Common-pool resources have subtractable use and costly exclusion. Individual users may gain from harvesting before others, while shared depletion costs create collective-action problems. Community-defined rules, monitoring, sanctions, participation and conflict resolution can align individual incentives with regeneration. Neither privatisation nor state regulation is universally sufficient; institutional context matters.",
+      "question": "Propose a rule for a shared fishery and explain why it might work.",
+      "answer": "Agree monitored effort or catch limits and sanctions; credible participation and fair allocation can reduce incentives to overharvest."
+    },
+    {
+      "period": 59,
+      "explanation": "Soil development depends on parent material, climate, organisms, topography and time. Weathering releases mineral components, organic inputs form humus and water transports materials between horizons. Soil horizons reflect development and local conditions; not all soils have every horizon. Texture and profile are different descriptions.",
+      "question": "Explain why two soils on similar parent material can differ.",
+      "answer": "Climate, drainage, organisms, slope and time affect weathering, organic accumulation and leaching."
+    },
+    {
+      "period": 60,
+      "explanation": "Clay and organic matter often have charged surfaces retaining exchangeable cations. CEC measures capacity to retain positive ions. Texture is sand/silt/clay proportion, structure aggregation. Mineralogy, organic matter, pH and compaction influence aeration, nutrient retention and infiltration.",
+      "question": "Compare equal-clay soils with differing organic matter.",
+      "answer": "CEC and infiltration may differ; measure rather than infer from texture."
+    },
+    {
+      "period": 61,
+      "explanation": "Soil comparison needs comparable depth, parent material, slope, weather and management. Texture, structure, moisture, pH, organic matter, bulk density and infiltration describe different properties. Sample independent locations, record measurement uncertainty and use calibrated instruments. Infiltration can be affected by initial moisture and macropores; do not infer soil health from one variable.",
+      "question": "A 100 cm³ dry core weighs 125 g. Calculate bulk density.",
+      "answer": "1.25 g/cm³. Compare cores at matched depths and consider compaction and texture."
+    },
+    {
+      "period": 62,
+      "explanation": "Carbon concentration is a mass fraction. Stock requires dry bulk density, depth and coarse-fragment correction if applicable. Multiply Mg/m³ × depth × C fraction × 10,000 for Mg C/ha. Loss on ignition does not directly measure carbon.",
+      "question": "1.2 Mg/m³, depth 0.1 m, carbon 2%, no coarse fragments.",
+      "answer": "24 Mg C/ha."
+    },
+    {
+      "period": 63,
+      "explanation": "Comparing farms in the same biome reduces some climatic variation but soil, topography, crop choice, management and resources can still differ. Regenerative practices and permaculture may use diversity, cover and nutrient cycling to reduce losses and support ecological processes. Assess yield, input use, soil indicators, biodiversity, labour and income over suitable periods; avoid assuming a management label predicts success.",
+      "question": "Design a fair comparison of two agricultural systems.",
+      "answer": "Match crop, soil and climate where feasible; measure yield per area, runoff, soil cover, input and costs over multiple seasons."
+    },
+    {
+      "period": 64,
+      "explanation": "Regenerative agricultural practices may improve soil cover, biological activity and nutrient retention through rotations, reduced disturbance or cover crops. Controlled-environment cultivation can recirculate water and manage growing conditions but may require significant electricity and infrastructure. Evaluate output per resource, biodiversity, costs, climate and system boundary.",
+      "question": "Compare greenhouse water recycling and outdoor rainfed production.",
+      "answer": "Water savings may coexist with energy and material costs; compare per unit output and local scarcity."
+    },
+    {
+      "period": 65,
+      "explanation": "Food impacts arise across feed, land conversion, fertiliser, water, processing, storage, transport and waste. Food miles measure transport distance, not full lifecycle effects. Dietary transitions also involve nutrition, culture, affordability and livelihoods. Use comparable functional units and supply-chain boundaries.",
+      "question": "Why might imported seasonal food have lower impact than locally heated greenhouse produce?",
+      "answer": "Production energy and method can outweigh transport; actual lifecycle evidence is needed."
+    },
+    {
+      "period": 66,
+      "explanation": "Food availability concerns supply, access concerns affordability and distribution, utilisation concerns diet quality and health, and stability concerns reliability through time. Adequate national calories do not guarantee household nutrition. Malnutrition includes deficiencies and imbalances, not only hunger. Storage, waste, trade, income, conflict, health and policy interact. Evaluate interventions with nutritional and social outcomes.",
+      "question": "Explain how malnutrition can persist despite sufficient national output.",
+      "answer": "Unequal access, poverty, poor diet diversity, sanitation or unstable distribution can prevent adequate nutrition."
+    },
+    {
+      "period": 67,
+      "explanation": "Natural capital describes environmental stocks that generate benefits over time. Ecosystem-service accounts can record physical quantities and monetary estimates; replacement costs, revealed preferences and stated preferences use different assumptions. Non-use values may include existence or bequest value. Monetary aggregation can omit rights, intrinsic value or ecological thresholds; avoid double counting intermediate and final services.",
+      "question": "Why might market land price understate a wetland’s social value?",
+      "answer": "Flood regulation, habitat, recreation and non-use benefits may be unpriced; monetary estimates still have uncertainty and distributional limitations."
+    },
+    {
+      "period": 68,
+      "explanation": "Gravity retains the atmosphere; pressure declines with altitude as overlying air mass decreases. Environmental lapse rate describes observed air temperature with height. A parcel’s adiabatic temperature change is a different concept; inversions can suppress vertical mixing. Compare profile measurements with height and weather conditions.",
+      "question": "24°C at 0 m, 18°C at 1000 m. Environmental decline?",
+      "answer": "6°C/km for this observed profile."
+    },
+    {
+      "period": 69,
+      "explanation": "Eccentricity changes orbit shape, obliquity axial tilt, and precession orientation. They redistribute insolation by season and latitude over long timescales; feedbacks amplify response. Modern attribution requires measured forcings and observations.",
+      "question": "Why not attribute current warming to orbital change alone?",
+      "answer": "Timescale and observed patterns differ; evaluate greenhouse forcing and other drivers."
+    },
+    {
+      "period": 70,
+      "explanation": "Oxygenic photosynthesis releases O₂; early oxygen reacted with reduced materials and atmospheric accumulation occurred as sources exceeded sinks. Rising oxygen enabled expanded aerobic metabolism and ozone formation, which affects ultraviolet exposure. Atmospheric composition evolves through biological, geological and chemical interactions over time.",
+      "question": "Explain why oxygen did not immediately accumulate when photosynthesis began.",
+      "answer": "Reduced materials and other sinks consumed oxygen before net accumulation."
+    },
+    {
+      "period": 71,
+      "explanation": "Direct observations include instrument records of temperature, atmospheric composition and ocean conditions. Proxies such as ice-core isotopes, tree rings and sediments infer past conditions from relationships requiring calibration and dating. Different records have distinct spatial and temporal coverage. Combining independent evidence strengthens attribution and reconstruction; a short local trend cannot by itself establish global change.",
+      "question": "Explain why instrumental and proxy records are complementary.",
+      "answer": "Instruments measure recent conditions directly; proxies extend past context with calibration and dating uncertainties."
+    },
+    {
+      "period": 72,
+      "explanation": "Models numerically represent physical interactions. Hindcasts assess historical performance using historical forcings, not guarantee future precision. Scenarios differ in socioeconomic and emission assumptions; ensembles characterise structural, initial-condition and scenario uncertainty.",
+      "question": "Distinguish projection from inevitable prediction.",
+      "answer": "Projection is conditional on assumptions."
+    },
+    {
+      "period": 73,
+      "explanation": "Reinforcing feedback amplifies a perturbation. Tipping elements may shift strongly or self-sustain after thresholds; cascades describe potential interactions. Ice loss lowers albedo; permafrost thaw may release GHGs. Threshold, timing and reversibility remain uncertain.",
+      "question": "Why does ice–albedo feedback not establish a tipping date?",
+      "answer": "Mechanism alone does not determine threshold, time or competing processes."
+    },
+    {
+      "period": 74,
+      "explanation": "Climate responsibility can be assessed through cumulative, current, territorial, consumption-based or per-capita emissions; each answers a different question. Vulnerability depends on exposure, sensitivity and adaptive capacity. Historical emissions help assess contributions to warming, but financing decisions may also consider capabilities and needs. Compare explicit fairness principles and matched data.",
+      "question": "Why might a highly exposed country have low historical responsibility?",
+      "answer": "It may have contributed little cumulative emissions yet face hazards and limited adaptive capacity; responsibility and vulnerability are distinct."
+    },
+    {
+      "period": 75,
+      "explanation": "Climate policy operates through standards, taxes, emissions trading, finance, infrastructure, information and international cooperation. The Paris Agreement relies on nationally determined contributions and transparency processes; domestic implementation and investment affect actual reductions. Compare policy coverage, enforcement, distributional outcomes and measured emissions, not target announcements alone.",
+      "question": "Compare a carbon price with an efficiency standard.",
+      "answer": "Pricing changes the marginal cost of emissions; a standard sets a minimum requirement. Both depend on design, enforcement and feasible alternatives."
+    },
+    {
+      "period": 76,
+      "explanation": "Emissions scenarios describe alternative futures under specified demographic, technological, economic and policy assumptions. Climate projections are model outcomes conditional on those pathways. Compare like variables, baseline periods and uncertainty ranges; scenario labels are not probabilities of occurrence. Differences between near-term and long-term trajectories reflect emissions and system response.",
+      "question": "Why can two credible projections differ for 2100?",
+      "answer": "They may use different emissions pathways, model structures or assumptions. Conditional projections are not incompatible forecasts of a fixed future."
+    },
+    {
+      "period": 77,
+      "explanation": "Mitigation changes greenhouse-gas sources or sinks through efficiency, demand changes, electrification, low-carbon generation, land management or removal. Technology performance must be assessed across lifecycle boundaries and implementation constraints. Electricity mix, infrastructure, cost, behaviour and rebound influence realised savings. Avoid treating avoided emissions and carbon removal as identical.",
+      "question": "Why might electrifying buses reduce local emissions but yield different global climate benefits in different grids?",
+      "answer": "Direct combustion emissions decline; electricity generation and vehicle production determine lifecycle changes."
+    },
+    {
+      "period": 78,
+      "explanation": "Carbon dioxide removal aims to reduce atmospheric CO₂ through net durable removal. Solar radiation modification aims to alter absorbed solar energy without directly lowering atmospheric carbon concentration. It therefore does not directly address ocean acidification, and introduces governance, uneven impact and termination risks. Compare these with emissions mitigation.",
+      "question": "Distinguish carbon removal and solar modification in a system diagram.",
+      "answer": "CDR intervenes in carbon stocks/flows; SRM intervenes in incoming/reflected energy."
+    },
+    {
+      "period": 79,
+      "explanation": "Climate mitigation has collective benefits while costs and incentives may differ across households, companies and countries. Free-riding, limited finance and institutional trust can affect participation. Stakeholders have different values and capacities; a just transition considers affordability, employment, recognition and procedural fairness. Compare measures for ecological effectiveness and distribution.",
+      "question": "Suggest a policy addressing household concerns about a carbon charge.",
+      "answer": "Return revenue or provide targeted support and affordable low-carbon alternatives; retain incentives while reducing unequal burdens."
+    },
+    {
+      "period": 80,
+      "explanation": "O₂ + UV → 2O; O + O₂ + M → O₃ + M (M transfers energy). O₃ + UV → O₂ + O. Catalytic cycle: Cl + O₃ → ClO + O₂; ClO + O → Cl + O₂. Net O₃ + O → 2O₂. Chlorine is regenerated; bromine also contributes.",
+      "question": "Cancel intermediates.",
+      "answer": "Cl and ClO cancel; O₃ + O → 2O₂."
+    },
+    {
+      "period": 81,
+      "explanation": "The polar stratospheric vortex limits mixing during winter. Very low temperatures permit polar stratospheric clouds on whose surfaces relatively inactive chlorine reservoirs can be converted into reactive forms. Returning sunlight initiates reactions and rapid catalytic ozone loss; bromine contributes too. Temperature, circulation and halogen abundance explain seasonal and regional variation.",
+      "question": "Why is Antarctic ozone depletion especially severe in spring?",
+      "answer": "Winter cold activates halogens on cloud surfaces; spring sunlight initiates catalytic destruction in relatively isolated air."
+    },
+    {
+      "period": 82,
+      "explanation": "Ozone-depletion and global warming potentials differ. CFCs contain chlorine that can reach stratosphere; HFCs generally lack chlorine/bromine but some have high climate forcing. Kigali addresses HFC phasedown. Cooling decisions require leakage, efficiency, safety and lifecycle emissions.",
+      "question": "Why not focus solely on refrigerant change?",
+      "answer": "Indirect electricity emissions and safety also matter."
+    },
+    {
+      "period": 83,
+      "explanation": "Legal instruments set enforceable restrictions, rights or liability; economic instruments change costs and benefits. Standards may protect thresholds where damage is difficult to price, while a tax or trading system can provide flexibility. Neither instrument works without adequate monitoring and governance. Compare ecological outcomes, distributional burdens, administrative capacity and uncertainty.",
+      "question": "Evaluate combining a discharge limit with a pollution charge.",
+      "answer": "A limit protects against excessive discharge while a charge incentivises reductions below it; calibration and compliance remain necessary."
+    },
+    {
+      "period": 84,
+      "explanation": "GDP aggregates monetary value added, not all welfare or environmental impacts. Supply and demand models explain how changes in costs, prices and preferences affect quantities; externalities can separate private from social costs. Taxes, subsidies, permits or standards can change behaviour, but effects depend on elasticity, information and enforcement. Use physical environmental indicators alongside economic measures.",
+      "question": "How can a pollution tax change a supply curve in a simple model?",
+      "answer": "Raising marginal private production cost shifts supply upward, generally raising price and reducing quantity, all else equal."
+    },
+    {
+      "period": 85,
+      "explanation": "Environmental justice includes distribution of environmental benefits and burdens, meaningful participation and recognition of affected groups. Intergenerational responsibility considers impacts on future people and ecosystems, including persistent pollution, resource depletion and irreversible loss. Fairness can conflict with short-term economic returns; evaluate alternatives with long-term outcomes and affected stakeholders.",
+      "question": "Why is equal access to consultation not sufficient to guarantee justice?",
+      "answer": "Different groups may face unequal exposure, resources, recognition and ability to influence decisions; outcomes and remedies also matter."
+    },
+    {
+      "period": 86,
+      "explanation": "Natural-capital policies include protected areas, regulation, environmental taxes, subsidy reform and payments for ecosystem services. Their mechanisms differ: limits restrict activities while incentives change private benefits or costs. Payment schemes require clear outcomes, additionality, verification, permanence and equitable tenure arrangements. Use physical ecological measures alongside economic costs and benefits.",
+      "question": "Why might a payment scheme fail even if all participants receive payment?",
+      "answer": "Actions may have happened anyway, outcomes may be unverified, or pressure may shift outside the scheme."
+    },
+    {
+      "period": 87,
+      "explanation": "The Sustainable Development Goals connect social, economic and environmental priorities. Resource policy can create synergies, such as efficiency improving affordability and reducing extraction, or trade-offs, such as mineral demand for energy technologies. Evaluate specific indicators, baselines, distribution and lifecycle boundaries; progress on one target does not certify the whole system.",
+      "question": "Give a possible SDG trade-off from renewable-energy expansion.",
+      "answer": "Clean energy access may improve while mining pressures water, habitat or labour conditions; safeguards and monitoring are necessary."
+    },
+    {
+      "period": 88,
+      "explanation": "Environmental impact assessment uses baseline evidence, alternatives, predicted impacts, mitigation and monitoring to inform decisions before or during development approval. The mitigation hierarchy emphasises avoiding, minimising and restoring impacts before considering compensation where appropriate. Models and expert judgement have uncertainties; cumulative effects and affected groups should be considered. Approval is not proof of zero impact.",
+      "question": "Why is baseline data essential for EIA?",
+      "answer": "It establishes existing conditions and variability, helping predict changes and compare post-development monitoring against a reference."
+    },
+    {
+      "period": 89,
+      "explanation": "Public participation can reveal local conditions, cultural values, distributional impacts and alternative designs not captured by initial studies. Effective consultation needs accessible information, sufficient time, representation and a transparent response to comments. Formal participation is not automatically meaningful influence. Compare actual legal procedures and documented decisions.",
+      "question": "Explain one way early consultation can improve environmental outcomes.",
+      "answer": "It can identify sensitive habitat or community uses before design is fixed, enabling avoidance or alternative routing."
+    },
+    {
+      "period": 90,
+      "explanation": "Renewability concerns the ability of a stock to regenerate over relevant timescales; sustainability depends on extraction, regeneration, ecological functions and uncertainty. If removals exceed replenishment the stock declines, but even apparently balanced harvest can harm age structure, habitat or biodiversity. Monitoring, buffers and adaptive management help account for variability.",
+      "question": "Forest growth 20 units/year, harvest 30. Calculate net annual change.",
+      "answer": "−10 units/year in the simplified balance. Other losses and ecological thresholds are not included."
+    },
+    {
+      "period": 91,
+      "explanation": "Resource security depends on availability, affordability, access and supply reliability. Concentrated suppliers, infrastructure disruptions and geopolitics create exposure; diversification, reuse, substitution and demand reduction can reduce some risks. Diversification may shift environmental burdens or leave shared hazards unchanged.",
+      "question": "Evaluate relying on several suppliers instead of one.",
+      "answer": "Reduces concentration risk, but cost, common disruptions, quality and environmental impacts remain."
+    },
+    {
+      "period": 92,
+      "explanation": "A geological resource is broader than an economically and technically recoverable reserve. Reserve estimates can rise through exploration, price change, technology or reclassification even during extraction; this does not create new geological material. Energy security depends on affordability, accessibility, infrastructure and reliability, not only reserve volume. Compare energy efficiency, diversified supply and substitution.",
+      "question": "Explain why rising reported reserves can coexist with depletion.",
+      "answer": "Existing resources may become economically recoverable while extraction reduces the total geological stock."
+    },
+    {
+      "period": 93,
+      "explanation": "Nuclear fission generates heat for electricity without direct combustion during operation. Lifecycle impacts include mining, fuel preparation, construction, decommissioning and waste. Continuous output can support low-carbon supply, but cost, build time, safety, waste management and grid fit matter. Compare alternatives in a named context rather than treating nuclear as impact-free.",
+      "question": "Explain why low operational CO₂ does not mean zero lifecycle emissions.",
+      "answer": "Fuel cycle, construction and decommissioning have upstream energy and material requirements."
+    },
+    {
+      "period": 94,
+      "explanation": "Battery storage shifts electrical energy over time and incurs conversion losses. It can help manage variability, but duration, power capacity, degradation and grid conditions matter. Mining and refining materials create environmental and social impacts; recycling and alternative chemistries may reduce dependence. Distinguish power (rate) from energy capacity.",
+      "question": "Why is storage not an energy source?",
+      "answer": "It stores previously generated energy and loses some through conversion; supply must come from another source."
+    },
+    {
+      "period": 95,
+      "explanation": "Energy decisions should compare lifecycle emissions, reliability, affordability, resource supply, infrastructure, safety, waste, land and distribution. Renewables vary geographically and temporally; storage and demand management can support balancing, while nuclear generation offers low operational emissions with fuel-cycle and long-term constraints. No technology is universally optimal; use a portfolio and local evidence.",
+      "question": "Why might a region combine renewable generation, storage and demand management?",
+      "answer": "They address complementary variability and demand problems, subject to cost, duration, losses and grid conditions."
+    },
+    {
+      "period": 96,
+      "explanation": "Relative decoupling: impact grows more slowly than GDP; absolute: impact falls during GDP growth. Match boundaries and periods. Territorial accounts locate emissions at production; consumption accounts attribute embodied emissions to demand. Outsourcing and rebound complicate conclusions.",
+      "question": "GDP +20%, territorial −5%, consumption +3%. Classify.",
+      "answer": "Territorial absolute; consumption relative; no proof of overall sustainability."
+    },
+    {
+      "period": 97,
+      "explanation": "Environmental economics often uses valuation and incentives to improve decisions where environmental effects are unpriced. Ecological economics emphasises the economy’s dependence on finite biophysical systems, scale and potentially non-substitutable natural capital. Monetary estimates may make benefits visible but cannot alone guarantee ecological thresholds or justice. Compare physical accounts, ecosystem function, social outcomes and valuation assumptions.",
+      "question": "Explain why pricing an ecosystem service does not guarantee sustainability.",
+      "answer": "Prices may omit thresholds, rights, uncertainty and non-substitutable functions; management also needs ecological limits and monitoring."
+    },
+    {
+      "period": 98,
+      "explanation": "An appeal to nature treats naturalness as sufficient evidence that an action is morally desirable. This inference is unreliable: natural processes may harm and designed interventions may benefit. Ethical conclusions require justified values, evidence and consideration of consequences, duties or virtues. Evaluate the particular intervention, alternatives and affected entities rather than a natural/artificial label.",
+      "question": "Why does an artificial wetland restoration not become unethical simply because it is artificial?",
+      "answer": "Ethical evaluation depends on outcomes, rights, responsibilities and evidence, not naturalness alone."
+    },
+    {
+      "period": 99,
+      "explanation": "Circular economy seeks to reduce waste and preserve material value through design, repair, reuse and recovery. Doughnut models combine social foundations with ecological ceilings. Degrowth proposals emphasise reducing excessive throughput while protecting wellbeing and equity. Efficiency or recycling alone does not guarantee absolute reductions due to rebound and scale.",
+      "question": "Compare circular strategies and degrowth.",
+      "answer": "Circular redesign can reduce virgin demand; degrowth focuses on reducing excessive aggregate throughput and equitable social outcomes."
+    },
+    {
+      "period": 100,
+      "explanation": "Population projections combine assumptions about fertility, mortality and migration with age structure. More people can increase aggregate resource demand, but per-capita consumption, technology, distribution and governance determine actual environmental pressure. Projection ranges should be compared with planning horizons and uncertainty; demographic change alone is not a complete explanation of sustainability.",
+      "question": "Why can a smaller affluent population create greater pressure than a larger low-consuming one?",
+      "answer": "Per-capita resource use and production impacts differ; population size is only one part of total demand."
+    },
+    {
+      "period": 101,
+      "explanation": "Age dependency ratio = (0–14 + 65+)/15–64 × 100. It measures age structure, not employment. Large cohorts entering reproductive ages can sustain many births despite lower fertility; migration and mortality also change age structure.",
+      "question": "25 young, 60 working-age, 15 older. Ratio?",
+      "answer": "66.7 per 100 working-age people."
+    },
+    {
+      "period": 102,
+      "explanation": "Environmental migration can be temporary or permanent, voluntary or constrained, internal or international. Climate hazards interact with income, livelihood, networks, conflict and policy. Some households relocate, others adapt locally, and others lack resources to move. Attribution requires evidence of multiple drivers and exposure; avoid assuming every displaced person moves solely because of climate change.",
+      "question": "Explain why households exposed to the same flood may respond differently.",
+      "answer": "Resources, housing tenure, insurance, employment, networks and vulnerability differ; some can relocate while others remain or adapt."
+    },
+    {
+      "period": 103,
+      "explanation": "Compact urban form and mixed land use may reduce trip distances and support public transport. Outcomes depend on housing affordability, transit, green space, heat, infrastructure and social mix. Distinguish per-capita savings from total city impacts and avoid displacement through inclusive planning.",
+      "question": "Why might high density not automatically produce sustainability?",
+      "answer": "Poor design can increase heat, congestion and housing exclusion; total resource use and access matter."
+    },
+    {
+      "period": 104,
+      "explanation": "Green architecture and circular buildings reduce resource demand through passive design, insulation, repairability and component reuse. Compare embodied and operational impacts over a defined lifecycle; a material change can shift rather than eliminate burdens. Doughnut thinking adds social access and ecological ceilings.",
+      "question": "Explain a trade-off when replacing a building with an efficient one.",
+      "answer": "Operational energy may fall while demolition and construction increase embodied material and emissions; compare lifecycle."
+    },
+    {
+      "period": 105,
+      "explanation": "NO₂ absorbs sunlight producing NO and atomic oxygen, which can form O₃. NO also consumes O₃. VOC-derived radicals can convert NO to NO₂ without consuming ozone, allowing net production. Response to controls depends on precursor ratios, weather and transport.",
+      "question": "Why does NOₓ control not guarantee proportional ozone decline?",
+      "answer": "Nonlinear VOC–NOₓ chemistry, NO titration, sunlight and regional transport."
+    },
+    {
+      "period": 106,
+      "explanation": "A temperature inversion has warmer air above cooler surface air, suppressing vertical mixing under stable conditions. Weak winds and enclosed topography can concentrate pollutants. Sunlight and precursor chemistry influence secondary ozone production; not every high-pollution episode is a photochemical smog event.",
+      "question": "Why may a valley experience elevated pollution on a calm morning?",
+      "answer": "Reduced vertical and horizontal dispersion allows emissions to accumulate near the surface."
+    },
+    {
+      "period": 107,
+      "explanation": "Tropospheric ozone can irritate respiratory systems and affect susceptible people; it can also damage vegetation and reduce crop productivity. Social costs include healthcare, lost work and crop losses, while distribution depends on exposure, occupation, age, health and access to services. Concentration data alone do not measure exposure or full damage. Consider prevention and targeted protection.",
+      "question": "Why can two communities with equal ambient ozone have different health burdens?",
+      "answer": "Outdoor activity, health vulnerability, housing and access to healthcare differ, changing exposure and consequences."
+    },
+    {
+      "period": 108,
+      "explanation": "Integrated HL evaluation combines scientific mechanisms and evidence with relevant legal, economic and ethical lenses. Law tests enforceable obligations, jurisdiction and remedies; economics analyses incentives, costs and distribution; ethics examines standing, duties, welfare and justice. Lenses may overlap but should answer distinct parts of an argument. A justified judgement identifies criteria, limitations and conditions for action rather than listing perspectives.",
+      "question": "Evaluate a proposed coastal development using all three lenses without repeating the same argument.",
+      "answer": "Law: permit duties and enforcement; economics: external habitat and livelihood costs; ethics: rights, intrinsic value and distribution. Compare alternatives and give a conditional judgement."
+    }
+  ],
+  "labExtras": {
+    "primary": {
+      "technician": "Pilot temperature and interval; calibrate DO probes; prepare matched independent replicates and timed endpoint.",
+      "analysis": "Calculate each replicate rate first. Summarise group means, SD and n; paired comparison only for genuine matched pairs.",
+      "ia": "Investigate measured light intensity while controlling temperature."
+    },
+    "secondary": {
+      "technician": "Check archived approved data units, time basis, definitions and measured losses; separate ethics approval for live work.",
+      "analysis": "Calculate GSP, NSP and assimilation efficiency per sample; compare variability; negative net production may reflect reserve loss or inconsistent data.",
+      "ia": "Compare existing consumer budgets under defined comparable conditions."
+    },
+    "bod": {
+      "technician": "Reserve dark 20°C incubation and day-five endpoint; select low-risk water, confirm SOP, calibrations, blanks and dilution criteria. No sewage.",
+      "analysis": "Calculate valid replicate BOD, report rejected readings and reasons, mean and variability. Compare same method only.",
+      "ia": "Compare safe approved water categories or authentic BOD records."
+    },
+    "biotic": {
+      "technician": "Obtain locally suitable named index and keys; check permissions, weather, site safety and non-destructive return.",
+      "analysis": "Apply actual published scores; compare habitat and DO; independent reaches, not individual organisms, are site replicates.",
+      "ia": "Investigate stream gradient with comparable habitats."
+    },
+    "wqi": {
+      "technician": "Obtain named index, units, score curves and missing-data rules; calibrate tests and check reagent safety.",
+      "analysis": "Normalize, aggregate and test sensitivity to weights; inspect individual exceedances separately.",
+      "ia": "Compare WQI variation with land use using consistent method."
+    },
+    "soil": {
+      "technician": "Prepare known-volume cores, calibrated balance, labelled trays and approved oven; confirm permission and pilot ring.",
+      "analysis": "Calculate each density and infiltration rate; compare distributions and uncertainty; scatterplot association, not proof of causation.",
+      "ia": "Compare trampling or soil management with matched texture, slope and moisture."
+    }
+  }
+}
