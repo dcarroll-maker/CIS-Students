@@ -2122,6 +2122,268 @@
       "source": "https://arctic.noaa.gov/report-card/report-card-2025/executive-summary-2025/",
       "task": "Calculate the index change. Explain why a two-year comparison cannot establish the rate of long-term change.",
       "guidance": "−28 index points, or −28% relative to 2005. Interannual variability requires a longer comparable series."
+    },
+    {
+      "id": "hk-rail-growth-2026",
+      "title": "Hong Kong rail infrastructure growth",
+      "topics": [
+        "g-g",
+        "g-pop",
+        "g-power"
+      ],
+      "place": "Hong Kong SAR",
+      "coords": [
+        22.3,
+        114.17
+      ],
+      "date": "1979–2026; Transport and Logistics Bureau, November 2026",
+      "kind": "Reported indicators",
+      "unit": "Year of opening",
+      "rows": [
+        [
+          "First Kwun Tong passenger service",
+          1979
+        ],
+        [
+          "Island Line",
+          1985
+        ],
+        [
+          "Tuen Ma Line connection",
+          2021
+        ],
+        [
+          "East Rail cross-harbour extension",
+          2022
+        ]
+      ],
+      "evidence": "The November 2026 railway network overview reports about 271 km of routes. Initial passenger service began in 1979; later expansions included the 2021 Tuen Ma Line connection and 2022 East Rail cross-harbour extension.",
+      "reasoning": "Rail extensions connect residential and employment centres and can alter accessibility, commuting and development pressure around stations.",
+      "stakeholders": "Residents, MTR, property developers, businesses and transport authorities.",
+      "management": "Compare station catchments, affordable housing, accessibility and modal choice before and after extensions.",
+      "limit": "Opening dates are milestones, not comparable route lengths. Network length includes several service types and does not prove accessibility or causal land-value effects.",
+      "source": "https://www.tlb.gov.hk/eng/publications/transport/publications/railwaynetworkNov2026.html",
+      "task": "Construct a timeline; explain how a cross-harbour extension could change spatial interactions.",
+      "guidance": "The 43-year interval between first service and the East Rail extension illustrates long-term expansion. Direct connections may reduce transfers; compare actual travel times and passenger data."
+    },
+    {
+      "id": "hk-harbour-tolls",
+      "title": "Hong Kong cross-harbour congestion management",
+      "topics": [
+        "g-g",
+        "g-res"
+      ],
+      "place": "Hong Kong harbour crossings",
+      "coords": [
+        22.3,
+        114.18
+      ],
+      "date": "Policy introduced 17 December 2023; TD toll-plan page accessed December 2026",
+      "kind": "Documented policy or process",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "Time-varying charges were introduced at the three road harbour crossings in December 2023 to manage peak demand and redistribute traffic.",
+      "reasoning": "Higher peak prices may encourage departure-time changes, alternative crossings or mode switching; elasticity and access to alternatives vary.",
+      "stakeholders": "Drivers, bus passengers, commercial operators, residents and transport authorities.",
+      "management": "Compare pre/post vehicle flows by crossing and time slot, queue length and public transport usage.",
+      "limit": "A stated policy aim is not measured effectiveness; account for seasonality, road changes and other transport policies.",
+      "source": "https://www.td.gov.hk/en/transport_in_hong_kong/tunnels_and_bridges_n/tvt/index.html",
+      "task": "Design a before/after comparison that could assess whether congestion was displaced.",
+      "guidance": "Use equivalent weekdays and time windows for all three tunnels, examine total flows and travel times, and compare with public transport changes."
+    },
+    {
+      "id": "hk-rainfall-2025",
+      "title": "Hong Kong rainfall variability in 2025",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "g-g"
+      ],
+      "place": "Hong Kong Observatory",
+      "coords": [
+        22.302,
+        114.174
+      ],
+      "date": "2025 observations; HKO annual review, January 2026",
+      "kind": "Reported indicators",
+      "unit": "mm annual rainfall",
+      "rows": [
+        [
+          "1991–2020 normal",
+          2431.2
+        ],
+        [
+          "2025 annual total",
+          2558.7
+        ]
+      ],
+      "evidence": "HKO reports 2,558.7 mm in 2025 against a 2,431.2 mm climatological normal. Only 444.4 mm fell in the first half of 2025; heavy rain occurred later in the year.",
+      "reasoning": "Seasonal concentration changes water storage and drainage pressures. Short intense events can cause surface flooding even if annual totals are near normal.",
+      "stakeholders": "Households, drainage authorities, transport operators and water managers.",
+      "management": "Assess storage, drainage capacity, warnings and land-use adaptation; compare event intensity and annual totals separately.",
+      "limit": "A single year against a normal cannot establish a trend or attribute individual events to climate change.",
+      "source": "https://www.hko.gov.hk/en/wxinfo/pastwx/2025/ywx2025.htm",
+      "task": "Calculate the rainfall anomaly in mm and percent.",
+      "guidance": "127.5 mm; about 5.24% above normal. The annual sum conceals seasonal distribution."
+    },
+    {
+      "id": "hk-mangroves-2026",
+      "title": "Hong Kong mangrove conservation and distribution",
+      "topics": [
+        "g-b",
+        "g-a",
+        "g-g"
+      ],
+      "place": "Hong Kong SAR; Mai Po and Inner Deep Bay",
+      "coords": [
+        22.49,
+        114.03
+      ],
+      "date": "AFCD distribution page accessed December 2026; survey date not stated here",
+      "kind": "Reported indicators",
+      "unit": "hectares",
+      "rows": [
+        [
+          "Approximate territory-wide mangrove area",
+          624
+        ]
+      ],
+      "evidence": "AFCD describes approximately 70 mangrove stands occupying around 624 hectares in Hong Kong. Mai Po Inner Deep Bay contains mangrove habitats alongside other wetland types.",
+      "reasoning": "Mangrove roots trap sediment and provide habitat; tidal exchange, sediment supply and water quality influence distribution. Coastal development can alter these conditions.",
+      "stakeholders": "AFCD, conservation organisations, fishpond operators, residents and developers.",
+      "management": "Compare habitat zoning, access controls, water-quality monitoring and retention of tidal connections.",
+      "limit": "Total area is not an indicator of ecological condition or change over time; the reported inventory needs comparable repeated surveys.",
+      "source": "https://www.afcd.gov.hk/english/conservation/con_wet/con_wet_man/con_wet_man_dis/con_wet_man_dis.html",
+      "task": "Convert 624 hectares into square kilometres; propose two condition indicators.",
+      "guidance": "6.24 km²; monitor native species composition, recruitment, sediment accretion or water quality.",
+      "secondary": "https://www.afcd.gov.hk/english/conservation/con_wet/con_wet_look/con_wet_look_gen/con_wet_look_gen.html"
+    },
+    {
+      "id": "ghana-malaria-vaccine",
+      "title": "Ghana malaria and vaccine implementation",
+      "topics": [
+        "g-f",
+        "g-dev"
+      ],
+      "place": "Ghana",
+      "coords": [
+        7.95,
+        -1.02
+      ],
+      "date": "Pilot programme started in 2019; WHO implementation overview",
+      "kind": "Documented policy or process",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "Ghana, Kenya and Malawi introduced the RTS,S malaria vaccine in selected areas from 2019. WHO reports that the pilot began in Ghana on 30 April.",
+      "reasoning": "Mosquito-borne transmission varies with vector habitat, rainfall, housing and prevention. Immunisation complements bed nets, diagnosis and treatment rather than eliminating transmission alone.",
+      "stakeholders": "Health ministries, WHO, caregivers, community health workers and funders.",
+      "management": "Evaluate coverage, equitable access, disease incidence and complementary vector-control measures.",
+      "limit": "Introduction dates do not measure effectiveness or isolate the impact of vaccination; use comparable incidence and coverage data.",
+      "source": "https://www.who.int/news-room/questions-and-answers/item/malaria-vaccine-implementation-programme",
+      "task": "Explain why vaccine rollout alone may not eliminate malaria.",
+      "guidance": "Incomplete coverage, vector exposure, access to diagnosis and treatment, and variable transmission require integrated responses.",
+      "secondary": "https://www.who.int/initiatives/malaria-vaccine-implementation-programme"
+    },
+    {
+      "id": "yemen-cholera-2025",
+      "title": "Yemen cholera: a water-borne disease",
+      "topics": [
+        "g-f",
+        "g-dev",
+        "g-risk"
+      ],
+      "place": "Yemen",
+      "coords": [
+        15.35,
+        44.2
+      ],
+      "date": "2025 country-reported surveillance; WHO Weekly Epidemiological Record, 2026",
+      "kind": "Reported indicators",
+      "unit": "reported cases",
+      "rows": [
+        [
+          "Yemen",
+          93463
+        ]
+      ],
+      "evidence": "WHO's annual cholera report records 93,463 cases and 246 deaths in Yemen for 2025.",
+      "reasoning": "Faecal contamination of water or food transmits cholera; damaged water and sanitation infrastructure, displacement and limited healthcare may amplify risk. Local incidence and causes need disaggregated evidence.",
+      "stakeholders": "Households, water providers, health workers, humanitarian organisations and authorities.",
+      "management": "Compare safe water and sanitation, surveillance, oral vaccination, and timely treatment.",
+      "limit": "Reported cases depend on case definitions, testing and surveillance. National totals are not incidence rates or evidence of each local transmission pathway.",
+      "source": "https://www.who.int/publications/journals/weekly-epidemiological-record/wer101-38/",
+      "task": "Calculate reported case fatality percentage from the two figures.",
+      "guidance": "246/93,463 × 100 ≈0.263%; under-reporting and differences in surveillance can affect the ratio."
+    },
+    {
+      "id": "sudan-famine-2025",
+      "title": "Sudan: famine and humanitarian access",
+      "topics": [
+        "g-f",
+        "g-dev",
+        "g-risk"
+      ],
+      "place": "El Fasher and Kadugli, Sudan",
+      "coords": null,
+      "date": "September 2025 IPC analysis; UNICEF 2025 annual situation report",
+      "kind": "Documented policy or process",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "IPC classified El Fasher and Kadugli towns in Famine (Phase 5, with reasonable evidence) for September 2025. UNICEF reports treatment of over 612,000 children for severe acute malnutrition across Sudan during 2025.",
+      "reasoning": "Conflict, displacement, disrupted markets and restricted aid can undermine food access, stability and healthcare even when supplies exist elsewhere.",
+      "stakeholders": "Affected households, local responders, humanitarian agencies, authorities and donors.",
+      "management": "Assess safe humanitarian access, nutrition treatment, water and sanitation, market support and protection of livelihoods.",
+      "limit": "Classification is dated, spatially specific and not a claim about current conditions. Treatment figures describe reach, not causal effectiveness or all people in need.",
+      "source": "https://www.ipcinfo.org/ipcinfo-website/countries-in-focus-archive/issue-137/en/",
+      "task": "Explain two reasons famine can persist despite international assistance.",
+      "guidance": "Access barriers and insecurity may limit delivery; disrupted livelihoods and markets constrain households' ability to obtain food. Evaluate need, reach and outcomes separately.",
+      "secondary": "https://www.unicef.org/sudan/reports/unicef-sudan-humanitarian-situation-report-2025"
+    },
+    {
+      "id": "mekong-consultation",
+      "title": "Mekong hydropower and transboundary negotiation",
+      "topics": [
+        "g-a",
+        "g-res",
+        "g-power"
+      ],
+      "place": "Lower Mekong basin",
+      "coords": null,
+      "date": "1995 Mekong Agreement; MRC prior-consultation overview accessed December 2026",
+      "kind": "Documented policy or process",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "The MRC reports completed prior consultations for five mainstream hydropower proposals, including Xayaburi and Don Sahong. The 1995 agreement provides a procedure for joint review.",
+      "reasoning": "Upstream hydropower can generate electricity and revenue while altering flow timing, sediment and fish migration; effects cross political borders.",
+      "stakeholders": "Riparian governments, electricity producers, fishing communities, farmers and the Mekong River Commission.",
+      "management": "Compare prior consultation, shared monitoring, sediment and fish-passage measures, and negotiated operating regimes.",
+      "limit": "Completion of consultation does not mean all disputes are resolved or downstream effects avoided; distinguish project-specific evidence and regional procedure.",
+      "source": "https://www.mrcmekong.org/news_and_events_cat/pnpca-prior-consultations/",
+      "task": "Identify two cross-border externalities and one limitation of consultation.",
+      "guidance": "Sediment trapping and altered fish migration can affect downstream livelihoods; consultation seeks agreement but does not itself demonstrate enforceable outcomes."
+    },
+    {
+      "id": "unece-acid-pollution",
+      "title": "European transboundary air pollution and cooperation",
+      "topics": [
+        "g-risk",
+        "g-g",
+        "g-climate"
+      ],
+      "place": "UNECE region; Europe and North America",
+      "coords": null,
+      "date": "1979 Convention; UNECE achievements overview accessed December 2026",
+      "kind": "Documented policy or process",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "UNECE reports reductions of up to 86% for several harmful pollutant emissions since 1990 under the wider regional cooperation framework; lower sulphur deposition has benefited forest soils.",
+      "reasoning": "Sulphur and nitrogen compounds travel across borders and can contribute to acid deposition. Coordinated emission limits and monitoring address pollution that individual countries cannot fully control.",
+      "stakeholders": "Governments, energy producers, industry, scientists and affected communities.",
+      "management": "Evaluate protocols, common inventories, source controls and ecological monitoring.",
+      "limit": "Up to 86% is not a single uniform reduction across pollutants or countries. Technological and economic changes also matter; do not infer sole treaty causation.",
+      "source": "https://unece.org/environmental-policy/air/convention-and-its-achievements",
+      "task": "Explain why an international treaty is relevant to pollution in a country with limited domestic emissions.",
+      "guidance": "Atmospheric transport connects sources and receptors across borders; shared targets, monitoring and coordination can reduce imported deposition."
     }
   ]
 }
