@@ -136,7 +136,7 @@
         ]
       ],
       "task": "Choose a threshold for likely dense vegetation and calculate the proportion of selected cells. Explain ambiguity in interpreting low or negative NDVI.",
-      "guidance": "At NDVI > 0.4, five of 16 cells (31.25%) qualify. Water, bare soil, buildings, shadows and clouds can have low values. Thresholds depend on sensor, season, vegetation type and ground validation.",
+      "guidance": "At NDVI > 0.4, six of 16 cells (37.5%) qualify. Water, bare soil, buildings, shadows and clouds can have low values. Thresholds depend on sensor, season, vegetation type and ground validation.",
       "fieldwork": "Compare a dated true-colour Sentinel-2 scene with an NDVI product in EO Browser. Record acquisition date, cloud cover, resolution and coordinate extent; validate against independent imagery or safe observations."
     },
     {
