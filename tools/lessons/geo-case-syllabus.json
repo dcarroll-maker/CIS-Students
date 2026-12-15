@@ -602,6 +602,52 @@
       "statements": [
         "g-power-1-s2"
       ]
+    },
+    {
+      "id": "sahel-restoration-2026",
+      "statements": [
+        "g-c-4-s1",
+        "g-c-4-s4",
+        "g-res-3-s3"
+      ]
+    },
+    {
+      "id": "bangladesh-offgrid-solar",
+      "statements": [
+        "g-res-1-s5",
+        "g-climate-3-s2"
+      ]
+    },
+    {
+      "id": "singapore-water-loop",
+      "statements": [
+        "g-a-4-s1",
+        "g-a-3-s1",
+        "g-res-2-s1"
+      ]
+    },
+    {
+      "id": "morocco-noor-solar",
+      "statements": [
+        "g-c-4-s3",
+        "g-res-1-s5",
+        "g-climate-3-s2"
+      ]
+    },
+    {
+      "id": "venice-access-fee-2026",
+      "statements": [
+        "g-e-4-s1",
+        "g-e-4-s2"
+      ]
+    },
+    {
+      "id": "kenya-mobile-finance",
+      "statements": [
+        "g-power-3-s2",
+        "g-risk-1-s1",
+        "g-dev-1-s3"
+      ]
     }
   ]
 }
