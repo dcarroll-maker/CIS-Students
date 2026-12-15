@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "scope": "Review register based on existing catalogue paraphrases and the 2019 assessment guide. Candidate means relevant material, not certified completion; partial means more evidence is needed; gap means no suitable mapped profile.",
+  "scope": "Review register based on existing catalogue paraphrases and the 2019 assessment guide. Candidate means relevant material, not certified completion; partial means more evidence is needed; gap means no suitable mapped profile. Reference aliases reconciled where an equivalent source profile exists; candidate/partial status is not upgraded by link repair. Unresolved references remain visible for editorial review.",
   "records": [
     {
       "id": "g-a-2-req-1",
@@ -9,7 +9,7 @@
       "level": "SL/HL",
       "requirement": "Two contrasting detailed examples of drainage-basin flood mitigation",
       "links": [
-        "room-for-river",
+        "room-for-river-nl",
         "hk-happy-valley-storage"
       ],
       "status": "candidate",
@@ -23,7 +23,6 @@
       "requirement": "Detailed examples of agricultural water-quality issues and different stakeholders",
       "links": [
         "gulf-hypoxia-2026",
-        "gulf-hypoxia",
         "chesapeake-tmdl"
       ],
       "status": "partial",
@@ -115,8 +114,7 @@
       "requirement": "One coastal management decision-making case with actor perspectives",
       "links": [
         "sand-motor-delfland",
-        "medmerry-realignment",
-        "netherlands-sand-motor"
+        "medmerry-realignment"
       ],
       "status": "partial",
       "next": "Compare sediment nourishment and managed realignment, including agencies, landowners, recreation and conservation. Review decision records and independent outcomes."
@@ -221,7 +219,6 @@
       "links": [
         "sahel-restoration-2026",
         "loess-restoration",
-        "loess-plateau",
         "aral-water-balance"
       ],
       "status": "partial",
@@ -247,8 +244,7 @@
       "requirement": "Two earthquakes of similar magnitude with contrasting human impacts",
       "links": [
         "noto-2024",
-        "turkiye-earthquakes-2023",
-        "noto-earthquake"
+        "turkiye-earthquakes-2023"
       ],
       "status": "partial",
       "next": "Compare USGS 7.5 Noto and 7.8 Türkiye events, building exposure, secondary hazards and preparedness; match impact definitions and reporting dates."
@@ -450,7 +446,7 @@
         "nyc-heat-vulnerability-2026",
         "bangladesh-coastal",
         "thames-barrier",
-        "room-for-river",
+        "room-for-river-nl",
         "hk-happy-valley-storage"
       ],
       "status": "partial",
@@ -591,7 +587,6 @@
       "requirement": "At least two actual or potential global superpowers",
       "links": [
         "us-china-global-power",
-        "china-ev",
         "ev-supply-concentration-2025"
       ],
       "status": "partial",
