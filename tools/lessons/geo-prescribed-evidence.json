@@ -271,9 +271,11 @@
       "topic": "g-e",
       "level": "SL/HL",
       "requirement": "Recent leisure participation changes in at least two societies at contrasting development levels",
-      "links": [],
-      "status": "gap",
-      "next": "Find comparable leisure-participation surveys from two societies at contrasting development levels; check survey definitions and dates."
+      "links": [
+        "england-active-lives"
+      ],
+      "status": "partial",
+      "next": "Use England's repeated survey; add a contrasting lower-development society with compatible participation measures and time series."
     },
     {
       "id": "g-e-2-req-1",
@@ -281,9 +283,11 @@
       "topic": "g-e",
       "level": "SL/HL",
       "requirement": "One national sports league",
-      "links": [],
-      "status": "gap",
-      "next": "Choose a national sports league; map clubs, catchments, revenue, media and spatial inequalities."
+      "links": [
+        "premier-league-geography"
+      ],
+      "status": "candidate",
+      "next": "Map clubs and catchments for a fixed season and evaluate local spending, accessibility and international networks."
     },
     {
       "id": "g-e-2-req-2",
@@ -291,9 +295,11 @@
       "topic": "g-e",
       "level": "SL/HL",
       "requirement": "One rural festival: site factors and geographical impacts",
-      "links": [],
-      "status": "gap",
-      "next": "Choose a rural festival and investigate site factors, seasonality, employment, traffic and environmental impacts."
+      "links": [
+        "glastonbury-rural-festival"
+      ],
+      "status": "candidate",
+      "next": "Develop site factors, temporary infrastructure, seasonality and resident outcomes; add independent local data."
     },
     {
       "id": "g-e-3-req-1",
@@ -301,9 +307,11 @@
       "topic": "g-e",
       "level": "SL/HL",
       "requirement": "One country hosting an international sporting event: costs and benefits",
-      "links": [],
-      "status": "gap",
-      "next": "Research a recent host country and event; distinguish capital costs, operating costs, opportunity costs and legacy benefits."
+      "links": [
+        "paris-2024-legacy"
+      ],
+      "status": "partial",
+      "next": "Use French audit reports for exact public spending, operating costs and long-term legacy data; distinguish accounting boundaries."
     },
     {
       "id": "g-e-4-req-1",
@@ -311,9 +319,11 @@
       "topic": "g-e",
       "level": "SL/HL",
       "requirement": "One sustainable tourism case in a low-income country",
-      "links": [],
-      "status": "gap",
-      "next": "Select a sustainable tourism programme in a country classified low-income for the relevant period; verify local benefit and conservation outcomes."
+      "links": [
+        "akagera-tourism-sharing"
+      ],
+      "status": "candidate",
+      "next": "Compare revenue sharing, local benefit and conservation outcomes, independent evidence and relevant income classification."
     },
     {
       "id": "g-f-2-req-1",
@@ -575,9 +585,11 @@
       "topic": "g-dev",
       "level": "HL",
       "requirement": "Detailed examples of affirmative action to close development gaps",
-      "links": [],
-      "status": "gap",
-      "next": "Research documented affirmative-action examples addressing gender, Indigenous or minority inequalities; compare outcomes and limitations."
+      "links": [
+        "rwanda-representation"
+      ],
+      "status": "partial",
+      "next": "Add a second affirmative-action example and compare actual outcomes beyond political representation."
     },
     {
       "id": "g-dev-2-req-1",
@@ -630,9 +642,12 @@
       "topic": "g-risk",
       "level": "HL",
       "requirement": "One environmental and one social civil society organisation action",
-      "links": [],
-      "status": "gap",
-      "next": "Select one named environmental and one named social civil society organisation action; evaluate awareness, outcomes, scale and limits."
+      "links": [
+        "akagera-tourism-sharing",
+        "msf-sudan-action"
+      ],
+      "status": "candidate",
+      "next": "Compare African Parks conservation and MSF humanitarian action, their international networks, local reach and independently evidenced effectiveness."
     }
   ]
 }
