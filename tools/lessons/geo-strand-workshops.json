@@ -1,0 +1,1836 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "id": "g-a-1",
+      "title": "Catchment water balance",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Surface",
+          "Rainfall (mm)",
+          "Runoff (mm)"
+        ],
+        "rows": [
+          [
+            "Woodland",
+            40,
+            8
+          ],
+          [
+            "Grassland",
+            40,
+            14
+          ],
+          [
+            "Paved",
+            40,
+            32
+          ]
+        ]
+      },
+      "task": "Calculate the paved runoff percentage and compare it with woodland.",
+      "answer": "80% versus 20%; a difference of 60 percentage points.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain how land cover changes the pathways of water in a drainage basin.",
+        "model": "Vegetation intercepts rainfall and permeable soil permits infiltration and subsurface flow. Paving reduces infiltration and connects water quickly to channels through drains, increasing overland flow and shortening the response time.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "water-withdrawal-context"
+    },
+    {
+      "id": "g-a-2",
+      "title": "Storm hydrograph comparison",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Hour after rainfall begins",
+          "Rural discharge (m³/s)",
+          "Urban discharge (m³/s)"
+        ],
+        "rows": [
+          [
+            0,
+            5,
+            5
+          ],
+          [
+            1,
+            8,
+            25
+          ],
+          [
+            2,
+            15,
+            60
+          ],
+          [
+            3,
+            30,
+            40
+          ],
+          [
+            4,
+            35,
+            18
+          ],
+          [
+            5,
+            20,
+            9
+          ],
+          [
+            6,
+            10,
+            5
+          ]
+        ]
+      },
+      "task": "Rainfall peaks at hour 1. Calculate each lag time and peak discharge.",
+      "answer": "Rural lag 3 h, peak 35 m³/s; urban lag 1 h, peak 60 m³/s.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two ways land-use planning can reduce flood losses.",
+        "model": "Floodplain zoning limits development in exposed areas, reducing the assets and people at risk. Retaining permeable surfaces and flood storage delays runoff and attenuates discharge peaks, reducing the likelihood of channels overtopping.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "room-for-river-nl"
+    },
+    {
+      "id": "g-a-3",
+      "title": "Water access and quality",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Settlement",
+          "Renewable supply (L/person/day)",
+          "Safe accessible supply (L/person/day)"
+        ],
+        "rows": [
+          [
+            "A",
+            150,
+            40
+          ],
+          [
+            "B",
+            70,
+            60
+          ],
+          [
+            "C",
+            35,
+            30
+          ]
+        ]
+      },
+      "task": "Calculate the percentage of renewable supply accessible safely in A; identify the strongest access gap.",
+      "answer": "26.7%; A has the largest absolute gap (110 L/person/day).",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain how water pollution and inadequate infrastructure can create economic water scarcity.",
+        "model": "Contaminants make otherwise available water unsafe without treatment, reducing usable supply. Where investment in treatment and distribution is inadequate, households cannot obtain safe water even when the physical resource exists.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "chesapeake-tmdl"
+    },
+    {
+      "id": "g-a-4",
+      "title": "Allocation under drought",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Use",
+          "Normal allocation (million m³)",
+          "Proposed drought allocation (million m³)"
+        ],
+        "rows": [
+          [
+            "Homes",
+            40,
+            38
+          ],
+          [
+            "Farms",
+            45,
+            27
+          ],
+          [
+            "Industry",
+            15,
+            10
+          ]
+        ]
+      },
+      "task": "Calculate the total reduction and identify who loses most in absolute terms.",
+      "answer": "25 million m³; farms lose 18 million m³.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two reasons why integrated basin management requires stakeholder participation.",
+        "model": "Upstream abstraction affects downstream availability, so coordination can reduce conflict and maintain environmental flows. Users possess different knowledge and needs; participation can expose unequal costs and improve compliance with negotiated restrictions.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "aral-water-balance"
+    },
+    {
+      "id": "g-b-1",
+      "title": "Upwelling and productivity",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Station",
+          "Sea surface temperature (°C)",
+          "Chlorophyll proxy (mg/m³)"
+        ],
+        "rows": [
+          [
+            "Coast",
+            15,
+            4.2
+          ],
+          [
+            "Shelf",
+            19,
+            2.1
+          ],
+          [
+            "Offshore",
+            24,
+            0.4
+          ]
+        ]
+      },
+      "task": "Describe the relationship and calculate the coastal/offshore chlorophyll ratio.",
+      "answer": "Negative association; coastal proxy is 10.5 times offshore.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain how upwelling can affect marine food webs.",
+        "model": "Wind-driven surface transport can draw colder, nutrient-rich deep water upwards. Nutrients support phytoplankton growth where light is available, increasing food for zooplankton and potentially fish; actual catches depend on other ecological and fishing pressures.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "aquaculture-production-2022"
+    },
+    {
+      "id": "g-b-2",
+      "title": "Sediment budget",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Beach reach",
+          "Input (m³/year)",
+          "Output (m³/year)"
+        ],
+        "rows": [
+          [
+            "Updrift",
+            9000,
+            5000
+          ],
+          [
+            "Downdrift",
+            3000,
+            8000
+          ],
+          [
+            "Nourished",
+            11000,
+            7000
+          ]
+        ]
+      },
+      "task": "Calculate net sediment balance for each reach and predict the direction of shoreline change.",
+      "answer": "+4000, −5000, +4000 m³/year; loss suggests retreat, but wave conditions and morphology matter.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain why a groyne may increase erosion further along a coastline.",
+        "model": "Oblique waves move sediment alongshore. A groyne interrupts this transport and retains sediment on its updrift side; the downdrift beach receives less material while waves continue removing it, creating a negative sediment budget.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "mai-po-ramsar"
+    },
+    {
+      "id": "g-b-3",
+      "title": "Coastal defence decision",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Strategy",
+          "Capital cost (illustrative $m)",
+          "Expected annual loss (illustrative $m)"
+        ],
+        "rows": [
+          [
+            "No intervention",
+            0,
+            6
+          ],
+          [
+            "Seawall",
+            25,
+            2
+          ],
+          [
+            "Dune restoration",
+            8,
+            3
+          ]
+        ]
+      },
+      "task": "Ignoring discounting and maintenance, calculate 10-year costs including expected losses.",
+      "answer": "60, 45, 38 million respectively; omitted risks and costs could change ranking.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two differences between hard engineering and ecosystem-based coastal management.",
+        "model": "A seawall resists wave attack at a fixed location but may reflect energy and alter sediment movement. Dunes store sediment and absorb wave energy during storms, supporting habitat, but need space and replenishment and may fail during exceptional events.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "mai-po-ramsar"
+    },
+    {
+      "id": "g-b-4",
+      "title": "Marine commons",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Zone",
+          "Fishing effort (boat-days)",
+          "Catch per boat-day (kg)"
+        ],
+        "rows": [
+          [
+            "Open access",
+            1000,
+            30
+          ],
+          [
+            "Quota",
+            600,
+            45
+          ],
+          [
+            "Seasonal closure",
+            400,
+            55
+          ]
+        ]
+      },
+      "task": "Calculate total catch in each zone. Why is catch per effort not a direct population census?",
+      "answer": "30,000; 27,000; 22,000 kg. Gear, location and targeting affect catchability.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two challenges of managing fisheries as a global commons.",
+        "model": "Mobile fish stocks cross political boundaries, so unilateral limits may displace fishing effort into neighbouring waters. Monitoring vessels and enforcing agreements costs money and requires cooperation; short-term incentives to overfish can undermine collective conservation.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "aquaculture-production-2022"
+    },
+    {
+      "id": "g-c-1",
+      "title": "Aridity and accessibility",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Season",
+          "Precipitation (mm)",
+          "Potential evapotranspiration (mm)"
+        ],
+        "rows": [
+          [
+            "Winter",
+            30,
+            60
+          ],
+          [
+            "Spring",
+            12,
+            150
+          ],
+          [
+            "Summer",
+            3,
+            260
+          ],
+          [
+            "Autumn",
+            15,
+            120
+          ]
+        ]
+      },
+      "task": "Calculate annual precipitation divided by annual potential evapotranspiration.",
+      "answer": "60/590 ≈ 0.102; indicates strong climatic water deficit in this model.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain why arid environments can be difficult to inhabit.",
+        "model": "Potential evapotranspiration exceeds rainfall, restricting reliable water supplies for households and agriculture. High temperatures raise cooling and water demand, while sparse infrastructure and long distances increase the cost of obtaining resources.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "aral-water-balance"
+    },
+    {
+      "id": "g-c-2",
+      "title": "Permafrost landscape change",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Site",
+          "Active layer thickness (cm)",
+          "Ground settlement (cm)"
+        ],
+        "rows": [
+          [
+            "Undisturbed",
+            45,
+            1
+          ],
+          [
+            "Road verge",
+            75,
+            8
+          ],
+          [
+            "Drained site",
+            90,
+            14
+          ]
+        ]
+      },
+      "task": "Describe the relationship and calculate the active-layer difference between extremes.",
+      "answer": "Positive association; 45 cm difference. Correlation does not establish cause.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain how thawing ice-rich permafrost can change landscapes.",
+        "model": "Thaw melts ground ice, reducing the volume and strength of the substrate. Differential settlement creates depressions and may form thermokarst ponds, altering drainage and exposing infrastructure to uneven movement.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "arctic-change-2025"
+    },
+    {
+      "id": "g-c-3",
+      "title": "Mining in extreme environments",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Route",
+          "Distance (km)",
+          "Open days/year"
+        ],
+        "rows": [
+          [
+            "Winter road",
+            180,
+            95
+          ],
+          [
+            "All-season road",
+            250,
+            350
+          ],
+          [
+            "Air transport",
+            150,
+            300
+          ]
+        ]
+      },
+      "task": "Calculate the percentage of the year each route is available (365 days).",
+      "answer": "26.0%, 95.9%, 82.2%; availability is not equivalent to capacity or cost.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two challenges of mineral extraction in cold environments.",
+        "model": "Seasonal access restricts delivery of equipment and export of ore, raising storage and transport costs. Permafrost thaw or freeze–thaw damage can destabilise roads and foundations, requiring specialised construction and monitoring.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "arctic-change-2025"
+    },
+    {
+      "id": "g-c-4",
+      "title": "Adapting to thaw",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Building design",
+          "Initial cost (index)",
+          "Expected repair cost (index)"
+        ],
+        "rows": [
+          [
+            "Conventional",
+            100,
+            80
+          ],
+          [
+            "Ventilated piles",
+            150,
+            20
+          ],
+          [
+            "Relocation",
+            220,
+            5
+          ]
+        ]
+      },
+      "task": "Compare combined costs and explain why the lowest index need not be preferred.",
+      "answer": "180, 170, 225. Cultural attachment, residual risk and timescale matter.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two ways settlements may adapt to changing permafrost.",
+        "model": "Elevated ventilated foundations can reduce heat transfer into frozen soil and accommodate movement where designed for local conditions. Relocating infrastructure away from ice-rich unstable ground reduces exposure, although land rights and community costs constrain this option.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "arctic-change-2025"
+    },
+    {
+      "id": "g-d-1",
+      "title": "Plate motion and earthquake depth",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Distance inland from trench (km)",
+          "Earthquake focal depth (km)"
+        ],
+        "rows": [
+          [
+            0,
+            15
+          ],
+          [
+            100,
+            45
+          ],
+          [
+            200,
+            100
+          ],
+          [
+            300,
+            180
+          ]
+        ]
+      },
+      "task": "Describe the pattern and sketch an inferred plate cross-section.",
+      "answer": "Focal depth increases inland, consistent with a dipping slab; four observations do not prove plate geometry.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain why earthquakes occur at convergent plate margins.",
+        "model": "Convergence causes frictional locking along a plate interface while motion continues, accumulating elastic strain. When stress exceeds resistance, sudden slip releases energy as seismic waves; earthquakes also occur within the descending slab.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "st-helens-1980"
+    },
+    {
+      "id": "g-d-2",
+      "title": "Hazard, exposure and risk",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "District",
+          "People exposed",
+          "People in weak buildings (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            20000,
+            20
+          ],
+          [
+            "B",
+            8000,
+            75
+          ],
+          [
+            "C",
+            12000,
+            40
+          ]
+        ]
+      },
+      "task": "Calculate exposed people in weak buildings; rank districts.",
+      "answer": "A 4000, B 6000, C 4800; B ranks highest on this proxy.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain why earthquake magnitude alone is insufficient to predict disaster losses.",
+        "model": "Magnitude measures energy released, not local shaking or exposure. Shaking depends on distance, depth and ground conditions, while building strength and preparedness determine vulnerability; similar magnitudes can therefore produce contrasting impacts.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "st-helens-1980"
+    },
+    {
+      "id": "g-d-3",
+      "title": "Contrasting vulnerability",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Neighbourhood",
+          "Buildings surveyed",
+          "Buildings severely damaged"
+        ],
+        "rows": [
+          [
+            "A",
+            200,
+            20
+          ],
+          [
+            "B",
+            100,
+            35
+          ],
+          [
+            "C",
+            150,
+            30
+          ]
+        ]
+      },
+      "task": "Calculate damage percentages and compare A with B.",
+      "answer": "10%, 35%, 20%; B has 3.5 times A’s damage rate.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two reasons why communities exposed to similar shaking experience different losses.",
+        "model": "Well-enforced building codes can reduce collapse through ductile design, whereas weak construction increases vulnerability. Unequal income and access to insurance or emergency services also influence recovery, extending displacement and livelihood losses for poorer households.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "bangladesh-evacuation-amphan"
+    },
+    {
+      "id": "g-d-4",
+      "title": "Preparedness and recovery",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "District",
+          "Households warned (%)",
+          "Households reaching safe shelter (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            95,
+            80
+          ],
+          [
+            "B",
+            70,
+            40
+          ],
+          [
+            "C",
+            85,
+            75
+          ]
+        ]
+      },
+      "task": "Calculate the warning-to-shelter gaps; identify a priority for investigation.",
+      "answer": "15, 30 and 10 percentage points; B has the largest gap.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two reasons why warning systems alone may not reduce disaster risk sufficiently.",
+        "model": "Warnings must be understood and trusted, otherwise people may not act. Safe evacuation also depends on accessible transport, shelters and time; people with disabilities or limited resources may remain exposed despite receiving a warning.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "bangladesh-evacuation-amphan"
+    },
+    {
+      "id": "g-e-1",
+      "title": "Participation in leisure",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Household group",
+          "Monthly disposable income (index)",
+          "Weekly leisure visits"
+        ],
+        "rows": [
+          [
+            "Lower",
+            100,
+            1
+          ],
+          [
+            "Middle",
+            250,
+            3
+          ],
+          [
+            "Higher",
+            500,
+            5
+          ]
+        ]
+      },
+      "task": "Describe the pattern and explain why income is not the only determinant.",
+      "answer": "Visits rise with income; time, transport, age, accessibility and preferences also matter.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two reasons participation in tourism varies between social groups.",
+        "model": "Higher disposable income can make travel and accommodation affordable. Paid leave and family responsibilities affect available time, so even people with similar incomes may have different opportunities to travel.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-tourism-recovery-2025"
+    },
+    {
+      "id": "g-e-2",
+      "title": "Tourism leakage",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Destination",
+          "Visitor expenditure ($m)",
+          "Retained locally ($m)"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            35
+          ],
+          [
+            "B",
+            80,
+            52
+          ],
+          [
+            "C",
+            50,
+            40
+          ]
+        ]
+      },
+      "task": "Calculate retained expenditure percentages; rank destinations by local retention.",
+      "answer": "35%, 65%, 80%; C has highest share, B highest absolute local retention.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain why international tourism spending may not translate into equivalent local income.",
+        "model": "Foreign-owned hotels can repatriate profits rather than retain them locally. Imported food, equipment and services also absorb visitor expenditure, limiting local multiplier effects despite high gross receipts.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-tourism-recovery-2025"
+    },
+    {
+      "id": "g-e-3",
+      "title": "Global tourism supply chains",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Business model",
+          "Visitor spending ($)",
+          "Local supplier spending ($)"
+        ],
+        "rows": [
+          [
+            "International resort",
+            500,
+            90
+          ],
+          [
+            "Local lodge",
+            350,
+            175
+          ],
+          [
+            "Hybrid",
+            450,
+            180
+          ]
+        ]
+      },
+      "task": "Calculate local supplier shares and distinguish share from absolute amount.",
+      "answer": "18%, 50%, 40%; hybrid has largest absolute supplier spending.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain how local sourcing can strengthen the tourism multiplier.",
+        "model": "Purchasing from local farms and businesses retains a larger proportion of tourist expenditure in the destination. Suppliers may employ local workers who spend wages locally, generating further rounds of demand, although imports and savings create leakage.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-tourism-2025-mix"
+    },
+    {
+      "id": "g-e-4",
+      "title": "Visitor management",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Day type",
+          "Visitors",
+          "Site capacity (illustrative visitors/day)"
+        ],
+        "rows": [
+          [
+            "Weekday",
+            700,
+            1000
+          ],
+          [
+            "Weekend",
+            1500,
+            1000
+          ],
+          [
+            "Festival",
+            2400,
+            1000
+          ]
+        ]
+      },
+      "task": "Calculate capacity exceedance for weekend and festival.",
+      "answer": "50% and 140% above modelled capacity; capacity depends on criteria and management.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two ways visitor management can reduce pressure on a tourism site.",
+        "model": "Timed entry limits arrivals during peak periods, reducing crowding and pressure on facilities. Zoning and alternative routes distribute visitors spatially, protecting sensitive habitats while maintaining access; displaced pressure must be monitored.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-tourism-2025-mix"
+    },
+    {
+      "id": "g-f-1",
+      "title": "Nutrition and access",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Country",
+          "Food supply (kcal/person/day)",
+          "Undernourished population (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            3200,
+            12
+          ],
+          [
+            "B",
+            2600,
+            5
+          ],
+          [
+            "C",
+            2100,
+            25
+          ]
+        ]
+      },
+      "task": "Identify the anomaly to a simple negative relationship and suggest why.",
+      "answer": "A has greater supply than B but more undernourishment; distribution and affordability differ.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain why national food availability does not guarantee food security.",
+        "model": "National averages conceal unequal household access: low incomes or high prices can prevent adequate purchases despite sufficient supply. Storage, transport and seasonal disruptions can also reduce local availability and stability.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "global-food-waste-2022"
+    },
+    {
+      "id": "g-f-2",
+      "title": "Disease and sanitation",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Area",
+          "Safe sanitation access (%)",
+          "Waterborne cases per 1000"
+        ],
+        "rows": [
+          [
+            "A",
+            95,
+            3
+          ],
+          [
+            "B",
+            65,
+            18
+          ],
+          [
+            "C",
+            35,
+            42
+          ]
+        ]
+      },
+      "task": "Describe the relationship and identify two confounders.",
+      "answer": "Negative relationship; water source quality, surveillance, hygiene, density and season may confound.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain how inadequate sanitation can increase transmission of waterborne disease.",
+        "model": "Uncontained faecal waste can contaminate water sources through runoff or leakage. Ingestion of contaminated water exposes people to pathogens; limited access to treatment and hygiene facilities prolongs transmission.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "sanitation-service-gap"
+    },
+    {
+      "id": "g-f-3",
+      "title": "Food production and power",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Farm system",
+          "Yield (t/ha)",
+          "Input cost ($/ha)"
+        ],
+        "rows": [
+          [
+            "Low input",
+            2,
+            100
+          ],
+          [
+            "Intensive",
+            5,
+            650
+          ],
+          [
+            "Mixed",
+            4,
+            300
+          ]
+        ]
+      },
+      "task": "At $200/t, calculate gross revenue minus listed inputs per hectare.",
+      "answer": "$300, $350, $500; this excludes labour, land and externalities.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two ways agricultural intensification may create unequal outcomes.",
+        "model": "Purchased seeds and fertilisers can raise yields but increase dependence on credit and suppliers, disadvantaging farmers without capital. Intensive inputs may also cause nutrient pollution, imposing costs on downstream communities not receiving the farm income.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "water-withdrawal-context"
+    },
+    {
+      "id": "g-f-4",
+      "title": "Food system resilience",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "System",
+          "Normal yield (t/ha)",
+          "Drought yield (t/ha)"
+        ],
+        "rows": [
+          [
+            "Monoculture",
+            6,
+            2
+          ],
+          [
+            "Mixed crops",
+            4.8,
+            3.6
+          ],
+          [
+            "Drought-tolerant",
+            4.5,
+            3.2
+          ]
+        ]
+      },
+      "task": "Calculate percentage yield loss and compare resilience.",
+      "answer": "66.7%, 25%, 28.9%; mixed crops lose the smallest share here.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain why diversified agriculture may improve food security.",
+        "model": "Different crops respond differently to pests and climatic stress, reducing the chance of simultaneous failure. Diverse harvest periods and nutrient profiles can improve continuity of food and income, although markets and management skills constrain benefits.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "global-food-waste-2022"
+    },
+    {
+      "id": "g-g-1",
+      "title": "Urban land-value gradient",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Distance from centre (km)",
+          "Land value (index)"
+        ],
+        "rows": [
+          [
+            0,
+            100
+          ],
+          [
+            2,
+            72
+          ],
+          [
+            5,
+            45
+          ],
+          [
+            10,
+            25
+          ],
+          [
+            15,
+            18
+          ]
+        ]
+      },
+      "task": "Calculate percentage decline from the centre to 10 km and sketch the trend.",
+      "answer": "75%; a declining, non-linear gradient.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain why central urban land often has high values.",
+        "model": "Central locations offer accessibility to customers, workers and services, increasing firms’ willingness to pay rent. Competition for limited land then raises prices and can encourage intensive vertical development, although multiple centres and planning can alter the gradient.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-disposal-trend"
+    },
+    {
+      "id": "g-g-2",
+      "title": "Urban change and commuting",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Zone",
+          "Residents (thousands)",
+          "Jobs (thousands)"
+        ],
+        "rows": [
+          [
+            "Centre",
+            40,
+            100
+          ],
+          [
+            "Inner suburbs",
+            90,
+            60
+          ],
+          [
+            "Outer suburbs",
+            150,
+            45
+          ]
+        ]
+      },
+      "task": "Calculate jobs-to-residents ratios and infer likely commuting direction.",
+      "answer": "2.5, 0.67, 0.30; inward commuting likely, but residence data include non-workers.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two reasons firms cluster in urban areas.",
+        "model": "Agglomeration creates access to specialised labour and suppliers, reducing recruitment and transaction costs. Knowledge spillovers and proximity to customers can increase innovation and revenue, although congestion and rent may encourage decentralisation.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-age-structure-2025"
+    },
+    {
+      "id": "g-g-3",
+      "title": "Urban heat island",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Site",
+          "Tree cover (%)",
+          "Afternoon temperature (°C)"
+        ],
+        "rows": [
+          [
+            "Commercial street",
+            5,
+            35.8
+          ],
+          [
+            "Residential",
+            25,
+            33.2
+          ],
+          [
+            "Park",
+            70,
+            30.4
+          ]
+        ]
+      },
+      "task": "Calculate street–park contrast and explain why a controlled survey matters.",
+      "answer": "5.4°C; time, shade, wind and measurement height must be consistent.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain two mechanisms by which urban vegetation can reduce local heat.",
+        "model": "Tree canopies shade surfaces and reduce incoming solar energy absorbed by buildings and paving. Evapotranspiration transfers energy into latent heat rather than sensible heating, cooling the surrounding air when water is available.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-disposal-trend"
+    },
+    {
+      "id": "g-g-4",
+      "title": "Urban transport futures",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Scenario",
+          "Car trips/day",
+          "Public transport trips/day"
+        ],
+        "rows": [
+          [
+            "Baseline",
+            60000,
+            40000
+          ],
+          [
+            "Transit-oriented",
+            38000,
+            62000
+          ],
+          [
+            "Road expansion",
+            70000,
+            30000
+          ]
+        ]
+      },
+      "task": "Calculate car modal shares and the change under transit-oriented development.",
+      "answer": "60%, 38%, 70%; reduction of 22 percentage points from baseline.",
+      "exam": {
+        "paper": "Paper 1",
+        "marks": 4,
+        "prompt": "Explain how transit-oriented development can reduce urban environmental stress.",
+        "model": "Higher-density mixed land use near stations reduces travel distances and makes public transport more accessible. Shifting trips from private cars to efficient mass transit can reduce per-passenger emissions and congestion, depending on energy mix and service quality.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-disposal-trend"
+    },
+    {
+      "id": "g-pop-1",
+      "title": "Uneven population distribution",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Region",
+          "Population (million)",
+          "Area (km²)"
+        ],
+        "rows": [
+          [
+            "Coastal core",
+            12,
+            20000
+          ],
+          [
+            "Interior plain",
+            4,
+            80000
+          ],
+          [
+            "Mountain",
+            0.5,
+            50000
+          ]
+        ]
+      },
+      "task": "Calculate population densities and contrast the regions.",
+      "answer": "600, 50 and 10 people/km²; coastal core 60 times mountain density.",
+      "exam": {
+        "paper": "Paper 2",
+        "marks": 4,
+        "prompt": "Explain two reasons population is concentrated in some coastal regions.",
+        "model": "Ports connect producers to international markets, attracting employment and migration. Lowland terrain can facilitate construction and transport, lowering settlement costs, though flood exposure and historical factors may modify the pattern.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-age-structure-2025"
+    },
+    {
+      "id": "g-pop-2",
+      "title": "Demographic change",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Country",
+          "Birth rate (per 1000)",
+          "Death rate (per 1000)"
+        ],
+        "rows": [
+          [
+            "A",
+            32,
+            8
+          ],
+          [
+            "B",
+            14,
+            9
+          ],
+          [
+            "C",
+            7,
+            11
+          ]
+        ]
+      },
+      "task": "Calculate natural increase per 1000 and convert to percentage.",
+      "answer": "24 (2.4%), 5 (0.5%), −4 (−0.4%); excludes migration.",
+      "exam": {
+        "paper": "Paper 2",
+        "marks": 4,
+        "prompt": "Explain why population can continue growing after fertility declines.",
+        "model": "A youthful age structure contains large cohorts entering reproductive ages. Even when births per woman fall, the number of potential parents may keep total births above deaths; momentum persists until age structure adjusts.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-population-change-2021-25"
+    },
+    {
+      "id": "g-pop-3",
+      "title": "Dependency and policy",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Country",
+          "Aged 0–14 (%)",
+          "Aged 65+ (%)",
+          "Aged 15–64 (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            32,
+            5,
+            63
+          ],
+          [
+            "B",
+            18,
+            22,
+            60
+          ],
+          [
+            "C",
+            12,
+            30,
+            58
+          ]
+        ]
+      },
+      "task": "Calculate total age-dependency ratios per 100 working-age people.",
+      "answer": "58.7, 66.7, 72.4; actual economic dependency differs.",
+      "exam": {
+        "paper": "Paper 2",
+        "marks": 4,
+        "prompt": "Explain two difficulties of pronatalist policies.",
+        "model": "Housing and childcare costs may remain high despite cash incentives, limiting changes in fertility intentions. Even if births rise, children initially increase dependency and enter the labour force only after a long lag.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-age-structure-2025"
+    },
+    {
+      "id": "g-climate-1",
+      "title": "Albedo and feedback",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Surface",
+          "Incoming radiation (W/m²)",
+          "Albedo (%)"
+        ],
+        "rows": [
+          [
+            "Snow",
+            300,
+            80
+          ],
+          [
+            "Bare ground",
+            300,
+            25
+          ],
+          [
+            "Open water",
+            300,
+            10
+          ]
+        ]
+      },
+      "task": "Calculate absorbed radiation (incoming × (1 − albedo fraction)).",
+      "answer": "60, 225 and 270 W/m²; replacing snow with water increases absorption by 210 W/m² in this simplified model.",
+      "exam": {
+        "paper": "Paper 2",
+        "marks": 4,
+        "prompt": "Explain how a change in terrestrial albedo may amplify warming.",
+        "model": "Warming reduces snow or ice cover, exposing darker surfaces with lower albedo. A larger fraction of incoming shortwave radiation is absorbed, increasing surface heating and promoting further melting; this is a reinforcing feedback, not an independent initial forcing.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "arctic-change-2025"
+    },
+    {
+      "id": "g-climate-2",
+      "title": "Uneven climate vulnerability",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "District",
+          "Exposed households (%)",
+          "Households with cooling access (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            80,
+            90
+          ],
+          [
+            "B",
+            60,
+            25
+          ],
+          [
+            "C",
+            30,
+            60
+          ]
+        ]
+      },
+      "task": "Identify where high exposure and low cooling access coincide. Explain why the two indicators cannot yield a definitive ranking.",
+      "answer": "B combines substantial exposure with least access; health, housing, duration and other factors matter.",
+      "exam": {
+        "paper": "Paper 2",
+        "marks": 4,
+        "prompt": "Explain two reasons climate hazards have unequal social impacts.",
+        "model": "Poor-quality housing and outdoor work may increase exposure to heat or flooding. Low incomes can limit access to cooling, insurance and relocation, reducing adaptive capacity and increasing losses even under similar hazard conditions.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "bangladesh-evacuation-amphan"
+    },
+    {
+      "id": "g-climate-3",
+      "title": "Mitigation versus adaptation",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Project",
+          "Annual CO₂ avoided (t)",
+          "Households protected from flooding"
+        ],
+        "rows": [
+          [
+            "Solar installation",
+            1200,
+            0
+          ],
+          [
+            "Flood storage",
+            0,
+            500
+          ],
+          [
+            "Wetland restoration",
+            80,
+            200
+          ]
+        ]
+      },
+      "task": "Compare the projects against two criteria; explain why adding unlike units is invalid.",
+      "answer": "Solar leads emissions reduction; storage leads protection; use separate criteria or justified weights.",
+      "exam": {
+        "paper": "Paper 2",
+        "marks": 4,
+        "prompt": "Distinguish mitigation from adaptation using two developed examples.",
+        "model": "Mitigation reduces climate forcing, for example replacing fossil generation with low-carbon electricity to reduce greenhouse gas emissions. Adaptation reduces harm from experienced or anticipated change, for example flood storage reducing peak discharge and exposure; some interventions have both functions.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "uk-electricity-decarbonisation"
+    },
+    {
+      "id": "g-res-1",
+      "title": "Resource demand and affluence",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Household group",
+          "Income index",
+          "Electricity use (kWh/month)"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            180
+          ],
+          [
+            "B",
+            200,
+            300
+          ],
+          [
+            "C",
+            400,
+            450
+          ]
+        ]
+      },
+      "task": "Calculate the percentage increase in electricity use from A to C; compare with income.",
+      "answer": "150% versus 300%; income rises faster in this example.",
+      "exam": {
+        "paper": "Paper 2",
+        "marks": 4,
+        "prompt": "Explain why rising incomes can increase resource consumption.",
+        "model": "Greater purchasing power enables more appliances, travel and material goods, increasing direct and embodied resource demand. Dietary shifts towards resource-intensive products may raise land and water demand; efficiency and policy can weaken this relationship.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "global-food-waste-2022"
+    },
+    {
+      "id": "g-res-2",
+      "title": "Water–food–energy nexus",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Generation option",
+          "Electricity (MWh)",
+          "Water withdrawn (m³)"
+        ],
+        "rows": [
+          [
+            "Thermal",
+            100,
+            2000
+          ],
+          [
+            "Solar PV",
+            100,
+            30
+          ],
+          [
+            "Hydro scenario",
+            100,
+            500
+          ]
+        ]
+      },
+      "task": "Calculate withdrawals per MWh; explain why withdrawal and consumption differ.",
+      "answer": "20, 0.3, 5 m³/MWh; some withdrawn water is returned.",
+      "exam": {
+        "paper": "Paper 2",
+        "marks": 4,
+        "prompt": "Explain two ways water and energy security are interdependent.",
+        "model": "Thermal electricity generation may require cooling water, so drought can constrain output. Pumping, treating and desalinating water requires energy, so high electricity costs or unreliable supply can reduce access to safe water.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "water-withdrawal-context"
+    },
+    {
+      "id": "g-res-3",
+      "title": "Circular resource flows",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Material",
+          "Collected (t)",
+          "Recovered for reuse (t)"
+        ],
+        "rows": [
+          [
+            "Paper",
+            100,
+            75
+          ],
+          [
+            "Plastic",
+            80,
+            24
+          ],
+          [
+            "Metal",
+            50,
+            45
+          ]
+        ]
+      },
+      "task": "Calculate recovery shares and identify the largest unrecovered mass.",
+      "answer": "75%, 30%, 90%; plastic has 56 t unrecovered.",
+      "exam": {
+        "paper": "Paper 2",
+        "marks": 4,
+        "prompt": "Explain two limitations of recycling as a resource stewardship strategy.",
+        "model": "Contamination and material degradation reduce the quantity or quality of recovered material, requiring virgin inputs. Collection, transport and processing use energy and money; reducing consumption and designing durable products can avoid waste before it arises.",
+        "scope": "Illustrative developed response; indicative, not official markscheme."
+      },
+      "evidenceId": "hk-disposal-trend"
+    },
+    {
+      "id": "g-power-1",
+      "title": "Power and development finance",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Lender",
+          "Loan ($m)",
+          "Annual interest (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            2
+          ],
+          [
+            "B",
+            60,
+            5
+          ],
+          [
+            "C",
+            40,
+            1
+          ]
+        ]
+      },
+      "task": "Calculate simple annual interest costs; compare lending volume and influence cautiously.",
+      "answer": "$2m, $3m, $0.4m; conditions, bargaining power and alternatives are also important.",
+      "exam": {
+        "paper": "Paper 3",
+        "marks": 12,
+        "prompt": "Explain how global lending institutions can influence development pathways.",
+        "model": "Loans can finance infrastructure otherwise beyond domestic budgets, shaping where transport, energy and employment networks develop. Conditions attached to finance may influence economic policy and spending priorities, but borrower agency, alternative lenders and domestic institutions mediate this influence. Large loan volumes alone do not measure political control.",
+        "scope": "Worked paragraph sequence / foundation for a full 12-mark response; extend with detailed named evidence and develop all aspects. Not a complete top-band answer."
+      },
+      "evidenceId": "electricity-access-2023"
+    },
+    {
+      "id": "g-power-2",
+      "title": "Global production networks",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Supply-chain stage",
+          "Location A share (%)",
+          "Other locations share (%)"
+        ],
+        "rows": [
+          [
+            "Assembly",
+            70,
+            30
+          ],
+          [
+            "Cells",
+            82,
+            18
+          ],
+          [
+            "Materials",
+            90,
+            10
+          ]
+        ]
+      },
+      "task": "Identify the greatest concentration and explain the risk of comparing stages.",
+      "answer": "Materials 90%; each stage has different inputs, value and capacity.",
+      "exam": {
+        "paper": "Paper 3",
+        "marks": 12,
+        "prompt": "Explain why transnational corporations organise production across different countries.",
+        "model": "Firms seek specialised labour, lower costs, supplier clusters and access to markets. Trade rules, logistics and investment incentives influence the location of assembly and components. Fragmentation can reduce costs but creates dependencies: disruption at a concentrated upstream node can interrupt downstream production even in other countries.",
+        "scope": "Worked paragraph sequence / foundation for a full 12-mark response; extend with detailed named evidence and develop all aspects. Not a complete top-band answer."
+      },
+      "evidenceId": "ev-supply-concentration-2025"
+    },
+    {
+      "id": "g-power-3",
+      "title": "Connectivity and distance",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Region",
+          "Internet access (%)",
+          "Average connection price (income share %)"
+        ],
+        "rows": [
+          [
+            "Core",
+            95,
+            1
+          ],
+          [
+            "Peripheral urban",
+            70,
+            5
+          ],
+          [
+            "Remote rural",
+            30,
+            15
+          ]
+        ]
+      },
+      "task": "Contrast access and affordability; identify a limitation of national averages.",
+      "answer": "Core access is 65 percentage points above remote rural; averages conceal within-region inequalities.",
+      "exam": {
+        "paper": "Paper 3",
+        "marks": 12,
+        "prompt": "Explain why technology does not eliminate the friction of distance equally.",
+        "model": "Digital communication lowers time and cost for some information exchanges, enabling remote services and international coordination. However, unequal infrastructure, device affordability, literacy and regulation produce uneven access. Physical goods still require transport, so digital connectivity cannot erase geographical isolation for every flow.",
+        "scope": "Worked paragraph sequence / foundation for a full 12-mark response; extend with detailed named evidence and develop all aspects. Not a complete top-band answer."
+      },
+      "evidenceId": "electricity-access-2023"
+    },
+    {
+      "id": "g-dev-1",
+      "title": "Development beyond income",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Country",
+          "Income index",
+          "Life expectancy (years)",
+          "Schooling (years)"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            72,
+            8
+          ],
+          [
+            "B",
+            200,
+            68,
+            7
+          ],
+          [
+            "C",
+            150,
+            80,
+            12
+          ]
+        ]
+      },
+      "task": "Identify which country leads each indicator; explain why no single ranking follows.",
+      "answer": "B income; C health and schooling; weights and inequality affect combined assessments.",
+      "exam": {
+        "paper": "Paper 3",
+        "marks": 12,
+        "prompt": "Explain why economic growth may not produce equitable human development.",
+        "model": "Growth can be concentrated in capital-intensive sectors or wealthy regions, leaving poorer households with limited employment and income gains. Public investment in health and education may be uneven, limiting conversion of national income into capabilities. Distributional measures and multidimensional indicators are needed alongside GDP to assess outcomes.",
+        "scope": "Worked paragraph sequence / foundation for a full 12-mark response; extend with detailed named evidence and develop all aspects. Not a complete top-band answer."
+      },
+      "evidenceId": "electricity-access-2023"
+    },
+    {
+      "id": "g-dev-2",
+      "title": "Cultural change",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "District",
+          "Global-brand outlets",
+          "Locally adapted global-brand outlets"
+        ],
+        "rows": [
+          [
+            "A",
+            40,
+            8
+          ],
+          [
+            "B",
+            25,
+            15
+          ],
+          [
+            "C",
+            10,
+            7
+          ]
+        ]
+      },
+      "task": "Calculate adaptation shares and explain why outlets cannot measure cultural identity.",
+      "answer": "20%, 60%, 70%; identity also involves language, practices, meanings and self-identification.",
+      "exam": {
+        "paper": "Paper 3",
+        "marks": 12,
+        "prompt": "Explain how global interactions can produce both cultural convergence and hybridity.",
+        "model": "Global media and retail networks diffuse recognisable products and practices, creating similarities between distant places. Local consumers and businesses reinterpret these influences through language, tastes and traditions, generating hybrid forms. Outcomes vary with local agency and power, so visible similarities do not necessarily imply loss of cultural diversity.",
+        "scope": "Worked paragraph sequence / foundation for a full 12-mark response; extend with detailed named evidence and develop all aspects. Not a complete top-band answer."
+      },
+      "evidenceId": "unhcr-displacement-2026"
+    },
+    {
+      "id": "g-dev-3",
+      "title": "Local agency and markets",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Scheme",
+          "Producer price ($/kg)",
+          "Retail price ($/kg)"
+        ],
+        "rows": [
+          [
+            "Conventional",
+            1,
+            5
+          ],
+          [
+            "Cooperative",
+            2,
+            5
+          ],
+          [
+            "Direct sale",
+            3,
+            4
+          ]
+        ]
+      },
+      "task": "Calculate producer share of retail price; identify a missing cost.",
+      "answer": "20%, 40%, 75%; marketing, transport, certification and labour costs are omitted.",
+      "exam": {
+        "paper": "Paper 3",
+        "marks": 12,
+        "prompt": "Explain how local communities may respond to global economic pressures.",
+        "model": "Cooperatives can strengthen bargaining power by pooling production and negotiating better prices, retaining more value locally. Alternative trading networks or local sourcing can reduce reliance on dominant intermediaries, but certification, scale and access to markets may limit participation. Responses therefore depend on institutions and the power of local actors.",
+        "scope": "Worked paragraph sequence / foundation for a full 12-mark response; extend with detailed named evidence and develop all aspects. Not a complete top-band answer."
+      },
+      "evidenceId": "electricity-access-2023"
+    },
+    {
+      "id": "g-risk-1",
+      "title": "Supply-chain disruption",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Supplier",
+          "Share of components (%)",
+          "Delivery time (days)"
+        ],
+        "rows": [
+          [
+            "A",
+            70,
+            20
+          ],
+          [
+            "B",
+            20,
+            15
+          ],
+          [
+            "C",
+            10,
+            35
+          ]
+        ]
+      },
+      "task": "If A stops deliveries, what share of normal components remains? Why might output fall by more than this share?",
+      "answer": "30%; missing complementary inputs can halt entire assembly lines.",
+      "exam": {
+        "paper": "Paper 3",
+        "marks": 12,
+        "prompt": "Explain how geographically concentrated supply chains transmit economic risks.",
+        "model": "A disruption at a dominant supplier reduces access to essential inputs across several importing economies. Just-in-time inventories and specialised components limit short-term substitution, spreading production delays to downstream firms. Transport bottlenecks and price increases can amplify impacts, while diversified sources and inventories may reduce exposure.",
+        "scope": "Worked paragraph sequence / foundation for a full 12-mark response; extend with detailed named evidence and develop all aspects. Not a complete top-band answer."
+      },
+      "evidenceId": "ev-supply-concentration-2025"
+    },
+    {
+      "id": "g-risk-2",
+      "title": "Embodied environmental impacts",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Country",
+          "Territorial emissions (Mt)",
+          "Net imported embodied emissions (Mt)"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            40
+          ],
+          [
+            "B",
+            200,
+            -60
+          ],
+          [
+            "C",
+            80,
+            10
+          ]
+        ]
+      },
+      "task": "Calculate consumption-based emissions and explain negative net imports.",
+      "answer": "140, 140, 90 Mt; B exports more embodied emissions than it imports.",
+      "exam": {
+        "paper": "Paper 3",
+        "marks": 12,
+        "prompt": "Explain why global trade can separate consumption from environmental impacts.",
+        "model": "Manufacturing emissions occur where goods are produced, while final demand may be in distant importing countries. Relocation of industry can reduce territorial emissions in the importing economy without equivalent global reductions. Consumption-based accounting allocates embodied emissions to demand, but estimates depend on trade and production data.",
+        "scope": "Worked paragraph sequence / foundation for a full 12-mark response; extend with detailed named evidence and develop all aspects. Not a complete top-band answer."
+      },
+      "evidenceId": "ev-supply-concentration-2025"
+    },
+    {
+      "id": "g-risk-3",
+      "title": "Redundancy and resilience",
+      "stimulus": {
+        "kind": "Illustrative teaching dataset — not observed measurements",
+        "headers": [
+          "Network",
+          "Largest supplier share (%)",
+          "Inventory (days)"
+        ],
+        "rows": [
+          [
+            "Lean",
+            80,
+            3
+          ],
+          [
+            "Diversified",
+            40,
+            10
+          ],
+          [
+            "Regional",
+            50,
+            20
+          ]
+        ]
+      },
+      "task": "Estimate maximum immediate supply loss if the largest supplier fails; compare buffers.",
+      "answer": "80%, 40%, 50%; regional has largest inventory buffer; actual resilience depends on substitutability.",
+      "exam": {
+        "paper": "Paper 3",
+        "marks": 12,
+        "prompt": "Explain how firms and governments can increase resilience to global supply shocks.",
+        "model": "Diversifying suppliers across regions reduces dependence on a single node, provided risks are not correlated. Strategic inventories and flexible production allow time to find alternative inputs during disruption. Reshoring may shorten transport chains but can increase costs or domestic concentration, so resilience requires weighing redundancy against efficiency.",
+        "scope": "Worked paragraph sequence / foundation for a full 12-mark response; extend with detailed named evidence and develop all aspects. Not a complete top-band answer."
+      },
+      "evidenceId": "ev-supply-concentration-2025"
+    }
+  ]
+}
