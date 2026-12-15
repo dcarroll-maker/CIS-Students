@@ -3279,6 +3279,169 @@
       "task": "Calculate Tongatapu's share of estimated total damage; explain one secondary impact on wellbeing.",
       "guidance": "69/90.4 ≈76.3%. Ash-contaminated water and disrupted communications can restrict safe services, healthcare and recovery.",
       "secondary": "https://www.worldbank.org/en/news/press-release/2024/01/19/world-bank-boosts-support-for-tonga-to-build-resilience-strengthen-disaster-preparedness"
+    },
+    {
+      "id": "japan-ageing-2024",
+      "title": "Japan: population decline and population ageing",
+      "topics": [
+        "g-pop",
+        "g-dev"
+      ],
+      "place": "Japan",
+      "coords": null,
+      "date": "1 October 2024; Statistics Bureau population estimates",
+      "kind": "Reported indicators",
+      "unit": "million people",
+      "rows": [
+        [
+          "Total population",
+          123.802
+        ],
+        [
+          "Aged 65 and over",
+          36.243
+        ],
+        [
+          "Annual population decrease",
+          0.55
+        ]
+      ],
+      "evidence": "The Statistics Bureau estimated 123.802 million inhabitants, down 550,000 on the previous year; 29.3% were aged 65 or older.",
+      "reasoning": "Long-term low fertility and increasing survival alter the age structure. Smaller younger cohorts reduce the potential workforce, while older populations increase demand for healthcare, accessible housing and care. Migration can modify these patterns.",
+      "stakeholders": "Older people, families, employers, government, healthcare and care workers.",
+      "management": "Investigate retirement policy, accessible transport, childcare, labour participation and migration as complementary responses.",
+      "limit": "The annual decline is a net change, not the number of deaths or natural decrease. National averages conceal prefectural differences. Age-based dependency is not the same as actual economic dependency.",
+      "source": "https://www.stat.go.jp/english/data/jinsui/2024np/index.html",
+      "task": "Calculate the proportion aged 65+ and explain a potential geographical consequence for rural settlements.",
+      "guidance": "36.243/123.802 ×100 ≈29.3%. Outmigration of younger adults may compound ageing in rural areas, increasing difficulties maintaining local services."
+    },
+    {
+      "id": "niger-demography-2024",
+      "title": "Niger: youthful population and demographic transition",
+      "topics": [
+        "g-pop",
+        "g-dev"
+      ],
+      "place": "Niger",
+      "coords": null,
+      "date": "2024 World Bank adolescent fertility estimate; UNFPA population data",
+      "kind": "Reported indicators",
+      "unit": "births per 1,000 women aged 15–19",
+      "rows": [
+        [
+          "Niger, 2024",
+          142
+        ]
+      ],
+      "evidence": "The World Bank reports an adolescent birth rate of 142 per 1,000 in 2024, lower than in 2010. UNFPA population data provide age structure and total fertility indicators for further comparison.",
+      "reasoning": "A youthful age structure creates demand for schools, healthcare and employment. Even as fertility declines, large cohorts entering reproductive ages can sustain growth through population momentum. Education, reproductive healthcare and livelihoods affect demographic choices.",
+      "stakeholders": "Young people, households, health and education providers, government and community organisations.",
+      "management": "Evaluate equitable access to schooling and voluntary reproductive healthcare alongside job creation; avoid treating families as a uniform group.",
+      "limit": "Adolescent fertility is not the total fertility rate or the crude birth rate. Use matched age groups, definitions and years when comparing countries. Do not equate youthful populations with inevitable economic growth.",
+      "source": "https://genderdata.worldbank.org/en/economies/niger",
+      "task": "Explain population momentum and distinguish a youthful age structure from a demographic dividend.",
+      "guidance": "Large cohorts of young people can sustain births despite falling fertility. A dividend requires productive employment, health, education and other enabling conditions.",
+      "secondary": "https://www.unfpa.org/data/world-population/ne"
+    },
+    {
+      "id": "london-ulez-2024",
+      "title": "London ULEZ: urban air pollution and unequal exposure",
+      "topics": [
+        "g-g",
+        "g-climate",
+        "g-risk"
+      ],
+      "place": "Greater London, United Kingdom",
+      "coords": null,
+      "date": "2024 modelled concentrations; March 2025 one-year report",
+      "kind": "Reported indicators",
+      "unit": "% lower roadside NO₂ versus estimated no-ULEZ scenario",
+      "rows": [
+        [
+          "London-wide",
+          27
+        ],
+        [
+          "Central London",
+          54
+        ],
+        [
+          "Inner London",
+          29
+        ],
+        [
+          "Outer London",
+          24
+        ]
+      ],
+      "evidence": "The London-wide ULEZ report estimates roadside nitrogen dioxide concentrations in 2024 were 27% lower across London than without all phases of the scheme, with different reductions by zone. TfL notes a substantial burden of pollution-related mortality in outer London.",
+      "reasoning": "Emission standards and charges encourage replacement or reduced use of high-emission vehicles. Roadside concentration depends on traffic, weather, street geometry and background pollution. Exposure and vulnerability differ among residents and workers.",
+      "stakeholders": "Residents, drivers, businesses, public transport users, TfL and local authorities.",
+      "management": "Compare public transport availability, scrappage support, measured concentrations, exposure by socioeconomic group and health outcomes.",
+      "limit": "Percentages compare with a modelled counterfactual, not a directly observed before/after change. NO₂ is only one pollutant; reductions are not equivalent to changes in mortality or uniform exposure.",
+      "source": "https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/environment-and-climate-change-publications/london-wide-ultra-low-emission-zone-one-year-report",
+      "task": "Compare central and outer London percentage reductions; explain why this does not establish a comparison of absolute exposure.",
+      "guidance": "54−24 =30 percentage points. Starting concentrations, population distribution, travel patterns and other pollutants vary; absolute levels and population-weighted exposure are needed.",
+      "secondary": "https://tfl.gov.uk/corporate/about-tfl/air-quality"
+    },
+    {
+      "id": "nyc-heat-vulnerability-2026",
+      "title": "New York City: unequal heat vulnerability",
+      "topics": [
+        "g-g",
+        "g-climate",
+        "g-dev"
+      ],
+      "place": "New York City, USA",
+      "coords": null,
+      "date": "2016–2025 age-adjusted heat-stress death rates; NYC 2026 report",
+      "kind": "Reported indicators",
+      "unit": "heat-stress deaths per million people",
+      "rows": [
+        [
+          "Black New Yorkers",
+          1.2
+        ],
+        [
+          "Latino New Yorkers",
+          1
+        ],
+        [
+          "White New Yorkers",
+          0.4
+        ]
+      ],
+      "evidence": "The 2026 NYC heat mortality report presents different age-adjusted heat-stress death rates by racial or ethnic group over 2016–2025. The city uses a Heat Vulnerability Index to investigate neighbourhood differences.",
+      "reasoning": "Impervious surfaces and limited vegetation can intensify heat. Housing quality, affordable cooling, health and social isolation shape sensitivity and adaptive capacity. Structural inequalities can produce unequal exposure and access to protection.",
+      "stakeholders": "Residents, older people, outdoor workers, housing providers, health agencies and city planners.",
+      "management": "Use neighbourhood vulnerability mapping to target cooling access, shade, heat warnings and outreach. Compare availability, uptake and outcomes.",
+      "limit": "Group-level age-adjusted rates do not describe individual risk or prove a single cause. Direct heat-stress deaths differ from deaths indirectly aggravated by heat. Compare with equivalent indicators before ranking other cities.",
+      "source": "https://a816-dohbesp.nyc.gov/IndicatorPublic/key-topics/climatehealth/heat-report/",
+      "task": "Calculate the ratio between the reported Black and white heat-stress death rates. Explain why this is not evidence that ethnicity itself is the causal mechanism.",
+      "guidance": "1.2/0.4 =3. Investigate housing, exposure, healthcare, income and cooling access; these structural factors may mediate risk."
+    },
+    {
+      "id": "singapore-kallang-park",
+      "title": "Singapore: naturalised river and multifunctional floodplain",
+      "topics": [
+        "g-a",
+        "g-g",
+        "g-climate"
+      ],
+      "place": "Bishan–Ang Mo Kio Park, Singapore",
+      "coords": null,
+      "date": "PUB/NParks ABC Waters project account; accessed December 2026",
+      "kind": "Documented programme",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "PUB describes a joint project replacing a concrete channel through the park with a naturalised river. A multifunctional floodplain combines recreational space and capacity to accommodate high flows.",
+      "reasoning": "Widening river space allows water to spread during high discharge. Soil bioengineering and vegetation can stabilise banks and provide habitat, while everyday access to green space creates recreational benefits.",
+      "stakeholders": "PUB, NParks, residents, visitors, maintenance teams and biodiversity groups.",
+      "management": "Combine flood-compatible design, warnings, access management and ecological monitoring. Compare peak-flow capacity, habitat indicators, maintenance and safe public use.",
+      "limit": "The agency describes design and intended benefits; this is not a quantified before/after outcome assessment. A naturalised reach does not eliminate flooding across the wider catchment.",
+      "source": "https://www.pub.gov.sg/Public/Places-of-Interest/Our-Reservoirs-and-Waterways/Bishan-Ang-Mo-Kio-Park",
+      "task": "Compare the mechanism of this floodplain with the Happy Valley underground storage scheme.",
+      "guidance": "Both manage excess runoff, but Singapore provides room for water within a multifunctional surface landscape while Happy Valley temporarily stores stormwater below recreation land. Compare site constraints and measured effectiveness."
     }
   ]
 }
