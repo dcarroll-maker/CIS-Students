@@ -3113,6 +3113,172 @@
       "task": "Calculate Jordan's reported availability as a percentage of the scarcity reference and explain how supply diversification can change security without increasing natural freshwater availability.",
       "guidance": "19.4%; reuse, imports and desalination expand reliable supply but have energy, governance and cost constraints.",
       "secondary": "https://www.pub.gov.sg/Public/WaterLoop/OurWaterStory"
+    },
+    {
+      "id": "tarbela-expansion",
+      "title": "Tarbela Dam: hydropower expansion in the Indus basin",
+      "topics": [
+        "g-a",
+        "g-res"
+      ],
+      "place": "Indus River, Khyber Pakhtunkhwa, Pakistan",
+      "coords": null,
+      "date": "Fourth extension operational 2018; World Bank assessment 25 February 2020",
+      "kind": "Reported indicators",
+      "unit": "MW installed generating capacity",
+      "rows": [
+        [
+          "Before fourth extension",
+          3478
+        ],
+        [
+          "After fourth extension",
+          4888
+        ],
+        [
+          "Planned after fifth extension (2020 forecast)",
+          6298
+        ]
+      ],
+      "evidence": "The fourth extension added 1,410 MW to the existing multi-purpose dam and began generating electricity in 2018. By February 2020 the World Bank reported more than 6,200 GWh produced by the new plant. Its fifth-extension capacity estimate was a plan, not an observed result.",
+      "reasoning": "Retrofitting an existing reservoir for hydropower can increase output without creating an entirely new reservoir. Seasonal inflow and irrigation release schedules constrain electricity generation. Raising intakes can mitigate sedimentation risks.",
+      "stakeholders": "WAPDA, irrigation users, electricity consumers, lenders and communities affected by dam operation.",
+      "management": "Compare actual generation, tariffs, irrigation reliability, environmental flows and sediment management. Distinguish the extension's impacts from those of the original 1976 dam.",
+      "limit": "The financier's 2020 factsheet is dated and reports project benefits from its institutional perspective. Fifth-extension commissioning, displacement and independent ecological outcomes require additional evidence.",
+      "source": "https://www.worldbank.org/en/news/factsheet/2020/02/25/tarbela-fourth-hydropower-extension-project-t4hp",
+      "task": "Calculate the percentage capacity increase from the fourth extension. Explain why this is not the percentage increase in annual electricity.",
+      "guidance": "1,410/3,478 × 100 ≈40.5%. Installed capacity is maximum rated power; electricity generation depends on water availability, operating hours and grid constraints.",
+      "secondary": "https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099091326175031379"
+    },
+    {
+      "id": "murray-darling-integrated-plan",
+      "title": "Murray–Darling Basin: integrated planning and competing water demands",
+      "topics": [
+        "g-a",
+        "g-res"
+      ],
+      "place": "Murray–Darling Basin, Australia",
+      "coords": null,
+      "date": "2012 Basin Plan; 2023 legislative amendments; 2 December 2026 government release",
+      "kind": "Reported indicators",
+      "unit": "GL/year, policy recovery quantities",
+      "rows": [
+        [
+          "Original recovery quantity",
+          2750
+        ],
+        [
+          "Additional environmental recovery target",
+          450
+        ]
+      ],
+      "evidence": "The Basin Plan coordinates sustainable diversion limits, environmental water, irrigation efficiency, salinity, water quality and trading across multiple states. Amendments in 2023 extended deadlines and broadened recovery mechanisms. On 2 December 2026 the federal government announced plans for the final stages of the additional 450 GL environmental recovery programme.",
+      "reasoning": "Upstream withdrawals affect downstream wetlands and river-mouth processes. Allocation rules and environmental releases can protect ecological functions, while reduced extraction and purchases affect agricultural production and regional livelihoods.",
+      "stakeholders": "State and federal governments, irrigators, First Nations communities, environmental water holders and downstream residents.",
+      "management": "Compare water recovery, effective delivery to habitats, ecological indicators and farm adjustment. South Australia's downstream perspective should be contrasted with irrigator and First Nations evidence.",
+      "limit": "Policy quantities are targets rather than total delivered environmental flows. Meeting a recovery target does not establish ecological outcomes, and the 2026 review may change future policy.",
+      "source": "https://www.environment.sa.gov.au/topics/water-and-river-murray/projects-plans-security-and-legislation/legislation-and-policies/basin-plan",
+      "task": "Calculate the additional target as a percentage of the original quantity; explain why a basin-wide plan is needed.",
+      "guidance": "450/2,750 ×100 ≈16.4%. Abstraction and water-quality changes propagate downstream across political boundaries; coordinated allocation, monitoring and stakeholder participation are needed.",
+      "secondary": "https://minister.dcceew.gov.au/watt/media-releases/final-stages-murray-darling-450gl-water-recovery"
+    },
+    {
+      "id": "gerd-nile-negotiations",
+      "title": "Grand Ethiopian Renaissance Dam: transboundary water negotiation",
+      "topics": [
+        "g-a",
+        "g-res",
+        "g-power"
+      ],
+      "place": "Blue Nile, Ethiopia; downstream Sudan and Egypt",
+      "coords": null,
+      "date": "Construction began April 2011; 2015 Declaration of Principles; UN Security Council statement 2021; diplomatic correspondence September 2025",
+      "kind": "Documented programme",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "The 2015 Declaration of Principles established a basis for cooperation. The UN Security Council in September 2021 encouraged resumed African Union-led talks on filling and operation. Egypt and Ethiopia submitted opposing positions to the UN in September 2025 following the dam's inauguration.",
+      "reasoning": "Hydropower generation depends on reservoir head and controlled releases. Reservoir filling and drought-management rules affect the timing and reliability of downstream water availability. Competing development priorities and legal interpretations complicate negotiations.",
+      "stakeholders": "Ethiopia seeks electricity and development; Egypt emphasises downstream water security; Sudan has interests in coordinated flows, dam safety and cooperation. Each state has multiple internal perspectives.",
+      "management": "Evaluate shared hydrological data, drought release rules, operational coordination, dispute resolution and negotiated benefits.",
+      "limit": "Diplomatic statements establish actor positions, not independently verified hydrological impacts or a definitive legal judgement. Do not infer that negotiations are currently resolved.",
+      "source": "https://mandates.un.org/mandate/S/PRST/2021/18?subject=Dams",
+      "task": "Explain why an upstream hydropower dam can create political tensions even when water passes through turbines.",
+      "guidance": "Reservoir filling, storage and drought operations change flow timing; uncertainty over release rules can increase downstream insecurity even when much of the water ultimately continues downstream.",
+      "secondary": "https://digitallibrary.un.org/record/4088202?ln=en"
+    },
+    {
+      "id": "ethiopia-psnp-food-security",
+      "title": "Ethiopia: social protection and measured food-security outcomes",
+      "topics": [
+        "g-f",
+        "g-dev",
+        "g-risk"
+      ],
+      "place": "Rural highland regions, Ethiopia",
+      "coords": null,
+      "date": "August 2019 and June 2020 panel surveys; World Bank research account 2021",
+      "kind": "Reported indicators",
+      "unit": "Change in self-reported food-gap duration (months)",
+      "rows": [
+        [
+          "Households outside PSNP",
+          0.5
+        ],
+        [
+          "PSNP participants",
+          0.1
+        ]
+      ],
+      "evidence": "Researchers re-interviewed approximately 1,500 mothers in four highland regions. The average food-gap increase was smaller among Productive Safety Net Program participants than among non-participants. A new phase of World Bank support was approved in March 2026.",
+      "reasoning": "Transfers and public works can support household purchasing power during income shocks. Pre-existing social protection can protect access to food without directly increasing national production.",
+      "stakeholders": "Food-insecure households, government, local administrators, public works participants, World Bank and donors.",
+      "management": "Evaluate targeting, timely payments, coverage, market functioning, diet quality and effects on livelihoods. Distinguish programme reach from measured outcomes.",
+      "limit": "The study was not nationally representative and used self-reported food gaps. Its longitudinal statistical approach improves comparison but cannot establish effects in every region or during later conflicts.",
+      "source": "https://blogs.worldbank.org/en/developmenttalk/covid-19-and-food-security-ethiopia-do-social-protection-programs-protect",
+      "task": "Calculate the difference between the two reported changes. Explain why the programme addresses food access and stability.",
+      "guidance": "0.4 months; transfers can cushion income shocks and maintain food purchasing power. This difference is descriptive, not a randomised effect estimate.",
+      "secondary": "https://www.worldbank.org/en/news/press-release/2026/03/03/ethiopia-a-new-phase-of-support-for-safety-nets-will-foster-resilience-and-create-pathways-to-decent-jobs"
+    },
+    {
+      "id": "tonga-damage-recovery",
+      "title": "Tonga 2022: volcanic hazard impacts and recovery",
+      "topics": [
+        "g-d",
+        "g-b",
+        "g-risk"
+      ],
+      "place": "Tonga, Pacific Ocean",
+      "coords": null,
+      "date": "World Bank rapid assessment 14 February 2022; resilience operation January 2024",
+      "kind": "Reported indicators",
+      "unit": "US$ million estimated direct physical damage",
+      "rows": [
+        [
+          "Total damage",
+          90.4
+        ],
+        [
+          "Tongatapu damage (subset)",
+          69
+        ],
+        [
+          "Agricultural sector",
+          20.9
+        ],
+        [
+          "Infrastructure",
+          20.9
+        ]
+      ],
+      "evidence": "The World Bank estimated physical damage at US$90.4 million, approximately 18.5% of GDP, and about 85,000 people affected. Water contamination, loss of tourism assets and damage to the submarine cable impaired recovery. A 2024 resilience operation included a US$5 million grant and a contingent US$20 million emergency financing option.",
+      "reasoning": "A submarine eruption can create cascading tsunami, ashfall and communication impacts. Small-island remoteness, infrastructure concentration and dependence on marine transport can amplify disruption.",
+      "stakeholders": "Households, fishers, tourism workers, government, transport operators and international development partners.",
+      "management": "Compare safe water, redundant communications, preparedness, financial buffers and resilient infrastructure. Evaluate recovery across islands and livelihood groups.",
+      "limit": "This early assessment estimates direct physical damages, not the total economic loss or long-term wellbeing. Tongatapu is a geographic subset; other rows are sector categories and must not be summed.",
+      "source": "https://www.worldbank.org/en/news/press-release/2022/02/14/tonga-volcanic-eruption-and-tsunami-world-bank-disaster-assessment-report-estimates-damages-at-us-90m",
+      "task": "Calculate Tongatapu's share of estimated total damage; explain one secondary impact on wellbeing.",
+      "guidance": "69/90.4 ≈76.3%. Ash-contaminated water and disrupted communications can restrict safe services, healthcare and recovery.",
+      "secondary": "https://www.worldbank.org/en/news/press-release/2024/01/19/world-bank-boosts-support-for-tonga-to-build-resilience-strengthen-disaster-preparedness"
     }
   ]
 }
