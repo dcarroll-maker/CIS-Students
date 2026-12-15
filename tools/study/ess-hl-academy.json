@@ -65,7 +65,14 @@
           "guidance": "A law may set an enforceable duty but limited inspection or enforcement weakens compliance; unequal access to evidence, representation and remedies can leave affected communities without protection."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Legal duty",
+        "Compliance monitoring",
+        "Enforcement / remedy",
+        "Ecological outcome"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-002",
@@ -127,7 +134,14 @@
           "guidance": "Production and replacement demand increase extraction and energy use; GDP measures monetary activity rather than material stocks, pollution or ecosystem integrity."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Extraction",
+        "Production",
+        "Use",
+        "Discard / recovery"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-003",
@@ -877,7 +891,14 @@
           "guidance": "Calcifying organisms incorporate carbonate into shells; buried carbonate sediments may lithify. Weathering, tectonic processes and dissolution can return carbon; the stock is not permanently inaccessible."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Dissolved inorganic carbon",
+        "Calcification",
+        "Buried carbonate sediment",
+        "Carbonate rock"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-012",
@@ -1533,7 +1554,12 @@
           "guidance": "NPP falls from 18 to 5 in this example because respiration increases more than GPP. Community composition and maintenance demand change; actual succession trajectories vary."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Early GPP 30; R 12; NPP 18",
+        "Later GPP 50; R 45; NPP 5"
+      ],
+      "diagramKind": "Comparison / conceptual representation"
     },
     {
       "id": "hl-period-019",
@@ -1597,7 +1623,13 @@
           "guidance": "Repeated mowing removes woody recruits and maintains conditions favouring grasses. Removing the disturbance may allow succession, but seed supply, soil and feedbacks affect the trajectory."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Repeated mowing",
+        "Woody seedlings removed",
+        "Grass-dominated state maintained"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-020",
@@ -1791,7 +1823,13 @@
           "guidance": "Reduced gene flow allows independent drift, mutation and selection; divergence can produce reproductive barriers. Geographic separation alone does not establish a new species."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Reduced gene flow",
+        "Independent evolutionary change",
+        "Possible reproductive isolation"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-023",
@@ -2336,7 +2374,14 @@
           "guidance": "Habitat removal reduces available area and isolates populations; roads and edges change microclimate and access for exploitation or invasives, affecting survival and reproduction."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Forest clearing",
+        "Habitat fragmentation",
+        "Reduced connectivity",
+        "Smaller isolated populations"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-030",
@@ -2600,7 +2645,15 @@
           "guidance": "More woody cover may lower flammable grass and fire, enabling additional woody establishment. Feedback is reinforcing, but outcomes depend on climate, species, grazing and disturbance."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Woody establishment increases",
+        "Shade increases",
+        "Flammable grass declines",
+        "Fire pressure may decline",
+        "Woody establishment increases"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-034",
@@ -3308,7 +3361,13 @@
           "guidance": "Warmer seawater generally has lower density and greater salinity generally increases density; stable lighter-over-denser layers inhibit vertical mixing. Actual density depends on both variables and pressure."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Surface: warmer / potentially fresher water",
+        "Thermocline / halocline",
+        "Deep: cooler / potentially saltier water"
+      ],
+      "diagramKind": "Comparison / conceptual representation"
     },
     {
       "id": "hl-period-042",
@@ -3373,7 +3432,14 @@
           "guidance": "Surface water displacement can draw nutrient-rich deeper water into the photic zone; nutrients support phytoplankton if light and other conditions allow, increasing food-web production."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Offshore surface transport",
+        "Upward replacement flow",
+        "Nutrients reach photic zone",
+        "Potential phytoplankton growth"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-043",
@@ -3783,7 +3849,13 @@
           "guidance": "Mixing can carry limiting nutrients into the photic zone, promoting growth; mixing can also reduce average light exposure. Net response depends on depth, season and limitations."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Seasonal mixing",
+        "Nutrients enter surface layer",
+        "Growth if light sufficient"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-048",
@@ -4105,7 +4177,15 @@
           "guidance": "Nutrients may stimulate algal growth; dying biomass supports aerobic microbial decomposition, raising oxygen demand. If replenishment is insufficient, DO falls; not every bloom produces toxins."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Nutrient input",
+        "Algal growth",
+        "Organic matter decomposition",
+        "Oxygen demand rises",
+        "Potential hypoxia"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-052",
@@ -4262,7 +4342,14 @@
           "guidance": "BOD is 4.5 mg/L for a valid undiluted sample and indicates oxygen demand; assemblages integrate conditions over time but respond to habitat too. Both require valid methods."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Initial dissolved oxygen",
+        "Five-day dark incubation at 20°C",
+        "Final dissolved oxygen",
+        "BOD₅ from valid difference"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-054",
@@ -4591,7 +4678,14 @@
           "guidance": "Credible shared rules can constrain individual extraction, monitor compliance and align incentives with long-term stock renewal; legitimacy, participation and enforceability matter."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Individual harvest incentive",
+        "Rising collective effort",
+        "Stock declines",
+        "Competition for remaining stock"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-059",
@@ -4906,7 +5000,14 @@
           "guidance": "Stock = 1.2 × 0.1 × 0.02 = 0.0024 Mg C/m², or 24 Mg C/ha. Depth, density and coarse fragments affect mass represented; compare equivalent soil masses when appropriate."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Bulk density × depth",
+        "Dry soil mass per area",
+        "× carbon fraction",
+        "Carbon stock per area"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-063",
@@ -5310,7 +5411,13 @@
           "guidance": "The observed decline is 6°C/km for this profile; environmental rate describes actual surrounding air, whereas an adiabatic rate describes temperature change of a parcel due to pressure change without heat exchange."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "24°C at 0 m",
+        "18°C at 1,000 m",
+        "Observed decline: 6°C/km"
+      ],
+      "diagramKind": "Comparison / conceptual representation"
     },
     {
       "id": "hl-period-069",
@@ -5476,7 +5583,14 @@
           "guidance": "Oxygenic photosynthesis releases O₂; early oxygen reacted with reduced materials, and accumulation occurred as production exceeded sinks. Rising O₂ enabled expanded aerobic metabolism and stratospheric ozone formation."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Oxygenic photosynthesis",
+        "Oxygen sinks initially consume O₂",
+        "Net oxygen accumulation",
+        "Ozone formation / expanded aerobic metabolism"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-071",
@@ -5748,7 +5862,15 @@
           "guidance": "A change in one element can alter conditions affecting another through feedbacks; thresholds and timescales are uncertain, so interaction increases potential risk without proving an inevitable cascade."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Warming",
+        "Ice loss",
+        "Lower albedo",
+        "More absorbed solar radiation",
+        "Further warming"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-074",
@@ -6083,7 +6205,12 @@
           "guidance": "CDR reduces atmospheric CO₂ if net removal is durable; SRM changes radiative balance without directly reducing CO₂ or ocean acidification, and creates governance and termination risks."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Carbon removal: net CO₂ removed",
+        "Solar modification: less absorbed sunlight"
+      ],
+      "diagramKind": "Comparison / conceptual representation"
     },
     {
       "id": "hl-period-079",
@@ -6306,7 +6433,14 @@
           "guidance": "Cold winter conditions allow reactions on polar stratospheric clouds that activate halogens; isolation limits mixing, and returning sunlight initiates radical reactions that destroy ozone. Bromine also contributes."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Cold polar stratosphere",
+        "Cloud surface reactions activate halogens",
+        "Spring sunlight",
+        "Catalytic ozone destruction"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-082",
@@ -6951,7 +7085,14 @@
           "guidance": "Harvest exceeds regeneration by 10 units/year in the example, reducing stock; recovery and ecosystem function may be constrained even below average growth due to thresholds and variability."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Renewable stock",
+        "Growth +20 units/year",
+        "Harvest −30 units/year",
+        "Net change −10 units/year"
+      ],
+      "diagramKind": "Comparison / conceptual representation"
     },
     {
       "id": "hl-period-091",
@@ -7397,7 +7538,13 @@
           "guidance": "Impact rises 8% while GDP rises 20%, so intensity falls but total impact increases. An impact fall to 95 with GDP growth is absolute decoupling under the stated boundary."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "GDP +20%",
+        "Impact +8%: relative decoupling",
+        "Impact −5%: absolute decoupling"
+      ],
+      "diagramKind": "Comparison / conceptual representation"
     },
     {
       "id": "hl-period-097",
@@ -7986,7 +8133,14 @@
           "guidance": "Durable, repairable and reusable components reduce virgin extraction and waste; passive design can reduce operational energy. Rebound, embodied impacts and actual recovery rates affect results."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Material extraction",
+        "Building construction / use",
+        "Repair and component reuse",
+        "Reduced demand for virgin materials"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-105",
@@ -8139,7 +8293,13 @@
           "guidance": "Stable inversion suppresses vertical mixing; weak winds and enclosed terrain reduce dispersion. Sunlight drives photochemical reactions, so pollutant concentrations depend on both emissions and weather."
         }
       ],
-      "exemplars": []
+      "exemplars": [],
+      "diagram": [
+        "Warm layer above cooler surface air",
+        "Suppressed vertical mixing",
+        "Pollutant accumulation near surface"
+      ],
+      "diagramKind": "Conceptual process sequence"
     },
     {
       "id": "hl-period-107",

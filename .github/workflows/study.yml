@@ -38,6 +38,7 @@ jobs:
         run: |
           export CIS_CHROME="$(command -v google-chrome || command -v chromium || true)"
           if [ -z "$CIS_CHROME" ]; then "$RUNNER_TEMP/study-browser/node_modules/.bin/playwright" install chromium; fi
+          node tools/study/ess-hl-academy-browser.cjs
           node tools/study/browser-smoke.cjs
       - name: Live World Bank provider probe
         continue-on-error: true
