@@ -219,12 +219,13 @@
       "level": "SL/HL",
       "requirement": "One desertification case with human and physical dimensions",
       "links": [
+        "sahel-restoration-2026",
         "loess-restoration",
         "loess-plateau",
         "aral-water-balance"
       ],
       "status": "partial",
-      "next": "Use dated Loess Plateau erosion and vegetation recovery; distinguish dryland degradation from formal desertification and obtain independent household and water outcomes."
+      "next": "Compare Loess restoration outcomes with the dated Great Green Wall programme target; obtain independently monitored soil, water, vegetation and livelihood outcomes."
     },
     {
       "id": "g-c-4-req-2",
@@ -336,7 +337,7 @@
         "akagera-tourism-sharing"
       ],
       "status": "candidate",
-      "next": "Compare revenue sharing, local benefit and conservation outcomes, independent evidence and relevant income classification."
+      "next": "Retain Akagera as the low-income tourism candidate; Venice access fees are a contrasting visitor-management example, not a substitute for the prescribed low-income-country case. Verify local revenue, access, conservation and income classification."
     },
     {
       "id": "g-f-2-req-1",
