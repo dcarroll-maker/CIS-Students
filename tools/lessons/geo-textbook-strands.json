@@ -1,0 +1,834 @@
+{
+  "version": 1,
+  "scope": "Original supplementary strand reading; not exhaustive statement-level syllabus coverage.",
+  "records": [
+    {
+      "id": "g-a-1",
+      "title": "Water transfers and stores",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "A drainage basin is an open system bounded by a surface watershed; groundwater may cross that boundary. Precipitation is partitioned between interception, infiltration and runoff. Soil moisture, groundwater and channels store water, while evapotranspiration and discharge remove it. Over a defined period P = Q + ET + ΔS, using consistent units."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Infiltration-excess runoff occurs when rainfall intensity exceeds infiltration capacity; saturation-excess runoff occurs when soil storage is full. Vegetation, geology, slope and antecedent moisture influence which pathway dominates. Baseflow can sustain a river after rainfall ceases."
+        }
+      ],
+      "check": {
+        "question": "If P=80 mm, Q=30 mm and ET=35 mm, calculate the change in storage.",
+        "answer": "+15 mm; accumulation, assuming negligible cross-boundary exchange."
+      }
+    },
+    {
+      "id": "g-a-2",
+      "title": "Flood hydrographs and management",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "A storm hydrograph represents discharge through time. Peak discharge is a rate, whereas the area under the curve represents water volume. Lag time is the interval between peak rainfall and peak discharge. Relief, drainage density, impermeability and antecedent moisture influence the rising limb."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Flood risk combines hazard, exposure and vulnerability. Upstream storage can attenuate discharge peaks; floodplain zoning reduces exposure. Embankments may protect one reach while redirecting risk downstream. Compare strategies using design capacity, maintenance, land costs and residual risk."
+        }
+      ],
+      "check": {
+        "question": "Rainfall peaks at 13:00 and discharge at 16:00. Calculate lag time.",
+        "answer": "3 hours."
+      }
+    },
+    {
+      "id": "g-a-3",
+      "title": "Water insecurity and quality",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Physical scarcity occurs when available water is insufficient relative to demand; economic scarcity occurs when infrastructure or institutions prevent access to available water. Abstraction exceeding recharge may lower groundwater levels and encourage saline intrusion in coastal aquifers."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Nutrients from farming can enter rivers through runoff and drainage, stimulating algal growth; decomposition can reduce dissolved oxygen. Treatment, distribution, affordability and seasonal supply affect access. National water totals can conceal local deficits."
+        }
+      ],
+      "check": {
+        "question": "Explain why a water-rich region may lack safe household water.",
+        "answer": "Contamination, inadequate treatment or distribution, and unaffordable access can reduce usable supply."
+      }
+    },
+    {
+      "id": "g-a-4",
+      "title": "Basin governance",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Integrated water resources management coordinates allocation, water quality, land use and ecosystem needs across the basin. Dams can store water, generate electricity and regulate flows, but may trap sediment, alter seasonal releases and displace communities."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Wetlands provide storage, habitat and nutrient processing subject to their condition. Environmental flows maintain water regimes needed by ecosystems. Shared rivers require negotiation, monitoring and dispute resolution. Evaluate reliability, affordability, rights and downstream effects rather than supply alone."
+        }
+      ],
+      "check": {
+        "question": "Why might an upstream dam increase downstream insecurity?",
+        "answer": "Altered release timing or allocation and sediment trapping may reduce downstream access and ecosystem services."
+      }
+    },
+    {
+      "id": "g-b-1",
+      "title": "Ocean circulation and ENSO",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Wind-driven currents and density differences redistribute ocean heat. Upwelling brings relatively cold nutrient-rich water into the sunlit layer. Normal equatorial Pacific trade winds help accumulate warm surface water in the west; during El Niño, altered winds and ocean–atmosphere coupling often weaken eastern Pacific upwelling and shift rainfall."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "La Niña broadly strengthens the opposite pattern, but local impacts depend on season and geography. Tropical cyclones draw energy from warm ocean surfaces and latent heat released through convection; vertical wind shear influences development. Storm surge, waves and rainfall can compound coastal hazards."
+        }
+      ],
+      "check": {
+        "question": "Why may El Niño reduce marine productivity off Peru?",
+        "answer": "Reduced upwelling limits nutrients for phytoplankton, affecting food webs."
+      }
+    },
+    {
+      "id": "g-b-2",
+      "title": "Coastal energy and sediment cells",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Wave refraction can concentrate energy on headlands and disperse it in bays, depending on bathymetry. Hydraulic action, abrasion and solution contribute to erosion; geology and fractures affect resistance. Oblique swash and downslope backwash can drive longshore drift."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "A sediment cell has inputs, transfers and outputs; boundaries are imperfect. Storms and tides move sediment across and along shore. Negative sediment budgets tend towards loss of stored sediment, but shoreline response depends on geology, morphology and sea level."
+        }
+      ],
+      "check": {
+        "question": "Inputs 12,000 and outputs 15,000 m³/year: net balance?",
+        "answer": "−3,000 m³/year."
+      }
+    },
+    {
+      "id": "g-b-3",
+      "title": "Coastal protection",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Seawalls defend a fixed line but may require costly maintenance and cause scour. Groynes retain sediment updrift, potentially starving downdrift beaches. Nourishment adds sediment, while dunes and mangroves can absorb energy where conditions permit."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Managed realignment creates space for tidal processes but can impose costs on landholders. Ports, housing, tourism and conservation compete for limited space. Assess interventions across the sediment cell, over an explicit time horizon, and consider who pays and benefits."
+        }
+      ],
+      "check": {
+        "question": "Why can a successful defence increase risk elsewhere?",
+        "answer": "It can interrupt sediment transport or redirect wave and flood effects."
+      }
+    },
+    {
+      "id": "g-b-4",
+      "title": "Ocean commons",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Coastal states have resource rights within exclusive economic zones; high-seas management depends heavily on international cooperation. Mobile fish populations, shipping and pollution cross boundaries. Common-pool resources are difficult to exclude users from and can be depleted by competing extraction."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Quotas, protected areas, gear restrictions and monitoring can reduce pressure but may displace effort or disadvantage small-scale fishers. Marine plastics, nutrient pollution and warming require action beyond fisheries management. Measure actual ecological outcomes, not simply designated area."
+        }
+      ],
+      "check": {
+        "question": "Why is protected area size insufficient to measure success?",
+        "answer": "Location, enforcement, permitted activities and observed ecological change matter."
+      }
+    },
+    {
+      "id": "g-c-1",
+      "title": "Cold and arid thresholds",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Aridity describes climatic moisture deficit, not simply high temperature. Precipitation divided by potential evapotranspiration helps compare climates; annual averages may conceal seasonal extremes. Permafrost is ground remaining at or below 0°C for at least two consecutive years; its active layer thaws seasonally."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Cold environments face limited growing seasons and unstable ground; arid environments face water scarcity and heat stress. Technology and infrastructure can reduce constraints but often introduce energy demand and dependence. Conditions vary considerably within each environment."
+        }
+      ],
+      "check": {
+        "question": "P=100 mm, PET=1,000 mm: calculate P/PET.",
+        "answer": "0.10."
+      }
+    },
+    {
+      "id": "g-c-2",
+      "title": "Extreme landscape processes",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Freeze–thaw weathering needs water and repeated crossings of freezing conditions. Glaciers erode by abrasion and plucking and deposit sediment as ice melts. Periglacial processes include frost heave, solifluction and thermokarst where ground ice thaws."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "In deserts, episodic flash floods transport sediment; wind deflates fine particles and deposits sand when transport capacity falls. Salt weathering can fracture porous rock. Landforms reflect interacting climate, geology, sediment supply and time, including former climatic conditions."
+        }
+      ],
+      "check": {
+        "question": "Why may a short desert rainstorm have major geomorphic effects?",
+        "answer": "Intense rain and limited infiltration or vegetation can generate rapid sediment-carrying runoff."
+      }
+    },
+    {
+      "id": "g-c-3",
+      "title": "Development and fragility",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Mining, tourism and specialised livelihoods can generate jobs and revenue, but remoteness, seasonal access and environmental thresholds raise costs. Roads fragment habitats and alter drainage; water-intensive extraction competes with households and ecosystems in arid regions."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Cold-region infrastructure may be affected by thaw and short construction seasons. Tourism may bring imported supplies and seasonal employment. Local and Indigenous communities can have different rights and priorities from investors. Assess cumulative impacts, rehabilitation and locally retained benefits."
+        }
+      ],
+      "check": {
+        "question": "Why might mining revenue fail to create long-term local development?",
+        "answer": "Profits may leave the area and skills or economic diversification may remain limited."
+      }
+    },
+    {
+      "id": "g-c-4",
+      "title": "Extreme environments in transition",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Desertification is land degradation in drylands arising from climatic variations and human activities, not simply desert expansion. Vegetation removal, overgrazing and poorly managed irrigation may reduce soil function through erosion or salinisation."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Warming in cold regions may deepen active layers, destabilise ice-rich ground and alter drainage. Adaptation includes soil restoration, water harvesting, revised foundations and, where unavoidable, relocation. Tenure, local participation and monitoring affect durability."
+        }
+      ],
+      "check": {
+        "question": "Why can irrigation contribute to land degradation?",
+        "answer": "Poor drainage and high evaporation may concentrate salts and reduce soil fertility."
+      }
+    },
+    {
+      "id": "g-d-1",
+      "title": "Tectonic mechanisms",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "At divergent margins, extension and decompression melting can create new crust. At convergent margins, subduction generates earthquakes along the interface and within the slab; fluids from the slab promote melting in the overlying mantle. Continental collision can generate earthquakes without subduction-related volcanism."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Transform margins accommodate lateral motion; frictional locking and sudden slip release accumulated strain as seismic waves. Slope instability also depends on gravity, material strength, water and triggering processes and is not confined to plate margins."
+        }
+      ],
+      "check": {
+        "question": "Why are earthquakes common at transform margins?",
+        "answer": "Relative motion accumulates stress along locked faults until sudden slip occurs."
+      }
+    },
+    {
+      "id": "g-d-2",
+      "title": "Hazard distribution and measurement",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Hazards vary in magnitude, frequency, duration and spatial extent. Earthquake magnitude measures energy released; intensity describes shaking at a location. Depth, distance and ground conditions affect shaking. Volcanic hazards have different footprints shaped by wind, terrain and eruption style."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Mass movements vary with material, water content, slope and velocity. Risk combines hazard with exposure and vulnerability. An intensity map is not a map of expected loss unless these dimensions are considered. Compare consistent indicators across places."
+        }
+      ],
+      "check": {
+        "question": "Why may a smaller earthquake cause greater damage?",
+        "answer": "Shallow focus, proximity, ground conditions and vulnerable construction can increase local impacts."
+      }
+    },
+    {
+      "id": "g-d-3",
+      "title": "Unequal disaster vulnerability",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Disasters occur when hazards interact with exposed and vulnerable communities, disrupting functioning beyond available coping capacity. Income and housing quality affect structural safety; land markets and exclusion can push households onto unstable land."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Age, disability, language and access to information affect preparation and response. Governance shapes enforcement, emergency services and reconstruction. Mortality, displacement and financial losses capture different outcomes and may be reported at different dates. National wealth does not eliminate neighbourhood inequalities."
+        }
+      ],
+      "check": {
+        "question": "Why can equal exposure result in unequal recovery times?",
+        "answer": "Savings, insurance, tenure, social networks and public services vary."
+      }
+    },
+    {
+      "id": "g-d-4",
+      "title": "Preparedness and recovery",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Building codes and retrofits reduce structural vulnerability; land-use planning reduces exposure; monitoring and warning support protective action. Earthquake early warning detects an event underway, unlike precise prediction of a future earthquake, which is not reliable."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Drills and inclusive communication work only if people can access safe locations. Recovery can reproduce vulnerabilities or reduce them through safer construction and livelihood support. Evaluate warning reach, shelter accessibility, enforcement and recovery time rather than equipment counts alone."
+        }
+      ],
+      "check": {
+        "question": "Distinguish earthquake early warning from prediction.",
+        "answer": "Early warning detects rupture after it begins; prediction would identify a future event before rupture."
+      }
+    },
+    {
+      "id": "g-e-1",
+      "title": "Leisure participation",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Leisure is discretionary time and activity; tourism involves travel outside the usual environment, while recreation can occur locally. Participation reflects income, free time, health, age, cultural norms and accessibility. Facility catchments depend on travel cost and competing alternatives."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "International flows reflect disposable income, travel rules, exchange rates, connectivity, seasonal climate and perceived risk. Participation statistics may count trips, memberships or individuals; these are not interchangeable. National comparisons should consider unequal access within societies."
+        }
+      ],
+      "check": {
+        "question": "Why can households with equal incomes have different leisure participation?",
+        "answer": "Time, care responsibilities, transport, health or preferences may differ."
+      }
+    },
+    {
+      "id": "g-e-2",
+      "title": "Local impacts and the multiplier",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Tourism and sport create direct jobs and expenditure, indirect demand through suppliers and induced spending by workers. Leakage through imports, foreign ownership and savings weakens the local multiplier. Seasonal demand can create unstable incomes."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Event infrastructure can benefit residents but has opportunity costs. Visitor growth may increase rents, congestion, water demand and waste while generating conservation finance. Rural festival location reflects access, land availability and cultural identity. Assess resident views, locally retained spending and environmental conditions."
+        }
+      ],
+      "check": {
+        "question": "Give an example of direct and indirect tourism employment.",
+        "answer": "Hotel receptionist is direct; a farmer supplying the hotel is indirect."
+      }
+    },
+    {
+      "id": "g-e-3",
+      "title": "Global leisure networks",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Airline hubs, platforms, hotel chains and media networks connect destinations to markets. Connectivity expands demand but creates dependence on transport costs, intermediaries and origin markets. International sporting events may attract investment and accelerate redevelopment."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Bid costs, construction, security and post-event maintenance may outweigh gains. Economic studies should distinguish new expenditure from displaced expenditure and consider alternative uses of public funds. Benefits may favour established centres or corporate sponsors rather than affected neighbourhoods."
+        }
+      ],
+      "check": {
+        "question": "Why is gross event spending not net economic benefit?",
+        "answer": "It omits opportunity costs, leakage, displacement and public costs."
+      }
+    },
+    {
+      "id": "g-e-4",
+      "title": "Managing visitor pressure",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Carrying capacity includes ecological thresholds, resident tolerance, facility capacity and visitor experience. Zoning, timed entry, caps, prices and transport rules address different pressures. Dispersal may spread benefits but transfer harm to less prepared places."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Community-based tourism and ecotourism need evidence of participation, environmental protection and retained revenue. Management should respond to monitoring instead of assuming a fixed universal limit. Access and affordability matter when restricting public resources."
+        }
+      ],
+      "check": {
+        "question": "Why might an entrance fee reduce pressure but worsen equity?",
+        "answer": "It may reduce demand while excluding people unable to afford it."
+      }
+    },
+    {
+      "id": "g-f-1",
+      "title": "Food and health indicators",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Food security includes availability, access, utilisation and stability. National food supply measures averages; undernourishment estimates chronic insufficient energy intake. Neither directly measures individual diets or micronutrient deficiencies."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Life expectancy and infant mortality capture different health outcomes; incidence counts new cases during a period, prevalence existing cases. Reporting quality, age structure and definitions affect comparisons. Undernutrition and obesity may coexist within a country."
+        }
+      ],
+      "check": {
+        "question": "Distinguish incidence from prevalence.",
+        "answer": "Incidence counts new cases; prevalence measures existing cases within a population."
+      }
+    },
+    {
+      "id": "g-f-2",
+      "title": "Food and disease systems",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Agricultural production links soils, water, technology, labour, distribution and consumption. Commercial supply chains connect distant producers and markets, creating dependence on storage and transport."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Disease pathways differ: malaria is transmitted through infected mosquitoes; waterborne infections may spread through contaminated water. Rainfall, temperature, sanitation, mobility and healthcare affect pathways differently. Association is not causation; consider exposure, surveillance and confounders."
+        }
+      ],
+      "check": {
+        "question": "Why might reported disease cases rise after better surveillance?",
+        "answer": "Improved detection reveals previously uncounted cases."
+      }
+    },
+    {
+      "id": "g-f-3",
+      "title": "Power, famine and access",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Famine is an extreme food-security crisis involving severe deprivation and related mortality; formal classifications require multiple indicators. Drought may trigger insecurity, but conflict, prices, displacement and restricted aid can intensify it."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Food sovereignty concerns people's capacity to shape food systems; food security concerns outcomes. Retailers, input suppliers, landowners and farmers have unequal bargaining power. Trade and intensification may increase supply while exposing producers to volatile prices and debt."
+        }
+      ],
+      "check": {
+        "question": "Why can famine occur despite food in markets?",
+        "answer": "Households may lose income, access, transport or entitlements to obtain food."
+      }
+    },
+    {
+      "id": "g-f-4",
+      "title": "Resilient food and health futures",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Crop diversity, storage, soil conservation and robust supply routes may reduce simultaneous failures. Biofortification improves nutrient content but does not replace diverse diets or equitable access."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Public-health resilience depends on surveillance, prevention, staffing, accessible care and trusted communication. Pandemics can disrupt labour, trade and schooling; interventions may impose unequal costs. Evaluate nutrition, affordability, continuity, access and environmental effects."
+        }
+      ],
+      "check": {
+        "question": "Why is higher average yield not sufficient to demonstrate resilience?",
+        "answer": "Yield stability during shocks, affordability, distribution and environmental effects also matter."
+      }
+    },
+    {
+      "id": "g-g-1",
+      "title": "Urban hierarchy and morphology",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Urban networks form hierarchies according to functions, population and connectivity. Higher-order services generally need larger catchments, although digital access and transport change patterns. Land values reflect accessibility, demand, supply and planning."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Bid-rent theory suggests users compete for accessible locations, producing gradients under simplifying assumptions. Real cities may be polycentric and shaped by history, terrain, zoning and inequality. Compare idealised models with mapped observations."
+        }
+      ],
+      "check": {
+        "question": "Why might a suburban interchange have high land values?",
+        "answer": "It provides accessibility and concentrated demand outside the traditional centre."
+      }
+    },
+    {
+      "id": "g-g-2",
+      "title": "Urban growth and restructuring",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Urbanisation is an increase in the urban share of population; urban growth is an increase in urban population or extent. Rural–urban migration, natural increase and administrative reclassification contribute differently. Suburbanisation redistributes people or activities outward."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Agglomeration offers shared labour markets, suppliers and knowledge but can increase congestion and land costs. Infrastructure shapes development corridors; regeneration may improve services while displacing residents. Distinguish demographic change from morphological change."
+        }
+      ],
+      "check": {
+        "question": "Can urban population grow while the urbanisation rate falls?",
+        "answer": "Yes, if rural population grows faster."
+      }
+    },
+    {
+      "id": "g-g-3",
+      "title": "Urban stresses and inequality",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Urban heat islands reflect heat storage in built surfaces, reduced evapotranspiration, anthropogenic heat and altered ventilation. Patterns vary by time, weather and urban form. Air pollution depends on emissions, chemistry, dispersion and regional transport."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Traffic congestion, flood risk and housing costs have uneven impacts. Contested redevelopment can redistribute exposure and access. Citywide means conceal high-risk streets or households. Combine environmental observations with population and vulnerability data."
+        }
+      ],
+      "check": {
+        "question": "Why is satellite land-surface temperature different from air temperature?",
+        "answer": "It measures the radiating surface, not air at a specified height."
+      }
+    },
+    {
+      "id": "g-g-4",
+      "title": "Sustainable urban systems",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Compact mixed-use development and public transport can shorten trips and reduce car dependence if housing and services remain accessible. Green infrastructure supports cooling, drainage and biodiversity; maintenance and spatial distribution determine benefits."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Circular systems reduce material and energy demand, while resilience planning prepares for shocks. Eco-city labels need measured outcomes including displaced emissions. Improvements can raise land prices and displace residents; equity measures should accompany environmental indicators."
+        }
+      ],
+      "check": {
+        "question": "How can territorial emissions decline while the consumption footprint remains high?",
+        "answer": "Imported goods can embody emissions produced outside the city."
+      }
+    },
+    {
+      "id": "g-pop-1",
+      "title": "Population distribution and development",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Distribution describes where people live; arithmetic density divides population by area. Physiological density uses arable land as the denominator. Relief, climate, water, employment, accessibility and historical settlement shape patterns."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Income, health and education indicators describe development but national averages conceal inequality. Core–periphery models describe uneven investment and connectivity rather than a fixed geographical law. Scale and boundaries influence choropleth maps; compare consistent units."
+        }
+      ],
+      "check": {
+        "question": "3 million people in 15,000 km²: density?",
+        "answer": "200 people/km²."
+      }
+    },
+    {
+      "id": "g-pop-2",
+      "title": "Demographic transition and migration",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Population change equals births minus deaths plus net migration. Crude rates use total population as denominator; fertility measures reproductive behaviour differently. Demographic transition describes historical mortality and fertility shifts, but paths vary with policy, culture and shocks."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Momentum can sustain growth after fertility falls. Migration reflects push and pull factors, networks, legal barriers and resources; forced and voluntary movement may overlap in lived experience. Megacity growth can involve natural increase, migration and boundary changes."
+        }
+      ],
+      "check": {
+        "question": "Birth rate 18, death rate 8, net migration −4 per 1,000: change?",
+        "answer": "+6 per 1,000, or approximately 0.6% over the comparable period."
+      }
+    },
+    {
+      "id": "g-pop-3",
+      "title": "Age structures and demographic policy",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Population pyramids show age-sex composition. Cohorts reflect past fertility, mortality, migration and shocks. Age dependency ratios compare conventional dependent-age groups with working-age groups, not actual economic participation."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "A demographic dividend can occur when the working-age share grows and education, employment and institutions support opportunities; it is not automatic. Ageing changes demand for healthcare, housing and care. Pronatalist, migration and later-working-life policies operate on different timescales."
+        }
+      ],
+      "check": {
+        "question": "20% under 15, 25% 65+, 55% working age: total age dependency?",
+        "answer": "45/55 × 100 ≈81.8 per 100 working-age people."
+      }
+    },
+    {
+      "id": "g-climate-1",
+      "title": "Global energy balance and feedbacks",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Climate depends on absorbed incoming shortwave and outgoing longwave radiation. Albedo is the reflected fraction. Greenhouse gases absorb and emit infrared radiation, changing energy balance until temperatures adjust. Radiative forcing changes the balance relative to a reference; feedback modifies the response."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Ice loss exposes darker surfaces, reinforcing warming. Permafrost thaw exposes organic matter; microbial decomposition may emit CO₂ or methane depending partly on oxygen conditions. Major volcanic eruptions may inject sulphur compounds into the stratosphere, producing reflective aerosols and temporary cooling. Solar variability affects incoming energy and is distinct from feedback."
+        }
+      ],
+      "check": {
+        "question": "Incoming 340 W/m²; albedo falls from 0.30 to 0.28. Absorption increase?",
+        "answer": "6.8 W/m² with incoming radiation fixed; a simplified calculation, not a climate prediction."
+      }
+    },
+    {
+      "id": "g-climate-2",
+      "title": "Unequal climate impacts",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Sea-level rise increases coastal flood and erosion risks and may contribute to saline intrusion; impacts depend on local land motion, storms and protection. Heat extremes affect health, work and infrastructure, especially where housing and cooling access are inadequate."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Changing precipitation and snowmelt alter water availability, agriculture and ecosystems. Hazard, exposure and vulnerability interact with poverty and services. Attribution of individual events needs more evidence than a warming trend. Compare impacts using consistent indicators and scales."
+        }
+      ],
+      "check": {
+        "question": "Why can a less intense hazard cause larger losses in a poorer neighbourhood?",
+        "answer": "Greater exposure and vulnerability, fewer resources and limited services can amplify losses."
+      }
+    },
+    {
+      "id": "g-climate-3",
+      "title": "Climate responses and justice",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Mitigation reduces emissions or enhances removals; adaptation reduces harm from actual or anticipated impacts. National energy policy, carbon pricing, land management and technology can contribute to mitigation. Local adaptation includes flood storage, heat plans and resilient infrastructure."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "International cooperation addresses a global commons problem; historical contributions, capabilities and impacts differ. Carbon markets and finance require credible accounting, additionality and equity. Maladaptation can increase risks elsewhere. Some responses deliver co-benefits while others create trade-offs."
+        }
+      ],
+      "check": {
+        "question": "Why is an adaptation success not automatically a mitigation success?",
+        "answer": "Reduced vulnerability does not necessarily reduce greenhouse gas emissions."
+      }
+    },
+    {
+      "id": "g-res-1",
+      "title": "Resource consumption and uneven demand",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Consumption reflects population, affluence, technology, culture and economic structure. Total consumption can rise as per-person use falls. Renewable resources regenerate over relevant timescales if extraction does not exceed renewal; non-renewables form too slowly to replace human extraction."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Security involves reliable, affordable access of suitable quality. Ecological and material footprints capture different pressures and depend on assumptions and boundaries. Trade provides access to distant resources while shifting extraction impacts geographically."
+        }
+      ],
+      "check": {
+        "question": "Population doubles and per-person use falls 20%. Total change?",
+        "answer": "1.6 times initial use: a 60% rise."
+      }
+    },
+    {
+      "id": "g-res-2",
+      "title": "Resource nexus and displaced impacts",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Irrigation and water treatment require energy; agriculture and power generation may need water; energy crops can compete for land. Extraction creates uneven impacts through pollution, habitat loss, labour conditions and displacement."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Resource conflict depends on governance, inequality and power rather than scarcity alone. Consumption accounting attributes embodied emissions or materials to demand; territorial accounting attributes them to production location. Compare security using import dependence, affordability, infrastructure and ecological limits."
+        }
+      ],
+      "check": {
+        "question": "Why can improving energy security worsen water security?",
+        "answer": "Water-intensive fuel production or cooling can compete for scarce water."
+      }
+    },
+    {
+      "id": "g-res-3",
+      "title": "Stewardship and circularity",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "A circular economy prioritises avoiding waste, extending product lifetimes, reuse, repair and recovery. Efficiency reduces input per unit of output, but rebound effects may offset savings if lower costs increase consumption."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Substitution may shift pressures to other resources. Demand management, diverse supply and strategic reserves address different dimensions of security. Evaluate life-cycle boundaries, absolute demand, affordability and environmental outcomes. A higher recycling rate may coexist with more total waste."
+        }
+      ],
+      "check": {
+        "question": "Why might energy efficiency fail to reduce total energy demand?",
+        "answer": "Lower costs, greater activity, population or output growth can offset savings."
+      }
+    },
+    {
+      "id": "g-power-1",
+      "title": "Power and globalisation",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Global power includes economic capacity, diplomatic and military influence, control over institutions and cultural attraction. Hard power involves coercion or material inducement; soft power involves attraction and legitimacy. States, international organisations, TNCs and civil society exercise different forms of influence."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Globalisation indices measure selected economic, social and political connections; weighting choices affect rankings and may obscure control. A superpower's influence is multidimensional and changes over time. Distinguish participation in a network from the capacity to set its rules."
+        }
+      ],
+      "check": {
+        "question": "Why does high globalisation not necessarily mean high global power?",
+        "answer": "Connectivity measures participation; bargaining capacity, ownership and rule-setting are distinct."
+      }
+    },
+    {
+      "id": "g-power-2",
+      "title": "Flows and production networks",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Global interactions involve goods, services, capital, information and people. Foreign direct investment differs from portfolio flows through a lasting interest or influence; remittances are transfers associated with migrants. TNCs locate stages to access markets, skills, resources, logistics and regulatory advantages."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Value chains distribute stages unevenly; ownership, patents, branding and finance shape who captures value. Network nodes differ in centrality and substitutability. Concentration may improve efficiency but create dependencies. Gross trade value is not local value added."
+        }
+      ],
+      "check": {
+        "question": "Why can a country assemble goods but retain little final value?",
+        "answer": "Imported components and external ownership, design or branding may capture value elsewhere."
+      }
+    },
+    {
+      "id": "g-power-3",
+      "title": "Time–space compression",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Time–space compression describes reductions in effective interaction time or cost through transport and communication. Containerisation, aviation and digital networks facilitate some flows. Friction of distance persists through transport prices, physical barriers, borders and regulation."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Digital divides include infrastructure, affordability, skills and meaningful access. A well-connected city may coexist with poorly connected peripheral regions. Language and cultural norms affect flows. Networks are selective; physical goods still need transport even when information moves quickly."
+        }
+      ],
+      "check": {
+        "question": "Why does broadband access not eliminate distance for manufacturing?",
+        "answer": "Material inputs and final products still require physical logistics; skills and access also vary."
+      }
+    },
+    {
+      "id": "g-dev-1",
+      "title": "Development and capabilities",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Economic growth can create jobs, investment and tax revenue, but human development includes health, education, freedoms and opportunities. Income does not automatically translate into capabilities where public provision or household access is unequal."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Affirmative action, targeted investment and inclusive institutions may reduce structural barriers, but effectiveness depends on design, implementation and who benefits. Compare income growth with distributional and multidimensional outcomes. National means can conceal gender, ethnic and spatial inequalities."
+        }
+      ],
+      "check": {
+        "question": "Why can GDP per capita rise without reducing inequality?",
+        "answer": "Gains may accrue disproportionately to wealthy groups or regions."
+      }
+    },
+    {
+      "id": "g-dev-2",
+      "title": "Culture, diaspora and identity",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Migration, tourism, media and trade diffuse practices, products and ideas. Cultural convergence describes growing similarities; hybridity describes selective blending and reinterpretation. Diasporas can maintain transnational connections through remittances, language, religion and family networks."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Local actors adapt or resist outside influences; identities are plural and change over time. Global brands are not reliable proxies for cultural loss. Analyse power over representation, access and cultural expression, and avoid treating communities as homogeneous."
+        }
+      ],
+      "check": {
+        "question": "Distinguish convergence from hybridity.",
+        "answer": "Convergence is increasing similarity; hybridity is the creation of blended or reinterpreted forms."
+      }
+    },
+    {
+      "id": "g-dev-3",
+      "title": "Local agency and global pressures",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Communities, states and social movements respond to global pressures through regulation, local sourcing, cultural protection and alternative trade networks. Cooperatives can pool bargaining power and retain value, but market access and finance may constrain them."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Civil society can connect local struggles to international networks, while governments may restrict participation and freedoms. Local agency depends on rights, institutions and resources. Evaluate who participates, who benefits and whether changes persist; local action and wider structural reforms can complement each other."
+        }
+      ],
+      "check": {
+        "question": "Why might cooperative membership not be accessible to every producer?",
+        "answer": "Fees, certification, transport, information and unequal bargaining power can exclude some groups."
+      }
+    },
+    {
+      "id": "g-risk-1",
+      "title": "Interdependence and geopolitical risk",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Global financial, production and transport networks transmit shocks through connected nodes. Concentrated sourcing can reduce costs but increase exposure to disruption; just-in-time inventories limit buffers. Strategic choke points can affect many distant markets."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Trade restrictions, conflict, regulation and financial contagion can change prices and availability. Exposure differs from probability: a large supplier share alone does not establish that disruption will occur. Assess substitution, inventory, route alternatives and unequal costs."
+        }
+      ],
+      "check": {
+        "question": "If a sole supplier of a complementary component fails, why may output fall disproportionately?",
+        "answer": "Other available inputs cannot complete the product without the missing component."
+      }
+    },
+    {
+      "id": "g-risk-2",
+      "title": "Transboundary environmental risks",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Trade and investment can shift extraction, pollution and emissions across borders. Territorial accounts assign impacts to production location; consumption accounts trace embodied impacts to final demand. These use different system boundaries."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Air and water pollution, invasive species and climate hazards cross political borders; effective responses often require shared monitoring and enforceable agreements. Responsibility and capacity differ among actors. Evaluate whether policies reduce total impacts or merely relocate them."
+        }
+      ],
+      "check": {
+        "question": "Territorial emissions 100 Mt; net imported embodied emissions 40 Mt. Consumption estimate?",
+        "answer": "140 Mt under the simplified accounting identity."
+      }
+    },
+    {
+      "id": "g-risk-3",
+      "title": "Resilience across scales",
+      "sections": [
+        {
+          "heading": "Processes and concepts",
+          "text": "Resilience is the capacity to withstand, adapt to and recover from shocks. Diversifying suppliers, strategic inventories, flexible production and alternative routes can reduce vulnerability, but correlated risks or shared upstream dependencies may remain."
+        },
+        {
+          "heading": "Spatial patterns, connections and evaluation",
+          "text": "Local capacity, international cooperation and civil society can support response and recovery. Redundancy can raise short-term costs and environmental pressures; benefits may favour actors able to finance buffers. Assess service continuity, recovery time, equity and trade-offs, not simply the number of suppliers."
+        }
+      ],
+      "check": {
+        "question": "Why may apparently diversified suppliers fail simultaneously?",
+        "answer": "They may depend on the same upstream input, infrastructure or correlated hazard."
+      }
+    }
+  ]
+}
