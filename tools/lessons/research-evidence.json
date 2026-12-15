@@ -3016,6 +3016,103 @@
       "task": "Compare the scales of the two legal challenges and explain how restricted connectivity can affect global interactions.",
       "guidance": "Nigeria involved a regional court and civil society applicants; Jammu and Kashmir involved domestic constitutional litigation. Restricted access affects communication, trade, media and social networks; distinguish legal outcomes from practical implementation.",
       "secondary": "https://ndl.iitkgp.ac.in/lw_document/supreme_court_india/supreme_court/9408"
+    },
+    {
+      "id": "gbr-zoning-outcomes",
+      "title": "Great Barrier Reef zoning and measured fish outcomes",
+      "topics": [
+        "g-b",
+        "g-res"
+      ],
+      "place": "Great Barrier Reef, Australia",
+      "coords": null,
+      "date": "2004 zoning change; 2006–2024 monitoring; AIMS review",
+      "kind": "Reported indicators",
+      "unit": "% of Marine Park in no-take zones (approximate lower/upper reference limits)",
+      "rows": [
+        [
+          "Pre-2004 (less than)",
+          5
+        ],
+        [
+          "Post-2004 (more than)",
+          33
+        ]
+      ],
+      "evidence": "The 2004 rezoning increased the protected no-fishing share from under 5% to above 33%. AIMS reports that coral trout biomass during 2006–2024 averaged 81% higher in protected than fished areas.",
+      "reasoning": "Reducing extraction can allow fish biomass and reproductive potential to recover. Ecological effects vary with habitat, disturbance, enforcement and species; marine zoning cannot remove global warming.",
+      "stakeholders": "Commercial and recreational fishers, tourism operators, Traditional Owners, conservation agencies and scientists.",
+      "management": "Use representative zoning, consultation and long-term monitoring. Compare fish biomass, reef condition, compliance and costs to users.",
+      "limit": "Area percentages are bounds rather than exact values. Observed fish biomass differences do not by themselves prove coral bleaching resistance or universal causal effects.",
+      "source": "https://www.aims.gov.au/about/aims-impact/great-barrier-reef-marine-park-rezoning-20-years",
+      "task": "Explain why protected reef fish biomass may rise without coral cover necessarily increasing.",
+      "guidance": "Reduced harvest can increase targeted fish biomass, but heat stress, storms and other pressures still affect coral cover.",
+      "secondary": "https://www.gbrmpa.gov.au/access/zoning/how-it-works"
+    },
+    {
+      "id": "vietnam-demographic-dividend",
+      "title": "Viet Nam's demographic dividend and changing workforce",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "g-power"
+      ],
+      "place": "Viet Nam",
+      "coords": null,
+      "date": "2020 observation and 2045 projection; OECD FDI Qualities Review, 2026",
+      "kind": "Reported indicators",
+      "unit": "% of population of working age (as reported by OECD)",
+      "rows": [
+        [
+          "2020",
+          61
+        ],
+        [
+          "2045 projection",
+          59
+        ]
+      ],
+      "evidence": "OECD reports that the working-age population grew at over twice the pace of the total population between 1995 and 2020, creating a demographic dividend. It projects a lower working-age share by 2045. The World Bank identifies ageing as a challenge for service provision and employment.",
+      "reasoning": "Falling fertility can increase the working-age share, lowering age dependency and enabling growth if productive employment, skills and investment expand. Ageing may later reduce this advantage.",
+      "stakeholders": "Workers, employers, education providers, government, families and foreign investors.",
+      "management": "Compare job quality, education, formal employment and ageing policy. Evaluate whether gains are widely distributed.",
+      "limit": "The 2045 figure is a projection, not an observation. Population age structure alone does not establish causal contribution to growth. Check age definitions across sources.",
+      "source": "https://www.oecd.org/en/publications/fdi-qualities-review-of-viet-nam_a3c78dac-en/full-report/mobilising-fdi-for-job-quality-and-skills-development_d27f6d37.html",
+      "task": "Explain why a favourable age structure can benefit development but does not guarantee it.",
+      "guidance": "A larger working-age share can increase output and savings, but skills, jobs, health and equitable institutions determine whether the potential is realised.",
+      "secondary": "https://www.worldbank.org/en/country/vietnam/publication/vietnam-adapting-to-an-aging-society"
+    },
+    {
+      "id": "jordan-singapore-water-security",
+      "title": "Contrasting water security: Jordan and Singapore",
+      "topics": [
+        "g-res",
+        "g-a"
+      ],
+      "place": "Jordan and Singapore",
+      "coords": null,
+      "date": "Jordan 2023 water-sector assessment; Singapore PUB water strategy",
+      "kind": "Reported indicators",
+      "unit": "m³ available water per person per year (Jordan, 2023 assessment and reference threshold)",
+      "rows": [
+        [
+          "Jordan reported availability",
+          97
+        ],
+        [
+          "Absolute scarcity reference",
+          500
+        ]
+      ],
+      "evidence": "In 2023 the World Bank reported 97 m³ available water per person annually in Jordan, below the 500 m³ absolute-scarcity reference. Singapore's PUB describes four supply sources: local catchments, imports, reclaimed NEWater and desalination.",
+      "reasoning": "Physical scarcity interacts with infrastructure, energy, affordability, water losses and political relationships. Singapore diversifies sources, including weather-resilient reuse and desalination; Jordan faces severe resource constraints and water-system efficiency challenges.",
+      "stakeholders": "Households, farmers, utility operators, governments, industry and transboundary partners.",
+      "management": "Compare demand management, loss reduction, treatment, reuse, desalination and equitable access; assess the energy and financial trade-offs.",
+      "limit": "Jordan's availability figure is dated and is not directly comparable with Singapore's supply portfolio. Use equivalent access, reliability and affordability indicators before ranking water security.",
+      "source": "https://www.worldbank.org/en/news/press-release/2023/06/18/estimated-1-6-million-people-in-jordan-to-benefit-from-new-project-to-tackle-jordan-s-water-crisis-and-build-climate-res",
+      "task": "Calculate Jordan's reported availability as a percentage of the scarcity reference and explain how supply diversification can change security without increasing natural freshwater availability.",
+      "guidance": "19.4%; reuse, imports and desalination expand reliable supply but have energy, governance and cost constraints.",
+      "secondary": "https://www.pub.gov.sg/Public/WaterLoop/OurWaterStory"
     }
   ]
 }
