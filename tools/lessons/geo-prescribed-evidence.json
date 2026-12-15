@@ -417,9 +417,11 @@
       "topic": "g-g",
       "level": "SL/HL",
       "requirement": "Two contrasting neighbourhoods affected by contested land-use change",
-      "links": [],
-      "status": "gap",
-      "next": "Select two neighbourhoods affected by contested redevelopment, clearance or green-space loss; document the populations and outcomes."
+      "links": [
+        "hk-contested-redevelopment"
+      ],
+      "status": "partial",
+      "next": "Compare project scale, affected populations and tenure in Kwun Tong and Sham Shui Po; obtain independent resident perspectives, documented contestation and measured outcomes."
     },
     {
       "id": "g-g-4-req-1",
@@ -597,9 +599,11 @@
       "topic": "g-dev",
       "level": "HL",
       "requirement": "One global diaspora population and its culture(s)",
-      "links": [],
-      "status": "gap",
-      "next": "Choose a named global diaspora and investigate origins, destinations, cultural practices, hybridity and transnational networks."
+      "links": [
+        "india-diaspora"
+      ],
+      "status": "candidate",
+      "next": "Use UN origin/destination evidence and census change, then research documented cultural institutions, hybridity and transnational links across contrasting destinations."
     },
     {
       "id": "g-dev-3-req-1",
@@ -607,9 +611,11 @@
       "topic": "g-dev",
       "level": "HL",
       "requirement": "Two places where restricted freedoms have been challenged",
-      "links": [],
-      "status": "gap",
-      "next": "Research two documented places where civil society challenged restrictions on freedoms; compare actors, methods and outcomes."
+      "links": [
+        "internet-freedom-challenges"
+      ],
+      "status": "candidate",
+      "next": "Compare Nigerian civil society litigation and Jammu and Kashmir constitutional litigation; distinguish legal outcomes from implementation, and examine government perspectives."
     },
     {
       "id": "g-risk-1-req-1",
