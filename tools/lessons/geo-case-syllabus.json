@@ -648,6 +648,92 @@
         "g-risk-1-s1",
         "g-dev-1-s3"
       ]
+    },
+    {
+      "id": "coral-heat-stress",
+      "statements": [
+        "g-b-1-s4",
+        "g-b-3-s3",
+        "g-climate-2-s3"
+      ]
+    },
+    {
+      "id": "death-valley",
+      "statements": [
+        "g-c-1-s2",
+        "g-c-1-s3",
+        "g-c-3-s4"
+      ]
+    },
+    {
+      "id": "arctic-carbon",
+      "statements": [
+        "g-c-2-s2",
+        "g-c-4-s4",
+        "g-climate-1-s4",
+        "g-climate-2-s1"
+      ]
+    },
+    {
+      "id": "hk-air",
+      "statements": [
+        "g-g-3-s1"
+      ]
+    },
+    {
+      "id": "bangladesh-coastal",
+      "statements": [
+        "g-a-2-s4",
+        "g-climate-3-s1",
+        "g-climate-3-s2"
+      ]
+    },
+    {
+      "id": "thames-barrier",
+      "statements": [
+        "g-g-4-s2",
+        "g-a-2-s4",
+        "g-climate-3-s2"
+      ]
+    },
+    {
+      "id": "singapore-waste",
+      "statements": [
+        "g-g-4-s3",
+        "g-res-2-s3",
+        "g-res-3-s2"
+      ]
+    },
+    {
+      "id": "world-population",
+      "statements": [
+        "g-pop-2-s1"
+      ]
+    },
+    {
+      "id": "singapore-population",
+      "statements": [
+        "g-pop-2-s1",
+        "g-pop-3-s1",
+        "g-pop-3-s2"
+      ]
+    },
+    {
+      "id": "hk-water",
+      "statements": [
+        "g-a-3-s1",
+        "g-a-4-s1",
+        "g-res-2-s1"
+      ]
+    },
+    {
+      "id": "suez-disruption",
+      "statements": [
+        "g-b-4-s4",
+        "g-power-2-s1",
+        "g-risk-1-s2",
+        "g-risk-2-s2"
+      ]
     }
   ]
 }
