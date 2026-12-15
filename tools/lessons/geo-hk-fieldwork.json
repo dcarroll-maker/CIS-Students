@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "scope": "Suggested station sequences, not verified turn-by-turn routes. Teacher reconnaissance, current access checks and school risk assessment required.",
+  "records": [
+    {
+      "id": "quarry-bay-heat",
+      "title": "Quarry Bay Park: microclimate and land cover",
+      "topic": "g-g",
+      "site": "Quarry Bay Park, Tai Koo Shing",
+      "source": "https://www.lcsd.gov.hk/en/pps/playmap/qbp.html",
+      "evidenceId": "hk-rainfall-2025",
+      "question": "How do shade and surface type influence afternoon air temperature within the park?",
+      "stops": [
+        [
+          "Waterfront promenade",
+          "Select an open, safely accessible site away from the water edge."
+        ],
+        [
+          "Fitness walking track",
+          "Select a shaded site and a comparable unshaded site."
+        ],
+        [
+          "Park interior",
+          "Choose a paved or vegetated comparison site without obstructing other users."
+        ]
+      ],
+      "method": "Take three air-temperature readings per site at a consistent height and instrument equilibration time. Record shade, surface, wind and cloud. Repeat paired observations; avoid confounding land cover with time of day.",
+      "headers": [
+        "Site code",
+        "Time",
+        "Surface / shade",
+        "Air temperature °C (1)",
+        "Air temperature °C (2)",
+        "Air temperature °C (3)",
+        "Wind / cloud"
+      ],
+      "analysis": "Calculate site means and ranges; compare paired sites and map the observations. Do not equate air temperature with remotely sensed surface temperature.",
+      "safety": "Use public paths; avoid cycle tracks, water edges and extreme heat. Reconnoitre accessibility and obtain school approval before a visit."
+    },
+    {
+      "id": "happy-valley-drainage",
+      "title": "Happy Valley: urban drainage and multifunctional land",
+      "topic": "g-a",
+      "site": "Happy Valley Recreation Ground",
+      "source": "https://www.dsd.gov.hk/EN/HTML/20515.html",
+      "evidenceId": "hk-happy-valley-storage",
+      "question": "How might surface land use and temporary storage influence urban flood risk?",
+      "stops": [
+        [
+          "Public recreation-ground perimeter",
+          "Identify the visible surface land uses and accessible paths."
+        ],
+        [
+          "Public viewing position near surrounding streets",
+          "Sketch the surrounding catchment and potential runoff pathways using a map."
+        ],
+        [
+          "Desktop investigation",
+          "Locate the underground storage scheme using DSD's diagrams; no entry required."
+        ]
+      ],
+      "method": "Classify surface permeability from safe public viewpoints; sketch drainage pathways; compare observations with DSD design capacity. Record uncertainty about underground infrastructure.",
+      "headers": [
+        "Site code",
+        "Land use",
+        "Surface type",
+        "Permeability class",
+        "Observed drainage feature",
+        "Uncertainty"
+      ],
+      "analysis": "Calculate the proportion of sampled points classified impermeable; explain how storage could attenuate peak discharge. Sampling proportion is not necessarily catchment-wide area.",
+      "safety": "Do not access drains, underground structures, construction areas or roads. Never undertake flood fieldwork during heavy rain."
+    },
+    {
+      "id": "wetland-park-habitats",
+      "title": "Hong Kong Wetland Park: habitat and visitor management",
+      "topic": "g-b",
+      "site": "Hong Kong Wetland Park, Tin Shui Wai",
+      "source": "https://enjoyleisure.afcd.gov.hk/en-US/activities/fisheries/hong-kong-wetland-park-54",
+      "evidenceId": "hk-mangroves-2026",
+      "question": "How do habitat characteristics and visitor-management measures vary across accessible wetland settings?",
+      "stops": [
+        [
+          "Available public wetland viewing area",
+          "Record habitat type and visible management measures."
+        ],
+        [
+          "Accessible viewing pavilion or bird hide",
+          "Compare habitat structure and disturbance indicators."
+        ],
+        [
+          "Mangrove boardwalk, only if open",
+          "Observe from designated paths; do not enter habitat."
+        ]
+      ],
+      "method": "Use repeated fixed-duration observations from approved public viewing positions. Record habitat, visible management and anonymised counts of passing visitors; do not infer species abundance from single visits.",
+      "headers": [
+        "Site code",
+        "Habitat",
+        "Observation minutes",
+        "Visitors counted",
+        "Visible management",
+        "Disturbance / limitations"
+      ],
+      "analysis": "Compare visitor rates per minute and habitat-management measures. Evaluate whether observed differences could reflect time, access or weather rather than management alone.",
+      "safety": "Check park's October 2026 facility-upgrade notice and current access before booking. Use designated paths and school-approved supervision; do not disturb wildlife."
+    },
+    {
+      "id": "hk-park-access",
+      "title": "Hong Kong Park: green-space accessibility",
+      "topic": "g-g",
+      "site": "Hong Kong Park, Admiralty",
+      "source": "https://hkp.lcsd.gov.hk/en/visit",
+      "evidenceId": "hk-rail-growth-2026",
+      "question": "How does the quality of access to an urban green space vary between public entrances and paths?",
+      "stops": [
+        [
+          "Public entrance near Admiralty",
+          "Record signage, ramps, steps and accessible connections."
+        ],
+        [
+          "Accessible internal path",
+          "Audit seating, shade and surface condition."
+        ],
+        [
+          "Another approved public entrance",
+          "Repeat the same access criteria for comparison."
+        ]
+      ],
+      "method": "Use a systematic 0–2 rubric for signage, step-free access, seating and shade: 0 absent, 1 limited, 2 good. Record physical observations rather than personal details. Use two observers and reconcile disagreement.",
+      "headers": [
+        "Site code",
+        "Signage 0–2",
+        "Step-free access 0–2",
+        "Seating 0–2",
+        "Shade 0–2",
+        "Notes / disagreement"
+      ],
+      "analysis": "Compare each criterion separately, then justify any composite score and weights. Accessibility needs vary by user; avoid treating a score as universal.",
+      "safety": "Reconnoitre routes, stairs and accessibility; keep groups on public paths. Obtain school permission and adapt for students' mobility requirements."
+    }
+  ]
+}
