@@ -1,0 +1,987 @@
+{
+  "version": 1,
+  "records": [
+    {
+      "topic": "g-a",
+      "title": "Floodplain planning hearing",
+      "format": "Decision-making",
+      "context": "A town has funding for one major flood intervention. The following fictional planning estimates use a common 20-year horizon.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Option",
+          "Cost ($m)",
+          "Homes with reduced exposure",
+          "Habitat area gained (ha)"
+        ],
+        "rows": [
+          [
+            "Upstream storage",
+            12,
+            420,
+            18
+          ],
+          [
+            "Channel enlargement",
+            9,
+            350,
+            -4
+          ],
+          [
+            "Property relocation",
+            15,
+            280,
+            8
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "River engineer",
+          "text": "Upstream storage delays discharge; channel works improve local conveyance. Compare downstream effects and residual risk."
+        },
+        {
+          "role": "Residents' representative",
+          "text": "Relocation can reduce exposure but disrupt livelihoods and social networks. Seek compensation and accessible alternatives."
+        },
+        {
+          "role": "Ecologist",
+          "text": "Floodplain reconnection can restore habitat; hard works can disrupt sediment and habitats. Use ecological monitoring."
+        },
+        {
+          "role": "Finance officer",
+          "text": "Funding ceiling is $15m. Compare benefits, uncertainty and future maintenance, not construction cost alone."
+        }
+      ],
+      "task": "Recommend an option, quantify one benefit and identify one group bearing costs. Explain an additional piece of evidence needed.",
+      "guidance": "Storage reaches most homes and gains most habitat within budget; enlargement costs less but may transfer risk. Relocation may suit repeated losses if equitable. No option is proven best without flood probability and long-term costs.",
+      "evidenceId": "room-for-river-nl",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-b",
+      "title": "Coastal sediment-cell negotiation",
+      "format": "Role play",
+      "context": "A fictional coast has a resort updrift, a village downdrift and a wetland beyond both. Sand moves west to east.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Proposal",
+          "Annual sand retained/added (m³)",
+          "Estimated cost ($m)"
+        ],
+        "rows": [
+          [
+            "Groyne at resort",
+            6000,
+            2
+          ],
+          [
+            "Nourishment",
+            9000,
+            4
+          ],
+          [
+            "Managed realignment",
+            0,
+            3
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Resort operator",
+          "text": "A groyne may protect the resort's beach locally, but intercepted sediment no longer travels freely downdrift."
+        },
+        {
+          "role": "Village resident",
+          "text": "The village depends on sediment supply and wants protection that does not transfer erosion."
+        },
+        {
+          "role": "Wetland manager",
+          "text": "Realignment can provide space for tidal habitats, but requires land and agreements."
+        },
+        {
+          "role": "Coastal scientist",
+          "text": "Nourishment adds sediment, unlike a groyne that redistributes it. Storms and boundary conditions affect performance."
+        }
+      ],
+      "task": "Draw the sediment pathway and negotiate a package under $6m. Explain one likely spatial trade-off.",
+      "guidance": "Nourishment plus groyne fits the budget but may still interrupt drift; nourishment alone can be justified with monitoring. Realignment plus groyne may conflict with village interests. Assess whole-cell effects.",
+      "evidenceId": "mai-po-ramsar",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-c",
+      "title": "Extreme environment expedition",
+      "format": "Stations",
+      "context": "A fictional northern settlement considers a mine expansion. Each station presents a different constraint; no observations are from an actual mine.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Route",
+          "Days available annually",
+          "Cost per tonne ($)"
+        ],
+        "rows": [
+          [
+            "Winter road",
+            90,
+            28
+          ],
+          [
+            "All-season road",
+            340,
+            65
+          ],
+          [
+            "Air freight",
+            300,
+            220
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Transport",
+          "text": "Winter access is cheap but seasonal; inventory requirements increase when the route closes."
+        },
+        {
+          "role": "Ground conditions",
+          "text": "Ice-rich permafrost can settle as it thaws. Monitor ground temperature, drainage and foundation movement."
+        },
+        {
+          "role": "Community",
+          "text": "Jobs and services may increase but land access, cultural sites and decision-making rights require attention."
+        },
+        {
+          "role": "Environment",
+          "text": "Roads fragment habitat and alter drainage. Rehabilitation and cumulative impacts matter beyond extraction."
+        }
+      ],
+      "task": "Select one transport plan. Calculate the winter road's available share of a 365-day year and explain a risk.",
+      "guidance": "24.7%; all-season road offers more access but higher cost and footprint. A seasonal plan needs storage and contingencies. No decision is defensible without community consent and site evidence.",
+      "evidenceId": "arctic-change-2025",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-d",
+      "title": "Disaster resilience prioritisation",
+      "format": "Decision-making",
+      "context": "Three fictional districts face comparable shaking. Funding covers one intervention first.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "District",
+          "Residents",
+          "Weak buildings (%)",
+          "Warning access (%)"
+        ],
+        "rows": [
+          [
+            "North",
+            10000,
+            15,
+            90
+          ],
+          [
+            "East",
+            8000,
+            60,
+            55
+          ],
+          [
+            "South",
+            12000,
+            30,
+            75
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Structural engineer",
+          "text": "Retrofitting reduces structural vulnerability; weak-building share is a proxy, not a measured collapse probability."
+        },
+        {
+          "role": "Emergency coordinator",
+          "text": "Inclusive warnings, drills and accessible routes support protective action. Earthquake early warning is not prediction."
+        },
+        {
+          "role": "Community advocate",
+          "text": "Income, tenure, disability and language influence preparedness and recovery."
+        },
+        {
+          "role": "Data analyst",
+          "text": "Multiply population by weak-building share only as a rough exposure proxy; occupancy and building counts may differ."
+        }
+      ],
+      "task": "Calculate proxy populations in weak buildings. Prioritise a district and intervention with a limitation.",
+      "guidance": "North 1,500; East 4,800; South 3,600. East combines highest proxy and lowest warning access. Retrofits plus accessible communication are plausible, but building occupancy and shaking need verification.",
+      "evidenceId": "st-helens-1980",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-e",
+      "title": "Visitor pressure and local benefits",
+      "format": "Jigsaw",
+      "context": "A fictional heritage town wants to reduce crowding while preserving local livelihoods.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Site",
+          "Daily visitors",
+          "Indicative capacity"
+        ],
+        "rows": [
+          [
+            "Old centre",
+            2400,
+            1600
+          ],
+          [
+            "Riverside",
+            700,
+            1000
+          ],
+          [
+            "Nature trail",
+            500,
+            600
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Business owner",
+          "text": "Visitors support jobs; locally retained spending depends on sourcing and ownership, not arrivals alone."
+        },
+        {
+          "role": "Resident",
+          "text": "Crowding and rent increases may reduce wellbeing; seek affordable access and resident participation."
+        },
+        {
+          "role": "Conservation manager",
+          "text": "The trail is sensitive to erosion. Capacity depends on conditions, not just visitor numbers."
+        },
+        {
+          "role": "Transport planner",
+          "text": "Timed entry and transport alternatives can reduce peak pressure; dispersal may shift impacts elsewhere."
+        }
+      ],
+      "task": "Calculate capacity exceedance at the old centre, then design a two-part strategy.",
+      "guidance": "50% above indicative capacity. Timed entry plus managed dispersal could help; riverside and trail have limited spare capacity. Monitor impacts rather than assuming all visitors can be redistributed.",
+      "evidenceId": "hk-tourism-2025-mix",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-f",
+      "title": "Food security response",
+      "format": "Jigsaw",
+      "context": "A fictional region experiences drought and rising food prices. The class must address availability, access, utilisation and stability.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Household group",
+          "Food budget share (%)",
+          "Days of food reserves"
+        ],
+        "rows": [
+          [
+            "Landless labourers",
+            65,
+            3
+          ],
+          [
+            "Smallholders",
+            45,
+            12
+          ],
+          [
+            "Salaried urban",
+            25,
+            8
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Farmer",
+          "text": "Drought-tolerant crops and storage can stabilise production but input costs may exclude poorer farmers."
+        },
+        {
+          "role": "Health worker",
+          "text": "Safe water, diet quality and healthcare influence utilisation; calories alone are insufficient."
+        },
+        {
+          "role": "Social protection officer",
+          "text": "Cash transfers can improve access when markets function; food delivery may be needed where supply is disrupted."
+        },
+        {
+          "role": "Market analyst",
+          "text": "Transport and storage affect stability. Price increases have greater impact on high food-budget households."
+        }
+      ],
+      "task": "Identify the highest immediate access vulnerability and propose two complementary responses.",
+      "guidance": "Landless labourers spend 65% on food and have 3 days of reserves. Targeted assistance plus supply/storage measures may address access and stability; local prices and market functionality need checking.",
+      "evidenceId": "global-food-waste-2022",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-g",
+      "title": "Design a cooler and more accessible city",
+      "format": "Stations",
+      "context": "Fictional urban survey: compare three sites measured at the same time and under similar weather.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Site",
+          "Tree cover (%)",
+          "Air temperature (°C)",
+          "Walk to transit (min)"
+        ],
+        "rows": [
+          [
+            "A",
+            5,
+            35.8,
+            12
+          ],
+          [
+            "B",
+            25,
+            33.2,
+            5
+          ],
+          [
+            "C",
+            70,
+            30.4,
+            18
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Climate station",
+          "text": "Shade and evapotranspiration can reduce heat. Air and surface temperatures are distinct measurements."
+        },
+        {
+          "role": "Transport station",
+          "text": "Transit access affects travel choices, but distance, fare and service frequency all matter."
+        },
+        {
+          "role": "Housing station",
+          "text": "Greening can improve liveability but rising rents may displace existing residents."
+        },
+        {
+          "role": "Methods station",
+          "text": "Control time, height, weather and instruments; repeat sampling across days and locations."
+        }
+      ],
+      "task": "Calculate A–C temperature contrast and propose a combined design for A.",
+      "guidance": "5.4°C; shade, tree cover and improved transit access could help. Protect affordability and monitor repeated air temperatures and access.",
+      "evidenceId": "hk-disposal-trend",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-pop",
+      "title": "Demographic policy cabinet",
+      "format": "Decision-making",
+      "context": "Three fictional countries have different age structures. Age percentages sum to 100.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Country",
+          "0–14 (%)",
+          "15–64 (%)",
+          "65+ (%)"
+        ],
+        "rows": [
+          [
+            "A",
+            32,
+            63,
+            5
+          ],
+          [
+            "B",
+            18,
+            60,
+            22
+          ],
+          [
+            "C",
+            12,
+            58,
+            30
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Education minister",
+          "text": "Youthful populations need education and future employment; a demographic dividend is not automatic."
+        },
+        {
+          "role": "Health minister",
+          "text": "Ageing changes care needs; older people vary in health and economic participation."
+        },
+        {
+          "role": "Labour minister",
+          "text": "Migration and later working life can affect labour supply sooner than births."
+        },
+        {
+          "role": "Rights advocate",
+          "text": "Policies must respect reproductive choice, migrant rights and diverse household circumstances."
+        }
+      ],
+      "task": "Calculate dependency ratios, then recommend one policy for A and C.",
+      "guidance": "58.7, 66.7 and 72.4 per 100 working-age people. A may prioritise education/jobs; C may combine accessible care and flexible work. Ratios are demographic, not economic dependency.",
+      "evidenceId": "hk-age-structure-2025",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-climate",
+      "title": "Climate feedback and response card sort",
+      "format": "Card sort",
+      "context": "Sort the following cards into initial forcing, reinforcing feedback, mitigation and adaptation. Some cards describe links within a process.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Surface",
+          "Incoming (W/m²)",
+          "Albedo (%)"
+        ],
+        "rows": [
+          [
+            "Snow",
+            300,
+            80
+          ],
+          [
+            "Bare ground",
+            300,
+            25
+          ],
+          [
+            "Water",
+            300,
+            10
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Cards A–C",
+          "text": "A: volcanic sulphate aerosol reflects sunlight; B: warming reduces ice cover; C: darker surfaces absorb more radiation."
+        },
+        {
+          "role": "Cards D–F",
+          "text": "D: permafrost thaws; E: microbial decomposition releases greenhouse gases; F: low-carbon generation replaces fossil electricity."
+        },
+        {
+          "role": "Cards G–I",
+          "text": "G: floodplain storage reduces local flood risk; H: heat action plan reaches vulnerable residents; I: solar output varies."
+        },
+        {
+          "role": "Challenge",
+          "text": "Arrange B and C into a loop with additional warming; arrange D and E into another loop. Decide which cards represent forcing or responses and justify your categories."
+        }
+      ],
+      "task": "Calculate absorbed energy for all surfaces; explain why volcanic cooling is not the same mechanism as ice–albedo feedback.",
+      "guidance": "60, 225, 270 W/m². A and I are forcing changes; B–C and D–E form reinforcing pathways. F reduces emissions; G–H reduce harm. Challenge card is teacher guidance.",
+      "evidenceId": "arctic-change-2025",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-res",
+      "title": "Resource nexus budget",
+      "format": "Decision-making",
+      "context": "A fictional drought-affected region has 120 units of water available and must choose allocations.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Use",
+          "Normal demand",
+          "Minimum proposed"
+        ],
+        "rows": [
+          [
+            "Households",
+            40,
+            35
+          ],
+          [
+            "Agriculture",
+            80,
+            50
+          ],
+          [
+            "Energy",
+            40,
+            20
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Households",
+          "text": "Basic access and affordability should be protected; demand reduction may target non-essential uses."
+        },
+        {
+          "role": "Agriculture",
+          "text": "Water supports food production and livelihoods. Efficient irrigation can save water but expanded area may offset savings."
+        },
+        {
+          "role": "Energy provider",
+          "text": "Some power generation requires cooling water. Pumping and treating water also require energy."
+        },
+        {
+          "role": "Ecosystem representative",
+          "text": "Environmental flows sustain river functions and livelihoods; the stated budget excludes an explicit environmental allocation."
+        }
+      ],
+      "task": "Calculate the normal shortfall and propose an allocation that reserves at least 10 units for ecosystems.",
+      "guidance": "Normal demand 160, shortfall 40. Example 35 households + 50 farming + 20 energy + 10 ecosystems =115, leaving 5 buffer. Justify priorities and acknowledge uncertain minimums.",
+      "evidenceId": "water-withdrawal-context",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-power",
+      "title": "Who controls a global value chain?",
+      "format": "Jigsaw",
+      "context": "Fictional product sells for $100. The following values allocate its final price to simplified stages, not actual corporate profits.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Stage",
+          "Share of final price ($)"
+        ],
+        "rows": [
+          [
+            "Materials",
+            12
+          ],
+          [
+            "Components",
+            18
+          ],
+          [
+            "Assembly",
+            10
+          ],
+          [
+            "Design/marketing/distribution",
+            60
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Producer",
+          "text": "Assembly provides employment but its price share does not measure wages or local value added directly."
+        },
+        {
+          "role": "Technology owner",
+          "text": "Patents and design can influence bargaining power and value capture."
+        },
+        {
+          "role": "State",
+          "text": "Trade rules, infrastructure and industrial policy can encourage upgrading but may generate dependency."
+        },
+        {
+          "role": "Consumer/worker advocate",
+          "text": "Low prices, working conditions and environmental impacts can conflict. Power includes rule-setting and representation."
+        }
+      ],
+      "task": "Calculate the combined materials/components/assembly share. Explain why production share and power differ.",
+      "guidance": "40%; control of intellectual property, finance, distribution and alternatives can shape bargaining. The model is not a real company's accounts.",
+      "evidenceId": "ev-supply-concentration-2025",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-dev",
+      "title": "Development beyond GDP",
+      "format": "Stations",
+      "context": "Three fictional regions have contrasting indicators; do not combine them without explaining weights.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Region",
+          "Income index",
+          "Life expectancy (years)",
+          "Mean schooling (years)"
+        ],
+        "rows": [
+          [
+            "A",
+            100,
+            72,
+            8
+          ],
+          [
+            "B",
+            200,
+            68,
+            7
+          ],
+          [
+            "C",
+            150,
+            80,
+            12
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Economist",
+          "text": "Income measures resources but not their distribution or conversion into wellbeing."
+        },
+        {
+          "role": "Health worker",
+          "text": "Life expectancy reflects many determinants, including accessible care and living conditions."
+        },
+        {
+          "role": "Education advocate",
+          "text": "Schooling years do not directly measure learning quality or equitable access."
+        },
+        {
+          "role": "Community organiser",
+          "text": "Local agency and rights matter; national indicators can conceal spatial and social inequality."
+        }
+      ],
+      "task": "Rank regions separately by each indicator and propose an inclusive development policy for B.",
+      "guidance": "B leads income; C leads health and schooling. Target accessible services and disadvantaged groups in B; need disaggregated evidence before deciding.",
+      "evidenceId": "electricity-access-2023",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    },
+    {
+      "topic": "g-risk",
+      "title": "Supply-chain shock tabletop",
+      "format": "Role play",
+      "context": "A fictional factory needs one specialised component per finished product. Supplier A has halted deliveries.",
+      "stimulus": {
+        "kind": "Illustrative classroom scenario",
+        "headers": [
+          "Supplier",
+          "Normal share (%)",
+          "Lead time (days)"
+        ],
+        "rows": [
+          [
+            "A",
+            70,
+            20
+          ],
+          [
+            "B",
+            20,
+            15
+          ],
+          [
+            "C",
+            10,
+            35
+          ]
+        ]
+      },
+      "cards": [
+        {
+          "role": "Operations manager",
+          "text": "Only 30% of normal supply remains if A stops; complementary shortages may halt production."
+        },
+        {
+          "role": "Finance director",
+          "text": "Inventories and diversification cost money but can buffer short interruptions."
+        },
+        {
+          "role": "Logistics planner",
+          "text": "Alternative routes may take longer and raise emissions or costs."
+        },
+        {
+          "role": "Government and community",
+          "text": "Supply security matters, but subsidies, labour impacts and environmental costs must be considered."
+        }
+      ],
+      "task": "Design a short-term response and a long-term resilience plan, distinguishing capacity from lead time.",
+      "guidance": "Allocate existing stock and negotiate substitutes now; diversify qualified suppliers and maintain a justified buffer later. Shared upstream dependencies and correlated risks remain.",
+      "evidenceId": "ev-supply-concentration-2025",
+      "timing": [
+        [
+          "Read and predict",
+          5
+        ],
+        [
+          "Expert groups or stations",
+          15
+        ],
+        [
+          "Share evidence and decide",
+          15
+        ],
+        [
+          "Write individual justification",
+          10
+        ],
+        [
+          "Reflect",
+          5
+        ]
+      ]
+    }
+  ]
+}
