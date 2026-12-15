@@ -6,3 +6,5 @@ test("calculations and input guards",()=>{a.ok(Math.abs(M.ph(8.2,8.1)-25.8925411
 test("search, lenses and self-ratings",()=>{a.equal(M.choose(D,{delivery:"lead"}).length,41);a.equal(M.choose(D,{prepared:true}).length,27);a.ok(M.choose(D,{query:"6.4.13"}).length);a.equal(M.priority(D,{"hl-period-108":"Revisit"})[0].period,108)});
 
 test("each proposed standalone lead includes 4+7+9 original essay practice",()=>{const p=D.records.filter(x=>x.lead);a.equal(p.length,41);for(const l of p){a.deepEqual(l.essay.map(q=>q.marks),[4,7,9]);a.ok(l.essay.every(q=>q.prompt&&q.guidance));}});
+
+test("export retains source data, units and editable source links without approving access",()=>{const p=D.records.find(x=>x.rows?.length),d=M.draft(p,50);a.match(d.sections.notes,/Source-linked data/);a.ok(d.sections.notes.includes(p.rowUnit));a.ok(d.sections.notes.includes(String(p.rows[0][1])));a.ok(d.resources.length&&d.resources.every(r=>!r.approved));});
