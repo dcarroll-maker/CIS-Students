@@ -1,0 +1,1609 @@
+{
+  "version": "2026-candidate-v1",
+  "guide": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf",
+  "scope": "Candidate numbered study index, not an official reproduction or certification. HL-only embedded skills have separate study targets. Confirm the current syllabus with your teacher. Resource links do not indicate that a lesson has been taught.",
+  "groups": [
+    [
+      "1.1",
+      "Perspectives",
+      10,
+      10
+    ],
+    [
+      "1.2",
+      "Systems",
+      18,
+      18
+    ],
+    [
+      "1.3",
+      "Sustainability",
+      21,
+      21
+    ],
+    [
+      "2.1",
+      "Individuals, populations, communities and ecosystems",
+      25,
+      30
+    ],
+    [
+      "2.2",
+      "Energy and biomass",
+      20,
+      29
+    ],
+    [
+      "2.3",
+      "Biogeochemical cycles",
+      11,
+      25
+    ],
+    [
+      "2.4",
+      "Climate and biomes",
+      7,
+      13
+    ],
+    [
+      "2.5",
+      "Zonation, succession and change",
+      8,
+      13
+    ],
+    [
+      "3.1",
+      "Biodiversity and evolution",
+      9,
+      19
+    ],
+    [
+      "3.2",
+      "Human impact on biodiversity",
+      7,
+      13
+    ],
+    [
+      "3.3",
+      "Conservation and regeneration",
+      9,
+      14
+    ],
+    [
+      "4.1",
+      "Water systems",
+      6,
+      14
+    ],
+    [
+      "4.2",
+      "Water access, use and security",
+      8,
+      19
+    ],
+    [
+      "4.3",
+      "Aquatic food production",
+      10,
+      16
+    ],
+    [
+      "4.4",
+      "Water pollution",
+      8,
+      17
+    ],
+    [
+      "5.1",
+      "Soil",
+      14,
+      21
+    ],
+    [
+      "5.2",
+      "Agriculture and food",
+      12,
+      20
+    ],
+    [
+      "6.1",
+      "Introduction to the atmosphere",
+      4,
+      9
+    ],
+    [
+      "6.2",
+      "Climate change: causes and impacts",
+      9,
+      15
+    ],
+    [
+      "6.3",
+      "Climate change: mitigation and adaptation",
+      5,
+      14
+    ],
+    [
+      "6.4",
+      "Stratospheric ozone",
+      9,
+      13
+    ],
+    [
+      "7.1",
+      "Natural resources: uses and management",
+      11,
+      21
+    ],
+    [
+      "7.2",
+      "Energy sources: uses and management",
+      6,
+      10
+    ],
+    [
+      "7.3",
+      "Solid waste",
+      9,
+      9
+    ],
+    [
+      "8.1",
+      "Human populations",
+      8,
+      12
+    ],
+    [
+      "8.2",
+      "Urban systems and planning",
+      10,
+      13
+    ],
+    [
+      "8.3",
+      "Urban air pollution",
+      7,
+      11
+    ],
+    [
+      "HL.a",
+      "Environmental law",
+      0,
+      12
+    ],
+    [
+      "HL.b",
+      "Environmental economics",
+      0,
+      17
+    ],
+    [
+      "HL.c",
+      "Environmental ethics",
+      0,
+      13
+    ]
+  ],
+  "special": [
+    [
+      "1.3.19-HL",
+      "1.3",
+      "Quantitative planetary-boundary analysis"
+    ],
+    [
+      "2.4.6-HL",
+      "2.4",
+      "Detailed thermohaline circulation"
+    ],
+    [
+      "6.4.6-HL",
+      "6.4",
+      "Ozone formation and destruction equations"
+    ],
+    [
+      "2.2-PRACT-HL",
+      "2.2",
+      "Primary and secondary productivity protocols"
+    ],
+    [
+      "4.4-BOD-HL",
+      "4.4",
+      "BOD measurement protocol"
+    ],
+    [
+      "4.4-BIOTIC-HL",
+      "4.4",
+      "Named biotic index sampling and interpretation"
+    ],
+    [
+      "4.4-WQI-HL",
+      "4.4",
+      "Composite water-quality index calculation"
+    ]
+  ],
+  "periods": [
+    {
+      "period": 1,
+      "id": "hl-period-001",
+      "title": "Law, behaviour and environmental justice",
+      "unit": "HL.a",
+      "refs": [
+        "HL.a.1",
+        "HL.a.2",
+        "HL.a.3"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 2,
+      "id": "hl-period-002",
+      "title": "Economic systems and environmental throughput",
+      "unit": "HL.b",
+      "refs": [
+        "HL.b.1",
+        "HL.b.2"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 3,
+      "id": "hl-period-003",
+      "title": "Ethical frameworks and environmental decisions",
+      "unit": "HL.c",
+      "refs": [
+        "HL.c.1",
+        "HL.c.2",
+        "HL.c.3",
+        "HL.c.8",
+        "HL.c.9",
+        "HL.c.10"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 4,
+      "id": "hl-period-004",
+      "title": "Reading evolutionary trees",
+      "unit": "2.1",
+      "refs": [
+        "2.1.26",
+        "2.1.27"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 5,
+      "id": "hl-period-005",
+      "title": "Competition and the realised niche",
+      "unit": "2.1",
+      "refs": [
+        "2.1.28"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 6,
+      "id": "hl-period-006",
+      "title": "Life histories and disrupted timing",
+      "unit": "2.1",
+      "refs": [
+        "2.1.29",
+        "2.1.30"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 7,
+      "id": "hl-period-007",
+      "title": "Three routes to nutrition",
+      "unit": "2.2",
+      "refs": [
+        "2.2.21",
+        "2.2.22"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 8,
+      "id": "hl-period-008",
+      "title": "Measuring producer productivity",
+      "unit": "2.2",
+      "refs": [
+        "2.2.23",
+        "2.2.25"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 9,
+      "id": "hl-period-009",
+      "title": "Consumer production budgets",
+      "unit": "2.2",
+      "refs": [
+        "2.2.24",
+        "2.2.25"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 10,
+      "id": "hl-period-010",
+      "title": "Harvest limits and energy transfer",
+      "unit": "2.2",
+      "refs": [
+        "2.2.26",
+        "2.2.27",
+        "2.2.28",
+        "2.2.29"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 11,
+      "id": "hl-period-011",
+      "title": "Carbon on geological timescales",
+      "unit": "2.3",
+      "refs": [
+        "2.3.12",
+        "2.3.13"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 12,
+      "id": "hl-period-012",
+      "title": "Fossil carbon, methane and atmospheric residence",
+      "unit": "2.3",
+      "refs": [
+        "2.3.14",
+        "2.3.15",
+        "2.3.16"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 13,
+      "id": "hl-period-013",
+      "title": "Microbial nitrogen cycling",
+      "unit": "2.3",
+      "refs": [
+        "2.3.17",
+        "2.3.18",
+        "2.3.19",
+        "2.3.20",
+        "2.3.21"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 14,
+      "id": "hl-period-014",
+      "title": "Human nitrogen inputs and ecosystem limits",
+      "unit": "2.3",
+      "refs": [
+        "2.3.22",
+        "2.3.23",
+        "2.3.24",
+        "2.3.25"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 15,
+      "id": "hl-period-015",
+      "title": "Climate classification and biome prediction",
+      "unit": "2.4",
+      "refs": [
+        "2.4.8",
+        "2.4.9"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 16,
+      "id": "hl-period-016",
+      "title": "Ocean circulation, ENSO and marine productivity",
+      "unit": "2.4",
+      "refs": [
+        "2.4.6",
+        "4.1.14",
+        "2.4.10",
+        "2.4.11"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 17,
+      "id": "hl-period-017",
+      "title": "Tropical cyclones and evidence of changing risk",
+      "unit": "2.4",
+      "refs": [
+        "2.4.12",
+        "2.4.13"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 18,
+      "id": "hl-period-018",
+      "title": "Succession: competition and productivity",
+      "unit": "2.5",
+      "refs": [
+        "2.5.9",
+        "2.5.10",
+        "2.5.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 19,
+      "id": "hl-period-019",
+      "title": "Alternative stable states and managed landscapes",
+      "unit": "2.5",
+      "refs": [
+        "2.5.12",
+        "2.5.13"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 20,
+      "id": "hl-period-020",
+      "title": "Instrumental value, intrinsic worth and moral standing",
+      "unit": "HL.c",
+      "refs": [
+        "HL.c.4",
+        "HL.c.5",
+        "HL.c.6",
+        "HL.c.7"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 21,
+      "id": "hl-period-021",
+      "title": "Mutation, selection and drift",
+      "unit": "3.1",
+      "refs": [
+        "3.1.10",
+        "3.1.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 22,
+      "id": "hl-period-022",
+      "title": "Isolation, speciation and endemism",
+      "unit": "3.1",
+      "refs": [
+        "3.1.12"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 23,
+      "id": "hl-period-023",
+      "title": "Human selection and selective breeding",
+      "unit": "3.1",
+      "refs": [
+        "3.1.13",
+        "3.1.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 24,
+      "id": "hl-period-024",
+      "title": "Fossils and the geological timescale",
+      "unit": "3.1",
+      "refs": [
+        "3.1.15",
+        "3.1.16",
+        "3.1.17"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 25,
+      "id": "hl-period-025",
+      "title": "Anthropocene evidence and its formal status",
+      "unit": "3.1",
+      "refs": [
+        "3.1.18",
+        "3.1.19"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 26,
+      "id": "hl-period-026",
+      "title": "Evolution and biodiversity synthesis",
+      "unit": "3.1",
+      "refs": [
+        "3.1.10",
+        "3.1.11",
+        "3.1.12",
+        "3.1.13",
+        "3.1.14",
+        "3.1.15",
+        "3.1.16",
+        "3.1.17",
+        "3.1.18",
+        "3.1.19"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 27,
+      "id": "hl-period-027",
+      "title": "Hotspots and KBA criteria",
+      "unit": "3.2",
+      "refs": [
+        "3.2.8",
+        "3.2.9"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 28,
+      "id": "hl-period-028",
+      "title": "Compare two named Key Biodiversity Areas",
+      "unit": "3.2",
+      "refs": [
+        "3.2.8",
+        "3.2.9"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 29,
+      "id": "hl-period-029",
+      "title": "Land use, exploitation and conservation conflict",
+      "unit": "3.2",
+      "refs": [
+        "3.2.10"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 30,
+      "id": "hl-period-030",
+      "title": "Indigenous stewardship and displacement",
+      "unit": "3.2",
+      "refs": [
+        "3.2.11",
+        "3.2.12"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 31,
+      "id": "hl-period-031",
+      "title": "Biosphere integrity and planetary boundaries",
+      "unit": "3.2",
+      "refs": [
+        "3.2.13"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 32,
+      "id": "hl-period-032",
+      "title": "Comparing conservation organisations",
+      "unit": "3.3",
+      "refs": [
+        "3.3.10"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 33,
+      "id": "hl-period-033",
+      "title": "Rewilding and reinforcing ecological processes",
+      "unit": "3.3",
+      "refs": [
+        "3.3.11",
+        "3.3.12"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 34,
+      "id": "hl-period-034",
+      "title": "Evaluating rewilding outcomes",
+      "unit": "3.3",
+      "refs": [
+        "3.3.11",
+        "3.3.12",
+        "3.3.13"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 35,
+      "id": "hl-period-035",
+      "title": "Ecotourism and protected-area management",
+      "unit": "3.3",
+      "refs": [
+        "3.3.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 36,
+      "id": "hl-period-036",
+      "title": "Biodiversity assessment and consolidation",
+      "unit": "3.3",
+      "refs": [
+        "3.3.10",
+        "3.3.11",
+        "3.3.12",
+        "3.3.13",
+        "3.3.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 37,
+      "id": "hl-period-037",
+      "title": "Environmental constitutionalism and scale",
+      "unit": "HL.a",
+      "refs": [
+        "HL.a.4",
+        "HL.a.5",
+        "HL.a.6"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 38,
+      "id": "hl-period-038",
+      "title": "Market failure, polluter pays and greenwashing",
+      "unit": "HL.b",
+      "refs": [
+        "HL.b.3",
+        "HL.b.4",
+        "HL.b.5"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 39,
+      "id": "hl-period-039",
+      "title": "Rights of humans, animals and natural entities",
+      "unit": "HL.c",
+      "refs": [
+        "HL.c.11"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 40,
+      "id": "hl-period-040",
+      "title": "Water chemistry and ocean acidification",
+      "unit": "4.1",
+      "refs": [
+        "4.1.7",
+        "4.1.8",
+        "4.1.9"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 41,
+      "id": "hl-period-041",
+      "title": "Density, salinity and thermal stratification",
+      "unit": "4.1",
+      "refs": [
+        "4.1.10",
+        "4.1.11",
+        "4.1.12"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 42,
+      "id": "hl-period-042",
+      "title": "Upwelling and circulation",
+      "unit": "4.1",
+      "refs": [
+        "4.1.13",
+        "4.1.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 43,
+      "id": "hl-period-043",
+      "title": "Freshwater pressure and water stress",
+      "unit": "4.2",
+      "refs": [
+        "4.2.9",
+        "4.2.13",
+        "4.2.14",
+        "4.2.15"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 44,
+      "id": "hl-period-044",
+      "title": "Water footprints and industrial choices",
+      "unit": "4.2",
+      "refs": [
+        "4.2.11",
+        "4.2.17",
+        "4.2.18"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 45,
+      "id": "hl-period-045",
+      "title": "Citizen science, access and sanitation",
+      "unit": "4.2",
+      "refs": [
+        "4.2.12",
+        "4.2.19"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 46,
+      "id": "hl-period-046",
+      "title": "Water governance across scales",
+      "unit": "4.2",
+      "refs": [
+        "4.2.10",
+        "4.2.16"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 47,
+      "id": "hl-period-047",
+      "title": "Nutrient mixing and marine production",
+      "unit": "4.3",
+      "refs": [
+        "4.3.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 48,
+      "id": "hl-period-048",
+      "title": "Fish stock assessment, catch and effort",
+      "unit": "4.3",
+      "refs": [
+        "4.3.12",
+        "4.3.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 49,
+      "id": "hl-period-049",
+      "title": "Maximum sustainable yield and uncertainty",
+      "unit": "4.3",
+      "refs": [
+        "4.3.13"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 50,
+      "id": "hl-period-050",
+      "title": "Fisheries law, equity and marine mammal ethics",
+      "unit": "4.3",
+      "refs": [
+        "4.3.15",
+        "4.3.16"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 51,
+      "id": "hl-period-051",
+      "title": "Pollutants, harmful blooms and hypoxia",
+      "unit": "4.4",
+      "refs": [
+        "4.4.9",
+        "4.4.10",
+        "4.4.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 52,
+      "id": "hl-period-052",
+      "title": "Sewage treatment and access",
+      "unit": "4.4",
+      "refs": [
+        "4.4.12"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 53,
+      "id": "hl-period-053",
+      "title": "BOD and a named biotic index",
+      "unit": "4.4",
+      "refs": [
+        "4.4.13",
+        "4.4.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 54,
+      "id": "hl-period-054",
+      "title": "Water quality, standards and citizen action",
+      "unit": "4.4",
+      "refs": [
+        "4.4.15",
+        "4.4.16",
+        "4.4.17"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 55,
+      "id": "hl-period-055",
+      "title": "Transboundary pollution and resource governance",
+      "unit": "HL.a",
+      "refs": [
+        "HL.a.7",
+        "HL.a.8",
+        "HL.a.9"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 56,
+      "id": "hl-period-056",
+      "title": "International conventions and institutions",
+      "unit": "HL.a",
+      "refs": [
+        "HL.a.7",
+        "HL.a.8",
+        "HL.a.9"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 57,
+      "id": "hl-period-057",
+      "title": "Courts, compensation and personhood",
+      "unit": "HL.a",
+      "refs": [
+        "HL.a.10",
+        "HL.a.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 58,
+      "id": "hl-period-058",
+      "title": "Commons and collective resource governance",
+      "unit": "HL.b",
+      "refs": [
+        "HL.b.6"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 59,
+      "id": "hl-period-059",
+      "title": "Soil profiles and formation",
+      "unit": "5.1",
+      "refs": [
+        "5.1.15",
+        "5.1.16",
+        "5.1.17",
+        "5.1.18"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 60,
+      "id": "hl-period-060",
+      "title": "Texture, mineral retention and cation exchange",
+      "unit": "5.1",
+      "refs": [
+        "5.1.19"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 61,
+      "id": "hl-period-061",
+      "title": "Comparing soil properties",
+      "unit": "5.1",
+      "refs": [
+        "5.1.20"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 62,
+      "id": "hl-period-062",
+      "title": "Soil carbon stocks and uncertainty",
+      "unit": "5.1",
+      "refs": [
+        "5.1.21"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 63,
+      "id": "hl-period-063",
+      "title": "Contrasting agriculture in one biome",
+      "unit": "5.2",
+      "refs": [
+        "5.2.13",
+        "5.2.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 64,
+      "id": "hl-period-064",
+      "title": "Regenerative and high-technology farming",
+      "unit": "5.2",
+      "refs": [
+        "5.2.15",
+        "5.2.16"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 65,
+      "id": "hl-period-065",
+      "title": "Diets, supply chains and traditional harvesting",
+      "unit": "5.2",
+      "refs": [
+        "5.2.17",
+        "5.2.18",
+        "5.2.19"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 66,
+      "id": "hl-period-066",
+      "title": "Food distribution and malnutrition",
+      "unit": "5.2",
+      "refs": [
+        "5.2.20"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 67,
+      "id": "hl-period-067",
+      "title": "Accounting for natural capital and non-use values",
+      "unit": "HL.b",
+      "refs": [
+        "HL.b.7",
+        "HL.b.8"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 68,
+      "id": "hl-period-068",
+      "title": "Atmospheric structure, pressure and lapse rate",
+      "unit": "6.1",
+      "refs": [
+        "6.1.5",
+        "6.1.6"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 69,
+      "id": "hl-period-069",
+      "title": "Orbital cycles and past climate",
+      "unit": "6.1",
+      "refs": [
+        "6.1.7",
+        "6.1.8"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 70,
+      "id": "hl-period-070",
+      "title": "Atmospheric evolution and living systems",
+      "unit": "6.1",
+      "refs": [
+        "6.1.9"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 71,
+      "id": "hl-period-071",
+      "title": "Climate observations and proxies",
+      "unit": "6.2",
+      "refs": [
+        "6.2.10"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 72,
+      "id": "hl-period-072",
+      "title": "Climate model evaluation and scenarios",
+      "unit": "6.2",
+      "refs": [
+        "6.2.11",
+        "6.2.12"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 73,
+      "id": "hl-period-073",
+      "title": "Tipping thresholds and cascades",
+      "unit": "6.2",
+      "refs": [
+        "6.2.13",
+        "6.2.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 74,
+      "id": "hl-period-074",
+      "title": "Climate responsibility and vulnerability",
+      "unit": "6.2",
+      "refs": [
+        "6.2.15"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 75,
+      "id": "hl-period-075",
+      "title": "Climate policies and international governance",
+      "unit": "6.3",
+      "refs": [
+        "6.3.6",
+        "6.3.7"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 76,
+      "id": "hl-period-076",
+      "title": "Scenario analysis and emissions futures",
+      "unit": "6.3",
+      "refs": [
+        "6.3.8"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 77,
+      "id": "hl-period-077",
+      "title": "Mitigation technology and implementation",
+      "unit": "6.3",
+      "refs": [
+        "6.3.9",
+        "6.3.10"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 78,
+      "id": "hl-period-078",
+      "title": "Geoengineering, carbon removal and uncertainty",
+      "unit": "6.3",
+      "refs": [
+        "6.3.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 79,
+      "id": "hl-period-079",
+      "title": "Collective action, perspectives and climate justice",
+      "unit": "6.3",
+      "refs": [
+        "6.3.12",
+        "6.3.13",
+        "6.3.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 80,
+      "id": "hl-period-080",
+      "title": "Ozone formation and destruction equations",
+      "unit": "6.4",
+      "refs": [
+        "6.4.6"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 81,
+      "id": "hl-period-081",
+      "title": "Polar stratospheric ozone and halogens",
+      "unit": "6.4",
+      "refs": [
+        "6.4.10",
+        "6.4.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 82,
+      "id": "hl-period-082",
+      "title": "Montreal, Kigali and cooling technology",
+      "unit": "6.4",
+      "refs": [
+        "6.4.12",
+        "6.4.13"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 83,
+      "id": "hl-period-083",
+      "title": "Law and economics: comparative judgement",
+      "unit": "HL.a",
+      "refs": [
+        "HL.a.12"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 84,
+      "id": "hl-period-084",
+      "title": "GDP, supply and demand and policy incentives",
+      "unit": "HL.b",
+      "refs": [
+        "HL.b.4",
+        "HL.b.11",
+        "HL.b.12"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 85,
+      "id": "hl-period-085",
+      "title": "Environmental and intergenerational justice",
+      "unit": "HL.c",
+      "refs": [
+        "HL.c.13"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 86,
+      "id": "hl-period-086",
+      "title": "Policy instruments for natural capital",
+      "unit": "7.1",
+      "refs": [
+        "7.1.12"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 87,
+      "id": "hl-period-087",
+      "title": "SDGs and resource governance",
+      "unit": "7.1",
+      "refs": [
+        "7.1.13"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 88,
+      "id": "hl-period-088",
+      "title": "EIA baseline and impact prediction",
+      "unit": "7.1",
+      "refs": [
+        "7.1.14",
+        "7.1.15"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 89,
+      "id": "hl-period-089",
+      "title": "Public participation in development decisions",
+      "unit": "7.1",
+      "refs": [
+        "7.1.16"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 90,
+      "id": "hl-period-090",
+      "title": "Renewable resources and unsustainable extraction",
+      "unit": "7.1",
+      "refs": [
+        "7.1.17",
+        "7.1.18"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 91,
+      "id": "hl-period-091",
+      "title": "Resource security and interdependence",
+      "unit": "7.1",
+      "refs": [
+        "7.1.19",
+        "7.1.20",
+        "7.1.21"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 92,
+      "id": "hl-period-092",
+      "title": "Energy security and changes in reserves",
+      "unit": "7.2",
+      "refs": [
+        "7.2.7",
+        "7.2.8"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 93,
+      "id": "hl-period-093",
+      "title": "Nuclear energy in comparative context",
+      "unit": "7.2",
+      "refs": [
+        "7.2.9"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 94,
+      "id": "hl-period-094",
+      "title": "Energy storage and mineral supply",
+      "unit": "7.2",
+      "refs": [
+        "7.2.10"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 95,
+      "id": "hl-period-095",
+      "title": "Energy systems decision and consolidation",
+      "unit": "7.2",
+      "refs": [
+        "7.2.7",
+        "7.2.8",
+        "7.2.9",
+        "7.2.10"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 96,
+      "id": "hl-period-096",
+      "title": "Growth and decoupling",
+      "unit": "HL.b",
+      "refs": [
+        "HL.b.13",
+        "HL.b.14"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 97,
+      "id": "hl-period-097",
+      "title": "Ecological economics and ecosystem valuation",
+      "unit": "HL.b",
+      "refs": [
+        "HL.b.9",
+        "HL.b.10",
+        "HL.b.15",
+        "HL.b.16",
+        "HL.b.17"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 98,
+      "id": "hl-period-098",
+      "title": "The appeal to nature and comparative reasoning",
+      "unit": "HL.c",
+      "refs": [
+        "HL.c.12",
+        "HL.c.8",
+        "HL.c.9",
+        "HL.c.10",
+        "HL.c.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 99,
+      "id": "hl-period-099",
+      "title": "Degrowth, circular and doughnut models",
+      "unit": "HL.b",
+      "refs": [
+        "HL.b.9",
+        "HL.b.10",
+        "HL.b.15",
+        "HL.b.16",
+        "HL.b.17"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 100,
+      "id": "hl-period-100",
+      "title": "Population projections and environmental pressure",
+      "unit": "8.1",
+      "refs": [
+        "8.1.9"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 101,
+      "id": "hl-period-101",
+      "title": "Dependency ratios, momentum and two countries",
+      "unit": "8.1",
+      "refs": [
+        "8.1.10",
+        "8.1.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 102,
+      "id": "hl-period-102",
+      "title": "Environmental migration and vulnerability",
+      "unit": "8.1",
+      "refs": [
+        "8.1.12"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 103,
+      "id": "hl-period-103",
+      "title": "Compact urban form and environmental justice",
+      "unit": "8.2",
+      "refs": [
+        "8.2.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 104,
+      "id": "hl-period-104",
+      "title": "Circular urban systems, doughnut models and buildings",
+      "unit": "8.2",
+      "refs": [
+        "8.2.12",
+        "8.2.13"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 105,
+      "id": "hl-period-105",
+      "title": "Photochemical smog: primary and secondary pollutants",
+      "unit": "8.3",
+      "refs": [
+        "8.3.8"
+      ],
+      "prepared": true
+    },
+    {
+      "period": 106,
+      "id": "hl-period-106",
+      "title": "Meteorology, topography and inversions",
+      "unit": "8.3",
+      "refs": [
+        "8.3.9"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 107,
+      "id": "hl-period-107",
+      "title": "Ozone impacts and social costs",
+      "unit": "8.3",
+      "refs": [
+        "8.3.10",
+        "8.3.11"
+      ],
+      "prepared": false
+    },
+    {
+      "period": 108,
+      "id": "hl-period-108",
+      "title": "Integrated HL lens assessment",
+      "unit": "HL.c",
+      "refs": [
+        "HL.c.1",
+        "HL.c.2",
+        "HL.c.3",
+        "HL.c.8",
+        "HL.c.9",
+        "HL.c.10",
+        "HL.c.4",
+        "HL.c.5",
+        "HL.c.6",
+        "HL.c.7",
+        "HL.c.11",
+        "HL.c.13",
+        "HL.c.12"
+      ],
+      "prepared": false
+    }
+  ],
+  "practice": [
+    {
+      "id": "values",
+      "title": "Environmental values survey",
+      "refs": [
+        "1.1.5"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "Terrarium / systems model",
+      "refs": [
+        "1.2.3",
+        "1.2.4",
+        "1.2.14"
+      ]
+    },
+    {
+      "id": "abiotic",
+      "title": "Abiotic factors and species identification",
+      "refs": [
+        "2.1.3",
+        "2.1.4",
+        "2.1.6",
+        "2.1.7"
+      ]
+    },
+    {
+      "id": "quadrat",
+      "title": "Quadrats, abundance and cover",
+      "refs": [
+        "2.1.15",
+        "2.1.16"
+      ]
+    },
+    {
+      "id": "lincoln",
+      "title": "Capture–mark–release–recapture simulation",
+      "refs": [
+        "2.1.17"
+      ]
+    },
+    {
+      "id": "biomass",
+      "title": "Dry plant biomass and energy",
+      "refs": [
+        "2.2.16",
+        "2.2.17"
+      ]
+    },
+    {
+      "id": "productivity",
+      "title": "Productivity investigations",
+      "refs": [
+        "2.2.13",
+        "2.2.23",
+        "2.2.24",
+        "2.2.25"
+      ]
+    },
+    {
+      "id": "transects",
+      "title": "Zonation, transects and kite diagrams",
+      "refs": [
+        "2.5.1"
+      ]
+    },
+    {
+      "id": "diversity",
+      "title": "Biodiversity and disturbance",
+      "refs": [
+        "3.1.1"
+      ]
+    },
+    {
+      "id": "water",
+      "title": "Water quality and biological monitoring",
+      "refs": [
+        "4.4.3",
+        "4.4.4",
+        "4.4.13",
+        "4.4.14",
+        "4.4.15"
+      ]
+    },
+    {
+      "id": "soil",
+      "title": "Comparative soil properties",
+      "refs": [
+        "5.1.12",
+        "5.1.13",
+        "5.1.20",
+        "5.1.21"
+      ]
+    },
+    {
+      "id": "urban",
+      "title": "Urban microclimate / air pollution",
+      "refs": [
+        "8.2.3",
+        "8.3.1"
+      ]
+    },
+    {
+      "id": "stats",
+      "title": "Statistics and investigation evaluation",
+      "refs": [
+        "1.2.14"
+      ]
+    }
+  ],
+  "hours": {
+    "SL": 150,
+    "HL": 240,
+    "practical": 30,
+    "csp": 10,
+    "ia": 10
+  },
+  "exams": {
+    "SL": [
+      {
+        "paper": "Paper 1",
+        "marks": 35,
+        "minutes": 60,
+        "weight": 25
+      },
+      {
+        "paper": "Paper 2",
+        "marks": 60,
+        "minutes": 120,
+        "weight": 50
+      },
+      {
+        "paper": "IA",
+        "marks": 30,
+        "weight": 25
+      }
+    ],
+    "HL": [
+      {
+        "paper": "Paper 1",
+        "marks": 70,
+        "minutes": 120,
+        "weight": 30
+      },
+      {
+        "paper": "Paper 2",
+        "marks": 80,
+        "minutes": 150,
+        "weight": 50
+      },
+      {
+        "paper": "IA",
+        "marks": 30,
+        "weight": 20
+      }
+    ]
+  }
+}
