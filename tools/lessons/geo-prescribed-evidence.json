@@ -35,11 +35,12 @@
       "level": "SL/HL",
       "requirement": "One internationally shared water resource conflict and attempts at resolution",
       "links": [
+        "gerd-nile-negotiations",
         "mekong-consultation",
         "aral-water-balance"
       ],
       "status": "partial",
-      "next": "Develop the Mekong dispute with named riparian positions, project outcomes and evidence of resolution attempts."
+      "next": "Compare UN-documented Declaration of Principles, AU-led negotiation and Egypt/Ethiopia diplomatic positions; obtain recent Sudan perspectives and independent flow evidence."
     },
     {
       "id": "g-a-4-req-1",
@@ -48,10 +49,11 @@
       "level": "SL/HL",
       "requirement": "One contemporary major drainage-basin dam expansion",
       "links": [
+        "tarbela-expansion",
         "mekong-consultation"
       ],
       "status": "partial",
-      "next": "Select a named major basin dam expansion and verify construction dates, capacity, displacement and impacts."
+      "next": "Fourth extension provides observed generating capacity and output; distinguish fifth-extension plans from delivered outcomes and examine environmental and social effects."
     },
     {
       "id": "g-a-4-req-2",
@@ -60,11 +62,12 @@
       "level": "SL/HL",
       "requirement": "One recent integrated drainage-basin management plan",
       "links": [
+        "murray-darling-integrated-plan",
         "room-for-river-nl",
         "chesapeake-tmdl"
       ],
       "status": "partial",
-      "next": "Identify a recent integrated basin plan and substantiate coordination across sectors, spatial scale and outcomes."
+      "next": "Use Basin Plan allocation, salinity, trade and environmental flow framework and 2026 policy updates; add independently measured ecological and farm outcomes."
     },
     {
       "id": "g-a-4-req-3",
@@ -248,11 +251,12 @@
       "level": "SL/HL",
       "requirement": "Two volcanic events in contrasting plate-boundary locations",
       "links": [
+        "tonga-damage-recovery",
         "kilauea-2018",
         "hunga-tonga-2022"
       ],
       "status": "partial",
-      "next": "Compare hotspot and subduction volcanism using physical event profiles and secondary hazards; add quantified local wellbeing and vulnerability evidence for Tonga."
+      "next": "Use quantified Tonga damage and recovery alongside Kīlauea; add comparable wellbeing indicators and vulnerability evidence across both settings."
     },
     {
       "id": "g-d-3-req-3",
@@ -358,11 +362,12 @@
       "level": "SL/HL",
       "requirement": "One attempt to tackle food insecurity",
       "links": [
+        "ethiopia-psnp-food-security",
         "sudan-famine-2025",
         "global-food-waste-2022"
       ],
       "status": "partial",
-      "next": "Add a named intervention with measurable food-security outcomes, not simply assistance reach."
+      "next": "Compare measured household food-gap outcomes with programme reach, regional limitations, food quality and more recent implementation."
     },
     {
       "id": "g-f-4-req-2",
