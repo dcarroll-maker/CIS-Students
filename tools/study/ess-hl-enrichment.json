@@ -2054,6 +2054,24 @@
   ],
   "deep": [
     {
+      "period": 4,
+      "explanation": "A cladogram represents a hypothesis of evolutionary relationships. A node marks a common ancestor, and a clade includes an ancestor and all its descendants. Sister groups share a more recent common ancestor than either does with an outgroup. Rotating branches around a node leaves topology unchanged. Shared derived characters or molecular sequences can help infer relationships, but sampling and model choices matter.",
+      "question": "On ((A,B),C), identify sister taxa and explain why A and B remain related if the diagram is rotated.",
+      "answer": "A and B; their shared node and branching order are unchanged."
+    },
+    {
+      "period": 5,
+      "explanation": "The fundamental niche represents a species’ potential range of environmental conditions and resources in the absence of restrictive biotic interactions. The realised niche may be narrowed by competition, predation or other constraints. Facilitating interactions can also alter observed distributions. Test a competition hypothesis by comparing establishment in matched plots with and without a competitor, not by comparing unequal habitats.",
+      "question": "Predict how a competing intertidal species could alter another species’ zonation.",
+      "answer": "Competitive exclusion from part of the tolerable shore restricts observed distribution; removal may permit expansion."
+    },
+    {
+      "period": 6,
+      "explanation": "Life history describes timing and allocation of energy to growth, reproduction and survival. Early maturity and many offspring can permit rapid recovery when resources are available; delayed reproduction and greater investment per offspring may favour survival in stable conditions. r/K are simplified endpoints rather than fixed species categories. Disturbance that repeatedly occurs before breeding may reduce recruitment.",
+      "question": "Explain why a recurring disturbance can reduce population renewal.",
+      "answer": "If individuals are removed before reproducing, fewer offspring enter the next cohort; the effect depends on life history and disturbance timing."
+    },
+    {
       "period": 7,
       "explanation": "Photoautotrophs use light energy to fix inorganic carbon. Chemoautotrophs oxidise reduced substances such as hydrogen sulfide or ammonia and also fix inorganic carbon. Heterotrophs obtain organic carbon from food. Separate energy and carbon sources. Vent food webs depend on chemosynthetic microbes and availability of substrates and electron acceptors.",
       "question": "Classify sulfur-oxidising microbe, leaf and crab.",
@@ -2072,6 +2090,18 @@
       "answer": "65 and 20 kJ/day."
     },
     {
+      "period": 11,
+      "explanation": "Long-term carbon cycling connects ocean dissolved inorganic carbon, sedimentary carbonates, organic deposits and rock. Carbonate shells may settle and become sedimentary rock; weathering and geological processes return carbon to water or air. Organic carbon buried in low-oxygen sediments may be preserved and eventually transformed. Stock sizes and flux rates are distinct; geological storage is long-lived, not permanent.",
+      "question": "Why cannot rapid fossil carbon release be balanced automatically by natural rock formation?",
+      "answer": "The release flux is rapid relative to geological sequestration and weathering rates; timescales and rate balance matter."
+    },
+    {
+      "period": 12,
+      "explanation": "Methanogenesis is performed by archaea in oxygen-depleted environments, including some wetlands, sediments and animal digestive systems. Methane can be oxidised by microbes or in the atmosphere, ultimately yielding CO₂. Warming and wetting can change production, whereas drying may increase oxygen penetration and oxidation; net exchange depends on both processes. Methane has stronger radiative effect per unit mass over specified time horizons than CO₂, but shorter atmospheric lifetime.",
+      "question": "Distinguish a methane flux from a methane atmospheric stock.",
+      "answer": "Flux is emission or removal per time; stock is amount present. Lifetime and sinks determine accumulation."
+    },
+    {
       "period": 13,
       "explanation": "Fixation makes N₂ biologically available. Ammonification releases ammonium from organic N. Nitrification oxidises ammonium to nitrite and nitrate in oxygenated conditions. Assimilation incorporates mineral nitrogen into organic molecules. Denitrification can reduce nitrate to gaseous forms under low oxygen.",
       "question": "Trace N₂ to plant protein and back.",
@@ -2084,10 +2114,88 @@
       "answer": "30 kg N/ha/year unaccounted; not proof of storage."
     },
     {
+      "period": 15,
+      "explanation": "Biome maps use climatic controls as broad predictors. Annual averages can obscure seasonality, moisture deficits and extreme temperatures. Elevation changes temperature and precipitation; soils alter water and nutrient availability; fire and grazing can maintain vegetation states. Compare actual vegetation with a climate-model prediction, not simply two map colours.",
+      "question": "Two regions share annual precipitation but one has a long dry season. Explain why vegetation may differ.",
+      "answer": "Seasonal water stress and fire risk influence establishment and productivity despite the same annual total."
+    },
+    {
       "period": 16,
       "explanation": "Typical Pacific easterlies push warm surface water westward, leaving a shallow eastern thermocline and upwelling. El Niño weakens trades and shifts heat east, deepening the eastern thermocline and often reducing nutrient delivery. La Niña tends toward opposite anomalies. Regional rainfall responses differ.",
       "question": "Predict eastern phytoplankton response if upwelling declines.",
       "answer": "Often reduced nutrient availability and productivity, subject to other limiting factors."
+    },
+    {
+      "period": 17,
+      "explanation": "Tropical cyclone development requires a favourable combination of ocean heat, moist unstable air, sufficient planetary rotation and relatively low vertical wind shear. Warm water provides latent heat through evaporation and condensation. Strong shear can disrupt vertical organisation. Hazard intensity is not equal to disaster risk: exposure, building quality, warnings and vulnerability influence losses.",
+      "question": "Why is sea surface temperature insufficient to predict cyclone damage?",
+      "answer": "Storm formation and intensity require other atmospheric conditions; social exposure and vulnerability govern impacts."
+    },
+    {
+      "period": 18,
+      "explanation": "Succession changes species composition, productivity, biomass and nutrient retention as organisms modify their environment. GPP can increase while respiration also rises as living biomass grows. NPP may therefore rise, fall or fluctuate; do not assume one universal trajectory. Disturbance, climate, dispersal, competition and soil development shape pathways.",
+      "question": "Early GPP=30, R=12; later GPP=50, R=45. Compare NPP.",
+      "answer": "18 versus 5 in consistent rate units; later respiration consumes a larger share."
+    },
+    {
+      "period": 19,
+      "explanation": "Repeated human disturbance may maintain a plagioclimax, such as mown grassland or grazed vegetation, by removing establishing species. An alternative stable state is a different concept: feedbacks can maintain contrasting states under similar external conditions. Removing a disturbance does not guarantee restoration because seed sources, soil and feedbacks may have changed.",
+      "question": "Compare ending mowing with restoring a degraded soil system.",
+      "answer": "Mowing cessation removes a maintaining disturbance; soil restoration may also require active intervention if recovery is constrained."
+    },
+    {
+      "period": 21,
+      "explanation": "Mutation generates new alleles; recombination reshuffles existing variation. Genetic drift changes allele frequencies through chance, particularly in small populations. Natural selection causes differential reproductive success associated with heritable traits. Gene flow can replenish or homogenise populations. Mutation does not occur because organisms need it.",
+      "question": "Differentiate drift and selection in an isolated population.",
+      "answer": "Drift is stochastic; selection is nonrandom differential reproductive success linked to traits."
+    },
+    {
+      "period": 22,
+      "explanation": "Geographic isolation reduces gene flow; populations may diverge through selection, drift and mutation. Reproductive barriers can arise through timing, behaviour, morphology or genetic incompatibility. Geographic separation is not itself proof of speciation. Endemism describes restricted occurrence, which can raise vulnerability to localized disturbance.",
+      "question": "Explain why an island endemic may have high extinction risk.",
+      "answer": "Restricted distribution and often small population size can expose most individuals to one disturbance; genetic and demographic risks may compound."
+    },
+    {
+      "period": 23,
+      "explanation": "Artificial selection changes inherited characteristics through deliberate breeding choices. It can improve traits such as yield or resistance but may narrow genetic diversity if a few lineages dominate. Monoculture vulnerability depends on genetic uniformity, pathogens and management; diversity can improve resilience but does not guarantee protection.",
+      "question": "Suggest a strategy to retain crop genetic diversity.",
+      "answer": "Maintain multiple varieties, seed banks and breeding lines; monitor disease resistance and yield."
+    },
+    {
+      "period": 24,
+      "explanation": "The fossil record samples past organisms unevenly. Preservation depends on hard parts, burial and environmental conditions; rock exposure, sampling and dating affect reconstruction. Mass extinction refers to extensive biodiversity loss across a geologically short interval, not every local disappearance. Compare several regions and independent dating methods.",
+      "question": "Why could a fossil disappear from one sequence without becoming extinct?",
+      "answer": "Habitat shift, erosion, preservation or sampling can explain local absence."
+    },
+    {
+      "period": 25,
+      "explanation": "Anthropocene is used informally to discuss the scale of human effects on Earth systems. Its proposed formal epoch status was not adopted in 2024. Evidence includes industrial particles, radionuclides, greenhouse gases, habitat and biotic changes. Distinguish a proposed stratigraphic boundary from scientific evidence of human impacts.",
+      "question": "Does rejecting formal epoch status refute human-driven change?",
+      "answer": "No; formal stratigraphic classification and empirical evidence of environmental change are separate."
+    },
+    {
+      "period": 27,
+      "explanation": "Hotspots are regional prioritisation constructs using endemism and habitat loss; Key Biodiversity Areas identify sites contributing significantly to global biodiversity under standardised criteria. High richness alone does not establish either designation. Compare the criteria, data vintage and site boundaries rather than treating labels as interchangeable.",
+      "question": "Which designation is useful for identifying a particular habitat site?",
+      "answer": "KBA criteria can identify individual sites; hotspot provides a broader regional prioritisation context."
+    },
+    {
+      "period": 30,
+      "explanation": "Rights-based conservation considers tenure, participation, knowledge, access and benefit sharing. Indigenous stewardship practices vary by community and place. Co-management can combine monitoring and local knowledge; exclusion without consent can cause displacement or undermine legitimacy. Assess ecological results together with justice and community-defined outcomes.",
+      "question": "Evaluate a reserve that excludes customary land users.",
+      "answer": "It may reduce some extraction but can harm rights and livelihoods; compare participatory options and ecological evidence."
+    },
+    {
+      "period": 31,
+      "explanation": "Biosphere integrity concerns biological diversity and ecosystem functioning, not only species counts. Genetic variation, abundance, functional roles and interaction networks can affect resilience. Global planetary boundaries are risk frameworks with control variables; they cannot be converted directly into a safe threshold for every local ecosystem.",
+      "question": "Why may unchanged richness conceal loss of resilience?",
+      "answer": "Species abundance, functional roles or genetic diversity may decline even when the number of species stays constant."
+    },
+    {
+      "period": 33,
+      "explanation": "Rewilding aims to restore self-sustaining ecological processes, sometimes through species reintroduction or reduced management. Reinforcing feedbacks may support regeneration, such as woody establishment reducing flammable grasses and fire. Outcomes depend on climate, grazing, disturbance, land-use conflict and competing feedbacks. Compare recovery against a baseline and reference sites.",
+      "question": "Why is reintroducing a predator not automatic proof of recovery?",
+      "answer": "Food-web, habitat and social responses require monitoring; other drivers and timescales affect outcomes."
     },
     {
       "period": 40,
@@ -2102,16 +2210,70 @@
       "answer": "Both gradients favour lower surface density."
     },
     {
+      "period": 42,
+      "explanation": "Wind-driven coastal upwelling can replace displaced surface water with deeper nutrient-rich water. Nutrient delivery to the photic zone may increase phytoplankton production if light and other resources are sufficient. Density-driven overturning and wind-driven circulation interact but should not be treated as identical. Changes in stratification can alter nutrient and oxygen exchange.",
+      "question": "Explain why nutrient-rich deep water does not itself guarantee photosynthesis.",
+      "answer": "Light is required by photoautotrophs; upwelling transports nutrients into illuminated layers."
+    },
+    {
+      "period": 43,
+      "explanation": "A national annual water-resource total hides spatial and temporal mismatch. Withdrawal, ecological flow needs, quality, storage, infrastructure and affordability influence access. A simple withdrawal-to-supply ratio is not automatically equivalent to a published water-stress indicator; inspect denominator and environmental flow adjustment.",
+      "question": "A fictional catchment withdraws 60 of 100 renewable units. Interpret carefully.",
+      "answer": "Simple ratio 60%; usable supply and environmental flow requirements are not specified."
+    },
+    {
+      "period": 44,
+      "explanation": "Blue water refers to surface and groundwater use, green water to rainwater consumed by production, grey water to a defined pollution-assimilation volume. A footprint is not identical to local impact: location, scarcity, season and quality matter. Virtual water trade transfers demand through products rather than physically transporting the water used.",
+      "question": "Why can two equal-volume water footprints have unequal impacts?",
+      "answer": "The source and local scarcity, ecological flows and pollution context differ."
+    },
+    {
+      "period": 46,
+      "explanation": "Shared river systems link upstream decisions with downstream flow, sediment, livelihoods and habitat. Dams change timing and storage as well as total abstraction. Cooperation can improve allocation, monitoring and drought response; power asymmetries and climate change can undermine agreements. Evaluate institutions and actual implementation.",
+      "question": "Explain one benefit and one risk of upstream storage.",
+      "answer": "Can stabilise supply or generate energy; may alter downstream ecological flows or sediment and livelihoods."
+    },
+    {
+      "period": 48,
+      "explanation": "Catch per unit effort is catch divided by a consistently defined fishing effort. It may index abundance if catchability is comparable. Technology, gear, targeting, location and reporting can change catchability; constant catches with rising effort can mask depletion. Assess CPUE with independent stock surveys and uncertainty.",
+      "question": "Catch remains 100 t; effort grows 20 to 40 vessel-days. Compare CPUE.",
+      "answer": "5 to 2.5 t/vessel-day; possible depletion, but catchability changes may confound."
+    },
+    {
       "period": 49,
       "explanation": "Ideal logistic growth is rB(1−B/K); peaks at B=K/2, with MSY=rK/4. Constant r and K are assumptions. Real productivity varies with recruitment, age structure, climate and interactions. Harvest at estimated maximum lacks safety margin.",
       "question": "Illustrative K=1000 t, r=0.4/year: model MSY?",
       "answer": "100 t/year at 500 t biomass, not a recommended quota."
     },
     {
+      "period": 51,
+      "explanation": "Organic pollution directly supplies decomposable matter. Nutrient pollution can stimulate algal growth; later decomposition increases oxygen demand, potentially causing hypoxia when replenishment is insufficient. Some blooms produce toxins, but bloom toxicity and hypoxia are distinct. Water residence time, temperature and stratification influence outcomes.",
+      "question": "Explain why a bloom can cause low DO after it dies.",
+      "answer": "Microbial decomposition consumes oxygen; consumption may exceed replenishment."
+    },
+    {
+      "period": 52,
+      "explanation": "Primary sewage treatment removes settleable solids and suspended material. Secondary biological treatment uses microbial processes to reduce biodegradable organic matter, followed by separation. Additional treatment may target nutrients, pathogens or contaminants depending on design and discharge requirements. Compare performance using influent and effluent values, not simply the number of treatment stages.",
+      "question": "Why might secondary treatment reduce BOD but not all nutrient or pathogen risks?",
+      "answer": "Biodegradable organic matter is reduced, while specific nutrient removal and disinfection may require additional processes."
+    },
+    {
       "period": 53,
       "explanation": "BOD measures standardised oxygen demand, not DO concentration. Valid undiluted BOD₅ equals initial minus final DO after five days in darkness at 20°C. Dilution/blank corrections follow approved protocols. Biotic indices combine taxa using a specified locally suitable method and integrate conditions over time.",
       "question": "DO 9 to 4 mg/L; BOD and assumption?",
       "answer": "5 mg/L; valid undiluted sample with sufficient residual oxygen."
+    },
+    {
+      "period": 54,
+      "explanation": "A water-quality index aggregates selected measurements after converting them to comparable scores. Weighting reflects index design and missing data must follow a stated rule. Raw concentrations of nitrate, DO and pH cannot be averaged. A favourable composite may conceal an individual exceedance; drinking water requires relevant standards and microbiological checks.",
+      "question": "Scores 80 and 50; weights 2 and 1. Find illustrative WQI.",
+      "answer": "70 under weighted mean; this is not a named standard or safety decision."
+    },
+    {
+      "period": 59,
+      "explanation": "Soil development depends on parent material, climate, organisms, topography and time. Weathering releases mineral components, organic inputs form humus and water transports materials between horizons. Soil horizons reflect development and local conditions; not all soils have every horizon. Texture and profile are different descriptions.",
+      "question": "Explain why two soils on similar parent material can differ.",
+      "answer": "Climate, drainage, organisms, slope and time affect weathering, organic accumulation and leaching."
     },
     {
       "period": 60,
@@ -2126,10 +2288,34 @@
       "answer": "24 Mg C/ha."
     },
     {
+      "period": 64,
+      "explanation": "Regenerative agricultural practices may improve soil cover, biological activity and nutrient retention through rotations, reduced disturbance or cover crops. Controlled-environment cultivation can recirculate water and manage growing conditions but may require significant electricity and infrastructure. Evaluate output per resource, biodiversity, costs, climate and system boundary.",
+      "question": "Compare greenhouse water recycling and outdoor rainfed production.",
+      "answer": "Water savings may coexist with energy and material costs; compare per unit output and local scarcity."
+    },
+    {
+      "period": 65,
+      "explanation": "Food impacts arise across feed, land conversion, fertiliser, water, processing, storage, transport and waste. Food miles measure transport distance, not full lifecycle effects. Dietary transitions also involve nutrition, culture, affordability and livelihoods. Use comparable functional units and supply-chain boundaries.",
+      "question": "Why might imported seasonal food have lower impact than locally heated greenhouse produce?",
+      "answer": "Production energy and method can outweigh transport; actual lifecycle evidence is needed."
+    },
+    {
+      "period": 68,
+      "explanation": "Gravity retains the atmosphere; pressure declines with altitude as overlying air mass decreases. Environmental lapse rate describes observed air temperature with height. A parcel’s adiabatic temperature change is a different concept; inversions can suppress vertical mixing. Compare profile measurements with height and weather conditions.",
+      "question": "24°C at 0 m, 18°C at 1000 m. Environmental decline?",
+      "answer": "6°C/km for this observed profile."
+    },
+    {
       "period": 69,
       "explanation": "Eccentricity changes orbit shape, obliquity axial tilt, and precession orientation. They redistribute insolation by season and latitude over long timescales; feedbacks amplify response. Modern attribution requires measured forcings and observations.",
       "question": "Why not attribute current warming to orbital change alone?",
       "answer": "Timescale and observed patterns differ; evaluate greenhouse forcing and other drivers."
+    },
+    {
+      "period": 70,
+      "explanation": "Oxygenic photosynthesis releases O₂; early oxygen reacted with reduced materials and atmospheric accumulation occurred as sources exceeded sinks. Rising oxygen enabled expanded aerobic metabolism and ozone formation, which affects ultraviolet exposure. Atmospheric composition evolves through biological, geological and chemical interactions over time.",
+      "question": "Explain why oxygen did not immediately accumulate when photosynthesis began.",
+      "answer": "Reduced materials and other sinks consumed oxygen before net accumulation."
     },
     {
       "period": 72,
@@ -2144,6 +2330,12 @@
       "answer": "Mechanism alone does not determine threshold, time or competing processes."
     },
     {
+      "period": 78,
+      "explanation": "Carbon dioxide removal aims to reduce atmospheric CO₂ through net durable removal. Solar radiation modification aims to alter absorbed solar energy without directly lowering atmospheric carbon concentration. It therefore does not directly address ocean acidification, and introduces governance, uneven impact and termination risks. Compare these with emissions mitigation.",
+      "question": "Distinguish carbon removal and solar modification in a system diagram.",
+      "answer": "CDR intervenes in carbon stocks/flows; SRM intervenes in incoming/reflected energy."
+    },
+    {
       "period": 80,
       "explanation": "O₂ + UV → 2O; O + O₂ + M → O₃ + M (M transfers energy). O₃ + UV → O₂ + O. Catalytic cycle: Cl + O₃ → ClO + O₂; ClO + O → Cl + O₂. Net O₃ + O → 2O₂. Chlorine is regenerated; bromine also contributes.",
       "question": "Cancel intermediates.",
@@ -2156,10 +2348,34 @@
       "answer": "Indirect electricity emissions and safety also matter."
     },
     {
+      "period": 91,
+      "explanation": "Resource security depends on availability, affordability, access and supply reliability. Concentrated suppliers, infrastructure disruptions and geopolitics create exposure; diversification, reuse, substitution and demand reduction can reduce some risks. Diversification may shift environmental burdens or leave shared hazards unchanged.",
+      "question": "Evaluate relying on several suppliers instead of one.",
+      "answer": "Reduces concentration risk, but cost, common disruptions, quality and environmental impacts remain."
+    },
+    {
+      "period": 93,
+      "explanation": "Nuclear fission generates heat for electricity without direct combustion during operation. Lifecycle impacts include mining, fuel preparation, construction, decommissioning and waste. Continuous output can support low-carbon supply, but cost, build time, safety, waste management and grid fit matter. Compare alternatives in a named context rather than treating nuclear as impact-free.",
+      "question": "Explain why low operational CO₂ does not mean zero lifecycle emissions.",
+      "answer": "Fuel cycle, construction and decommissioning have upstream energy and material requirements."
+    },
+    {
+      "period": 94,
+      "explanation": "Battery storage shifts electrical energy over time and incurs conversion losses. It can help manage variability, but duration, power capacity, degradation and grid conditions matter. Mining and refining materials create environmental and social impacts; recycling and alternative chemistries may reduce dependence. Distinguish power (rate) from energy capacity.",
+      "question": "Why is storage not an energy source?",
+      "answer": "It stores previously generated energy and loses some through conversion; supply must come from another source."
+    },
+    {
       "period": 96,
       "explanation": "Relative decoupling: impact grows more slowly than GDP; absolute: impact falls during GDP growth. Match boundaries and periods. Territorial accounts locate emissions at production; consumption accounts attribute embodied emissions to demand. Outsourcing and rebound complicate conclusions.",
       "question": "GDP +20%, territorial −5%, consumption +3%. Classify.",
       "answer": "Territorial absolute; consumption relative; no proof of overall sustainability."
+    },
+    {
+      "period": 99,
+      "explanation": "Circular economy seeks to reduce waste and preserve material value through design, repair, reuse and recovery. Doughnut models combine social foundations with ecological ceilings. Degrowth proposals emphasise reducing excessive throughput while protecting wellbeing and equity. Efficiency or recycling alone does not guarantee absolute reductions due to rebound and scale.",
+      "question": "Compare circular strategies and degrowth.",
+      "answer": "Circular redesign can reduce virgin demand; degrowth focuses on reducing excessive aggregate throughput and equitable social outcomes."
     },
     {
       "period": 101,
@@ -2168,10 +2384,28 @@
       "answer": "66.7 per 100 working-age people."
     },
     {
+      "period": 103,
+      "explanation": "Compact urban form and mixed land use may reduce trip distances and support public transport. Outcomes depend on housing affordability, transit, green space, heat, infrastructure and social mix. Distinguish per-capita savings from total city impacts and avoid displacement through inclusive planning.",
+      "question": "Why might high density not automatically produce sustainability?",
+      "answer": "Poor design can increase heat, congestion and housing exclusion; total resource use and access matter."
+    },
+    {
+      "period": 104,
+      "explanation": "Green architecture and circular buildings reduce resource demand through passive design, insulation, repairability and component reuse. Compare embodied and operational impacts over a defined lifecycle; a material change can shift rather than eliminate burdens. Doughnut thinking adds social access and ecological ceilings.",
+      "question": "Explain a trade-off when replacing a building with an efficient one.",
+      "answer": "Operational energy may fall while demolition and construction increase embodied material and emissions; compare lifecycle."
+    },
+    {
       "period": 105,
       "explanation": "NO₂ absorbs sunlight producing NO and atomic oxygen, which can form O₃. NO also consumes O₃. VOC-derived radicals can convert NO to NO₂ without consuming ozone, allowing net production. Response to controls depends on precursor ratios, weather and transport.",
       "question": "Why does NOₓ control not guarantee proportional ozone decline?",
       "answer": "Nonlinear VOC–NOₓ chemistry, NO titration, sunlight and regional transport."
+    },
+    {
+      "period": 106,
+      "explanation": "A temperature inversion has warmer air above cooler surface air, suppressing vertical mixing under stable conditions. Weak winds and enclosed topography can concentrate pollutants. Sunlight and precursor chemistry influence secondary ozone production; not every high-pollution episode is a photochemical smog event.",
+      "question": "Why may a valley experience elevated pollution on a calm morning?",
+      "answer": "Reduced vertical and horizontal dispersion allows emissions to accumulate near the surface."
     }
   ],
   "labExtras": {
