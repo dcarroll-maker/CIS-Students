@@ -1986,6 +1986,142 @@
       "source": "https://assets.publishing.service.gov.uk/media/6846b0870392ed9b784c0187/2025-GHG-CF-methodology-paper.pdf#page=151",
       "task": "Calculate percentage changes in supply and CO₂ emissions, and the derived direct CO₂ intensity in 2015 and 2023. Explain whether these data alone establish absolute decoupling from GDP.",
       "guidance": "Supply fell 15.4%; emissions fell 56.3%. Intensity = kt CO₂ / GWh × 1,000, so 361.6 and 186.7 g CO₂/kWh. No GDP series is included, so do not claim GDP decoupling."
+    },
+    {
+      "id": "ev-supply-concentration-2025",
+      "title": "Electric vehicle production networks: China and the world",
+      "topics": [
+        "g-power",
+        "g-res",
+        "g-risk"
+      ],
+      "place": "China and global manufacturing networks",
+      "coords": null,
+      "date": "2025 data; IEA Global EV Outlook 2026, 20 May 2026",
+      "kind": "Reported and rounded global production shares",
+      "unit": "% of global production at each stage",
+      "rows": [
+        [
+          "Electric car assembly",
+          70
+        ],
+        [
+          "Cathode active materials",
+          85
+        ]
+      ],
+      "evidence": "IEA reports that China produced 70% of electric cars and approximately 85% of cathode active materials in 2025; its battery-cell share exceeded 80%.",
+      "reasoning": "Supplier clusters, economies of scale and manufacturing expertise can create geographic concentration. Different stages are linked, so upstream interruptions may affect assembly elsewhere.",
+      "stakeholders": "Component producers, importing manufacturers, governments, workers and consumers.",
+      "management": "Compare diversification, stockholding, trade policy and domestic capacity, including costs and lead times.",
+      "limit": "Shares refer to different stages and denominators; they cannot be added. Production share does not measure ownership, value added or vulnerability on its own.",
+      "source": "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade",
+      "task": "Calculate the percentage-point difference between the two reported shares. Explain why this does not establish a probability of disruption.",
+      "guidance": "15 percentage points; concentration is an exposure indicator, while disruption probability depends on substitution, inventories, hazards and policy."
+    },
+    {
+      "id": "unhcr-displacement-2026",
+      "title": "Refugees and conflict-related internal displacement at mid-2026",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "g-risk"
+      ],
+      "place": "Global",
+      "coords": null,
+      "date": "End June 2026; UNHCR Mid-Year Trends 2026",
+      "kind": "Reported global population categories",
+      "unit": "million people",
+      "rows": [
+        [
+          "Refugees and related protection categories",
+          41.7
+        ],
+        [
+          "Asylum-seekers",
+          8.6
+        ],
+        [
+          "Conflict/violence-related internally displaced people",
+          69.4
+        ]
+      ],
+      "evidence": "UNHCR reports 41.7 million refugees and related protection categories, 8.6 million asylum-seekers and 69.4 million people internally displaced by conflict or violence at mid-2026.",
+      "reasoning": "Cross-border flight and internal displacement create different legal, economic and social challenges. Conflict can affect both origins and destinations.",
+      "stakeholders": "Displaced people, host communities, governments and humanitarian organisations.",
+      "management": "Compare protection, access to employment and services, and voluntary safe return where feasible.",
+      "limit": "These are different reporting categories and rounded counts. Do not sum to reconstruct the headline forced-displacement total without checking overlaps, coverage and definitions. Climate-related movements are not comprehensively represented.",
+      "source": "https://www.unhcr.org/mid-year-trends",
+      "secondary": "https://www.unhcr.org/figures-at-a-glance",
+      "task": "Calculate the ratio of the reported internally displaced population to the reported refugee-related population. Explain one limitation.",
+      "guidance": "69.4/41.7 ≈1.66. Categories differ in legal status and reporting coverage; the ratio is not a migration rate."
+    },
+    {
+      "id": "hk-tourism-2025-mix",
+      "title": "Hong Kong visitor growth and source-market concentration",
+      "topics": [
+        "g-e",
+        "g-g",
+        "g-power"
+      ],
+      "place": "Hong Kong SAR",
+      "coords": [
+        22.32,
+        114.17
+      ],
+      "date": "2024–2025; HKSAR Government release, 4 February 2026",
+      "kind": "Reported annual visitor arrivals",
+      "unit": "million arrivals",
+      "rows": [
+        [
+          "2024",
+          44.5
+        ],
+        [
+          "2025",
+          49.9
+        ]
+      ],
+      "evidence": "Hong Kong received 49.9 million visitor arrivals in 2025 compared with 44.5 million in 2024; approximately 37.8 million in 2025 were from Mainland China.",
+      "reasoning": "Transport connectivity and market access influence visitor flows. Dependence on a major origin market may create exposure to changes in demand or travel rules.",
+      "stakeholders": "Hospitality workers, residents, retail firms, visitors and tourism authorities.",
+      "management": "Assess diversification of visitor markets, longer stays and management of localised congestion.",
+      "limit": "Arrivals are visits, not unique visitors. The data do not measure expenditure, length of stay, leakage or local environmental pressure.",
+      "source": "https://www.info.gov.hk/gia/general/202602/04/P2026020400277.htm",
+      "task": "Calculate visitor growth and the approximate Mainland share in 2025.",
+      "guidance": "(49.9−44.5)/44.5 ×100 ≈12.1%; 37.8/49.9 ×100 ≈75.8%."
+    },
+    {
+      "id": "arctic-change-2025",
+      "title": "Arctic sea ice and interconnected environmental change",
+      "topics": [
+        "g-c",
+        "g-climate",
+        "g-risk"
+      ],
+      "place": "Circumpolar Arctic",
+      "coords": null,
+      "date": "2005 and 2025 comparison; NOAA Arctic Report Card 2025",
+      "kind": "Normalised index derived from reported percentage difference",
+      "unit": "End-of-summer sea ice extent index (2005 = 100)",
+      "rows": [
+        [
+          "2005",
+          100
+        ],
+        [
+          "2025",
+          72
+        ]
+      ],
+      "evidence": "NOAA reports that end-of-summer sea ice extent in 2025 was 28% lower than in 2005. The report also documents thaw-related effects on river chemistry and changes in tundra vegetation.",
+      "reasoning": "Lower sea ice extent reduces reflective cover; warmer conditions affect permafrost and ecological processes through distinct but interconnected mechanisms.",
+      "stakeholders": "Arctic communities, scientists, transport operators and governments.",
+      "management": "Compare community-led infrastructure adaptation, monitoring and wider emissions mitigation.",
+      "limit": "The two index values are a derived comparison, not absolute ice-area measurements or a trend series. Sea ice extent is not permafrost temperature; additional observations are needed to investigate thaw.",
+      "source": "https://arctic.noaa.gov/report-card/report-card-2025/executive-summary-2025/",
+      "task": "Calculate the index change. Explain why a two-year comparison cannot establish the rate of long-term change.",
+      "guidance": "−28 index points, or −28% relative to 2005. Interannual variability requires a longer comparable series."
     }
   ]
 }
