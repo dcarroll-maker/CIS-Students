@@ -2619,6 +2619,110 @@
       "task": "Explain why pandemic preparedness requires action at local and international scales.",
       "guidance": "Local surveillance and care detect and manage cases; international data sharing and equitable access reduce cross-border risks. Context and uncertainty require adaptive responses.",
       "secondary": "https://www.who.int/palau/news/detail-global/02-02-2026-six-years-after-covid-19-s-global-alarm-is-the-world-better-prepared-for-the-next-pandemic"
+    },
+    {
+      "id": "diavik-mining-2026",
+      "title": "Diavik diamond mine: cold-environment development and closure",
+      "topics": [
+        "g-c",
+        "g-res",
+        "g-power"
+      ],
+      "place": "Northwest Territories, Canada",
+      "coords": [
+        64.5,
+        -110.3
+      ],
+      "date": "2003–2026 operation; Rio Tinto closure announcements, February–March 2026",
+      "kind": "Reported indicators",
+      "unit": "Approximate average annual jobs",
+      "rows": [
+        [
+          "Average annual jobs during operation",
+          1100
+        ]
+      ],
+      "evidence": "The operator reports about 1,100 jobs annually on average during operation, with 22% held by Northern Indigenous employees. Production ended in March 2026 after 23 years; a closure agreement with the Tłı̨chǫ Government was signed in February.",
+      "reasoning": "Remote cold-region extraction depends on specialised transport, infrastructure and labour. Mine closure shifts employment and land-management challenges towards rehabilitation and future livelihoods.",
+      "stakeholders": "Tłı̨chǫ Government, other Indigenous communities, workers, operator, territorial authorities and customers.",
+      "management": "Evaluate local employment, Indigenous participation, land and water rehabilitation, and transition plans after closure.",
+      "limit": "The operator is an interested party; percentages and agreement announcements do not establish independently verified social or ecological outcomes. Seek Indigenous-government and regulator reports.",
+      "source": "https://www.riotinto.com/en/operations/canada/diavik",
+      "task": "Estimate the average number of jobs held by Northern Indigenous employees using the stated percentages.",
+      "guidance": "1,100 × 0.22 ≈242 jobs. Rounded averages do not identify individual employment duration or benefits.",
+      "secondary": "https://www.riotinto.com/en/news/releases/2026/tlicho-government-and-diavik-diamond-mine-sign-closure-agreement-in-behchoko"
+    },
+    {
+      "id": "atacama-lithium",
+      "title": "Salar de Atacama lithium extraction and water competition",
+      "topics": [
+        "g-c",
+        "g-res",
+        "g-power"
+      ],
+      "place": "Atacama Desert, northern Chile",
+      "coords": [
+        -23.5,
+        -68.3
+      ],
+      "date": "USGS Earthshots imagery and national mineral profile; accessed December 2026",
+      "kind": "Documented case or event",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "USGS identifies lithium-rich brines beneath the Salar de Atacama and visible evaporation ponds associated with extraction. Its national minerals profile describes historical production from two brine operations in the salar.",
+      "reasoning": "Concentrating lithium-rich brine supports battery supply chains. In arid environments, freshwater, groundwater and brine systems require separate hydrological analysis; competing demands and ecological thresholds constrain development.",
+      "stakeholders": "Mining firms, Indigenous and other local communities, regulators, water users and downstream battery manufacturers.",
+      "management": "Evaluate water accounting, hydrological monitoring, consultation, extraction technology and rehabilitation; compare demand from global battery markets with local concerns.",
+      "limit": "Satellite imagery shows land-use change, not groundwater depletion or measured social impacts. Brine and freshwater withdrawals must not be conflated.",
+      "source": "https://eros.usgs.gov/earthshots/processing-lithium-chile",
+      "task": "Explain why satellite images alone cannot establish the impact of lithium extraction on local water security.",
+      "guidance": "Images reveal pond area and land use but need water-balance measurements, extraction records, groundwater connections and community evidence.",
+      "secondary": "https://www.usgs.gov/centers/national-minerals-information-center/chile"
+    },
+    {
+      "id": "south-china-sea-arbitration",
+      "title": "South China Sea: maritime entitlements and contested space",
+      "topics": [
+        "g-b",
+        "g-power",
+        "g-risk"
+      ],
+      "place": "South China Sea",
+      "coords": null,
+      "date": "Arbitration instituted 2013; final award 12 July 2016; PCA case record",
+      "kind": "Documented case or event",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "The PCA records an arbitration brought by the Philippines concerning maritime entitlements, the status of maritime features and certain actions by China under the law of the sea. The tribunal issued its final award on 12 July 2016.",
+      "reasoning": "Overlapping claims and interpretations of maritime rights affect fishing, resource access and navigation. Legal procedures and geopolitical power can shape interactions differently.",
+      "stakeholders": "Coastal states, fishing communities, maritime agencies, international institutions and commercial users.",
+      "management": "Distinguish legal entitlements, territorial sovereignty claims, diplomatic negotiations and practical enforcement. Compare actor positions using recent official statements.",
+      "limit": "The 2016 proceedings are historical legal evidence, not a complete account of current claims or conduct. Do not equate maritime entitlements with sovereignty over land features.",
+      "source": "https://pca-cpa.org/en/cases/7/",
+      "task": "Explain how contested maritime rights can affect resource security and international cooperation.",
+      "guidance": "Uncertainty over jurisdiction and access can create competition for fishing and other resources; negotiations and legal frameworks may support cooperation but depend on implementation."
+    },
+    {
+      "id": "oso-montecito-mass-movement",
+      "title": "Contrasting mass movements: Oso and Montecito",
+      "topics": [
+        "g-d"
+      ],
+      "place": "Washington and California, USA",
+      "coords": null,
+      "date": "Oso 22 March 2014; Montecito 9 January 2018; USGS event accounts",
+      "kind": "Documented case or event",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "USGS describes the Oso landslide as a destructive movement that travelled across saturated valley sediment. At Montecito, intense rainfall over hillsides recently affected by the Thomas Fire generated extensive debris flows.",
+      "reasoning": "Oso illustrates exceptional mobility linked to saturated sediment; Montecito illustrates post-fire runoff and sediment mobilisation. Terrain, prior conditions and settlement exposure affect consequences.",
+      "stakeholders": "Residents, emergency agencies, geologists, land-use planners and property owners.",
+      "management": "Compare mapping of historical deposits, rainfall thresholds, warnings, evacuation routes and rebuilding controls.",
+      "limit": "Both events are historical examples; verify contemporary suitability and add comparable event-specific wellbeing, displacement and preparedness data before claiming full syllabus coverage.",
+      "source": "https://www.usgs.gov/news/featured-story/ten-years-after-oso-landslide",
+      "task": "Contrast the physical conditions associated with the two mass movements and identify an appropriate warning or planning measure for each.",
+      "guidance": "Oso: slope failure and saturated valley sediment; map unstable terrain and runout. Montecito: rainfall on burned slopes; monitor rainfall and post-fire debris-flow hazards. Neither measure removes all risk.",
+      "secondary": "https://www.usgs.gov/programs/landslide-hazards/science/rainfall-and-landslides-southern-california"
     }
   ]
 }
