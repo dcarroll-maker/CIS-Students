@@ -2723,6 +2723,210 @@
       "task": "Contrast the physical conditions associated with the two mass movements and identify an appropriate warning or planning measure for each.",
       "guidance": "Oso: slope failure and saturated valley sediment; map unstable terrain and runout. Montecito: rainfall on burned slopes; monitor rainfall and post-fire debris-flow hazards. Neither measure removes all risk.",
       "secondary": "https://www.usgs.gov/programs/landslide-hazards/science/rainfall-and-landslides-southern-california"
+    },
+    {
+      "id": "england-active-lives",
+      "title": "England: changing leisure and physical activity",
+      "topics": [
+        "g-e",
+        "g-f"
+      ],
+      "place": "England, UK",
+      "coords": null,
+      "date": "November 2024–November 2025 survey, Sport England",
+      "kind": "Reported indicators",
+      "unit": "% of adults",
+      "rows": [
+        [
+          "Meeting 150-minute weekly activity guideline",
+          64.6
+        ]
+      ],
+      "evidence": "Sport England reports 64.6% of adults met the weekly moderate activity guideline in the 2024–25 survey, equivalent to around 30.9 million people, and describes participation as rising.",
+      "reasoning": "Time, income, health, access to facilities and transport shape participation. Aggregate activity includes activities beyond organised sport.",
+      "stakeholders": "Residents, sport organisations, local councils, health providers and employers.",
+      "management": "Use survey tables to compare regions and groups, and assess affordable facilities and active travel.",
+      "limit": "This is a measure of physical activity, not all leisure. Compare equivalent survey definitions before comparing with another society.",
+      "source": "https://www.sportengland.org/news-and-inspiration/england-getting-more-active-not-everyone-benefiting",
+      "task": "Explain why national participation may rise while spatial inequalities persist.",
+      "guidance": "New opportunities may be concentrated in accessible or affluent areas; disaggregate by place, income and other characteristics.",
+      "secondary": "https://www.sportengland.org/research-and-data/data/active-lives/active-lives-data-tables"
+    },
+    {
+      "id": "premier-league-geography",
+      "title": "English Premier League: national league and global connections",
+      "topics": [
+        "g-e",
+        "g-power"
+      ],
+      "place": "England and UK visitor economy",
+      "coords": null,
+      "date": "2023/24 season; Premier League publication 2026",
+      "kind": "Reported indicators",
+      "unit": "million international fan visits",
+      "rows": [
+        [
+          "Reported visits",
+          1.1
+        ]
+      ],
+      "evidence": "The league's account of EY analysis reports 1.1 million international fan visits to the UK in 2023/24 and more than £1 billion in associated gross value added.",
+      "reasoning": "Clubs have local catchments but media and travel networks expand markets. Stadium locations affect transport demand, employment and spatial concentration of spending.",
+      "stakeholders": "Clubs, supporters, broadcasters, local businesses, residents and transport providers.",
+      "management": "Map club locations in a specified season; compare accessibility, ticket affordability, local spending and revenue distribution.",
+      "limit": "League-published economic estimates are not independent net welfare or a local distribution analysis. Visits are not unique people; GVA is not profit.",
+      "source": "https://www.premierleague.com/en/news/4681949",
+      "task": "Explain two geographical reasons a national sports league can generate unequal local benefits.",
+      "guidance": "Club location and accessibility shape visitor flows; ownership, local sourcing and differences in market reach affect retention.",
+      "secondary": "https://www.premierleague.com/en/media/publications"
+    },
+    {
+      "id": "glastonbury-rural-festival",
+      "title": "Glastonbury Festival: rural event and place impacts",
+      "topics": [
+        "g-e",
+        "g-g"
+      ],
+      "place": "Worthy Farm, Pilton, Somerset, England",
+      "coords": [
+        51.15,
+        -2.58
+      ],
+      "date": "Organiser information and 2025 activities",
+      "kind": "Documented programme",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "The festival operates at Worthy Farm near Pilton. Its organiser describes public-transport initiatives, waste reduction and on-site renewable energy, including a 250 kWp solar installation.",
+      "reasoning": "Large temporary visitor flows generate seasonal demand for land, transport, services and labour. Rural access constraints and proximity to residents shape site management.",
+      "stakeholders": "Farm and event operators, residents, workers, visitors, council, transport and charities.",
+      "management": "Evaluate temporary transport provision, local procurement, waste and energy measures, and resident consultation.",
+      "limit": "Organiser reports are not independent measures of net local economic or environmental effects. Verify local authority and resident evidence.",
+      "source": "https://glastonburyfestivals.co.uk/info/",
+      "task": "Explain why a rural festival needs temporary infrastructure and how its effects may extend beyond the site.",
+      "guidance": "Seasonal visitor concentration exceeds routine local capacity; traffic, spending, waste and accommodation demand spread to surrounding places.",
+      "secondary": "https://glastonburyfestivals.co.uk/worthy-causes/"
+    },
+    {
+      "id": "paris-2024-legacy",
+      "title": "France: Paris 2024 Olympic and Paralympic Games",
+      "topics": [
+        "g-e",
+        "g-g",
+        "g-power"
+      ],
+      "place": "Paris and France",
+      "coords": [
+        48.86,
+        2.35
+      ],
+      "date": "2024 Games; Cour des comptes assessments 2025 and November 2026",
+      "kind": "Documented programme",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "France's public audit institution reviewed Games governance, organisation, public expenditure and legacy in 2025 and published a follow-up financial and legacy review in November 2026.",
+      "reasoning": "Mega-events can accelerate infrastructure, tourism and place promotion while requiring expenditure on venues, security, transport and subsequent maintenance. Opportunity costs and benefit distribution affect net outcomes.",
+      "stakeholders": "National and local government, organising bodies, residents, athletes, businesses and taxpayers.",
+      "management": "Use the audit's expenditure categories and legacy measures; distinguish capital investment, operating costs, public spending and wider economic effects.",
+      "limit": "Audit reports use defined accounting boundaries and dates; gross visitor spending is not net benefit. Add exact financial tables and neighbourhood outcomes from the linked reports.",
+      "source": "https://www.ccomptes.fr/en/publications/paris-2024-olympic-and-paralympic-games",
+      "task": "Explain why evaluating the host country's costs and benefits requires a long-term perspective.",
+      "guidance": "Infrastructure may provide later benefits or maintenance costs; opportunity costs, distribution and displaced activity matter beyond the event.",
+      "secondary": "https://www.ccomptes.fr/fr/publications/les-jeux-olympiques-et-paralympiques-de-paris-2024-bilan-financier-et-heritage"
+    },
+    {
+      "id": "akagera-tourism-sharing",
+      "title": "Rwanda: Akagera conservation and tourism revenue sharing",
+      "topics": [
+        "g-e",
+        "g-dev",
+        "g-risk"
+      ],
+      "place": "Akagera National Park, Rwanda",
+      "coords": [
+        -1.85,
+        30.71
+      ],
+      "date": "World Bank 2023; African Parks 2025/26 programme reporting",
+      "kind": "Reported indicators",
+      "unit": "% of tourism park revenue",
+      "rows": [
+        [
+          "Community development allocation",
+          10
+        ],
+        [
+          "Human–wildlife conflict compensation allocation",
+          5
+        ]
+      ],
+      "evidence": "World Bank describes Rwanda's revenue-sharing policy: 10% of park tourism revenue allocated to adjacent-community development and 5% to human–wildlife conflict compensation. African Parks reports that Akagera's 2025/26 contribution supported 26 projects.",
+      "reasoning": "Revenue-sharing links conservation and tourism to local infrastructure and livelihoods, potentially improving support where communities face resource restrictions or wildlife conflict.",
+      "stakeholders": "Rwanda Development Board, African Parks, local communities, tourism operators and visitors.",
+      "management": "Compare community benefit distribution, ecological monitoring, conflict compensation and independent evaluations of livelihoods.",
+      "limit": "Allocation shares and project counts do not measure household outcomes or conservation causation. Operator reports require independent corroboration; verify country income classification for the case period.",
+      "source": "https://www.worldbank.org/en/events/2023/02/20/rwanda-collaborative-management-partnership-study-tour",
+      "task": "Calculate the combined earmarked share; explain why the result alone does not establish sustainable tourism.",
+      "guidance": "15%; evaluate actual benefit distribution, conservation outcomes and trade-offs, including communities not receiving projects.",
+      "secondary": "https://www.africanparks.org/the-parks/akagera/community-development"
+    },
+    {
+      "id": "rwanda-representation",
+      "title": "Rwanda: gender representation and affirmative action",
+      "topics": [
+        "g-dev",
+        "g-pop"
+      ],
+      "place": "Rwanda",
+      "coords": [
+        -1.94,
+        29.87
+      ],
+      "date": "July 2024 lower-house election; IPU November 2024 ranking",
+      "kind": "Reported indicators",
+      "unit": "seats",
+      "rows": [
+        [
+          "Women",
+          51
+        ],
+        [
+          "Other seats",
+          29
+        ]
+      ],
+      "evidence": "The IPU records 51 women among 80 lower-house seats after the July 2024 election, with provisions for gender quotas and reserved seats.",
+      "reasoning": "Reserved seats and candidate rules can increase descriptive political representation. Substantive influence depends on institutions, participation, resources and policy processes.",
+      "stakeholders": "Women candidates, voters, parliament, civil society and public institutions.",
+      "management": "Evaluate representation alongside participation, decision-making influence and development outcomes; compare with another affirmative-action programme.",
+      "limit": "Seat proportions do not establish gender equality across society or causality from one policy; further evidence is needed for other dimensions of inequality.",
+      "source": "https://data.ipu.org/women-ranking/?date_month=11&date_year=2024",
+      "task": "Calculate the percentage of seats held by women.",
+      "guidance": "51/80 × 100 =63.75%, rounded to 63.8%. Distinguish representation from equality in all outcomes.",
+      "secondary": "https://data.ipu.org/parliament/RW/RW-LC01/data-on-women/"
+    },
+    {
+      "id": "msf-sudan-action",
+      "title": "Médecins Sans Frontières: humanitarian action in Sudan",
+      "topics": [
+        "g-risk",
+        "g-f",
+        "g-dev"
+      ],
+      "place": "Sudan",
+      "coords": null,
+      "date": "2025 activities; MSF International Activity Report country overview",
+      "kind": "Documented programme",
+      "unit": "Not a numerical dataset",
+      "rows": [],
+      "evidence": "MSF describes its medical and humanitarian work in conflict-affected Sudan during 2025, addressing severe shortages of healthcare, food and water and drawing attention to humanitarian access.",
+      "reasoning": "Civil society organisations can mobilise medical expertise, finance, supplies and advocacy across borders. Access, security, funding and coordination constrain their ability to reach communities.",
+      "stakeholders": "Affected communities, MSF staff, health providers, donors, authorities and humanitarian partners.",
+      "management": "Evaluate service reach, needs, access barriers, continuity of care and independent humanitarian assessments.",
+      "limit": "An organisation's activity report reflects its own operations; it does not demonstrate total unmet need or independent causal effectiveness.",
+      "source": "https://www.msf.org/sudan?field_topic=6433",
+      "task": "Explain how a social civil society organisation can build resilience at multiple scales.",
+      "guidance": "International networks mobilise resources and advocacy; local delivery supports healthcare and recovery, but access and funding limit reach.",
+      "secondary": "https://www.unicef.org/sudan/reports/unicef-sudan-humanitarian-situation-report-2025"
     }
   ]
 }
