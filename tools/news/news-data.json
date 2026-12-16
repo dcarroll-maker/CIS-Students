@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-15T16:06:14.027012+00:00",
+  "updated": "2026-12-16T09:54:01.622129+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 19
+      "count": 18
     },
     {
       "name": "The Conversation",
@@ -24,7 +24,7 @@
       "name": "Grist",
       "feed": "https://grist.org/feed/",
       "ok": true,
-      "count": 9
+      "count": 7
     },
     {
       "name": "Inside Climate News",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "name": "The New Humanitarian",
@@ -60,19 +60,19 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 15
+      "count": 16
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 6
     },
     {
       "name": "NASA Earth Observatory",
@@ -83,7 +83,127 @@
   ],
   "articles": [
     {
-      "title": "The EPA is shuttering its web archive – a critical tool in fighting the climate crisis and pollution",
+      "title": "Bangladesh plans new power plants in world’s largest mangrove forest to address gas crisis",
+      "url": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis/",
+      "source": "Mongabay",
+      "date": "2026-12-16T09:33:27+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "Algeria’s Olympic boxing champ Khelif wins first fight as a pro",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/16/algerias-olympic-boxing-champ-khelif-wins-first-fight-as-a-pro?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-16T06:16:31+00:00",
+      "topics": [
+        "g-e"
+      ]
+    },
+    {
+      "title": "Why Europe’s protected areas are increasingly at risk of wildfire",
+      "url": "https://www.theguardian.com/world/2026/dec/16/europe-conservation-protected-areas-wildfire-risk",
+      "source": "The Guardian",
+      "date": "2026-12-16T05:00:30+00:00",
+      "topics": [
+        "g-climate",
+        "e-3",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Zebrafish study is warning about men’s fertility in climate crisis, say scientists",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/zebrafish-study-is-warning-about-mens-fertility-in-climate-crisis-say-scientists",
+      "source": "The Guardian",
+      "date": "2026-12-16T05:00:29+00:00",
+      "topics": [
+        "g-pop",
+        "g-climate",
+        "e-6",
+        "e-8"
+      ]
+    },
+    {
+      "title": "Hong Kong turns traditional shrimp ponds into smart wetlands to curb flooding",
+      "url": "https://news.mongabay.com/2026/12/hong-kong-turns-traditional-shrimp-ponds-into-smart-wetlands-to-curb-flooding/",
+      "source": "Mongabay",
+      "date": "2026-12-16T03:50:49+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-2",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Amplified by ocean warming, record El Niño pushes Pacific Islands into region-wide emergency",
+      "url": "https://news.mongabay.com/2026/12/amplified-by-ocean-warming-record-el-nino-pushes-pacific-islands-into-region-wide-emergency/",
+      "source": "Mongabay",
+      "date": "2026-12-16T01:46:14+00:00",
+      "topics": [
+        "g-climate",
+        "g-b",
+        "e-4",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Where Vietnam lost its last rhino, tourism offers a new path to conservation",
+      "url": "https://news.mongabay.com/2026/12/where-vietnam-lost-its-last-rhino-tourism-offers-a-new-path-to-conservation/",
+      "source": "Mongabay",
+      "date": "2026-12-16T01:30:50+00:00",
+      "topics": [
+        "g-e",
+        "e-3"
+      ]
+    },
+    {
+      "title": "Fatal clash in Indonesia as decades-long conflict flares at Aceh palm oil plantation",
+      "url": "https://news.mongabay.com/2026/12/fatal-clash-in-indonesia-as-decades-long-conflict-flares-at-aceh-palm-oil-plantation/",
+      "source": "Mongabay",
+      "date": "2026-12-16T01:00:57+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "How three African countries tackle plastic waste: Focus on Nigeria, DRC and Sierra Leone",
+      "url": "https://news.mongabay.com/2026/12/how-three-african-countries-tackle-plastic-waste-focus-on-nigeria-drc-and-sierra-leone/",
+      "source": "Mongabay",
+      "date": "2026-12-15T23:44:33+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "Could Antarctica one day sue polluters? Activists are laying the legal groundwork",
+      "url": "https://news.mongabay.com/podcast/2026/12/could-antarctica-one-day-sue-polluters-activists-are-laying-the-legal-groundwork/",
+      "source": "Mongabay",
+      "date": "2026-12-15T19:00:41+00:00",
+      "topics": [
+        "g-c"
+      ]
+    },
+    {
+      "title": "New jaguar refuge in Brazil’s Pantanal closes major gap in habitat corridor",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-jaguar-refuge-in-brazils-pantanal-closes-major-gap-in-habitat-corridor/",
+      "source": "Mongabay",
+      "date": "2026-12-15T18:21:37+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "Indigenous leader Chief Raoni’s body transported to Amazon village for traditional burial",
+      "url": "https://news.mongabay.com/short-article/2026/12/indigenous-leader-chief-raonis-body-transported-to-amazon-village-for-traditional-burial/",
+      "source": "Mongabay",
+      "date": "2026-12-15T17:50:31+00:00",
+      "topics": [
+        "g-dev"
+      ]
+    },
+    {
+      "title": "US environment agency shutting down key tool to fight climate crisis and pollution",
       "url": "https://www.theguardian.com/us-news/ng-interactive/2026/dec/15/epa-shutting-down-web-archive",
       "source": "The Guardian",
       "date": "2026-12-15T16:00:01+00:00",
@@ -249,6 +369,16 @@
       "date": "2026-12-14T15:47:29+00:00",
       "topics": [
         "e-3"
+      ]
+    },
+    {
+      "title": "El Niño threatens more than 2 million children in Burundi",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1168996",
+      "source": "UN News",
+      "date": "2026-12-14T12:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
       ]
     },
     {
@@ -602,7 +732,7 @@
       ]
     },
     {
-      "title": "World News in Brief: Violence escalates in Haiti, X, three-digit global health spending inequality, UN human rights experts under attack",
+      "title": "World News in Brief: Violence escalates in Haiti, three-digit global health spending inequality, human rights experts under attack",
       "url": "https://news.un.org/feed/view/en/story/2026/12/1168993",
       "source": "UN News",
       "date": "2026-12-11T12:00:00+00:00",
