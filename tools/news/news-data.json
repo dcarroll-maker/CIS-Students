@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "updated": "2026-12-16T09:54:01.622129+00:00",
+  "updated": "2026-12-17T02:35:27.592984+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "name": "The Conversation",
       "feed": "https://theconversation.com/global/articles.atom",
       "ok": true,
-      "count": 7
+      "count": 4
     },
     {
       "name": "Carbon Brief",
@@ -24,19 +24,19 @@
       "name": "Grist",
       "feed": "https://grist.org/feed/",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "The New Humanitarian",
@@ -48,7 +48,7 @@
       "name": "NPR",
       "feed": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "WHO",
@@ -60,19 +60,19 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 11
+      "count": 8
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 16
+      "count": 14
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "ok": true,
-      "count": 6
+      "count": 3
     },
     {
       "name": "NASA Earth Observatory",
@@ -83,7 +83,154 @@
   ],
   "articles": [
     {
-      "title": "Bangladesh plans new power plants in world’s largest mangrove forest to address gas crisis",
+      "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
+      "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-17T01:02:48+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Oil tanker sunk, four crew missing after attack off Djibouti",
+      "url": "https://www.aljazeera.com/news/2026/12/16/oil-tanker-sunk-four-crew-missing-after-attack-off-djibouti?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-16T23:57:32+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Unprecedented Rainfall in Florida Leads to Persistent Flooding",
+      "url": "https://insideclimatenews.org/news/16122026/florida-el-nino-record-rainfall/",
+      "source": "Inside Climate News",
+      "date": "2026-12-16T23:54:39+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "US government postpones deep-sea mining sale planned for the Northern Mariana Islands",
+      "url": "https://news.mongabay.com/2026/12/us-government-postpones-deep-sea-mining-sale-planned-for-the-northern-mariana-islands/",
+      "source": "Mongabay",
+      "date": "2026-12-16T23:40:41+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "How a one-man motorcycle ambulance helps save Karachi wildlife & strays: Interview with Syed Faisal",
+      "url": "https://news.mongabay.com/2026/12/how-a-one-man-motorcycle-ambulance-helps-save-karachi-wildlife-strays-interview-with-syed-faisal/",
+      "source": "Mongabay",
+      "date": "2026-12-16T23:30:15+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Climate change will drive ‘catastrophic’ mass coral bleaching over next six months",
+      "url": "https://www.carbonbrief.org/climate-change-will-drive-catastrophic-mass-coral-bleaching-over-next-six-months",
+      "source": "Carbon Brief",
+      "date": "2026-12-16T23:01:00+00:00",
+      "topics": [
+        "g-climate",
+        "g-b",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Europe’s wildlife crosses borders. Conservation efforts need to do the same",
+      "url": "https://news.mongabay.com/2026/12/europes-wildlife-crosses-borders-conservation-efforts-need-to-do-the-same/",
+      "source": "Mongabay",
+      "date": "2026-12-16T17:38:22+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "In the arid Mojave Desert, a decades-long groundwater plan raises fears for some and hope for others",
+      "url": "https://news.mongabay.com/short-article/2026/12/in-the-arid-mojave-desert-a-decades-long-groundwater-plan-raises-fears-for-some-and-hope-for-others/",
+      "source": "Mongabay",
+      "date": "2026-12-16T17:23:13+00:00",
+      "topics": [
+        "g-a",
+        "g-c",
+        "e-4"
+      ]
+    },
+    {
+      "title": "To protect vulnerable wildlife during El Niño, ecologists must think like weather forecasters (commentary)",
+      "url": "https://news.mongabay.com/2026/12/to-protect-vulnerable-wildlife-during-el-nino-ecologists-must-think-like-weather-forecasters-commentary/",
+      "source": "Mongabay",
+      "date": "2026-12-16T17:09:48+00:00",
+      "topics": [
+        "g-climate",
+        "e-3",
+        "e-6"
+      ]
+    },
+    {
+      "title": "High levels of ‘forever chemicals’ found in wake of 2025 Los Angeles wildfires",
+      "url": "https://www.theguardian.com/environment/2026/dec/16/pfas-los-angeles-wildfires-harvard-study",
+      "source": "The Guardian",
+      "date": "2026-12-16T14:42:15+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
+      "url": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
+      "source": "NPR",
+      "date": "2026-12-16T13:58:16+00:00",
+      "topics": [
+        "g-c"
+      ]
+    },
+    {
+      "title": "Scars on Caribbean manta rays reveal the limits of marine protection",
+      "url": "https://news.mongabay.com/short-article/2026/12/scars-on-caribbean-manta-rays-reveal-the-limits-of-marine-protection/",
+      "source": "Mongabay",
+      "date": "2026-12-16T10:31:53+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "Nearly 1,000 People Could Be at Risk if Lake Purdy Dam Fails. Many Didn’t Know.",
+      "url": "https://insideclimatenews.org/news/16122026/lake-purdy-dam-breach-resident-risk/",
+      "source": "Inside Climate News",
+      "date": "2026-12-16T09:55:00+00:00",
+      "topics": [
+        "g-a"
+      ]
+    },
+    {
+      "title": "The Loophole Fueling Overfishing and Crew Abuse at Sea",
+      "url": "https://insideclimatenews.org/news/16122026/loophole-fuels-overfishing-and-crew-abuse-issues/",
+      "source": "Inside Climate News",
+      "date": "2026-12-16T09:50:00+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "After 60 years of flooding, New York City is finally trying to fix ‘The Hole’",
+      "url": "https://grist.org/extreme-weather/10-feet-below-grade/",
+      "source": "Grist",
+      "date": "2026-12-16T09:45:00+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Bangladesh plans new LNG terminals in world’s largest mangrove forest to address gas crisis",
       "url": "https://news.mongabay.com/2026/12/bangladesh-plans-new-power-plants-in-worlds-largest-mangrove-forest-to-address-gas-crisis/",
       "source": "Mongabay",
       "date": "2026-12-16T09:33:27+00:00",
