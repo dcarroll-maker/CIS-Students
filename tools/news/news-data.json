@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "updated": "2026-12-17T02:35:27.592984+00:00",
+  "updated": "2026-12-18T01:34:56.992417+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 19
+      "count": 21
     },
     {
       "name": "The Conversation",
       "feed": "https://theconversation.com/global/articles.atom",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "name": "Carbon Brief",
@@ -24,25 +24,25 @@
       "name": "Grist",
       "feed": "https://grist.org/feed/",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 7
+      "count": 6
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "The New Humanitarian",
       "feed": "https://www.thenewhumanitarian.org/rss/all.xml",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "name": "NPR",
@@ -60,7 +60,7 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 8
+      "count": 7
     },
     {
       "name": "The Guardian",
@@ -71,8 +71,8 @@
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,195 @@
     }
   ],
   "articles": [
+    {
+      "title": "Iran war live: Eight oil tankers hit in Hormuz in record single-day toll",
+      "url": "https://www.aljazeera.com/news/liveblog/2026/12/18/iran-war-live-eight-oil-tankers-hit-in-hormuz-in-record-single-day-toll?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-18T00:00:00+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "New climate fund approves first tranche of $84m for five countries",
+      "url": "https://www.aljazeera.com/news/2026/12/17/new-climate-fund-approves-first-tranche-of-84m-for-five-countries?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-17T23:59:52+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Plastic wet wipes ban begins in Wales despite legal limits on enforcement",
+      "url": "https://www.bbc.co.uk/news/articles/cw1mddpmd47po?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-17T22:52:38+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "US Census shows lowest migration rate in 72 years amid deportation blitz",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-17T21:18:33+00:00",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "e-8"
+      ]
+    },
+    {
+      "title": "Enough habitat remains for Southeast Asia’s leopards to make a comeback — if the snaring stops",
+      "url": "https://news.mongabay.com/2026/12/enough-habitat-remains-for-southeast-asias-leopards-to-make-a-comeback-if-the-snaring-stops/",
+      "source": "Mongabay",
+      "date": "2026-12-17T19:35:43+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "Nearly half of the world’s critical minerals agreements are secret",
+      "url": "https://news.mongabay.com/short-article/2026/12/nearly-half-of-the-worlds-critical-minerals-agreements-are-secret/",
+      "source": "Mongabay",
+      "date": "2026-12-17T19:14:48+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
+      "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
+      "source": "Mongabay",
+      "date": "2026-12-17T19:04:43+00:00",
+      "topics": [
+        "e-3",
+        "e-5"
+      ]
+    },
+    {
+      "title": "US officials found forever chemicals from sewage sludge in milk and beef. They downplayed the risk",
+      "url": "https://news.mongabay.com/short-article/2026/12/us-officials-found-forever-chemicals-from-sewage-sludge-in-milk-and-beef-they-downplayed-the-risk/",
+      "source": "Mongabay",
+      "date": "2026-12-17T18:31:10+00:00",
+      "topics": [
+        "e-4"
+      ]
+    },
+    {
+      "title": "Q&A: What Andy Burnham’s UK ‘10-year plan’ means for climate, energy and nature",
+      "url": "https://www.carbonbrief.org/qa-what-andy-burnhams-uk-10-year-plan-means-for-climate-energy-and-nature",
+      "source": "Carbon Brief",
+      "date": "2026-12-17T17:56:27+00:00",
+      "topics": [
+        "g-climate",
+        "e-6",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Zambian villagers took a Chinese mining company to court. A campaign of intimidation followed",
+      "url": "https://news.mongabay.com/2026/12/zambian-villagers-took-a-chinese-mining-company-to-court-a-campaign-of-intimidation-followed/",
+      "source": "Mongabay",
+      "date": "2026-12-17T17:49:48+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Advanced geographic knowledge can help us move toward sustainability, together (commentary)",
+      "url": "https://news.mongabay.com/2026/12/advanced-geographic-knowledge-can-help-us-move-toward-sustainability-together-commentary/",
+      "source": "Mongabay",
+      "date": "2026-12-17T17:40:03+00:00",
+      "topics": [
+        "e-1"
+      ]
+    },
+    {
+      "title": "A young activist from Nigeria brings the hidden toll of oil pollution to light",
+      "url": "https://news.mongabay.com/2026/12/a-young-activist-from-nigeria-brings-the-hidden-toll-of-oil-pollution-to-light/",
+      "source": "Mongabay",
+      "date": "2026-12-17T17:22:03+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Five countries first to receive cash from UN loss and damage climate fund",
+      "url": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-17T16:38:34+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Why some Indigenous people voted to keep oil flowing in Ecuador’s Yasuní",
+      "url": "https://news.mongabay.com/2026/12/why-some-indigenous-people-voted-to-keep-oil-flowing-in-ecuadors-yasuni/",
+      "source": "Mongabay",
+      "date": "2026-12-17T14:02:28+00:00",
+      "topics": [
+        "g-res",
+        "g-dev"
+      ]
+    },
+    {
+      "title": "US Forest Service buys vast Lake Tahoe plot in ‘landmark’ conservation deal",
+      "url": "https://www.theguardian.com/us-news/2026/dec/17/us-forest-service-lake-tahoe-conservation-deal",
+      "source": "The Guardian",
+      "date": "2026-12-17T14:00:41+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Cronyism and co-option: The challenges facing Nigeria’s lithium mining industry",
+      "url": "https://www.thenewhumanitarian.org/news-feature/2026/12/17/cronyism-co-option-challenge-nigeria-lithium-mining-industry",
+      "source": "The New Humanitarian",
+      "date": "2026-12-17T11:18:25+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+      "url": "https://insideclimatenews.org/news/17122026/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "source": "Inside Climate News",
+      "date": "2026-12-17T10:00:00+00:00",
+      "topics": [
+        "g-res",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Sri Lanka’s elephants suffer social breakdown as habitat degrades",
+      "url": "https://news.mongabay.com/short-article/2026/12/sri-lankas-elephants-suffer-social-breakdown-as-habitat-degrades/",
+      "source": "Mongabay",
+      "date": "2026-12-17T05:24:27+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "Peruvians living with flood risk begin latest climate litigation against German energy company",
+      "url": "https://www.theguardian.com/world/2026/dec/17/peru-huaraz-flood-risk-glacier-climate-litigation-rwe-german-energy-company",
+      "source": "The Guardian",
+      "date": "2026-12-17T05:00:05+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4",
+        "e-6",
+        "e-7",
+        "e-law"
+      ]
+    },
     {
       "title": "Baghdad’s balancing act: Iraq targets armed groups, courts US oil giants",
       "url": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
