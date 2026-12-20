@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-19T01:26:19.955653+00:00",
+  "updated": "2026-12-20T01:10:30.793615+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 23
+      "count": 22
     },
     {
       "name": "The Conversation",
@@ -24,19 +24,19 @@
       "name": "Grist",
       "feed": "https://grist.org/feed/",
       "ok": true,
-      "count": 7
+      "count": 8
     },
     {
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "name": "The New Humanitarian",
@@ -60,19 +60,19 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 9
+      "count": 11
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 13
+      "count": 11
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,38 @@
     }
   ],
   "articles": [
+    {
+      "title": "Wales' longest drought in 20 years comes to an end",
+      "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-19T19:17:14+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Environmentalists are warming up to geoengineering",
+      "url": "https://grist.org/science/environmentalists-are-warming-up-to-geoengineering/",
+      "source": "Grist",
+      "date": "2026-12-19T14:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
+      "source": "The Guardian",
+      "date": "2026-12-19T06:49:56+00:00",
+      "topics": [
+        "g-climate",
+        "g-d",
+        "e-6"
+      ]
+    },
     {
       "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
       "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
@@ -111,17 +143,6 @@
       "topics": [
         "g-res",
         "e-7"
-      ]
-    },
-    {
-      "title": "Landslide kills 21 in Peru as El Niño causes havoc in Latin America",
-      "url": "https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america",
-      "source": "The Guardian",
-      "date": "2026-12-18T19:23:13+00:00",
-      "topics": [
-        "g-climate",
-        "g-d",
-        "e-6"
       ]
     },
     {
@@ -222,6 +243,15 @@
       ]
     },
     {
+      "title": "Newborn dies from extreme cold as storms batter displacement sites in Gaza",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169035",
+      "source": "UN News",
+      "date": "2026-12-18T12:00:00+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
       "title": "Record rainfall in Florida and snowfall in China after earthquake cause chaos",
       "url": "https://www.theguardian.com/news/2026/dec/18/record-rainfall-florida-snow-china-chaos-earthquake",
       "source": "The Guardian",
@@ -241,7 +271,7 @@
       ]
     },
     {
-      "title": "As data centers boom in Brazil, some Brazilians worry about climate impacts",
+      "title": "Data centers are booming in Brazil. A climate fight is brewing",
       "url": "https://www.npr.org/2026/12/18/nx-s1-6071035/brazil-us-tech-data-centers-natural-gas",
       "source": "NPR",
       "date": "2026-12-18T10:00:00+00:00",
