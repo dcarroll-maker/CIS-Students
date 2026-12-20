@@ -1,0 +1,886 @@
+{
+  "schema": 1,
+  "version": "2.0.0",
+  "reviewDate": "2026-12-20",
+  "essLinks": {
+    "st-helens-1980": [
+      "e-2-5",
+      "e-3-2"
+    ],
+    "mai-po-ramsar": [
+      "e-1-1",
+      "e-1-3",
+      "e-2-1",
+      "e-3-1",
+      "e-3-3",
+      "e-4-1",
+      "e-law-1",
+      "e-eth-1"
+    ],
+    "forced-displacement-2024": [
+      "e-8-1",
+      "e-8-2",
+      "e-eth-1"
+    ],
+    "aquaculture-production-2022": [
+      "e-4-3",
+      "e-7-1",
+      "e-2-2"
+    ],
+    "sanitation-service-gap": [
+      "e-4-2",
+      "e-4-4",
+      "e-eth-1"
+    ],
+    "carbon-price-coverage": [
+      "e-1-3",
+      "e-6-3",
+      "e-econ-1"
+    ],
+    "hk-disposal-trend": [
+      "e-1-3",
+      "e-7-3",
+      "e-8-2"
+    ],
+    "global-food-waste-2022": [
+      "e-1-2",
+      "e-1-3",
+      "e-5-2",
+      "e-7-3",
+      "e-eth-1"
+    ],
+    "electricity-access-2023": [
+      "e-7-2",
+      "e-1-1",
+      "e-eth-1"
+    ],
+    "malaria-2022-23": [
+      "e-eth-1"
+    ],
+    "ev-manufacture-2024": [
+      "e-7-1",
+      "e-7-2",
+      "e-econ-1"
+    ],
+    "water-withdrawal-context": [
+      "e-4-1",
+      "e-4-2",
+      "e-5-2"
+    ],
+    "bangladesh-evacuation-amphan": [
+      "e-6-2",
+      "e-6-3"
+    ],
+    "noaa-mlo-co2": [
+      "e-2-3",
+      "e-6-1",
+      "e-6-2"
+    ],
+    "noaa-global-n2o": [
+      "e-2-3",
+      "e-5-2",
+      "e-6-2"
+    ],
+    "aral-water-balance": [
+      "e-1-2",
+      "e-4-1",
+      "e-4-2",
+      "e-5-2"
+    ],
+    "costa-rica-forest-finance": [
+      "e-1-3",
+      "e-3-3",
+      "e-6-3",
+      "e-econ-1"
+    ],
+    "rwanda-plastics-law": [
+      "e-7-3",
+      "e-law-1",
+      "e-eth-1"
+    ],
+    "whanganui-legal-person": [
+      "e-1-1",
+      "e-4-1",
+      "e-law-1",
+      "e-eth-1"
+    ],
+    "chesapeake-tmdl": [
+      "e-1-2",
+      "e-2-3",
+      "e-4-4",
+      "e-law-1"
+    ],
+    "room-for-river-nl": [
+      "e-4-1",
+      "e-6-3"
+    ],
+    "hk-age-structure-2025": [
+      "e-8-1"
+    ],
+    "hk-population-change-2021-25": [
+      "e-8-1"
+    ],
+    "amazon-deforestation-states": [
+      "e-2-3",
+      "e-3-2",
+      "e-5-2",
+      "e-6-2"
+    ],
+    "uk-electricity-decarbonisation": [
+      "e-6-3",
+      "e-7-2",
+      "e-econ-1"
+    ],
+    "ev-supply-concentration-2025": [
+      "e-7-1",
+      "e-7-2"
+    ],
+    "arctic-change-2025": [
+      "e-2-4",
+      "e-6-2"
+    ],
+    "hk-rail-growth-2026": [
+      "e-8-2"
+    ],
+    "hk-harbour-tolls": [
+      "e-8-2",
+      "e-econ-1"
+    ],
+    "hk-rainfall-2025": [
+      "e-4-1",
+      "e-6-2"
+    ],
+    "hk-mangroves-2026": [
+      "e-2-5",
+      "e-3-3",
+      "e-4-1"
+    ],
+    "ghana-malaria-vaccine": [
+      "e-eth-1"
+    ],
+    "yemen-cholera-2025": [
+      "e-4-2",
+      "e-4-4"
+    ],
+    "sudan-famine-2025": [
+      "e-5-2",
+      "e-eth-1"
+    ],
+    "mekong-consultation": [
+      "e-4-2",
+      "e-7-2",
+      "e-law-1"
+    ],
+    "unece-acid-pollution": [
+      "e-6-1",
+      "e-8-3",
+      "e-law-1"
+    ],
+    "hk-happy-valley-storage": [
+      "e-4-1",
+      "e-8-2"
+    ],
+    "enso-2022-2023": [
+      "e-2-4",
+      "e-4-1",
+      "e-6-2"
+    ],
+    "hurricane-ian-2022": [
+      "e-6-2",
+      "e-6-3"
+    ],
+    "dhaka-megacity-growth": [
+      "e-8-1",
+      "e-8-2"
+    ],
+    "diavik-mining-2026": [
+      "e-7-1",
+      "e-eth-1"
+    ],
+    "atacama-lithium": [
+      "e-4-2",
+      "e-7-1",
+      "e-eth-1"
+    ],
+    "gbr-zoning-outcomes": [
+      "e-3-1",
+      "e-3-3",
+      "e-4-3"
+    ],
+    "jordan-singapore-water-security": [
+      "e-4-2"
+    ],
+    "tarbela-expansion": [
+      "e-4-2",
+      "e-7-2"
+    ],
+    "murray-darling-integrated-plan": [
+      "e-4-1",
+      "e-4-2",
+      "e-1-1"
+    ],
+    "gerd-nile-negotiations": [
+      "e-4-2",
+      "e-7-2",
+      "e-law-1"
+    ],
+    "ethiopia-psnp-food-security": [
+      "e-5-2",
+      "e-eth-1"
+    ],
+    "japan-ageing-2024": [
+      "e-8-1"
+    ],
+    "niger-demography-2024": [
+      "e-8-1"
+    ],
+    "london-ulez-2024": [
+      "e-8-3",
+      "e-8-2",
+      "e-econ-1"
+    ],
+    "nyc-heat-vulnerability-2026": [
+      "e-6-2",
+      "e-8-2",
+      "e-eth-1"
+    ],
+    "singapore-kallang-park": [
+      "e-4-1",
+      "e-8-2"
+    ],
+    "gulf-hypoxia-2026": [
+      "e-1-2",
+      "e-2-2",
+      "e-2-3",
+      "e-4-4"
+    ],
+    "loess-restoration": [
+      "e-1-3",
+      "e-5-1",
+      "e-5-2"
+    ],
+    "sahel-restoration-2026": [
+      "e-2-4",
+      "e-5-1",
+      "e-5-2"
+    ],
+    "bangladesh-offgrid-solar": [
+      "e-7-2",
+      "e-6-3"
+    ],
+    "singapore-water-loop": [
+      "e-1-2",
+      "e-4-2"
+    ],
+    "morocco-noor-solar": [
+      "e-7-2",
+      "e-6-3"
+    ],
+    "coral-heat-stress": [
+      "e-2-4",
+      "e-3-2",
+      "e-6-2"
+    ],
+    "death-valley": [
+      "e-2-4"
+    ],
+    "arctic-carbon": [
+      "e-2-3",
+      "e-2-4",
+      "e-6-2"
+    ],
+    "hk-air": [
+      "e-8-3"
+    ],
+    "bangladesh-coastal": [
+      "e-6-3",
+      "e-8-2"
+    ],
+    "thames-barrier": [
+      "e-4-1",
+      "e-6-3"
+    ],
+    "singapore-waste": [
+      "e-7-3",
+      "e-8-2"
+    ],
+    "world-population": [
+      "e-8-1"
+    ],
+    "singapore-population": [
+      "e-8-1"
+    ],
+    "hk-water": [
+      "e-4-2"
+    ],
+    "global-climate-ar6": [
+      "e-1-2",
+      "e-6-2",
+      "e-6-3"
+    ],
+    "yellowstone-wolves": [
+      "e-1-1",
+      "e-2-1",
+      "e-2-2",
+      "e-3-3"
+    ],
+    "hong-kong-po-shan": [
+      "e-8-2"
+    ],
+    "singapore-newater": [
+      "e-1-2",
+      "e-1-3",
+      "e-4-2",
+      "e-4-4"
+    ],
+    "pinatubo-1991": [
+      "e-6-1",
+      "e-6-2"
+    ],
+    "hk-waste-2024": [
+      "e-7-3",
+      "e-8-2"
+    ],
+    "great-barrier-reef": [
+      "e-2-1",
+      "e-3-1",
+      "e-3-3"
+    ],
+    "montreal-protocol": [
+      "e-1-3",
+      "e-6-4",
+      "e-law-1"
+    ],
+    "us-acid-rain": [
+      "e-4-4",
+      "e-8-3",
+      "e-law-1",
+      "e-econ-1"
+    ],
+    "hk-annual-temperature": [
+      "e-6-2",
+      "e-8-2"
+    ],
+    "hk-public-transport": [
+      "e-8-2",
+      "e-8-3"
+    ],
+    "london-congestion-charge": [
+      "e-8-2",
+      "e-8-3",
+      "e-econ-1"
+    ],
+    "minamata-mercury": [
+      "e-1-1",
+      "e-2-2",
+      "e-4-4",
+      "e-law-1",
+      "e-eth-1"
+    ],
+    "everglades-python": [
+      "e-2-1",
+      "e-2-2",
+      "e-3-1",
+      "e-3-2"
+    ],
+    "ipbes-invasive-2023": [
+      "e-3-1",
+      "e-3-2",
+      "e-3-3"
+    ],
+    "gbr-coral-cover-2025": [
+      "e-2-1",
+      "e-2-4",
+      "e-3-2",
+      "e-6-2"
+    ],
+    "mount-st-helens-recovery": [
+      "e-2-1",
+      "e-2-5",
+      "e-3-1"
+    ],
+    "antarctic-ozone-2024": [
+      "e-6-1",
+      "e-6-4",
+      "e-law-1"
+    ],
+    "biodiversity-30x30": [
+      "e-1-1",
+      "e-1-3",
+      "e-3-3",
+      "e-law-1",
+      "e-eth-1"
+    ],
+    "ireland-migration-2025": [
+      "e-8-1",
+      "e-8-2"
+    ],
+    "panama-canal-drought-2024": [
+      "e-1-2",
+      "e-4-1",
+      "e-4-2",
+      "e-6-3",
+      "e-econ-1"
+    ]
+  },
+  "essApplications": {
+    "e-1-1": "Identify contrasting environmental value systems and how stakeholder priorities influence choices.",
+    "e-1-2": "Set a system boundary; identify inputs, outputs, stores and transfers, then trace a feedback if supported by the evidence.",
+    "e-1-3": "Assess environmental, social and economic sustainability over time using appropriate indicators.",
+    "e-2-1": "Identify biotic and abiotic factors; explain population interactions or limits on population growth.",
+    "e-2-2": "Trace trophic relationships and distinguish food-web energy transfer from transfers of materials or pollutants.",
+    "e-2-3": "Trace the relevant nutrient or carbon store and transfer; distinguish fluxes from concentrations.",
+    "e-2-4": "Connect climate and abiotic conditions to biome or ecosystem distribution and functioning.",
+    "e-2-5": "Explain changes in community composition after disturbance; use a spatial or temporal gradient and assess biological legacies.",
+    "e-3-1": "Distinguish species, genetic and ecosystem diversity; identify the biodiversity indicator the evidence can and cannot support.",
+    "e-3-2": "Explain the direct or indirect driver of biodiversity loss and its pathway to ecological impacts.",
+    "e-3-3": "Assess conservation design, effectiveness, scale, monitoring and stakeholder trade-offs.",
+    "e-4-1": "Trace water inputs, stores, flows and outputs at the relevant spatial scale.",
+    "e-4-2": "Distinguish water availability, physical and economic access; assess management and demand.",
+    "e-4-3": "Connect aquatic production to trophic interactions, food security and harvesting or aquaculture sustainability.",
+    "e-4-4": "Trace the pollution pathway from source to receptor; evaluate source control and environmental indicators.",
+    "e-5-1": "Explain the link between soil properties, vegetation, erosion and restoration.",
+    "e-5-2": "Compare terrestrial production, access to food and ecological costs; assess food-system strategies.",
+    "e-6-1": "Connect atmospheric composition and circulation or radiative processes to the phenomenon.",
+    "e-6-2": "Trace the climate driver, impact and variation across systems; distinguish long-term change from individual events.",
+    "e-6-3": "Distinguish mitigation from adaptation; judge the response using evidence and trade-offs.",
+    "e-6-4": "Explain the ozone depletion and recovery mechanism, its distinction from the greenhouse effect, and international regulation.",
+    "e-7-1": "Distinguish natural capital, stocks and flows; assess depletion and stewardship.",
+    "e-7-2": "Assess energy supply, access, emissions and life-cycle trade-offs.",
+    "e-7-3": "Use the waste hierarchy; distinguish waste generation, diversion, recycling and disposal.",
+    "e-8-1": "Explain fertility, mortality, migration and demographic structure where relevant; connect changing population to resource demand.",
+    "e-8-2": "Trace urban material, energy or water flows and unequal access; assess planning responses.",
+    "e-8-3": "Identify pollutant sources, transport, exposure and policy; distinguish emissions from measured concentrations.",
+    "e-law-1": "Evaluate a legal instrument, monitoring, enforcement and jurisdiction; distinguish obligations from outcomes.",
+    "e-econ-1": "Identify externalities, incentives, distributional effects and economic trade-offs; judge effectiveness against evidence.",
+    "e-eth-1": "Compare values, rights, distributional justice and responsibilities across affected stakeholders and generations."
+  },
+  "legacy": [
+    {
+      "id": "global-climate-ar6",
+      "title": "Global climate change — IPCC AR6",
+      "place": "Global · 2011–2020 relative to 1850–1900; report 2023",
+      "date": "See dated evidence and original article",
+      "evidence": "Global mean surface temperature was about 1.1°C higher in 2011–2020 than in 1850–1900.",
+      "reasoning": "Greenhouse gas emissions change the Earth's radiative balance, driving warming; impacts differ with exposure and adaptive capacity.",
+      "limit": "A global mean hides regional and seasonal variation. Do not treat the historical period as a current annual value or as evidence of equal local impacts.",
+      "task": "Explain how global warming can increase vulnerability differently in two named places. Evaluate the evidence needed to distinguish exposure from adaptive capacity.",
+      "concepts": "Enhanced greenhouse effect; uneven vulnerability; mitigation and adaptation.",
+      "management": "",
+      "source": "https://www.ipcc.ch/report/ar6/syr/resources/spm-headline-statements/",
+      "secondary": "",
+      "topics": [
+        "g-climate",
+        "g-risk"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "yellowstone-wolves",
+      "title": "Yellowstone wolf restoration",
+      "place": "Yellowstone National Park, United States · 1995–1996",
+      "date": "See dated evidence and original article",
+      "evidence": "31 grey wolves were relocated from western Canada to Yellowstone in 1995 and 1996.",
+      "reasoning": "Restoring a predator can alter prey abundance and behaviour, potentially changing interactions with vegetation. Outcomes vary by location and other environmental drivers.",
+      "limit": "Do not attribute all vegetation change to wolves. Compare grazing pressure, climate, hunting and monitoring data. Consider livestock producers and conservation stakeholders.",
+      "task": "Evaluate the extent to which predator restoration can improve ecosystem functioning and create management trade-offs.",
+      "concepts": "Trophic interactions; population regulation; conservation; stakeholder conflict.",
+      "management": "",
+      "source": "https://www.nps.gov/yell/learn/historyculture/wolf-management.htm",
+      "secondary": "",
+      "topics": [
+        "g-e"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "hong-kong-po-shan",
+      "title": "Po Shan Road landslide and slope management",
+      "place": "Mid-Levels, Hong Kong · 18 June 1972; subsequent slope safety management",
+      "date": "See dated evidence and original article",
+      "evidence": "The 1972 Po Shan Road landslide caused 67 deaths, according to Hong Kong's Geotechnical Engineering Office.",
+      "reasoning": "Water infiltration can increase pore-water pressure and reduce slope stability. Dense development near steep slopes increases exposure.",
+      "limit": "An event cannot alone prove the success of later mitigation; compare rainfall, slope characteristics, exposure and long-term landslide records.",
+      "task": "Explain how physical and human factors interact to influence landslide risk. Evaluate the effectiveness of engineering and planning responses.",
+      "concepts": "Hazard, exposure, vulnerability, risk management and resilience.",
+      "management": "",
+      "source": "https://hkss.cedd.gov.hk/hkss/en/visit-tour/po-shan-drainage-tunnel/index.html",
+      "secondary": "",
+      "topics": [
+        "g-d",
+        "g-g"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "singapore-newater",
+      "title": "Singapore NEWater",
+      "place": "Singapore · introduction in 2003",
+      "date": "See dated evidence and original article",
+      "evidence": "PUB records NEWater as high-grade recycled water introduced in 2003, after a two-year study.",
+      "reasoning": "Membrane treatment and ultraviolet disinfection further purify treated used water, diversifying supply.",
+      "limit": "Assess energy requirements, cost, public acceptance and water-quality monitoring; the introduction date does not establish present supply shares.",
+      "task": "Evaluate the contribution of water recycling to urban water security.",
+      "concepts": "Water security, circular economy, technological management.",
+      "management": "",
+      "source": "https://www.pub.gov.sg/Public/WaterLoop/Water-Quality/NEWater",
+      "secondary": "",
+      "topics": [
+        "g-a",
+        "g-res",
+        "g-g"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "pinatubo-1991",
+      "title": "Mount Pinatubo and volcanic cooling",
+      "place": "Philippines · June 1991",
+      "date": "See dated evidence and original article",
+      "evidence": "USGS reports a volcanic cloud containing about 22 million tonnes of sulphur dioxide and regional cooling of up to 0.5°C.",
+      "reasoning": "Stratospheric sulphate droplets scatter incoming solar radiation, reducing shortwave energy reaching the surface.",
+      "limit": "Regional cooling is not a global annual mean; compare season, location and the duration of aerosol forcing with sustained greenhouse warming.",
+      "task": "Explain why a major volcanic eruption can temporarily reduce global temperatures.",
+      "concepts": "Global dimming, radiative forcing, short-term climate variability.",
+      "management": "",
+      "source": "https://www.usgs.gov/faqs/do-volcanoes-affect-weather",
+      "secondary": "",
+      "topics": [
+        "g-d",
+        "g-climate"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "hk-waste-2024",
+      "title": "Hong Kong municipal solid waste",
+      "place": "Hong Kong · 2023–2024",
+      "date": "See dated evidence and original article",
+      "evidence": "Reported daily municipal solid waste disposal per person fell from 1.44 kg in 2023 to 1.40 kg in 2024.",
+      "reasoning": "Reduction, reuse and recovery can divert materials from landfill, while consumption and economic activity affect waste generation.",
+      "limit": "Disposal is not total generation; a two-year change does not isolate the effect of any single policy. Compare recycling and total waste data.",
+      "task": "Evaluate the evidence for progress towards more sustainable urban waste management.",
+      "concepts": "Waste hierarchy, consumption, urban resource flows.",
+      "management": "",
+      "source": "https://www.info.gov.hk/gia/general/202512/22/P2025122200312.htm",
+      "secondary": "",
+      "topics": [
+        "g-res",
+        "g-g"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "great-barrier-reef",
+      "title": "Great Barrier Reef conservation",
+      "place": "Australia · World Heritage inscription 1981",
+      "date": "See dated evidence and original article",
+      "evidence": "UNESCO describes the World Heritage property as approximately 348,000 km², inscribed in 1981.",
+      "reasoning": "Marine protected-area zoning can regulate use and reduce local pressures, while climate-related thermal stress can cross management boundaries.",
+      "limit": "Designation and area do not demonstrate ecological recovery. Compare coral cover, bleaching, fishing pressure and monitoring across zones.",
+      "task": "Discuss the strengths and limits of protected areas in conserving marine ecosystems.",
+      "concepts": "Marine ecosystems, biodiversity, management scale and stakeholder interests.",
+      "management": "",
+      "source": "https://whc.unesco.org/en/list/154/",
+      "secondary": "",
+      "topics": [
+        "g-b",
+        "g-e"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "montreal-protocol",
+      "title": "Montreal Protocol and ozone protection",
+      "place": "Global · treaty adopted 1987",
+      "date": "See dated evidence and original article",
+      "evidence": "The UNEP Ozone Secretariat reports a global phase-out of 99% of controlled ozone-depleting substances.",
+      "reasoning": "Limiting production and consumption of ozone-depleting chemicals reduces the supply of reactive halogens to the stratosphere.",
+      "limit": "Phase-out is not the same as complete ozone recovery. Long atmospheric lifetimes, monitoring, compliance and substitutes matter.",
+      "task": "Evaluate the effectiveness of international cooperation in addressing atmospheric environmental problems.",
+      "concepts": "International environmental governance, regulation, substitution and recovery.",
+      "management": "",
+      "source": "https://ozone.unep.org/facts-and-figures-ozone-protection",
+      "secondary": "",
+      "topics": [
+        "g-power",
+        "g-risk"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "us-acid-rain",
+      "title": "United States Acid Rain Program",
+      "place": "United States · deposition comparison 1989–1991 and 2020–2022",
+      "date": "See dated evidence and original article",
+      "evidence": "EPA reports a fall of more than 70% in wet sulphate deposition between 1989–1991 and 2020–2022.",
+      "reasoning": "Limits on sulphur dioxide emissions reduce atmospheric formation and deposition of sulphate; permit trading can provide incentives to reduce emissions.",
+      "limit": "EPA attributes improvements to multiple regulations and changes in the power sector. Chemical recovery does not automatically imply biological recovery.",
+      "task": "Evaluate the role of economic and regulatory instruments in managing air pollution.",
+      "concepts": "Market-based regulation, transboundary pollution, ecosystem recovery.",
+      "management": "",
+      "source": "https://www.epa.gov/acidrain/acid-rain-program-results",
+      "secondary": "",
+      "topics": [
+        "g-res",
+        "g-risk"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "hk-annual-temperature",
+      "title": "Hong Kong's annual temperature",
+      "place": "Hong Kong · 2024 and 2025",
+      "date": "See dated evidence and original article",
+      "evidence": "HKO reports an annual mean of 24.8°C in 2024 (1.3°C above the 1991–2020 normal) and 24.3°C in 2025 (0.8°C above normal).",
+      "reasoning": "Warmer background conditions can increase heat exposure; urban surfaces and ventilation can modify local conditions. Exposure and vulnerability vary by housing, occupation and access to cooling.",
+      "limit": "Two annual values do not establish a long-term trend or isolate urban heat island effects. Use the full HKO time series and compare locations and seasons.",
+      "task": "Thus adaptation to heat requires both climate evidence and local vulnerability assessments, rather than treating the annual mean as a measure of every resident's experience.",
+      "concepts": "",
+      "management": "Thus adaptation to heat requires both climate evidence and local vulnerability assessments, rather than treating the annual mean as a measure of every resident's experience.",
+      "source": "https://www.hko.gov.hk/en/wxinfo/pastwx/2024/ywx2024.htm",
+      "secondary": "https://www.hko.gov.hk/en/wxinfo/pastwx/2025/ywx2025.htm",
+      "topics": [
+        "g-climate",
+        "g-g"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "hk-public-transport",
+      "title": "Hong Kong public transport",
+      "place": "Hong Kong · 2025",
+      "date": "See dated evidence and original article",
+      "evidence": "The Transport Department's Annual Transport Digest 2026 reports about 11.7 million public transport passenger journeys per day in 2025, broadly unchanged from 2024.",
+      "reasoning": "High-capacity rail and connected bus services can carry many travellers within a dense urban network. Accessibility, occupancy and energy sources influence the environmental effects.",
+      "limit": "Passenger journeys are not unique passengers, modal share or avoided car trips. The total alone cannot establish an emissions reduction or equitable accessibility.",
+      "task": "Thus accessible public transport can support urban sustainability, but patronage must be interpreted alongside mode share, emissions and distribution of access.",
+      "concepts": "",
+      "management": "Thus accessible public transport can support urban sustainability, but patronage must be interpreted alongside mode share, emissions and distribution of access.",
+      "source": "https://www.td.gov.hk/mini_site/atd/2026/en/section5-1.html",
+      "secondary": "",
+      "topics": [
+        "g-g"
+      ],
+      "legacy": true
+    },
+    {
+      "id": "london-congestion-charge",
+      "title": "London congestion charging",
+      "place": "Central London · initial effect after February 2003",
+      "date": "See dated evidence and original article",
+      "evidence": "London City Hall reports an initial 15% fall in circulating traffic and a 30% fall in congestion within the charging zone.",
+      "reasoning": "Pricing road use increases the cost of car travel and can encourage changes in route, time, destination or mode. Alternatives and exemptions affect behavioural responses.",
+      "limit": "These refer to different indicators and the initial scheme effect, not present-day levels. Later traffic and delay depend on road capacity, demand and other policies.",
+      "task": "Thus charging can reduce congestion where viable alternatives and appropriate design exist, but long-term effectiveness requires repeated monitoring and equity assessment.",
+      "concepts": "",
+      "management": "Thus charging can reduce congestion where viable alternatives and appropriate design exist, but long-term effectiveness requires repeated monitoring and equity assessment.",
+      "source": "https://www.london.gov.uk/decisions/md2648-temporary-changes-congestion-charge",
+      "secondary": "https://www.london.gov.uk/decisions/md2397-amendments-congestion-charge-and-ultra-low-emission-zone",
+      "topics": [
+        "g-g"
+      ],
+      "legacy": true
+    }
+  ],
+  "new": [
+    {
+      "id": "minamata-mercury",
+      "title": "Minamata Bay: methylmercury and food-web contamination",
+      "place": "Minamata Bay, Japan",
+      "date": "1956 identification; causation announced 1968",
+      "kind": "Historical pollution and public health case",
+      "evidence": "Japan's Ministry of the Environment reports that the first recognised cases were in Minamata Bay in 1956. In 1968 the government attributed the illness to consumption of seafood contaminated by methylmercury from industrial discharge.",
+      "reasoning": "Methylmercury accumulates in organisms; transfer along food chains can increase exposure higher in the web. Fish and shellfish linked aquatic contamination to consumers. This is a material-transfer process, not energy transfer efficiency.",
+      "stakeholders": "Fishing households, affected residents, factory operators, public health researchers and regulators.",
+      "management": "Compare stopping discharge, monitoring seafood and sediments, compensation and long-term accountability. Prevention at source differs from remediation after exposure.",
+      "limit": "Dates show the history of recognition and attribution, not the entire exposure period or current concentrations. Certified cases are not a complete exposure census.",
+      "source": "https://www.env.go.jp/en/chemi/hs/minamata2002/summary.html",
+      "task": "Explain how an industrial discharge can lead to human exposure through an aquatic food web. Evaluate one preventative and one remedial response.",
+      "topics": [
+        "g-a",
+        "g-f"
+      ]
+    },
+    {
+      "id": "everglades-python",
+      "title": "Everglades: invasive Burmese pythons and mammal encounters",
+      "place": "Everglades National Park, Florida, USA",
+      "date": "2003–2011 surveys; published 2012",
+      "kind": "Change in frequency of road-survey observations",
+      "unit": "% decrease in encounter frequency",
+      "rows": [
+        [
+          "Raccoon",
+          99.3
+        ],
+        [
+          "Opossum",
+          98.9
+        ],
+        [
+          "Bobcat",
+          87.5
+        ]
+      ],
+      "evidence": "A 2012 study reported decreases of 99.3% in raccoon, 98.9% in opossum and 87.5% in bobcat observation frequency in road surveys after python proliferation, with 56,971 km surveyed during 2003–2011.",
+      "reasoning": "An established non-native predator can alter food webs through predation and competition. Differences between sites with contrasting invasion histories can test the proposed relationship.",
+      "stakeholders": "Park ecologists, native wildlife, local residents and invasive-species control teams.",
+      "management": "Evaluate prevention of releases, targeted detection and removal, and repeated native-species monitoring; prevention may be less costly than control after establishment.",
+      "limit": "Road encounters depend on animal activity and detectability. They are not direct population censuses; compare survey effort, seasons and sites.",
+      "source": "https://pubs.usgs.gov/publication/70004570",
+      "secondary": "https://www.usgs.gov/centers/wetland-and-aquatic-research-center/science/invasive-burmese-pythons-southern-florida",
+      "task": "Compare the reported declines in encounter frequency. Explain why this evidence supports, but is not by itself a complete census of, predator impacts.",
+      "topics": []
+    },
+    {
+      "id": "ipbes-invasive-2023",
+      "title": "Global biological invasions: establishment and harmful impacts",
+      "place": "Global",
+      "date": "IPBES assessment, September 2023",
+      "kind": "Global assessment; lower-bound counts",
+      "evidence": "IPBES reported more than 37,000 established alien species, of which more than 3,500 were invasive with documented impacts.",
+      "reasoning": "Transport introduces species beyond their native ranges; establishment requires survival and reproduction. Some spread and harm native communities through competition, predation, disease or habitat modification.",
+      "stakeholders": "Trade and transport operators, conservation agencies, farmers, Indigenous peoples and local communities.",
+      "management": "Prioritise pathway prevention, early detection, rapid response and long-term containment where eradication is not feasible.",
+      "limit": "The totals are lower bounds; surveillance differs across taxa and regions. Alien species are not all invasive, and the counts do not measure impact size.",
+      "source": "https://www.ipbes.net/ias/learning",
+      "task": "Distinguish alien and invasive species. Explain two reasons prevention can be more effective than management after widespread establishment.",
+      "topics": []
+    },
+    {
+      "id": "gbr-coral-cover-2025",
+      "title": "Great Barrier Reef: coral cover after mass bleaching",
+      "place": "Great Barrier Reef, Australia",
+      "date": "2024–2025 annual survey; published August 2025",
+      "kind": "Monitoring results; multiple disturbance drivers",
+      "evidence": "AIMS reported sharp reductions in hard coral cover after the 2024 mass bleaching, alongside cyclone disturbance and crown-of-thorns starfish outbreaks. Its annual assessment identified a relative decline of 30.6% in the Southern GBR region.",
+      "reasoning": "Elevated water temperatures can disrupt coral–algal symbiosis, reducing energy supply; prolonged stress can cause mortality. Cyclones physically damage corals and starfish consume coral, so multiple pressures affect cover.",
+      "stakeholders": "Reef scientists, tourists, tourism operators, Traditional Owners, fishers and marine park managers.",
+      "management": "Compare local zoning and water-quality protection with global emissions mitigation; use monitoring to distinguish recovery from disturbance.",
+      "limit": "Coral cover is an indicator of reef condition, not a complete biodiversity index. A relative decline is not a percentage-point change, and causal attribution must account for multiple disturbances.",
+      "source": "https://www.aims.gov.au/information-centre/news-and-stories/great-barrier-reef-more-volatile-sharp-declines-coral-cover",
+      "secondary": "https://www.aims.gov.au/sites/default/files/2025-08/AIMS_LTMP_Report_GBR_coral_status_2024_2025_final_web.pdf",
+      "task": "Explain two mechanisms affecting reef coral cover. Evaluate how local management can address pressures operating at different scales.",
+      "topics": [
+        "g-b",
+        "g-climate",
+        "g-e"
+      ]
+    },
+    {
+      "id": "mount-st-helens-recovery",
+      "title": "Mount St Helens: succession and biological legacies",
+      "place": "Washington State, USA",
+      "date": "1980 eruption and decades of ecological monitoring",
+      "kind": "Long-term ecological field research",
+      "evidence": "US Forest Service research identifies surviving living and dead organisms, nearby source populations and favourable moisture as important to recovery following the 1980 eruption.",
+      "reasoning": "Disturbance leaves a patchwork of new substrates and surviving soil or organisms. Colonisation and species interactions change community composition; sites with surviving legacies may recover faster than severely disturbed surfaces.",
+      "stakeholders": "Researchers, land managers and conservation organisations.",
+      "management": "Compare repeated permanent quadrats and transects across disturbance severity; protect long-term study sites and avoid assuming one universal succession pathway.",
+      "limit": "Recovery depends on substrate, proximity to propagules, disturbance intensity and climate. The source describes mechanisms, not a single recovery time or universal climax community.",
+      "source": "https://research.fs.usda.gov/pnw/projects/mountsthelens",
+      "task": "Compare expected succession where soil and seeds survive with succession on newly deposited material. Explain how field data could test the difference.",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "id": "antarctic-ozone-2024",
+      "title": "Antarctic ozone: recovery, seasonal variability and regulation",
+      "place": "Antarctica; global treaty",
+      "date": "NASA/NOAA 2024 monitoring",
+      "kind": "Seasonal ozone-hole ranking since recovery began",
+      "evidence": "NASA and NOAA reported that the 2024 Antarctic ozone hole was the seventh smallest since recovery began in 1992.",
+      "reasoning": "Halogen-containing chemicals release reactive chlorine and bromine in the stratosphere. Cold polar conditions favour ozone-destroying reactions; restrictions on ozone-depleting substances reduce their atmospheric supply over time.",
+      "stakeholders": "Governments, producers of refrigerants, treaty institutions, scientists and communities exposed to ultraviolet radiation.",
+      "management": "Evaluate production and consumption controls, compliance monitoring, safer substitutes and long-term atmospheric observations.",
+      "limit": "One season's area ranking is not proof of complete recovery; stratospheric temperature, circulation and long-lived chemicals affect annual variation.",
+      "source": "https://science.nasa.gov/earth/earth-observatory/ozone-hole-continues-healing-in-2024-153523/",
+      "secondary": "https://ozone.unep.org/treaties/montreal-protocol",
+      "task": "Explain how restrictions on ozone-depleting substances can lead to gradual stratospheric ozone recovery. Evaluate why annual ozone-hole variation complicates judging effectiveness.",
+      "topics": [
+        "g-power",
+        "g-risk"
+      ]
+    },
+    {
+      "id": "biodiversity-30x30",
+      "title": "Kunming–Montreal framework: conserving 30% by 2030",
+      "place": "Global; national and local implementation",
+      "date": "2022 framework; target year 2030",
+      "kind": "Policy target — not observed coverage",
+      "evidence": "Target 3 calls for effective conservation and management of at least 30% of land and inland water areas and 30% of marine and coastal areas by 2030, including representative, connected and equitably governed systems.",
+      "reasoning": "Protection can limit damaging uses, retain habitat and improve connectivity. Conservation benefits depend on ecological representation, meaningful enforcement and how local rights are respected.",
+      "stakeholders": "National governments, conservation organisations, Indigenous peoples, local communities and resource users.",
+      "management": "Compare designation, management effectiveness, habitat connectivity, species trends and equity of governance. A larger area alone does not demonstrate success.",
+      "limit": "30% is the policy target, not a claim about achieved protection or biodiversity recovery. Regional indicators and governance contexts differ.",
+      "source": "https://www.unep.org/interactives/global-biodiversity-framework/en/global-biodiversity-framework",
+      "task": "Evaluate the strengths and limits of an area-based conservation target. Explain why protected-area coverage must be assessed alongside ecological and social outcomes.",
+      "topics": [
+        "g-b",
+        "g-power"
+      ]
+    },
+    {
+      "id": "ireland-migration-2025",
+      "title": "Ireland: migration and natural increase",
+      "place": "Ireland",
+      "date": "Year to April 2025; CSO Population and Migration Estimates",
+      "kind": "Estimated annual population components",
+      "unit": "thousand people",
+      "rows": [
+        [
+          "Immigration",
+          125.3
+        ],
+        [
+          "Emigration",
+          65.6
+        ],
+        [
+          "Natural increase",
+          18.6
+        ],
+        [
+          "Net migration",
+          59.7
+        ]
+      ],
+      "evidence": "CSO estimated Ireland's usual resident population at 5.459 million in April 2025. In the previous 12 months estimates were 125,300 immigrants and 65,600 emigrants, producing net migration of 59,700; natural increase added 18,600.",
+      "reasoning": "Migration responds to economic opportunities, education, family and international connections. Net migration combines different inflows and outflows rather than measuring either one on its own. Together with births and deaths it changes population structure and demand.",
+      "stakeholders": "Migrants, employers, housing providers, local communities and government service planners.",
+      "management": "Compare housing supply, service provision, labour-market inclusion and integration policies. Evaluate how migration affects labour supply and how pressures vary across places.",
+      "limit": "National net estimates conceal regional variation and gross movements. Estimates may be revised, and rounded components do not necessarily sum exactly; they do not measure motives for migration.",
+      "source": "https://www.cso.ie/en/releasesandpublications/ep/p-pme/populationandmigrationestimatesapril2025/keyfindings/",
+      "task": "Calculate net migration from the supplied data. Explain the contribution of migration relative to natural increase and assess one implication for services.",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "g-g"
+      ]
+    },
+    {
+      "id": "panama-canal-drought-2024",
+      "title": "Panama Canal drought: water security and global trade",
+      "place": "Panama Canal watershed and international shipping networks",
+      "date": "Fiscal year 2024 compared with FY2023",
+      "kind": "Reported operational transits and change",
+      "evidence": "The Panama Canal Authority reported 9,944 deep-draft vessel transits in FY2024, down 21% compared with FY2023 following temporary water-saving restrictions. Its reservoirs also supply drinking water to a large share of Panama's population.",
+      "reasoning": "Reduced rainfall and reservoir inflows constrain freshwater used by lock operations. Transit and draft adjustments reduce water demand but can delay cargo, alter routes and transmit costs through global production networks.",
+      "stakeholders": "Residents dependent on water supply, canal authority, shipping lines, port operators, exporters and consumers.",
+      "management": "Compare water conservation, draft and transit limits, pricing, water-efficient operations, watershed management and long-term additional supply. Prioritising drinking water creates trade-offs for shipping.",
+      "limit": "Transit counts do not measure total global trade or cargo value. The authority's operational report is not an independent estimate of all economic impacts. Compare ship types, tonnage, rainfall and alternative routes.",
+      "source": "https://pancanal.com/en/the-canals-fy-2024-financial-results-reaffirm-its-focus-on-sustainability-and-vision-for-the-future/",
+      "secondary": "https://pancanal.com/wp-content/uploads/2021/08/Informe-2024Eng79.pdf#page=23",
+      "task": "Explain how drought in one place can disrupt trade flows at a global scale. Evaluate the competing water-use priorities and compare another network disruption.",
+      "topics": [
+        "g-a",
+        "g-res",
+        "g-power",
+        "g-risk",
+        "g-climate"
+      ]
+    }
+  ]
+}
