@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T13:03:04.700634+00:00",
+  "updated": "2026-12-20T13:55:20.879223+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "The New Humanitarian",
@@ -71,8 +71,8 @@
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": true,
-      "count": 2
+      "ok": false,
+      "count": 0
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-20T13:13:48+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
     {
       "title": "How severe is Iran’s energy crisis as winter sets in?",
       "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
