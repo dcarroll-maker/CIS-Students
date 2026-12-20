@@ -78,7 +78,7 @@ for group,short,long in [('e-2','NPP','Net primary productivity (NPP)'),('e-2','
         for prop in ['strands','sources','aliases']:
             target[prop]=list(dict.fromkeys(target[prop]+old[prop]))
         if short not in target['aliases']:target['aliases'].append(short)
-data={'version':'1.0.0','groups':list(groups.values()),'strands':[{'id':s['id'],'topic':s['topic'],'label':s['title']} for s in strands.values()],'entries':sorted(records.values(),key=lambda x:(x['subject'],x['term'].casefold(),x['topic']))}
+data={'version':'1.0.1','groups':list(groups.values()),'strands':[{'id':s['id'],'topic':s['topic'],'label':s['title']} for s in strands.values()],'entries':sorted(records.values(),key=lambda x:(x['subject'],x['term'].casefold(),x['topic']))}
 (here/'glossary.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 from collections import Counter
 print(len(data['entries']), Counter(r['subject'] for r in data['entries']),Counter(r['level'] for r in data['entries']))

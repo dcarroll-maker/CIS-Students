@@ -1,9 +1,10 @@
-# Key Terms & Definitions v1.0.0 — 20 December 2026
+# Key Terms & Definitions v1.0.1 — 20 December 2026
 
 Additive student-site feature, built on the case-study library v2.0.0 release (3c84b211). No existing lesson, evidence, assessment, resource or student record is replaced or deleted.
 
 ## Release
-- 727 subject/topic entries: 331 Geography and 396 ESS. Counts include terms applicable in more than one topic; they are not counts of unique words.
+- Patch 1.0.1 clarifies the two syllabus contexts of assimilation and adds shared-core development indicators and demographic vocabulary.
+- 735 subject/topic entries: 339 Geography and 396 ESS. Counts include terms applicable in more than one topic; they are not counts of unique words.
 - All 13 Geography syllabus topic groups, eight ESS topics and three HL lenses; all 27 ESS numbered subtopics plus separate skills/concepts collections. Terms are mapped to topic and, where specifically available, strand.
 - Merge existing course, extended and strand revision definitions, curriculum terminology and ESS HL teaching-pack vocabulary with additional original definitions. Regenerate the catalogue using `python3 tools/study/build-glossary.py`.
 - Search terms, abbreviations, and definitions; subject, level, topic, subtopic and A–Z filters; hide/reveal definition recall; print/save filtered lists; curriculum, case-study and exam links keep relevant topic context.

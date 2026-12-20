@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "groups": [
     {
       "id": "g-pop",
@@ -807,7 +807,7 @@
       "subject": "ess",
       "level": "HL",
       "term": "Assimilation",
-      "definition": "Uptake and incorporation of inorganic nutrients into organic molecules by organisms.",
+      "definition": "In an energy budget, absorbed food energy after egestion; in nutrient cycling, uptake and incorporation of inorganic nutrients into organic molecules.",
       "strands": [
         "e-2-2",
         "e-2-3"
@@ -8060,6 +8060,19 @@
       "aliases": []
     },
     {
+      "id": "g-pop-genderinequalityindex",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Gender Inequality Index (GII)",
+      "definition": "A composite indicator of gender inequality in reproductive health, empowerment and labour-market participation.",
+      "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-f-geneticallymodifiedorganism",
       "topic": "g-f",
       "subject": "geography",
@@ -8117,6 +8130,19 @@
       "topic": "g-dev",
       "subject": "geography",
       "level": "HL",
+      "term": "Gini coefficient",
+      "definition": "A measure of inequality ranging from zero for perfect equality to one for maximum inequality in a standardised distribution.",
+      "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-pop-ginicoefficient",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
       "term": "Gini coefficient",
       "definition": "A measure of inequality ranging from zero for perfect equality to one for maximum inequality in a standardised distribution.",
       "strands": [],
@@ -8311,10 +8337,36 @@
       "aliases": []
     },
     {
+      "id": "g-pop-grossdomesticproduct",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Gross domestic product (GDP)",
+      "definition": "The value of final goods and services produced within a territory over a specified period.",
+      "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-dev-grossnationalincome",
       "topic": "g-dev",
       "subject": "geography",
       "level": "HL",
+      "term": "Gross national income (GNI)",
+      "definition": "Income received by residents from domestic and overseas sources, including net primary income from abroad.",
+      "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-pop-grossnationalincome",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
       "term": "Gross national income (GNI)",
       "definition": "Income received by residents from domestic and overseas sources, including net primary income from abroad.",
       "strands": [],
@@ -8458,6 +8510,19 @@
       "aliases": [
         "Human development index"
       ]
+    },
+    {
+      "id": "g-pop-humandevelopmentindex",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Human Development Index (HDI)",
+      "definition": "A composite measure combining life expectancy, education and income per person.",
+      "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
     },
     {
       "id": "g-b-hydraulicaction",
@@ -9355,6 +9420,19 @@
       "aliases": []
     },
     {
+      "id": "g-pop-populationmomentum",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Population momentum",
+      "definition": "Continued population change caused by the existing age structure even after fertility changes.",
+      "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-pop-populationpyramid",
       "topic": "g-pop",
       "subject": "geography",
@@ -9472,6 +9550,19 @@
       "aliases": []
     },
     {
+      "id": "g-pop-pronatalistpolicy",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Pronatalist policy",
+      "definition": "Government measures intended to encourage higher fertility.",
+      "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-concepts-proportionalsymbolmap",
       "topic": "g-concepts",
       "subject": "geography",
@@ -9515,6 +9606,19 @@
       "topic": "g-dev",
       "subject": "geography",
       "level": "HL",
+      "term": "Purchasing power parity (PPP)",
+      "definition": "A conversion method comparing currencies by the purchasing power of comparable goods and services.",
+      "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-pop-purchasingpowerparity",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
       "term": "Purchasing power parity (PPP)",
       "definition": "A conversion method comparing currencies by the purchasing power of comparable goods and services.",
       "strands": [],

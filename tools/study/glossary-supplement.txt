@@ -24,6 +24,14 @@ Remittance|Money or other resources transferred by migrants to people in their p
 Demographic dividend|Potential economic benefit when a population has a larger working-age share, provided productive employment and other conditions exist.
 Anti-natalist policy|Government measures intended to reduce fertility.
 Gender equality|Equal rights, opportunities and treatment regardless of gender.
+Gross domestic product (GDP)|The value of final goods and services produced within a territory over a specified period.
+Gross national income (GNI)|Income received by residents from domestic and overseas sources, including net primary income from abroad.
+Human Development Index (HDI)|A composite measure combining life expectancy, education and income per person.
+Gini coefficient|A measure of inequality ranging from zero for perfect equality to one for maximum inequality in a standardised distribution.
+Purchasing power parity (PPP)|A conversion method comparing currencies by the purchasing power of comparable goods and services.
+Gender Inequality Index (GII)|A composite indicator of gender inequality in reproductive health, empowerment and labour-market participation.
+Population momentum|Continued population change caused by the existing age structure even after fertility changes.
+Pronatalist policy|Government measures intended to encourage higher fertility.
 [g-climate]
 Weather|Short-term atmospheric conditions at a specific place and time.
 Climate|Long-term statistical characteristics of weather, including variability and extremes.
@@ -311,7 +319,7 @@ Nitrogen fixation|Conversion of atmospheric nitrogen into forms usable in biolog
 Nitrification|Microbial oxidation of ammonia or ammonium to nitrite and then nitrate.
 Denitrification|Microbial reduction of nitrate or nitrite to gaseous nitrogen compounds.
 Ammonification|Microbial conversion of organic nitrogen into ammonium.
-Assimilation|Uptake and incorporation of inorganic nutrients into organic molecules by organisms.
+Assimilation|In an energy budget, absorbed food energy after egestion; in nutrient cycling, uptake and incorporation of inorganic nutrients into organic molecules.
 [e-2-4]
 Biome|A broad ecological region characterised by climate and typical vegetation and organisms.
 Climate|Long-term statistical conditions and variability of the atmosphere.
