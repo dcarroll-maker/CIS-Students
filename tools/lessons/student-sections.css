@@ -84,3 +84,6 @@ nav .cis-primary-learning a{min-height:44px;font-size:14px!important;padding:10p
 .learning-card{display:flex;flex-direction:column}.learning-card .learning-actions{margin-top:auto;padding-top:8px}
 @media(max-width:680px){.cis-section-tabs,.cis-primary-learning{grid-template-columns:repeat(2,minmax(0,1fr))}.video-pair{grid-template-columns:1fr}.video-filter-section,.video-point{padding:14px}.video-search{grid-template-columns:1fr}.video-result-header{gap:4px}.video-summary{gap:6px}}
 @media(max-width:370px){.cis-section-tabs,.cis-primary-learning{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* V3.2: dedicated fifth core learning section. */
+@media(min-width:950px){.cis-section-tabs,.cis-primary-learning{grid-template-columns:repeat(5,minmax(0,1fr))}}

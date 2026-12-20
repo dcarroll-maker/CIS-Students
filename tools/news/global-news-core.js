@@ -1,0 +1,45 @@
+"use strict";
+(function(root){
+  const validPoint=p=>p&&typeof p.place==="string"&&p.place.trim()&&Number.isFinite(p.lat)&&Math.abs(p.lat)<=85&&Number.isFinite(p.lon)&&Math.abs(p.lon)<=180&&typeof p.scale==="string";
+  const key=s=>String(s||"").trim().toLowerCase();
+  function mentioned(title,registry){
+    const text=String(title||"");
+    const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
+    return (registry?.mentions||[]).filter(validPoint).filter(p=>(p.names||[]).some(name=>new RegExp("(^|[^\\p{L}\\p{N}])"+escape(name)+"(?=$|[^\\p{L}\\p{N}])","iu").test(text))).map(p=>({...p,precision:"headline"}));
+  }
+  function locate(articles,checked,registry){
+    const checkedBy=new Map((checked||[]).filter(validPoint).filter(p=>p.url).map(p=>[p.url,p]));
+    const points=[],unmapped=[];
+    const places=registry?.places||{},byUrl=registry?.byUrl||{};
+    for(const a of articles){
+      const verified=checkedBy.get(a.url);
+      const known=Object.hasOwn(byUrl,a.url)?byUrl[a.url]:Object.hasOwn(places,key(a.place))?places[key(a.place)]:[];
+      const rows=verified?[{...verified,precision:"checked"}]:(Array.isArray(known)&&known.length?known.filter(validPoint).map(p=>({...p,precision:"approximate"})):!a.place&&!a.curated?mentioned(a.title,registry):[]);
+      if(!rows.length){unmapped.push(a);continue}
+      const seen=new Set();
+      for(const row of rows){const id=row.lat+","+row.lon;if(!seen.has(id)){seen.add(id);points.push({...row,article:a})}}
+    }
+    return {points,unmapped,mappedStories:new Set(points.map(p=>p.article.url)).size};
+  }
+  function cluster(points,project,radius=30){
+    const result=[];
+    for(const p of points){
+      const xy=project(p);if(!xy||!Number.isFinite(xy.x)||!Number.isFinite(xy.y))continue;
+      let group=result.find(g=>Math.hypot(g.x-xy.x,g.y-xy.y)<radius);
+      if(!group){group={x:xy.x,y:xy.y,anchor:p,points:[]};result.push(group)}
+      group.points.push(p);
+    }
+    return result;
+  }
+  function uniqueArticles(points){return [...new Map(points.map(p=>[p.article.url,p])).values()]}
+  function theme(a,subject,topic){
+    const ids=a.topics||[];const x=topic&&ids.includes(topic)?topic:ids.find(id=>subject&&id.startsWith(subject==="ess"?"e-":"g-"))||ids[0];
+    if(["e-6","g-climate","g-c"].includes(x))return "Climate";
+    if(["e-2","e-3"].includes(x))return "Ecosystems";
+    if(["e-4","e-5","e-7","g-res","g-a","g-b"].includes(x))return "Resources";
+    if(["e-8","g-g","g-pop","g-e"].includes(x))return "People and places";
+    return "Risk and society";
+  }
+  const api={validPoint,locate,cluster,uniqueArticles,theme,mentioned};
+  if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.CISGlobalNewsCore=api;
+})(typeof globalThis!=="undefined"?globalThis:this);

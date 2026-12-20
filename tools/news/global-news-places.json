@@ -1,0 +1,1197 @@
+{
+  "schema": 1,
+  "note": "Approximate educational reference points from the source article's explicit geography. Country, region, island and city markers are not precise event locations. The checked locations file overrides these points. Global and ambiguous stories remain in the unlocated list.",
+  "places": {
+    "new zealand": [
+      {
+        "place": "New Zealand",
+        "lat": -41,
+        "lon": 174,
+        "scale": "Country reference point"
+      }
+    ],
+    "nicaragua": [
+      {
+        "place": "Nicaragua",
+        "lat": 13,
+        "lon": -85,
+        "scale": "Country reference point"
+      }
+    ],
+    "sudan": [
+      {
+        "place": "Sudan",
+        "lat": 15,
+        "lon": 30,
+        "scale": "Country reference point"
+      }
+    ],
+    "kashmir, india": [
+      {
+        "place": "Wular Lake, Kashmir",
+        "lat": 34.35,
+        "lon": 74.59,
+        "scale": "Lake reference point"
+      }
+    ],
+    "scotland, united kingdom": [
+      {
+        "place": "Scotland",
+        "lat": 57,
+        "lon": -4.5,
+        "scale": "Regional reference point"
+      }
+    ],
+    "longyearbyen, svalbard, norway": [
+      {
+        "place": "Longyearbyen, Svalbard",
+        "lat": 78.22,
+        "lon": 15.65,
+        "scale": "Town reference point"
+      }
+    ],
+    "guatemala": [
+      {
+        "place": "Guatemala",
+        "lat": 15.5,
+        "lon": -90.3,
+        "scale": "Country reference point"
+      }
+    ],
+    "naples, italy": [
+      {
+        "place": "Naples",
+        "lat": 40.85,
+        "lon": 14.27,
+        "scale": "City reference point"
+      }
+    ],
+    "venice, italy": [
+      {
+        "place": "Venice",
+        "lat": 45.44,
+        "lon": 12.33,
+        "scale": "City reference point"
+      }
+    ],
+    "italy, europe": [
+      {
+        "place": "Italy",
+        "lat": 42.5,
+        "lon": 12.5,
+        "scale": "Country reference point"
+      }
+    ],
+    "bolivian amazon": [
+      {
+        "place": "Bolivian Amazon",
+        "lat": -13,
+        "lon": -66,
+        "scale": "Broad regional reference point"
+      }
+    ],
+    "europe": [
+      {
+        "place": "Europe",
+        "lat": 50,
+        "lon": 15,
+        "scale": "Broad continental reference point"
+      }
+    ],
+    "great britain, united kingdom": [
+      {
+        "place": "Great Britain",
+        "lat": 54,
+        "lon": -2,
+        "scale": "Island reference point"
+      }
+    ],
+    "poplar, london, united kingdom": [
+      {
+        "place": "Poplar, London",
+        "lat": 51.51,
+        "lon": -0.02,
+        "scale": "Neighbourhood reference point"
+      }
+    ],
+    "san clemente, california, united states": [
+      {
+        "place": "San Clemente, California",
+        "lat": 33.43,
+        "lon": -117.61,
+        "scale": "City reference point"
+      }
+    ],
+    "india, united kingdom": [
+      {
+        "place": "India",
+        "lat": 22,
+        "lon": 79,
+        "scale": "Country reference point"
+      },
+      {
+        "place": "United Kingdom",
+        "lat": 54,
+        "lon": -2,
+        "scale": "Country reference point"
+      }
+    ],
+    "australia": [
+      {
+        "place": "Australia",
+        "lat": -25,
+        "lon": 134,
+        "scale": "Country reference point"
+      }
+    ],
+    "italy": [
+      {
+        "place": "Italy",
+        "lat": 42.5,
+        "lon": 12.5,
+        "scale": "Country reference point"
+      }
+    ],
+    "china": [
+      {
+        "place": "China",
+        "lat": 35,
+        "lon": 104,
+        "scale": "Country reference point"
+      }
+    ],
+    "tana river, kenya": [
+      {
+        "place": "Tana River basin, Kenya",
+        "lat": -0.8,
+        "lon": 38.5,
+        "scale": "Broad river-basin reference point"
+      }
+    ],
+    "peru": [
+      {
+        "place": "Peru",
+        "lat": -10,
+        "lon": -75,
+        "scale": "Country reference point"
+      }
+    ],
+    "cameroon": [
+      {
+        "place": "Cameroon",
+        "lat": 5,
+        "lon": 12,
+        "scale": "Country reference point"
+      }
+    ],
+    "mediterranean sea": [
+      {
+        "place": "Mediterranean Sea",
+        "lat": 35,
+        "lon": 18,
+        "scale": "Broad sea reference point"
+      }
+    ],
+    "ghana": [
+      {
+        "place": "Ghana",
+        "lat": 8,
+        "lon": -1,
+        "scale": "Country reference point"
+      }
+    ],
+    "dhaka, bangladesh": [
+      {
+        "place": "Dhaka",
+        "lat": 23.8,
+        "lon": 90.4,
+        "scale": "City reference point"
+      }
+    ],
+    "liberia and european union": [
+      {
+        "place": "Liberia",
+        "lat": 6.5,
+        "lon": -9.4,
+        "scale": "Country reference point"
+      },
+      {
+        "place": "European Union",
+        "lat": 50,
+        "lon": 15,
+        "scale": "Broad regional reference point"
+      }
+    ],
+    "kenya": [
+      {
+        "place": "Kenya",
+        "lat": 0.5,
+        "lon": 38,
+        "scale": "Country reference point"
+      }
+    ],
+    "canary islands, spain": [
+      {
+        "place": "Canary Islands",
+        "lat": 28.3,
+        "lon": -16.2,
+        "scale": "Island-group reference point"
+      }
+    ],
+    "cannes, france": [
+      {
+        "place": "Cannes",
+        "lat": 43.55,
+        "lon": 7.01,
+        "scale": "City reference point"
+      }
+    ],
+    "yemen, gaza and papua": [
+      {
+        "place": "Yemen",
+        "lat": 15.5,
+        "lon": 48,
+        "scale": "Country reference point"
+      },
+      {
+        "place": "Gaza Strip",
+        "lat": 31.4,
+        "lon": 34.4,
+        "scale": "Regional reference point"
+      },
+      {
+        "place": "Papua, New Guinea",
+        "lat": -4,
+        "lon": 138,
+        "scale": "Broad regional reference point"
+      }
+    ],
+    "european union and shanghai, china": [
+      {
+        "place": "European Union",
+        "lat": 50,
+        "lon": 15,
+        "scale": "Broad regional reference point"
+      },
+      {
+        "place": "Shanghai",
+        "lat": 31.23,
+        "lon": 121.47,
+        "scale": "City reference point"
+      }
+    ],
+    "arctic ocean": [
+      {
+        "place": "Arctic Ocean",
+        "lat": 81,
+        "lon": 0,
+        "scale": "Broad polar reference point"
+      }
+    ],
+    "flores island, indonesia": [
+      {
+        "place": "Flores Island",
+        "lat": -8.6,
+        "lon": 121.1,
+        "scale": "Island reference point"
+      }
+    ],
+    "anatahan, northern mariana islands": [
+      {
+        "place": "Anatahan",
+        "lat": 16.35,
+        "lon": 145.67,
+        "scale": "Island reference point"
+      }
+    ],
+    "china and global south": [
+      {
+        "place": "China",
+        "lat": 35,
+        "lon": 104,
+        "scale": "Country reference point; wider scope remains global"
+      }
+    ],
+    "illinois, united states": [
+      {
+        "place": "Illinois",
+        "lat": 40,
+        "lon": -89,
+        "scale": "State reference point"
+      }
+    ],
+    "united states": [
+      {
+        "place": "United States",
+        "lat": 39,
+        "lon": -98,
+        "scale": "Country reference point"
+      }
+    ],
+    "ethiopia": [
+      {
+        "place": "Ethiopia",
+        "lat": 9,
+        "lon": 40,
+        "scale": "Country reference point"
+      }
+    ]
+  },
+  "byUrl": {
+    "https://www.theguardian.com/australia-news/2026/dec/09/building-code-ncc-changes-energy-efficiency-disability-access-australia": [
+      {
+        "place": "Australia",
+        "lat": -25,
+        "lon": 134,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.theguardian.com/world/2026/dec/09/iran-shuts-government-offices-businesses-to-conserve-fuel-as-us-israel-war-strains-energy-supplies": [
+      {
+        "place": "Iran",
+        "lat": 32,
+        "lon": 54,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.bbc.co.uk/news/articles/c3n0lw95w1z4o": [
+      {
+        "place": "Scotland",
+        "lat": 57,
+        "lon": -4.5,
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://www.theguardian.com/environment/2026/dec/09/collapse-atlantic-current-amoc-existential-threat-iceland-climate": [
+      {
+        "place": "North Atlantic",
+        "lat": 45,
+        "lon": -35,
+        "scale": "Broad ocean reference point"
+      },
+      {
+        "place": "Iceland",
+        "lat": 65,
+        "lon": -19,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.theguardian.com/environment/2026/dec/09/uk-climate-adviser-says-she-has-real-worry-ministers-will-weaken-pledges": [
+      {
+        "place": "United Kingdom",
+        "lat": 54,
+        "lon": -2,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.theguardian.com/australia-news/2026/dec/09/tasmanian-salmon-farms-antibiotic-florfenicol-emergency-permit": [
+      {
+        "place": "Tasmania",
+        "lat": -42,
+        "lon": 147,
+        "scale": "Island reference point"
+      }
+    ],
+    "https://www.bbc.co.uk/news/articles/c6rmgpn9yyzjo": [
+      {
+        "place": "River Thames, England",
+        "lat": 51.5,
+        "lon": -0.12,
+        "scale": "Broad river reference point"
+      }
+    ],
+    "https://www.theguardian.com/australia-news/2026/dec/09/csiro-gencost-report-renewable-energy-power-bills-explained": [
+      {
+        "place": "Australia",
+        "lat": -25,
+        "lon": 134,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.theguardian.com/world/2026/dec/08/mark-carney-liberals-canadian-byelections": [
+      {
+        "place": "Canada",
+        "lat": 56,
+        "lon": -106,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.bbc.co.uk/news/articles/c6rrgp5nd1xpo": [
+      {
+        "place": "India",
+        "lat": 22,
+        "lon": 79,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.theguardian.com/environment/2026/dec/08/el-nino-brings-warm-weather-us-east-coast": [
+      {
+        "place": "Eastern United States",
+        "lat": 37,
+        "lon": -78,
+        "scale": "Broad regional reference point"
+      }
+    ],
+    "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo": [
+      {
+        "place": "Australia",
+        "lat": -25,
+        "lon": 134,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.theguardian.com/environment/2026/dec/07/dow-chemical-cancer-causing-toxins-mississippi-river-louisiana": [
+      {
+        "place": "Lower Mississippi River, Louisiana",
+        "lat": 30.4,
+        "lon": -91,
+        "scale": "Broad river-region reference point"
+      }
+    ],
+    "https://www.bbc.co.uk/news/videos/cwx2e37m525lo": [
+      {
+        "place": "Wales",
+        "lat": 52.3,
+        "lon": -3.6,
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://www.theguardian.com/environment/2026/dec/06/wular-lake-kashmir-ecological-collapse-lotus-flowers-oxygen-starved-aoe": [
+      {
+        "place": "Wular Lake, Kashmir",
+        "lat": 34.35,
+        "lon": 74.59,
+        "scale": "Lake reference point"
+      }
+    ],
+    "https://news.un.org/feed/view/en/story/2026/12/1168932": [
+      {
+        "place": "Somalia",
+        "lat": 5,
+        "lon": 47,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://news.un.org/feed/view/en/story/2026/12/1168930": [
+      {
+        "place": "Gaza Strip",
+        "lat": 31.4,
+        "lon": 34.4,
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://www.bbc.co.uk/news/videos/c64gn3jd7gglo": [
+      {
+        "place": "West coast of Scotland",
+        "lat": 56.5,
+        "lon": -6,
+        "scale": "Broad coastal reference point"
+      }
+    ],
+    "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe": [
+      {
+        "place": "Kenya",
+        "lat": 0.5,
+        "lon": 38,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.bbc.co.uk/news/videos/cqdj1nlvzwepo": [
+      {
+        "place": "Northern Ireland",
+        "lat": 54.6,
+        "lon": -6.7,
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://news.un.org/feed/view/en/story/2026/12/1168928": [
+      {
+        "place": "Gaza Strip",
+        "lat": 31.4,
+        "lon": 34.4,
+        "scale": "Regional reference point"
+      },
+      {
+        "place": "West Bank",
+        "lat": 31.9,
+        "lon": 35.25,
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://www.theguardian.com/us-news/gallery/2026/dec/01/california-storm-rain-flooding-pictures": [
+      {
+        "place": "California",
+        "lat": 37,
+        "lon": -120,
+        "scale": "State reference point"
+      }
+    ],
+    "https://www.theguardian.com/global-development/2026/dec/01/israel-gaza-schools-children-btselem-human-rights-genocide": [
+      {
+        "place": "Gaza Strip",
+        "lat": 31.4,
+        "lon": 34.4,
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://www.theguardian.com/environment/2026/nov/30/pacific-hawaii-polynesia-micronesia-female-traditional-navigators-women-pwo": [
+      {
+        "place": "Hawaiian Islands",
+        "lat": 20.8,
+        "lon": -156.3,
+        "scale": "Island-group reference point"
+      }
+    ],
+    "https://www.theguardian.com/global-development/2026/nov/25/tin-cassiterite-brazil-amazon-illegal-mining-datacentres-evs": [
+      {
+        "place": "Brazilian Amazon",
+        "lat": -4,
+        "lon": -62,
+        "scale": "Broad regional reference point"
+      }
+    ],
+    "https://www.theguardian.com/global-development/2026/nov/23/falkland-islands-argentina-sea-lion-oil-environment-sovereignty-wildlife-pollution": [
+      {
+        "place": "Falkland Islands / Islas Malvinas",
+        "lat": -51.8,
+        "lon": -59,
+        "scale": "Island-group reference point"
+      }
+    ],
+    "https://www.theguardian.com/global-development/2026/nov/16/malawi-hunger-food-foraging-nyika-shire-river-crocodiles": [
+      {
+        "place": "Malawi",
+        "lat": -13.5,
+        "lon": 34,
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.theguardian.com/global-development/2026/nov/06/india-textile-recycling-industry-workers-factories-accidents-safety-amputations": [
+      {
+        "place": "India",
+        "lat": 22,
+        "lon": 79,
+        "scale": "Country reference point"
+      }
+    ]
+  },
+  "mentions": [
+    {
+      "place": "Hong Kong",
+      "lat": 22.32,
+      "lon": 114.17,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Hong Kong"
+      ]
+    },
+    {
+      "place": "Shanghai",
+      "lat": 31.23,
+      "lon": 121.47,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Shanghai"
+      ]
+    },
+    {
+      "place": "New Zealand",
+      "lat": -41,
+      "lon": 174,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "New Zealand"
+      ]
+    },
+    {
+      "place": "Australia",
+      "lat": -25,
+      "lon": 134,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Australia",
+        "Australian"
+      ]
+    },
+    {
+      "place": "Tasmania",
+      "lat": -42,
+      "lon": 147,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Tasmania",
+        "Tasmanian"
+      ]
+    },
+    {
+      "place": "China",
+      "lat": 35,
+      "lon": 104,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "China",
+        "Chinese"
+      ]
+    },
+    {
+      "place": "India",
+      "lat": 22,
+      "lon": 79,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "India",
+        "Indian"
+      ]
+    },
+    {
+      "place": "Indonesia",
+      "lat": -4,
+      "lon": 118,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Indonesia",
+        "Indonesian"
+      ]
+    },
+    {
+      "place": "Japan",
+      "lat": 36,
+      "lon": 138,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Japan",
+        "Japanese"
+      ]
+    },
+    {
+      "place": "Bangladesh",
+      "lat": 24,
+      "lon": 90,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Bangladesh",
+        "Bangladeshi"
+      ]
+    },
+    {
+      "place": "Pakistan",
+      "lat": 30,
+      "lon": 70,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Pakistan",
+        "Pakistani"
+      ]
+    },
+    {
+      "place": "Philippines",
+      "lat": 12,
+      "lon": 122,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Philippines",
+        "Philippine"
+      ]
+    },
+    {
+      "place": "South Korea",
+      "lat": 36.5,
+      "lon": 127.8,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "South Korea",
+        "South Korean"
+      ]
+    },
+    {
+      "place": "Thailand",
+      "lat": 15,
+      "lon": 101,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Thailand"
+      ]
+    },
+    {
+      "place": "Vietnam",
+      "lat": 16,
+      "lon": 106,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Vietnam"
+      ]
+    },
+    {
+      "place": "Nepal",
+      "lat": 28,
+      "lon": 84,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Nepal"
+      ]
+    },
+    {
+      "place": "Kenya",
+      "lat": 0.5,
+      "lon": 38,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Kenya",
+        "Kenyan"
+      ]
+    },
+    {
+      "place": "Ethiopia",
+      "lat": 9,
+      "lon": 40,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Ethiopia",
+        "Ethiopian"
+      ]
+    },
+    {
+      "place": "Sudan",
+      "lat": 15,
+      "lon": 30,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Sudan",
+        "Sudanese"
+      ]
+    },
+    {
+      "place": "Somalia",
+      "lat": 5,
+      "lon": 47,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Somalia",
+        "Somali"
+      ]
+    },
+    {
+      "place": "Cameroon",
+      "lat": 5,
+      "lon": 12,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Cameroon"
+      ]
+    },
+    {
+      "place": "Ghana",
+      "lat": 8,
+      "lon": -1,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Ghana",
+        "Ghanaian"
+      ]
+    },
+    {
+      "place": "Liberia",
+      "lat": 6.5,
+      "lon": -9.4,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Liberia"
+      ]
+    },
+    {
+      "place": "Malawi",
+      "lat": -13.5,
+      "lon": 34,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Malawi"
+      ]
+    },
+    {
+      "place": "South Africa",
+      "lat": -29,
+      "lon": 24,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "South Africa",
+        "South African"
+      ]
+    },
+    {
+      "place": "Nigeria",
+      "lat": 9,
+      "lon": 8,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Nigeria",
+        "Nigerian"
+      ]
+    },
+    {
+      "place": "Egypt",
+      "lat": 27,
+      "lon": 30,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Egypt",
+        "Egyptian"
+      ]
+    },
+    {
+      "place": "Morocco",
+      "lat": 32,
+      "lon": -6,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Morocco"
+      ]
+    },
+    {
+      "place": "Yemen",
+      "lat": 15.5,
+      "lon": 48,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Yemen"
+      ]
+    },
+    {
+      "place": "Gaza Strip",
+      "lat": 31.4,
+      "lon": 34.4,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Gaza"
+      ]
+    },
+    {
+      "place": "Iran",
+      "lat": 32,
+      "lon": 54,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Iran",
+        "Iranian"
+      ]
+    },
+    {
+      "place": "Iraq",
+      "lat": 33,
+      "lon": 44,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Iraq",
+        "Iraqi"
+      ]
+    },
+    {
+      "place": "Türkiye",
+      "lat": 39,
+      "lon": 35,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Türkiye",
+        "Turkey",
+        "Turkish"
+      ]
+    },
+    {
+      "place": "Saudi Arabia",
+      "lat": 24,
+      "lon": 45,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Saudi Arabia",
+        "Saudi"
+      ]
+    },
+    {
+      "place": "Israel",
+      "lat": 31.5,
+      "lon": 35,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Israel",
+        "Israeli"
+      ]
+    },
+    {
+      "place": "United Kingdom",
+      "lat": 54,
+      "lon": -2,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "United Kingdom",
+        "UK",
+        "Britain",
+        "British"
+      ]
+    },
+    {
+      "place": "Scotland",
+      "lat": 57,
+      "lon": -4.5,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Scotland",
+        "Scottish"
+      ]
+    },
+    {
+      "place": "Wales",
+      "lat": 52.3,
+      "lon": -3.6,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Wales",
+        "Welsh"
+      ]
+    },
+    {
+      "place": "Ireland",
+      "lat": 53,
+      "lon": -8,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Ireland",
+        "Irish"
+      ]
+    },
+    {
+      "place": "France",
+      "lat": 46.6,
+      "lon": 2.4,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "France",
+        "French"
+      ]
+    },
+    {
+      "place": "Spain",
+      "lat": 40,
+      "lon": -4,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Spain",
+        "Spanish"
+      ]
+    },
+    {
+      "place": "Italy",
+      "lat": 42.5,
+      "lon": 12.5,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Italy",
+        "Italian"
+      ]
+    },
+    {
+      "place": "Germany",
+      "lat": 51,
+      "lon": 10,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Germany",
+        "German"
+      ]
+    },
+    {
+      "place": "Norway",
+      "lat": 64,
+      "lon": 11,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Norway",
+        "Norwegian"
+      ]
+    },
+    {
+      "place": "Iceland",
+      "lat": 65,
+      "lon": -19,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Iceland",
+        "Icelandic"
+      ]
+    },
+    {
+      "place": "Greenland",
+      "lat": 72,
+      "lon": -42,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Greenland"
+      ]
+    },
+    {
+      "place": "Ukraine",
+      "lat": 49,
+      "lon": 31,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Ukraine",
+        "Ukrainian"
+      ]
+    },
+    {
+      "place": "Russia",
+      "lat": 60,
+      "lon": 95,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Russia",
+        "Russian"
+      ]
+    },
+    {
+      "place": "European Union",
+      "lat": 50,
+      "lon": 15,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "European Union",
+        "EU"
+      ]
+    },
+    {
+      "place": "Canada",
+      "lat": 56,
+      "lon": -106,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Canada",
+        "Canadian"
+      ]
+    },
+    {
+      "place": "United States",
+      "lat": 39,
+      "lon": -98,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "United States",
+        "USA",
+        "U.S."
+      ]
+    },
+    {
+      "place": "California",
+      "lat": 37,
+      "lon": -120,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "California",
+        "Californian"
+      ]
+    },
+    {
+      "place": "Alaska",
+      "lat": 64,
+      "lon": -150,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Alaska"
+      ]
+    },
+    {
+      "place": "Mexico",
+      "lat": 23,
+      "lon": -102,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Mexico",
+        "Mexican"
+      ]
+    },
+    {
+      "place": "Guatemala",
+      "lat": 15.5,
+      "lon": -90.3,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Guatemala"
+      ]
+    },
+    {
+      "place": "Nicaragua",
+      "lat": 13,
+      "lon": -85,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Nicaragua"
+      ]
+    },
+    {
+      "place": "Brazil",
+      "lat": -10,
+      "lon": -52,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Brazil",
+        "Brazilian"
+      ]
+    },
+    {
+      "place": "Peru",
+      "lat": -10,
+      "lon": -75,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Peru",
+        "Peruvian"
+      ]
+    },
+    {
+      "place": "Bolivia",
+      "lat": -17,
+      "lon": -65,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Bolivia",
+        "Bolivian"
+      ]
+    },
+    {
+      "place": "Argentina",
+      "lat": -34,
+      "lon": -64,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Argentina",
+        "Argentine"
+      ]
+    },
+    {
+      "place": "Chile",
+      "lat": -30,
+      "lon": -71,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Chile",
+        "Chilean"
+      ]
+    },
+    {
+      "place": "Amazon basin",
+      "lat": -4,
+      "lon": -62,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Amazon rainforest",
+        "Amazon basin"
+      ]
+    },
+    {
+      "place": "Mediterranean Sea",
+      "lat": 35,
+      "lon": 18,
+      "scale": "Headline-mentioned reference point; check the article for event location",
+      "names": [
+        "Mediterranean Sea"
+      ]
+    }
+  ]
+}
