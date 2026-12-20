@@ -8,3 +8,6 @@
 - Video library v1.5.0: 8 new indexed videos, 11 primary-slot replacements across six points; prior links retained as additional viewing. Topics: ESS niches, climate–biome patterns, biome exceptions, artificial selection; Geography ENSO and extreme climates. All 655 points now have at least one institutional or established-broadcaster resource, including supplements. 904 video records and 43 supplied runtimes. Full CSV audits regenerated.
 - Publisher/title/description screening, not full playback or transcript verification; lectures may need targeted chapters, and runtimes or access may vary. Existing lesson assets, data, news and overview videos unchanged.
 - Open geography/ or ess/ from the GitHub Pages deployment; deploy the full repository from main/root. No credentials or new services required. Existing school links can require sign-in.
+
+## v3.9.1 patch
+- Resolved a higher-specificity legacy menu font reset caught by CI; preserved heading-first Geography layout despite legacy lesson reorder. Re-run browser verification required.
