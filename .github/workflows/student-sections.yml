@@ -4,6 +4,11 @@ on:
     branches: [main]
     paths:
       - 'tools/lessons/student-sections*'
+      - 'tools/lessons/student-ease*'
+      - 'geography/index.html'
+      - 'ess/index.html'
+      - 'tools/study/progress*'
+      - 'index.html'
       - 'tools/lessons/learning*'
       - 'tools/lessons/syllabus-studio*'
       - 'tools/lessons/search*'

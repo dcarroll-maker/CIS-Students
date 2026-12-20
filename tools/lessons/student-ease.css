@@ -1,0 +1,18 @@
+/* v4.1.0: compact shared public student navigation. */
+.cis-ease-menu > [hidden]{display:none!important}
+.cis-ease-menu .cis-ease-heading{display:block!important;font:750 16px/1.35 system-ui,sans-serif!important;color:#316047!important;letter-spacing:0!important;text-transform:none!important;margin:9px 0 2px!important;padding:9px 10px 2px!important;border-top:1px solid #e8dfdf!important}
+.cis-ease-menu > a,.cis-ease-menu > button:not(.v80-launch),.cis-optional-tools > button{font:600 14px/1.35 system-ui,sans-serif!important;min-height:40px!important;padding:9px 12px!important;border-radius:6px!important;color:#702438!important;box-sizing:border-box;text-align:left!important;text-decoration:none!important;white-space:normal!important}
+.cis-ease-menu > a:hover,.cis-ease-menu > button:hover,.cis-optional-tools > button:hover,.cis-ease-menu > .active,.cis-ease-menu > [aria-current=page]{background:#f6edf0!important}
+.cis-ease-menu:not(.cis-advanced-open) > .cis-ease-secondary{display:none!important}
+.cis-more-toggle{border:1px solid #d5c4cc!important;background:#faf5f7!important;margin-top:8px!important;display:flex!important;justify-content:space-between!important;align-items:center!important}
+.cis-more-toggle::after{content:"＋";font-size:17px}.cis-more-toggle[aria-expanded=true]::after{content:"−"}
+.cis-optional-tools{display:grid;gap:3px}body > .cis-ease-original-launch{display:none!important}
+.cis-course-overview{padding:10px 16px!important;margin:8px 0 16px!important;border-left-width:3px!important}.cis-ease-overview > summary{font:700 15px/1.4 system-ui,sans-serif;cursor:pointer;color:#316047;padding:5px 0}.cis-ease-overview > p{margin:12px 0}.cis-course-overview .cis-primary-learning{display:none!important}
+.cis-mobile-course-menu{display:none!important}
+body:has(#cis-geography-course-menu) .sidebar{max-height:calc(100dvh - 26px);overflow:auto;scrollbar-width:thin}body:has(#cis-geography-course-menu) .hero{padding-block:20px!important}body:has(#cis-geography-course-menu) .hero-meta{display:none!important}
+@media(max-width:800px){body:has(#cis-geography-course-menu) .sidebar{max-height:none;overflow:visible;padding:8px!important}.cis-mobile-course-menu{display:flex!important;align-items:center;justify-content:space-between;width:100%;min-height:44px;background:white!important;border:1px solid #d5c4cc!important;color:#702438!important;padding:10px 12px!important;font:700 15px system-ui!important}.cis-mobile-course-menu::after{content:"☰"}.cis-mobile-course-menu[aria-expanded=true]::after{content:"×"}#cis-geography-course-menu:not(.cis-mobile-open){display:none!important}#cis-geography-course-menu.cis-mobile-open{display:grid!important;max-height:60dvh;overflow:auto;padding:5px 0}body:has(#cis-geography-course-menu) .sidebar > strong,body:has(#cis-geography-course-menu) .sidebar > .mini{display:none!important}.cis-ease-menu > a,.cis-ease-menu > button:not(.v80-launch),.cis-optional-tools > button{min-height:44px!important}}
+@media print{.cis-mobile-course-menu,.cis-more-toggle,.cis-optional-tools{display:none!important}}
+body>#ess87-launch.cis-ease-original-launch,body>#v86-launch.cis-ease-original-launch{display:none!important}
+
+#v75-app #cis-ess-course-menu.cis-ease-menu:not(.cis-advanced-open) > .cis-ease-secondary,#cis-geography-course-menu.cis-ease-menu:not(.cis-advanced-open) > .cis-ease-secondary{display:none!important}
+#v75-app #cis-ess-course-menu .cis-ease-heading,#cis-geography-course-menu .cis-ease-heading{display:block!important;color:#316047!important;font-size:16px!important}

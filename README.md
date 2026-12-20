@@ -4,6 +4,12 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Simplified public student experience v4.1.0 · 21 December 2026
+- Both course menus prioritise learning, study resources, evidence and examinations; secondary tools remain under More resources.
+- Mobile Geography course menu opens on demand; compact learning-section tabs and expandable course overview.
+- No individual CIS website accounts. Local progress and optional file exchange remain; private portal prompts removed from public student study and ESS legacy hosted submission.
+- [Release notes](STUDENT_EASE_V410_CHANGELOG.md).
+
 ## Connected learning v4.0.0 · 21 December 2026
 - [ESS syllabus practice and progress](tools/lessons/syllabus-studio.html?subject=ess) · [Geography syllabus practice and progress](tools/lessons/syllabus-studio.html?subject=geography)
 - Search indexes point-linked videos, glossary, syllabus practice and investigations. New 24 original short examination questions; source-linked data inquiry and CSV export.

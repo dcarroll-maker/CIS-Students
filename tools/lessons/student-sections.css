@@ -89,3 +89,6 @@ nav .cis-primary-learning a{min-height:44px;font-size:14px!important;padding:10p
 @media(min-width:950px){.cis-section-tabs,.cis-primary-learning{grid-template-columns:repeat(5,minmax(0,1fr))}}
 /* ESS has six primary sections; balance the layout without changing Geography. */
 @media(min-width:950px){.cis-primary-learning:has(#cis-ess-overview-videos),.cis-section-tabs:has([data-target="overview"]){grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* v4.1.0: compact persistent section navigation. */
+.cis-section-tabs{display:grid!important;grid-template-columns:repeat(auto-fit,minmax(140px,1fr))!important;gap:6px!important;margin:0 0 14px!important}.cis-section-tabs a{min-height:44px!important;padding:9px 10px!important;font:650 14px/1.35 system-ui,sans-serif!important;justify-content:center!important;align-items:center!important;text-align:center!important;border-radius:7px!important}.cis-section-tabs a small{display:none!important}.cis-section-page main>header,.cis-section-page .learning-hero,.cis-section-page .gloss-hero{padding:18px 22px!important}@media(max-width:680px){.cis-section-tabs{grid-template-columns:repeat(2,minmax(0,1fr))!important}.cis-section-page main{padding:12px!important}.cis-section-page main>header,.cis-section-page .learning-hero,.cis-section-page .gloss-hero{padding:14px!important}}
