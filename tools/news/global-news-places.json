@@ -891,7 +891,6 @@
       "scale": "Headline-mentioned reference point; check the article for event location",
       "names": [
         "Türkiye",
-        "Turkey",
         "Turkish"
       ]
     },
@@ -1192,6 +1191,1540 @@
       "names": [
         "Mediterranean Sea"
       ]
+    },
+    {
+      "place": "Sweden",
+      "lat": 62.17,
+      "lon": 14.9,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Sweden"
+      ]
+    },
+    {
+      "place": "Netherlands",
+      "lat": 52.08,
+      "lon": 5.48,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Netherlands"
+      ]
+    },
+    {
+      "place": "Cambodia",
+      "lat": 12.54,
+      "lon": 105.11,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Cambodia"
+      ]
+    },
+    {
+      "place": "Croatia",
+      "lat": 44.75,
+      "lon": 15.32,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Croatia"
+      ]
+    },
+    {
+      "place": "Myanmar",
+      "lat": 19.26,
+      "lon": 95.91,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Myanmar",
+        "Burma"
+      ]
+    },
+    {
+      "place": "United States of America",
+      "lat": 37.25,
+      "lon": -99.7,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "United States of America"
+      ]
+    },
+    {
+      "place": "Botswana",
+      "lat": -22.35,
+      "lon": 24.47,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Botswana"
+      ]
+    },
+    {
+      "place": "Ecuador",
+      "lat": -1.82,
+      "lon": -78.29,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Ecuador"
+      ]
+    },
+    {
+      "place": "Papua New Guinea",
+      "lat": -6.64,
+      "lon": 144.36,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Papua New Guinea"
+      ]
+    },
+    {
+      "place": "Panama",
+      "lat": 8.41,
+      "lon": -81.47,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Panama"
+      ]
+    },
+    {
+      "place": "Turks and Caicos Islands",
+      "lat": 21.81,
+      "lon": -71.76,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Turks and Caicos Islands"
+      ]
+    },
+    {
+      "place": "Belize",
+      "lat": 17.25,
+      "lon": -88.72,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Belize"
+      ]
+    },
+    {
+      "place": "Finland",
+      "lat": 64.94,
+      "lon": 27.42,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Finland"
+      ]
+    },
+    {
+      "place": "French Polynesia",
+      "lat": -17.65,
+      "lon": -149.48,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "French Polynesia"
+      ]
+    },
+    {
+      "place": "Seychelles",
+      "lat": -4.68,
+      "lon": 55.49,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Seychelles"
+      ]
+    },
+    {
+      "place": "Kiribati",
+      "lat": 1.87,
+      "lon": -157.38,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Kiribati"
+      ]
+    },
+    {
+      "place": "Marshall Islands",
+      "lat": 7.12,
+      "lon": 171.1,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Marshall Islands"
+      ]
+    },
+    {
+      "place": "Venezuela",
+      "lat": 6.39,
+      "lon": -65.4,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Venezuela"
+      ]
+    },
+    {
+      "place": "Honduras",
+      "lat": 14.52,
+      "lon": -87.22,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Honduras"
+      ]
+    },
+    {
+      "place": "British Virgin Islands",
+      "lat": 18.42,
+      "lon": -64.64,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "British Virgin Islands"
+      ]
+    },
+    {
+      "place": "Cuba",
+      "lat": 21.53,
+      "lon": -77.95,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Cuba"
+      ]
+    },
+    {
+      "place": "Bahamas",
+      "lat": 24.76,
+      "lon": -78.05,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Bahamas"
+      ]
+    },
+    {
+      "place": "Bermuda",
+      "lat": 32.32,
+      "lon": -64.73,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Bermuda"
+      ]
+    },
+    {
+      "place": "Greece",
+      "lat": 39.07,
+      "lon": 21.97,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Greece"
+      ]
+    },
+    {
+      "place": "Isle of Man",
+      "lat": 54.24,
+      "lon": -4.51,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Isle of Man"
+      ]
+    },
+    {
+      "place": "Faroe Islands",
+      "lat": 62.12,
+      "lon": -6.97,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Faroe Islands"
+      ]
+    },
+    {
+      "place": "Fiji",
+      "lat": -17.8,
+      "lon": 177.98,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Fiji"
+      ]
+    },
+    {
+      "place": "Cook Islands",
+      "lat": -21.22,
+      "lon": -159.79,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Cook Islands"
+      ]
+    },
+    {
+      "place": "Tuvalu",
+      "lat": -8.49,
+      "lon": 179.2,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Tuvalu"
+      ]
+    },
+    {
+      "place": "Maldives",
+      "lat": 4.21,
+      "lon": 73.54,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Maldives"
+      ]
+    },
+    {
+      "place": "Micronesia",
+      "lat": 6.88,
+      "lon": 158.25,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Micronesia"
+      ]
+    },
+    {
+      "place": "Tonga",
+      "lat": -21.16,
+      "lon": -175.28,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Tonga"
+      ]
+    },
+    {
+      "place": "Vanuatu",
+      "lat": -15.14,
+      "lon": 167.04,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Vanuatu"
+      ]
+    },
+    {
+      "place": "Bahrain",
+      "lat": 26.02,
+      "lon": 50.54,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Bahrain"
+      ]
+    },
+    {
+      "place": "Palau",
+      "lat": 7.55,
+      "lon": 134.58,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Palau"
+      ]
+    },
+    {
+      "place": "Macao",
+      "lat": 22.13,
+      "lon": 113.56,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Macao",
+        "Macau"
+      ]
+    },
+    {
+      "place": "DR Congo",
+      "lat": -4.01,
+      "lon": 22.49,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "DR Congo",
+        "Democratic Republic of the Congo",
+        "Democratic Republic of Congo",
+        "DRC"
+      ]
+    },
+    {
+      "place": "Oman",
+      "lat": 20.86,
+      "lon": 57.0,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Oman"
+      ]
+    },
+    {
+      "place": "Kazakhstan",
+      "lat": 48.01,
+      "lon": 66.32,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Kazakhstan"
+      ]
+    },
+    {
+      "place": "Lebanon",
+      "lat": 33.87,
+      "lon": 35.9,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Lebanon"
+      ]
+    },
+    {
+      "place": "Syria",
+      "lat": 34.86,
+      "lon": 38.55,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Syria"
+      ]
+    },
+    {
+      "place": "United Arab Emirates",
+      "lat": 24.35,
+      "lon": 55.14,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "United Arab Emirates"
+      ]
+    },
+    {
+      "place": "Estonia",
+      "lat": 58.59,
+      "lon": 25.49,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Estonia"
+      ]
+    },
+    {
+      "place": "Latvia",
+      "lat": 56.87,
+      "lon": 24.38,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Latvia"
+      ]
+    },
+    {
+      "place": "Lithuania",
+      "lat": 55.17,
+      "lon": 24.14,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Lithuania"
+      ]
+    },
+    {
+      "place": "North Macedonia",
+      "lat": 41.61,
+      "lon": 21.73,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "North Macedonia"
+      ]
+    },
+    {
+      "place": "Albania",
+      "lat": 41.15,
+      "lon": 20.01,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Albania"
+      ]
+    },
+    {
+      "place": "Azerbaijan",
+      "lat": 40.15,
+      "lon": 47.73,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Azerbaijan"
+      ]
+    },
+    {
+      "place": "Armenia",
+      "lat": 40.06,
+      "lon": 44.85,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Armenia"
+      ]
+    },
+    {
+      "place": "Sierra Leone",
+      "lat": 8.46,
+      "lon": -11.89,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Sierra Leone"
+      ]
+    },
+    {
+      "place": "Central African Republic",
+      "lat": 6.56,
+      "lon": 20.6,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Central African Republic"
+      ]
+    },
+    {
+      "place": "Djibouti",
+      "lat": 11.83,
+      "lon": 42.5,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Djibouti"
+      ]
+    },
+    {
+      "place": "Zambia",
+      "lat": -13.13,
+      "lon": 25.41,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Zambia"
+      ]
+    },
+    {
+      "place": "Austria",
+      "lat": 47.69,
+      "lon": 14.76,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Austria"
+      ]
+    },
+    {
+      "place": "Liechtenstein",
+      "lat": 47.16,
+      "lon": 9.53,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Liechtenstein"
+      ]
+    },
+    {
+      "place": "Benin",
+      "lat": 9.33,
+      "lon": 2.28,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Benin"
+      ]
+    },
+    {
+      "place": "Slovenia",
+      "lat": 46.16,
+      "lon": 14.62,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Slovenia"
+      ]
+    },
+    {
+      "place": "Hungary",
+      "lat": 47.16,
+      "lon": 19.12,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Hungary"
+      ]
+    },
+    {
+      "place": "San Marino",
+      "lat": 43.94,
+      "lon": 12.44,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "San Marino"
+      ]
+    },
+    {
+      "place": "Dominican Republic",
+      "lat": 18.78,
+      "lon": -70.13,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Dominican Republic"
+      ]
+    },
+    {
+      "place": "Haiti",
+      "lat": 18.98,
+      "lon": -72.28,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Haiti"
+      ]
+    },
+    {
+      "place": "Kuwait",
+      "lat": 29.32,
+      "lon": 47.42,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Kuwait"
+      ]
+    },
+    {
+      "place": "Andorra",
+      "lat": 42.54,
+      "lon": 1.56,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Andorra"
+      ]
+    },
+    {
+      "place": "Kosovo",
+      "lat": 42.59,
+      "lon": 20.9,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Kosovo"
+      ]
+    },
+    {
+      "place": "Rwanda",
+      "lat": -1.98,
+      "lon": 29.98,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Rwanda"
+      ]
+    },
+    {
+      "place": "Uganda",
+      "lat": 1.38,
+      "lon": 32.68,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Uganda"
+      ]
+    },
+    {
+      "place": "Serbia",
+      "lat": 44.2,
+      "lon": 21.0,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Serbia"
+      ]
+    },
+    {
+      "place": "Montenegro",
+      "lat": 42.7,
+      "lon": 19.29,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Montenegro"
+      ]
+    },
+    {
+      "place": "El Salvador",
+      "lat": 13.81,
+      "lon": -88.91,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "El Salvador"
+      ]
+    },
+    {
+      "place": "Belgium",
+      "lat": 50.5,
+      "lon": 4.84,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Belgium"
+      ]
+    },
+    {
+      "place": "Switzerland",
+      "lat": 46.81,
+      "lon": 8.43,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Switzerland"
+      ]
+    },
+    {
+      "place": "Bosnia and Herzegovina",
+      "lat": 43.9,
+      "lon": 17.96,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Bosnia and Herzegovina"
+      ]
+    },
+    {
+      "place": "Slovakia",
+      "lat": 48.67,
+      "lon": 19.63,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Slovakia"
+      ]
+    },
+    {
+      "place": "Czechia",
+      "lat": 49.79,
+      "lon": 15.51,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Czechia",
+        "Czech Republic"
+      ]
+    },
+    {
+      "place": "Bulgaria",
+      "lat": 42.72,
+      "lon": 25.18,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Bulgaria"
+      ]
+    },
+    {
+      "place": "Romania",
+      "lat": 45.95,
+      "lon": 24.26,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Romania"
+      ]
+    },
+    {
+      "place": "Moldova",
+      "lat": 46.99,
+      "lon": 28.81,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Moldova"
+      ]
+    },
+    {
+      "place": "Tanzania",
+      "lat": -6.34,
+      "lon": 34.21,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Tanzania"
+      ]
+    },
+    {
+      "place": "Burundi",
+      "lat": -3.38,
+      "lon": 29.92,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Burundi"
+      ]
+    },
+    {
+      "place": "South Sudan",
+      "lat": 7.87,
+      "lon": 29.11,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "South Sudan"
+      ]
+    },
+    {
+      "place": "Gabon",
+      "lat": -0.83,
+      "lon": 11.73,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Gabon"
+      ]
+    },
+    {
+      "place": "Côte d’Ivoire",
+      "lat": 7.54,
+      "lon": -5.7,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Côte d’Ivoire",
+        "Côte d'Ivoire",
+        "Ivory Coast"
+      ]
+    },
+    {
+      "place": "Gibraltar",
+      "lat": 36.13,
+      "lon": -5.35,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Gibraltar"
+      ]
+    },
+    {
+      "place": "Costa Rica",
+      "lat": 9.62,
+      "lon": -83.63,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Costa Rica"
+      ]
+    },
+    {
+      "place": "Colombia",
+      "lat": 4.11,
+      "lon": -72.58,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Colombia"
+      ]
+    },
+    {
+      "place": "Uzbekistan",
+      "lat": 41.37,
+      "lon": 63.39,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Uzbekistan"
+      ]
+    },
+    {
+      "place": "Afghanistan",
+      "lat": 33.89,
+      "lon": 65.2,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Afghanistan"
+      ]
+    },
+    {
+      "place": "Algeria",
+      "lat": 28.07,
+      "lon": 0.59,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Algeria"
+      ]
+    },
+    {
+      "place": "Mauritania",
+      "lat": 20.98,
+      "lon": -11.48,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Mauritania"
+      ]
+    },
+    {
+      "place": "Senegal",
+      "lat": 14.49,
+      "lon": -14.66,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Senegal"
+      ]
+    },
+    {
+      "place": "Guinea-Bissau",
+      "lat": 11.8,
+      "lon": -14.36,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Guinea-Bissau"
+      ]
+    },
+    {
+      "place": "Equatorial Guinea",
+      "lat": 1.62,
+      "lon": 10.48,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Equatorial Guinea"
+      ]
+    },
+    {
+      "place": "Namibia",
+      "lat": -22.96,
+      "lon": 17.23,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Namibia"
+      ]
+    },
+    {
+      "place": "Gambia",
+      "lat": 13.44,
+      "lon": -14.35,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Gambia"
+      ]
+    },
+    {
+      "place": "Togo",
+      "lat": 8.63,
+      "lon": 1.01,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Togo"
+      ]
+    },
+    {
+      "place": "Burkina Faso",
+      "lat": 12.24,
+      "lon": -1.21,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Burkina Faso"
+      ]
+    },
+    {
+      "place": "Mozambique",
+      "lat": -18.63,
+      "lon": 34.67,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Mozambique"
+      ]
+    },
+    {
+      "place": "Cyprus",
+      "lat": 34.91,
+      "lon": 32.99,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Cyprus"
+      ]
+    },
+    {
+      "place": "Qatar",
+      "lat": 25.35,
+      "lon": 51.14,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Qatar"
+      ]
+    },
+    {
+      "place": "Trinidad and Tobago",
+      "lat": 10.45,
+      "lon": -61.26,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Trinidad and Tobago"
+      ]
+    },
+    {
+      "place": "Grenada",
+      "lat": 12.14,
+      "lon": -61.67,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Grenada"
+      ]
+    },
+    {
+      "place": "Barbados",
+      "lat": 13.2,
+      "lon": -59.57,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Barbados"
+      ]
+    },
+    {
+      "place": "Saint Vincent and the Grenadines",
+      "lat": 13.23,
+      "lon": -61.2,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Saint Vincent and the Grenadines"
+      ]
+    },
+    {
+      "place": "Saint Lucia",
+      "lat": 13.94,
+      "lon": -60.97,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Saint Lucia"
+      ]
+    },
+    {
+      "place": "Dominica",
+      "lat": 15.43,
+      "lon": -61.35,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Dominica"
+      ]
+    },
+    {
+      "place": "Antigua and Barbuda",
+      "lat": 17.06,
+      "lon": -61.78,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Antigua and Barbuda"
+      ]
+    },
+    {
+      "place": "Anguilla",
+      "lat": 18.22,
+      "lon": -63.05,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Anguilla"
+      ]
+    },
+    {
+      "place": "Jamaica",
+      "lat": 18.13,
+      "lon": -77.18,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Jamaica"
+      ]
+    },
+    {
+      "place": "Mauritius",
+      "lat": -20.27,
+      "lon": 57.58,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Mauritius"
+      ]
+    },
+    {
+      "place": "Malta",
+      "lat": 35.9,
+      "lon": 14.4,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Malta"
+      ]
+    },
+    {
+      "place": "Singapore",
+      "lat": 1.37,
+      "lon": 103.83,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Singapore"
+      ]
+    },
+    {
+      "place": "Samoa",
+      "lat": -13.65,
+      "lon": -172.43,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Samoa"
+      ]
+    },
+    {
+      "place": "Nauru",
+      "lat": -0.52,
+      "lon": 166.94,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Nauru"
+      ]
+    },
+    {
+      "place": "Madagascar",
+      "lat": -18.73,
+      "lon": 46.73,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Madagascar"
+      ]
+    },
+    {
+      "place": "Eritrea",
+      "lat": 15.19,
+      "lon": 38.09,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Eritrea"
+      ]
+    },
+    {
+      "place": "Libya",
+      "lat": 26.33,
+      "lon": 17.23,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Libya"
+      ]
+    },
+    {
+      "place": "Cabo Verde",
+      "lat": 15.11,
+      "lon": -23.64,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Cabo Verde",
+        "Cape Verde"
+      ]
+    },
+    {
+      "place": "Malaysia",
+      "lat": 3.93,
+      "lon": 114.61,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Malaysia"
+      ]
+    },
+    {
+      "place": "Denmark",
+      "lat": 56.26,
+      "lon": 9.25,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Denmark"
+      ]
+    },
+    {
+      "place": "Tunisia",
+      "lat": 33.77,
+      "lon": 8.88,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Tunisia"
+      ]
+    },
+    {
+      "place": "North Korea",
+      "lat": 40.35,
+      "lon": 126.77,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "North Korea"
+      ]
+    },
+    {
+      "place": "Turkmenistan",
+      "lat": 38.97,
+      "lon": 59.01,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Turkmenistan"
+      ]
+    },
+    {
+      "place": "Angola",
+      "lat": -11.96,
+      "lon": 18.85,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Angola"
+      ]
+    },
+    {
+      "place": "Portugal",
+      "lat": 39.56,
+      "lon": -8.29,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Portugal"
+      ]
+    },
+    {
+      "place": "New Caledonia",
+      "lat": -21.25,
+      "lon": 165.25,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "New Caledonia"
+      ]
+    },
+    {
+      "place": "Guyana",
+      "lat": 4.88,
+      "lon": -58.95,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Guyana"
+      ]
+    },
+    {
+      "place": "Sri Lanka",
+      "lat": 7.87,
+      "lon": 80.67,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Sri Lanka"
+      ]
+    },
+    {
+      "place": "Curaçao",
+      "lat": 12.21,
+      "lon": -69.03,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Curaçao"
+      ]
+    },
+    {
+      "place": "Aruba",
+      "lat": 12.53,
+      "lon": -69.99,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Aruba"
+      ]
+    },
+    {
+      "place": "Taiwan",
+      "lat": 23.59,
+      "lon": 120.83,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Taiwan"
+      ]
+    },
+    {
+      "place": "US Virgin Islands",
+      "lat": 17.73,
+      "lon": -64.76,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "US Virgin Islands"
+      ]
+    },
+    {
+      "place": "St-Barthélemy",
+      "lat": 17.9,
+      "lon": -62.83,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "St-Barthélemy"
+      ]
+    },
+    {
+      "place": "Puerto Rico",
+      "lat": 18.22,
+      "lon": -66.4,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Puerto Rico"
+      ]
+    },
+    {
+      "place": "Cayman Islands",
+      "lat": 19.33,
+      "lon": -81.18,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Cayman Islands"
+      ]
+    },
+    {
+      "place": "Saint Helena",
+      "lat": -15.95,
+      "lon": -5.71,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Saint Helena"
+      ]
+    },
+    {
+      "place": "Comoros",
+      "lat": -11.64,
+      "lon": 43.32,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Comoros"
+      ]
+    },
+    {
+      "place": "São Tomé and Principe",
+      "lat": 0.18,
+      "lon": 6.59,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "São Tomé and Principe"
+      ]
+    },
+    {
+      "place": "Norfolk Island",
+      "lat": -29.03,
+      "lon": 167.96,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Norfolk Island"
+      ]
+    },
+    {
+      "place": "Solomon Islands",
+      "lat": -9.6,
+      "lon": 160.15,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Solomon Islands"
+      ]
+    },
+    {
+      "place": "Timor-Leste",
+      "lat": -8.87,
+      "lon": 125.77,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Timor-Leste",
+        "East Timor"
+      ]
+    },
+    {
+      "place": "Falkland Islands",
+      "lat": -51.79,
+      "lon": -58.6,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Falkland Islands",
+        "Islas Malvinas"
+      ]
+    },
+    {
+      "place": "Niue",
+      "lat": -19.05,
+      "lon": -169.86,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Niue"
+      ]
+    },
+    {
+      "place": "American Samoa",
+      "lat": -14.3,
+      "lon": -170.74,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "American Samoa"
+      ]
+    },
+    {
+      "place": "Guam",
+      "lat": 13.47,
+      "lon": 144.78,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Guam"
+      ]
+    },
+    {
+      "place": "Northern Mariana Islands",
+      "lat": 15.18,
+      "lon": 145.74,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Northern Mariana Islands"
+      ]
+    },
+    {
+      "place": "Uruguay",
+      "lat": -32.53,
+      "lon": -55.82,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Uruguay"
+      ]
+    },
+    {
+      "place": "Palestine",
+      "lat": 31.95,
+      "lon": 35.26,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Palestine",
+        "Palestinian territories"
+      ]
+    },
+    {
+      "place": "Bhutan",
+      "lat": 27.53,
+      "lon": 90.3,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Bhutan"
+      ]
+    },
+    {
+      "place": "Belarus",
+      "lat": 53.69,
+      "lon": 28.03,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Belarus"
+      ]
+    },
+    {
+      "place": "St-Martin",
+      "lat": 18.07,
+      "lon": -63.07,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "St-Martin"
+      ]
+    },
+    {
+      "place": "Sint Maarten",
+      "lat": 18.04,
+      "lon": -63.08,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Sint Maarten"
+      ]
+    },
+    {
+      "place": "Mongolia",
+      "lat": 46.84,
+      "lon": 105.41,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Mongolia"
+      ]
+    },
+    {
+      "place": "Luxembourg",
+      "lat": 49.8,
+      "lon": 6.08,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Luxembourg"
+      ]
+    },
+    {
+      "place": "Laos",
+      "lat": 18.21,
+      "lon": 104.68,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Laos"
+      ]
+    },
+    {
+      "place": "Kyrgyzstan",
+      "lat": 41.21,
+      "lon": 75.07,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Kyrgyzstan"
+      ]
+    },
+    {
+      "place": "Poland",
+      "lat": 51.93,
+      "lon": 19.16,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Poland"
+      ]
+    },
+    {
+      "place": "Tajikistan",
+      "lat": 38.85,
+      "lon": 70.93,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Tajikistan"
+      ]
+    },
+    {
+      "place": "Mali",
+      "lat": 17.49,
+      "lon": -0.75,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Mali"
+      ]
+    },
+    {
+      "place": "Zimbabwe",
+      "lat": -19.01,
+      "lon": 29.33,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Zimbabwe"
+      ]
+    },
+    {
+      "place": "Brunei",
+      "lat": 4.53,
+      "lon": 114.47,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Brunei"
+      ]
+    },
+    {
+      "place": "Monaco",
+      "lat": 43.73,
+      "lon": 7.4,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Monaco"
+      ]
+    },
+    {
+      "place": "Eswatini",
+      "lat": -26.61,
+      "lon": 31.45,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Eswatini"
+      ]
+    },
+    {
+      "place": "Suriname",
+      "lat": 3.95,
+      "lon": -56.14,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Suriname"
+      ]
+    },
+    {
+      "place": "Paraguay",
+      "lat": -23.44,
+      "lon": -58.48,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Paraguay"
+      ]
+    },
+    {
+      "place": "Lesotho",
+      "lat": -29.62,
+      "lon": 28.16,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Lesotho"
+      ]
+    },
+    {
+      "place": "Niger",
+      "lat": 17.55,
+      "lon": 9.88,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Niger"
+      ]
+    },
+    {
+      "place": "Western Sahara",
+      "lat": 24.25,
+      "lon": -12.58,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Western Sahara"
+      ]
+    },
+    {
+      "place": "Montserrat",
+      "lat": 16.76,
+      "lon": -62.19,
+      "scale": "Headline-mentioned country or territory reference; check the article for event location",
+      "names": [
+        "Montserrat"
+      ]
+    },
+    {
+      "place": "United States",
+      "lat": 39,
+      "lon": -98,
+      "scale": "Headline-mentioned country reference; check the article for event location",
+      "names": [
+        "US"
+      ],
+      "caseSensitive": true
     }
   ]
 }

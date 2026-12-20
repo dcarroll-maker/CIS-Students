@@ -2,10 +2,19 @@
 (function(root){
   const validPoint=p=>p&&typeof p.place==="string"&&p.place.trim()&&Number.isFinite(p.lat)&&Math.abs(p.lat)<=85&&Number.isFinite(p.lon)&&Math.abs(p.lon)<=180&&typeof p.scale==="string";
   const key=s=>String(s||"").trim().toLowerCase();
+  const mentionCache=new WeakMap();
   function mentioned(title,registry){
     const text=String(title||"");
     const escape=s=>s.replace(/[.*+?^${}()|[\]\\]/g,"\\$&");
-    return (registry?.mentions||[]).filter(validPoint).filter(p=>(p.names||[]).some(name=>new RegExp("(^|[^\\p{L}\\p{N}])"+escape(name)+"(?=$|[^\\p{L}\\p{N}])","iu").test(text))).map(p=>({...p,precision:"headline"}));
+    if(!registry||typeof registry!=="object")return [];
+    if(!mentionCache.has(registry))mentionCache.set(registry,(registry.mentions||[]).filter(validPoint).flatMap(p=>(p.names||[]).map(name=>({p,re:new RegExp("(^|[^\\p{L}\\p{N}])("+escape(name)+")(?=$|[^\\p{L}\\p{N}])",p.caseSensitive?"gu":"giu")}))));
+    const matches=[];
+    for(const {p,re} of mentionCache.get(registry)){re.lastIndex=0;for(const m of text.matchAll(re)){const begin=m.index+m[1].length;matches.push({p,begin,end:begin+m[2].length})}}
+    // Prefer the longest name at overlapping text positions (e.g. South Sudan, not Sudan).
+    matches.sort((a,b)=>(b.end-b.begin)-(a.end-a.begin)||a.begin-b.begin);
+    const chosen=[];
+    for(const m of matches)if(!chosen.some(x=>m.begin<x.end&&m.end>x.begin))chosen.push(m);
+    return [...new Map(chosen.map(m=>[m.p.place,m.p])).values()].map(p=>({...p,precision:"headline"}));
   }
   function locate(articles,checked,registry){
     const checkedBy=new Map((checked||[]).filter(validPoint).filter(p=>p.url).map(p=>[p.url,p]));

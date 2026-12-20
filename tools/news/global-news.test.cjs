@@ -45,3 +45,5 @@ test("future headline tagging is conservative and labelled, not a verified incid
  assert.deepEqual(C.mentioned("A French press coffee story", {mentions:[]}),[]);
  assert.equal(C.locate([{...a,curated:true,place:"Global"}],[],registry).points.length,0);
 });
+
+test("overlapping names do not add a misleading smaller location",()=>{const r=C.mentioned("South Sudan and Papua New Guinea",registry);assert(r.some(p=>p.place==="South Sudan"));assert(!r.some(p=>p.place==="Sudan"));assert(r.some(p=>p.place==="Papua New Guinea"));assert(!C.mentioned("Help us understand climate",registry).some(p=>p.place==="United States"));assert(C.mentioned("US climate policy",registry).some(p=>p.place==="United States"));});

@@ -8,7 +8,7 @@ https://www.naturalearthdata.com/about/terms-of-use/
 The QGIS layer is generalised from administrative geometry; it includes
 QGIS's published modifications to the source geometry. For this educational map
 it was exported with OGR, simplified at 0.3 degrees, and rounded to two decimal
-places with only the name property retained. Boundaries are for orientation
+places with only the name property retained. Non-polygon remnants from simplification were removed. All 240 polygon features were retained. Broad reference points for additional unambiguous administrative names are derived from geometry surface points, not specific event sites. Boundaries are for orientation
 only; they are not statements about sovereignty or legal status.
 
 The local Leaflet 1.9.4 distribution comes from the official package via unpkg; its

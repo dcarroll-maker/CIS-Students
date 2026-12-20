@@ -104,7 +104,7 @@ async function startMap(){
  $("gnMapStatus").textContent="Loading the world basemap…";
  try{
   if(!window.L?.map)throw Error("Mapping library unavailable");
-  const geography=await get("world-countries.geojson");
+  const geography=await get("world-countries.geojson?v=3.2.2");
   if(geography.type!=="FeatureCollection"||!geography.features?.length)throw Error("Geography unavailable");
   $("gnGrid").hidden=true;$("gnMap").hidden=false;
   map=L.map($("gnMap"),{minZoom:0,maxZoom:8,zoomSnap:.25,zoomDelta:.75,scrollWheelZoom:false,worldCopyJump:false,maxBounds:[[-85,-180],[85,180]],maxBoundsViscosity:1,preferCanvas:true});
@@ -135,7 +135,7 @@ window.CISGlobalNews={render(next){state=next;update()}};
 $("gnReset").onclick=resetMap;$("gnRetry").onclick=startMap;$("gnStyle").onchange=mapStyle;
 for(const [theme,color] of Object.entries(colors)){const n=el("span",theme),dot=el("i");dot.style.setProperty("--pin",color);n.prepend(dot);$("gnLegend").append(n)}
 const get=async path=>{const r=await fetch(path,{signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error(path);return r.json()};
-Promise.allSettled([get("news-locations.json"),get("global-news-places.json")]).then(([a,b])=>{
+Promise.allSettled([get("news-locations.json"),get("global-news-places.json?v=3.2.2")]).then(([a,b])=>{
  if(a.status==="fulfilled")checked=a.value.locations||[];
  if(b.status==="fulfilled")registry=b.value;
  if(a.status!=="fulfilled"||b.status!=="fulfilled")$("gnDataStatus").textContent="Some location data could not be loaded. Remaining stories are still available below.";
