@@ -29,7 +29,7 @@ for(const subject of ["geography","ess"]){
  const reader=library.locator("[data-cn-reader]");await reader.getByRole("heading",{name:first.title,exact:true}).waitFor();
  const actual=await reader.locator(":scope > p").allTextContents();assert.deepEqual(actual,manifest.sections.notes.split(/\n\s*\n/).filter(x=>x.trim()));
  const download=page.waitForEvent("download");await reader.getByRole("button",{name:"Download notes (.txt)"}).click();const file=await download;assert.equal(file.suggestedFilename(),first.id+"-notes.txt");
- await page.locator(selector).filter({hasText:subject==="ess"?/^Shared SL\/HL lessons$/:/^Lessons$/}).click();assert.equal(await page.locator("#cis-notes-root").count(),0);
+ await page.locator(selector).filter({hasText:subject==="ess"?/^Shared SL\/HL lessons$/:/^Class lessons$/}).click();assert.equal(await page.locator("#cis-notes-root").count(),0);
  await page.goto(base+subject+"/?section=notes",{waitUntil:"domcontentloaded"});await page.locator("#cis-notes-root article.cn-card").first().waitFor({state:"visible"});
  // A new approved lesson is recognised from the existing planner catalogue without a second notes index.
  const extra={...first,id:"notes-test-fixture",title:"Synthetic new notes fixture"};

@@ -4,7 +4,7 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
-## Simplified public student experience v4.1.0 · 21 December 2026
+## Simplified public student experience v4.1.1 · 21 December 2026
 - Both course menus prioritise learning, study resources, evidence and examinations; secondary tools remain under More resources.
 - Mobile Geography course menu opens on demand; compact learning-section tabs and expandable course overview.
 - No individual CIS website accounts. Local progress and optional file exchange remain; private portal prompts removed from public student study and ESS legacy hosted submission.

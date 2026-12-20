@@ -16,3 +16,5 @@ body>#ess87-launch.cis-ease-original-launch,body>#v86-launch.cis-ease-original-l
 
 #v75-app #cis-ess-course-menu.cis-ease-menu:not(.cis-advanced-open) > .cis-ease-secondary,#cis-geography-course-menu.cis-ease-menu:not(.cis-advanced-open) > .cis-ease-secondary{display:none!important}
 #v75-app #cis-ess-course-menu .cis-ease-heading,#cis-geography-course-menu .cis-ease-heading{display:block!important;color:#316047!important;font-size:16px!important}
+
+#v75-app #cis-ess-course-menu > .cis-close-ess{display:none!important}#v75-app.v75-menu-open #cis-ess-course-menu > .cis-close-ess{display:block!important;position:sticky;top:0;z-index:4;background:white!important;border:1px solid #d5c4cc!important;min-height:44px!important;margin-bottom:6px!important}

@@ -8,3 +8,6 @@
 - Updated browser tests for current navigation, disclosure and mobile use, and stale case-study selector. Local browser executable unavailable; GitHub Actions provides browser validation.
 
 Static checks: inline scripts in both course pages parse; Geography's embedded published lesson payload is unchanged; all 17 root-hub resource links retained; hosted student-submit API calls and progress portal links removed.
+
+## v4.1.1 follow-up
+The first CI run passed glossary, study tools and news checks, but identified mobile ESS menu-close interception and two outdated test locators. Added a mobile sidebar close button with keyboard focus restored to the menu toggle; updated the affected tests. Browser re-run pending.
