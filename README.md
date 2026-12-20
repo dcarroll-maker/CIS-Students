@@ -23,10 +23,10 @@ Existing lesson and data assets are retained. The public case library includes o
 - [ESS Video Library](tools/lessons/videos.html?subject=ess) — 481 numbered understandings including the HL lenses.
 - [Release notes, research limitations and deployment instructions](VIDEO_QUALITY_REVIEW_CHANGELOG.md).
 
-## Global News Explorer v3.2.2 · 20 December 2026
+## Global News Explorer v3.7.0 · 20 December 2026
 - [Geography Global News](tools/news/?subject=geography) · [ESS Global News](tools/news/?subject=ess)
-- Map-first shared news section with clickable markers, clustered stories, subject/syllabus/source/date filters and original source links.
-- [Release notes, test results and limitations](GLOBAL_NEWS_CHANGELOG.md). Existing article archive, reading lists, classroom studio, case-study library and student resources are retained.
+- Map-first shared news section with clickable markers, 26 new curated stories, geographic windows, live theme counts, story comparison, student notes exports, and original source links.
+- [v3.7.0 release notes, tests and limitations](GLOBAL_NEWS_ATLAS_CHANGELOG.md) · [Earlier map release notes](GLOBAL_NEWS_CHANGELOG.md). Existing article archive, reading lists, classroom studio, case-study library and student resources are retained.
 
 ## Video publisher review v3.3.0 · 20 December 2026
 - Both subject video libraries retain complete syllabus-point coverage, now with publisher categories, a source-quality filter and additional viewing.
@@ -35,3 +35,4 @@ Existing lesson and data assets are retained. The public case library includes o
 ## ESS Syllabus Overview Videos v3.4.0 · 20 December 2026
 - [Syllabus Overview Videos](tools/lessons/ess-overview-videos.html?subject=ess) — exclusively Mr Kremer, current syllabus, thumbnail cards and HL chapters.
 - [Release notes and verification](ESS_OVERVIEW_VIDEOS_CHANGELOG.md).
+

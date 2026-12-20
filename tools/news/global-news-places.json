@@ -573,6 +573,238 @@
         "lon": 79,
         "scale": "Country reference point"
       }
+    ],
+    "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/": [
+      {
+        "lat": 36.99,
+        "lon": -109.04,
+        "place": "Four Corners",
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://www.reuters.com/business/retail-consumer/los-angeles-container-port-set-break-volume-record-after-us-china-trade-truce-2026-12-18/": [
+      {
+        "lat": 33.74,
+        "lon": -118.27,
+        "place": "Port of Los Angeles",
+        "scale": "Port reference point"
+      }
+    ],
+    "https://apnews.com/article/34e0fecbf9b31946d986abba42e3f427": [
+      {
+        "lat": 36.2,
+        "lon": 138.25,
+        "place": "Japan",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://news.mongabay.com/2026/10/bangladeshs-climate-migrants-are-arriving-in-cities-unprepared-to-protect-them/": [
+      {
+        "lat": 22.8,
+        "lon": 89.55,
+        "place": "Southwest Bangladesh",
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/": [
+      {
+        "lat": -8,
+        "lon": -55,
+        "place": "Brazilian Amazon",
+        "scale": "Regional reference point"
+      },
+      {
+        "lat": -2,
+        "lon": 117,
+        "place": "Indonesia",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://climatepromise.undp.org/news-and-stories/closing-data-gaps-can-help-pacific-islands-adapt-sea-level-rise": [
+      {
+        "lat": -21.23,
+        "lon": -159.78,
+        "place": "Cook Islands",
+        "scale": "Island reference point"
+      },
+      {
+        "lat": -8.52,
+        "lon": 179.2,
+        "place": "Tuvalu",
+        "scale": "Country reference point"
+      },
+      {
+        "lat": 1.87,
+        "lon": -157.4,
+        "place": "Kiribati",
+        "scale": "Island reference point"
+      }
+    ],
+    "https://www.gbrmpa.gov.au/learn/reef-health/reef-health-updates": [
+      {
+        "lat": -18.3,
+        "lon": 147.5,
+        "place": "Great Barrier Reef",
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/": [
+      {
+        "lat": 34.05,
+        "lon": -118.24,
+        "place": "Southern California",
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://www.gov.uk/government/news/south-africas-energy-transition-gains-momentum-with-us736-billion-allocation": [
+      {
+        "lat": -29,
+        "lon": 24,
+        "place": "South Africa",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.pna.gov.ph/article/p1-b-funding-supports-50-flood-mapping-data-projects-vs-heavy-rains-drought": [
+      {
+        "lat": 14.6,
+        "lon": 120.98,
+        "place": "Manila (national programme reference)",
+        "scale": "City reference point"
+      }
+    ],
+    "https://www.carbonbrief.org/daily-briefing-monthly-heat-record-smashed-eu-carbon-deal-rosebank-delay": [
+      {
+        "lat": 50.85,
+        "lon": 4.35,
+        "place": "Brussels (EU policy reference)",
+        "scale": "City reference point"
+      }
+    ],
+    "https://news.mongabay.com/2026/12/indonesias-latest-fire-crackdown-raises-questions-over-corporate-accountability/": [
+      {
+        "lat": -2,
+        "lon": 117,
+        "place": "Indonesia",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/": [
+      {
+        "lat": -3,
+        "lon": 104.7,
+        "place": "Sumatra",
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/": [
+      {
+        "lat": 24.78,
+        "lon": 141.32,
+        "place": "Iwo Jima",
+        "scale": "Island reference point"
+      }
+    ],
+    "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/amp/": [
+      {
+        "lat": 0.4,
+        "lon": 114.1,
+        "place": "Indonesian Borneo",
+        "scale": "Regional reference point"
+      },
+      {
+        "lat": 39,
+        "lon": -98,
+        "place": "United States",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://documents.worldbank.org/pt/publication/documents-reports/documentdetail/099121626143535027": [
+      {
+        "lat": 9.3,
+        "lon": 2.6,
+        "place": "Benin",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz": [
+      {
+        "lat": 39,
+        "lon": -98,
+        "place": "United States",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.fao.org/giews/countrybrief/country.jsp?code=MWI": [
+      {
+        "lat": -13.2,
+        "lon": 34,
+        "place": "Malawi",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634": [
+      {
+        "lat": 18.1,
+        "lon": 79.1,
+        "place": "Telangana",
+        "scale": "Regional reference point"
+      }
+    ],
+    "https://science.nasa.gov/earth/earth-observatory/floodwaters-overwhelm-thailand/": [
+      {
+        "lat": 15.87,
+        "lon": 100.99,
+        "place": "Thailand",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://apnews.com/article/6b94dc5eaf70905c5fc25189f4b21ad8": [
+      {
+        "lat": 43.77,
+        "lon": 11.25,
+        "place": "Florence",
+        "scale": "City reference point"
+      }
+    ],
+    "https://dialogue.earth/en/justice/qa-were-witnessing-new-frontiers-of-neocolonial-extractivism-manifesting/": [
+      {
+        "lat": 15.2,
+        "lon": 120.6,
+        "place": "Philippines",
+        "scale": "Country reference point"
+      }
+    ],
+    "https://www.info.gov.hk/gia/general/202612/02/P2026113000453.htm": [
+      {
+        "lat": 22.29,
+        "lon": 113.94,
+        "place": "Tung Chung (programme launch reference)",
+        "scale": "District reference point"
+      }
+    ],
+    "https://www.info.gov.hk/gia/general/202608/18/P2026081800255p.htm": [
+      {
+        "lat": 22.32,
+        "lon": 114.17,
+        "place": "Hong Kong",
+        "scale": "Territory reference point"
+      }
+    ],
+    "https://www.info.gov.hk/gia/wr/202612/04/P2026120400031.htm": [
+      {
+        "lat": 22.3,
+        "lon": 114.17,
+        "place": "Hong Kong Observatory area",
+        "scale": "City reference point"
+      }
+    ],
+    "https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-12/area-covered-water-brazils-biomes-shrinks-46-october": [
+      {
+        "lat": -10,
+        "lon": -55,
+        "place": "Brazil",
+        "scale": "Country reference point"
+      }
     ]
   },
   "mentions": [

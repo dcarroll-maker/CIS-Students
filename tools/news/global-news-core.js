@@ -49,6 +49,11 @@
     if(["e-8","g-g","g-pop","g-e"].includes(x))return "People and places";
     return "Risk and society";
   }
-  const api={validPoint,locate,cluster,uniqueArticles,theme,mentioned};
+  // Geographic windows, deliberately overlapping at continental margins.
+  const windows={hk:[12,33,96,129],asia:[-12,80,40,180],europe:[34,83,-26,45],africa:[-38,38,-27,55],north:[5,83,-170,-50],south:[-60,15,-90,-30],pacific:[-60,25,110,-115]};
+  function within(p,region){if(!region||!windows[region])return true;const [s,n,w,e]=windows[region];return p.lat>=s&&p.lat<=n&&(w<=e?p.lon>=w&&p.lon<=e:p.lon>=w||p.lon<=e)}
+  function distance(a,b){if(!validPoint(a)||!validPoint(b))return null;const rad=Math.PI/180,dlat=(b.lat-a.lat)*rad,dlon=(b.lon-a.lon)*rad,h=Math.sin(dlat/2)**2+Math.cos(a.lat*rad)*Math.cos(b.lat*rad)*Math.sin(dlon/2)**2;return Math.round(6371*2*Math.asin(Math.sqrt(Math.min(1,h))))}
+  const api={windows,within,distance,validPoint,locate,cluster,uniqueArticles,theme,mentioned};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.CISGlobalNewsCore=api;
 })(typeof globalThis!=="undefined"?globalThis:this);
+

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-20",
   "articles": [
     {
       "source": "The Guardian",
@@ -1009,6 +1009,650 @@
       ],
       "summary": "Compare planting targets with evidence of ecosystem recovery and consider how community participation affects outcomes.",
       "curated": true
+    },
+    {
+      "source": "NASA Earth Observatory",
+      "date": "2026-12-10",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
+      "title": "Groundwater and rainfall in the US Four Corners",
+      "place": "Four Corners, United States",
+      "topics": [
+        "g-a",
+        "g-climate",
+        "e-4",
+        "e-6"
+      ],
+      "keywords": [
+        "groundwater",
+        "and",
+        "rainfall",
+        "in",
+        "the",
+        "us",
+        "four",
+        "corners"
+      ],
+      "summary": "Compare changes in water storage with rainfall patterns. How might satellite observations distinguish short-term recovery from long-term water stress?",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Reuters",
+      "date": "2026-12-18",
+      "url": "https://www.reuters.com/business/retail-consumer/los-angeles-container-port-set-break-volume-record-after-us-china-trade-truce-2026-12-18/",
+      "title": "Los Angeles port volumes and trade policy",
+      "place": "Los Angeles, United States",
+      "topics": [
+        "g-power",
+        "g-risk",
+        "g-b",
+        "g-res"
+      ],
+      "keywords": [
+        "los",
+        "angeles",
+        "port",
+        "volumes",
+        "and",
+        "trade",
+        "policy"
+      ],
+      "summary": "Trace the connection between tariff policy and port throughput. Which data would distinguish a temporary surge from a structural change?",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Associated Press",
+      "date": "2026-09-16",
+      "url": "https://apnews.com/article/34e0fecbf9b31946d986abba42e3f427",
+      "title": "Japan’s growing centenarian population",
+      "place": "Japan",
+      "topics": [
+        "g-pop",
+        "e-8",
+        "g-dev"
+      ],
+      "keywords": [
+        "japan’s",
+        "growing",
+        "centenarian",
+        "population"
+      ],
+      "summary": "Explain how population ageing changes the demand for services. Compare national averages with regional demographic patterns.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Mongabay",
+      "date": "2026-10-23",
+      "url": "https://news.mongabay.com/2026/10/bangladeshs-climate-migrants-are-arriving-in-cities-unprepared-to-protect-them/",
+      "title": "Climate migration and urban vulnerability in Bangladesh",
+      "place": "Bangladesh",
+      "topics": [
+        "g-pop",
+        "g-g",
+        "g-climate",
+        "e-8",
+        "e-eth",
+        "e-6"
+      ],
+      "keywords": [
+        "climate",
+        "migration",
+        "and",
+        "urban",
+        "vulnerability",
+        "in",
+        "bangladesh"
+      ],
+      "summary": "Connect rural environmental pressures to urban settlement and services. Identify one feedback between migration and vulnerability.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Mongabay",
+      "date": "2026-12-17",
+      "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
+      "title": "Rainforest change in 2026",
+      "place": "Brazil, Indonesia",
+      "topics": [
+        "e-3",
+        "e-5",
+        "e-2",
+        "g-res",
+        "g-climate"
+      ],
+      "keywords": [
+        "rainforest",
+        "change",
+        "in",
+        "2026"
+      ],
+      "summary": "Compare drivers of forest change in Brazil and Indonesia. Look for differences in the evidence and scale of analysis.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "UNDP",
+      "date": "2026-09-21",
+      "url": "https://climatepromise.undp.org/news-and-stories/closing-data-gaps-can-help-pacific-islands-adapt-sea-level-rise",
+      "title": "Mapping sea-level risk in Pacific island states",
+      "place": "Pacific islands",
+      "topics": [
+        "g-climate",
+        "g-b",
+        "g-risk",
+        "e-6",
+        "e-4"
+      ],
+      "keywords": [
+        "mapping",
+        "sea-level",
+        "risk",
+        "in",
+        "pacific",
+        "island",
+        "states"
+      ],
+      "summary": "Consider how elevation data influence adaptation decisions. Why are spatial data gaps especially consequential on low-lying islands?",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Reef Authority",
+      "date": "2026-12-17",
+      "url": "https://www.gbrmpa.gov.au/learn/reef-health/reef-health-updates",
+      "title": "Great Barrier Reef health monitoring",
+      "place": "Great Barrier Reef, Australia",
+      "topics": [
+        "e-2",
+        "e-3",
+        "e-4",
+        "e-6",
+        "g-b",
+        "g-climate"
+      ],
+      "keywords": [
+        "great",
+        "barrier",
+        "reef",
+        "health",
+        "monitoring"
+      ],
+      "summary": "Use the rolling monitoring updates to separate observation from inference. Compare heat stress, water quality and ecological resilience; check the current update date.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "NASA Earth Observatory",
+      "date": "2026-12-04",
+      "url": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "title": "Southern California storm and rainfall patterns",
+      "place": "Southern California, United States",
+      "topics": [
+        "g-a",
+        "g-climate",
+        "g-risk",
+        "e-4",
+        "e-6"
+      ],
+      "keywords": [
+        "southern",
+        "california",
+        "storm",
+        "and",
+        "rainfall",
+        "patterns"
+      ],
+      "summary": "Identify the spatial pattern of rainfall and explain why flooding risk varies with land cover and relief.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "UK Government",
+      "date": "2026-12-07",
+      "url": "https://www.gov.uk/government/news/south-africas-energy-transition-gains-momentum-with-us736-billion-allocation",
+      "title": "Financing the energy transition in South Africa",
+      "place": "South Africa",
+      "topics": [
+        "g-res",
+        "g-power",
+        "e-7",
+        "e-econ",
+        "e-6",
+        "e-eth"
+      ],
+      "keywords": [
+        "financing",
+        "the",
+        "energy",
+        "transition",
+        "in",
+        "south",
+        "africa"
+      ],
+      "summary": "Evaluate the trade-offs between energy security, emissions reduction and jobs. This is an institutional statement; corroborate its claims independently.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Philippine News Agency",
+      "date": "2026-12-18",
+      "url": "https://www.pna.gov.ph/article/p1-b-funding-supports-50-flood-mapping-data-projects-vs-heavy-rains-drought",
+      "title": "Flood and drought mapping investment in the Philippines",
+      "place": "Philippines",
+      "topics": [
+        "g-a",
+        "g-g",
+        "g-risk",
+        "e-4",
+        "e-8"
+      ],
+      "keywords": [
+        "flood",
+        "and",
+        "drought",
+        "mapping",
+        "investment",
+        "in",
+        "the",
+        "philippines"
+      ],
+      "summary": "Explain how hazard maps can inform land-use planning. Compare exposure, vulnerability and data resolution; this is state news agency reporting.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Carbon Brief",
+      "date": "2026-12-03",
+      "url": "https://www.carbonbrief.org/daily-briefing-monthly-heat-record-smashed-eu-carbon-deal-rosebank-delay",
+      "title": "EU carbon policy and temperature records",
+      "place": "European Union",
+      "topics": [
+        "e-law",
+        "e-econ",
+        "e-6",
+        "g-climate",
+        "g-power"
+      ],
+      "keywords": [
+        "eu",
+        "carbon",
+        "policy",
+        "and",
+        "temperature",
+        "records"
+      ],
+      "summary": "Use this news briefing to compare the scale of climate observations with the scale of regulatory action. Follow original sources before citing.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Mongabay",
+      "date": "2026-12-03",
+      "url": "https://news.mongabay.com/2026/12/indonesias-latest-fire-crackdown-raises-questions-over-corporate-accountability/",
+      "title": "Corporate accountability for fires in Indonesia",
+      "place": "Indonesia",
+      "topics": [
+        "e-law",
+        "e-eth",
+        "e-5",
+        "e-6",
+        "g-risk",
+        "g-res"
+      ],
+      "keywords": [
+        "corporate",
+        "accountability",
+        "for",
+        "fires",
+        "in",
+        "indonesia"
+      ],
+      "summary": "Identify the actors responsible for land management and the incentives driving their choices. Compare enforcement with prevention.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Mongabay",
+      "date": "2026-12-18",
+      "url": "https://news.mongabay.com/2026/12/indonesian-residents-win-landmark-supreme-court-ruling-over-haze-causing-fires/",
+      "title": "Indonesian haze litigation and environmental rights",
+      "place": "Indonesia",
+      "topics": [
+        "e-law",
+        "e-eth",
+        "e-6",
+        "e-5",
+        "g-risk"
+      ],
+      "keywords": [
+        "indonesian",
+        "haze",
+        "litigation",
+        "and",
+        "environmental",
+        "rights"
+      ],
+      "summary": "Trace the environmental impacts of land fires and consider who bears their costs. Evaluate the role and limits of litigation.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "NASA Earth Observatory",
+      "date": "2026-11-24",
+      "url": "https://science.nasa.gov/earth/earth-observatory/eruption-extends-iwo-jimas-beach/",
+      "title": "Volcanic activity reshapes Iwo Jima’s coastline",
+      "place": "Iwo Jima, Japan",
+      "topics": [
+        "g-d",
+        "g-b",
+        "e-2"
+      ],
+      "keywords": [
+        "volcanic",
+        "activity",
+        "reshapes",
+        "iwo",
+        "jima’s",
+        "coastline"
+      ],
+      "summary": "Use imagery to describe physical landscape change. Consider how scale and observation dates affect interpretation.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Mongabay",
+      "date": "2026-12-14",
+      "url": "https://news.mongabay.com/2026/12/americas-rv-industry-linked-to-deforestation-in-indonesian-borneo-investigation-finds/amp/",
+      "title": "Borneo timber and US supply chains",
+      "place": "Indonesia, United States",
+      "topics": [
+        "g-power",
+        "g-res",
+        "g-risk",
+        "e-3",
+        "e-5",
+        "e-7",
+        "e-law"
+      ],
+      "keywords": [
+        "borneo",
+        "timber",
+        "and",
+        "us",
+        "supply",
+        "chains"
+      ],
+      "summary": "Trace the reported supply chain between forest extraction and consumption. Which evidence would establish responsibility and traceability?",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "World Bank",
+      "date": "2026-12-16",
+      "url": "https://documents.worldbank.org/pt/publication/documents-reports/documentdetail/099121626143535027",
+      "title": "Climate and development evidence for Benin",
+      "place": "Benin",
+      "topics": [
+        "g-a",
+        "g-g",
+        "g-risk",
+        "e-4",
+        "e-8"
+      ],
+      "keywords": [
+        "climate",
+        "and",
+        "development",
+        "evidence",
+        "for",
+        "benin"
+      ],
+      "summary": "Consult the institutional report and investigate how water-related risk varies by place and group. Check the report scope before comparing data.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Al Jazeera",
+      "date": "2026-12-17",
+      "url": "https://www.aljazeera.com/news/2026/12/17/us-census-shows-lowest-migration-rate-in-72-years-amid-deportation-blitz",
+      "title": "US migration estimates and population change",
+      "place": "United States",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "e-8"
+      ],
+      "keywords": [
+        "us",
+        "migration",
+        "estimates",
+        "and",
+        "population",
+        "change"
+      ],
+      "summary": "Distinguish immigration, emigration and net migration. Verify definitions using the underlying census data.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "FAO",
+      "date": "2026-12-16",
+      "url": "https://www.fao.org/giews/countrybrief/country.jsp?code=MWI",
+      "title": "Food security and agricultural conditions in Malawi",
+      "place": "Malawi",
+      "topics": [
+        "g-f",
+        "g-res",
+        "g-climate",
+        "e-5",
+        "e-6"
+      ],
+      "keywords": [
+        "food",
+        "security",
+        "and",
+        "agricultural",
+        "conditions",
+        "in",
+        "malawi"
+      ],
+      "summary": "Compare rainfall, harvest and price indicators. Check the current date on this rolling country report before citing.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "WHO",
+      "date": "2026-12-19",
+      "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON634",
+      "title": "Nipah disease surveillance in Telangana",
+      "place": "Telangana, India",
+      "topics": [
+        "g-f",
+        "g-risk"
+      ],
+      "keywords": [
+        "nipah",
+        "disease",
+        "surveillance",
+        "in",
+        "telangana"
+      ],
+      "summary": "Use the official outbreak report to investigate health geography, surveillance and uncertainty; focus on the spatial scale of evidence.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "NASA Earth Observatory",
+      "date": "2026-10-09",
+      "url": "https://science.nasa.gov/earth/earth-observatory/floodwaters-overwhelm-thailand/",
+      "title": "Floodwater extent in Thailand",
+      "place": "Thailand",
+      "topics": [
+        "g-a",
+        "g-risk",
+        "e-4",
+        "e-5"
+      ],
+      "keywords": [
+        "floodwater",
+        "extent",
+        "in",
+        "thailand"
+      ],
+      "summary": "Examine how imagery shows floodwater extent. Explain the difference between physical hazard and social vulnerability.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Associated Press",
+      "date": "2024-11-12",
+      "url": "https://apnews.com/article/6b94dc5eaf70905c5fc25189f4b21ad8",
+      "title": "Managing overtourism in Florence",
+      "place": "Florence, Italy",
+      "topics": [
+        "g-e",
+        "g-g",
+        "e-8"
+      ],
+      "keywords": [
+        "managing",
+        "overtourism",
+        "in",
+        "florence"
+      ],
+      "summary": "Compare resident and visitor perspectives on tourism management. Use this archive story to assess changes over time.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Dialogue Earth",
+      "date": "2026-12-10",
+      "url": "https://dialogue.earth/en/justice/qa-were-witnessing-new-frontiers-of-neocolonial-extractivism-manifesting/",
+      "title": "Critical minerals and environmental justice in the Philippines",
+      "place": "Philippines",
+      "topics": [
+        "g-res",
+        "g-power",
+        "g-dev",
+        "e-7",
+        "e-eth",
+        "e-econ"
+      ],
+      "keywords": [
+        "critical",
+        "minerals",
+        "and",
+        "environmental",
+        "justice",
+        "in",
+        "the",
+        "philippines"
+      ],
+      "summary": "This interview presents a perspective. Evaluate how control of mineral resources affects benefits and costs; seek independent evidence.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Hong Kong Government",
+      "date": "2026-12-02",
+      "url": "https://www.info.gov.hk/gia/general/202612/02/P2026113000453.htm",
+      "title": "Food waste recycling in Hong Kong public housing",
+      "place": "Hong Kong",
+      "topics": [
+        "e-7",
+        "e-8",
+        "e-1",
+        "g-g",
+        "g-res"
+      ],
+      "keywords": [
+        "food",
+        "waste",
+        "recycling",
+        "in",
+        "hong",
+        "kong",
+        "public",
+        "housing"
+      ],
+      "summary": "Evaluate the expansion of food waste collection infrastructure. Compare provision with actual participation, waste diversion and environmental outcomes.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Hong Kong Government",
+      "date": "2026-08-18",
+      "url": "https://www.info.gov.hk/gia/general/202608/18/P2026081800255p.htm",
+      "title": "Hong Kong mid-year population and migration",
+      "place": "Hong Kong",
+      "topics": [
+        "g-pop",
+        "g-g",
+        "e-8"
+      ],
+      "keywords": [
+        "hong",
+        "kong",
+        "mid-year",
+        "population",
+        "and",
+        "migration"
+      ],
+      "summary": "Use the official estimates to explain the difference between natural change and net migration. Consider how provisional figures are revised.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Hong Kong Government",
+      "date": "2026-12-04",
+      "url": "https://www.info.gov.hk/gia/wr/202612/04/P2026120400031.htm",
+      "title": "Hong Kong Observatory records December heat",
+      "place": "Hong Kong",
+      "topics": [
+        "g-climate",
+        "g-g",
+        "e-6",
+        "e-8"
+      ],
+      "keywords": [
+        "hong",
+        "kong",
+        "observatory",
+        "records",
+        "december",
+        "heat"
+      ],
+      "summary": "Compare this station observation with long-term climatological records. Explain why a single weather event alone cannot establish a climate trend.",
+      "curated": true,
+      "atlas": true
+    },
+    {
+      "source": "Agência Brasil",
+      "date": "2026-12-09",
+      "url": "https://agenciabrasil.ebc.com.br/en/meio-ambiente/noticia/2026-12/area-covered-water-brazils-biomes-shrinks-46-october",
+      "title": "Water surface changes across Brazilian biomes",
+      "place": "Brazil",
+      "topics": [
+        "g-a",
+        "g-climate",
+        "g-res",
+        "e-4",
+        "e-2",
+        "e-6"
+      ],
+      "keywords": [
+        "water",
+        "surface",
+        "changes",
+        "across",
+        "brazilian",
+        "biomes"
+      ],
+      "summary": "Compare changes in surface water in the Amazon and Pantanal using the reported MapBiomas observations. Evaluate the historical baseline and seasonal variation.",
+      "curated": true,
+      "atlas": true
     }
   ]
 }

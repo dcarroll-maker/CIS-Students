@@ -47,3 +47,14 @@ test("future headline tagging is conservative and labelled, not a verified incid
 });
 
 test("overlapping names do not add a misleading smaller location",()=>{const r=C.mentioned("South Sudan and Papua New Guinea",registry);assert(r.some(p=>p.place==="South Sudan"));assert(!r.some(p=>p.place==="Sudan"));assert(r.some(p=>p.place==="Papua New Guinea"));assert(!C.mentioned("Help us understand climate",registry).some(p=>p.place==="United States"));assert(C.mentioned("US climate policy",registry).some(p=>p.place==="United States"));});
+
+test("atlas windows, including antimeridian, and approximate separation",()=>{
+ assert(C.within({lat:22.3,lon:114.2},"hk"));assert(!C.within({lat:51.5,lon:-0.1},"hk"));
+ assert(C.within({lat:-8,lon:179},"pacific"));assert(C.within({lat:-21,lon:-159},"pacific"));assert(!C.within({lat:0,lon:0},"pacific"));
+ const a={lat:0,lon:179,place:"A",scale:"Test"},b={lat:0,lon:-179,place:"B",scale:"Test"};assert.equal(C.distance(a,b),222);assert.equal(C.distance(a,a),0);assert.equal(C.distance({},b),null);
+});
+test("all added atlas articles pass publisher and syllabus validation and have locations",()=>{
+ const rows=curated.filter(a=>a.atlas);assert.equal(rows.length,26);
+ for(const a of rows){assert(R.safe(a,topics),a.url);assert(a.topics.every(id=>topics.some(t=>t.id===id)),a.url);assert(C.locate([a],checked,registry).points.length>0,a.url)}
+ assert.equal(new Set(curated.map(a=>a.url)).size,curated.length);
+});
