@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T01:10:30.793615+00:00",
+  "updated": "2026-12-20T07:57:27.405595+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "The New Humanitarian",
@@ -82,6 +82,24 @@
     }
   ],
   "articles": [
+    {
+      "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
+      "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
+      "source": "The Guardian",
+      "date": "2026-12-20T07:00:02+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "5.7 magnitude earthquake hits eastern Turkiye",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/5-7-magnitude-earthquake-hits-eastern-turkiye?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-20T03:32:09+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
     {
       "title": "Wales' longest drought in 20 years comes to an end",
       "url": "https://www.bbc.co.uk/news/articles/cqy7r7jmyjp3o?at_medium=RSS&at_campaign=rss",
