@@ -26,7 +26,7 @@
       seen.add(r.id);
       const es=(supplement.essLinks[r.id]||[]).map(id=>strandMap.get(id)).filter(Boolean);
       const gs=(geoMap.get(r.id)||[]).map(id=>statementMap.get(id)).filter(Boolean);
-      const extended=(geoExtension[r.id]||[]).map(id=>strandMap.get(id)).filter(Boolean);
+      const extended=[...(geoExtension[r.id]||[]),...(supplement.geoLinks?.[r.id]||[])].map(id=>strandMap.get(id)).filter(Boolean);
       const topics=uniq([...(r.topics||[]),...es.map(s=>s.topic),...gs.map(s=>s.topic),...extended.map(s=>s.topic)]).filter(id=>topicMap.has(id));
       return {...r,topics,essStrands:es,geoStatements:gs,geoStrands:extended,concepts:topics.map(id=>conceptMap.get(id)).filter(Boolean)};
     });
@@ -60,7 +60,7 @@
   }
   async function loadModel(fetchJSON,newsPath){
     const l=new URL("../lessons/",newsPath),study=new URL("../study/",newsPath);
-    const [base,supp,content,geoLinks,statements,geo,ess,concepts]=await Promise.all([fetchJSON(new URL("research-evidence.json",l)),fetchJSON(new URL("case-curriculum.json?v=2",newsPath)),fetchJSON(new URL("content.json",study)),fetchJSON(new URL("geo-case-syllabus.json",l)),fetchJSON(new URL("geo-syllabus-map.json",l)),fetchJSON(new URL("curriculum-geo.json",l)),fetchJSON(new URL("curriculum-ess.json",l)),fetchJSON(new URL("topic-concepts.json",l))]);
+    const [base,supp,content,geoLinks,statements,geo,ess,concepts]=await Promise.all([fetchJSON(new URL("research-evidence.json",l)),fetchJSON(new URL("case-curriculum.json?v=2.1",newsPath)),fetchJSON(new URL("content.json",study)),fetchJSON(new URL("geo-case-syllabus.json",l)),fetchJSON(new URL("geo-syllabus-map.json",l)),fetchJSON(new URL("curriculum-geo.json",l)),fetchJSON(new URL("curriculum-ess.json",l)),fetchJSON(new URL("topic-concepts.json",l))]);
     return build(base,supp,content.units,geoLinks,statements,geo,ess,concepts);
   }
   const api={build,matches,topicsFor,levelFor,paperFor,examLinks,syllabusURL,linkToCase,safeURL,subjectOf,questionFor,caseExamLinks,loadModel};

@@ -12,3 +12,8 @@ Both subject websites now link to the expanded, syllabus-filtered case and conce
 - [Case study release notes and verification](CASE_STUDY_CHANGELOG.md)
 
 Existing lesson and data assets are retained. The public case library includes only source-linked instructional material and original student practice, never private teacher records or answer keys.
+
+## Unified learning sections v3.0.0 · 20 December 2026
+- Geography: [Lessons](tools/lessons/learning.html?subject=geography) · [Case studies](tools/news/case-studies.html?subject=geography) · [Key terms](tools/study/glossary.html?subject=geography)
+- ESS: [Lessons](tools/lessons/learning.html?subject=ess) · [Case studies](tools/news/case-studies.html?subject=ess) · [Key terms](tools/study/glossary.html?subject=ess)
+- [Release notes and verification](STUDENT_SECTIONS_CHANGELOG.md)

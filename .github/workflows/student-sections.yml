@@ -1,0 +1,38 @@
+name: Unified student learning sections
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/lessons/student-sections*'
+      - 'tools/lessons/learning*'
+      - 'tools/lessons/course-actions.js'
+      - 'tools/news/case-*'
+      - 'tools/study/glossary*'
+      - '.github/workflows/student-sections.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sections:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate data and navigation
+        run: |
+          node --test tools/study/glossary.test.cjs tools/news/case-library.test.cjs tools/news/case-library.ui.test.cjs tools/news/case-core.test.cjs
+          node --check tools/lessons/learning.js
+          node --check tools/lessons/student-sections.js
+          node --check tools/lessons/course-actions.js
+      - name: Install browser test dependency
+        run: npm install --prefix "$RUNNER_TEMP/sections-browser" --no-save --ignore-scripts playwright@1.51.1
+      - name: Check both subjects on desktop and mobile
+        env:
+          NODE_PATH: ${{ runner.temp }}/sections-browser/node_modules
+        run: |
+          export CIS_CHROME="$(command -v google-chrome || command -v chromium || true)"
+          if [ -z "$CIS_CHROME" ]; then "$RUNNER_TEMP/sections-browser/node_modules/.bin/playwright" install chromium; fi
+          node tools/lessons/student-sections.browser.cjs

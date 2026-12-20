@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2.0.0",
+  "version": "2.1.0",
   "reviewDate": "2026-12-20",
   "essLinks": {
     "st-helens-1980": [
@@ -421,6 +421,61 @@
       "e-4-2",
       "e-6-3",
       "e-econ-1"
+    ],
+    "lake-erie-toledo-2014": [
+      "e-4-1",
+      "e-4-2",
+      "e-4-4",
+      "e-2-3",
+      "e-8-2"
+    ],
+    "england-carrier-bag-charge": [
+      "e-1-3",
+      "e-7-1",
+      "e-7-3",
+      "e-econ-1",
+      "e-law-1"
+    ],
+    "ahmedabad-heat-plan": [
+      "e-6-2",
+      "e-6-3",
+      "e-8-2",
+      "e-eth-1"
+    ],
+    "iceland-geothermal-heating": [
+      "e-7-2",
+      "e-7-1",
+      "e-6-3",
+      "e-econ-1"
+    ],
+    "tiritiri-matangi-restoration": [
+      "e-2-5",
+      "e-3-1",
+      "e-3-2",
+      "e-3-3",
+      "e-eth-1"
+    ],
+    "curitiba-brt": [
+      "e-8-2",
+      "e-8-3",
+      "e-6-3",
+      "e-econ-1"
+    ],
+    "hk-country-parks": [
+      "e-1-3",
+      "e-3-2",
+      "e-3-3",
+      "e-8-2",
+      "e-law-1",
+      "e-eth-1"
+    ],
+    "niger-fmnr": [
+      "e-2-5",
+      "e-3-3",
+      "e-5-1",
+      "e-5-2",
+      "e-1-3",
+      "e-eth-1"
     ]
   },
   "essApplications": {
@@ -881,6 +936,225 @@
         "g-risk",
         "g-climate"
       ]
+    },
+    {
+      "id": "lake-erie-toledo-2014",
+      "title": "Lake Erie: harmful algal bloom and urban water supply",
+      "place": "Toledo, Ohio, western Lake Erie, USA",
+      "date": "August 2014",
+      "kind": "Drinking-water incident and measurements",
+      "evidence": "The US EPA documented a drinking-water advisory affecting close to 500,000 customers after cyanobacterial toxins reached up to 2.50 micrograms per litre in treated water. The advisory ended after two days following treatment changes.",
+      "reasoning": "Excess nutrient inputs can favour cyanobacterial growth. A bloom near a water intake can expose treatment plants to toxins; decomposition can also reduce dissolved oxygen. Distinguish toxin risk from oxygen depletion.",
+      "stakeholders": "Water users, agricultural producers, wastewater operators, water utility staff, lake recreation businesses and regulators.",
+      "management": "Compare nutrient reduction across the catchment with risk monitoring, intake management and improved water treatment. Consider who pays and upstream accountability.",
+      "limit": "These incident measurements do not measure whole-lake nutrient loads, bloom extent or chronic exposure. A single event cannot isolate agriculture from other inputs.",
+      "task": "Explain how nutrient loading may lead to water insecurity. Evaluate catchment-scale responses against treatment at the point of supply.",
+      "source": "https://www.epa.gov/sites/default/files/2017-06/documents/microcystins-report-2015.pdf#page=22",
+      "secondary": "https://www.epa.gov/sites/default/files/2015-06/documents/annual_report_2014_final_web_0.pdf#page=14",
+      "topics": [
+        "g-a",
+        "g-f",
+        "g-g"
+      ]
+    },
+    {
+      "id": "england-carrier-bag-charge",
+      "title": "England: carrier bag charges and consumption behaviour",
+      "place": "England, United Kingdom",
+      "date": "2014 baseline; 2015–2021 policy changes; 2023–24 reporting",
+      "kind": "Retailer-reported sales and policy trajectory",
+      "evidence": "England introduced a 5p single-use bag charge for large retailers in 2015. The charge rose to 10p and extended to all businesses in May 2021. Reported sales across reporting retailers were 434 million in 2022–23 and 407 million in 2023–24.",
+      "reasoning": "A charge changes the marginal cost of a shopping choice and encourages avoided purchases or reusable alternatives. The environmental outcome also depends on the materials and frequency of reuse of substitute bags.",
+      "stakeholders": "Retailers, consumers, waste authorities, plastic producers, environmental organisations and households with different incomes.",
+      "management": "Compare per-bag charges, bans, reusable alternatives, producer responsibility, and education. Evaluate behaviour change alongside life-cycle impacts and distributional costs.",
+      "limit": "The reporting population changes over time and excludes mandatory returns from small retailers. Bag counts do not directly measure litter, carbon emissions or marine plastic mass.",
+      "task": "Evaluate the usefulness of economic instruments in reducing resource consumption, with a specific comparison between sales data and environmental outcomes.",
+      "source": "https://www.gov.uk/government/publications/carrier-bag-charge-summary-of-data-in-england/single-use-plastic-carrier-bags-charge-data-for-england-2023-to-2024--2",
+      "secondary": "https://www.data.gov.uk/dataset/682843a8-168c-4056-b6fe-741161a39f60/single-use-plastic-carrier-bags-charge-data-for-england/datafile/4cf45e50-da6d-4598-90f7-b0193634d735/preview",
+      "topics": [
+        "g-res"
+      ],
+      "rows": [
+        [
+          "2022–23",
+          434
+        ],
+        [
+          "2023–24",
+          407
+        ]
+      ],
+      "unit": "Million reported bags"
+    },
+    {
+      "id": "ahmedabad-heat-plan",
+      "title": "Ahmedabad: extreme heat and urban adaptation",
+      "place": "Ahmedabad, Gujarat, India",
+      "date": "Plan introduced 2013; World Bank planning review 2020",
+      "kind": "Urban adaptation policy and planning evidence",
+      "evidence": "The city introduced its heat action plan in 2013. The World Bank planning review describes summer temperatures of 40°C or more and four strands of action: public communication, warnings and coordination, health-sector preparedness, and reduced heat exposure.",
+      "reasoning": "Urban surface materials, reduced shading and waste heat can intensify heat exposure. Vulnerability depends on work conditions, housing, access to cooling and health support. Early warnings can reduce exposure if people can act on them.",
+      "stakeholders": "Outdoor workers, low-income households, health services, employers, municipal agencies and community organisations.",
+      "management": "Compare heat warnings and health preparedness with tree cover, cool roofs, drinking-water access and changes in working conditions. Consider funding and reach.",
+      "limit": "The plan is evidence of an intervention, not proof of a quantified causal effect. Assess temperature, mortality, exposure and intervention coverage using a consistent comparison period.",
+      "task": "Explain why heat vulnerability varies within a city. Evaluate the strengths and limits of short-term preparedness and longer-term urban redesign.",
+      "source": "https://documents1.worldbank.org/curated/en/290671605294532766/pdf/Metropolitan-Ahmedabad-Scaling-Up-with-Contiguous-Replication-of-Town-Planning-Schemes.pdf#page=33",
+      "secondary": "https://documents1.worldbank.org/curated/en/099826201272616643/pdf/IDU-ae8ad29c-bee3-4241-a9a3-09de535467c3.pdf#page=1",
+      "topics": [
+        "g-climate",
+        "g-g",
+        "g-risk"
+      ]
+    },
+    {
+      "id": "iceland-geothermal-heating",
+      "title": "Iceland: geothermal district heating and energy transition",
+      "place": "Iceland",
+      "date": "April 2024 government roadmap",
+      "kind": "Reported national energy context",
+      "evidence": "Iceland’s 2024 hydrogen roadmap states that approximately 85% of households use geothermal heating and almost all electricity generation is renewable. The document identifies other sectors as major domestic greenhouse-gas sources.",
+      "reasoning": "Heat from geothermal reservoirs is transported to buildings through organised distribution networks. Using renewable heat can replace combustion for space heating, but electricity, heating and transport have different energy needs.",
+      "stakeholders": "Residents, district-heating utilities, energy-intensive industry, local communities, environmental regulators and businesses.",
+      "management": "Compare direct geothermal heat, heat pumps, efficiency improvements and other renewable energy. Consider resource management, drilling costs, leakage, land impacts and energy needs outside heating.",
+      "limit": "The household heating statistic is not the share of total national energy demand or fossil-free transport. Iceland’s geology and established infrastructure limit generalisation.",
+      "task": "Explain how place-specific resources influence the feasibility of an energy transition. Evaluate which elements might transfer to another country.",
+      "source": "https://www.government.is/library/Files/240102_URN_RoadmapForIceland_V6.pdf#page=14",
+      "secondary": "https://www.government.is/library/01-Ministries/Ministry-for-Foreign-Affairs/Iceida/Publications/Geothermal_Exploration_Project_PD.pdf#page=25",
+      "topics": [
+        "g-res",
+        "g-climate",
+        "g-c"
+      ]
+    },
+    {
+      "id": "tiritiri-matangi-restoration",
+      "title": "Tiritiri Matangi: island restoration and conservation",
+      "place": "Tiritiri Matangi Island, Auckland region, New Zealand",
+      "date": "Planting from 1984; Department of Conservation retrospective 2020",
+      "kind": "Reported ecological restoration activity",
+      "evidence": "New Zealand’s Department of Conservation describes roughly 300,000 locally sourced native trees planted by volunteers during a decade beginning in 1984. The project involved a community support organisation founded in 1988.",
+      "reasoning": "Restoring native vegetation changes habitat structure, microclimates and food resources. Island management can reduce some pressures and help re-establish ecological interactions, but habitat development and species recovery take time.",
+      "stakeholders": "Conservation staff, volunteers, mana whenua, visitors, researchers and conservation organisations.",
+      "management": "Compare native planting, assisted natural regeneration, biosecurity and monitoring. Consider the long-term ecological outcomes and visitor management.",
+      "limit": "Tree planting is an activity indicator, not a direct measure of ecosystem function, survival or species abundance. Use repeated monitoring and suitable reference habitats.",
+      "task": "Discuss how active restoration can influence succession and biodiversity. Assess how to evaluate success using more than the number of trees planted.",
+      "source": "https://blog.doc.govt.nz/2020/06/05/arbor-day-millions-of-reasons-to-love-your-gulf/",
+      "secondary": "https://www.doc.govt.nz/globalassets/documents/conservation/historic/by-region/auckland/tiritiri-matangi/tiritiri-matangi-island-heritage-assessment-full-version.pdf#page=37",
+      "topics": [
+        "g-e",
+        "g-res"
+      ]
+    },
+    {
+      "id": "curitiba-brt",
+      "title": "Curitiba: bus rapid transit and spatial accessibility",
+      "place": "Curitiba, Paraná, Brazil",
+      "date": "1974 first exclusive bus lane; 1980 fare integration",
+      "kind": "Historical transport development",
+      "evidence": "A World Bank review records a 20 km dedicated bus corridor opened in 1974, followed by new terminals and an east–west line. A unified fare introduced in 1980 allowed shorter journeys to help subsidise longer journeys.",
+      "reasoning": "Dedicated corridors reduce interference from other vehicles. Integrated routes and fares can improve access to employment and services, especially at the edges of a city. Land-use planning can support public transport demand.",
+      "stakeholders": "Municipal planners, passengers, low-income peripheral residents, bus operators, businesses and private vehicle users.",
+      "management": "Assess dedicated corridors, feeder services, integrated fares, accessible stations, service reliability and mixed-use development. Consider capacity, affordability and vehicle emissions.",
+      "limit": "Historical corridor lengths and fare design are not present-day ridership, modal share or emission savings. Current performance requires newer transport and accessibility evidence.",
+      "task": "Evaluate the role of integrated transport and land-use planning in building a sustainable city. Explain the potential distributional benefits and limitations.",
+      "source": "https://documents1.worldbank.org/curated/en/099349309082239471/pdf/IDU0914f3ea904ad3049770bdc30dd9151fbb2d7.pdf#page=38",
+      "secondary": "https://documents1.worldbank.org/curated/en/099050124115028103/pdf/P1565041a8c5210c21be161af4c4eec7328.pdf#page=8",
+      "topics": [
+        "g-g",
+        "g-dev"
+      ]
+    },
+    {
+      "id": "hk-country-parks",
+      "title": "Hong Kong: country parks, conservation and recreation",
+      "place": "Hong Kong SAR, China",
+      "date": "AFCD published country parks fact sheet and recreation page",
+      "kind": "Protected-area designation and extent",
+      "evidence": "AFCD reports 25 country parks and 22 special areas covering 44,842 hectares. The designation framework supports conservation, outdoor recreation and education alongside a highly urbanised territory.",
+      "reasoning": "Legal designation can restrict incompatible development and maintain ecological connections. Recreation can increase public support for green spaces while concentrated visitation can create disturbance and erosion.",
+      "stakeholders": "Hikers, neighbouring communities, conservation groups, AFCD, infrastructure planners and visitors.",
+      "management": "Compare zoning, trail maintenance, habitat restoration, visitor education, monitoring and alternative development locations. Consider access and competing land demands.",
+      "limit": "Designated area does not measure condition, connectivity, species trends or management effectiveness. Evaluate representative habitats and changes over time.",
+      "task": "Discuss the trade-offs of urban-adjacent protected areas. Evaluate how legal protection and recreation management contribute to sustainability.",
+      "source": "https://enjoyleisure.afcd.gov.hk/en-US/thematic-experiences/country-parks-and-hiking-trails",
+      "secondary": "https://www.afcd.gov.hk/english/publications/fact_sheet/files/EN_Fact_Sheet_Country_Parks_Conservations.pdf#page=1",
+      "topics": [
+        "g-g",
+        "g-e",
+        "g-res"
+      ]
+    },
+    {
+      "id": "niger-fmnr",
+      "title": "Niger: farmer-managed natural regeneration in the Sahel",
+      "place": "Agricultural landscapes, Niger",
+      "date": "Historical restoration since the 1980s; FAO case published 2021",
+      "kind": "Historical area estimate",
+      "evidence": "FAO’s farmer-managed natural regeneration case describes widespread restoration in Niger, with an estimated five million hectares associated with farmer-managed regeneration. The estimate refers to a historical landscape-scale achievement, not an annual planting total.",
+      "reasoning": "Farmers protect and prune naturally regrowing woody plants. Trees can influence soil fertility, shade, water infiltration and erosion while potentially competing with crops for light and water. Local rights and incentives affect uptake.",
+      "stakeholders": "Smallholder farmers, herders, communities, agricultural extension workers, governments and restoration organisations.",
+      "management": "Compare assisted regeneration with tree planting, agroforestry, grazing management and tenure reform. Evaluate establishment cost, water constraints, access to tree products and local knowledge.",
+      "limit": "Area estimates do not establish uniform tree survival, crop yields, carbon sequestration or household income. Changes in rainfall, land management and measurement methods should be considered.",
+      "task": "Evaluate how farmer-managed regeneration can address land degradation while supporting livelihoods. Assess evidence needed to establish environmental and social success.",
+      "source": "https://www.fao.org/sustainable-forest-management/toolbox/cases/case-detail/ar/c/1476925/",
+      "secondary": "https://www.fao.org/sustainable-forest-management/toolbox/",
+      "topics": [
+        "g-c",
+        "g-f",
+        "g-res",
+        "g-dev"
+      ]
     }
-  ]
+  ],
+  "geoLinks": {
+    "lake-erie-toledo-2014": [
+      "g-a-3",
+      "g-a-4",
+      "g-f-2",
+      "g-g-3"
+    ],
+    "england-carrier-bag-charge": [
+      "g-res-1",
+      "g-res-2",
+      "g-res-3"
+    ],
+    "ahmedabad-heat-plan": [
+      "g-climate-2",
+      "g-climate-3",
+      "g-g-3",
+      "g-g-4",
+      "g-risk-3"
+    ],
+    "iceland-geothermal-heating": [
+      "g-res-1",
+      "g-res-3",
+      "g-climate-3",
+      "g-c-3"
+    ],
+    "tiritiri-matangi-restoration": [
+      "g-e-2",
+      "g-e-4",
+      "g-res-3"
+    ],
+    "curitiba-brt": [
+      "g-g-2",
+      "g-g-3",
+      "g-g-4",
+      "g-dev-1"
+    ],
+    "hk-country-parks": [
+      "g-g-4",
+      "g-e-1",
+      "g-e-2",
+      "g-e-4",
+      "g-res-3"
+    ],
+    "niger-fmnr": [
+      "g-c-3",
+      "g-c-4",
+      "g-f-4",
+      "g-res-3",
+      "g-dev-3"
+    ]
+  }
 }

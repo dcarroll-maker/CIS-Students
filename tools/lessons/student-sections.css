@@ -1,0 +1,51 @@
+/* CIS student learning sections v3.0.0. Scope deliberately excludes original lesson/editor content. */
+.cis-section-page{--student-accent:#702438;--student-ink:#30272b;--student-muted:#65565e;--student-line:#e6dce0;--student-tint:#faf5f7;background:#f7f5f6;color:var(--student-ink);font:400 16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+.cis-section-page main{max-width:1180px;padding:24px;margin:auto}
+.cis-section-page a{color:var(--student-accent)}
+.cis-section-page :is(h1,h2,h3,h4){font-family:inherit;line-height:1.3;color:var(--student-accent)}
+.cis-section-page h1{font-size:clamp(30px,4vw,40px);font-weight:750;letter-spacing:-.025em;margin:8px 0 12px}
+.cis-section-page h2{font-size:24px;font-weight:700}
+.cis-section-page h3,.cis-section-page .term-card h3,.cis-section-page #curated .cl-card h3{font-size:18px;font-weight:700;color:var(--student-accent)}
+.cis-section-page h4{font-size:16px;font-weight:700}
+.cis-section-page :is(.eyebrow,.metadata,.strand-detail,.cl-meta,.learning-meta){font-size:13px!important;color:var(--student-muted)!important;line-height:1.45}
+.cis-section-page :is(.definition,.cl-evidence){font-size:16px!important;line-height:1.6}
+.cis-section-page :is(.gloss-hero,.learning-hero,main>header){background:white;border:1px solid var(--student-line);border-left:6px solid var(--student-accent);padding:24px 28px;border-radius:12px;margin-bottom:16px;color:var(--student-ink)}
+.cis-section-page :is(.gloss-hero,.learning-hero,main>header)>p{margin:0 0 12px}
+.cis-section-tabs{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px!important;margin:0 0 16px!important}
+.cis-section-tabs a,.cis-primary-learning a{display:flex!important;flex-direction:column;justify-content:center;align-items:flex-start;gap:3px;box-sizing:border-box;min-width:0;min-height:84px;border:1px solid #d5c4cc!important;border-radius:10px!important;background:white!important;color:#702438!important;padding:14px 16px!important;text-decoration:none!important;white-space:normal!important;text-align:left!important;font:700 18px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif!important;margin:0!important}
+.cis-section-tabs a[aria-current=page]{background:#702438!important;color:#fff!important;border-color:#702438!important}
+.cis-section-tabs a small,.cis-primary-learning a small{font:400 13px/1.45 system-ui,sans-serif!important;color:inherit!important}
+.cis-section-tabs a:hover,.cis-primary-learning a:hover{box-shadow:0 3px 12px #70243815;text-decoration:underline!important}
+.cis-section-page :is(button,input,select,textarea){font:inherit;min-height:44px}
+.cis-section-page button:not(.secondary):not(.cl-pill):not(.alphabet button):not(.reveal){background:var(--student-accent);color:#fff}
+.cis-section-page :is(.term-card,#curated .cl-card,.learning-card){border:1px solid var(--student-line);border-radius:10px;padding:18px;background:white;min-width:0;overflow-wrap:anywhere}
+.cis-section-page :is(.term-list,#curated .cl-grid,.learning-grid){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.cis-section-page #curated{border-color:var(--student-line);border-top:5px solid var(--student-accent)}
+.cis-section-page #curated :is(.cl-link,.cl-card h3,.cl-detail h2,.cl-detail h3,.cl-box h4){color:var(--student-accent)}
+.cis-section-page #curated .cl-button{background:var(--student-accent);min-height:44px;font-size:14px}
+.cis-section-page #curated .cl-pill{background:var(--student-tint);border-color:#d5c4cc;color:var(--student-accent)}
+.cis-section-page #curated .cl-pill[aria-pressed=true]{background:var(--student-accent);color:white}
+.cis-section-page #curated :is(.cl-detail,.cl-topic,.cl-box){border-color:var(--student-line)}
+.cis-section-page #curated .cl-detail{background:var(--student-tint)}
+.cis-section-page #curated .cl-key{border-color:var(--student-accent)}
+.cis-section-page :is(a,button,input,select):focus-visible,.cis-primary-learning a:focus-visible{outline:3px solid #ad7b39!important;outline-offset:3px}
+.learning-filters{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;border-color:var(--student-line)}
+.learning-filters label{margin:0;font-size:14px}
+.learning-filters :is(input,select){width:100%;margin-top:5px;min-width:0;border-color:#bcaeb4;background:#fff;color:var(--student-ink)}
+.learning-card h3{margin:0 0 7px}.learning-card p{margin:5px 0 12px}
+.learning-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.learning-actions a{display:inline-flex;align-items:center;border:1px solid #d5c4cc;padding:9px 12px;min-height:44px;border-radius:7px;font-size:14px;font-weight:650;text-decoration:none}
+.learning-actions a:first-child{background:var(--student-accent);color:white;border-color:var(--student-accent)}
+.learning-resource{display:block;padding:13px 15px;border-bottom:1px solid var(--student-line);text-decoration:none;font-weight:650}
+.learning-resource:hover{background:var(--student-tint);text-decoration:underline}
+.learning-resource small{display:block;font-weight:400;color:var(--student-muted)}
+.learning-group{border-color:var(--student-line);padding:18px}
+.learning-group h3{margin-top:0}
+.cis-primary-learning{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px!important;margin:0 0 16px!important;width:100%;box-sizing:border-box;min-width:0}
+nav .cis-primary-learning{display:flex!important;flex-direction:column;gap:6px!important}
+nav .cis-primary-learning a{min-height:44px;font-size:14px!important;padding:10px 12px!important}nav .cis-primary-learning a small{display:none}
+@media(max-width:680px){.cis-section-page main{padding:14px}.cis-section-page :is(.gloss-hero,.learning-hero,main>header){padding:18px}.cis-section-page :is(.term-list,#curated .cl-grid,.learning-grid){grid-template-columns:1fr}.learning-filters{grid-template-columns:repeat(2,minmax(0,1fr));padding:14px}.cis-section-tabs a,.cis-primary-learning a{font-size:15px!important;padding:10px!important;min-height:64px}.cis-section-tabs a small,.cis-primary-learning a small{display:none}.cis-primary-learning{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:370px){.cis-section-tabs,.cis-primary-learning{grid-template-columns:1fr}.learning-filters{grid-template-columns:1fr}}
+@media print{.cis-section-tabs,.cis-primary-learning,.learning-filters{display:none!important}.cis-section-page main{max-width:none;padding:0}}
+
+.cis-section-page main>header nav a{color:var(--student-accent)}

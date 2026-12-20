@@ -1,5 +1,5 @@
 {
-  "version": "1.0.1",
+  "version": "1.1.0",
   "groups": [
     {
       "id": "g-pop",
@@ -626,6 +626,21 @@
       "aliases": []
     },
     {
+      "id": "e-6-additionality",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Additionality",
+      "definition": "The requirement that a credited climate benefit would not occur without the intervention being credited.",
+      "strands": [
+        "e-6-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-8-agestructure",
       "topic": "e-8",
       "subject": "ess",
@@ -684,6 +699,21 @@
       "aliases": []
     },
     {
+      "id": "e-2-allochthonousinput",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Allochthonous input",
+      "definition": "Organic matter or energy entering an ecosystem from outside its defined boundary.",
+      "strands": [
+        "e-2-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-2-ammonification",
       "topic": "e-2",
       "subject": "ess",
@@ -692,6 +722,21 @@
       "definition": "Microbial conversion of organic nitrogen into ammonium.",
       "strands": [
         "e-2-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-7-anaerobicdigestion",
+      "topic": "e-7",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Anaerobic digestion",
+      "definition": "Microbial breakdown of organic material without oxygen, producing biogas and digestate.",
+      "strands": [
+        "e-7-3"
       ],
       "sources": [
         "Original glossary definition"
@@ -819,6 +864,21 @@
       "aliases": []
     },
     {
+      "id": "e-2-assimilationefficiency",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Assimilation efficiency",
+      "definition": "The proportion of consumed energy that is absorbed rather than lost through egestion.",
+      "strands": [
+        "e-2-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-2-atmosphericcirculation",
       "topic": "e-2",
       "subject": "ess",
@@ -843,6 +903,21 @@
       "strands": [],
       "sources": [
         "Strand revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-6-atmosphericresidencetime",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Atmospheric residence time",
+      "definition": "The average duration of a substance in the atmosphere before it is removed.",
+      "strands": [
+        "e-6-1"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -886,6 +961,21 @@
       "strands": [],
       "sources": [
         "Strand revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-baseflow",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Baseflow",
+      "definition": "The part of streamflow sustained by delayed water inputs, particularly groundwater discharge.",
+      "strands": [
+        "e-4-1"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -1043,6 +1133,21 @@
       "aliases": []
     },
     {
+      "id": "e-2-biogeochemicalreservoir",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Biogeochemical reservoir",
+      "definition": "A store of a chemical element within the atmosphere, hydrosphere, biosphere or lithosphere.",
+      "strands": [
+        "e-2-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-2-biomagnification",
       "topic": "e-2",
       "subject": "ess",
@@ -1123,7 +1228,7 @@
       "subject": "ess",
       "level": "SL/HL",
       "term": "Bycatch",
-      "definition": "Non-target organisms caught during fishing.",
+      "definition": "Non-target organisms caught during fishing operations.",
       "strands": [
         "e-4-3"
       ],
@@ -1151,14 +1256,15 @@
       "id": "e-7-capacityfactor",
       "topic": "e-7",
       "subject": "ess",
-      "level": "HL",
+      "level": "SL/HL",
       "term": "Capacity factor",
-      "definition": "actual generation divided by theoretical maximum generation over a period.",
+      "definition": "Actual energy output divided by the maximum possible output at rated capacity over a specified period.",
       "strands": [
         "e-7-2"
       ],
       "sources": [
-        "ESS HL teaching pack"
+        "ESS HL teaching pack",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -1193,6 +1299,21 @@
       "aliases": []
     },
     {
+      "id": "e-6-carboncyclefeedback",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Carbon cycle feedback",
+      "definition": "A change in carbon exchanges that amplifies or dampens an initial climate change.",
+      "strands": [
+        "e-6-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-6-carbondioxideequivalentco2e",
       "topic": "e-6",
       "subject": "ess",
@@ -1208,6 +1329,21 @@
       "aliases": []
     },
     {
+      "id": "e-6-carbonleakage",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Carbon leakage",
+      "definition": "An increase in emissions elsewhere resulting from emission-reduction measures in one jurisdiction or sector.",
+      "strands": [
+        "e-6-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-6-carbonoffset",
       "topic": "e-6",
       "subject": "ess",
@@ -1216,6 +1352,21 @@
       "definition": "A claimed emissions reduction or removal used to compensate for emissions elsewhere; effectiveness depends on integrity and verification.",
       "strands": [
         "e-6-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-2-carbonresidencetime",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Carbon residence time",
+      "definition": "The average time carbon remains within a specified reservoir before transfer to another.",
+      "strands": [
+        "e-2-3"
       ],
       "sources": [
         "Original glossary definition"
@@ -1358,14 +1509,15 @@
       "id": "e-5-cationexchangecapacity",
       "topic": "e-5",
       "subject": "ess",
-      "level": "HL",
+      "level": "SL/HL",
       "term": "Cation exchange capacity",
-      "definition": "capacity to retain exchangeable positively charged ions.",
+      "definition": "The quantity of positively charged ions soil can hold and exchange per unit mass.",
       "strands": [
         "e-5-1"
       ],
       "sources": [
-        "ESS HL teaching pack"
+        "ESS HL teaching pack",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -1682,6 +1834,21 @@
       "aliases": []
     },
     {
+      "id": "e-3-conservationtranslocation",
+      "topic": "e-3",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Conservation translocation",
+      "definition": "Deliberate movement of organisms to achieve a conservation benefit.",
+      "strands": [
+        "e-3-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-2-consumer",
       "topic": "e-2",
       "subject": "ess",
@@ -1690,6 +1857,21 @@
       "definition": "An organism that obtains energy and organic matter by feeding on other organisms.",
       "strands": [
         "e-2-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-1-consumptionbasedaccounting",
+      "topic": "e-1",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Consumption-based accounting",
+      "definition": "Accounting for environmental impacts caused by final consumption, including impacts embodied in imported goods.",
+      "strands": [
+        "e-1-3"
       ],
       "sources": [
         "Original glossary definition"
@@ -1747,6 +1929,21 @@
       ],
       "sources": [
         "ESS HL teaching pack"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-7-criticalrawmaterial",
+      "topic": "e-7",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Critical raw material",
+      "definition": "A material of high economic importance whose supply is considered vulnerable to disruption.",
+      "strands": [
+        "e-7-1"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -1863,7 +2060,7 @@
       "subject": "ess",
       "level": "SL/HL",
       "term": "Density-independent factor",
-      "definition": "An influence on population growth whose effect does not systematically depend on population density.",
+      "definition": "An influence on a population whose effect does not systematically depend on population density.",
       "strands": [
         "e-2-1"
       ],
@@ -1916,6 +2113,21 @@
       "aliases": []
     },
     {
+      "id": "e-7-digestate",
+      "topic": "e-7",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Digestate",
+      "definition": "The nutrient-containing material remaining after anaerobic digestion.",
+      "strands": [
+        "e-7-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-econ-discountrate",
       "topic": "e-econ",
       "subject": "ess",
@@ -1937,6 +2149,21 @@
       "definition": "Concentration of oxygen dissolved in water, commonly measured in mg/L.",
       "strands": [
         "e-4-4"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-7-districtheating",
+      "topic": "e-7",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "District heating",
+      "definition": "Distribution of heat from a central source through a network to multiple buildings.",
+      "strands": [
+        "e-7-2"
       ],
       "sources": [
         "Original glossary definition"
@@ -2094,6 +2321,21 @@
       "aliases": []
     },
     {
+      "id": "e-2-ecologicalrelease",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Ecological release",
+      "definition": "Expansion of a species' abundance or niche when constraints such as competitors or predators are removed.",
+      "strands": [
+        "e-2-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-3-ecologicalrestoration",
       "topic": "e-3",
       "subject": "ess",
@@ -2115,6 +2357,21 @@
       "level": "SL/HL",
       "term": "Ecological succession",
       "definition": "Directional change in community composition and ecosystem structure over time after establishment or disturbance.",
+      "strands": [
+        "e-2-5"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-2-ecologicalthreshold",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Ecological threshold",
+      "definition": "A point at which a relatively small additional disturbance or driver produces a large change in ecosystem behaviour.",
       "strands": [
         "e-2-5"
       ],
@@ -2197,6 +2454,21 @@
       "aliases": []
     },
     {
+      "id": "e-6-effectiveradiativeforcing",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Effective radiative forcing",
+      "definition": "A change in Earth's net energy flux after rapid atmospheric adjustments, excluding surface-temperature response.",
+      "strands": [
+        "e-6-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-5-eluviation",
       "topic": "e-5",
       "subject": "ess",
@@ -2233,6 +2505,21 @@
       "definition": "A species naturally restricted to a particular geographic area.",
       "strands": [
         "e-3-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-3-endemism",
+      "topic": "e-3",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Endemism",
+      "definition": "Restriction of a species or other taxonomic group to a defined geographic area.",
+      "strands": [
+        "e-3-1"
       ],
       "sources": [
         "Original glossary definition"
@@ -2493,6 +2780,21 @@
       "aliases": []
     },
     {
+      "id": "e-law-environmentalliability",
+      "topic": "e-law",
+      "subject": "ess",
+      "level": "HL",
+      "term": "Environmental liability",
+      "definition": "Legal responsibility for environmental damage or associated remediation obligations.",
+      "strands": [
+        "e-law-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-1-environmentalperspective",
       "topic": "e-1",
       "subject": "ess",
@@ -2685,6 +2987,21 @@
       "aliases": []
     },
     {
+      "id": "e-3-extinctiondebt",
+      "topic": "e-3",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Extinction debt",
+      "definition": "Future extinctions expected to occur as a delayed consequence of past habitat loss or environmental change.",
+      "strands": [
+        "e-3-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-3-extirpation",
       "topic": "e-3",
       "subject": "ess",
@@ -2693,6 +3010,51 @@
       "definition": "Local disappearance of a species from a particular area.",
       "strands": [
         "e-3-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-2-facilitationinsuccession",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Facilitation in succession",
+      "definition": "A process whereby earlier colonists modify conditions in ways that help later species establish.",
+      "strands": [
+        "e-2-5"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-5-farmermanagednaturalregeneration",
+      "topic": "e-5",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Farmer-managed natural regeneration",
+      "definition": "Restoration of woody vegetation by protecting and managing naturally regenerating trees and shrubs on farmland.",
+      "strands": [
+        "e-5-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-feedconversionratio",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Feed conversion ratio",
+      "definition": "The mass of feed required per unit of animal biomass gained, under specified conditions.",
+      "strands": [
+        "e-4-3"
       ],
       "sources": [
         "Original glossary definition"
@@ -2865,6 +3227,21 @@
       "aliases": []
     },
     {
+      "id": "e-3-functionaldiversity",
+      "topic": "e-3",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Functional diversity",
+      "definition": "Variation in ecological traits and roles among organisms in a community.",
+      "strands": [
+        "e-3-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-3-geneflow",
       "topic": "e-3",
       "subject": "ess",
@@ -2972,7 +3349,7 @@
       "subject": "ess",
       "level": "SL/HL",
       "term": "Green infrastructure",
-      "definition": "Networks of natural and semi-natural features providing ecological functions and benefits.",
+      "definition": "A connected network of natural or designed green features providing ecological and social functions.",
       "strands": [
         "e-8-2"
       ],
@@ -3128,6 +3505,21 @@
       "aliases": []
     },
     {
+      "id": "e-8-heatactionplan",
+      "topic": "e-8",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Heat action plan",
+      "definition": "A coordinated set of warning, preparedness and exposure-reduction measures for extreme heat.",
+      "strands": [
+        "e-8-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-2-heterotroph",
       "topic": "e-2",
       "subject": "ess",
@@ -3200,6 +3592,21 @@
       ],
       "sources": [
         "ESS HL teaching pack"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-hypoxiczone",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Hypoxic zone",
+      "definition": "An area of water where dissolved oxygen is too low to support many oxygen-dependent organisms.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -3307,6 +3714,21 @@
       "aliases": []
     },
     {
+      "id": "e-2-inhibitioninsuccession",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Inhibition in succession",
+      "definition": "A process whereby established species impede recruitment or growth of subsequent species.",
+      "strands": [
+        "e-2-5"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-1-input",
       "topic": "e-1",
       "subject": "ess",
@@ -3371,6 +3793,21 @@
       "level": "SL/HL",
       "term": "Intensive farming",
       "definition": "Agriculture using high inputs or management per unit of land to obtain relatively high output.",
+      "strands": [
+        "e-5-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-5-intercropping",
+      "topic": "e-5",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Intercropping",
+      "definition": "Growing two or more crops together in the same field during part or all of their growth periods.",
       "strands": [
         "e-5-2"
       ],
@@ -3461,6 +3898,21 @@
       "sources": [
         "Strand revision bank",
         "Curriculum notes",
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-3-invasionpathway",
+      "topic": "e-3",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Invasion pathway",
+      "definition": "The route or mechanism by which a non-native species is introduced to a new area.",
+      "strands": [
+        "e-3-2"
+      ],
+      "sources": [
         "Original glossary definition"
       ],
       "aliases": []
@@ -3655,6 +4107,21 @@
       "aliases": []
     },
     {
+      "id": "e-econ-marginalabatementcost",
+      "topic": "e-econ",
+      "subject": "ess",
+      "level": "HL",
+      "term": "Marginal abatement cost",
+      "definition": "The additional cost of avoiding or reducing one more unit of pollution or emissions.",
+      "strands": [
+        "e-econ-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-4-marineprotectedarea",
       "topic": "e-4",
       "subject": "ess",
@@ -3762,6 +4229,21 @@
       "aliases": []
     },
     {
+      "id": "e-4-microcystin",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Microcystin",
+      "definition": "A group of toxins produced by some cyanobacteria, which can threaten water quality.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-8-migration",
       "topic": "e-8",
       "subject": "ess",
@@ -3770,6 +4252,21 @@
       "definition": "Movement of people changing their usual residence.",
       "strands": [
         "e-8-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-2-mineralisation",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Mineralisation",
+      "definition": "Microbial conversion of organic nutrients into inorganic forms.",
+      "strands": [
+        "e-2-3"
       ],
       "sources": [
         "Original glossary definition"
@@ -4118,6 +4615,21 @@
       "aliases": []
     },
     {
+      "id": "e-4-nutrientloading",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Nutrient loading",
+      "definition": "The rate or quantity of nutrients entering a defined water body or ecosystem.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-6-obliquity",
       "topic": "e-6",
       "subject": "ess",
@@ -4276,6 +4788,21 @@
       "level": "SL/HL",
       "term": "Ozone layer",
       "definition": "The region of the stratosphere containing relatively high ozone concentrations that absorb much harmful ultraviolet radiation.",
+      "strands": [
+        "e-6-4"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-6-ozonedepletingpotential",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Ozone-depleting potential",
+      "definition": "The relative ability of a substance to destroy stratospheric ozone compared with a reference substance.",
       "strands": [
         "e-6-4"
       ],
@@ -4548,6 +5075,21 @@
       "aliases": []
     },
     {
+      "id": "e-1-planetaryboundary",
+      "topic": "e-1",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Planetary boundary",
+      "definition": "A proposed biophysical threshold defining part of a safe operating space for humanity.",
+      "strands": [
+        "e-1-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-4-pointsourcepollution",
       "topic": "e-4",
       "subject": "ess",
@@ -4607,6 +5149,21 @@
       "aliases": []
     },
     {
+      "id": "e-2-populationbottleneck",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Population bottleneck",
+      "definition": "A severe reduction in population size that can reduce genetic variation through genetic drift.",
+      "strands": [
+        "e-2-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-8-populationgrowthrate",
       "topic": "e-8",
       "subject": "ess",
@@ -4628,14 +5185,15 @@
       "subject": "ess",
       "level": "SL/HL",
       "term": "Population momentum",
-      "definition": "Growth or decline continuing because of the age structure even after fertility changes.",
+      "definition": "Continued population growth or decline driven by age structure after fertility reaches replacement level.",
       "strands": [
         "e-8-1"
       ],
       "sources": [
         "Strand revision bank",
         "Curriculum notes",
-        "ESS HL teaching pack"
+        "ESS HL teaching pack",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -4692,6 +5250,21 @@
       "strands": [],
       "sources": [
         "Course revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-2-potentialevapotranspiration",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Potential evapotranspiration",
+      "definition": "The evaporation and transpiration that would occur under given meteorological conditions if water were not limiting.",
+      "strands": [
+        "e-2-4"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -4835,11 +5408,14 @@
       "subject": "ess",
       "level": "HL",
       "term": "Procedural justice",
-      "definition": "Fairness in access to and influence over decision-making.",
-      "strands": [],
+      "definition": "Fairness in decision-making processes, including access to information, participation and influence.",
+      "strands": [
+        "e-eth-1"
+      ],
       "sources": [
         "Strand revision bank",
-        "ESS HL teaching pack"
+        "ESS HL teaching pack",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -4850,6 +5426,21 @@
       "level": "SL/HL",
       "term": "Producer",
       "definition": "An autotroph forming the first trophic level of a food chain.",
+      "strands": [
+        "e-2-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-2-productionefficiency",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Production efficiency",
+      "definition": "The proportion of assimilated energy converted into new biomass after respiratory losses.",
       "strands": [
         "e-2-2"
       ],
@@ -4923,7 +5514,7 @@
       "subject": "ess",
       "level": "SL/HL",
       "term": "Rain shadow",
-      "definition": "A relatively dry area on the leeward side of elevated terrain.",
+      "definition": "An area of reduced precipitation on the leeward side of elevated terrain.",
       "strands": [
         "e-2-4"
       ],
@@ -4989,6 +5580,36 @@
       "aliases": []
     },
     {
+      "id": "e-econ-reboundeffect",
+      "topic": "e-econ",
+      "subject": "ess",
+      "level": "HL",
+      "term": "Rebound effect",
+      "definition": "A reduction in expected resource savings when improved efficiency changes behaviour or increases consumption.",
+      "strands": [
+        "e-econ-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-eth-recognitionjustice",
+      "topic": "e-eth",
+      "subject": "ess",
+      "level": "HL",
+      "term": "Recognition justice",
+      "definition": "Respect for the identities, knowledge, needs and rights of affected groups.",
+      "strands": [
+        "e-eth-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-4-recruitment",
       "topic": "e-4",
       "subject": "ess",
@@ -5015,6 +5636,21 @@
       ],
       "sources": [
         "Extended revision bank",
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-law-regulatorycompliance",
+      "topic": "e-law",
+      "subject": "ess",
+      "level": "HL",
+      "term": "Regulatory compliance",
+      "definition": "Meeting applicable legally binding environmental requirements.",
+      "strands": [
+        "e-law-1"
+      ],
+      "sources": [
         "Original glossary definition"
       ],
       "aliases": []
@@ -5117,6 +5753,21 @@
       "aliases": []
     },
     {
+      "id": "e-1-residencetime",
+      "topic": "e-1",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Residence time",
+      "definition": "The average time a substance remains in a defined store, often approximated as store size divided by its outflow rate.",
+      "strands": [
+        "e-1-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-4-residencetime",
       "topic": "e-4",
       "subject": "ess",
@@ -5182,7 +5833,7 @@
       "subject": "ess",
       "level": "SL/HL",
       "term": "Rewilding",
-      "definition": "Restoring ecological processes and self-regulating ecosystems, often through reduced intervention or species reintroduction.",
+      "definition": "Restoring ecological processes and self-sustaining functions, often through reduced intervention or species recovery.",
       "strands": [
         "e-3-3"
       ],
@@ -5313,14 +5964,15 @@
       "id": "e-8-secondarypollutant",
       "topic": "e-8",
       "subject": "ess",
-      "level": "HL",
+      "level": "SL/HL",
       "term": "Secondary pollutant",
-      "definition": "pollutant formed through environmental reactions.",
+      "definition": "A pollutant formed in the environment through reactions involving other emitted substances.",
       "strands": [
         "e-8-3"
       ],
       "sources": [
-        "ESS HL teaching pack"
+        "ESS HL teaching pack",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -5378,6 +6030,21 @@
       "definition": "A family of indices combining species richness and relative abundance; the direction of interpretation depends on the formula used.",
       "strands": [
         "e-3-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-5-soilaggregatestability",
+      "topic": "e-5",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Soil aggregate stability",
+      "definition": "The ability of soil particle clusters to resist breakdown when exposed to water or disturbance.",
+      "strands": [
+        "e-5-1"
       ],
       "sources": [
         "Original glossary definition"
@@ -5685,6 +6352,21 @@
       "aliases": []
     },
     {
+      "id": "e-8-streetcanyon",
+      "topic": "e-8",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Street canyon",
+      "definition": "A street bounded by buildings that can modify wind, radiation and pollutant dispersion.",
+      "strands": [
+        "e-8-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-5-subsistenceagriculture",
       "topic": "e-5",
       "subject": "ess",
@@ -5821,6 +6503,21 @@
       "aliases": []
     },
     {
+      "id": "e-1-systemdynamics",
+      "topic": "e-1",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "System dynamics",
+      "definition": "The study of how stocks, flows, feedbacks and delays generate behaviour over time.",
+      "strands": [
+        "e-1-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-skills-systematicerror",
       "topic": "e-skills",
       "subject": "ess",
@@ -5860,6 +6557,21 @@
       ],
       "sources": [
         "ESS HL teaching pack"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-6-temperatureinversion",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Temperature inversion",
+      "definition": "An atmospheric layer in which temperature increases with altitude rather than decreasing.",
+      "strands": [
+        "e-6-1"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -5937,6 +6649,21 @@
       ],
       "sources": [
         "ESS HL teaching pack"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-1-throughput",
+      "topic": "e-1",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Throughput",
+      "definition": "The flow of matter or energy through a system over a specified period.",
+      "strands": [
+        "e-1-2"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -6289,12 +7016,42 @@
       "aliases": []
     },
     {
+      "id": "e-1-valuepluralism",
+      "topic": "e-1",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Value pluralism",
+      "definition": "Recognition that multiple environmental values may coexist and cannot always be reduced to a single measure.",
+      "strands": [
+        "e-1-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-7-waste",
       "topic": "e-7",
       "subject": "ess",
       "level": "SL/HL",
       "term": "Waste",
       "definition": "Material discarded because it is unwanted or no longer useful to its holder.",
+      "strands": [
+        "e-7-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-7-wastediversionrate",
+      "topic": "e-7",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Waste diversion rate",
+      "definition": "The percentage of waste directed away from a specified disposal route, with the denominator and pathways defined.",
       "strands": [
         "e-7-3"
       ],
@@ -6394,6 +7151,21 @@
       "aliases": []
     },
     {
+      "id": "e-4-waterstress",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Water stress",
+      "definition": "Pressure on water resources when demand is high relative to available water of adequate quality.",
+      "strands": [
+        "e-4-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "e-4-watertreatment",
       "topic": "e-4",
       "subject": "ess",
@@ -6403,6 +7175,21 @@
       "strands": [],
       "sources": [
         "Extended revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-waterenergynexus",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Water-energy nexus",
+      "definition": "The interdependence of water provision and energy production or consumption.",
+      "strands": [
+        "e-4-2"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -6484,8 +7271,10 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Active layer",
-      "definition": "The surface layer above permafrost that thaws and refreezes seasonally.",
-      "strands": [],
+      "definition": "The surface layer above permafrost that seasonally thaws and refreezes.",
+      "strands": [
+        "g-c-1"
+      ],
       "sources": [
         "Extended revision bank",
         "Original glossary definition"
@@ -6628,10 +7417,13 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Antecedent moisture",
-      "definition": "Water already present in a catchment before a rainfall event.",
-      "strands": [],
+      "definition": "The water already present in soil before a precipitation event.",
+      "strands": [
+        "g-a-2"
+      ],
       "sources": [
-        "Strand revision bank"
+        "Strand revision bank",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -6691,6 +7483,21 @@
       "aliases": []
     },
     {
+      "id": "g-c-aridityindex",
+      "topic": "g-c",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Aridity index",
+      "definition": "A measure of dryness commonly expressed as precipitation divided by potential evapotranspiration.",
+      "strands": [
+        "g-c-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-b-backwash",
       "topic": "g-b",
       "subject": "geography",
@@ -6739,6 +7546,21 @@
       "strands": [],
       "sources": [
         "Strand revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-g-bidrentgradient",
+      "topic": "g-g",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Bid-rent gradient",
+      "definition": "The change in willingness to pay for land with distance or accessibility from a key urban location.",
+      "strands": [
+        "g-g-1"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -6894,6 +7716,36 @@
       "aliases": []
     },
     {
+      "id": "g-climate-climateattribution",
+      "topic": "g-climate",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Climate attribution",
+      "definition": "Analysis of the extent to which human or natural influences affect the likelihood or intensity of observed climate changes or events.",
+      "strands": [
+        "g-climate-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-climate-climateforcing",
+      "topic": "g-climate",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Climate forcing",
+      "definition": "An external influence on the Earth's energy balance, such as a change in greenhouse gas concentrations or solar radiation.",
+      "strands": [
+        "g-climate-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-climate-climatejustice",
       "topic": "g-climate",
       "subject": "geography",
@@ -6916,6 +7768,21 @@
       "strands": [],
       "sources": [
         "Course revision bank",
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-climate-climatesensitivity",
+      "topic": "g-climate",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Climate sensitivity",
+      "definition": "The change in equilibrium global mean surface temperature following a specified forcing, commonly doubled atmospheric carbon dioxide.",
+      "strands": [
+        "g-climate-1"
+      ],
+      "sources": [
         "Original glossary definition"
       ],
       "aliases": []
@@ -6947,6 +7814,21 @@
       "aliases": []
     },
     {
+      "id": "g-b-coastalsqueeze",
+      "topic": "g-b",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Coastal squeeze",
+      "definition": "Loss of intertidal habitat when rising sea levels and fixed landward barriers prevent its migration inland.",
+      "strands": [
+        "g-b-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-e-communityparticipation",
       "topic": "g-e",
       "subject": "geography",
@@ -6969,6 +7851,21 @@
       "strands": [],
       "sources": [
         "Extended revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-risk-compoundhazard",
+      "topic": "g-risk",
+      "subject": "geography",
+      "level": "HL",
+      "term": "Compound hazard",
+      "definition": "Hazardous conditions arising from multiple interacting or concurrent drivers or events.",
+      "strands": [
+        "g-risk-2"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -7059,8 +7956,10 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Counterurbanisation",
-      "definition": "Movement from larger urban settlements to smaller settlements or rural areas.",
-      "strands": [],
+      "definition": "Net movement of people from larger urban areas to smaller settlements or rural areas.",
+      "strands": [
+        "g-g-2"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -7124,10 +8023,13 @@
       "subject": "geography",
       "level": "HL",
       "term": "Cultural hybridisation",
-      "definition": "Combination of cultural practices or identities through interaction.",
-      "strands": [],
+      "definition": "Creation of new cultural forms through interaction and blending of different cultural practices.",
+      "strands": [
+        "g-dev-2"
+      ],
       "sources": [
-        "Extended revision bank"
+        "Extended revision bank",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -7218,6 +8120,21 @@
       "aliases": []
     },
     {
+      "id": "g-c-desertpavement",
+      "topic": "g-c",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Desert pavement",
+      "definition": "A surface layer of closely packed stones left or concentrated by sediment removal and other processes.",
+      "strands": [
+        "g-c-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-c-desertification",
       "topic": "g-c",
       "subject": "geography",
@@ -7252,6 +8169,21 @@
       "term": "Diaspora",
       "definition": "A population dispersed from an ancestral homeland that maintains connections or identity across places.",
       "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-f-dietarydiversity",
+      "topic": "g-f",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Dietary diversity",
+      "definition": "The variety of food groups consumed over a specified period, used as an indicator of diet quality.",
+      "strands": [
+        "g-f-1"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -7322,6 +8254,21 @@
       "strands": [],
       "sources": [
         "Strand revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-f-diseasevector",
+      "topic": "g-f",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Disease vector",
+      "definition": "An organism that transmits a pathogen between hosts.",
+      "strands": [
+        "g-f-2"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -7544,6 +8491,21 @@
       "aliases": []
     },
     {
+      "id": "g-res-embodiedwater",
+      "topic": "g-res",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Embodied water",
+      "definition": "Water used in the production of a good or service, including its supply chain.",
+      "strands": [
+        "g-res-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-f-endemicdisease",
       "topic": "g-f",
       "subject": "geography",
@@ -7717,6 +8679,21 @@
       "aliases": []
     },
     {
+      "id": "g-res-extendedproducerresponsibility",
+      "topic": "g-res",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Extended producer responsibility",
+      "definition": "A policy making producers responsible for specified costs or management of products after consumer use.",
+      "strands": [
+        "g-res-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-c-extremeenvironment",
       "topic": "g-c",
       "subject": "geography",
@@ -7748,8 +8725,25 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Fetch",
-      "definition": "The distance over which wind blows across water to generate waves.",
-      "strands": [],
+      "definition": "The distance over open water across which wind blows to generate waves.",
+      "strands": [
+        "g-b-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-a-floodrecurrenceinterval",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Flood recurrence interval",
+      "definition": "The inverse of the annual probability of a flood of a specified magnitude being exceeded, assuming stable conditions.",
+      "strands": [
+        "g-a-2"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -7787,10 +8781,13 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Floodplain zoning",
-      "definition": "Land-use regulation based on flood hazard and exposure.",
-      "strands": [],
+      "definition": "Land-use regulation that restricts vulnerable development in areas exposed to flooding.",
+      "strands": [
+        "g-a-2"
+      ],
       "sources": [
-        "Strand revision bank"
+        "Strand revision bank",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -7907,9 +8904,10 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Food sovereignty",
-      "definition": "The right of peoples to shape their own food and agricultural systems.",
+      "definition": "The principle that people should have meaningful control over their food and agricultural systems.",
       "strands": [
-        "g-f-3"
+        "g-f-3",
+        "g-f-4"
       ],
       "sources": [
         "Curriculum notes",
@@ -8113,6 +9111,21 @@
       "aliases": []
     },
     {
+      "id": "g-power-geopoliticalleverage",
+      "topic": "g-power",
+      "subject": "geography",
+      "level": "HL",
+      "term": "Geopolitical leverage",
+      "definition": "The ability of a state or other actor to influence decisions through strategic resources, location, networks or power.",
+      "strands": [
+        "g-power-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-power-geopolitics",
       "topic": "g-power",
       "subject": "geography",
@@ -8222,10 +9235,13 @@
       "subject": "geography",
       "level": "HL",
       "term": "Global production network",
-      "definition": "Interconnected activities producing and distributing goods across places.",
-      "strands": [],
+      "definition": "A linked system of firms, labour, institutions and places involved in producing and distributing goods or services.",
+      "strands": [
+        "g-power-2"
+      ],
       "sources": [
-        "Extended revision bank"
+        "Extended revision bank",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -8538,6 +9554,21 @@
       "aliases": []
     },
     {
+      "id": "g-a-hydraulicradius",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Hydraulic radius",
+      "definition": "Cross-sectional flow area divided by wetted perimeter, indicating the geometrical efficiency of a channel.",
+      "strands": [
+        "g-a-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-a-hydrograph",
       "topic": "g-a",
       "subject": "geography",
@@ -8758,8 +9789,10 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Lahar",
-      "definition": "A flow of water and volcanic debris moving down slopes or valleys.",
-      "strands": [],
+      "definition": "A rapidly moving mixture of water and volcanic debris that flows downslope.",
+      "strands": [
+        "g-d-1"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -8778,6 +9811,21 @@
       "sources": [
         "Strand revision bank",
         "Curriculum notes"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-e-leakageoftourismrevenue",
+      "topic": "g-e",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Leakage of tourism revenue",
+      "definition": "The portion of tourist spending that leaves the destination economy through imports, foreign ownership or other transfers.",
+      "strands": [
+        "g-e-2"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -8850,6 +9898,21 @@
       "aliases": []
     },
     {
+      "id": "g-dev-localisation",
+      "topic": "g-dev",
+      "subject": "geography",
+      "level": "HL",
+      "term": "Localisation",
+      "definition": "Adaptation of practices, products or decisions to local needs, identities or conditions.",
+      "strands": [
+        "g-dev-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-b-longshoredrift",
       "topic": "g-b",
       "subject": "geography",
@@ -8878,6 +9941,21 @@
       "aliases": []
     },
     {
+      "id": "g-climate-maladaptation",
+      "topic": "g-climate",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Maladaptation",
+      "definition": "An action intended to reduce climate risk that instead increases vulnerability or shifts risk elsewhere or into the future.",
+      "strands": [
+        "g-climate-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-f-malnutrition",
       "topic": "g-f",
       "subject": "geography",
@@ -8887,6 +9965,21 @@
       "strands": [],
       "sources": [
         "Extended revision bank",
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-b-managedrealignment",
+      "topic": "g-b",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Managed realignment",
+      "definition": "The planned relocation or removal of coastal defences to allow shoreline change or tidal inundation.",
+      "strands": [
+        "g-b-3"
+      ],
+      "sources": [
         "Original glossary definition"
       ],
       "aliases": []
@@ -8963,6 +10056,21 @@
       "aliases": []
     },
     {
+      "id": "g-res-materialfootprint",
+      "topic": "g-res",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Material footprint",
+      "definition": "The global quantity of raw materials extracted to meet the final consumption demand of a population or economy.",
+      "strands": [
+        "g-res-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-g-megacity",
       "topic": "g-g",
       "subject": "geography",
@@ -8970,6 +10078,21 @@
       "term": "Megacity",
       "definition": "An urban agglomeration with at least ten million inhabitants.",
       "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-pop-migrationcorridor",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Migration corridor",
+      "definition": "A recurring pathway linking origin and destination areas through flows of migrants.",
+      "strands": [
+        "g-pop-2"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -9002,6 +10125,21 @@
       "strands": [],
       "sources": [
         "Strand revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-d-momentmagnitude",
+      "topic": "g-d",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Moment magnitude",
+      "definition": "A logarithmic earthquake magnitude scale based on seismic moment, reflecting fault area, slip and rock rigidity.",
+      "strands": [
+        "g-d-1"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -9054,6 +10192,21 @@
       "strands": [],
       "sources": [
         "Strand revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-dev-multidimensionalpoverty",
+      "topic": "g-dev",
+      "subject": "geography",
+      "level": "HL",
+      "term": "Multidimensional poverty",
+      "definition": "Deprivation measured across several dimensions of well-being rather than income alone.",
+      "strands": [
+        "g-dev-1"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -9111,6 +10264,36 @@
       "strands": [],
       "sources": [
         "Extended revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-pop-netmigrationrate",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Net migration rate",
+      "definition": "Immigrants minus emigrants per 1,000 population during a specified period.",
+      "strands": [
+        "g-pop-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-c-nivation",
+      "topic": "g-c",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Nivation",
+      "definition": "Snow-patch-associated weathering and erosion that can enlarge hollows in cold environments.",
+      "strands": [
+        "g-c-2"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -9206,6 +10389,21 @@
       "aliases": []
     },
     {
+      "id": "g-pop-oldagedependencyratio",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Old-age dependency ratio",
+      "definition": "The number of older people relative to the working-age population, expressed per 100 under specified age definitions.",
+      "strands": [
+        "g-pop-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-power-outsourcing",
       "topic": "g-power",
       "subject": "geography",
@@ -9251,7 +10449,9 @@
       "level": "SL/HL",
       "term": "Overtourism",
       "definition": "Visitor pressure that causes unacceptable impacts on residents, environments or visitor experiences.",
-      "strands": [],
+      "strands": [
+        "g-e-2"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -9365,6 +10565,21 @@
       "aliases": []
     },
     {
+      "id": "g-a-pointbar",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Point bar",
+      "definition": "A depositional feature on the inner bank of a river bend.",
+      "strands": [
+        "g-a-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-risk-politicalrisk",
       "topic": "g-risk",
       "subject": "geography",
@@ -9372,6 +10587,21 @@
       "term": "Political risk",
       "definition": "Potential loss or disruption arising from political events, policy changes or instability.",
       "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-a-pool",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Pool",
+      "definition": "A deeper, relatively slower-flowing section of a stream.",
+      "strands": [
+        "g-a-1"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -9939,6 +11169,21 @@
       "aliases": []
     },
     {
+      "id": "g-a-riffle",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Riffle",
+      "definition": "A shallow, relatively fast-flowing section of a stream, commonly over coarse sediment.",
+      "strands": [
+        "g-a-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-d-risk",
       "topic": "g-d",
       "subject": "geography",
@@ -9975,6 +11220,36 @@
       "strands": [],
       "sources": [
         "Extended revision bank"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-a-rivercapacity",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "River capacity",
+      "definition": "The total quantity of sediment a river can transport under particular flow conditions.",
+      "strands": [
+        "g-a-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-a-rivercompetence",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "River competence",
+      "definition": "The largest particle size a river can transport under particular flow conditions.",
+      "strands": [
+        "g-a-1"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -10062,10 +11337,13 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Seasonality",
-      "definition": "Recurring variation in demand across the year.",
-      "strands": [],
+      "definition": "Regular variation in tourism demand across seasons or periods of the year.",
+      "strands": [
+        "g-e-1"
+      ],
       "sources": [
-        "Extended revision bank"
+        "Extended revision bank",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -10091,8 +11369,10 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Sediment cell",
-      "definition": "A coastal compartment with linked sediment sources, pathways and sinks.",
-      "strands": [],
+      "definition": "A coastal system within which sediment is sourced, transferred and deposited, with limited exchange across its boundaries.",
+      "strands": [
+        "g-b-2"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -10106,6 +11386,21 @@
       "term": "SEEP",
       "definition": "A framework considering social, economic, environmental and political dimensions of geographical issues.",
       "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-d-seismicgap",
+      "topic": "g-d",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Seismic gap",
+      "definition": "A segment of an active fault that has experienced relatively little recent seismic rupture compared with nearby segments.",
+      "strands": [
+        "g-d-1"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -10151,6 +11446,21 @@
       "aliases": []
     },
     {
+      "id": "g-d-socialvulnerability",
+      "topic": "g-d",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Social vulnerability",
+      "definition": "Social and economic conditions that affect people's ability to anticipate, cope with and recover from hazards.",
+      "strands": [
+        "g-d-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-b-softengineering",
       "topic": "g-b",
       "subject": "geography",
@@ -10186,8 +11496,10 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Solifluction",
-      "definition": "Slow downslope movement of waterlogged soil or sediment, often over frozen or impermeable ground.",
-      "strands": [],
+      "definition": "Slow downslope movement of water-saturated soil, often above frozen or impermeable ground.",
+      "strands": [
+        "g-c-2"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -10272,6 +11584,21 @@
       "aliases": []
     },
     {
+      "id": "g-pop-stepmigration",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Step migration",
+      "definition": "Migration through a sequence of intermediate locations rather than a single direct move.",
+      "strands": [
+        "g-pop-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-b-stormsurge",
       "topic": "g-b",
       "subject": "geography",
@@ -10308,6 +11635,21 @@
       "term": "Suburbanisation",
       "definition": "Movement of population or activities from inner urban areas to surrounding suburbs.",
       "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-risk-supplychainconcentration",
+      "topic": "g-risk",
+      "subject": "geography",
+      "level": "HL",
+      "term": "Supply chain concentration",
+      "definition": "Dependence on a small number of suppliers, locations or routes, potentially increasing disruption risk.",
+      "strands": [
+        "g-risk-1"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -10432,6 +11774,21 @@
       "aliases": []
     },
     {
+      "id": "g-a-thalweg",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Thalweg",
+      "definition": "The line following the deepest part of a river channel.",
+      "strands": [
+        "g-a-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-c-thawsettlement",
       "topic": "g-c",
       "subject": "geography",
@@ -10458,6 +11815,21 @@
       "aliases": []
     },
     {
+      "id": "g-c-thermokarst",
+      "topic": "g-c",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Thermokarst",
+      "definition": "Irregular terrain created when ice-rich permafrost thaws and the ground subsides.",
+      "strands": [
+        "g-c-1"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-a-throughflow",
       "topic": "g-a",
       "subject": "geography",
@@ -10478,6 +11850,21 @@
       "term": "Time–space compression",
       "definition": "Reduction in the practical significance of distance through faster transport or communication.",
       "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-b-tombolo",
+      "topic": "g-b",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Tombolo",
+      "definition": "A sediment ridge connecting an island to the mainland or another island.",
+      "strands": [
+        "g-b-2"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -10528,8 +11915,10 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Tourism multiplier",
-      "definition": "Additional economic activity generated as tourist spending circulates through the local economy.",
-      "strands": [],
+      "definition": "The ratio of total local economic change generated by tourist expenditure to the initial spending.",
+      "strands": [
+        "g-e-1"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -10554,8 +11943,10 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Tourist carrying capacity",
-      "definition": "The level of visitor use a destination can accommodate without unacceptable ecological, social or experiential deterioration.",
-      "strands": [],
+      "definition": "A context-dependent level of visitor use beyond which unacceptable environmental or social impacts occur.",
+      "strands": [
+        "g-e-1"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -10569,6 +11960,21 @@
       "term": "Trade bloc",
       "definition": "A group of countries reducing trade barriers among members.",
       "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-power-tradefacilitation",
+      "topic": "g-power",
+      "subject": "geography",
+      "level": "HL",
+      "term": "Trade facilitation",
+      "definition": "Measures that reduce administrative and logistical barriers to the movement of goods across borders.",
+      "strands": [
+        "g-power-3"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -10614,13 +12020,30 @@
       "aliases": []
     },
     {
+      "id": "g-risk-transformativeresilience",
+      "topic": "g-risk",
+      "subject": "geography",
+      "level": "HL",
+      "term": "Transformative resilience",
+      "definition": "The ability to change underlying structures and practices when maintaining the existing system is inadequate.",
+      "strands": [
+        "g-risk-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-g-transitorienteddevelopment",
       "topic": "g-g",
       "subject": "geography",
       "level": "SL/HL",
       "term": "Transit-oriented development",
-      "definition": "Compact mixed-use development organised around accessible public transport.",
-      "strands": [],
+      "definition": "Compact mixed-use development organised around accessible public transport stations or corridors.",
+      "strands": [
+        "g-g-4"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -10641,6 +12064,36 @@
       "aliases": [
         "Transnational corporation"
       ]
+    },
+    {
+      "id": "g-g-transportpoverty",
+      "topic": "g-g",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Transport poverty",
+      "definition": "Limited access to affordable, safe and reliable transport needed for essential activities.",
+      "strands": [
+        "g-g-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-power-transshipment",
+      "topic": "g-power",
+      "subject": "geography",
+      "level": "HL",
+      "term": "Transshipment",
+      "definition": "Transfer of goods between vessels or transport modes during a journey.",
+      "strands": [
+        "g-power-2"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
     },
     {
       "id": "g-d-tsunami",
@@ -10740,17 +12193,48 @@
       "aliases": []
     },
     {
+      "id": "g-g-urbanheatislandintensity",
+      "topic": "g-g",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Urban heat island intensity",
+      "definition": "The temperature difference between an urban area and an appropriate surrounding reference area.",
+      "strands": [
+        "g-g-3"
+      ],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
       "id": "g-g-urbanhierarchy",
       "topic": "g-g",
       "subject": "geography",
       "level": "SL/HL",
       "term": "Urban hierarchy",
-      "definition": "Ordering of settlements by size or function.",
+      "definition": "Ranking of settlements according to their functions, size and service provision.",
       "strands": [
         "g-g-1"
       ],
       "sources": [
-        "Curriculum notes"
+        "Curriculum notes",
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-g-urbaninfill",
+      "topic": "g-g",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Urban infill",
+      "definition": "Development of vacant or underused land within an existing built-up area.",
+      "strands": [
+        "g-g-2"
+      ],
+      "sources": [
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -10962,11 +12446,14 @@
       "subject": "geography",
       "level": "SL/HL",
       "term": "Wave refraction",
-      "definition": "Bending of waves as wave speed changes in shallower water.",
-      "strands": [],
+      "definition": "The bending of wave crests as different parts of a wave travel at different speeds in varying water depths.",
+      "strands": [
+        "g-b-2"
+      ],
       "sources": [
         "Extended revision bank",
-        "Strand revision bank"
+        "Strand revision bank",
+        "Original glossary definition"
       ],
       "aliases": []
     },
@@ -10978,6 +12465,21 @@
       "term": "Weather",
       "definition": "Short-term atmospheric conditions at a specific place and time.",
       "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-a-wettedperimeter",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Wetted perimeter",
+      "definition": "The length of riverbed and banks in contact with flowing water across a channel cross-section.",
+      "strands": [
+        "g-a-1"
+      ],
       "sources": [
         "Original glossary definition"
       ],
@@ -11004,6 +12506,21 @@
       "term": "Youthful population",
       "definition": "A population with a high proportion of children and young people.",
       "strands": [],
+      "sources": [
+        "Original glossary definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "g-f-zoonosis",
+      "topic": "g-f",
+      "subject": "geography",
+      "level": "SL/HL",
+      "term": "Zoonosis",
+      "definition": "An infectious disease that can spread naturally between vertebrate animals and humans.",
+      "strands": [
+        "g-f-2"
+      ],
       "sources": [
         "Original glossary definition"
       ],
