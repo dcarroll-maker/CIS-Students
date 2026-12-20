@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T13:55:20.879223+00:00",
+  "updated": "2026-12-20T23:46:52.320611+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 5
+      "count": 2
     },
     {
       "name": "The New Humanitarian",
@@ -48,7 +48,7 @@
       "name": "NPR",
       "feed": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "WHO",
@@ -66,13 +66,13 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 3
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,34 @@
     }
   ],
   "articles": [
+    {
+      "title": "Hunger and child malnutrition worsening in Haiti, aid worker warns",
+      "url": "https://www.npr.org/2026/12/20/nx-s1-6040029/hunger-and-child-malnutrition-worsening-in-haiti-aid-worker-warns",
+      "source": "NPR",
+      "date": "2026-12-20T22:28:46+00:00",
+      "topics": [
+        "g-f"
+      ]
+    },
+    {
+      "title": "Who is Iran’s new oil minister, Hamid Bovard?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/who-is-irans-new-oil-minister-hamid-bovard?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-20T20:19:08+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Chile suspends Anglo American copper mine after toxic river spill",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/20/chile-suspends-anglo-american-copper-mine-after-toxic-river-spill?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-20T18:09:55+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
     {
       "title": "Trump admin moves to deport Somali refugees: Why has it raised alarm?",
       "url": "https://www.aljazeera.com/news/2026/12/20/trump-admin-moves-to-deport-somali-refugees-why-has-it-raised-alarm?traffic_source=rss",
@@ -98,6 +126,15 @@
       "date": "2026-12-20T12:08:06+00:00",
       "topics": [
         "e-7"
+      ]
+    },
+    {
+      "title": "The courage to speak out and defend human rights",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169026",
+      "source": "UN News",
+      "date": "2026-12-20T12:00:00+00:00",
+      "topics": [
+        "g-dev"
       ]
     },
     {
@@ -190,6 +227,16 @@
       ]
     },
     {
+      "title": "Tell-tail signs: urban fox monitoring app aims to map their comings and goings",
+      "url": "https://www.theguardian.com/environment/2026/dec/19/urban-fox-monitoring-app-map",
+      "source": "The Guardian",
+      "date": "2026-12-19T06:00:30+00:00",
+      "topics": [
+        "g-g",
+        "e-8"
+      ]
+    },
+    {
       "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
       "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
       "source": "Mongabay",
@@ -275,6 +322,16 @@
       "date": "2026-12-18T13:17:07+00:00",
       "topics": [
         "e-3"
+      ]
+    },
+    {
+      "title": "‘Worst dengue season in history’: El Niño fuels health emergency in Peru",
+      "url": "https://www.theguardian.com/global-development/2026/dec/18/health-dengue-worst-history-emergency-peru-el-nino-floods-heat-mosquito",
+      "source": "The Guardian",
+      "date": "2026-12-18T13:00:09+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
       ]
     },
     {
@@ -401,6 +458,16 @@
       "date": "2026-12-18T06:03:26+00:00",
       "topics": [
         "e-7"
+      ]
+    },
+    {
+      "title": "Plenty to cheer for climate in 10-year plan but key questions left unanswered",
+      "url": "https://www.theguardian.com/environment/2026/dec/18/10-year-plan-climate-environment-nature",
+      "source": "The Guardian",
+      "date": "2026-12-18T06:00:04+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
       ]
     },
     {
