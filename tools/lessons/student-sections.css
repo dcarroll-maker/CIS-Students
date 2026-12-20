@@ -87,3 +87,5 @@ nav .cis-primary-learning a{min-height:44px;font-size:14px!important;padding:10p
 
 /* V3.2: dedicated fifth core learning section. */
 @media(min-width:950px){.cis-section-tabs,.cis-primary-learning{grid-template-columns:repeat(5,minmax(0,1fr))}}
+/* ESS has six primary sections; balance the layout without changing Geography. */
+@media(min-width:950px){.cis-primary-learning:has(#cis-ess-overview-videos),.cis-section-tabs:has([data-target="overview"]){grid-template-columns:repeat(3,minmax(0,1fr))}}

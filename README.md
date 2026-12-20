@@ -31,3 +31,7 @@ Existing lesson and data assets are retained. The public case library includes o
 ## Video publisher review v3.3.0 · 20 December 2026
 - Both subject video libraries retain complete syllabus-point coverage, now with publisher categories, a source-quality filter and additional viewing.
 - [Review and verification](VIDEO_LIBRARY_CHANGELOG.md).
+
+## ESS Syllabus Overview Videos v3.4.0 · 20 December 2026
+- [Syllabus Overview Videos](tools/lessons/ess-overview-videos.html?subject=ess) — exclusively Mr Kremer, current syllabus, thumbnail cards and HL chapters.
+- [Release notes and verification](ESS_OVERVIEW_VIDEOS_CHANGELOG.md).

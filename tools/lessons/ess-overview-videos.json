@@ -1,0 +1,707 @@
+{
+  "version": "1.0.0",
+  "reviewed": "2026-12-20",
+  "channel": "https://www.youtube.com/@MrKremerScience",
+  "playlist": "https://www.youtube.com/playlist?list=PLyuOk5nfmFpeXr3RdZeT6HTixf-3WMtK8",
+  "videos": [
+    {
+      "code": "all",
+      "level": "SL/HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Every ESS topic in 30 minutes",
+      "duration": "28 min",
+      "group": "all"
+    },
+    {
+      "code": "all",
+      "level": "SL/HL",
+      "id": "fliY98FNCbM",
+      "title": "The IB ESS story in eight ideas",
+      "duration": "5:38",
+      "group": "all"
+    },
+    {
+      "code": "all",
+      "level": "SL/HL",
+      "id": "jy7z0d8oJ2U",
+      "title": "Introduction to IB Environmental Systems and Societies",
+      "duration": "5:06",
+      "group": "all"
+    },
+    {
+      "code": "1",
+      "level": "SL/HL",
+      "id": "TOwBI9zx3Gs",
+      "title": "Foundations – full topic revision",
+      "duration": "1 h 6 min",
+      "group": "1"
+    },
+    {
+      "code": "1",
+      "level": "SL/HL",
+      "id": "TwI8nM86I9A",
+      "title": "Foundations – case studies",
+      "duration": "9:58",
+      "group": "1"
+    },
+    {
+      "code": "1.1",
+      "level": "SL/HL",
+      "id": "IhXHSYejsr4",
+      "title": "Perspectives and environmental value systems",
+      "duration": "11:28",
+      "group": "1"
+    },
+    {
+      "code": "1.2",
+      "level": "SL/HL",
+      "id": "q_pSo2o-s9o",
+      "title": "Systems – part 1",
+      "duration": "",
+      "group": "1"
+    },
+    {
+      "code": "1.2",
+      "level": "SL/HL",
+      "id": "SySHYWFoWO4",
+      "title": "Systems – part 2",
+      "duration": "12:05",
+      "group": "1"
+    },
+    {
+      "code": "1.3",
+      "level": "SL/HL",
+      "id": "JgzWSzplcWQ",
+      "title": "Sustainability – full subtopic revision",
+      "duration": "38 min",
+      "group": "1"
+    },
+    {
+      "code": "1.3",
+      "level": "SL/HL",
+      "id": "lndlzozTqsc",
+      "title": "Ecological, social and economic pillars",
+      "duration": "10:53",
+      "group": "1"
+    },
+    {
+      "code": "1.3",
+      "level": "SL/HL",
+      "id": "XmAdQjBpwSY",
+      "title": "Environmental justice and pollution",
+      "duration": "15 min",
+      "group": "1"
+    },
+    {
+      "code": "1.3",
+      "level": "SL/HL",
+      "id": "u8PLCtA2J-w",
+      "title": "Doughnut economics and sustainability frameworks",
+      "duration": "12:08",
+      "group": "1"
+    },
+    {
+      "code": "2",
+      "level": "SL/HL",
+      "id": "TS0izt9WxBo",
+      "title": "Ecology – full SL and HL revision",
+      "duration": "1 h 29 min",
+      "group": "2"
+    },
+    {
+      "code": "2",
+      "level": "SL/HL",
+      "id": "GhRAJB_09wQ",
+      "title": "Ecology – case studies",
+      "duration": "7:41",
+      "group": "2"
+    },
+    {
+      "code": "2.1",
+      "level": "SL",
+      "id": "xJv8IsAyfJo",
+      "title": "Ecosystem interactions and populations",
+      "duration": "16 min",
+      "group": "2"
+    },
+    {
+      "code": "2.1",
+      "level": "SL",
+      "id": "n9vpVoaRf5M",
+      "title": "Population dynamics",
+      "duration": "10:20",
+      "group": "2"
+    },
+    {
+      "code": "2.1",
+      "level": "SL",
+      "id": "KTwRuqnSm3k",
+      "title": "Population sampling and ecosystem stability",
+      "duration": "10:03",
+      "group": "2"
+    },
+    {
+      "code": "2.1",
+      "level": "HL",
+      "id": "5egJOT1RhcQ",
+      "title": "Fundamental and realised niches",
+      "duration": "4:15",
+      "group": "2"
+    },
+    {
+      "code": "2.2",
+      "level": "SL",
+      "id": "4KAi2hT-ONk",
+      "title": "Energy and biomass – energy efficiency",
+      "duration": "3:57",
+      "group": "2"
+    },
+    {
+      "code": "2.2",
+      "level": "SL",
+      "id": "Gt-11jlFsUg",
+      "title": "Energy transfer and ecosystem structure",
+      "duration": "5:35",
+      "group": "2"
+    },
+    {
+      "code": "2.2",
+      "level": "HL",
+      "id": "1adZG3NtO0Q",
+      "title": "Energy flow and food choices",
+      "duration": "5:15",
+      "group": "2"
+    },
+    {
+      "code": "2.3",
+      "level": "SL",
+      "id": "EIouuion2-g",
+      "title": "Biogeochemical cycles",
+      "duration": "9:08",
+      "group": "2"
+    },
+    {
+      "code": "2.3",
+      "level": "HL",
+      "id": "GrQoH403dEY",
+      "title": "Nitrogen cycling",
+      "duration": "18 min",
+      "group": "2"
+    },
+    {
+      "code": "2.4",
+      "level": "SL",
+      "id": "JF_BgH_c07s",
+      "title": "Climate and biomes",
+      "duration": "10 min",
+      "group": "2"
+    },
+    {
+      "code": "2.4",
+      "level": "HL",
+      "id": "v1SOYPrINsw",
+      "title": "El Niño, climate change and cyclones",
+      "duration": "15 min",
+      "group": "2"
+    },
+    {
+      "code": "2.5",
+      "level": "SL",
+      "id": "67A_yzqa71Y",
+      "title": "Zonation and succession",
+      "duration": "18 min",
+      "group": "2"
+    },
+    {
+      "code": "2.5",
+      "level": "HL",
+      "id": "jifuIQg2UQA",
+      "title": "Zonation, succession and ecosystem change – HL",
+      "duration": "21 min",
+      "group": "2"
+    },
+    {
+      "code": "3",
+      "level": "SL",
+      "id": "KXq9r8oJkkU",
+      "title": "Biodiversity and conservation – full SL revision",
+      "duration": "1 h 4 min",
+      "group": "3"
+    },
+    {
+      "code": "3.1",
+      "level": "SL",
+      "id": "JP4Mhx00Mu4",
+      "title": "Biodiversity and evolution",
+      "duration": "11:43",
+      "group": "3"
+    },
+    {
+      "code": "3.1",
+      "level": "HL",
+      "id": "ceu81xuwN1k",
+      "title": "Biodiversity and evolution – HL part 1",
+      "duration": "11:53",
+      "group": "3"
+    },
+    {
+      "code": "3.1",
+      "level": "HL",
+      "id": "eCyTEipjdds",
+      "title": "Earth's history, extinctions and human impacts – HL part 2",
+      "duration": "12:06",
+      "group": "3"
+    },
+    {
+      "code": "3.2",
+      "level": "SL",
+      "id": "fmL5wb9vi60",
+      "title": "Poaching, climate change and habitat loss",
+      "duration": "8:34",
+      "group": "3"
+    },
+    {
+      "code": "3.2",
+      "level": "SL",
+      "id": "3jKzjtE8dpQ",
+      "title": "Biodiversity conservation case studies",
+      "duration": "13:35",
+      "group": "3"
+    },
+    {
+      "code": "3.2",
+      "level": "HL",
+      "id": "5E1ghaUFhik",
+      "title": "Key biodiversity areas, economics, law and ethics",
+      "duration": "7:45",
+      "group": "3"
+    },
+    {
+      "code": "3.2",
+      "level": "HL",
+      "id": "MgZEMw9hpPk",
+      "title": "Biodiversity loss and environmental justice",
+      "duration": "5:57",
+      "group": "3"
+    },
+    {
+      "code": "3.3",
+      "level": "SL",
+      "id": "boL0rqSTmvs",
+      "title": "Conservation and regeneration – part 1",
+      "duration": "16 min",
+      "group": "3"
+    },
+    {
+      "code": "3.3",
+      "level": "SL",
+      "id": "-JtrkRyW8-c",
+      "title": "Conservation and regeneration – case studies",
+      "duration": "14:39",
+      "group": "3"
+    },
+    {
+      "code": "3.3",
+      "level": "HL",
+      "id": "22O2I76S8gM",
+      "title": "Conservation projects – HL",
+      "duration": "18 min",
+      "group": "3"
+    },
+    {
+      "code": "4",
+      "level": "SL",
+      "id": "VfDc7rRGkzk",
+      "title": "Water – full topic revision",
+      "duration": "1 h 22 min",
+      "group": "4"
+    },
+    {
+      "code": "4.1",
+      "level": "SL",
+      "id": "LvA_GpH8UVQ",
+      "title": "Water systems",
+      "duration": "12:27",
+      "group": "4"
+    },
+    {
+      "code": "4.1",
+      "level": "HL",
+      "id": "qSa3sARj1Ok",
+      "title": "Water properties, carbon sinks and stratification",
+      "duration": "8:13",
+      "group": "4"
+    },
+    {
+      "code": "4.1",
+      "level": "HL",
+      "id": "PVUrDzR328s",
+      "title": "Ocean circulation, climate and productivity",
+      "duration": "5:52",
+      "group": "4"
+    },
+    {
+      "code": "4.2",
+      "level": "SL",
+      "id": "9OsYXFmwc6E",
+      "title": "Water access, use and security – part 1",
+      "duration": "8:32",
+      "group": "4"
+    },
+    {
+      "code": "4.2",
+      "level": "SL",
+      "id": "0BvRwFaIG_4",
+      "title": "Water access – part 2",
+      "duration": "5:32",
+      "group": "4"
+    },
+    {
+      "code": "4.2",
+      "level": "SL",
+      "id": "Ull4R-Bl0bI",
+      "title": "Water conservation and case studies – part 3",
+      "duration": "16 min",
+      "group": "4"
+    },
+    {
+      "code": "4.2",
+      "level": "HL",
+      "id": "M8Rf7l5bUwA",
+      "title": "Water access and security – HL",
+      "duration": "19 min",
+      "group": "4"
+    },
+    {
+      "code": "4.3",
+      "level": "SL",
+      "id": "aC9cRxuj4GQ",
+      "title": "Aquatic food production",
+      "duration": "15 min",
+      "group": "4"
+    },
+    {
+      "code": "4.3",
+      "level": "HL",
+      "id": "sM-RfcFu1MI",
+      "title": "Aquatic food production – HL",
+      "duration": "14:45",
+      "group": "4"
+    },
+    {
+      "code": "4.4",
+      "level": "SL",
+      "id": "MUKiQ-PVZbQ",
+      "title": "Water pollution",
+      "duration": "24 min",
+      "group": "4"
+    },
+    {
+      "code": "4.4",
+      "level": "HL",
+      "id": "CQd9re9IW0E",
+      "title": "Water pollutants and management",
+      "duration": "7:41",
+      "group": "4"
+    },
+    {
+      "code": "4.4",
+      "level": "HL",
+      "id": "kraEYZ6YgRk",
+      "title": "Measuring and responding to pollution",
+      "duration": "11:52",
+      "group": "4"
+    },
+    {
+      "code": "5",
+      "level": "SL",
+      "id": "m8zqVc9iLe8",
+      "title": "Land – full SL revision",
+      "duration": "35 min",
+      "group": "5"
+    },
+    {
+      "code": "5.1",
+      "level": "SL",
+      "id": "e_zP9FAueXw",
+      "title": "Soil systems",
+      "duration": "14:39",
+      "group": "5"
+    },
+    {
+      "code": "5.1",
+      "level": "HL",
+      "id": "lDmmzl8kEok",
+      "title": "Soil systems – HL",
+      "duration": "12:41",
+      "group": "5"
+    },
+    {
+      "code": "5.2",
+      "level": "SL",
+      "id": "1lPfZb98FsM",
+      "title": "Agriculture and food – how we grow food",
+      "duration": "11:05",
+      "group": "5"
+    },
+    {
+      "code": "5.2",
+      "level": "SL",
+      "id": "OkMXIMmsVt0",
+      "title": "Agriculture and food – part 2",
+      "duration": "10:02",
+      "group": "5"
+    },
+    {
+      "code": "5.2",
+      "level": "HL",
+      "id": "BDFtw8HoAug",
+      "title": "Soils and farming choices",
+      "duration": "5:59",
+      "group": "5"
+    },
+    {
+      "code": "5.2",
+      "level": "HL",
+      "id": "HE3WeImKPBA",
+      "title": "Food choices",
+      "duration": "5:48",
+      "group": "5"
+    },
+    {
+      "code": "6",
+      "level": "SL/HL",
+      "id": "eKcGJsy0xMg",
+      "title": "Atmosphere – full SL and HL revision",
+      "duration": "1 h 17 min",
+      "group": "6"
+    },
+    {
+      "code": "6.1",
+      "level": "SL",
+      "id": "K9ZVAVUKrPw",
+      "title": "Atmospheric systems",
+      "duration": "18 min",
+      "group": "6"
+    },
+    {
+      "code": "6.2",
+      "level": "SL",
+      "id": "b7nxvClEbfA",
+      "title": "Climate change impacts on people and planet",
+      "duration": "17 min",
+      "group": "6"
+    },
+    {
+      "code": "6.3",
+      "level": "SL",
+      "id": "73SVO-sk_9A",
+      "title": "Climate change mitigation",
+      "duration": "16 min",
+      "group": "6"
+    },
+    {
+      "code": "6.3",
+      "level": "SL",
+      "id": "w3ACVzTVvgY",
+      "title": "Climate change adaptation",
+      "duration": "7:14",
+      "group": "6"
+    },
+    {
+      "code": "6.3",
+      "level": "HL",
+      "id": "Nx_2JMhFpXk",
+      "title": "Climate mitigation – HL part 1",
+      "duration": "10:12",
+      "group": "6"
+    },
+    {
+      "code": "6.3",
+      "level": "HL",
+      "id": "7-oEyVZ-vOo",
+      "title": "Mitigation and adaptation – HL part 2",
+      "duration": "10:14",
+      "group": "6"
+    },
+    {
+      "code": "6.4",
+      "level": "SL",
+      "id": "3Y2AUwmyMVM",
+      "title": "Stratospheric ozone",
+      "duration": "17 min",
+      "group": "6"
+    },
+    {
+      "code": "7",
+      "level": "SL",
+      "id": "a-Ztjg1o7jQ",
+      "title": "Natural resources – full topic revision",
+      "duration": "56 min",
+      "group": "7"
+    },
+    {
+      "code": "7.1",
+      "level": "SL",
+      "id": "g_Fe8ZgfL30",
+      "title": "Sustainable use of natural resources – part 1",
+      "duration": "9:16",
+      "group": "7"
+    },
+    {
+      "code": "7.1",
+      "level": "SL",
+      "id": "dE8ZfQ7dDfs",
+      "title": "Natural resources – part 2",
+      "duration": "14:12",
+      "group": "7"
+    },
+    {
+      "code": "7.2",
+      "level": "SL",
+      "id": "5YkweVRgaM0",
+      "title": "Energy sources",
+      "duration": "18 min",
+      "group": "7"
+    },
+    {
+      "code": "7.3",
+      "level": "SL",
+      "id": "IdNQqg9tqh0",
+      "title": "Solid waste",
+      "duration": "14:30",
+      "group": "7"
+    },
+    {
+      "code": "8",
+      "level": "SL",
+      "id": "HcJHu0C40v0",
+      "title": "Human populations and urban systems – full revision",
+      "duration": "49 min",
+      "group": "8"
+    },
+    {
+      "code": "8.1",
+      "level": "SL",
+      "id": "R-XNPz3Mw3U",
+      "title": "Human populations",
+      "duration": "18 min",
+      "group": "8"
+    },
+    {
+      "code": "8.2",
+      "level": "SL",
+      "id": "s86U-wQt9M4",
+      "title": "Urban planning and urban systems",
+      "duration": "14:33",
+      "group": "8"
+    },
+    {
+      "code": "8.3",
+      "level": "SL",
+      "id": "dNfa-3tNoio",
+      "title": "Urban air pollution sources and management",
+      "duration": "16 min",
+      "group": "8"
+    },
+    {
+      "code": "HL.a",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Environmental law – whole-course overview chapter",
+      "duration": "Chapter",
+      "start": 1463,
+      "group": "HL"
+    },
+    {
+      "code": "HL.b",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Environmental economics – whole-course overview chapter",
+      "duration": "Chapter",
+      "start": 1531,
+      "group": "HL"
+    },
+    {
+      "code": "HL.c",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Environmental ethics – whole-course overview chapter",
+      "duration": "Chapter",
+      "start": 1609,
+      "group": "HL"
+    },
+    {
+      "code": "6.1",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Atmosphere – HL overview chapter",
+      "duration": "Chapter",
+      "start": 995,
+      "group": "6"
+    },
+    {
+      "code": "6.2",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Climate change causes and impacts – HL overview chapter",
+      "duration": "Chapter",
+      "start": 1040,
+      "group": "6"
+    },
+    {
+      "code": "6.4",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Stratospheric ozone – HL overview chapter",
+      "duration": "Chapter",
+      "start": 1137,
+      "group": "6"
+    },
+    {
+      "code": "7.1",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Natural resources – HL overview chapter",
+      "duration": "Chapter",
+      "start": 1191,
+      "group": "7"
+    },
+    {
+      "code": "7.2",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Energy sources – HL overview chapter",
+      "duration": "Chapter",
+      "start": 1239,
+      "group": "7"
+    },
+    {
+      "code": "8.1",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Human populations – HL overview chapter",
+      "duration": "Chapter",
+      "start": 1320,
+      "group": "8"
+    },
+    {
+      "code": "8.2",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Urban systems – HL overview chapter",
+      "duration": "Chapter",
+      "start": 1374,
+      "group": "8"
+    },
+    {
+      "code": "8.3",
+      "level": "HL",
+      "id": "Xt_ejjah7gc",
+      "title": "Urban air pollution – HL overview chapter",
+      "duration": "Chapter",
+      "start": 1423,
+      "group": "8"
+    }
+  ]
+}
