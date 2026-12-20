@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "id": "un-wpp-2024-projections",
+      "title": "Global population estimates and projections",
+      "topics": [
+        "g-pop",
+        "e-8"
+      ],
+      "kind": "UN World Population Prospects 2024 medium projection",
+      "date": "2024 edition",
+      "unit": "billion people (rounded)",
+      "rows": [
+        [
+          "2024 estimate",
+          8.2
+        ],
+        [
+          "Mid-2080s projected peak",
+          10.3
+        ],
+        [
+          "2100 projection",
+          10.2
+        ]
+      ],
+      "source": "https://www.un.org/en/node/219445",
+      "task": "Calculate the percentage increase from the 2024 estimate to the projected peak. Explain how fertility and age structure shape this trajectory. Distinguish an estimate from a projection.",
+      "guidance": "Approximately 25.6% using rounded data. Cohort size and age-specific fertility influence future births; population momentum may persist after fertility declines. Projections are conditional on assumptions.",
+      "limit": "The mid-2080s peak and 2100 value are projections, not observed outcomes. Global totals hide contrasting national trajectories."
+    },
+    {
+      "id": "irena-capacity-2024",
+      "title": "Renewable power capacity by technology",
+      "topics": [
+        "g-res",
+        "g-climate",
+        "e-7",
+        "e-6"
+      ],
+      "kind": "IRENA reported 2024 installed capacity",
+      "date": "2024 year-end; report published 2025",
+      "unit": "GW installed capacity",
+      "rows": [
+        [
+          "Solar",
+          1865
+        ],
+        [
+          "Hydropower",
+          1283
+        ],
+        [
+          "Wind",
+          1133
+        ],
+        [
+          "All renewables",
+          4448
+        ]
+      ],
+      "source": "https://staging.irena.org/-/media/Files/IRENA/Agency/Publication/2025/Mar/IRENA_DAT_RE_Capacity_Highlights_2025.pdf#page=1",
+      "task": "Calculate solar capacity as a percentage of all renewable capacity. Compare solar and wind, then explain why capacity is not electricity generation.",
+      "guidance": "Solar is about 41.9%; solar exceeds wind by 732 GW. Generation depends on utilisation, weather, curtailment and time; GW is power, not energy.",
+      "limit": "Total includes technologies not separately listed. Do not sum the total with the technology categories or interpret capacity as annual generation."
+    }
+  ]
+}

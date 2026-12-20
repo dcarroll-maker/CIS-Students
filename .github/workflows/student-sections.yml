@@ -5,6 +5,11 @@ on:
     paths:
       - 'tools/lessons/student-sections*'
       - 'tools/lessons/learning*'
+      - 'tools/lessons/syllabus-studio*'
+      - 'tools/lessons/search*'
+      - 'tools/lessons/library*'
+      - 'tools/study/academy-questions.json'
+      - 'tools/study/my-learning*'
       - 'tools/lessons/video*'
       - 'tools/lessons/ess-overview-videos*'
       - 'tools/lessons/course-actions.js'
@@ -26,6 +31,8 @@ jobs:
       - name: Validate data and navigation
         run: |
           node --test tools/study/glossary.test.cjs tools/news/case-library.test.cjs tools/news/case-library.ui.test.cjs tools/news/case-core.test.cjs tools/lessons/video-library.test.cjs tools/lessons/ess-overview-videos.test.cjs
+          node --test tools/lessons/syllabus-studio.test.cjs tools/lessons/search.test.cjs tools/lessons/library.test.cjs
+          node --check tools/lessons/syllabus-studio.js
           node --check tools/lessons/learning.js
           node --check tools/lessons/video-library.js
           node --check tools/lessons/student-sections.js

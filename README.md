@@ -4,6 +4,11 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Connected learning v4.0.0 · 21 December 2026
+- [ESS syllabus practice and progress](tools/lessons/syllabus-studio.html?subject=ess) · [Geography syllabus practice and progress](tools/lessons/syllabus-studio.html?subject=geography)
+- Search indexes point-linked videos, glossary, syllabus practice and investigations. New 24 original short examination questions; source-linked data inquiry and CSV export.
+- [Release notes and limitations](STUDENT_LEARNING_V400_CHANGELOG.md).
+
 ## Student navigation and video review v3.9.2 · 21 December 2026
 - Both course sidebars use distinct 16px green section headings and 14px burgundy links.
 - ESS resource shortcuts now live in the course menu; **Search all resources** is the first link under Course & lessons, keeping ESS selected. Geography distinguishes class lessons and the syllabus lesson library.
