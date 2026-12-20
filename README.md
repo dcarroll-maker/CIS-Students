@@ -4,6 +4,12 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Student navigation and video review v3.9.0 · 21 December 2026
+- Both course sidebars use distinct 16px green section headings and 14px burgundy links.
+- ESS resource shortcuts now live in the course menu; Geography distinguishes class lessons and the syllabus lesson library.
+- 904 indexed videos; all 655 syllabus points have at least one institutional or established-broadcaster source among primary/additional viewing.
+- [Release notes](STUDENT_NAVIGATION_V390_CHANGELOG.md).
+
 ## Case Study Library v2.0.0 · 20 December 2026
 
 Both subject websites now link to the expanded, syllabus-filtered case and concept library with direct case-specific examination practice:

@@ -4,7 +4,7 @@ const E=(tag,text,cls)=>{const n=document.createElement(tag);if(text!==undefined
 const A=(label,url,cls)=>{const a=E("a",label,cls);a.href=url;return a};
 const J=async f=>{let err;for(let attempt=0;attempt<2;attempt++){try{const r=await fetch(f,{signal:AbortSignal.timeout(20000),cache:attempt?"reload":"default"});if(!r.ok)throw Error(f+" · HTTP "+r.status);return await r.json()}catch(e){err=e;if(attempt===0)await new Promise(r=>setTimeout(r,500))}}throw err};
 const time=s=>!Number.isFinite(s)?"":s>=3600?Math.floor(s/3600)+" h "+Math.floor(s%3600/60)+" min":Math.floor(s/60)+":"+String(s%60).padStart(2,"0");
-try{const [data,content,geo,ess]=await Promise.all([J("video-library.json?v=1.4.0"),J("../study/content.json"),J("curriculum-geo.json"),J("curriculum-ess.json")]);
+try{const [data,content,geo,ess]=await Promise.all([J("video-library.json?v=1.5.0"),J("../study/content.json"),J("curriculum-geo.json"),J("curriculum-ess.json")]);
 if(!Array.isArray(data.entries)||!data.videos)throw Error("Invalid video data");
 const units=content.units,topicMap=new Map(units.map(t=>[t.id,t])),strandMap=new Map([...geo.strands,...ess.strands].map(s=>[s.id,s])),pointMap=new Map(data.entries.map(e=>[e.id,e])),points=[...data.entries].sort((a,b)=>units.findIndex(t=>t.id===a.topic)-units.findIndex(t=>t.id===b.topic));
 const video=id=>data.videos[id];const validVideo=v=>v&&/^[a-zA-Z0-9_-]{11}$/.test(v.id)&&v.watchUrl==="https://www.youtube.com/watch?v="+v.id;

@@ -88,3 +88,8 @@ html body .cis-paper-nav button[aria-pressed=true],html body #v75-app .cis-paper
 }
 html body .sidebar nav[aria-label="Student navigation"]>.cis-study-divider,
 html body #v75-app #cis-ess-course-menu.v75-sidebar>:is(.cis-menu-heading,.v75-nav-label){font-weight:600!important}
+
+/* v3.9.0 — non-interactive section titles are one type step above links. */
+html body .sidebar nav[aria-label="Student navigation"]>.cis-study-divider,html body #v75-app #cis-ess-course-menu.v75-sidebar>:is(.cis-menu-heading,.v75-nav-label){font:750 16px/1.35 var(--cis-menu-font)!important;color:#285d50!important;letter-spacing:0!important;text-transform:none!important;margin:12px 0 2px!important;padding:12px 12px 5px!important;border-top:1px solid #dce5e0!important;cursor:default;flex-shrink:0}
+html body .sidebar nav[aria-label="Student navigation"]>.cis-study-divider:first-child,html body #v75-app #cis-ess-course-menu.v75-sidebar>.cis-menu-heading:nth-child(2){border-top:0!important;margin-top:0!important}
+@media(min-width:801px){html body .sidebar:has(nav[aria-label="Student navigation"]){max-height:calc(100dvh - 30px);overflow-y:auto;overscroll-behavior:contain}}

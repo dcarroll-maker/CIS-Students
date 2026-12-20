@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.5.0",
   "reviewDate": "2026-12-21",
   "coverage": {
     "geography": 174,
@@ -7,7 +7,7 @@
   },
   "essGuide": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf",
   "geographyMap": "geo-syllabus-map.json",
-  "scope": "Geography: all 174 statements in the CIS syllabus map, which uses school identifiers. ESS: all 481 numbered understandings from the public 2026 assessment guide, including HL lenses. ESS labels are original short learning cues, not reproduced syllabus text. Short explainers are point-linked; extended videos may be reused across a related concept group and provide context rather than exhaustive coverage. Runtimes appear only when supplied in retrieved metadata. Links are actual indexed video watch URLs; playback, regional availability and every transcript are not independently certified. Source-quality audit: source categories identify publisher type, not IB endorsement. New selections are researched through published titles, publisher names and descriptions; some cover only a component of a multi-part understanding. Prior clips remain available as additional viewing. Second catalogue review: title, publisher and syllabus mapping; not full playback. Longer contextual videos may be related rather than exhaustive. Third review: rechecked remaining unconfirmed primary publisher names by exact watch ID and prioritized point-specific technical lessons and factual documentaries. Metadata screening only; not a transcript/playback audit. Fourth review: primary-pair metadata audit, targeted replacements, supplemental case evidence and viewing focus; no claim of full playback or transcript verification.",
+  "scope": "Geography: all 174 statements in the CIS syllabus map, which uses school identifiers. ESS: all 481 numbered understandings from the public 2026 assessment guide, including HL lenses. ESS labels are original short learning cues, not reproduced syllabus text. Short explainers are point-linked; extended videos may be reused across a related concept group and provide context rather than exhaustive coverage. Runtimes appear only when supplied in retrieved metadata. Links are actual indexed video watch URLs; playback, regional availability and every transcript are not independently certified. Source-quality audit: source categories identify publisher type, not IB endorsement. New selections are researched through published titles, publisher names and descriptions; some cover only a component of a multi-part understanding. Prior clips remain available as additional viewing. Second catalogue review: title, publisher and syllabus mapping; not full playback. Longer contextual videos may be related rather than exhaustive. Third review: rechecked remaining unconfirmed primary publisher names by exact watch ID and prioritized point-specific technical lessons and factual documentaries. Metadata screening only; not a transcript/playback audit. Fourth review: primary-pair metadata audit, targeted replacements, supplemental case evidence and viewing focus; no claim of full playback or transcript verification. Fifth review: targeted ecology, evolution, climate and ENSO metadata corrections; past choices retained as supplementary viewing.",
   "videos": {
     "EHU6siauFPU": {
       "id": "EHU6siauFPU",
@@ -8114,6 +8114,79 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/0RTfBelekjg/mqdefault.jpg",
       "sourceType": "Educational publisher / specialist teacher",
       "verification": "Web-indexed YouTube title, publisher and description screened 2026-12-21"
+    },
+    "A495e31cDdE": {
+      "id": "A495e31cDdE",
+      "title": "Ecosystems and biomes | Ecology and natural systems | High school biology | Khan Academy",
+      "publisher": "Khan Academy",
+      "watchUrl": "https://www.youtube.com/watch?v=A495e31cDdE",
+      "thumbnailUrl": "https://i.ytimg.com/vi/A495e31cDdE/mqdefault.jpg",
+      "sourceType": "Educational publisher / specialist teacher",
+      "verification": "Web-indexed YouTube title, publisher and description screened 2026-12-21",
+      "durationSeconds": 453
+    },
+    "iMu4dShS74w": {
+      "id": "iMu4dShS74w",
+      "title": "Rain Shadow",
+      "publisher": "University of Illinois Extension",
+      "watchUrl": "https://www.youtube.com/watch?v=iMu4dShS74w",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iMu4dShS74w/mqdefault.jpg",
+      "sourceType": "Institutional",
+      "verification": "Web-indexed YouTube title, publisher and description screened 2026-12-21"
+    },
+    "0cOMEwySlY4": {
+      "id": "0cOMEwySlY4",
+      "title": "An Evolutionary Journey through Domestication",
+      "publisher": "Harvard Museum of Natural History",
+      "watchUrl": "https://www.youtube.com/watch?v=0cOMEwySlY4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0cOMEwySlY4/mqdefault.jpg",
+      "sourceType": "Institutional",
+      "verification": "Web-indexed YouTube title, publisher and description screened 2026-12-21"
+    },
+    "i-VeKZeyHZs": {
+      "id": "i-VeKZeyHZs",
+      "title": "Natural Selection: Life's Way of Stayin' Alive: Crash Course Biology #13",
+      "publisher": "CrashCourse (with HHMI BioInteractive)",
+      "watchUrl": "https://www.youtube.com/watch?v=i-VeKZeyHZs",
+      "thumbnailUrl": "https://i.ytimg.com/vi/i-VeKZeyHZs/mqdefault.jpg",
+      "sourceType": "Educational publisher / specialist teacher",
+      "verification": "Web-indexed YouTube title, publisher and description screened 2026-12-21"
+    },
+    "fAvk4RXrW_E": {
+      "id": "fAvk4RXrW_E",
+      "title": "Understanding La Niña",
+      "publisher": "NOAAClimate",
+      "watchUrl": "https://www.youtube.com/watch?v=fAvk4RXrW_E",
+      "thumbnailUrl": "https://i.ytimg.com/vi/fAvk4RXrW_E/mqdefault.jpg",
+      "sourceType": "Institutional",
+      "verification": "Web-indexed YouTube title, publisher and description screened 2026-12-21"
+    },
+    "zdCfvUAmuiY": {
+      "id": "zdCfvUAmuiY",
+      "title": "17. Seasons and Climate",
+      "publisher": "YaleCourses",
+      "watchUrl": "https://www.youtube.com/watch?v=zdCfvUAmuiY",
+      "thumbnailUrl": "https://i.ytimg.com/vi/zdCfvUAmuiY/mqdefault.jpg",
+      "sourceType": "Institutional",
+      "verification": "Web-indexed YouTube title, publisher and description screened 2026-12-21"
+    },
+    "2Dbr5NF5TBw": {
+      "id": "2Dbr5NF5TBw",
+      "title": "27. Interspecific Competition",
+      "publisher": "YaleCourses",
+      "watchUrl": "https://www.youtube.com/watch?v=2Dbr5NF5TBw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/2Dbr5NF5TBw/mqdefault.jpg",
+      "sourceType": "Institutional",
+      "verification": "Web-indexed YouTube title, publisher and description screened 2026-12-21"
+    },
+    "Uu0Zcenckss": {
+      "id": "Uu0Zcenckss",
+      "title": "18. Seasons and Climate Classification",
+      "publisher": "YaleCourses",
+      "watchUrl": "https://www.youtube.com/watch?v=Uu0Zcenckss",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Uu0Zcenckss/mqdefault.jpg",
+      "sourceType": "Institutional",
+      "verification": "Web-indexed YouTube title, publisher and description screened 2026-12-21"
     }
   },
   "entries": [
@@ -8479,21 +8552,25 @@
       "code": "g-b-1-s2",
       "label": "ENSO and La Niña: climatic, ecological and economic effects",
       "level": "SL/HL",
-      "short": "_Tuou_QcgxI",
+      "short": "dzat16LMtQk",
       "long": "Kt33_Xtj3aM",
       "pairGroup": "g-b-1",
       "context": "ocean currents climate ocean",
       "additional": [
+        "_Tuou_QcgxI",
         "h8nF0eMXc0Q",
-        "xLZoUYFxvd8"
+        "xLZoUYFxvd8",
+        "fAvk4RXrW_E"
       ],
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "reviewFocus": {
-        "short": "ENSO: trace ocean–atmosphere feedback."
+        "short": "Compare warm and cool ENSO phases and their Australian climate effects."
       },
-      "reviewRound": "2026-12-21 · fourth review",
+      "reviewRound": "2026-12-21 · fifth review",
       "reviewViewing": {
-        "_Tuou_QcgxI": "ENSO: trace ocean–atmosphere feedback."
+        "_Tuou_QcgxI": "ENSO: trace ocean–atmosphere feedback.",
+        "dzat16LMtQk": "Compare warm and cool ENSO phases and their Australian climate effects.",
+        "fAvk4RXrW_E": "Explain La Niña rainfall shifts and atmospheric teleconnections."
       }
     },
     {
@@ -8825,15 +8902,26 @@
       "code": "g-c-1-s2",
       "label": "Relief, extreme climate, unreliable rain and flash floods",
       "level": "SL/HL",
-      "short": "8hwge6mMIA8",
-      "long": "c1nr-8SdRFc",
+      "short": "iMu4dShS74w",
+      "long": "zdCfvUAmuiY",
       "pairGroup": "g-c-1",
       "context": "life in extreme environments Arctic desert",
       "additional": [
+        "8hwge6mMIA8",
+        "c1nr-8SdRFc",
         "VPWOt93qOjM",
         "XDddNhljc28"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Runtime unverified",
+      "reviewRound": "2026-12-21 · fifth review",
+      "reviewViewing": {
+        "iMu4dShS74w": "Explain how relief creates local contrasts in rainfall and aridity.",
+        "zdCfvUAmuiY": "Compare latitude, relief and continentality; link these to extreme climates with the other case material."
+      },
+      "reviewFocus": {
+        "short": "Explain how relief creates local contrasts in rainfall and aridity.",
+        "long": "Compare latitude, relief and continentality; link these to extreme climates with the other case material."
+      }
     },
     {
       "id": "g-c-1-s3",
@@ -12872,20 +12960,24 @@
       "code": "2.1.28",
       "label": "Fundamental and realised niches",
       "level": "HL",
-      "short": "WxtB8eIhTm4",
-      "long": "hsIn75X261U",
+      "short": "tiaFqgbq1hM",
+      "long": "2Dbr5NF5TBw",
       "pairGroup": "2.1.26-30",
       "context": "adaptation evolution species survival wildlife",
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "additional": [
-        "tiaFqgbq1hM"
+        "WxtB8eIhTm4",
+        "hsIn75X261U"
       ],
       "reviewFocus": {
-        "additional": "Distinguish ecological role and habitat; compare with specialist niche clip."
+        "additional": "Distinguish ecological role and habitat; compare with specialist niche clip.",
+        "short": "Compare fundamental and realised niches at 1:58–2:32.",
+        "long": "Use the competition experiments from 7:43 to explain how species interactions restrict a niche."
       },
-      "reviewRound": "2026-12-21 · fourth review",
+      "reviewRound": "2026-12-21 · fifth review",
       "reviewViewing": {
-        "tiaFqgbq1hM": "Distinguish ecological role and habitat; compare with specialist niche clip."
+        "tiaFqgbq1hM": "Compare fundamental and realised niches at 1:58–2:32.",
+        "2Dbr5NF5TBw": "Use the competition experiments from 7:43 to explain how species interactions restrict a niche."
       }
     },
     {
@@ -13995,14 +14087,26 @@
       "code": "2.4.8",
       "label": "Climate–biome patterns",
       "level": "HL",
-      "short": "JF_BgH_c07s",
-      "long": "Kt33_Xtj3aM",
+      "short": "A495e31cDdE",
+      "long": "zdCfvUAmuiY",
       "pairGroup": "2.4.5-9",
       "context": "global climate ocean atmosphere circulation",
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "additional": [
-        "M1PjrGCUo4M"
-      ]
+        "JF_BgH_c07s",
+        "Kt33_Xtj3aM",
+        "M1PjrGCUo4M",
+        "Uu0Zcenckss"
+      ],
+      "reviewRound": "2026-12-21 · fifth review",
+      "reviewViewing": {
+        "A495e31cDdE": "Connect temperature and moisture to broad vegetation patterns.",
+        "zdCfvUAmuiY": "Use the chapters on latitude, seasonal climate and biomes to explain the global pattern."
+      },
+      "reviewFocus": {
+        "short": "Connect temperature and moisture to broad vegetation patterns.",
+        "long": "Use the chapters on latitude, seasonal climate and biomes to explain the global pattern."
+      }
     },
     {
       "id": "ess-2-4-9",
@@ -14012,14 +14116,25 @@
       "code": "2.4.9",
       "label": "Biome exceptions",
       "level": "HL",
-      "short": "JF_BgH_c07s",
-      "long": "Kt33_Xtj3aM",
+      "short": "iMu4dShS74w",
+      "long": "zdCfvUAmuiY",
       "pairGroup": "2.4.5-9",
       "context": "global climate ocean atmosphere circulation",
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "additional": [
+        "JF_BgH_c07s",
+        "Kt33_Xtj3aM",
         "WWkK4nku6i4"
-      ]
+      ],
+      "reviewRound": "2026-12-21 · fifth review",
+      "reviewViewing": {
+        "iMu4dShS74w": "Explain why windward and leeward slopes can support different ecosystems.",
+        "zdCfvUAmuiY": "Compare orographic precipitation at 14:10 with latitude and continentality."
+      },
+      "reviewFocus": {
+        "short": "Explain why windward and leeward slopes can support different ecosystems.",
+        "long": "Compare orographic precipitation at 14:10 with latitude and continentality."
+      }
     },
     {
       "id": "ess-2-4-10",
@@ -14541,11 +14656,24 @@
       "code": "3.1.14",
       "label": "Artificial selection",
       "level": "HL",
-      "short": "zHMqkS60jAg",
-      "long": "x4ruDIkRets",
+      "short": "i-VeKZeyHZs",
+      "long": "0cOMEwySlY4",
       "pairGroup": "3.1.10-14",
       "context": "evolution human impacts adaptation species",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Runtime unverified",
+      "additional": [
+        "zHMqkS60jAg",
+        "x4ruDIkRets"
+      ],
+      "reviewRound": "2026-12-21 · fifth review",
+      "reviewViewing": {
+        "i-VeKZeyHZs": "Jump to 10:34 and contrast deliberate breeding with natural selection.",
+        "0cOMEwySlY4": "Use examples of crop and animal domestication to explain inherited changes over generations."
+      },
+      "reviewFocus": {
+        "short": "Jump to 10:34 and contrast deliberate breeding with natural selection.",
+        "long": "Use examples of crop and animal domestication to explain inherited changes over generations."
+      }
     },
     {
       "id": "ess-3-1-15",
@@ -20248,12 +20376,12 @@
     "geography": {
       "points": 174,
       "any_institutional_media": 174,
-      "primary_institutional_media": 209
+      "primary_institutional_media": 211
     },
     "ess": {
       "points": 481,
-      "any_institutional_media": 477,
-      "primary_institutional_media": 568
+      "any_institutional_media": 481,
+      "primary_institutional_media": 573
     }
   }
 }
