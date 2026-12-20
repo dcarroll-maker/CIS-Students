@@ -1,0 +1,47 @@
+# Strand|short search|long documentary search
+g-a-1|river drainage basin river processes landforms geography|river systems river erosion landscape documentary PBS BBC
+g-a-2|storm hydrographs flood risk flood management geography|flood management living with floods Netherlands documentary
+g-a-3|water scarcity groundwater pollution water conflict geography|global freshwater scarcity water crisis full documentary
+g-a-4|integrated water management dams wetland conservation geography|water management wetlands rivers dams full documentary
+g-b-1|ocean currents ENSO ocean climate geography|ocean currents climate ocean documentary
+g-b-2|coastal processes erosion depositional landforms geography|coastal erosion sea cliffs coastal landscapes documentary
+g-b-3|coastal management coral mangrove conservation geography|coastal conservation mangroves coral protection documentary
+g-b-4|ocean resources fisheries marine pollution geography|ocean exploitation fishing marine resources full documentary
+g-c-1|polar desert extreme environments glaciers geography|life in extreme environments Arctic desert full documentary
+g-c-2|glacial and arid landforms geomorphology geography|glaciers deserts geological landforms documentary
+g-c-3|desert and Arctic resource development tourism geography|Arctic resource extraction extreme environments documentary
+g-c-4|desertification climate change sustainable development geography|desertification Sahel climate adaptation documentary
+g-d-1|plate tectonics earthquakes volcanoes geology Crash Course|plate tectonics earthquakes volcanoes documentary PBS
+g-d-2|hazard risk vulnerability natural disasters geography|natural disaster risk vulnerability communities documentary
+g-d-3|natural disaster impacts vulnerability earthquakes geography|earthquake disaster rebuilding communities documentary
+g-d-4|disaster risk reduction preparation earthquakes geography|earthquake preparedness Japan disaster resilience documentary
+g-e-1|leisure tourism sport participation factors tourism geography|travel tourism industry leisure culture documentary
+g-e-2|tourism destinations sport facilities festival geography|tourism festival cities economic impact documentary
+g-e-3|tourism development impacts international sports events geography|global tourism economic development Olympics documentary
+g-e-4|overtourism sustainable tourism ecotourism|overtourism sustainable tourism documentary DW
+g-f-1|food security global health indicators nutrition transition geography|global hunger food insecurity inequality documentary
+g-f-2|food systems disease diffusion geography|food system public health disease transmission documentary
+g-f-3|food insecurity agribusiness NGOs gender food systems geography|global food system corporate power hunger documentary
+g-f-4|sustainable food farming disease prevention food security geography|future of food sustainable agriculture documentary
+g-g-1|urban land use urban geography Crash Course|urban housing inequality city planning documentary
+g-g-2|urbanization migration suburbanization deindustrialization geography|urbanization megacities growing cities documentary
+g-g-3|urban environmental problems congestion heat islands geography|urban heat pollution traffic cities documentary
+g-g-4|sustainable cities urban planning green infrastructure geography|sustainable cities urban design full documentary
+g-pop-1|global population distribution economic development geography|global population megacities development documentary
+g-pop-2|demographic transition population migration geography|world population demographic transition migration documentary
+g-pop-3|population policies ageing demographic dividend geography|ageing population fertility demographic crisis documentary
+g-climate-1|natural greenhouse effect energy balance albedo climate feedback|climate change science greenhouse effect documentary
+g-climate-2|climate change impacts oceans agriculture extreme weather|climate change impacts ecosystems communities documentary
+g-climate-3|climate adaptation mitigation climate justice geography|climate adaptation solutions global documentary
+g-res-1|global resource consumption ecological footprint energy food water|global resources consumption environmental footprint documentary
+g-res-2|water food energy nexus waste resource security|global resource security water food energy documentary
+g-res-3|circular economy resource stewardship sustainable development geography|circular economy recycling sustainable resources documentary
+g-power-1|globalisation global powers global economic institutions geography|global power global economy geopolitics documentary
+g-power-2|world trade globalization flows foreign direct investment geography|global trade supply chains globalization documentary
+g-power-3|globalisation trade barriers communication transport geography|global transport shipping connectivity documentary
+g-dev-1|human development HDI gender inequality geography|human development inequality women empowerment documentary
+g-dev-2|cultural globalization diffusion cultural identity geography|globalization culture identity diaspora documentary
+g-dev-3|globalization local resistance protectionism civil society geography|globalization local communities resistance documentary
+g-risk-1|global supply chain economic risks cybersecurity geography|global supply chains disruptions geopolitical risk documentary
+g-risk-2|transboundary pollution global trade environmental impacts geography|global pollution shipping industrial pollution documentary
+g-risk-3|global resilience international environmental action supply chains geography|resilient global supply chains environmental cooperation documentary

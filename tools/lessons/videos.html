@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Video Library · CIS</title><link rel="stylesheet" href="lesson.css"><link rel="stylesheet" href="student-sections.css?v=3.1"></head>
+<body class="cis-section-page" data-section="videos"><main>
+<nav class="cis-section-tabs" aria-label="Core learning sections"></nav>
+<nav aria-label="Course navigation"><a href="../../">Course hub</a><a href="../../geography/">Geography course</a><a href="../../ess/">ESS course</a><a id="videoSyllabus" href="curriculum.html">Syllabus &amp; curriculum notes</a><a id="videoExam" href="../study/exam.html">Exam practice</a></nav>
+<header class="learning-hero"><p class="eyebrow">IB Diploma Programme · Video revision</p><h1>Video Library</h1><p id="videoSubtitle">One focused explainer and one longer documentary or in-depth video for each syllabus point.</p><div class="video-summary" id="videoSummary" aria-live="polite"></div></header>
+<section class="video-filter-section" aria-label="Video library filters">
+<div class="learning-filters video-filters"><label>Subject<select id="subject"><option value="">Both subjects</option><option value="geography">Geography</option><option value="ess">ESS</option></select></label>
+<label>Level<select id="level"><option value="">All levels</option><option value="SL">SL / shared</option><option value="HL">HL (includes shared)</option><option value="HL-only">HL extension only</option></select></label>
+<label>Syllabus topic<select id="topic"><option value="">All topics</option></select></label>
+<label>Subtopic / strand<select id="strand"><option value="">All subtopics</option></select></label></div>
+<div class="video-search"><label for="q">Find a syllabus point, concept, video title or publisher</label><input id="q" type="search" placeholder="e.g. 2.5.10, urban heat, CrashCourse" maxlength="160" autocomplete="off"><button type="button" class="secondary" id="videoClear">Clear filters</button></div>
+<div id="videoTopics" class="video-topics" aria-label="Browse syllabus topics"></div>
+</section>
+<div class="video-result-header"><h2>Syllabus-linked videos</h2><p id="videoStatus" role="status" aria-live="polite">Loading the video library…</p></div>
+<div id="videoResults"></div><button id="videoMore" type="button" hidden>Show more points</button>
+<section class="video-about"><h2>About the collection</h2><p>Geography covers every statement in the <a href="geo-syllabus-map.json">CIS Geography syllabus map</a> (school reference IDs). ESS covers all numbered understandings in the <a href="https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf" target="_blank" rel="noopener noreferrer">IB ESS guide, first assessment 2026</a>, including HL lenses. ESS point labels are original learning cues, not quotations from the guide.</p><p>Selected videos are linked directly to their publishers’ YouTube pages. Closely related statements may share a video; the longer selection provides context, a case example or in-depth teaching rather than necessarily covering every detail of the point. The short and longer categories reflect the published format; a running time is shown only when verified in retrieved metadata. Some videos may be restricted by location, change, or be removed. Teacher preview is recommended before classroom use.</p><p id="videoVersion" class="learning-meta">Video library v1.0.0</p></section>
+<noscript><p>JavaScript is required to filter the library. <a href="video-library.json">Open the complete video link data.</a></p></noscript>
+</main><script src="video-library.js?v=1" defer></script><script src="student-sections.js?v=3.1" defer></script></body></html>

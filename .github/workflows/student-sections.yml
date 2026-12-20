@@ -5,6 +5,7 @@ on:
     paths:
       - 'tools/lessons/student-sections*'
       - 'tools/lessons/learning*'
+      - 'tools/lessons/video*'
       - 'tools/lessons/course-actions.js'
       - 'tools/news/case-*'
       - 'tools/study/glossary*'
@@ -23,8 +24,9 @@ jobs:
           node-version: '22'
       - name: Validate data and navigation
         run: |
-          node --test tools/study/glossary.test.cjs tools/news/case-library.test.cjs tools/news/case-library.ui.test.cjs tools/news/case-core.test.cjs
+          node --test tools/study/glossary.test.cjs tools/news/case-library.test.cjs tools/news/case-library.ui.test.cjs tools/news/case-core.test.cjs tools/lessons/video-library.test.cjs
           node --check tools/lessons/learning.js
+          node --check tools/lessons/video-library.js
           node --check tools/lessons/student-sections.js
           node --check tools/lessons/course-actions.js
       - name: Install browser test dependency
