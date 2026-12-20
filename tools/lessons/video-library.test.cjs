@@ -12,9 +12,19 @@ test("covers every mapped Geography statement and all numbered 2026 ESS understa
 test("every point has two distinct, indexed direct video links and valid curriculum context",()=>{
  const topics=new Map(content.units.map(t=>[t.id,t])),strands=new Map(curricula.map(t=>[t.id,t]));
  const refs=new Set();for(const p of d.entries){assert.equal(topics.get(p.topic)?.subject,p.subject,p.id);assert.equal(strands.get(p.strand)?.topic,p.topic,p.id);assert.ok(p.label&&p.context);assert.notEqual(p.short,p.long,p.id);
- for(const id of [p.short,p.long]){refs.add(id);const v=d.videos[id];assert.ok(v&&v.title&&v.verification,p.id+" "+id);assert.match(id,/^[a-zA-Z0-9_-]{11}$/);assert.equal(v.id,id);assert.equal(v.watchUrl,"https://www.youtube.com/watch?v="+id);if(v.durationSeconds!==undefined&&v.durationSeconds!==null)assert.ok(Number.isInteger(v.durationSeconds)&&v.durationSeconds>0)}}
- assert.equal(refs.size,599);assert.equal(Object.keys(d.videos).length,refs.size);assert.equal(Object.values(d.videos).filter(v=>v.durationSeconds).length,32)
+ for(const id of [p.short,p.long,...(p.additional||[])]){refs.add(id);const v=d.videos[id];assert.ok(v&&v.title&&v.verification,p.id+" "+id);assert.match(id,/^[a-zA-Z0-9_-]{11}$/);assert.equal(v.id,id);assert.equal(v.watchUrl,"https://www.youtube.com/watch?v="+id);if(v.durationSeconds!==undefined&&v.durationSeconds!==null)assert.ok(Number.isInteger(v.durationSeconds)&&v.durationSeconds>0)}}
+ assert.equal(refs.size,751);assert.equal(Object.keys(d.videos).length,refs.size);assert.equal(Object.values(d.videos).filter(v=>v.durationSeconds).length,32);assert.ok(Object.values(d.videos).every(v=>["Institutional","Established broadcaster","Educational publisher / specialist teacher","Independent / publisher unconfirmed"].includes(v.sourceType)))
 });
 test("core navigation and major study surfaces link the video library",()=>{const read=f=>fs.readFileSync(path.join(__dirname,f),"utf8");for(const f of ["course-actions.js","student-sections.js","learning.js","../study/glossary.js","../news/case-library.js","curriculum.html","../study/exam.html"])assert.ok(read(f).includes("videos.html"),f);assert.ok(read("videos.html").includes('data-section="videos"'))});
 
 test("targeted relevance corrections cover the identified ambiguous succession and classification searches",()=>{const get=code=>d.videos[d.entries.find(e=>e.code===code).short].title;assert.match(get("2.5.10"),/succession/i);assert.match(get("2.5.13"),/succession/i);assert.match(get("2.5.12"),/succession/i);assert.match(get("2.1.4"),/dichotomous/i);assert.match(get("2.1.9"),/ecological relationships/i);assert.match(get("4.3.11"),/upwelling/i)});
+
+test("source review totals match library; supplementary links are distinct",()=>{
+ for(const [subject,expected] of Object.entries(d.sourceReview)){
+ const points=d.entries.filter(e=>e.subject===subject),trusted=id=>["Institutional","Established broadcaster"].includes(d.videos[id].sourceType);
+ assert.equal(points.length,expected.points);
+ assert.equal(points.filter(e=>[e.short,e.long,...(e.additional||[])].some(trusted)).length,expected.any_institutional_media);
+ assert.equal(points.flatMap(e=>[e.short,e.long]).filter(trusted).length,expected.primary_institutional_media);
+ for(const e of points){const all=[e.short,e.long,...(e.additional||[])];assert.equal(all.length,new Set(all).size,e.id)}
+ }
+});

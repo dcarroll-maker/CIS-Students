@@ -27,3 +27,7 @@ Existing lesson and data assets are retained. The public case library includes o
 - [Geography Global News](tools/news/?subject=geography) · [ESS Global News](tools/news/?subject=ess)
 - Map-first shared news section with clickable markers, clustered stories, subject/syllabus/source/date filters and original source links.
 - [Release notes, test results and limitations](GLOBAL_NEWS_CHANGELOG.md). Existing article archive, reading lists, classroom studio, case-study library and student resources are retained.
+
+## Video publisher review v3.3.0 · 20 December 2026
+- Both subject video libraries retain complete syllabus-point coverage, now with publisher categories, a source-quality filter and additional viewing.
+- [Review and verification](VIDEO_LIBRARY_CHANGELOG.md).

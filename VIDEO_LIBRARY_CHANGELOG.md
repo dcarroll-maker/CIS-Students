@@ -1,3 +1,26 @@
+# CIS student learning sites v3.3.0 — 20 December 2026
+
+## Publisher and subject-relevance review (video library v1.1.0)
+
+Reviewed the existing 655-point catalogue against the mapped syllabus labels and publisher/title metadata. New direct watch links were researched using indexed video titles, publisher names and descriptions. All prior video IDs, syllabus identifiers, primary short/long slots, other lessons and resources remain available. No teacher content was changed.
+
+| Subject | Points | Points with revised or extra viewing | Primary slots changed | Points with institutional or established broadcaster viewing |
+| --- | ---: | ---: | ---: | ---: |
+| ess | 481 | 195 | 134 | 477 |
+| geography | 174 | 104 | 78 | 174 |
+
+The catalogue now contains 751 distinct watch links (previously 599), including 152 newly researched IDs, with existing clips retained under additional viewing where replaced. Institutional and professional sources include FAO, NASA, NOAA, USGS, IPBES, IUCN, UNFCCC, UNESCO, UNDP, WHO, World Bank, universities, PBS and DW. Added publisher-type labels and an optional filter for points with institutional or established broadcaster viewing. Specialist teachers remain when they explain a syllabus skill more precisely. Source categories describe the publisher, not IB endorsement.
+
+Examples: demography (INED and UNFPA), soil texture and profile (Purdue and FAO), climate (NASA and Met Office), ocean processes (NOAA), natural selection and speciation (HHMI), ecological succession (University of Chicago), urbanisation (UN and DW), pandemic response (FRONTLINE documentary instead of unrelated food documentary).
+
+### Verification and limitations
+- Local Node tests cover 655 point identifiers, two distinct valid direct links per point, additional viewing and publisher counts, curriculum routes and existing relevance safeguards. JavaScript syntax checked.
+- The video metadata service has exhausted its credits. The review therefore used web-indexed metadata and existing catalogue records, not independent full playback or transcripts of all videos. Runtimes, restricted availability and exact end-to-end coverage remain unverified for many clips. Some institutional supplements address only one aspect of a multi-part understanding. Existing independent or anonymous uploads remain available and visibly labelled; a small number of niche topics still lack an institutional match.
+- No claims of official IB approval. Teacher preview is recommended.
+- Deployment remains GitHub Pages from main / root, or serve the entire repository locally using a static HTTP server. The two video libraries retain their existing URLs. Existing broader repository checks have prior unrelated failures as documented in earlier releases.
+
+---
+
 # CIS student learning sites v3.1.1 — 20 December 2026
 
 ## Patch v3.1.1
