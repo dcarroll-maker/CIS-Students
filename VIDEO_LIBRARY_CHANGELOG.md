@@ -1,4 +1,11 @@
-# CIS student learning sites v3.1.0 — 20 December 2026
+# CIS student learning sites v3.1.1 — 20 December 2026
+
+## Patch v3.1.1
+- Following live checks, replaced or refined 89 explainer mappings via focused title and subject relevance checks, including ecological succession, species identification, water management, and Geography hazard and extreme-environment topics. The complete coverage remains unchanged. The updated catalogue has 599 distinct videos (494 short and 105 longer), with running time retrieved for 32.
+- Added a one-time automatic retry for transient data-load failures observed at deployment.
+- The initial v3.1.0 coverage, navigation, and responsive-layout tests passed on GitHub Actions. Two broader repository checks (legacy notes/navigation and platform usability) were already failing before this update; their unrelated issues remain.
+
+## Original release v3.1.0
 
 ## Added
 - A fourth prominent **Video Library** within the consistent lesson, case-study and key-term navigation on both subject homepages and learning-section pages.
