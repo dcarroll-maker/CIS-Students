@@ -1,0 +1,35 @@
+name: Key terms and definitions checks
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tools/study/glossary*'
+      - 'tools/study/build-glossary.py'
+      - 'tools/lessons/course-actions.js'
+      - '.github/workflows/glossary.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  glossary:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate glossary data and links
+        run: |
+          python3 tools/study/build-glossary.py
+          git diff --exit-code tools/study/glossary.json
+          node --test tools/study/glossary.test.cjs
+      - name: Install browser test dependency
+        run: npm install --prefix "$RUNNER_TEMP/glossary-browser" --no-save --ignore-scripts playwright@1.51.1
+      - name: Desktop and mobile browser checks
+        env:
+          NODE_PATH: ${{ runner.temp }}/glossary-browser/node_modules
+        run: |
+          export CIS_CHROME="$(command -v google-chrome || command -v chromium || true)"
+          if [ -z "$CIS_CHROME" ]; then "$RUNNER_TEMP/glossary-browser/node_modules/.bin/playwright" install chromium; fi
+          node tools/study/glossary-browser.cjs

@@ -1,0 +1,5 @@
+"use strict";
+(()=>{const links=[...document.querySelectorAll("a[data-glossary]")];if(!links.length)return;const base=links.map(a=>new URL(a.getAttribute("href"),location.href));function sync(){let p=new URLSearchParams(location.search),read=(...ids)=>{for(let id of ids){let el=document.getElementById(id);if(el?.tagName==="SELECT")return el.value}return null};let subject=read("curSubject","subject")??p.get("subject"),topic=read("curTopic","topic")??p.get("topic"),level=read("curLevel","level")??p.get("level");
+ if(!["geography","ess"].includes(subject))subject=/^g-/.test(topic||"")?"geography":/^e-/.test(topic||"")?"ess":"";
+ links.forEach((a,i)=>{const u=new URL(base[i]);if(subject)u.searchParams.set("subject",subject);if(/^[ge]-[a-z0-9-]+$/.test(topic||"")&&(!subject||topic[0]===subject[0]))u.searchParams.set("topic",topic);if(["SL","HL"].includes(level))u.searchParams.set("level",level);a.href=u.href})}
+ document.addEventListener("change",sync);for(const a of links){a.addEventListener("pointerdown",sync);a.addEventListener("focus",sync);a.addEventListener("click",sync)}sync();window.addEventListener("load",sync);})();
