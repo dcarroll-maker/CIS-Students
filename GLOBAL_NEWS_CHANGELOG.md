@@ -1,4 +1,4 @@
-# CIS student sites v3.2.0 — Global News Explorer
+# CIS student sites v3.2.1 — Global News Explorer
 20 December 2026
 
 ## Added
@@ -11,6 +11,9 @@
 
 ## Preserved
 No lessons, videos, case studies, article records, existing reading lists, GIS tools, or teacher-side source files were removed. All navigation endpoints remain; the existing news URL is enhanced in place. The archive, syllabus-linked collections, classroom studio, case-study workflow, daily feed and wider research remain available. No private teacher data is copied into the public repo.
+
+## Patch v3.2.1
+- Updated the existing news and unified student-section browser tests for five sections, the deliberately collapsed filter panel, map pin links, zoom/reset, zero-result counts, both subjects and mobile overflow. The existing news workflow runs the new map unit tests automatically.
 
 ## QA before update
 - Node syntax checks on modified scripts.

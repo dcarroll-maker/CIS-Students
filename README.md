@@ -23,7 +23,7 @@ Existing lesson and data assets are retained. The public case library includes o
 - [ESS Video Library](tools/lessons/videos.html?subject=ess) — 481 numbered understandings including the HL lenses.
 - [Release notes, research limitations and deployment instructions](VIDEO_LIBRARY_CHANGELOG.md).
 
-## Global News Explorer v3.2.0 · 20 December 2026
+## Global News Explorer v3.2.1 · 20 December 2026
 - [Geography Global News](tools/news/?subject=geography) · [ESS Global News](tools/news/?subject=ess)
 - Map-first shared news section with clickable markers, clustered stories, subject/syllabus/source/date filters and original source links.
 - [Release notes, test results and limitations](GLOBAL_NEWS_CHANGELOG.md). Existing article archive, reading lists, classroom studio, case-study library and student resources are retained.
