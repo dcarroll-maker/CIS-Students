@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-20T08:53:35.366832+00:00",
+  "updated": "2026-12-20T13:03:04.700634+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 1
+      "count": 4
     },
     {
       "name": "The New Humanitarian",
@@ -66,7 +66,7 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 11
+      "count": 10
     },
     {
       "name": "UN News",
@@ -82,6 +82,54 @@
     }
   ],
   "articles": [
+    {
+      "title": "How severe is Iran’s energy crisis as winter sets in?",
+      "url": "https://www.aljazeera.com/news/2026/12/20/how-severe-is-irans-energy-crisis-as-winter-sets-in?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-20T12:08:06+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "New Zealand eye drought-breaking victory in second Test against Australia",
+      "url": "https://www.aljazeera.com/sports/2026/12/20/new-zealand-eye-drought-breaking-victory-in-second-test-against-australia?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-20T10:59:25+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Huge storm threatening Christmas travel on US East Coast: What to know",
+      "url": "https://www.aljazeera.com/news/2026/12/20/huge-storm-threatening-xmas-travels-in-us-east-coast-what-to-know?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-20T10:05:09+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "War and poverty put pregnant women’s lives at risk in Yemen",
+      "url": "https://www.aljazeera.com/features/2026/12/20/war-and-poverty-put-pregnant-womens-lives-at-risk-in-yemen?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-20T10:01:03+00:00",
+      "topics": [
+        "g-dev"
+      ]
+    },
+    {
+      "title": "Texas Companies Report ‘Significant Reductions’ in Unpermitted Air Pollution",
+      "url": "https://insideclimatenews.org/news/20122026/texas-unpermitted-air-pollution-decline/",
+      "source": "Inside Climate News",
+      "date": "2026-12-20T09:55:00+00:00",
+      "topics": [
+        "g-g",
+        "e-6"
+      ]
+    },
     {
       "title": "Sellafield nuclear waste dump cleanup cost jumps £40bn in a year",
       "url": "https://www.theguardian.com/business/2026/dec/20/sellafield-nuclear-waste-dump-cleanup-cost-jumps-40bn-in-a-year",
