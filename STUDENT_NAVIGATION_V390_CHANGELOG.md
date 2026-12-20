@@ -11,3 +11,6 @@
 
 ## v3.9.1 patch
 - Resolved a higher-specificity legacy menu font reset caught by CI; preserved heading-first Geography layout despite legacy lesson reorder. Re-run browser verification required.
+
+## v3.9.2
+- Promoted the existing subject-filtered cross-resource search link to the top of the ESS sidebar as **Search all resources**. It remains separate from the lesson-only search field. No resources removed. Added a browser regression assertion for the dedicated menu label and destination.

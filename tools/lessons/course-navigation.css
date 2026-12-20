@@ -96,3 +96,7 @@ html body .sidebar nav[aria-label="Student navigation"]>.cis-study-divider:first
 
 /* v3.9.1 — out-rank legacy shared color/font reset. */
 html body .sidebar nav[aria-label="Student navigation"]>div.cis-study-divider[role="heading"],html body #v75-app #cis-ess-course-menu.v75-sidebar>div.cis-menu-heading[role="heading"]{font:750 16px/1.35 var(--cis-menu-font)!important;color:#285d50!important;cursor:default!important}
+
+/* v3.9.2 — readily discoverable global search, separate from lesson-only search. */
+html body #v75-app #cis-ess-course-menu.v75-sidebar>a#cis-ess-search-all.v75-nav-item{background:#f6edf0!important;color:#702438!important;font-weight:700!important;box-shadow:inset 3px 0 #702438!important;margin-bottom:4px!important}
+html body #v75-app #cis-ess-course-menu.v75-sidebar>a#cis-ess-search-all.v75-nav-item:hover{background:#eedce3!important}
