@@ -10,7 +10,7 @@ class N{
 }
 function descendants(n,p){return [...n.children.filter(x=>typeof x==="object").flatMap(x=>[...(p(x)?[x]:[]),...descendants(x,p)])]}
 async function setup(search){
- const ids={};for(const id of ["curVersion","curSubject","curLevel","curTopic","curSearch","curStatus","curCounts","curGrid","curMore","curReset","curated-case","curated"])ids[id]=new N(["curSubject","curLevel","curTopic"].includes(id)?"select":"div");
+ const ids={};for(const id of ["curVersion","curSubject","curLevel","curTopic","curSearch","curStatus","curCounts","curGrid","curMore","curReset","curated-case","curated","curAudit","curAuditSummary","curAuditBody","curAuditFilter"])ids[id]=new N(["curSubject","curLevel","curTopic"].includes(id)?"select":"div");
  const location=new URL("https://school.example/tools/news/case-studies.html?"+search);
  const document={getElementById:id=>ids[id],createElement:t=>new N(t),createTextNode:t=>new N("#text",t),body:new N("body")},errors=[];
  const globals={URL,URLSearchParams,AbortSignal,document,location,history:{replaceState(){}},window:{CISCaseLibrary:L,print(){}},Option:class extends N{constructor(label,value){super("option",label);this.value=value}},fetch:async u=>{const f=path.join(root,new URL(u,location).pathname);return{ok:fs.existsSync(f),json:async()=>JSON.parse(fs.readFileSync(f,"utf8"))}},console:{error(...x){errors.push(x)}},Number,Map,Set};
@@ -47,4 +47,21 @@ test("comparative workshop opens both original evidence sources and a functionin
  assert.match(panel.textContent,/site-specific geology, drainage, monitoring and exposure/);
  assert.equal(descendants(panel,x=>x.tagName==="a"&&x.textContent==="Open original evidence").length,2);
  const a=descendants(panel,x=>x.tagName==="a"&&x.textContent==="Explore comparison case")[0];assert.equal(new URL(a.href,"https://school.example/tools/news/").searchParams.get("case"),"oso-montecito-mass-movement");
+});
+
+test("revision panel and chart maintain actual source facts and explicit evidence limits",async()=>{
+ const ids=await setup("subject=ess&case=noaa-mlo-co2"),panel=ids["curated-case"];
+ assert.match(panel.textContent,/Exam-ready revision/);
+ assert.match(panel.textContent,/315.98 ppm/);
+ assert.match(panel.textContent,/Qualify the claim/);
+ assert.match(panel.textContent,/Explore the observed data series/);
+ assert.match(panel.textContent,/1959: 315.98 → 2025: 427.35 ppm/);
+});
+test("coverage audit exposes exact statements and transparent supplementary source activities",async()=>{
+ const ids=await setup("subject=geography&topic=g-c");
+ ids.curAudit.open=true;ids.curAudit.ontoggle();
+ assert.match(ids.curAuditSummary.textContent,/mapped.*additional enquiry links/);
+ assert.match(ids.curAuditBody.textContent,/Partial enquiry support; no specific case mapped/);
+ assert.match(ids.curAuditBody.textContent,/Columbia Glacier, Alaska/);
+ assert.ok(descendants(ids.curAuditBody,x=>x.tagName==="img"&&String(x.src).includes("assets.science.nasa.gov")).length===2);
 });

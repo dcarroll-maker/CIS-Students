@@ -28,9 +28,25 @@
       const gs=uniq([...(geoMap.get(r.id)||[]),...(supplement.geoStatementLinks?.[r.id]||[])]).map(id=>statementMap.get(id)).filter(Boolean);
       const extended=[...(geoExtension[r.id]||[]),...(supplement.geoLinks?.[r.id]||[])].map(id=>strandMap.get(id)).filter(Boolean);
       const topics=uniq([...(r.topics||[]),...es.map(s=>s.topic),...gs.map(s=>s.topic),...extended.map(s=>s.topic)]).filter(id=>topicMap.has(id));
-      return {...r,depth:supplement.depth?.[r.id]||null,comparison:supplement.comparisons?.[r.id]||null,topics,essStrands:es,geoStatements:gs,geoStrands:extended,concepts:topics.map(id=>conceptMap.get(id)).filter(Boolean)};
+      return {...r,depth:supplement.depth?.[r.id]||null,comparison:supplement.comparisons?.[r.id]||null,revisionJudgement:supplement.revisionJudgements?.[r.id]||r.management||null,topics,essStrands:es,geoStatements:gs,geoStrands:extended,concepts:topics.map(id=>conceptMap.get(id)).filter(Boolean)};
     });
-    return {records,units,topicMap,strandMap,essApplications:supplement.essApplications,version:supplement.version};
+    return {records,units,topicMap,strandMap,statementMap,essStrands:essStrands.strands,enquiries:supplement.enquiries||[],essApplications:supplement.essApplications,version:supplement.version};
+  }
+  function revision(r){return {title:r.title,place:r.place,date:r.date,fact:r.evidence,mechanism:r.reasoning,judgement:r.revisionJudgement||r.management||"",qualification:r.limit,source:r.source,practice:r.comparison?.question||r.task||""}}
+  // Only like-for-like annual numeric observations qualify for a line chart. Do not chart mixed category values, bounds, targets or projections.
+  function series(r){
+    const rows=r.rows;if(!Array.isArray(rows)||rows.length<3||!r.unit||/projection|target|limit|year of opening/i.test(r.kind||""))return null;
+    if(!rows.every(x=>/^\d{4}$/.test(String(x[0]))&&typeof x[1]==="number"&&Number.isFinite(x[1])))return null;
+    const points=rows.map(x=>({year:Number(x[0]),value:x[1]}));if(points.some((p,i)=>i>0&&p.year<=points[i-1].year))return null;
+    return {points,unit:r.unit,kind:r.kind,uncertainty:!!r.uncertainty,source:r.source}
+  }
+  function auditCoverage(model,filters={}){
+    const source=[...model.essStrands.map(s=>({...s,subject:"ess",label:s.title})),...[...model.statementMap.values()].map(s=>({...s,subject:"geography"}))];
+    return source.filter(s=>(!filters.subject||s.subject===filters.subject)&&(!filters.level||filters.level==="HL"||s.level!=="HL")&&(!filters.topic||s.topic===filters.topic)).map(s=>{
+      const cases=model.records.filter(r=>(s.subject==="ess"?r.essStrands:r.geoStatements).some(x=>x.id===s.id));
+      const enquiries=model.enquiries.filter(e=>(s.subject==="ess"?e.strands:e.statements).includes(s.id));
+      return {...s,cases,enquiries,status:cases.length>1?"multiple":cases.length===1?"single":enquiries.length?"enquiry":"gap"}
+    })
   }
   function matches(record,filters,model){
     const ts=record.topics.filter(id=>{const t=model.topicMap.get(id);return t&&(!filters.subject||t.subject===filters.subject)&&(!filters.level||filters.level==="HL"||t.level!=="HL")});
@@ -60,9 +76,9 @@
   }
   async function loadModel(fetchJSON,newsPath){
     const l=new URL("../lessons/",newsPath),study=new URL("../study/",newsPath);
-    const [base,supp,content,geoLinks,statements,geo,ess,concepts]=await Promise.all([fetchJSON(new URL("research-evidence.json",l)),fetchJSON(new URL("case-curriculum.json?v=5.3.0",newsPath)),fetchJSON(new URL("content.json",study)),fetchJSON(new URL("geo-case-syllabus.json?v=2.2",l)),fetchJSON(new URL("geo-syllabus-map.json",l)),fetchJSON(new URL("curriculum-geo.json",l)),fetchJSON(new URL("curriculum-ess.json",l)),fetchJSON(new URL("topic-concepts.json",l))]);
+    const [base,supp,content,geoLinks,statements,geo,ess,concepts]=await Promise.all([fetchJSON(new URL("research-evidence.json",l)),fetchJSON(new URL("case-curriculum.json?v=5.4.0",newsPath)),fetchJSON(new URL("content.json",study)),fetchJSON(new URL("geo-case-syllabus.json?v=2.2",l)),fetchJSON(new URL("geo-syllabus-map.json",l)),fetchJSON(new URL("curriculum-geo.json",l)),fetchJSON(new URL("curriculum-ess.json",l)),fetchJSON(new URL("topic-concepts.json",l))]);
     return build(base,supp,content.units,geoLinks,statements,geo,ess,concepts);
   }
-  const api={build,matches,topicsFor,levelFor,paperFor,examLinks,syllabusURL,linkToCase,safeURL,subjectOf,questionFor,caseExamLinks,loadModel};
+  const api={build,revision,series,auditCoverage,matches,topicsFor,levelFor,paperFor,examLinks,syllabusURL,linkToCase,safeURL,subjectOf,questionFor,caseExamLinks,loadModel};
   if(typeof module!=="undefined"&&module.exports)module.exports=api;else root.CISCaseLibrary=api;
 })(typeof globalThis!=="undefined"?globalThis:this);

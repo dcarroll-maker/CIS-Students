@@ -69,3 +69,25 @@ test("each of the 140 cases has an individually authored comparative question an
  for(const r of M.records){assert.ok(r.comparison.question.length>=60,r.id);assert.ok(byId.has(r.comparison.compareId),r.id);assert.notEqual(r.comparison.compareId,r.id);assert.ok(byId.get(r.comparison.compareId).evidence);for(const x of r.comparison.context||[]){assert.ok(L.safeURL(x.url),r.id);assert.ok(x.evidence&&x.limitation&&x.source&&x.date)}}
  assert.equal(M.records.filter(r=>r.comparison.context?.length).length,55);
 });
+
+test("exam-ready revision uses original dated facts and qualifiers for every case",()=>{
+ for(const r of M.records){const v=L.revision(r);assert.equal(v.fact,r.evidence);assert.equal(v.source,r.source);assert.equal(v.qualification,r.limit);assert.ok(v.date&&v.mechanism&&v.judgement&&v.practice,r.id)}
+});
+test("coverage audit distinguishes direct mappings, supplementary enquiry links and remaining gaps",()=>{
+ const g=L.auditCoverage(M,{subject:"geography"}),e=L.auditCoverage(M,{subject:"ess"});
+ assert.equal(g.length,174);assert.equal(e.length,30);
+ assert.equal(g.filter(x=>x.cases.length>0).length,107);
+ assert.equal(g.filter(x=>x.status==="enquiry").length,28);
+ assert.equal(g.filter(x=>x.status==="gap").length,39);
+ assert.ok(e.every(x=>x.cases.length>0));
+ assert.ok(L.auditCoverage(M,{subject:"geography",level:"SL"}).every(x=>x.level!=="HL"));
+ const caseIds=new Set(M.records.map(r=>r.id));
+ assert.equal(M.enquiries.length,18);
+ for(const en of M.enquiries){assert.ok(L.safeURL(en.url));assert.ok(en.activity&&en.question&&en.limit&&en.checked);for(const id of en.cases)assert.ok(caseIds.has(id),id);for(const id of en.statements)assert.ok(M.statementMap.has(id));for(const id of en.strands)assert.ok(M.essStrands.some(s=>s.id===id));for(const im of en.images||[])assert.ok(L.safeURL(im.url)&&im.alt&&im.caption)}
+});
+test("only comparable annual numeric extracted observations are charted",()=>{
+ const plotted=M.records.filter(r=>L.series(r));assert.equal(plotted.length,8);
+ for(const r of plotted){const s=L.series(r);assert.equal(s.points.length,r.rows.length);assert.equal(s.unit,r.unit);assert.equal(s.source,r.source);assert.deepEqual(s.points.map(p=>p.value),r.rows.map(row=>row[1]))}
+ assert.equal(L.series(M.records.find(r=>r.id==="unhcr-displacement-2026")),null);
+ assert.equal(L.series({rows:[["2025",1],["2026",2],["2027",3]],unit:"people",kind:"projection"}),null);
+});

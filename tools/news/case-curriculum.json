@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "5.3.0",
+  "version": "5.4.0",
   "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
@@ -2708,5 +2708,424 @@
       "compareId": "hk-harbour-tolls",
       "question": "Compare London area charging with Hong Kong crossing charges; evaluate displacement, congestion reduction, transport alternatives and equity."
     }
+  },
+  "enquiries": [
+    {
+      "id": "river-hydrographs",
+      "title": "USGS streamflow and flood hydrographs",
+      "publisher": "USGS",
+      "kind": "Live dashboard and historical gauge graphs",
+      "url": "https://www.usgs.gov/tools/national-water-dashboard-nwd",
+      "statements": [
+        "g-a-1-s1",
+        "g-a-1-s2",
+        "g-a-2-s3"
+      ],
+      "strands": [
+        "e-4-1"
+      ],
+      "cases": [
+        "room-for-river-nl",
+        "hk-happy-valley-storage",
+        "thames-barrier"
+      ],
+      "activity": "Select a monitoring station and compare water level or discharge before, during and after a rainfall event. Record units, dates and station name; use the forecast layer separately.",
+      "question": "Explain how rainfall, storage and antecedent conditions affect the rising and falling limbs.",
+      "limit": "Stage is not discharge; forecast values are not observations. One gauge does not provide complete basin geometry or hydraulic radius.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "mississippi-meanders",
+      "title": "Mississippi River meanders and oxbow lakes",
+      "publisher": "NASA Earth Observatory",
+      "kind": "Astronaut photograph acquired 2 April 2020",
+      "url": "https://science.nasa.gov/earth/earth-observatory/meandering-mississippi-river-147001/",
+      "statements": [
+        "g-a-1-s3",
+        "g-a-1-s4"
+      ],
+      "strands": [
+        "e-4-1"
+      ],
+      "cases": [
+        "room-for-river-nl",
+        "gulf-hypoxia-2026"
+      ],
+      "activity": "Trace the river bends, abandoned channels and Lake Chicot on the annotated photograph. Note that north is left, then draw a labelled process diagram.",
+      "question": "Explain how erosion on outer banks, deposition on inner banks and channel cut-offs create floodplain landforms.",
+      "limit": "A single photograph cannot directly measure erosion rates or show all river landforms; compare it with a dated map.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "ocean-circulation",
+      "title": "North Atlantic currents and heat transport",
+      "publisher": "NOAA",
+      "kind": "Sea-surface temperature map and circulation explanation",
+      "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-currents",
+      "statements": [
+        "g-b-1-s1"
+      ],
+      "strands": [
+        "e-4-1",
+        "e-6-2"
+      ],
+      "cases": [
+        "enso-2022-2023",
+        "arctic-change-2025",
+        "aquaculture-production-2022"
+      ],
+      "activity": "Identify the warm Gulf Stream in NOAA's temperature image and trace heat transport toward high latitudes. Distinguish wind-driven surface currents from density-driven circulation.",
+      "question": "Explain how temperature, salinity and wind influence ocean circulation and distribution of marine productivity.",
+      "limit": "The illustrated surface temperature field does not directly measure the speed or transport of deep circulation.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "coastal-spit",
+      "title": "Presque Isle sediment deposition and coastal management",
+      "publisher": "NASA Earth Observatory",
+      "kind": "Astronaut photograph acquired 21 June 2017",
+      "url": "https://science.nasa.gov/earth/earth-observatory/coastal-spit-lake-erie-91485/",
+      "statements": [
+        "g-b-2-s2"
+      ],
+      "strands": [],
+      "cases": [
+        "sand-motor-delfland",
+        "medmerry-realignment"
+      ],
+      "activity": "Identify the curved spit, beach ridges, protected bay and offshore breakwaters. Sketch sediment movement using the source explanation.",
+      "question": "Explain how longshore sediment transport and engineered structures shape coastal deposition.",
+      "limit": "This freshwater lake coast is wave-driven; do not assume marine tides or use a single image to estimate long-term sediment rates.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "columbia-glacier",
+      "title": "Columbia Glacier, Alaska — satellite time comparison",
+      "publisher": "NASA Earth Observatory",
+      "kind": "Landsat observations from 1986–2024",
+      "url": "https://science.nasa.gov/earth/earth-observatory/world-of-change/columbia-glacier/",
+      "statements": [
+        "g-c-1-s4",
+        "g-c-2-s1"
+      ],
+      "strands": [
+        "e-6-2"
+      ],
+      "cases": [
+        "arctic-change-2025",
+        "arctic-carbon"
+      ],
+      "activity": "Compare the 1987 and 2024 false-colour observations; trace termini and exposed rock. NASA describes retreat of the main branch exceeding 20 km since the 1980s.",
+      "question": "Explain how terminus retreat, calving and topographic constraints interact; evaluate whether images indicate thinning and landform exposure.",
+      "limit": "False colour is a spectral composite. Image dates and viewing geometry differ; terminus movement is not the same as glacier volume or global glacier trends.",
+      "checked": "2026-12-21",
+      "images": [
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/woc/images/columbia_glacier/columbia_tm5_1987196.jpg?fit=clip&h=480&w=720",
+          "caption": "1987 · Landsat 5 TM · NASA Earth Observatory",
+          "alt": "False-colour Landsat image of Columbia Glacier in 1987"
+        },
+        {
+          "url": "https://assets.science.nasa.gov/dynamicimage/assets/science/esd/eo/woc/images/columbia_glacier/columbia_oli_20240805.jpg?fit=clip&h=480&w=720",
+          "caption": "5 August 2024 · Landsat OLI · NASA Earth Observatory",
+          "alt": "False-colour Landsat image of Columbia Glacier in 2024"
+        }
+      ]
+    },
+    {
+      "id": "namib-dunes",
+      "title": "Namib Desert — real dune movement through time",
+      "publisher": "NASA Earth Observatory",
+      "kind": "Annual Landsat scenes, April 2013–April 2022",
+      "url": "https://science.nasa.gov/earth/earth-observatory/racing-dunes-in-namibia-150808/",
+      "statements": [
+        "g-c-2-s3",
+        "g-c-2-s4",
+        "g-b-2-s4"
+      ],
+      "strands": [],
+      "cases": [
+        "death-valley",
+        "loess-restoration",
+        "niger-fmnr"
+      ],
+      "activity": "Compare the annual scenes for barchan and transverse dunes; trace the direction of movement and relate dune size to migration. Note the prevailing winds described in the article.",
+      "question": "Explain how erosion, transport and lee-side deposition affect dune movement and morphology.",
+      "limit": "This is a specific desert dune field; it does not demonstrate all arid or coastal dune forms, and individual displacement measurements require a scale.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "seismic-distribution",
+      "title": "Earthquake location, magnitude and recurrence",
+      "publisher": "USGS",
+      "kind": "Interactive earthquake catalogue",
+      "url": "https://earthquake.usgs.gov/earthquakes/search/",
+      "statements": [
+        "g-d-2-s1",
+        "g-d-2-s2"
+      ],
+      "strands": [],
+      "cases": [
+        "turkiye-earthquakes-2023",
+        "noto-2024",
+        "hong-kong-po-shan"
+      ],
+      "activity": "Select earthquakes only and a fixed time window and magnitude threshold. Map results near Japan and Türkiye, then compare the depth and magnitude distributions.",
+      "question": "Explain why spatial clustering and magnitude-frequency patterns support hazard analysis but do not determine social risk.",
+      "limit": "Completeness varies by region and threshold; the catalogue cannot predict individual earthquakes or substitute for building and vulnerability data.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "food-balances",
+      "title": "Food supply and regional dietary change",
+      "publisher": "FAO",
+      "kind": "FAOSTAT annual food balance sheets",
+      "url": "https://data.fao.org/catalog/iso/2f264bb6-1238-459a-bf8b-0e2d0a16804a",
+      "statements": [
+        "g-f-1-s2",
+        "g-f-2-s2",
+        "g-res-1-s4"
+      ],
+      "strands": [
+        "e-5-2",
+        "e-4-3"
+      ],
+      "cases": [
+        "global-food-waste-2022",
+        "aquaculture-production-2022",
+        "ethiopia-psnp-food-security"
+      ],
+      "activity": "Choose two countries and comparable years from the food balance tables. Compare available dietary energy and relative contributions of two food groups.",
+      "question": "Explain differences in food supply through income, production, trade and changing demand.",
+      "limit": "Food available nationally is not observed individual consumption or nutritional adequacy; household distribution and waste differ.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "fish-production",
+      "title": "Capture fisheries and aquaculture since 1950",
+      "publisher": "FAO",
+      "kind": "March 2026 production-data update through 2024",
+      "url": "https://www.fao.org/statistics/events/events-detail/global-production.-march-2026-update/en",
+      "statements": [],
+      "strands": [
+        "e-4-3"
+      ],
+      "cases": [
+        "aquaculture-production-2022",
+        "gbr-zoning-outcomes",
+        "great-barrier-reef"
+      ],
+      "activity": "Open the capture and aquaculture production datasets; compare trends for a named country in matching tonnes and years. Classify the species or production categories used.",
+      "question": "Evaluate whether aquaculture growth necessarily reduces pressure on wild stocks.",
+      "limit": "Production tonnage is not stock health, yield per area or ecological footprint. Keep capture, aquaculture and algae definitions aligned.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "urban-projections",
+      "title": "Urbanisation to 2050: estimates and projections",
+      "publisher": "UN DESA",
+      "kind": "World Urbanization Prospects 2025 tables, maps and data portal",
+      "url": "https://population.un.org/wup/",
+      "statements": [
+        "g-g-1-s1",
+        "g-g-4-s1"
+      ],
+      "strands": [
+        "e-8-1",
+        "e-8-2"
+      ],
+      "cases": [
+        "dhaka-megacity-growth",
+        "australia-population-patterns",
+        "hk-population-change-2021-25"
+      ],
+      "activity": "Compare two urban agglomerations and two national settlement shares in the same revision. Mark observed estimates separately from projections to 2050.",
+      "question": "Explain uneven urban growth and evaluate the implications for infrastructure and services.",
+      "limit": "City definitions and boundaries affect rankings; projections depend on assumptions and cannot directly identify individual migration flows.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "income-classification",
+      "title": "Development classifications and poverty trends",
+      "publisher": "World Bank",
+      "kind": "FY2027 income groups and methodology",
+      "url": "https://datahelpdesk.worldbank.org/knowledgebase/articles/906519",
+      "statements": [
+        "g-pop-1-s2"
+      ],
+      "strands": [
+        "e-1-3"
+      ],
+      "cases": [
+        "niger-demography-2024",
+        "japan-ageing-2024",
+        "vietnam-demographic-dividend"
+      ],
+      "activity": "Locate three contrasting economies in the income classification and record the GNI basis and fiscal year. Compare them against HDI data rather than just ranking by income.",
+      "question": "Evaluate the usefulness of income groups as indicators of development.",
+      "limit": "GNI per capita averages conceal distribution; thresholds change by year and classifications are not comprehensive measures of wellbeing.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "poverty",
+      "title": "Poverty and inequality over time",
+      "publisher": "World Bank",
+      "kind": "Interactive Poverty and Inequality Platform",
+      "url": "https://pip.worldbank.org/about",
+      "statements": [
+        "g-res-1-s1"
+      ],
+      "strands": [
+        "e-1-3",
+        "e-eth-1"
+      ],
+      "cases": [
+        "ethiopia-psnp-food-security",
+        "rwanda-representation"
+      ],
+      "activity": "Use the linked data explorer to compare two countries at the same poverty line and purchasing-power-parity basis. Record survey years and available inequality measures.",
+      "question": "Evaluate how poverty reduction and income distribution can diverge.",
+      "limit": "Household surveys and revisions may differ; poverty estimates are not equivalent to the size of the middle class.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "footprint",
+      "title": "Ecological footprint versus biocapacity",
+      "publisher": "Global Footprint Network",
+      "kind": "National Footprint and Biocapacity Accounts",
+      "url": "https://footprintnetwork.org/resources/data/",
+      "statements": [
+        "g-res-1-s2"
+      ],
+      "strands": [
+        "e-1-3"
+      ],
+      "cases": [
+        "global-food-waste-2022",
+        "hk-disposal-trend",
+        "uk-electricity-decarbonisation"
+      ],
+      "activity": "Open the linked data explorer and select the footprint per capita and biocapacity per capita for two countries in the same year; calculate the difference and compare with total footprint.",
+      "question": "Evaluate the value of consumption-based resource indicators alongside ecological limits.",
+      "limit": "Global hectares aggregate assumptions; the metric does not independently measure every local biodiversity, water or pollution impact.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "energy-budget",
+      "title": "Earth's energy budget and greenhouse effect",
+      "publisher": "NASA Earth Observatory",
+      "kind": "Satellite-based energy-budget explanation and diagram",
+      "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
+      "statements": [
+        "g-climate-1-s1"
+      ],
+      "strands": [
+        "e-6-1",
+        "e-6-2"
+      ],
+      "cases": [
+        "global-climate-ar6",
+        "noaa-mlo-co2",
+        "pinatubo-1991"
+      ],
+      "activity": "Use the energy-budget diagram to classify reflection, absorption, longwave emission and atmospheric transfers. Distinguish energy flux from atmospheric gas concentrations.",
+      "question": "Explain how a change in albedo or greenhouse-gas concentration can alter radiative equilibrium.",
+      "limit": "The diagram is a global average and an illustrative budget with uncertainty; it does not represent every climate or current forcing value.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "remittances",
+      "title": "Remittances as a share of GDP",
+      "publisher": "World Bank",
+      "kind": "Country-level indicator series and downloadable data",
+      "url": "https://data.worldbank.org/indicator/bx.trf.pwkr.dt.gd.zs",
+      "statements": [
+        "g-power-2-s3"
+      ],
+      "strands": [],
+      "cases": [
+        "india-diaspora",
+        "ireland-migration-2025",
+        "kenya-mobile-finance"
+      ],
+      "activity": "Compare the share of GDP received as personal remittances in three countries using the same reporting year; contrast with absolute flows when available.",
+      "question": "Evaluate the development opportunities and dependency risks of migrant remittances.",
+      "limit": "Recorded remittances omit some informal flows. The indicator measures neither illegal flows nor total migrant welfare.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "hdi-gii",
+      "title": "HDI and GII: measuring uneven development",
+      "publisher": "UNDP",
+      "kind": "Human Development Index data and methods",
+      "url": "https://hdr.undp.org/data-center/human-development-index",
+      "statements": [
+        "g-dev-1-s1"
+      ],
+      "strands": [
+        "e-1-3",
+        "e-eth-1"
+      ],
+      "cases": [
+        "rwanda-representation",
+        "india-panchayat-equity",
+        "niger-demography-2024"
+      ],
+      "activity": "Compare HDI and the linked GII data for three named nations in matching reporting years; identify the component indicators and one ranking difference.",
+      "question": "Evaluate the strengths and limits of composite measures of development and inequality.",
+      "limit": "Index values depend on component definitions, aggregation and data availability. They do not measure all SDGs or lived experiences.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "fdi",
+      "title": "Foreign direct investment flows and stocks",
+      "publisher": "UNCTAD",
+      "kind": "Investment statistics, country profiles and data hub",
+      "url": "https://unctad.org/topic/investment/investment-statistics-and-trends",
+      "statements": [
+        "g-power-1-s1",
+        "g-risk-2-s3"
+      ],
+      "strands": [],
+      "cases": [
+        "apple-global-network",
+        "toyota-production-network",
+        "ev-supply-concentration-2025"
+      ],
+      "activity": "Use the country profiles to compare inward FDI flows and stocks for three economies. Match calendar year and currency; consider the role of multinational production networks.",
+      "question": "Evaluate what inward FDI reveals about global integration and uneven economic power.",
+      "limit": "FDI alone is not a globalisation index; it cannot establish industrial relocation, labour impacts or pollution without complementary evidence.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "cyber-capacity",
+      "title": "Cybersecurity commitments and uneven digital capacity",
+      "publisher": "ITU",
+      "kind": "Global Cybersecurity Index 2024 report and country tiers",
+      "url": "https://www.itu.int/epublications/publication/global-cybersecurity-index-2024/",
+      "statements": [
+        "g-risk-3-s3"
+      ],
+      "strands": [],
+      "cases": [
+        "internet-freedom-challenges",
+        "kenya-mobile-finance"
+      ],
+      "activity": "Compare country performance tiers and the five pillars in the report. Choose countries with differing capacities or policy settings.",
+      "question": "Evaluate the role of cybersecurity governance in facilitating resilient global digital flows.",
+      "limit": "The index measures national commitments rather than incident rates, individual privacy or all digital travel and passport controls.",
+      "checked": "2026-12-21"
+    }
+  ],
+  "revisionJudgements": {
+    "global-climate-ar6": "Prioritise mitigation that reduces forcing while adapting to already occurring impacts; a global average does not establish local vulnerability.",
+    "yellowstone-wolves": "Evaluate predator restoration alongside wildlife monitoring, local livelihoods and coexistence strategies rather than attributing all changes to wolves.",
+    "hong-kong-po-shan": "Combine site-specific drainage, slope stabilisation and monitoring with risk-based land management; one historical event does not quantify present risk.",
+    "singapore-newater": "Diversification through reuse can reduce external supply vulnerability, but energy needs, industrial demand and water quality constrain implementation.",
+    "pinatubo-1991": "Short-lived volcanic cooling is a useful contrast with persistent greenhouse forcing, not a basis for inferring stable long-term cooling.",
+    "hk-waste-2024": "Prioritise prevention alongside recycling and diversion; a decline in disposal alone does not demonstrate reduced generation.",
+    "great-barrier-reef": "Local zoning and pollution management can support resilience but cannot independently remove global thermal stress.",
+    "montreal-protocol": "International regulation can reduce controlled emissions when compliance is monitored; atmospheric recovery has a delay and variability.",
+    "us-acid-rain": "Economic incentives and emissions controls can reduce deposition; ecological recovery also depends on soil and water buffering and timescales."
   }
 }

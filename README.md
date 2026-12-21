@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.4.0 — exam-ready revision, syllabus coverage and authentic evidence
+
+All 140 case profiles gain exam-ready revision panels and the optional revision-card view, with 8 compatible source time-series charts and 18 primary evidence inquiries. The coverage audit distinguishes named-case mappings from partial enquiry support and remaining gaps. [Release notes](STUDENT_LEARNING_V540_CHANGELOG.md).
+
 ## V5.3.0 — full comparative case workshops and stronger current evidence
 
 All 140 curated case profiles include a specifically chosen comparison and original analytical question, with dated evidence and limitations for both; 55 cases link to relevant 2026 reports and 6 additional institutional stories extend the news archive to 91. [Release notes](STUDENT_LEARNING_V530_CHANGELOG.md).
