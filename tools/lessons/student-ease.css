@@ -33,3 +33,8 @@ body>#ess87-launch.cis-ease-original-launch,body>#v86-launch.cis-ease-original-l
 @media(max-width:800px){.cis-ease-menu > a,.cis-ease-menu > button:not(.v80-launch),.cis-optional-tools > button{min-height:44px!important;padding:9px 11px!important}.cis-mobile-start{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px!important;margin:12px 0!important}.cis-mobile-start a{display:flex!important;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 4px!important;border:1px solid #d5c4cc!important;border-radius:7px;background:white!important;color:#702438!important;font:650 13px/1.35 system-ui,sans-serif!important;text-decoration:none!important;min-width:0}.cis-mobile-start a:hover{background:#f6edf0!important}}
 @media(max-width:340px){.cis-mobile-start{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media print{.cis-mobile-start{display:none!important}}
+
+/* Use the same search emphasis and course-switch style in both legacy shells. */
+#cis-geography-course-menu.cis-ease-menu > a[href*="/search.html?subject="],#v75-app #cis-ess-course-menu.cis-ease-menu > a[href*="/search.html?subject="]{font-weight:750!important;border:1px solid #c9dbc9!important;background:#edf5ee!important;color:#285338!important}
+#cis-geography-course-menu.cis-ease-menu > a.cis-course-switch,#v75-app #cis-ess-course-menu.cis-ease-menu > a.cis-course-switch{font-size:13px!important;font-weight:600!important;color:#456354!important;min-height:32px!important;padding:6px 11px!important}
+@media(max-width:800px){#cis-geography-course-menu.cis-ease-menu > a.cis-course-switch,#v75-app #cis-ess-course-menu.cis-ease-menu > a.cis-course-switch{min-height:44px!important}}

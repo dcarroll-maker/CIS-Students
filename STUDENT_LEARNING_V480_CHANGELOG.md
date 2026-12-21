@@ -15,3 +15,6 @@ Open the published [ESS course](https://dcarroll-maker.github.io/CIS-Students/es
 
 ## V4.8.1 follow-up
 Revision centre is now a primary item. Navigation regression checks explicitly distinguish the new primary and expandable research routes and the compact menu styling.
+
+## V4.8.2
+Consistent search emphasis and subject-switch style in both legacy course shells.
