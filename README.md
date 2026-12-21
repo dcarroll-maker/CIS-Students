@@ -4,6 +4,11 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Authentic case-study photographs v4.3.0 · 21 December 2026
+- All 134 curated case records have a source-reviewed real photograph or genuine satellite observation, with attribution, caption and original image link.
+- Matching images also appear in case comparison, visual investigation, Geography case revision and digital textbook views.
+- [Release notes](STUDENT_LEARNING_V430_CHANGELOG.md).
+
 ## Digital textbook, examination workshops and visual lab v4.2.0 · 21 December 2026
 - [Digital textbook](tools/lessons/textbook.html?subject=ess) · 481 new ESS point explanations and the existing 174 Geography explanations, topic sources and connected resources.
 - [Exam workshops](tools/study/connected-workshops.html) · 24 extended-response and 10 data-response workshops.
