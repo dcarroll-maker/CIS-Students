@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.1.0 — student starting points, topic scope and incremental loading
+
+The existing homepage shortcuts work on desktop and mobile, the active syllabus selection is visible and clearable, specialist pages prioritize course-return links, and Show more preserves existing cards. [Release notes](STUDENT_LEARNING_V510_CHANGELOG.md).
+
 ## V5.0.0 — consistent study pages and direct learning routes
 
 Shared student styling covers 27 study and specialist pages. Published lessons prioritize direct syllabus-linked video, glossary, case and examination routes. Exact numbered point links are preserved between compatible tools; search and additional video loading are streamlined. [Release notes](STUDENT_LEARNING_V500_CHANGELOG.md).

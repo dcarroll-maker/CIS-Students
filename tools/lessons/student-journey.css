@@ -18,3 +18,12 @@ main .cis-page-links>nav{margin:4px 0!important;max-width:100%}
 main .cis-journey-bar a[data-target=textbook]{font-weight:700!important}
 main .cis-journey-bar a,main .cis-section-tabs.cis-journey-tabs a{min-height:40px!important}
 @media(max-width:600px){main .cis-journey-bar a,main .cis-section-tabs.cis-journey-tabs a{min-height:44px!important}}
+
+/* v5.1.0: one consistent indication of the active subject, syllabus topic and level. */
+main .cis-study-scope{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;border:1px solid #d4dfd6;border-radius:7px;background:#edf5ee;color:#285338;padding:7px 10px;margin:0 0 8px;min-width:0;max-width:100%;box-sizing:border-box;font:650 13px/1.4 system-ui,sans-serif}
+main .cis-study-scope[hidden],main .cis-study-scope button[hidden]{display:none!important}
+main .cis-scope-label{flex:1 1 200px;min-width:0;overflow-wrap:anywhere}
+main .cis-study-scope button{font:650 13px/1.4 system-ui!important;color:#285338!important;background:#fff!important;border:1px solid #bdd4c0!important;border-radius:6px;padding:6px 10px!important;min-height:36px!important;cursor:pointer}
+main .cis-study-scope button:focus-visible{outline:3px solid #ad7b39;outline-offset:2px}
+@media(max-width:600px){main .cis-study-scope button{min-height:44px!important}}
+@media print{main .cis-study-scope{display:none!important}}

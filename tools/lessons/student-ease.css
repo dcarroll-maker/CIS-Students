@@ -50,3 +50,12 @@ html body #v75-app #cis-ess-course-menu.v75-sidebar.cis-ease-menu>a.cis-course-s
 .cis-continue-links a small{font:500 12px/1.35 system-ui;color:#536b5c}
 .cis-continue-links a:focus-visible{outline:3px solid #ad7b39;outline-offset:2px}
 @media print{.cis-continue-study{display:none!important}}
+
+/* v5.1.0: the existing quick study links serve desktop and mobile alike. */
+.cis-mobile-start{display:grid!important;grid-template-columns:repeat(6,minmax(0,1fr));gap:7px!important;margin:10px 0 12px!important}
+.cis-mobile-start a{display:flex!important;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 7px!important;border:1px solid #d5c4cc!important;border-radius:7px;background:white!important;color:#702438!important;font:650 13px/1.35 system-ui,sans-serif!important;text-decoration:none!important;min-width:0;overflow-wrap:anywhere;box-sizing:border-box}
+.cis-mobile-start a:first-child{background:#edf5ee!important;color:#285338!important;border-color:#bdd4c0!important;font-weight:750!important}
+.cis-mobile-start a:hover{background:#f6edf0!important}
+@media(max-width:1150px){.cis-mobile-start{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:340px){.cis-mobile-start{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.cis-mobile-start{display:none!important}}
