@@ -8273,7 +8273,8 @@
       "pairGroup": "g-a-2",
       "context": "flood management living with floods Netherlands",
       "additional": [
-        "VG-hObU5-0c"
+        "VG-hObU5-0c",
+        "GsBDpp08kwE"
       ],
       "reviewStatus": "Publisher requires preview; Runtime unverified"
     },
@@ -8290,8 +8291,8 @@
       "pairGroup": "g-a-2",
       "context": "flood management living with floods Netherlands",
       "additional": [
-        "VG-hObU5-0c",
-        "GsBDpp08kwE"
+        "GsBDpp08kwE",
+        "VG-hObU5-0c"
       ],
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "reviewFocus": {
@@ -8316,7 +8317,8 @@
       "context": "flood management living with floods Netherlands",
       "additional": [
         "VG-hObU5-0c",
-        "cDVwIV5i_os"
+        "cDVwIV5i_os",
+        "GsBDpp08kwE"
       ],
       "reviewStatus": "Runtime unverified",
       "reviewFocus": {
@@ -8340,8 +8342,8 @@
       "pairGroup": "g-a-2",
       "context": "flood management living with floods Netherlands",
       "additional": [
-        "8sdS5xeD8fU",
-        "GsBDpp08kwE"
+        "GsBDpp08kwE",
+        "8sdS5xeD8fU"
       ],
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "reviewFocus": {
@@ -8361,13 +8363,13 @@
       "label": "Physical/economic scarcity, drought and water quality versus quantity",
       "level": "SL/HL",
       "short": "i3Oh9nYJjDs",
-      "long": "a10uoIWRq8g",
+      "long": "5zyxsOMw634",
       "pairGroup": "g-a-3",
       "context": "global freshwater scarcity water crisis",
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "additional": [
-        "R2DU85qLfJQ",
-        "5zyxsOMw634"
+        "a10uoIWRq8g",
+        "R2DU85qLfJQ"
       ],
       "reviewFocus": {
         "long": "Drought resilience and economic impacts; distinguish physical supply from access."
@@ -8462,7 +8464,8 @@
       "additional": [
         "e35YDKPtOOQ",
         "7XxgraRIyzc",
-        "teX2l_E40mw"
+        "teX2l_E40mw",
+        "5zyxsOMw634"
       ],
       "reviewStatus": "Runtime unverified",
       "reviewFocus": {
@@ -11617,12 +11620,12 @@
       "code": "1.1.3",
       "label": "Values and priorities",
       "level": "SL/HL",
-      "short": "LP8ox5XWqAA",
+      "short": "-jju7gD2XYE",
       "long": "CYIK_JgTzBg",
       "pairGroup": "1.1.1-4",
       "context": "environmental justice different perspectives conservation",
       "additional": [
-        "-jju7gD2XYE"
+        "LP8ox5XWqAA"
       ],
       "reviewStatus": "Runtime unverified"
     },
@@ -11652,12 +11655,12 @@
       "code": "1.1.5",
       "label": "Values surveys",
       "level": "SL/HL",
-      "short": "LP8ox5XWqAA",
+      "short": "-jju7gD2XYE",
       "long": "gq9sg397ee8",
       "pairGroup": "1.1.5-8",
       "context": "environmental ethics conservation community perspectives",
       "additional": [
-        "-jju7gD2XYE"
+        "LP8ox5XWqAA"
       ],
       "reviewStatus": "Publisher requires preview; Runtime unverified"
     },
@@ -11669,12 +11672,12 @@
       "code": "1.1.6",
       "label": "Cultural worldviews",
       "level": "SL/HL",
-      "short": "X9wyLFhPCdI",
+      "short": "-jju7gD2XYE",
       "long": "gq9sg397ee8",
       "pairGroup": "1.1.5-8",
       "context": "environmental ethics conservation community perspectives",
       "additional": [
-        "-jju7gD2XYE",
+        "X9wyLFhPCdI",
         "j1_qvXkwxAg"
       ],
       "reviewStatus": "Publisher requires preview; Runtime unverified"
@@ -11704,12 +11707,12 @@
       "code": "1.1.8",
       "label": "Environmental worldview categories",
       "level": "SL/HL",
-      "short": "IhXHSYejsr4",
+      "short": "-jju7gD2XYE",
       "long": "gq9sg397ee8",
       "pairGroup": "1.1.5-8",
       "context": "environmental ethics conservation community perspectives",
       "additional": [
-        "-jju7gD2XYE"
+        "IhXHSYejsr4"
       ],
       "reviewStatus": "Publisher requires preview; Runtime unverified"
     },
@@ -12343,12 +12346,12 @@
       "code": "1.3.14",
       "label": "Carbon accounting",
       "level": "SL/HL",
-      "short": "bnaw7OD7A4c",
+      "short": "ciRTA5jevko",
       "long": "-9iu8TW05TY",
       "pairGroup": "1.3.12-16",
       "context": "ecological footprint consumption global resources",
       "additional": [
-        "ciRTA5jevko"
+        "bnaw7OD7A4c"
       ],
       "reviewStatus": "Publisher requires preview; Runtime unverified"
     },
@@ -17373,7 +17376,10 @@
       "long": "XZuoxRwGkf0",
       "pairGroup": "6.2.1-4",
       "context": "climate change science ice core evidence",
-      "reviewStatus": "Runtime unverified"
+      "reviewStatus": "Runtime unverified",
+      "additional": [
+        "ciRTA5jevko"
+      ]
     },
     {
       "id": "ess-6-2-3",
@@ -20381,7 +20387,7 @@
     "ess": {
       "points": 481,
       "any_institutional_media": 481,
-      "primary_institutional_media": 573
+      "primary_institutional_media": 578
     }
   }
 }

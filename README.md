@@ -4,6 +4,11 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Atlas and syllabus resource quality v4.5.0 · 21 December 2026
+- [Case study atlas and revision](tools/news/case-atlas.html) · 134 cases, 117 mapped, all with source-linked revision and active recall.
+- [Syllabus resource audit](tools/lessons/resource-audit.html) · 655 syllabus points, with transparent metadata checks and targeted verified video changes.
+- [Release notes](STUDENT_LEARNING_V450_CHANGELOG.md).
+
 ## Maintenance v4.4.2 · 21 December 2026
 - Align Geography independent-study regression coverage with the current grouped sidebar and More resources control.
 - [Release notes](STUDENT_LEARNING_V442_CHANGELOG.md).

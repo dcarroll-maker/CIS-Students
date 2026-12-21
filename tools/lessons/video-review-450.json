@@ -1,0 +1,84 @@
+{
+  "date": "2026-12-21",
+  "scope": "Title, publisher and description checked in indexed YouTube results. No playback/runtime claims. Existing videos retained.",
+  "reviews": [
+    {
+      "id": "ess-1-1-3",
+      "slot": "short",
+      "old": "LP8ox5XWqAA",
+      "media": "-jju7gD2XYE",
+      "note": "Official IPBES values assessment summary, directly addresses valuation methods and worldviews; retain curriculum-specific teacher clip."
+    },
+    {
+      "id": "ess-1-1-5",
+      "slot": "short",
+      "old": "LP8ox5XWqAA",
+      "media": "-jju7gD2XYE",
+      "note": "Official IPBES values assessment summary, directly addresses valuation methods and worldviews; retain curriculum-specific teacher clip."
+    },
+    {
+      "id": "ess-1-1-6",
+      "slot": "short",
+      "old": "X9wyLFhPCdI",
+      "media": "-jju7gD2XYE",
+      "note": "Official IPBES values assessment summary, directly addresses valuation methods and worldviews; retain curriculum-specific teacher clip."
+    },
+    {
+      "id": "ess-1-1-8",
+      "slot": "short",
+      "old": "IhXHSYejsr4",
+      "media": "-jju7gD2XYE",
+      "note": "Official IPBES values assessment summary, directly addresses valuation methods and worldviews; retain curriculum-specific teacher clip."
+    },
+    {
+      "id": "ess-1-3-14",
+      "slot": "short",
+      "old": "bnaw7OD7A4c",
+      "media": "ciRTA5jevko",
+      "note": "UNEP explanation of national greenhouse gas accounting; retain original carbon-footprint clip for individual scale."
+    },
+    {
+      "id": "ess-6-2-2",
+      "slot": "supplement",
+      "media": "ciRTA5jevko",
+      "note": "UNEP primary explanation of emissions inventories."
+    },
+    {
+      "id": "g-a-2-s1",
+      "slot": "supplement",
+      "media": "GsBDpp08kwE",
+      "note": "Institution of Civil Engineers case application; supports stormwater response, not a hydrograph tutorial."
+    },
+    {
+      "id": "g-a-2-s3",
+      "slot": "supplement",
+      "media": "GsBDpp08kwE",
+      "note": "Local drainage engineering application; not a substitute for modelling uncertainty."
+    },
+    {
+      "id": "g-a-4-s1",
+      "slot": "supplement",
+      "media": "5zyxsOMw634",
+      "note": "DW documentary on household, industrial and agricultural water efficiency."
+    },
+    {
+      "id": "g-a-3-s1",
+      "slot": "long",
+      "old": "a10uoIWRq8g",
+      "media": "5zyxsOMw634",
+      "note": "Full DW documentary on water scarcity, drought and management across sectors; original World Bank explanation retained."
+    },
+    {
+      "id": "g-a-2-s2",
+      "slot": "supplement priority",
+      "media": "GsBDpp08kwE",
+      "note": "Prioritise verified Institution of Civil Engineers Hong Kong case alongside the longer flood documentary."
+    },
+    {
+      "id": "g-a-2-s4",
+      "slot": "supplement priority",
+      "media": "GsBDpp08kwE",
+      "note": "Prioritise verified Institution of Civil Engineers Hong Kong case alongside the longer flood documentary."
+    }
+  ]
+}

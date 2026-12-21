@@ -1,0 +1,1299 @@
+{
+  "schema": 1,
+  "note": "Representative coordinates rounded for classroom orientation; not boundaries, footprints or verified incident sites. Country and regional markers are illustrative reference points.",
+  "records": {
+    "costa-rica-forest-finance": [
+      {
+        "label": "Costa Rica, national",
+        "coords": [
+          9.9,
+          -84.2
+        ],
+        "region": "North America"
+      }
+    ],
+    "rwanda-plastics-law": [
+      {
+        "label": "Rwanda, national",
+        "coords": [
+          -1.95,
+          30
+        ],
+        "region": "Africa"
+      }
+    ],
+    "whanganui-legal-person": [
+      {
+        "label": "Whanganui River",
+        "coords": [
+          -39.8,
+          175.1
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "chesapeake-tmdl": [
+      {
+        "label": "Chesapeake Bay",
+        "coords": [
+          38.2,
+          -76.2
+        ],
+        "region": "North America"
+      }
+    ],
+    "room-for-river-nl": [
+      {
+        "label": "Rhine–Meuse delta",
+        "coords": [
+          51.8,
+          5.3
+        ],
+        "region": "Europe"
+      }
+    ],
+    "amazon-deforestation-states": [
+      {
+        "label": "Brazilian Legal Amazon",
+        "coords": [
+          -5,
+          -60
+        ],
+        "region": "South America"
+      }
+    ],
+    "uk-electricity-decarbonisation": [
+      {
+        "label": "United Kingdom",
+        "coords": [
+          54,
+          -2
+        ],
+        "region": "Europe"
+      }
+    ],
+    "ev-manufacture-2024": [
+      {
+        "label": "China, manufacturing context",
+        "coords": [
+          35,
+          105
+        ],
+        "region": "Asia"
+      }
+    ],
+    "ev-supply-concentration-2025": [
+      {
+        "label": "China, manufacturing context",
+        "coords": [
+          35,
+          105
+        ],
+        "region": "Asia"
+      }
+    ],
+    "arctic-change-2025": [
+      {
+        "label": "Circumpolar Arctic, regional reference",
+        "coords": [
+          80,
+          0
+        ],
+        "region": "Polar"
+      }
+    ],
+    "arctic-carbon": [
+      {
+        "label": "Circumpolar Arctic, regional reference",
+        "coords": [
+          80,
+          0
+        ],
+        "region": "Polar"
+      }
+    ],
+    "sudan-famine-2025": [
+      {
+        "label": "El Fasher",
+        "coords": [
+          13.6,
+          25.3
+        ],
+        "region": "Africa"
+      },
+      {
+        "label": "Kadugli",
+        "coords": [
+          11,
+          29.7
+        ],
+        "region": "Africa"
+      }
+    ],
+    "mekong-consultation": [
+      {
+        "label": "Lower Mekong basin",
+        "coords": [
+          16,
+          105
+        ],
+        "region": "Asia"
+      }
+    ],
+    "unece-acid-pollution": [
+      {
+        "label": "Europe, regional reference",
+        "coords": [
+          50,
+          15
+        ],
+        "region": "Europe"
+      },
+      {
+        "label": "North America, regional reference",
+        "coords": [
+          45,
+          -80
+        ],
+        "region": "North America"
+      }
+    ],
+    "enso-2022-2023": [
+      {
+        "label": "Eastern Australia",
+        "coords": [
+          -27,
+          153
+        ],
+        "region": "Oceania"
+      },
+      {
+        "label": "Ecuador",
+        "coords": [
+          -1,
+          -80
+        ],
+        "region": "South America"
+      },
+      {
+        "label": "Peru",
+        "coords": [
+          -9,
+          -79
+        ],
+        "region": "South America"
+      }
+    ],
+    "south-china-sea-arbitration": [
+      {
+        "label": "South China Sea",
+        "coords": [
+          12,
+          115
+        ],
+        "region": "Asia"
+      }
+    ],
+    "oso-montecito-mass-movement": [
+      {
+        "label": "Oso, Washington",
+        "coords": [
+          48.27,
+          -121.9
+        ],
+        "region": "North America"
+      },
+      {
+        "label": "Montecito, California",
+        "coords": [
+          34.43,
+          -119.63
+        ],
+        "region": "North America"
+      }
+    ],
+    "england-active-lives": [
+      {
+        "label": "England, national",
+        "coords": [
+          52.5,
+          -1.5
+        ],
+        "region": "Europe"
+      }
+    ],
+    "premier-league-geography": [
+      {
+        "label": "England, national",
+        "coords": [
+          52.5,
+          -1.5
+        ],
+        "region": "Europe"
+      }
+    ],
+    "msf-sudan-action": [
+      {
+        "label": "Sudan, national",
+        "coords": [
+          15,
+          30
+        ],
+        "region": "Africa"
+      }
+    ],
+    "hk-contested-redevelopment": [
+      {
+        "label": "Kwun Tong",
+        "coords": [
+          22.31,
+          114.23
+        ],
+        "region": "Asia"
+      },
+      {
+        "label": "Un Chau Street",
+        "coords": [
+          22.34,
+          114.16
+        ],
+        "region": "Asia"
+      }
+    ],
+    "india-diaspora": [
+      {
+        "label": "India, origin reference",
+        "coords": [
+          22,
+          79
+        ],
+        "region": "Asia"
+      }
+    ],
+    "internet-freedom-challenges": [
+      {
+        "label": "Nigeria",
+        "coords": [
+          9,
+          8
+        ],
+        "region": "Africa"
+      },
+      {
+        "label": "Jammu and Kashmir",
+        "coords": [
+          34,
+          75
+        ],
+        "region": "Asia"
+      }
+    ],
+    "gbr-zoning-outcomes": [
+      {
+        "label": "Great Barrier Reef",
+        "coords": [
+          -18,
+          147
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "vietnam-demographic-dividend": [
+      {
+        "label": "Viet Nam",
+        "coords": [
+          16,
+          107
+        ],
+        "region": "Asia"
+      }
+    ],
+    "jordan-singapore-water-security": [
+      {
+        "label": "Jordan",
+        "coords": [
+          31,
+          36
+        ],
+        "region": "Asia"
+      },
+      {
+        "label": "Singapore",
+        "coords": [
+          1.35,
+          103.82
+        ],
+        "region": "Asia"
+      }
+    ],
+    "tarbela-expansion": [
+      {
+        "label": "Tarbela Dam",
+        "coords": [
+          34.1,
+          72.7
+        ],
+        "region": "Asia"
+      }
+    ],
+    "murray-darling-integrated-plan": [
+      {
+        "label": "Murray–Darling Basin",
+        "coords": [
+          -33,
+          145
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "gerd-nile-negotiations": [
+      {
+        "label": "Blue Nile, Ethiopia",
+        "coords": [
+          11.2,
+          35.1
+        ],
+        "region": "Africa"
+      },
+      {
+        "label": "Sudan, Nile context",
+        "coords": [
+          15.6,
+          32.5
+        ],
+        "region": "Africa"
+      },
+      {
+        "label": "Egypt, Nile context",
+        "coords": [
+          30,
+          31.2
+        ],
+        "region": "Africa"
+      }
+    ],
+    "ethiopia-psnp-food-security": [
+      {
+        "label": "Ethiopian highlands",
+        "coords": [
+          9,
+          39
+        ],
+        "region": "Africa"
+      }
+    ],
+    "tonga-damage-recovery": [
+      {
+        "label": "Tonga",
+        "coords": [
+          -21,
+          -175
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "japan-ageing-2024": [
+      {
+        "label": "Japan",
+        "coords": [
+          36,
+          138
+        ],
+        "region": "Asia"
+      }
+    ],
+    "niger-demography-2024": [
+      {
+        "label": "Niger",
+        "coords": [
+          16,
+          8
+        ],
+        "region": "Africa"
+      }
+    ],
+    "london-ulez-2024": [
+      {
+        "label": "Greater London",
+        "coords": [
+          51.5,
+          -0.12
+        ],
+        "region": "Europe"
+      }
+    ],
+    "nyc-heat-vulnerability-2026": [
+      {
+        "label": "New York City",
+        "coords": [
+          40.71,
+          -74
+        ],
+        "region": "North America"
+      }
+    ],
+    "singapore-kallang-park": [
+      {
+        "label": "Bishan–Ang Mo Kio Park",
+        "coords": [
+          1.36,
+          103.84
+        ],
+        "region": "Asia"
+      }
+    ],
+    "gulf-hypoxia-2026": [
+      {
+        "label": "Northern Gulf",
+        "coords": [
+          28.8,
+          -90.5
+        ],
+        "region": "North America"
+      }
+    ],
+    "sand-motor-delfland": [
+      {
+        "label": "Delfland coast",
+        "coords": [
+          52.05,
+          4.2
+        ],
+        "region": "Europe"
+      }
+    ],
+    "medmerry-realignment": [
+      {
+        "label": "West Sussex",
+        "coords": [
+          50.75,
+          -0.85
+        ],
+        "region": "Europe"
+      }
+    ],
+    "loess-restoration": [
+      {
+        "label": "Loess Plateau",
+        "coords": [
+          36,
+          109
+        ],
+        "region": "Asia"
+      }
+    ],
+    "svalbard-tourism": [
+      {
+        "label": "Longyearbyen",
+        "coords": [
+          78.22,
+          15.63
+        ],
+        "region": "Polar"
+      }
+    ],
+    "noto-2024": [
+      {
+        "label": "Noto Peninsula",
+        "coords": [
+          37.3,
+          136.8
+        ],
+        "region": "Asia"
+      }
+    ],
+    "australia-population-patterns": [
+      {
+        "label": "Australia, national",
+        "coords": [
+          -25,
+          134
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "egypt-nile-distribution": [
+      {
+        "label": "Nile Delta",
+        "coords": [
+          30.8,
+          31.1
+        ],
+        "region": "Africa"
+      }
+    ],
+    "bangladesh-disaster-displacement": [
+      {
+        "label": "Bangladesh",
+        "coords": [
+          23.7,
+          90.3
+        ],
+        "region": "Asia"
+      }
+    ],
+    "syria-forced-migration": [
+      {
+        "label": "Syria",
+        "coords": [
+          35,
+          38
+        ],
+        "region": "Asia"
+      },
+      {
+        "label": "Türkiye",
+        "coords": [
+          39,
+          35
+        ],
+        "region": "Asia"
+      }
+    ],
+    "india-panchayat-equity": [
+      {
+        "label": "India",
+        "coords": [
+          22,
+          79
+        ],
+        "region": "Asia"
+      }
+    ],
+    "apple-global-network": [
+      {
+        "label": "United States, corporate origin",
+        "coords": [
+          37.3,
+          -122
+        ],
+        "region": "North America"
+      },
+      {
+        "label": "East Asia, production context",
+        "coords": [
+          31,
+          121
+        ],
+        "region": "Asia"
+      }
+    ],
+    "toyota-production-network": [
+      {
+        "label": "Japan, corporate origin",
+        "coords": [
+          35.1,
+          137.2
+        ],
+        "region": "Asia"
+      }
+    ],
+    "us-china-global-power": [
+      {
+        "label": "United States",
+        "coords": [
+          39,
+          -98
+        ],
+        "region": "North America"
+      },
+      {
+        "label": "China",
+        "coords": [
+          35,
+          105
+        ],
+        "region": "Asia"
+      }
+    ],
+    "sahel-restoration-2026": [
+      {
+        "label": "Sahel, regional reference",
+        "coords": [
+          14,
+          12
+        ],
+        "region": "Africa"
+      }
+    ],
+    "bangladesh-offgrid-solar": [
+      {
+        "label": "Bangladesh",
+        "coords": [
+          23.7,
+          90.3
+        ],
+        "region": "Asia"
+      }
+    ],
+    "singapore-water-loop": [
+      {
+        "label": "Singapore",
+        "coords": [
+          1.35,
+          103.82
+        ],
+        "region": "Asia"
+      }
+    ],
+    "morocco-noor-solar": [
+      {
+        "label": "Ouarzazate",
+        "coords": [
+          30.94,
+          -6.9
+        ],
+        "region": "Africa"
+      }
+    ],
+    "venice-access-fee-2026": [
+      {
+        "label": "Venice",
+        "coords": [
+          45.44,
+          12.33
+        ],
+        "region": "Europe"
+      }
+    ],
+    "kenya-mobile-finance": [
+      {
+        "label": "Kenya",
+        "coords": [
+          0.2,
+          37.9
+        ],
+        "region": "Africa"
+      }
+    ],
+    "yellowstone-wolves": [
+      {
+        "label": "Yellowstone National Park",
+        "coords": [
+          44.6,
+          -110.5
+        ],
+        "region": "North America"
+      }
+    ],
+    "hong-kong-po-shan": [
+      {
+        "label": "Mid-Levels",
+        "coords": [
+          22.28,
+          114.15
+        ],
+        "region": "Asia"
+      }
+    ],
+    "singapore-newater": [
+      {
+        "label": "Singapore",
+        "coords": [
+          1.35,
+          103.82
+        ],
+        "region": "Asia"
+      }
+    ],
+    "pinatubo-1991": [
+      {
+        "label": "Mount Pinatubo",
+        "coords": [
+          15.14,
+          120.35
+        ],
+        "region": "Asia"
+      }
+    ],
+    "great-barrier-reef": [
+      {
+        "label": "Great Barrier Reef",
+        "coords": [
+          -18,
+          147
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "us-acid-rain": [
+      {
+        "label": "Eastern United States, regional reference",
+        "coords": [
+          40,
+          -80
+        ],
+        "region": "North America"
+      }
+    ],
+    "london-congestion-charge": [
+      {
+        "label": "Central London",
+        "coords": [
+          51.5,
+          -0.12
+        ],
+        "region": "Europe"
+      }
+    ],
+    "minamata-mercury": [
+      {
+        "label": "Minamata Bay",
+        "coords": [
+          32.2,
+          130.4
+        ],
+        "region": "Asia"
+      }
+    ],
+    "everglades-python": [
+      {
+        "label": "Everglades",
+        "coords": [
+          25.5,
+          -80.8
+        ],
+        "region": "North America"
+      }
+    ],
+    "gbr-coral-cover-2025": [
+      {
+        "label": "Great Barrier Reef",
+        "coords": [
+          -18,
+          147
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "mount-st-helens-recovery": [
+      {
+        "label": "Mount St Helens",
+        "coords": [
+          46.2,
+          -122.18
+        ],
+        "region": "North America"
+      }
+    ],
+    "antarctic-ozone-2024": [
+      {
+        "label": "Antarctica, regional reference",
+        "coords": [
+          -85,
+          0
+        ],
+        "region": "Polar"
+      }
+    ],
+    "ireland-migration-2025": [
+      {
+        "label": "Ireland",
+        "coords": [
+          53.4,
+          -8
+        ],
+        "region": "Europe"
+      }
+    ],
+    "panama-canal-drought-2024": [
+      {
+        "label": "Panama Canal",
+        "coords": [
+          9.1,
+          -79.7
+        ],
+        "region": "North America"
+      }
+    ],
+    "lake-erie-toledo-2014": [
+      {
+        "label": "Toledo, Lake Erie",
+        "coords": [
+          41.65,
+          -83.53
+        ],
+        "region": "North America"
+      }
+    ],
+    "england-carrier-bag-charge": [
+      {
+        "label": "England",
+        "coords": [
+          52.5,
+          -1.5
+        ],
+        "region": "Europe"
+      }
+    ],
+    "ahmedabad-heat-plan": [
+      {
+        "label": "Ahmedabad",
+        "coords": [
+          23.03,
+          72.58
+        ],
+        "region": "Asia"
+      }
+    ],
+    "iceland-geothermal-heating": [
+      {
+        "label": "Iceland",
+        "coords": [
+          65,
+          -19
+        ],
+        "region": "Europe"
+      }
+    ],
+    "tiritiri-matangi-restoration": [
+      {
+        "label": "Tiritiri Matangi",
+        "coords": [
+          -36.6,
+          174.89
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "curitiba-brt": [
+      {
+        "label": "Curitiba",
+        "coords": [
+          -25.43,
+          -49.27
+        ],
+        "region": "South America"
+      }
+    ],
+    "niger-fmnr": [
+      {
+        "label": "Niger",
+        "coords": [
+          13.5,
+          9
+        ],
+        "region": "Africa"
+      }
+    ],
+    "st-helens-1980": [
+      {
+        "label": "Washington State, United States",
+        "coords": [
+          46.2,
+          -122.18
+        ],
+        "region": "North America"
+      }
+    ],
+    "mai-po-ramsar": [
+      {
+        "label": "North-west New Territories, Hong Kong",
+        "coords": [
+          22.5,
+          114.03
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-disposal-trend": [
+      {
+        "label": "Hong Kong SAR",
+        "coords": [
+          22.32,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-tourism-recovery-2025": [
+      {
+        "label": "Hong Kong SAR",
+        "coords": [
+          22.32,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "bangladesh-evacuation-amphan": [
+      {
+        "label": "Bangladesh coastal region",
+        "coords": [
+          22,
+          90.1
+        ],
+        "region": "Asia"
+      }
+    ],
+    "noaa-mlo-co2": [
+      {
+        "label": "Mauna Loa Observatory, Hawaiʻi, United States",
+        "coords": [
+          19.536,
+          -155.576
+        ],
+        "region": "North America"
+      }
+    ],
+    "aral-water-balance": [
+      {
+        "label": "Kazakhstan and Uzbekistan",
+        "coords": [
+          45.016,
+          58.99
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-age-structure-2025": [
+      {
+        "label": "Hong Kong, territory-wide reference",
+        "coords": [
+          22.32,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-population-change-2021-25": [
+      {
+        "label": "Hong Kong, territory-wide reference",
+        "coords": [
+          22.32,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-tourism-2025-mix": [
+      {
+        "label": "Hong Kong SAR",
+        "coords": [
+          22.32,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-rail-growth-2026": [
+      {
+        "label": "Hong Kong SAR",
+        "coords": [
+          22.3,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-harbour-tolls": [
+      {
+        "label": "Hong Kong harbour crossings",
+        "coords": [
+          22.3,
+          114.18
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-rainfall-2025": [
+      {
+        "label": "Hong Kong Observatory",
+        "coords": [
+          22.302,
+          114.174
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-mangroves-2026": [
+      {
+        "label": "Hong Kong SAR; Mai Po and Inner Deep Bay",
+        "coords": [
+          22.49,
+          114.03
+        ],
+        "region": "Asia"
+      }
+    ],
+    "ghana-malaria-vaccine": [
+      {
+        "label": "Ghana",
+        "coords": [
+          7.95,
+          -1.02
+        ],
+        "region": "Africa"
+      }
+    ],
+    "yemen-cholera-2025": [
+      {
+        "label": "Yemen",
+        "coords": [
+          15.35,
+          44.2
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-happy-valley-storage": [
+      {
+        "label": "Happy Valley Recreation Ground, Hong Kong",
+        "coords": [
+          22.27,
+          114.18
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hurricane-ian-2022": [
+      {
+        "label": "Southwestern Florida, USA",
+        "coords": [
+          26.64,
+          -81.87
+        ],
+        "region": "North America"
+      }
+    ],
+    "turkiye-earthquakes-2023": [
+      {
+        "label": "Southern Türkiye",
+        "coords": [
+          37.2,
+          37
+        ],
+        "region": "Asia"
+      }
+    ],
+    "kilauea-2018": [
+      {
+        "label": "Lower Puna, Hawaiʻi, USA",
+        "coords": [
+          19.4,
+          -154.9
+        ],
+        "region": "North America"
+      }
+    ],
+    "hunga-tonga-2022": [
+      {
+        "label": "Tonga archipelago",
+        "coords": [
+          -20.54,
+          -175.38
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "dhaka-megacity-growth": [
+      {
+        "label": "Dhaka, Bangladesh",
+        "coords": [
+          23.81,
+          90.41
+        ],
+        "region": "Asia"
+      }
+    ],
+    "diavik-mining-2026": [
+      {
+        "label": "Northwest Territories, Canada",
+        "coords": [
+          64.5,
+          -110.3
+        ],
+        "region": "North America"
+      }
+    ],
+    "atacama-lithium": [
+      {
+        "label": "Atacama Desert, northern Chile",
+        "coords": [
+          -23.5,
+          -68.3
+        ],
+        "region": "South America"
+      }
+    ],
+    "glastonbury-rural-festival": [
+      {
+        "label": "Worthy Farm, Pilton, Somerset, England",
+        "coords": [
+          51.15,
+          -2.58
+        ],
+        "region": "Europe"
+      }
+    ],
+    "paris-2024-legacy": [
+      {
+        "label": "Paris and France",
+        "coords": [
+          48.86,
+          2.35
+        ],
+        "region": "Europe"
+      }
+    ],
+    "akagera-tourism-sharing": [
+      {
+        "label": "Akagera National Park, Rwanda",
+        "coords": [
+          -1.85,
+          30.71
+        ],
+        "region": "Africa"
+      }
+    ],
+    "rwanda-representation": [
+      {
+        "label": "Rwanda",
+        "coords": [
+          -1.94,
+          29.87
+        ],
+        "region": "Africa"
+      }
+    ],
+    "death-valley": [
+      {
+        "label": "California, United States",
+        "coords": [
+          36.46,
+          -116.87
+        ],
+        "region": "North America"
+      }
+    ],
+    "hk-air": [
+      {
+        "label": "Hong Kong SAR, China",
+        "coords": [
+          22.3193,
+          114.1694
+        ],
+        "region": "Asia"
+      }
+    ],
+    "bangladesh-coastal": [
+      {
+        "label": "Coastal Bangladesh",
+        "coords": [
+          22.3,
+          90.2
+        ],
+        "region": "Asia"
+      }
+    ],
+    "thames-barrier": [
+      {
+        "label": "London, United Kingdom",
+        "coords": [
+          51.497,
+          0.037
+        ],
+        "region": "Europe"
+      }
+    ],
+    "singapore-waste": [
+      {
+        "label": "Singapore",
+        "coords": [
+          1.3521,
+          103.8198
+        ],
+        "region": "Asia"
+      }
+    ],
+    "singapore-population": [
+      {
+        "label": "Singapore",
+        "coords": [
+          1.3521,
+          103.8198
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-water": [
+      {
+        "label": "Hong Kong SAR, China",
+        "coords": [
+          22.3193,
+          114.1694
+        ],
+        "region": "Asia"
+      }
+    ],
+    "suez-disruption": [
+      {
+        "label": "Suez Canal, Egypt; Red Sea shipping corridor",
+        "coords": [
+          30.46,
+          32.35
+        ],
+        "region": "Africa"
+      }
+    ],
+    "hk-waste-2024": [
+      {
+        "label": "Hong Kong, territory-wide reference",
+        "coords": [
+          22.32,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-annual-temperature": [
+      {
+        "label": "Hong Kong, territory-wide reference",
+        "coords": [
+          22.32,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-public-transport": [
+      {
+        "label": "Hong Kong, territory-wide reference",
+        "coords": [
+          22.32,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hk-country-parks": [
+      {
+        "label": "Hong Kong, territory-wide reference",
+        "coords": [
+          22.32,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ]
+  },
+  "unmapped": [
+    "forced-displacement-2024",
+    "aquaculture-production-2022",
+    "sanitation-service-gap",
+    "carbon-price-coverage",
+    "global-food-waste-2022",
+    "electricity-access-2023",
+    "malaria-2022-23",
+    "water-withdrawal-context",
+    "noaa-global-n2o",
+    "unhcr-displacement-2026",
+    "covid-pandemic-lessons",
+    "coral-heat-stress",
+    "world-population",
+    "global-climate-ar6",
+    "montreal-protocol",
+    "ipbes-invasive-2023",
+    "biodiversity-30x30"
+  ]
+}
