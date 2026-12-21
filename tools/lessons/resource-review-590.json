@@ -1,0 +1,48 @@
+{
+  "version": "5.9.0",
+  "date": "2026-12-21",
+  "scope": "Whole inventory structural audit and targeted case, recall, and previously indexed video editorial review. Not a complete playback or factual re-verification.",
+  "ess": {
+    "points": 481,
+    "explanations": 481,
+    "recall": 481,
+    "individuallyAuthoredRecall": 88,
+    "exactCaseApplications": 156,
+    "exactPoints": 126,
+    "remainingBroaderContext": 355
+  },
+  "geography": {
+    "points": 174,
+    "explanations": 174,
+    "recall": 174,
+    "exactNamedCasePoints": 135,
+    "enquiryOnly": 39
+  },
+  "videos": {
+    "distinctVideos": 936,
+    "pointPairs": 655,
+    "validPairs": 655,
+    "thumbnailUrls": 655,
+    "pairsWithInstitutionalOrBroadcasterChoice": 655,
+    "unconfirmedPrimaryPairs": 130,
+    "primaryChoicesChanged": 11,
+    "verifiedRuntimeRecords": 45,
+    "sourceChecks": [],
+    "reviewMethod": "Previously indexed publisher/title metadata and explicit scope limitations; displaced videos retained."
+  },
+  "exam": {
+    "originalAcademyQuestions": 303,
+    "newQuantitativeQuestions": 0
+  },
+  "navigation": {
+    "publishedTextbookTopics": 11,
+    "permissionStatus": "Chapter PDFs not shared according to Drive metadata; access not verified; no permissions changed",
+    "search": "Existing case results now index exact syllabus cues and applications; textbook shows point-aware source enquiries and evidence limitations."
+  },
+  "limitations": [
+    "Full photo and external endpoint review remains a scheduled audit; no complete live playback or photo-content validation.",
+    "The 261 points with an exact case link cover aspects of the syllabus cue, not necessarily every component.",
+    "Browser rendering was not tested locally: Chromium binary unavailable.",
+    "Longer viewing is an extended lesson or documentary where available; durations often remain unconfirmed."
+  ]
+}

@@ -904,9 +904,9 @@
     {
       "id": "ess-2-3-6",
       "explanation": "A carbon budget compares inputs and outputs of a defined system. A sink takes up more carbon than it releases over the specified period; a source does the reverse.",
-      "question": "Without looking at the explanation, explain carbon balance in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "A carbon budget compares inputs and outputs of a defined system. A sink takes up more carbon than it releases over the specified period; a source does the reverse.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain why increasing atmospheric CO₂ concentration is not itself a measurement of net carbon flux.",
+      "answer": "Concentration describes abundance; flux is mass transferred per unit time. Converting between them requires system size, units and a defined period.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-3-7",
@@ -981,9 +981,9 @@
     {
       "id": "ess-2-3-17",
       "explanation": "Most nitrogen is atmospheric N₂, inaccessible to most organisms until fixed. Soils, biomass, sediments and waters contain reactive nitrogen forms.",
-      "question": "Without looking at the explanation, explain nitrogen reservoirs in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Most nitrogen is atmospheric N₂, inaccessible to most organisms until fixed. Soils, biomass, sediments and waters contain reactive nitrogen forms.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Does an atmospheric N₂O concentration series measure the total nitrogen reservoir? Explain.",
+      "answer": "No. It measures the abundance of one nitrogen compound in air, not nitrogen in soils, biomass, water or atmospheric N₂.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-3-18",
@@ -1149,9 +1149,9 @@
     {
       "id": "ess-2-5-3",
       "explanation": "Community composition changes as environmental tolerances and species interactions shift. Overlapping ranges produce gradual or patchy transitions rather than perfectly discrete zones.",
-      "question": "Without looking at the explanation, explain community turnover in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Community composition changes as environmental tolerances and species interactions shift. Overlapping ranges produce gradual or patchy transitions rather than perfectly discrete zones.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why might two different sites on Mount St Helens develop different communities after the same eruption?",
+      "answer": "Surviving organisms, propagule access, substrate and moisture vary between sites; colonisation and replacement therefore follow different pathways.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-5-4",
@@ -1184,9 +1184,9 @@
     {
       "id": "ess-2-5-8",
       "explanation": "Disturbances remove organisms or alter resources; severity, frequency and surviving legacies influence recovery. Moderate disturbance can maintain some habitat mosaics.",
-      "question": "Without looking at the explanation, explain disturbance and resilience in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Disturbances remove organisms or alter resources; severity, frequency and surviving legacies influence recovery. Moderate disturbance can maintain some habitat mosaics.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain why survival of some organisms can increase ecosystem resilience after disturbance.",
+      "answer": "Survivors supply propagules and retain biological legacies, supporting recolonisation and recovery. Resilience is not identical to resistance.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-5-9",
@@ -1212,9 +1212,9 @@
     {
       "id": "ess-2-5-12",
       "explanation": "A climax community is a traditional model of a relatively persistent late stage; modern ecology recognises disturbance mosaics, multiple stable states and changing environments.",
-      "question": "Without looking at the explanation, explain climax debate in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "A climax community is a traditional model of a relatively persistent late stage; modern ecology recognises disturbance mosaics, multiple stable states and changing environments.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why is a single fixed climax community an unreliable prediction after an eruption?",
+      "answer": "Disturbance, climate, dispersal and site conditions vary; different pathways and further disturbance can produce different communities.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-5-13",
@@ -1786,9 +1786,9 @@
     {
       "id": "ess-4-3-2",
       "explanation": "Aquatic foods provide protein, micronutrients and livelihoods; dependence and consumption vary geographically with access, affordability and cultural preferences.",
-      "question": "Without looking at the explanation, explain aquatic food consumption in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Aquatic foods provide protein, micronutrients and livelihoods; dependence and consumption vary geographically with access, affordability and cultural preferences.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why is aquatic production tonnage not a reliable measure of human dietary intake?",
+      "answer": "Production includes different species, algae, processing losses and non-food uses; distribution and consumption differ.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-3-3",
@@ -2185,9 +2185,9 @@
     {
       "id": "ess-5-2-5",
       "explanation": "Farm decisions reflect costs, prices, labour, knowledge, risk, subsidies, tenure and environmental values. Profitability and sustainability may align or conflict.",
-      "question": "Without looking at the explanation, explain agricultural decision-making in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Farm decisions reflect costs, prices, labour, knowledge, risk, subsidies, tenure and environmental values. Profitability and sustainability may align or conflict.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain one trade-off associated with restricting grazing on degraded agricultural land.",
+      "answer": "Reduced grazing can allow vegetation recovery and reduce erosion, but short-term livestock access and livelihoods may be constrained.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-5-2-6",
@@ -2227,9 +2227,9 @@
     {
       "id": "ess-5-2-11",
       "explanation": "Sustainable food strategies span production, storage, distribution, diets, waste and governance; evaluate food access, environmental pressures and economic feasibility together.",
-      "question": "Without looking at the explanation, explain sustainable food strategies in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Sustainable food strategies span production, storage, distribution, diets, waste and governance; evaluate food access, environmental pressures and economic feasibility together.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain how reducing avoidable food waste can improve food-system sustainability.",
+      "answer": "It reduces unnecessary demand for land, water, energy and fertiliser. The scale of benefit depends on which waste is avoidable and how supply responds.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-5-2-12",
@@ -2248,9 +2248,9 @@
     {
       "id": "ess-5-2-14",
       "explanation": "Agroecology, organic, precision and integrated farming use different principles and technologies. Compare measured outcomes and distinguish certified standards from broad labels.",
-      "question": "Without looking at the explanation, explain alternative agriculture in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Agroecology, organic, precision and integrated farming use different principles and technologies. Compare measured outcomes and distinguish certified standards from broad labels.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "How does farmer-managed natural regeneration differ from planting a new monoculture?",
+      "answer": "Farmers select and manage existing regrowth or rootstock, rather than establishing a uniform planted crop. Outcomes depend on species and site conditions.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-5-2-15",
@@ -2283,9 +2283,9 @@
     {
       "id": "ess-5-2-19",
       "explanation": "Evaluate claims using comparable life-cycle boundaries, functional units, baseline, measured outcomes and social effects. Beware of shifting burdens across stages or locations.",
-      "question": "Without looking at the explanation, explain evaluating sustainability claims in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Evaluate claims using comparable life-cycle boundaries, functional units, baseline, measured outcomes and social effects. Beware of shifting burdens across stages or locations.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "What evidence beyond increased vegetation cover would help evaluate a land restoration project?",
+      "answer": "Measure erosion, species composition, farm productivity and household outcomes over time against a suitable comparison.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-5-2-20",
@@ -2360,9 +2360,9 @@
     {
       "id": "ess-6-2-1",
       "explanation": "Climate describes long-term statistics of atmospheric conditions, including means, extremes and variability. Distinguish regional climate effects from global average changes.",
-      "question": "Without looking at the explanation, explain climate conditions in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Climate describes long-term statistics of atmospheric conditions, including means, extremes and variability. Distinguish regional climate effects from global average changes.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Hong Kong had a warm annual mean relative to its 30-year normal. Why does this not prove a global warming trend?",
+      "answer": "It is a local annual observation. Long-term, spatially representative records are needed to distinguish trends from variability.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-6-2-2",
@@ -2381,9 +2381,9 @@
     {
       "id": "ess-6-2-4",
       "explanation": "Increased greenhouse-gas concentrations reduce outgoing infrared energy initially, causing positive radiative forcing; surface and atmospheric warming help restore energy balance at a higher temperature.",
-      "question": "Without looking at the explanation, explain enhanced greenhouse effect in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Increased greenhouse-gas concentrations reduce outgoing infrared energy initially, causing positive radiative forcing; surface and atmospheric warming help restore energy balance at a higher temperature.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why can increases in CO₂ and N₂O both strengthen warming without equal concentration increases causing equal forcing?",
+      "answer": "Both absorb outgoing infrared radiation, but radiative properties, atmospheric lifetimes and background abundances differ. Concentration alone is insufficient to compare forcing.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-6-2-5",
@@ -2598,9 +2598,9 @@
     {
       "id": "ess-6-4-6",
       "explanation": "Long-lived ozone-depleting substances can reach the stratosphere and release reactive chlorine or bromine, which can catalyse ozone destruction.",
-      "question": "Without looking at the explanation, explain ozone depletion in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Long-lived ozone-depleting substances can reach the stratosphere and release reactive chlorine or bromine, which can catalyse ozone destruction.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why is one smaller Antarctic ozone hole not proof that depletion has ended?",
+      "answer": "Stratospheric temperatures and circulation vary annually and ozone-depleting chemicals persist. Long-term observations are required.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-6-4-7",
@@ -2871,9 +2871,9 @@
     {
       "id": "ess-7-3-1",
       "explanation": "Waste categories can distinguish material type, origin, hazard, biodegradability and treatment requirements; classification determines appropriate collection and management.",
-      "question": "Without looking at the explanation, explain waste classification in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Waste categories can distinguish material type, origin, hazard, biodegradability and treatment requirements; classification determines appropriate collection and management.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why should a food waste inventory distinguish household waste from production-stage food loss?",
+      "answer": "Different system boundaries and stages imply different causes and interventions; combining them can double-count or misrepresent the quantities.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-7-3-2",
@@ -2892,9 +2892,9 @@
     {
       "id": "ess-7-3-4",
       "explanation": "Waste can cause methane, leachate, air pollution, habitat loss, litter and occupational hazards; collection and disposal costs may be distributed unequally.",
-      "question": "Without looking at the explanation, explain social and environmental costs in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Waste can cause methane, leachate, air pollution, habitat loss, litter and occupational hazards; collection and disposal costs may be distributed unequally.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why is a tonne of food waste not a fixed quantity of greenhouse gas emissions?",
+      "answer": "Impacts vary with production inputs, food type, transport and waste treatment; mass alone does not determine emissions.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-7-3-5",
@@ -3144,9 +3144,9 @@
     {
       "id": "ess-8-3-6",
       "explanation": "Acid deposition can acidify soils and lakes, leach base cations, mobilise aluminium and damage sensitive organisms or buildings; buffering geology influences impact.",
-      "question": "Without looking at the explanation, explain acid deposition impacts in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Acid deposition can acidify soils and lakes, leach base cations, mobilise aluminium and damage sensitive organisms or buildings; buffering geology influences impact.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why might a decrease in acid deposition precede recovery of lake species?",
+      "answer": "Soil and water chemistry may recover slowly, and species recolonisation depends on surviving populations and habitat.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-8-3-7",
@@ -3193,9 +3193,9 @@
     {
       "id": "ess-hl-a-2",
       "explanation": "Regulation can set pollution limits, require permits or protect habitats. Evaluate effectiveness using compliance, environmental response, costs and unintended effects.",
-      "question": "Without looking at the explanation, explain environmental regulation in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Regulation can set pollution limits, require permits or protect habitats. Evaluate effectiveness using compliance, environmental response, costs and unintended effects.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why is a legal prohibition on single-use plastics a regulatory rather than a market-based instrument?",
+      "answer": "It sets binding restrictions on behaviour or products rather than changing costs through a tax or tradable permit. Enforcement determines practical effect.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-hl-a-3",
@@ -3221,16 +3221,16 @@
     {
       "id": "ess-hl-a-6",
       "explanation": "Local, national and international laws operate at different scales and can interact. Environmental processes may cross boundaries that do not match institutional jurisdictions.",
-      "question": "Without looking at the explanation, explain scales of law in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Local, national and international laws operate at different scales and can interact. Environmental processes may cross boundaries that do not match institutional jurisdictions.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Distinguish the role of an international environmental treaty and national law.",
+      "answer": "A treaty establishes agreed obligations among parties; domestic law and institutions translate obligations into enforceable measures within jurisdictions.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-hl-a-7",
       "explanation": "Transboundary pollution and shared resources require cooperation, notification, monitoring and dispute resolution; sovereignty and enforcement limits can complicate collective protection.",
-      "question": "Without looking at the explanation, explain cross-border law in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Transboundary pollution and shared resources require cooperation, notification, monitoring and dispute resolution; sovereignty and enforcement limits can complicate collective protection.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why can ozone protection require cross-border legal cooperation?",
+      "answer": "Long-lived emissions disperse through the atmosphere; emissions in one country can affect others. Coordinated restrictions reduce free-riding.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-hl-a-8",
@@ -3242,9 +3242,9 @@
     {
       "id": "ess-hl-a-9",
       "explanation": "Agencies, courts, local authorities and international bodies implement or oversee environmental rules. Mandates, budgets, transparency and independence affect effectiveness.",
-      "question": "Without looking at the explanation, explain implementing institutions in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Agencies, courts, local authorities and international bodies implement or oversee environmental rules. Mandates, budgets, transparency and independence affect effectiveness.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "What evidence would demonstrate implementation of a plastics prohibition rather than merely its adoption?",
+      "answer": "Inspection records, compliance measurements and enforcement outcomes; measured pollution changes require additional monitoring and attribution.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-hl-a-10",
@@ -3431,9 +3431,9 @@
     {
       "id": "ess-hl-c-7",
       "explanation": "Moral standing means an entity's interests or worth count ethically in their own right; theories differ about humans, sentient animals, organisms, species and ecosystems.",
-      "question": "Without looking at the explanation, explain moral standing in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Moral standing means an entity's interests or worth count ethically in their own right; theories differ about humans, sentient animals, organisms, species and ecosystems.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Distinguish legal personhood of a river from evidence of its moral standing.",
+      "answer": "Legal personhood is a statutory status enabling legal representation; moral standing concerns whether the river deserves ethical consideration, independently of legal status.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-hl-c-8",

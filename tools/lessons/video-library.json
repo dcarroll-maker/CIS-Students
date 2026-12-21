@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "reviewDate": "2026-12-21",
   "coverage": {
     "geography": 174,
@@ -7,7 +7,7 @@
   },
   "essGuide": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf",
   "geographyMap": "geo-syllabus-map.json",
-  "scope": "Geography: all 174 statements in the CIS syllabus map, which uses school identifiers. ESS: all 481 numbered understandings from the public 2026 assessment guide, including HL lenses. ESS labels are original short learning cues, not reproduced syllabus text. Short explainers are point-linked; extended videos may be reused across a related concept group and provide context rather than exhaustive coverage. Runtimes appear only when supplied in retrieved metadata. Links are actual indexed video watch URLs; playback, regional availability and every transcript are not independently certified. Source-quality audit: source categories identify publisher type, not IB endorsement. New selections are researched through published titles, publisher names and descriptions; some cover only a component of a multi-part understanding. Prior clips remain available as additional viewing. Second catalogue review: title, publisher and syllabus mapping; not full playback. Longer contextual videos may be related rather than exhaustive. Third review: rechecked remaining unconfirmed primary publisher names by exact watch ID and prioritized point-specific technical lessons and factual documentaries. Metadata screening only; not a transcript/playback audit. Fourth review: primary-pair metadata audit, targeted replacements, supplemental case evidence and viewing focus; no claim of full playback or transcript verification. Fifth review: targeted ecology, evolution, climate and ENSO metadata corrections; past choices retained as supplementary viewing.",
+  "scope": "Geography: all 174 statements in the CIS syllabus map, which uses school identifiers. ESS: all 481 numbered understandings from the public 2026 assessment guide, including HL lenses. ESS labels are original short learning cues, not reproduced syllabus text. Short explainers are point-linked; extended videos may be reused across a related concept group and provide context rather than exhaustive coverage. Runtimes appear only when supplied in retrieved metadata. Links are actual indexed video watch URLs; playback, regional availability and every transcript are not independently certified. Source-quality audit: source categories identify publisher type, not IB endorsement. New selections are researched through published titles, publisher names and descriptions; some cover only a component of a multi-part understanding. Prior clips remain available as additional viewing. Second catalogue review: title, publisher and syllabus mapping; not full playback. Longer contextual videos may be related rather than exhaustive. Third review: rechecked remaining unconfirmed primary publisher names by exact watch ID and prioritized point-specific technical lessons and factual documentaries. Metadata screening only; not a transcript/playback audit. Fourth review: primary-pair metadata audit, targeted replacements, supplemental case evidence and viewing focus; no claim of full playback or transcript verification. Fifth review: targeted ecology, evolution, climate and ENSO metadata corrections; past choices retained as supplementary viewing. V5.9.0: 11 previously indexed supplementary choices promoted after targeted publisher/title relevance review; no new runtime verification.",
   "videos": {
     "EHU6siauFPU": {
       "id": "EHU6siauFPU",
@@ -8848,13 +8848,23 @@
       "label": "Multipurpose dam expansion and trade-offs",
       "level": "SL/HL",
       "short": "Ft0yAQCLYYA",
-      "long": "7XxgraRIyzc",
+      "long": "g6Ti7pfy9Ng",
       "pairGroup": "g-a-4",
       "context": "water management wetlands rivers dams",
       "additional": [
-        "g6Ti7pfy9Ng"
+        "7XxgraRIyzc"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Runtime unverified",
+      "qualityAudit590": {
+        "slot": "long",
+        "previous": "7XxgraRIyzc",
+        "video": "g6Ti7pfy9Ng",
+        "note": "World Bank project example: assess the social benefits of Rampur hydropower; use the existing lessons to evaluate ecological costs and other dam functions."
+      },
+      "reviewViewing": {
+        "g6Ti7pfy9Ng": "World Bank project example: assess the social benefits of Rampur hydropower; use the existing lessons to evaluate ecological costs and other dam functions."
+      },
+      "reviewRound": "V5.9.0 · previously indexed publisher and relevance review"
     },
     {
       "id": "g-a-4-s3",
@@ -9725,14 +9735,14 @@
       "label": "Magnitude and recurrence in hazard management",
       "level": "SL/HL",
       "short": "l6MeQWXQp-I",
-      "long": "y-BLyAJvq9I",
+      "long": "b_rfyZ0G4QE",
       "pairGroup": "g-d-2",
       "context": "natural disaster risk vulnerability communities",
       "additional": [
-        "b_rfyZ0G4QE",
-        "qY1z9c7wZpU"
+        "qY1z9c7wZpU",
+        "y-BLyAJvq9I"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "qualityAudit2026": {
         "checked": "2026-12-21",
         "slot": "short",
@@ -9741,9 +9751,16 @@
         "note": "Use the UNDRR explanation of magnitude, probability and forecasting; distinguish recurrence estimates from precise earthquake prediction."
       },
       "reviewViewing": {
-        "l6MeQWXQp-I": "Use the UNDRR explanation of magnitude, probability and forecasting; distinguish recurrence estimates from precise earthquake prediction."
+        "l6MeQWXQp-I": "Use the UNDRR explanation of magnitude, probability and forecasting; distinguish recurrence estimates from precise earthquake prediction.",
+        "b_rfyZ0G4QE": "UNDRR early-warning example: distinguish preparedness and warning from predicting a hazard’s magnitude or recurrence."
       },
-      "reviewRound": "Sixth review · targeted publisher and relevance correction"
+      "reviewRound": "Sixth review · targeted publisher and relevance correction; V5.9.0 follow-up",
+      "qualityAudit590": {
+        "slot": "long",
+        "previous": "y-BLyAJvq9I",
+        "video": "b_rfyZ0G4QE",
+        "note": "UNDRR early-warning example: distinguish preparedness and warning from predicting a hazard’s magnitude or recurrence."
+      }
     },
     {
       "id": "g-d-2-s3",
@@ -10027,22 +10044,29 @@
       "code": "g-e-1-s4",
       "label": "Individual participation: affluence, gender, lifecycle, personality and residence",
       "level": "SL/HL",
-      "short": "7cAyWfEA5C4",
+      "short": "5LEs6b0s49s",
       "long": "hUfrLDUnF04",
       "pairGroup": "g-e-1",
       "context": "travel tourism industry leisure culture",
       "additional": [
-        "5LEs6b0s49s",
         "U_lnyDQlKis",
-        "2MvPpFkBzQg"
+        "2MvPpFkBzQg",
+        "7cAyWfEA5C4"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "reviewFocus": {
         "long": "Parliamentary evidence about gender barriers to participation."
       },
-      "reviewRound": "2026-12-21 · fourth review",
+      "reviewRound": "2026-12-21 · fourth review; V5.9.0 follow-up",
       "reviewViewing": {
-        "hUfrLDUnF04": "Parliamentary evidence about gender barriers to participation."
+        "hUfrLDUnF04": "Parliamentary evidence about gender barriers to participation.",
+        "5LEs6b0s49s": "Institutional perspective on women in sport; gender is one participation factor, so compare income, residence and lifecycle in the lesson."
+      },
+      "qualityAudit590": {
+        "slot": "short",
+        "previous": "7cAyWfEA5C4",
+        "video": "5LEs6b0s49s",
+        "note": "Institutional perspective on women in sport; gender is one participation factor, so compare income, residence and lifecycle in the lesson."
       }
     },
     {
@@ -11202,18 +11226,25 @@
       "code": "g-climate-2-s1",
       "label": "Ice and ocean water storage, sea level and carbon stores",
       "level": "SL/HL",
-      "short": "BBirDbtxzDQ",
+      "short": "fBNAqtT55Y0",
       "long": "LoOXZtY_buM",
       "pairGroup": "g-climate-2",
       "context": "climate change impacts ecosystems communities",
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "additional": [
         "JkaxUblCGz0",
-        "fBNAqtT55Y0"
+        "BBirDbtxzDQ"
       ],
       "reviewViewing": {
-        "fBNAqtT55Y0": "WHOI experts explain ocean biological carbon transfer and sequestration; a seminar rather than a short explainer."
-      }
+        "fBNAqtT55Y0": "Institutional explainer of ocean carbon uptake; use the longer sea-level case and lesson for ice and ocean water storage."
+      },
+      "qualityAudit590": {
+        "slot": "short",
+        "previous": "BBirDbtxzDQ",
+        "video": "fBNAqtT55Y0",
+        "note": "Institutional explainer of ocean carbon uptake; use the longer sea-level case and lesson for ice and ocean water storage."
+      },
+      "reviewRound": "V5.9.0 · previously indexed publisher and relevance review"
     },
     {
       "id": "g-climate-2-s2",
@@ -12909,17 +12940,24 @@
       "label": "Carbon accounting",
       "level": "SL/HL",
       "short": "ciRTA5jevko",
-      "long": "-9iu8TW05TY",
+      "long": "iTiUxA7N47U",
       "pairGroup": "1.3.12-16",
       "context": "ecological footprint consumption global resources",
       "additional": [
-        "iTiUxA7N47U",
-        "bnaw7OD7A4c"
+        "bnaw7OD7A4c",
+        "-9iu8TW05TY"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "reviewViewing": {
-        "iTiUxA7N47U": "Footprint accounting includes carbon uptake alongside other land-use components; not a substitute for greenhouse gas inventory accounting."
-      }
+        "iTiUxA7N47U": "Institutional accounting presentation; compare ecological footprint and carbon accounting boundaries rather than treating the two measures as identical."
+      },
+      "qualityAudit590": {
+        "slot": "long",
+        "previous": "-9iu8TW05TY",
+        "video": "iTiUxA7N47U",
+        "note": "Institutional accounting presentation; compare ecological footprint and carbon accounting boundaries rather than treating the two measures as identical."
+      },
+      "reviewRound": "V5.9.0 · previously indexed publisher and relevance review"
     },
     {
       "id": "ess-1-3-15",
@@ -13294,21 +13332,27 @@
       "code": "2.1.15",
       "label": "Sampling methods",
       "level": "SL/HL",
-      "short": "1IKd4ws5lmE",
+      "short": "QEDIYJqwA6g",
       "long": "TS0izt9WxBo",
       "pairGroup": "2.1.15-17",
       "context": "ecological fieldwork wildlife population survey",
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "additional": [
         "Sx3MTTtUw7Y",
-        "QEDIYJqwA6g"
+        "1IKd4ws5lmE"
       ],
       "reviewFocus": {
         "additional": "Sampling-method selection: random/systematic sampling and mark-recapture."
       },
-      "reviewRound": "2026-12-21 · fourth review",
+      "reviewRound": "2026-12-21 · fourth review; V5.9.0 follow-up",
       "reviewViewing": {
-        "QEDIYJqwA6g": "Sampling-method selection: random/systematic sampling and mark-recapture."
+        "QEDIYJqwA6g": "Specialist practical explanation on representativeness and sampling; compare quadrats and transects using the topic lesson."
+      },
+      "qualityAudit590": {
+        "slot": "short",
+        "previous": "1IKd4ws5lmE",
+        "video": "QEDIYJqwA6g",
+        "note": "Specialist practical explanation on representativeness and sampling; compare quadrats and transects using the topic lesson."
       }
     },
     {
@@ -14293,14 +14337,24 @@
       "code": "2.3.11",
       "label": "Carbon cycle mitigation",
       "level": "SL/HL",
-      "short": "A0zXoDJ5kGM",
+      "short": "GzrBzhpW6o8",
       "long": "5cqCvcX7buo",
       "pairGroup": "2.3.9-14",
       "context": "ocean acidification coral reefs",
       "additional": [
-        "GzrBzhpW6o8"
+        "A0zXoDJ5kGM"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Runtime unverified",
+      "qualityAudit590": {
+        "slot": "short",
+        "previous": "A0zXoDJ5kGM",
+        "video": "GzrBzhpW6o8",
+        "note": "Institutional explainer on ocean CO₂ uptake; distinguish a natural sink from deliberate mitigation."
+      },
+      "reviewViewing": {
+        "GzrBzhpW6o8": "Institutional explainer on ocean CO₂ uptake; distinguish a natural sink from deliberate mitigation."
+      },
+      "reviewRound": "V5.9.0 · previously indexed publisher and relevance review"
     },
     {
       "id": "ess-2-3-12",
@@ -14653,13 +14707,23 @@
       "label": "Ocean heat transport",
       "level": "SL/HL",
       "short": "p4pWafuvdrY",
-      "long": "Kt33_Xtj3aM",
+      "long": "HgoANl_97kM",
       "pairGroup": "2.4.5-9",
       "context": "global climate ocean atmosphere circulation",
       "additional": [
-        "HgoANl_97kM"
+        "Kt33_Xtj3aM"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher and runtime recorded",
+      "qualityAudit590": {
+        "slot": "long",
+        "previous": "Kt33_Xtj3aM",
+        "video": "HgoANl_97kM",
+        "note": "Institutional currents and climate resource: connect heat transport with regional climate."
+      },
+      "reviewViewing": {
+        "HgoANl_97kM": "Institutional currents and climate resource: connect heat transport with regional climate."
+      },
+      "reviewRound": "V5.9.0 · previously indexed publisher and relevance review"
     },
     {
       "id": "ess-2-4-7",
@@ -14968,15 +15032,25 @@
       "code": "2.5.10",
       "label": "Productivity through succession",
       "level": "HL",
-      "short": "uEAgxUZjZLY",
+      "short": "bLnKCg83AyI",
       "long": "jifuIQg2UQA",
       "pairGroup": "2.5.9-13",
       "context": "ecological succession forest recovery rewilding",
       "additional": [
-        "bLnKCg83AyI",
-        "d2PNhBkQSF8"
+        "d2PNhBkQSF8",
+        "uEAgxUZjZLY"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Runtime unverified",
+      "qualityAudit590": {
+        "slot": "short",
+        "previous": "uEAgxUZjZLY",
+        "video": "bLnKCg83AyI",
+        "note": "University explainer on succession; use the paired HL lesson for specific GPP and NPP changes."
+      },
+      "reviewViewing": {
+        "bLnKCg83AyI": "University explainer on succession; use the paired HL lesson for specific GPP and NPP changes."
+      },
+      "reviewRound": "V5.9.0 · previously indexed publisher and relevance review"
     },
     {
       "id": "ess-2-5-11",
@@ -17053,18 +17127,26 @@
       "code": "4.4.9",
       "label": "Water pollutants",
       "level": "HL",
-      "short": "xvDp0Z18mvQ",
+      "short": "a8ae2vq45eA",
       "long": "VTO0VYqpeBQ",
       "pairGroup": "4.4.5-11",
       "context": "Lake Erie toxic algal blooms eutrophication",
       "additional": [
         "I27YMe7uisg",
-        "a8ae2vq45eA"
+        "xvDp0Z18mvQ"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "reviewViewing": {
-        "VTO0VYqpeBQ": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained."
-      }
+        "VTO0VYqpeBQ": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained.",
+        "a8ae2vq45eA": "Institutional dead-zone example: trace nutrients, algal growth, oxygen depletion and biological effects; not every pollutant operates by this pathway."
+      },
+      "qualityAudit590": {
+        "slot": "short",
+        "previous": "xvDp0Z18mvQ",
+        "video": "a8ae2vq45eA",
+        "note": "Institutional dead-zone example: trace nutrients, algal growth, oxygen depletion and biological effects; not every pollutant operates by this pathway."
+      },
+      "reviewRound": "V5.9.0 · previously indexed publisher and relevance review"
     },
     {
       "id": "ess-4-4-10",
@@ -19160,20 +19242,26 @@
       "code": "7.1.14",
       "label": "Impact assessments",
       "level": "HL",
-      "short": "LuYTBN2eoeo",
+      "short": "9-MEVIXr3Ko",
       "long": "fPegn9PM-4o",
       "pairGroup": "7.1.14-16",
       "context": "environmental impact assessment development community",
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewStatus": "Runtime unverified",
       "additional": [
-        "9-MEVIXr3Ko"
+        "LuYTBN2eoeo"
       ],
       "reviewFocus": {
         "additional": "University EIA overview; compare with jurisdiction-specific guidance."
       },
-      "reviewRound": "2026-12-21 · fourth review",
+      "reviewRound": "2026-12-21 · fourth review; V5.9.0 follow-up",
       "reviewViewing": {
-        "9-MEVIXr3Ko": "University EIA overview; compare with jurisdiction-specific guidance."
+        "9-MEVIXr3Ko": "Institutional EIA introduction; compare baseline, predicted impacts and mitigation in the paired teaching resource."
+      },
+      "qualityAudit590": {
+        "slot": "short",
+        "previous": "LuYTBN2eoeo",
+        "video": "9-MEVIXr3Ko",
+        "note": "Institutional EIA introduction; compare baseline, predicted impacts and mitigation in the paired teaching resource."
       }
     },
     {
@@ -21227,12 +21315,12 @@
     "geography": {
       "points": 174,
       "any_institutional_media": 174,
-      "primary_institutional_media": 241
+      "primary_institutional_media": 245
     },
     "ess": {
       "points": 481,
       "any_institutional_media": 481,
-      "primary_institutional_media": 639
+      "primary_institutional_media": 645
     }
   },
   "qualityAudit": {

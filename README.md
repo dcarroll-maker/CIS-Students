@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.9.0 — precise case applications and source enquiries
+
+30 additional ESS point applications, eight Geography mappings, 21 point-specific recall exercises and 11 stronger previously indexed video choices. Search finds case applications; textbook provides source enquiries and evidence limitations. [Release notes](STUDENT_LEARNING_V590_CHANGELOG.md).
+
 ## V5.8.0 — curriculum coverage and streamlined resource discovery
 
 38 additional ESS case applications, 12 Geography case-to-point mappings, 38 individually authored recall exercises, 13 improved video selections and nine source-linked quantitative practice questions. Topic textbook links are integrated into lessons and search, and the audit distinguishes exact mappings from wider context. [Release notes](STUDENT_LEARNING_V580_CHANGELOG.md).

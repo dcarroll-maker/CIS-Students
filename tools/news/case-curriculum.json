@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "5.8.0",
+  "version": "5.9.0",
   "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
@@ -1391,21 +1391,24 @@
       "g-climate-1-s2"
     ],
     "india-diaspora": [
-      "g-dev-2-s1"
+      "g-dev-2-s1",
+      "g-dev-2-s2"
     ],
     "hk-contested-redevelopment": [
       "g-g-1-s2",
       "g-g-1-s3"
     ],
     "hk-happy-valley-storage": [
-      "g-a-1-s1"
+      "g-a-1-s1",
+      "g-a-1-s2"
     ],
     "sand-motor-delfland": [
       "g-b-2-s2",
       "g-b-2-s4"
     ],
     "noto-2024": [
-      "g-d-2-s2"
+      "g-d-2-s2",
+      "g-d-2-s1"
     ],
     "england-active-lives": [
       "g-e-1-s1"
@@ -1421,6 +1424,21 @@
     ],
     "kenya-mobile-finance": [
       "g-power-2-s3"
+    ],
+    "enso-2022-2023": [
+      "g-b-1-s1"
+    ],
+    "death-valley": [
+      "g-c-1-s1"
+    ],
+    "water-withdrawal-context": [
+      "g-f-2-s1"
+    ],
+    "niger-fmnr": [
+      "g-res-3-s1"
+    ],
+    "rwanda-representation": [
+      "g-dev-1-s1"
     ]
   },
   "depth": {
@@ -4058,6 +4076,24 @@
         "strand": "e-6-2",
         "level": "SL/HL",
         "application": "Draw a positive feedback linking thaw, carbon release and warming; distinguish mechanism from measured net flux."
+      },
+      {
+        "id": "ess-2-3-6",
+        "code": "2.3.6",
+        "label": "Carbon balance",
+        "topic": "e-2",
+        "strand": "e-2-3",
+        "level": "SL/HL",
+        "application": "NOAA identifies a net tundra CO₂ source with wildfire included; distinguish gross photosynthesis and respiration from net exchange and specify the regional boundary."
+      },
+      {
+        "id": "ess-2-3-11",
+        "code": "2.3.11",
+        "label": "Carbon cycle mitigation",
+        "topic": "e-2",
+        "strand": "e-2-3",
+        "level": "SL/HL",
+        "application": "Arctic carbon feedbacks illustrate why maintaining carbon sinks matters; the NOAA assessment does not evaluate a specific mitigation intervention."
       }
     ],
     "arctic-change-2025": [
@@ -4107,6 +4143,42 @@
         "strand": "e-2-5",
         "level": "HL",
         "application": "Explain why surviving organisms, disturbance intensity and dispersal generate different recovery trajectories."
+      },
+      {
+        "id": "ess-2-5-3",
+        "code": "2.5.3",
+        "label": "Community turnover",
+        "topic": "e-2",
+        "strand": "e-2-5",
+        "level": "SL/HL",
+        "application": "Compare recolonisation from survivors and nearby populations after the eruption; these mechanisms explain community turnover, but the case does not quantify the rate."
+      },
+      {
+        "id": "ess-2-5-4",
+        "code": "2.5.4",
+        "label": "Seral stages",
+        "topic": "e-2",
+        "strand": "e-2-5",
+        "level": "SL/HL",
+        "application": "Identify differences between severe disturbance and surviving patches: succession may follow different sequences on the same volcano. This is not a universal seral sequence."
+      },
+      {
+        "id": "ess-2-5-8",
+        "code": "2.5.8",
+        "label": "Disturbance and resilience",
+        "topic": "e-2",
+        "strand": "e-2-5",
+        "level": "SL/HL",
+        "application": "Surviving organisms and nearby source populations support recovery after disturbance; resilience varies with substrate and moisture."
+      },
+      {
+        "id": "ess-2-5-12",
+        "code": "2.5.12",
+        "label": "Climax debate",
+        "topic": "e-2",
+        "strand": "e-2-5",
+        "level": "HL",
+        "application": "Uneven disturbance and recovery undermine a single fixed endpoint model; the study does not demonstrate a permanent climax."
       }
     ],
     "everglades-python": [
@@ -4207,6 +4279,24 @@
         "strand": "e-eth-1",
         "level": "HL",
         "application": "Compare rights-based protection and instrumental resource-management approaches."
+      },
+      {
+        "id": "ess-hl-c-7",
+        "code": "HL.c.7",
+        "label": "Moral standing",
+        "topic": "e-eth",
+        "strand": "e-eth-1",
+        "level": "HL",
+        "application": "Legal recognition of the river entity provides a concrete example for discussing moral standing beyond humans; legal personhood does not settle every ethical question."
+      },
+      {
+        "id": "ess-hl-c-6",
+        "code": "HL.c.6",
+        "label": "Coexisting values",
+        "topic": "e-eth",
+        "strand": "e-eth-1",
+        "level": "HL",
+        "application": "Use the statutory river entity to discuss coexisting ecological, cultural and legal values; its legal status alone cannot establish that all stakeholders agree."
       }
     ],
     "montreal-protocol": [
@@ -4236,6 +4326,24 @@
         "strand": "e-law-1",
         "level": "HL",
         "application": "Explain binding international phase-out commitments and the distinction between policy adoption and measured recovery."
+      },
+      {
+        "id": "ess-hl-a-6",
+        "code": "HL.a.6",
+        "label": "Scales of law",
+        "topic": "e-law",
+        "strand": "e-law-1",
+        "level": "HL",
+        "application": "Compare the international treaty with national implementation of restrictions. The 99% global phase-out result cannot establish compliance in each jurisdiction."
+      },
+      {
+        "id": "ess-hl-a-7",
+        "code": "HL.a.7",
+        "label": "Cross-border law",
+        "topic": "e-law",
+        "strand": "e-law-1",
+        "level": "HL",
+        "application": "Ozone-depleting substances create transboundary atmospheric impacts; international cooperation addresses emissions across borders. Phase-out is not equivalent to full recovery."
       }
     ],
     "antarctic-ozone-2024": [
@@ -4247,6 +4355,15 @@
         "strand": "e-6-4",
         "level": "HL",
         "application": "Interpret the 2024 ozone-hole ranking and explain why polar conditions produce interannual variability."
+      },
+      {
+        "id": "ess-6-4-6",
+        "code": "6.4.6",
+        "label": "Ozone depletion",
+        "topic": "e-6",
+        "strand": "e-6-4",
+        "level": "SL/HL",
+        "application": "The measured Antarctic ozone hole demonstrates depletion and variable recovery; the 2024 rank is one annual observation, not a long-term trend by itself."
       }
     ],
     "noaa-mlo-co2": [
@@ -4267,6 +4384,24 @@
         "strand": "e-2-3",
         "level": "SL/HL",
         "application": "Identify atmospheric CO₂ as a carbon stock concentration; concentration is not an annual emissions flow."
+      },
+      {
+        "id": "ess-2-3-6",
+        "code": "2.3.6",
+        "label": "Carbon balance",
+        "topic": "e-2",
+        "strand": "e-2-3",
+        "level": "SL/HL",
+        "application": "Rising station CO₂ concentration indicates accumulation in atmospheric carbon, consistent with an imbalance of global sources and sinks; it is not itself a flux measurement."
+      },
+      {
+        "id": "ess-6-2-4",
+        "code": "6.2.4",
+        "label": "Enhanced greenhouse effect",
+        "topic": "e-6",
+        "strand": "e-6-2",
+        "level": "SL/HL",
+        "application": "Mauna Loa CO₂ observations provide one evidence line for enhanced greenhouse warming; a concentration trend alone does not quantify temperature attribution."
       }
     ],
     "uk-electricity-decarbonisation": [
@@ -4459,6 +4594,24 @@
         "strand": "e-3-3",
         "level": "HL",
         "application": "Construct a restoration feedback linking vegetation, soil condition and incentives for farmers."
+      },
+      {
+        "id": "ess-5-2-14",
+        "code": "5.2.14",
+        "label": "Alternative agriculture",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "HL",
+        "application": "Farmer-managed natural regeneration illustrates an alternative to clearing naturally regenerating trees. The estimated restored area does not measure each farm’s productivity."
+      },
+      {
+        "id": "ess-5-2-13",
+        "code": "5.2.13",
+        "label": "Environmental farm choices",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "HL",
+        "application": "Retaining and managing naturally regenerating trees is a contextual farm-management choice. Compare tree survival, crop competition and rainfall before assessing outcomes."
       }
     ],
     "loess-restoration": [
@@ -4479,6 +4632,24 @@
         "strand": "e-5-1",
         "level": "SL/HL",
         "application": "Identify sediment loss as a soil-system output and explain how land management may reduce it."
+      },
+      {
+        "id": "ess-5-2-5",
+        "code": "5.2.5",
+        "label": "Agricultural decision-making",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "SL/HL",
+        "application": "Replanting and grazing restrictions illustrate land-management choices that balance production and erosion control. Project vegetation cover alone cannot measure farmer welfare."
+      },
+      {
+        "id": "ess-5-2-19",
+        "code": "5.2.19",
+        "label": "Evaluating sustainability claims",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "HL",
+        "application": "Evaluate the measured vegetation-cover increase alongside independent erosion, yield and household data; avoid treating project-funder evidence as proof of all sustainability outcomes."
       }
     ],
     "hk-disposal-trend": [
@@ -4528,6 +4699,24 @@
         "strand": "e-law-1",
         "level": "HL",
         "application": "Distinguish statutory prohibition, enforcement responsibilities and actual compliance."
+      },
+      {
+        "id": "ess-hl-a-2",
+        "code": "HL.a.2",
+        "label": "Environmental regulation",
+        "topic": "e-law",
+        "strand": "e-law-1",
+        "level": "HL",
+        "application": "Law 17/2019 illustrates command-and-control prohibitions on specified plastics; distinguish the legal requirement from evidence of compliance."
+      },
+      {
+        "id": "ess-hl-a-9",
+        "code": "HL.a.9",
+        "label": "Implementing institutions",
+        "topic": "e-law",
+        "strand": "e-law-1",
+        "level": "HL",
+        "application": "Identify statutory inspection responsibilities as implementation mechanisms. The legal text does not measure enforcement effort or pollution reductions."
       }
     ],
     "kalundborg-symbiosis": [
@@ -4666,6 +4855,15 @@
         "strand": "e-8-3",
         "level": "SL/HL",
         "application": "Explain conversion of sulfur and nitrogen emissions to acidic compounds and compare observed deposition with emissions."
+      },
+      {
+        "id": "ess-8-3-6",
+        "code": "8.3.6",
+        "label": "Acid deposition impacts",
+        "topic": "e-8",
+        "strand": "e-8-3",
+        "level": "SL/HL",
+        "application": "Compare the reported decrease in wet sulphate deposition with ecological indicators such as lake chemistry; lower deposition is not proof of biological recovery."
       }
     ],
     "ev-supply-concentration-2025": [
@@ -4706,6 +4904,33 @@
         "strand": "e-7-3",
         "level": "SL/HL",
         "application": "Prioritise waste prevention and distinguish edible from inedible parts in the reported estimate."
+      },
+      {
+        "id": "ess-7-3-1",
+        "code": "7.3.1",
+        "label": "Waste classification",
+        "topic": "e-7",
+        "strand": "e-7-3",
+        "level": "SL/HL",
+        "application": "Distinguish food waste at retail, food service and household stages from production-stage losses; the estimate includes inedible parts."
+      },
+      {
+        "id": "ess-7-3-4",
+        "code": "7.3.4",
+        "label": "Social and environmental costs",
+        "topic": "e-7",
+        "strand": "e-7-3",
+        "level": "SL/HL",
+        "application": "Food waste entails wasted production resources and disposal impacts; the reported mass does not quantify greenhouse emissions or monetary costs."
+      },
+      {
+        "id": "ess-5-2-11",
+        "code": "5.2.11",
+        "label": "Sustainable food strategies",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "SL/HL",
+        "application": "The scale of food waste supports investigating demand-side resource efficiency; not all reported waste mass is edible or avoidable."
       }
     ],
     "ethiopia-psnp-food-security": [
@@ -4786,6 +5011,15 @@
         "strand": "e-4-3",
         "level": "SL/HL",
         "application": "Distinguish total production, consumption and demand; include aquatic animals and algae consistently."
+      },
+      {
+        "id": "ess-4-3-2",
+        "code": "4.3.2",
+        "label": "Aquatic food consumption",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "FAO production figures distinguish aquatic animals and algae; production tonnage is not equivalent to dietary intake, nutrition or per-capita consumption."
       }
     ],
     "hk-happy-valley-storage": [
@@ -4926,6 +5160,24 @@
         "strand": "e-3-3",
         "level": "SL/HL",
         "application": "Discuss park visitors, land users and conservation authorities; designation area does not measure their preferences or actual ecological outcomes."
+      },
+      {
+        "id": "ess-3-3-2",
+        "code": "3.3.2",
+        "label": "Ex situ and in situ",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "SL/HL",
+        "application": "Country parks illustrate in situ protection within Hong Kong; compare this with ex situ seed banks. Designated hectares do not measure conservation success."
+      },
+      {
+        "id": "ess-3-3-6",
+        "code": "3.3.6",
+        "label": "Reserve design",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "SL/HL",
+        "application": "Use the mapped park network to investigate size, connectivity and edges. The aggregate 44,842 ha cannot establish any particular corridor or fragmentation pattern."
       }
     ],
     "hk-mangroves-2026": [
@@ -5053,6 +5305,46 @@
         "level": "SL/HL",
         "application": "Contrast safely managed sanitation with basic-or-better coverage: access metrics measure different levels of service, and global averages obscure rural–urban and income inequalities."
       }
+    ],
+    "noaa-global-n2o": [
+      {
+        "id": "ess-2-3-17",
+        "code": "2.3.17",
+        "label": "Nitrogen reservoirs",
+        "topic": "e-2",
+        "strand": "e-2-3",
+        "level": "HL",
+        "application": "Atmospheric N₂O is a nitrogen-containing reservoir indicator. The global concentration series does not quantify nitrogen held in soils, oceans or biomass."
+      },
+      {
+        "id": "ess-5-2-8",
+        "code": "5.2.8",
+        "label": "Fertiliser trade-offs",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "SL/HL",
+        "application": "Use the atmospheric N₂O series to motivate investigation of nitrogen fertiliser trade-offs; it does not isolate farming contributions or quantify fertiliser yield response."
+      },
+      {
+        "id": "ess-6-2-4",
+        "code": "6.2.4",
+        "label": "Enhanced greenhouse effect",
+        "topic": "e-6",
+        "strand": "e-6-2",
+        "level": "SL/HL",
+        "application": "The 2001–2025 N₂O increase illustrates changing atmospheric greenhouse gas abundance; concentration alone cannot quantify total radiative forcing."
+      }
+    ],
+    "hk-annual-temperature": [
+      {
+        "id": "ess-6-2-1",
+        "code": "6.2.1",
+        "label": "Climate conditions",
+        "topic": "e-6",
+        "strand": "e-6-2",
+        "level": "SL/HL",
+        "application": "Compare annual mean temperatures to the 1991–2020 normal rather than interpreting two individual years as climate trends. Hong Kong is not the global mean."
+      }
     ]
   },
   "geoPointApplications": {
@@ -5078,21 +5370,24 @@
       "g-climate-1-s2": "Sulphate aerosol scattering and reported regional cooling illustrate a natural volcanic forcing, not changes in solar output."
     },
     "india-diaspora": {
-      "g-dev-2-s1": "Country-of-birth stocks demonstrate changing population composition and diaspora connections; they do not measure identity or cultural practices."
+      "g-dev-2-s1": "Country-of-birth stocks demonstrate changing population composition and diaspora connections; they do not measure identity or cultural practices.",
+      "g-dev-2-s2": "Map the India-born population overseas to illustrate a potential pathway for cultural diffusion; migration counts cannot establish specific forms or degrees of glocalisation."
     },
     "hk-contested-redevelopment": {
       "g-g-1-s2": "Mixed-use redevelopment and project scale illustrate land-use planning and potential land-value change; no CBD price gradient is measured.",
       "g-g-1-s3": "Investigate how planning, redevelopment and replacement housing can alter residential patterns; the source does not establish ethnic segregation."
     },
     "hk-happy-valley-storage": {
-      "g-a-1-s1": "Identify precipitation and drainage inflows, underground temporary storage and pumped output as parts of the urban drainage-basin system; compare capacity with observed volume."
+      "g-a-1-s1": "Identify precipitation and drainage inflows, underground temporary storage and pumped output as parts of the urban drainage-basin system; compare capacity with observed volume.",
+      "g-a-1-s2": "The pump design peak flow of 1.5 m³/s illustrates discharge units; it is not measured river discharge or evidence of hydraulic radius."
     },
     "sand-motor-delfland": {
       "g-b-2-s2": "Evaluate sediment redistribution by waves and currents along the Dutch coast. The artificial peninsula provides a deposition and erosion example; it does not demonstrate every coastal landform.",
       "g-b-2-s4": "Use wind redistribution of supplied sediment into dunes as a named example; the monitoring evidence does not establish every vegetation succession stage."
     },
     "noto-2024": {
-      "g-d-2-s2": "Compare shallow earthquake depth, local exposure and damage with the Türkiye sequence; event observations alone do not estimate recurrence."
+      "g-d-2-s2": "Compare shallow earthquake depth, local exposure and damage with the Türkiye sequence; event observations alone do not estimate recurrence.",
+      "g-d-2-s1": "Locate the Noto earthquake within Japan and compare with the Türkiye case on a tectonic plate map. Individual locations do not quantify global earthquake or mass-movement distribution."
     },
     "england-active-lives": {
       "g-e-1-s1": "Use changes in English adult activity participation as evidence of one dimension of leisure; compare survey definitions before generalising across societies."
@@ -5108,6 +5403,21 @@
     },
     "kenya-mobile-finance": {
       "g-power-2-s3": "Explain how mobile transfers can facilitate remittances and reduce distance barriers. Account ownership does not measure illicit flows or international remittance volumes."
+    },
+    "enso-2022-2023": {
+      "g-b-1-s1": "Compare El Niño-related fishing impacts in Peru and Ecuador with normal upwelling and nutrient supply. The case does not measure thermohaline circulation."
+    },
+    "death-valley": {
+      "g-c-1-s1": "Locate Death Valley as a hot arid example and compare with Arctic Svalbard; local temperature observations do not describe the global distribution of all four environments."
+    },
+    "water-withdrawal-context": {
+      "g-f-2-s1": "Groundwater provides roughly a quarter of irrigation water globally, illustrating a production-system water input. This is not a food-product water footprint or energy-efficiency measure."
+    },
+    "niger-fmnr": {
+      "g-res-3-s1": "Farmer-managed natural regeneration illustrates a stewardship response to resource pressure and a potential adaptation to scarcity; the area estimate does not demonstrate Boserupian intensification or disprove Malthusian arguments."
+    },
+    "rwanda-representation": {
+      "g-dev-1-s1": "Calculate the female share of lower-house seats, one dimension of the GII political empowerment component; it is not a full GII, HDI or SDG score."
     }
   }
 }
