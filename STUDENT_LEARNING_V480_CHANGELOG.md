@@ -12,3 +12,6 @@ The student-section browser suite now checks menu groups, specialist disclosure,
 
 ## Open / deploy
 Open the published [ESS course](https://dcarroll-maker.github.io/CIS-Students/ess/) or [Geography course](https://dcarroll-maker.github.io/CIS-Students/geography/). The GitHub Pages deployment publishes the full repository. For local testing, serve the repository as static HTTP rather than opening file:// URLs. Some external school documents still require their own permissions; study progress remains local to the browser.
+
+## V4.8.1 follow-up
+Revision centre is now a primary item. Navigation regression checks explicitly distinguish the new primary and expandable research routes and the compact menu styling.
