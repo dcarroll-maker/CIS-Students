@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.2.0 — analytical case studies and verified current affairs
+
+13 existing case profiles gain extended analytical dossiers and 10 December 2026 institutional stories gain evidence, mechanisms, perspectives, limitations and original exam applications. [Release notes](STUDENT_LEARNING_V520_CHANGELOG.md).
+
 ## V5.1.0 — student starting points, topic scope and incremental loading
 
 The existing homepage shortcuts work on desktop and mobile, the active syllabus selection is visible and clearable, specialist pages prioritize course-return links, and Show more preserves existing cards. [Release notes](STUDENT_LEARNING_V510_CHANGELOG.md).

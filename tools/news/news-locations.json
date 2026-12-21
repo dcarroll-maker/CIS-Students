@@ -50,6 +50,26 @@
       "evidence": "https://volcano.si.edu/volcano.cfm?vn=284200",
       "theme": "volcanic landscapes and succession",
       "checked": "2026-12-11"
+    },
+    {
+      "url": "https://www.unhcr.org/news/press-releases/unhcr-calls-urgent-aid-and-investment-chad-continues-welcoming-sudanese",
+      "place": "Eastern Chad · Abéché regional reference",
+      "lat": 13.829,
+      "lon": 20.832,
+      "scale": "Regional reference city, not a refugee site",
+      "evidence": "https://www.geonames.org/TD/largest-cities-in-chad.html",
+      "theme": "forced displacement and host-community services",
+      "checked": "2026-12-21"
+    },
+    {
+      "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800308.htm",
+      "place": "Hong Kong SAR",
+      "lat": 22.25,
+      "lon": 114.16667,
+      "scale": "Territory reference point, not a collection site",
+      "evidence": "https://www.geonames.org/1819730",
+      "theme": "municipal waste and recycling",
+      "checked": "2026-12-21"
     }
   ]
 }

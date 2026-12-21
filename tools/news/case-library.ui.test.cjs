@@ -29,3 +29,13 @@ test("actual catalogue script loads linked Geography profile and hides HL-only g
  assert.ok(!ids.curTopic.children.some(x=>x.value==="g-power"));
  ids.curLevel.value="HL";ids.curLevel.onchange();assert.ok(ids.curTopic.children.some(x=>x.value==="g-power"));
 });
+
+test("extended evidence is visible in an existing case without hiding historical data",async()=>{
+ const ids=await setup("subject=geography&case=uk-electricity-decarbonisation");
+ const panel=ids["curated-case"];
+ assert.match(panel.textContent,/Extended case analysis/);
+ assert.match(panel.textContent,/Current evidence \(separate from historical case data\)/);
+ assert.match(panel.textContent,/2015 was 107,572 kt/);
+ assert.ok(descendants(panel,x=>x.tagName==="a"&&x.textContent==="Read current primary source").some(x=>x.href.includes("iea.org")));
+ assert.ok(descendants(panel,x=>x.tagName==="a"&&x.textContent==="Practise case-linked exam questions").length);
+});

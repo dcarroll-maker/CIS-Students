@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2.2.1",
+  "version": "5.2.0",
   "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
@@ -1369,5 +1369,168 @@
       "g-risk-2-s1",
       "g-res-3-s3"
     ]
+  },
+  "depth": {
+    "enso-2022-2023": {
+      "analysis": "Compare eastern Australian rainfall during the 2022 La Niña with coastal Peru and Ecuador during the 2023 El Niño. Changed circulation can move rainfall and upwelling anomalies in opposite directions; avoid assuming the same teleconnection everywhere.",
+      "responses": "Flood management and fisheries planning have distinct intervention windows: seasonal forecasts can support emergency preparation, while fishing communities need observed productivity and catch data.",
+      "evaluation": "Select monthly rainfall anomalies for eastern Australia and coastal Peru, and a consistent Niño index. Compare seasons rather than annual totals; a single event cannot isolate climate-change effects.",
+      "question": "Compare the 2022 and 2023 regional impacts, then explain how seasonal forecasts could improve adaptation without guaranteeing outcomes.",
+      "currentContext": "WMO forecasts a mean sea-surface temperature anomaly of about +3.6°C in the central/eastern equatorial Pacific for December 2026–February 2027.",
+      "source": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+      "sourceName": "WMO",
+      "sourceDate": "2026-12-03",
+      "compare": []
+    },
+    "malaria-2022-23": {
+      "analysis": "Use the 2024 and 2026 WHO reports as separate reporting vintages, not an exact time series of comparable estimates. A higher global number may combine changing population at risk, coverage, climate and surveillance.",
+      "responses": "Prevention options work on different parts of the transmission system: reducing exposure, reducing vector density, or reducing vulnerability through vaccination and treatment.",
+      "evaluation": "Use a rate per population at risk alongside total cases; examine country-level values and methodological revisions before inferring trends.",
+      "question": "Evaluate which indicators best demonstrate progress against malaria, and explain why totals can increase despite local improvements.",
+      "currentContext": "WHO estimates 287 million cases and 634,000 deaths in 2025; only 25 of 93 countries reached the incidence milestone.",
+      "source": "https://www.who.int/publications/i/item/9789240127111",
+      "sourceName": "WHO",
+      "sourceDate": "2026-12-09",
+      "compare": [
+        "ghana-malaria-vaccine"
+      ]
+    },
+    "ghana-malaria-vaccine": {
+      "analysis": "Ghana's vaccine pilot illustrates intervention at the population-vulnerability stage rather than removal of vectors. Combining immunisation, bed nets and accessible diagnosis can address different exposure pathways.",
+      "responses": "Health providers need delivery capacity and follow-up; caregivers face time and travel barriers; public budgets must balance vaccination with vector control.",
+      "evaluation": "The WHO global figure is not a Ghana outcome. Evaluate Ghana-specific dose completion, age-specific incidence and comparison areas before attributing changes to the pilot.",
+      "question": "Assess the extent to which the Ghana vaccination programme could reduce health inequalities when combined with other interventions.",
+      "currentContext": "WHO estimates 287 million cases and 634,000 deaths in 2025; only 25 of 93 countries reached the incidence milestone.",
+      "source": "https://www.who.int/publications/i/item/9789240127111",
+      "sourceName": "WHO",
+      "sourceDate": "2026-12-09",
+      "compare": [
+        "malaria-2022-23"
+      ]
+    },
+    "ethiopia-psnp-food-security": {
+      "analysis": "The Ethiopia study compares food-gap changes in participating and non-participating households. The FAO price index adds a possible external pressure, but not a direct measure of those households' food access.",
+      "responses": "Transfers may smooth consumption or reduce distress sales; programme targeting and payment timing matter especially when local prices rise.",
+      "evaluation": "Selection into the programme may correlate with prior vulnerability. Compare real transfer purchasing power, seasonality and household characteristics; do not infer a 2026 local outcome.",
+      "question": "Evaluate social protection as a response to chronic and shock-driven food insecurity, using Ethiopia and a contrasting food-access challenge.",
+      "currentContext": "The November 2026 FAO index was 132.0, down 1.3% on October but 5.4% higher than November 2025; rice prices rose 4.8% month-on-month.",
+      "source": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices",
+      "sourceName": "FAO",
+      "sourceDate": "2026-12-04",
+      "compare": [
+        "global-food-waste-2022"
+      ]
+    },
+    "global-food-waste-2022": {
+      "analysis": "Food lost or wasted at consumption stages represents embodied land, water, energy and labour. Commodity prices can change incentives to purchase and store food, but high waste and food insecurity can coexist.",
+      "responses": "Households and retailers can prevent avoidable waste; redistribution helps only when safety, timing and transport allow matching surplus with need; composting addresses unavoidable waste.",
+      "evaluation": "The UNEP estimate includes edible and inedible parts, while the FAO index measures internationally traded prices. These variables cannot be used to calculate meals made available to food-insecure households.",
+      "question": "Evaluate whether reducing food waste is sufficient to improve food security, considering accessibility, affordability and environmental impacts.",
+      "currentContext": "The November 2026 FAO index was 132.0, down 1.3% on October but 5.4% higher than November 2025; rice prices rose 4.8% month-on-month.",
+      "source": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices",
+      "sourceName": "FAO",
+      "sourceDate": "2026-12-04",
+      "compare": [
+        "ethiopia-psnp-food-security"
+      ]
+    },
+    "uk-electricity-decarbonisation": {
+      "analysis": "Using the stored series, approximate grid CO₂ per kWh: 2015 was 107,572 kt / 297,520 GWh ≈362 g/kWh; 2023 was 46,974 kt / 251,641 GWh ≈187 g/kWh. Both supply and intensity changed.",
+      "responses": "Substituting lower-carbon generation can reduce intensity; reliability depends on dispatch, storage, interconnection and demand management. Compare long-run planning with 2026 global coal pressures.",
+      "evaluation": "Supply and emissions have matching methodology boundaries in this extract, but this is not full UK consumption-based emissions and does not include every upstream lifecycle impact.",
+      "question": "Calculate the approximate percentage intensity change, then evaluate the trade-off between affordable, reliable and lower-carbon electricity.",
+      "currentContext": "The IEA expects global coal consumption to rise slightly in 2026; it projects growth of about 7% in India while Chinese demand is broadly unchanged.",
+      "source": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices",
+      "sourceName": "IEA",
+      "sourceDate": "2026-12-17",
+      "compare": []
+    },
+    "forced-displacement-2024": {
+      "analysis": "The historic case shows a change in estimated global stock between year ends; UNHCR's 2027 appeal instead describes expected funding needs. A change in the stock is not equal to annual refugee arrivals.",
+      "responses": "Returns, new displacement, status changes and reporting revisions can all alter the recorded stock. Funding priorities may shift as host communities require longer-term services.",
+      "evaluation": "Do not divide the appeal by global displaced persons as if it were per-person entitlement; programmes, eligible groups and geographic coverage differ.",
+      "question": "Distinguish displacement stock, displacement flow and funding gap, then evaluate what each indicator reveals about vulnerability.",
+      "currentContext": "Donors pledged US$1.587 billion towards UNHCR's US$7.1 billion 2027 appeal (about 22%).",
+      "source": "https://www.unhcr.org/news/press-releases/record-1-587-billion-committed-refugees-donors-back-unhcr-s-2027-appeal",
+      "sourceName": "UNHCR",
+      "sourceDate": "2026-12-01",
+      "compare": [
+        "unhcr-displacement-2026"
+      ]
+    },
+    "unhcr-displacement-2026": {
+      "analysis": "Compare refugees, asylum-seekers and conflict-related internal displacement as distinct legal or statistical categories. Eastern Chad illustrates a cross-border hosting context, not all forms of displacement.",
+      "responses": "Immediate shelter and protection plus education, employment and infrastructure investments can reduce dependency; host communities also need services.",
+      "evaluation": "Respect category definitions and reporting date; UNHCR estimates may exclude some groups and agency accounts are not independent impact evaluations.",
+      "question": "Compare short-term relief and longer-term host-area investment as responses to population displacement.",
+      "currentContext": "Donors pledged US$1.587 billion towards UNHCR's US$7.1 billion 2027 appeal (about 22%).",
+      "source": "https://www.unhcr.org/news/press-releases/record-1-587-billion-committed-refugees-donors-back-unhcr-s-2027-appeal",
+      "sourceName": "UNHCR",
+      "sourceDate": "2026-12-01",
+      "compare": [
+        "forced-displacement-2024"
+      ]
+    },
+    "jordan-singapore-water-security": {
+      "analysis": "Jordan's severe physical scarcity and Singapore's diversified sources show that renewable availability and service security are distinct. Reuse and desalination expand usable supply, conditional on energy, infrastructure and governance.",
+      "responses": "Supply investment can reduce exposure; leakage control, demand efficiency and progressive pricing shape affordability. The financial and ecological costs of added capacity differ.",
+      "evaluation": "Jordan's m³ per person is a resource metric, not household access; Singapore's four supply sources are a portfolio description, not four equal shares. Water financing approvals are not actual service delivery.",
+      "question": "Evaluate the relative importance of physical water availability, technology and governance in the contrasting cases.",
+      "currentContext": "The World Bank describes 18 country compacts and reports multilateral development bank water-sector approvals of US$24.6 billion in 2025, 26% higher than 2024.",
+      "source": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs",
+      "sourceName": "World Bank",
+      "sourceDate": "2026-12-09",
+      "compare": []
+    },
+    "hk-disposal-trend": {
+      "analysis": "The existing Hong Kong 2024 dataset reports disposal at landfill, with 1.40 kg per person per day versus 1.44 in 2023. A separate tree recycling programme targets one narrow seasonal material flow.",
+      "responses": "Source separation, convenient collection and reliable processing can divert materials; prevention and reuse can reduce inputs before collection. Consider the waste hierarchy.",
+      "evaluation": "Disposal is not total generation: diverted material can make landfill totals fall even if total waste rises. The 2027 programme announcement gives neither actual mass collected nor lifecycle performance.",
+      "question": "Design an evaluation of the tree programme using collected tonnes, contamination, destination, costs and substitution of virgin materials; compare with citywide disposal.",
+      "currentContext": "EPD announced a five-day collection period, 7–11 January 2027; collected natural trees will be processed at Y·PARK into products such as mulch and sawdust.",
+      "source": "https://www.info.gov.hk/gia/general/202612/18/P2026121800308.htm",
+      "sourceName": "Hong Kong Government",
+      "sourceDate": "2026-12-18",
+      "compare": []
+    },
+    "mai-po-ramsar": {
+      "analysis": "The existing case's area and date establish designation, not species trends. Compare wetland conservation at Mai Po with newer KBA identification across China: different recognition frameworks can guide monitoring and management.",
+      "responses": "Maintaining a habitat mosaic and suitable hydrology supports migratory species; development pressure, water quality and visitor access create competing priorities.",
+      "evaluation": "Ramsar and KBA status are not interchangeable legal protections. Compare bird or other species trends, water quality and management actions, not only designated hectares.",
+      "question": "Evaluate whether internationally recognised sites can sustain biodiversity under urban and regional pressures.",
+      "currentContext": "IUCN identifies Nanji Islands, Fanjingshan and Wuyishan (Jiangxi area) as three newly recognised sites spanning marine and forest habitats.",
+      "source": "https://iucn.org/story/202612/china-celebrates-recognition-three-new-key-biodiversity-areas?language=en",
+      "sourceName": "IUCN",
+      "sourceDate": "2026-12-14",
+      "compare": [
+        "hk-country-parks"
+      ]
+    },
+    "yellowstone-wolves": {
+      "analysis": "Wolf restoration is a keystone-predator intervention; the original translocation count is an input. Trophic relationships can change, but ecosystem response also depends on climate, herbivore density and human management.",
+      "responses": "Predator recovery may benefit some ecosystem processes and tourism; livestock producers can face costs, and management needs local participation.",
+      "evaluation": "A translocation count does not establish a causal trophic cascade. Use longitudinal controls or comparable locations, and assess concurrent changes; the IUCN whale and oryx stories are distinct mechanisms.",
+      "question": "Compare reintroduction and protection strategies using Yellowstone, Arabian oryx and sei whale evidence, identifying distinct measures of success.",
+      "currentContext": "The sei whale changed from Endangered to Vulnerable and Arabian oryx from Vulnerable to Near Threatened; IUCN reports 44% of assessed freshwater mollusc species face extinction risk.",
+      "source": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+      "sourceName": "IUCN",
+      "sourceDate": "2026-12-03",
+      "compare": [
+        "mai-po-ramsar"
+      ]
+    },
+    "hk-country-parks": {
+      "analysis": "Hong Kong's country-park area is a measure of designated land, not ecosystem quality. Chinese KBAs add a different criterion: globally important biodiversity at identifiable sites.",
+      "responses": "Protected areas can limit development and support recreation; zoning, visitor management, habitat connectivity and species monitoring determine outcomes.",
+      "evaluation": "Compare actual ecological condition and access, not simply hectares or site counts. KBA recognition does not itself impose new statutory protection.",
+      "question": "Discuss how conservation and recreational access can be balanced in a highly urbanised region, using Hong Kong and a contrasting Chinese site.",
+      "currentContext": "IUCN identifies Nanji Islands, Fanjingshan and Wuyishan (Jiangxi area) as three newly recognised sites spanning marine and forest habitats.",
+      "source": "https://iucn.org/story/202612/china-celebrates-recognition-three-new-key-biodiversity-areas?language=en",
+      "sourceName": "IUCN",
+      "sourceDate": "2026-12-14",
+      "compare": [
+        "mai-po-ramsar"
+      ]
+    }
   }
 }

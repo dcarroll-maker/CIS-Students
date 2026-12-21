@@ -1,7 +1,502 @@
 {
   "schema": 1,
-  "updated": "2026-12-20",
+  "updated": "2026-12-21",
   "articles": [
+    {
+      "source": "WMO",
+      "date": "2026-12-03",
+      "title": "Record El Niño forecast through early 2027",
+      "place": "Global · equatorial Pacific",
+      "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+      "topics": [
+        "g-climate",
+        "g-b",
+        "g-a",
+        "e-6",
+        "e-4",
+        "e-2"
+      ],
+      "summary": "A strong ocean–atmosphere anomaly raises geographically uneven climate risks.",
+      "keywords": [
+        "record",
+        "forecast",
+        "through",
+        "early"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "WMO forecasts a mean sea-surface temperature anomaly of about +3.6°C in the central/eastern equatorial Pacific for December 2026–February 2027.",
+        "process": "Weakened trade winds and altered upwelling redistribute ocean heat and shift tropical convection, changing regional rainfall and fisheries productivity.",
+        "perspectives": "Fishers need reliable ocean forecasts; farmers need locally relevant rainfall advice; disaster agencies must prepare before impacts are certain.",
+        "limitation": "A seasonal forecast is probabilistic, not an observed impact. Teleconnections differ by region; compare local observations and long-term climate trends.",
+        "question": "Explain why the same ENSO event can create contrasting environmental and economic outcomes in two regions.",
+        "caseIds": [
+          "enso-2022-2023"
+        ],
+        "cases": [
+          {
+            "id": "enso-2022-2023",
+            "title": "Contrasting ENSO impacts: Australia and western South America",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "WHO",
+      "date": "2026-12-09",
+      "title": "Malaria progress slows amid uneven health protection",
+      "place": "Global · malaria-endemic regions",
+      "url": "https://www.who.int/publications/i/item/9789240127111",
+      "topics": [
+        "g-f",
+        "g-dev",
+        "g-risk",
+        "e-eth"
+      ],
+      "summary": "The World malaria report provides evidence of inequalities in disease exposure and access to intervention.",
+      "keywords": [
+        "malaria",
+        "progress",
+        "slows",
+        "uneven",
+        "health",
+        "protection"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "WHO estimates 287 million cases and 634,000 deaths in 2025; only 25 of 93 countries reached the incidence milestone.",
+        "process": "Vector ecology, immunity, housing, prevention coverage and health service access interact; resistance can weaken interventions.",
+        "perspectives": "Health ministries must prioritise scarce funds; households face access costs; donors seek measurable disease reduction.",
+        "limitation": "These are modelled global estimates, not direct counts; changes to surveillance or estimation methods can affect comparisons.",
+        "question": "Evaluate the relative importance of environmental and socioeconomic factors in explaining inequalities in malaria risk.",
+        "caseIds": [
+          "malaria-2022-23",
+          "ghana-malaria-vaccine"
+        ],
+        "cases": [
+          {
+            "id": "malaria-2022-23",
+            "title": "Global malaria burden: historical comparison",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "ghana-malaria-vaccine",
+            "title": "Ghana malaria and vaccine implementation",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "FAO",
+      "date": "2026-12-04",
+      "title": "Global food prices fall, but rice prices rise",
+      "place": "Global · food commodity markets",
+      "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices",
+      "topics": [
+        "g-f",
+        "g-res",
+        "g-power",
+        "e-5",
+        "e-7",
+        "e-econ"
+      ],
+      "summary": "Different commodity price trajectories reveal the limits of interpreting a global average as household food security.",
+      "keywords": [
+        "global",
+        "prices",
+        "fall,",
+        "prices"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "The November 2026 FAO index was 132.0, down 1.3% on October but 5.4% higher than November 2025; rice prices rose 4.8% month-on-month.",
+        "process": "Harvests, inventories, transport, trade restrictions and demand influence global prices; currency conversion and retail margins influence local affordability.",
+        "perspectives": "Exporting producers benefit from higher prices; low-income import-dependent consumers may face higher costs; governments weigh subsidies against fiscal costs.",
+        "limitation": "The index measures international commodity prices, not local grocery costs, nutrition or access; use household income and local price data.",
+        "question": "Discuss why improved global food availability does not necessarily reduce food insecurity.",
+        "caseIds": [
+          "ethiopia-psnp-food-security",
+          "global-food-waste-2022"
+        ],
+        "cases": [
+          {
+            "id": "ethiopia-psnp-food-security",
+            "title": "Ethiopia: social protection and measured food-security outcomes",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "global-food-waste-2022",
+            "title": "Food waste at consumer and retail stages",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "IEA",
+      "date": "2026-12-17",
+      "title": "Coal demand rises despite energy-transition progress",
+      "place": "Global · energy markets",
+      "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices",
+      "topics": [
+        "g-res",
+        "g-climate",
+        "g-power",
+        "g-risk",
+        "e-6",
+        "e-7",
+        "e-econ"
+      ],
+      "summary": "Energy security pressures can slow decarbonisation where coal substitutes for expensive gas.",
+      "keywords": [
+        "demand",
+        "rises",
+        "despite",
+        "energy-transition",
+        "progress"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "The IEA expects global coal consumption to rise slightly in 2026; it projects growth of about 7% in India while Chinese demand is broadly unchanged.",
+        "process": "Gas price increases can favour coal-fired dispatch; a weak monsoon can reduce hydro output while cooling demand increases electricity consumption.",
+        "perspectives": "Utilities prioritise reliable power and cost; communities face air pollution; governments weigh climate commitments against energy affordability.",
+        "limitation": "These are 2026 projections, not final annual consumption data. Demand and traded coal are separate indicators; national mixes differ.",
+        "question": "Evaluate the extent to which short-term energy security can conflict with long-term climate mitigation.",
+        "caseIds": [
+          "uk-electricity-decarbonisation"
+        ],
+        "cases": [
+          {
+            "id": "uk-electricity-decarbonisation",
+            "title": "UK grid electricity: generation, emissions and intensity",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "UNHCR",
+      "date": "2026-12-01",
+      "title": "Refugee financing pledges leave a large funding gap",
+      "place": "Global · humanitarian financing",
+      "url": "https://www.unhcr.org/news/press-releases/record-1-587-billion-committed-refugees-donors-back-unhcr-s-2027-appeal",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "g-risk",
+        "e-8",
+        "e-eth"
+      ],
+      "summary": "Humanitarian financing illustrates unequal capacity to support displaced populations.",
+      "keywords": [
+        "refugee",
+        "financing",
+        "pledges",
+        "leave",
+        "large",
+        "funding"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "Donors pledged US$1.587 billion towards UNHCR's US$7.1 billion 2027 appeal (about 22%).",
+        "process": "Predictable funding can sustain shelter, healthcare and education while local infrastructure needs rise in hosting regions.",
+        "perspectives": "Host communities need durable services; refugees need protection and livelihoods; donors allocate competing budget priorities.",
+        "limitation": "Pledges are not disbursements, and appeal funding is not a measure of the total global cost or the quality of services.",
+        "question": "Assess the role of international funding in reducing uneven consequences of forced migration.",
+        "caseIds": [
+          "forced-displacement-2024",
+          "unhcr-displacement-2026"
+        ],
+        "cases": [
+          {
+            "id": "forced-displacement-2024",
+            "title": "Global forced displacement: a dated UNHCR comparison",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "unhcr-displacement-2026",
+            "title": "Refugees and conflict-related internal displacement at mid-2026",
+            "subjects": [
+              "geography"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "UNHCR",
+      "date": "2026-12-18",
+      "title": "Eastern Chad: humanitarian needs and host-community investment",
+      "place": "Chad · eastern region",
+      "url": "https://www.unhcr.org/news/press-releases/unhcr-calls-urgent-aid-and-investment-chad-continues-welcoming-sudanese",
+      "topics": [
+        "g-pop",
+        "g-dev",
+        "g-risk",
+        "e-8",
+        "e-eth"
+      ],
+      "summary": "The relief-to-development challenge is visible in eastern Chad, where refugees and host communities need support.",
+      "keywords": [
+        "eastern",
+        "chad:",
+        "humanitarian",
+        "needs",
+        "host-community",
+        "investment"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "On 18 December UNHCR described growing humanitarian needs and requested both immediate support and investment in hosting areas.",
+        "process": "Cross-border displacement can increase demand for water, housing, education and livelihoods; inclusive investment may strengthen long-term capacity.",
+        "perspectives": "Refugees need safety and autonomy, host residents need adequate services, and governments and relief agencies face funding constraints.",
+        "limitation": "An agency press release records reported needs and priorities, not independently measured service outcomes; seek local access and capacity indicators.",
+        "question": "Examine how responses to displacement can balance short-term humanitarian needs with long-term development.",
+        "caseIds": [
+          "forced-displacement-2024",
+          "unhcr-displacement-2026"
+        ],
+        "cases": [
+          {
+            "id": "forced-displacement-2024",
+            "title": "Global forced displacement: a dated UNHCR comparison",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "unhcr-displacement-2026",
+            "title": "Refugees and conflict-related internal displacement at mid-2026",
+            "subjects": [
+              "geography"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "World Bank",
+      "date": "2026-12-09",
+      "title": "Funding water security and jobs: promises versus delivery",
+      "place": "Global · water sector",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs",
+      "topics": [
+        "g-a",
+        "g-res",
+        "g-dev",
+        "g-g",
+        "e-4",
+        "e-8",
+        "e-econ"
+      ],
+      "summary": "Water security depends on governance, infrastructure, investment and equitable access.",
+      "keywords": [
+        "funding",
+        "water",
+        "security",
+        "jobs:",
+        "promises",
+        "versus",
+        "delivery"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "The World Bank describes 18 country compacts and reports multilateral development bank water-sector approvals of US$24.6 billion in 2025, 26% higher than 2024.",
+        "process": "Infrastructure and improved service institutions can reduce scarcity and reliability risks, but maintenance and affordable connections matter.",
+        "perspectives": "Utilities need cost recovery; low-income users need affordable services; lenders seek sustainable and accountable projects.",
+        "limitation": "Approvals do not equal completed projects or delivered safe water. Disaggregate outcomes by income, settlement type and reliability.",
+        "question": "Evaluate whether investment in water infrastructure alone can secure equitable access.",
+        "caseIds": [
+          "jordan-singapore-water-security"
+        ],
+        "cases": [
+          {
+            "id": "jordan-singapore-water-security",
+            "title": "Contrasting water security: Jordan and Singapore",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "Hong Kong Government",
+      "date": "2026-12-18",
+      "title": "Hong Kong's Christmas-tree recycling programme",
+      "place": "Hong Kong",
+      "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800308.htm",
+      "topics": [
+        "g-g",
+        "g-res",
+        "e-1",
+        "e-7",
+        "e-8"
+      ],
+      "summary": "A local circular-economy intervention converts seasonal yard waste into usable materials.",
+      "keywords": [
+        "kong's",
+        "christmas-tree",
+        "recycling",
+        "programme"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "EPD announced a five-day collection period, 7–11 January 2027; collected natural trees will be processed at Y·PARK into products such as mulch and sawdust.",
+        "process": "Separate collection enables biological-material recovery instead of landfill disposal; transport, sorting and processing have costs.",
+        "perspectives": "Households and businesses need convenient collection; operators need clean material; government must justify collection and processing expenditure.",
+        "limitation": "This is a planned programme, not an evaluation. The announcement does not quantify actual tonnes diverted or net lifecycle emissions.",
+        "question": "Evaluate the effectiveness of source separation in reducing Hong Kong's municipal waste impacts.",
+        "caseIds": [
+          "hk-disposal-trend"
+        ],
+        "cases": [
+          {
+            "id": "hk-disposal-trend",
+            "title": "Hong Kong municipal waste disposal trend",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "IUCN",
+      "date": "2026-12-03",
+      "title": "Conservation recoveries contrast with freshwater species decline",
+      "place": "Global · marine, dryland and freshwater ecosystems",
+      "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+      "topics": [
+        "e-2",
+        "e-3",
+        "e-4",
+        "e-law",
+        "e-eth",
+        "g-b",
+        "g-a",
+        "g-res"
+      ],
+      "summary": "Species recoveries show the potential of sustained protection, while freshwater extraction and drought threaten other taxa.",
+      "keywords": [
+        "conservation",
+        "recoveries",
+        "contrast",
+        "freshwater",
+        "species",
+        "decline"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "The sei whale changed from Endangered to Vulnerable and Arabian oryx from Vulnerable to Near Threatened; IUCN reports 44% of assessed freshwater mollusc species face extinction risk.",
+        "process": "Protection can reduce mortality; captive breeding and reintroduction may rebuild populations; water abstraction alters habitat and flow regimes.",
+        "perspectives": "Conservation agencies prioritise threatened species; fishers and water users need resources; local communities bear opportunity costs of restrictions.",
+        "limitation": "Red List categories reflect extinction risk rather than an exact population count; an improved category is not proof that all threats have ended.",
+        "question": "Compare the effectiveness and limitations of in-situ and ex-situ conservation.",
+        "caseIds": [
+          "mai-po-ramsar",
+          "yellowstone-wolves"
+        ],
+        "cases": [
+          {
+            "id": "mai-po-ramsar",
+            "title": "Mai Po and Inner Deep Bay Ramsar designation",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "yellowstone-wolves",
+            "title": "Yellowstone wolf restoration",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "IUCN",
+      "date": "2026-12-14",
+      "title": "Three Chinese Key Biodiversity Areas recognised",
+      "place": "China",
+      "url": "https://iucn.org/story/202612/china-celebrates-recognition-three-new-key-biodiversity-areas?language=en",
+      "topics": [
+        "e-2",
+        "e-3",
+        "e-4",
+        "e-law",
+        "g-b",
+        "g-e",
+        "g-res"
+      ],
+      "summary": "New Key Biodiversity Areas connect coastal and inland ecosystem conservation.",
+      "keywords": [
+        "three",
+        "chinese",
+        "biodiversity",
+        "areas",
+        "recognised"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "IUCN identifies Nanji Islands, Fanjingshan and Wuyishan (Jiangxi area) as three newly recognised sites spanning marine and forest habitats.",
+        "process": "Site identification supports prioritisation of habitats important for persistence of biodiversity; actual protection depends on management and enforcement.",
+        "perspectives": "Conservation planners prioritise globally significant species; visitors and communities seek sustainable access and livelihoods; managers face monitoring needs.",
+        "limitation": "KBA recognition is not itself proof of legally stronger protection or ecological recovery; compare species trends and management effectiveness.",
+        "question": "Evaluate the use of spatial prioritisation to protect biodiversity across contrasting ecosystems.",
+        "caseIds": [
+          "mai-po-ramsar",
+          "hk-country-parks"
+        ],
+        "cases": [
+          {
+            "id": "mai-po-ramsar",
+            "title": "Mai Po and Inner Deep Bay Ramsar designation",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "hk-country-parks",
+            "title": "Hong Kong: country parks, conservation and recreation",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
     {
       "source": "The Guardian",
       "url": "https://www.theguardian.com/world/2026/dec/09/new-zealand-net-zero-emissions-plan-unlawful-high-court-rules-climate-action-nz",

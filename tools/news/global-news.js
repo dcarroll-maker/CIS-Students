@@ -42,7 +42,7 @@ function drawDetail(){
    actions.append(link("Exam practice","../study/exam.html?"+new URLSearchParams({subject:t.subject,topic:t.id})));
    actions.append(link("Related lessons","../lessons/learning.html?"+new URLSearchParams({subject:t.subject,topic:t.id})));
   }
-  story.append(actions);panel.append(story);
+  story.append(actions);const brief=window.CISNewsBrief?.(a,t);if(brief)story.append(brief);panel.append(story);
  }
  if(groupRows.length>1){panel.append(el("h3","Stories at this pin"));for(const row of groupRows)panel.append(storyButton(row))}
  const browse=el("details",undefined,"gn-browse");browse.open=!active;
@@ -187,7 +187,7 @@ $("gnNotes").oninput=()=>{try{localStorage.setItem("cis-news-atlas-notes",$("gnN
 $("gnExport").onclick=()=>{const rows=comparison.map((p,i)=>p?"Story "+(i+1)+": "+p.article.title+"\n"+p.place+" | "+p.article.source+" | "+date(p.article)+"\n"+p.article.url:"Story "+(i+1)+": Not selected");const blob=new Blob(["CIS Global News Explorer — Spatial inquiry\n\n"+rows.join("\n\n")+"\n\n"+$("gnCompareInsight").innerText+"\n\nField notes:\n"+$("gnNotes").value],{type:"text/plain;charset=utf-8"});const url=URL.createObjectURL(blob),a=link("Download",url);a.download="cis-news-spatial-inquiry.txt";a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};
 drawComparison();
 const get=async path=>{const r=await fetch(path,{signal:AbortSignal.timeout(10000)});if(!r.ok)throw Error(path);return r.json()};
-Promise.allSettled([get("news-locations.json"),get("global-news-places.json?v=3.7.0")]).then(([a,b])=>{
+Promise.allSettled([get("news-locations.json?v=5.2.0"),get("global-news-places.json?v=3.7.0")]).then(([a,b])=>{
  if(a.status==="fulfilled")checked=a.value.locations||[];
  if(b.status==="fulfilled")registry=b.value;
  if(a.status!=="fulfilled"||b.status!=="fulfilled")$("gnDataStatus").textContent="Some location data could not be loaded. Remaining stories are still available below.";

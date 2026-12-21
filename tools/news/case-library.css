@@ -30,3 +30,5 @@
 @media print{#curated .cl-filters,#curated .cl-counts,#curated .cl-grid,#curated .cl-controls,#curated .cl-links,#curated button{display:none!important}}
 
 @media print{body.case-print main > :not(#curated),body.case-print #curated > :not(#curated-case){display:none!important}body.case-print #curated,body.case-print #curated-case{padding:0;border:0;background:#fff;margin:0}body.case-print #curated-case a{color:#000!important}}
+
+#curated .cl-depth{margin:18px 0;padding:16px;border:1px solid #b5d3c8;border-left:4px solid #19766b;border-radius:8px;background:#f6faf8}#curated .cl-depth h3{margin:14px 0 5px}#curated .cl-depth h3:first-child{margin-top:0;font-size:1.3rem}#curated .cl-depth-label{color:#17675e;font-size:.84rem;font-weight:650;margin:4px 0}
