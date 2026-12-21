@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-21",
+  "scope": "Indexed title, official publisher, description and where available programme edition length; no playback or YouTube-specific runtime claim. Previous clips preserved.",
+  "changes": [
+    {
+      "video": "5cqCvcX7buo",
+      "slot": "publisher classification",
+      "reason": "Official environmental advocacy organisation documentary; distinguish advocacy perspective and historical 2009 evidence.",
+      "new": "Institutional"
+    },
+    {
+      "video": "djDjMNSkabc",
+      "slot": "publisher classification",
+      "reason": "Verified TV Asahi news channel; English subtitles; historical 2021 recovery documentary.",
+      "new": "Established broadcaster"
+    },
+    {
+      "point": "g-a-3-s2",
+      "slot": "long",
+      "old": "I27YMe7uisg",
+      "new": "VTO0VYqpeBQ",
+      "reason": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained."
+    },
+    {
+      "point": "ess-4-4-5",
+      "slot": "long",
+      "old": "I27YMe7uisg",
+      "new": "VTO0VYqpeBQ",
+      "reason": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained."
+    },
+    {
+      "point": "ess-4-4-6",
+      "slot": "long",
+      "old": "I27YMe7uisg",
+      "new": "VTO0VYqpeBQ",
+      "reason": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained."
+    },
+    {
+      "point": "ess-4-4-7",
+      "slot": "long",
+      "old": "I27YMe7uisg",
+      "new": "VTO0VYqpeBQ",
+      "reason": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained."
+    },
+    {
+      "point": "ess-4-4-8",
+      "slot": "long",
+      "old": "I27YMe7uisg",
+      "new": "VTO0VYqpeBQ",
+      "reason": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained."
+    },
+    {
+      "point": "ess-4-4-9",
+      "slot": "long",
+      "old": "I27YMe7uisg",
+      "new": "VTO0VYqpeBQ",
+      "reason": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained."
+    },
+    {
+      "point": "ess-4-4-10",
+      "slot": "long",
+      "old": "I27YMe7uisg",
+      "new": "VTO0VYqpeBQ",
+      "reason": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained."
+    },
+    {
+      "point": "ess-4-4-11",
+      "slot": "long",
+      "old": "I27YMe7uisg",
+      "new": "VTO0VYqpeBQ",
+      "reason": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained."
+    },
+    {
+      "point": "g-a-3-s2",
+      "slot": "additional",
+      "new": "_PFiv8L-eBI",
+      "reason": "Apply phosphorus runoff and farming management to the Lake Erie case."
+    },
+    {
+      "point": "ess-4-4-5",
+      "slot": "additional",
+      "new": "_PFiv8L-eBI",
+      "reason": "Apply phosphorus runoff and farming management to the Lake Erie case."
+    },
+    {
+      "point": "ess-4-4-8",
+      "slot": "additional",
+      "new": "_PFiv8L-eBI",
+      "reason": "Apply phosphorus runoff and farming management to the Lake Erie case."
+    },
+    {
+      "point": "ess-3-1-3",
+      "slot": "long",
+      "old": "HmEmWA2SlVc",
+      "new": "XOiUZ3ycZwU",
+      "reason": "HHMI AP/IB documentary: use Darwin and Wallace evidence to explain natural selection."
+    },
+    {
+      "point": "ess-3-1-4",
+      "slot": "long",
+      "old": "HmEmWA2SlVc",
+      "new": "XOiUZ3ycZwU",
+      "reason": "HHMI AP/IB documentary: use Darwin and Wallace evidence to explain natural selection."
+    },
+    {
+      "point": "ess-3-1-5",
+      "slot": "long",
+      "old": "HmEmWA2SlVc",
+      "new": "XOiUZ3ycZwU",
+      "reason": "HHMI AP/IB documentary: use Darwin and Wallace evidence to explain natural selection."
+    },
+    {
+      "point": "ess-3-1-6",
+      "slot": "long",
+      "old": "HmEmWA2SlVc",
+      "new": "BFX7mMG0J58",
+      "reason": "HHMI case film: use Caribbean anoles to explain adaptive radiation, variation and reproductive isolation."
+    },
+    {
+      "point": "ess-3-1-10",
+      "slot": "long",
+      "old": "x4ruDIkRets",
+      "new": "BFX7mMG0J58",
+      "reason": "HHMI case film: use Caribbean anoles to explain adaptive radiation, variation and reproductive isolation."
+    },
+    {
+      "point": "ess-3-1-11",
+      "slot": "long",
+      "old": "x4ruDIkRets",
+      "new": "BFX7mMG0J58",
+      "reason": "HHMI case film: use Caribbean anoles to explain adaptive radiation, variation and reproductive isolation."
+    },
+    {
+      "point": "ess-5-2-14",
+      "slot": "long",
+      "old": "ofSV0l0qsxI",
+      "new": "kIkfUe9T7X0",
+      "reason": "FAO expert interview: evaluate food system governance, production-consumption tradeoffs and monitoring."
+    },
+    {
+      "point": "ess-5-2-17",
+      "slot": "long",
+      "old": "ofSV0l0qsxI",
+      "new": "kIkfUe9T7X0",
+      "reason": "FAO expert interview: evaluate food system governance, production-consumption tradeoffs and monitoring."
+    },
+    {
+      "point": "ess-5-2-19",
+      "slot": "long",
+      "old": "ofSV0l0qsxI",
+      "new": "kIkfUe9T7X0",
+      "reason": "FAO expert interview: evaluate food system governance, production-consumption tradeoffs and monitoring."
+    },
+    {
+      "point": "g-res-3-s2",
+      "slot": "long",
+      "old": "6g0AYbEoOGk",
+      "new": "c-7gFU3pK7M",
+      "reason": "Foundation expert summit discussion about regenerative systems and circular design; use alongside short technical explanation."
+    },
+    {
+      "point": "ess-1-3-21",
+      "slot": "long",
+      "old": "6g0AYbEoOGk",
+      "new": "c-7gFU3pK7M",
+      "reason": "Foundation expert summit discussion about regenerative systems and circular design; use alongside short technical explanation."
+    },
+    {
+      "point": "ess-7-3-9",
+      "slot": "long",
+      "old": "6g0AYbEoOGk",
+      "new": "c-7gFU3pK7M",
+      "reason": "Foundation expert summit discussion about regenerative systems and circular design; use alongside short technical explanation."
+    },
+    {
+      "point": "g-d-3-s2",
+      "slot": "additional",
+      "new": "oLn9-ZJTUno",
+      "reason": "Compare inclusive preparedness and early-warning examples across countries."
+    },
+    {
+      "point": "g-d-3-s3",
+      "slot": "additional",
+      "new": "oLn9-ZJTUno",
+      "reason": "Compare inclusive preparedness and early-warning examples across countries."
+    },
+    {
+      "point": "g-d-4-s2",
+      "slot": "additional",
+      "new": "oLn9-ZJTUno",
+      "reason": "Compare inclusive preparedness and early-warning examples across countries."
+    },
+    {
+      "point": "g-d-4-s3",
+      "slot": "additional",
+      "new": "oLn9-ZJTUno",
+      "reason": "Compare inclusive preparedness and early-warning examples across countries."
+    },
+    {
+      "point": "g-d-3-s1",
+      "slot": "additional",
+      "new": "S6HGLd0TniM",
+      "reason": "NHK recovery coverage: evaluate long-term outcomes, lessons and context."
+    },
+    {
+      "point": "g-d-3-s2",
+      "slot": "additional",
+      "new": "S6HGLd0TniM",
+      "reason": "NHK recovery coverage: evaluate long-term outcomes, lessons and context."
+    },
+    {
+      "point": "g-d-4-s4",
+      "slot": "additional",
+      "new": "S6HGLd0TniM",
+      "reason": "NHK recovery coverage: evaluate long-term outcomes, lessons and context."
+    },
+    {
+      "point": "ess-8-3-1",
+      "slot": "additional",
+      "new": "kxoXqjXzmdk",
+      "reason": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson."
+    },
+    {
+      "point": "ess-8-3-2",
+      "slot": "additional",
+      "new": "kxoXqjXzmdk",
+      "reason": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson."
+    },
+    {
+      "point": "ess-8-3-3",
+      "slot": "additional",
+      "new": "kxoXqjXzmdk",
+      "reason": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson."
+    },
+    {
+      "point": "ess-8-3-4",
+      "slot": "additional",
+      "new": "kxoXqjXzmdk",
+      "reason": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson."
+    }
+  ],
+  "totalVideos": 913,
+  "weakPoints": 192
+}

@@ -4,6 +4,11 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Spatial comparisons, active retrieval and source-quality review v4.6.0 · 21 December 2026
+- [Case study atlas and revision](tools/news/case-atlas.html) · selected/comparison map highlighting, focus controls, suggested topic-linked comparisons, reference-point distance, two-column evidence, retrieval responses and local self-assessment.
+- [Syllabus resource audit](tools/lessons/resource-audit.html) · priority filters, trusted alternatives, thumbnails and export; 913 videos, 192 points with unconfirmed primary publisher after 36 targeted review actions.
+- [Release notes](STUDENT_LEARNING_V460_CHANGELOG.md).
+
 ## Atlas and syllabus resource quality v4.5.0 · 21 December 2026
 - [Case study atlas and revision](tools/news/case-atlas.html) · 134 cases, 117 mapped, all with source-linked revision and active recall.
 - [Syllabus resource audit](tools/lessons/resource-audit.html) · 655 syllabus points, with transparent metadata checks and targeted verified video changes.
