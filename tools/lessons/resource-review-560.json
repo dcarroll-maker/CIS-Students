@@ -42,6 +42,17 @@
       "case photo": 195,
       "photo attribution": 193,
       "news source": 91
+    },
+    "firstSample": {
+      "run": "https://github.com/dcarroll-maker/CIS-Students/actions/runs/50793524585",
+      "checked": 43,
+      "metadataResponses": 6,
+      "imageResponses": 12,
+      "httpResponses": 18,
+      "restrictedOrRateLimited": 6,
+      "networkErrors": 1,
+      "notFound": 0,
+      "interpretation": "36 responses of expected type; seven inconclusive. This is a sample, not the full audit."
     }
   },
   "limitations": [
