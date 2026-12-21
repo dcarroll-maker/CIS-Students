@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T12:00:20.890019+00:00",
+  "updated": "2026-12-21T12:20:13.373733+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "The New Humanitarian",
@@ -48,7 +48,7 @@
       "name": "NPR",
       "feed": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "name": "WHO",
@@ -66,7 +66,7 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     {
       "name": "UN News",
@@ -82,6 +82,16 @@
     }
   ],
   "articles": [
+    {
+      "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
+      "source": "The Guardian",
+      "date": "2026-12-21T12:00:35+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
     {
       "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
       "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
