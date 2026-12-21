@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T11:15:05.295707+00:00",
+  "updated": "2026-12-21T11:35:37.387679+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -66,7 +66,7 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 12
+      "count": 11
     },
     {
       "name": "UN News",
