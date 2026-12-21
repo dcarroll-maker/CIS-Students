@@ -18,3 +18,6 @@ Revision centre is now a primary item. Navigation regression checks explicitly d
 
 ## V4.8.2
 Consistent search emphasis and subject-switch style in both legacy course shells.
+
+## V4.8.3
+Resolve legacy ESS colour precedence for search and course switch.
