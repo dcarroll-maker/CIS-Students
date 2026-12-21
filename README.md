@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.7.1 — ESS published textbook library
+
+An ESS-only menu entry opens 2024 Oxford and Pearson chapters by syllabus topic, HL lenses, complete Oxford/Pearson/Hodder books and study skills. Links retain school Drive permissions; individual chapters are currently not shared and student access must be authorised by the school. [Release notes](STUDENT_LEARNING_V571_CHANGELOG.md).
+
 ## V5.7.0 — connected learning pathways, current evidence and worked exam practice
 
 481 ESS retrieval prompts (29 individually written), existing Geography recall retained, point-aware case recommendations and sequential navigation, six institutional news briefs, five extended case dossiers and 24 annotated original exam questions across all topics. [Release notes](STUDENT_LEARNING_V570_CHANGELOG.md).

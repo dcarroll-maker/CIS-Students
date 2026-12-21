@@ -1,0 +1,1 @@
+"use strict";(()=>{const topic=new URLSearchParams(location.search).get("topic");if(/^e-(?:[1-8]|law|econ|eth)$/.test(topic||"")){const chapter=document.getElementById(topic);if(chapter){chapter.classList.add("is-selected");if(!location.hash)chapter.scrollIntoView({block:"start"})}}})();
