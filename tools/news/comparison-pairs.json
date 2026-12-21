@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "pairs": [
+    {
+      "a": "cape-town-day-zero",
+      "b": "singapore-newater",
+      "prompt": "Compare demand management in a drought with long-term supply diversification. Which measures are transferable?"
+    },
+    {
+      "a": "three-gorges-hydropower",
+      "b": "tarbela-expansion",
+      "prompt": "Compare hydropower expansion and social/environmental costs. How does water availability constrain benefits?"
+    },
+    {
+      "a": "seoul-cheonggyecheon",
+      "b": "singapore-kallang-park",
+      "prompt": "Compare urban stream restoration, flood management, public access and possible trade-offs."
+    },
+    {
+      "a": "kalundborg-symbiosis",
+      "b": "singapore-waste",
+      "prompt": "Compare industrial by-product exchange with urban waste management. Which actually prevents waste upstream?"
+    },
+    {
+      "a": "galapagos-isabela-goats",
+      "b": "tiritiri-matangi-restoration",
+      "prompt": "Compare island restoration approaches, invasion pathways and long-term biosecurity."
+    },
+    {
+      "a": "chornobyl-nuclear-risk",
+      "b": "iceland-geothermal-heating",
+      "prompt": "Compare low-carbon energy strategies and evaluate different risk, waste and resource constraints."
+    }
+  ]
+}

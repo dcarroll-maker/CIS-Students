@@ -1275,6 +1275,66 @@
         ],
         "region": "Asia"
       }
+    ],
+    "cape-town-day-zero": [
+      {
+        "label": "Cape Town, South Africa",
+        "coords": [
+          -33.92,
+          18.42
+        ],
+        "region": "Africa"
+      }
+    ],
+    "three-gorges-hydropower": [
+      {
+        "label": "Three Gorges Dam, Hubei, China",
+        "coords": [
+          30.82,
+          111.0
+        ],
+        "region": "Asia"
+      }
+    ],
+    "seoul-cheonggyecheon": [
+      {
+        "label": "Cheonggyecheon, Seoul, South Korea",
+        "coords": [
+          37.57,
+          126.99
+        ],
+        "region": "Asia"
+      }
+    ],
+    "kalundborg-symbiosis": [
+      {
+        "label": "Kalundborg, Denmark",
+        "coords": [
+          55.68,
+          11.08
+        ],
+        "region": "Europe"
+      }
+    ],
+    "galapagos-isabela-goats": [
+      {
+        "label": "Alcedo Volcano, Isabela, Galápagos, Ecuador",
+        "coords": [
+          -0.43,
+          -91.12
+        ],
+        "region": "South America"
+      }
+    ],
+    "chornobyl-nuclear-risk": [
+      {
+        "label": "Chornobyl, Ukraine",
+        "coords": [
+          51.39,
+          30.1
+        ],
+        "region": "Europe"
+      }
     ]
   },
   "unmapped": [

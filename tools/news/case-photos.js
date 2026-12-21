@@ -3,6 +3,72 @@
 // Images are contextual unless their caption explicitly identifies the event.
 (function(root){
  const records={
+"cape-town-day-zero": {
+    "caption": "Exposed reservoir bed at Theewaterskloof Dam, March 2018 (regional water supply)",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATheewaterskloof_sandscape_2018-03-11.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Theewaterskloof_sandscape_2018-03-11.jpg/330px-Theewaterskloof_sandscape_2018-03-11.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Theewaterskloof_sandscape_2018-03-11.jpg?width=480",
+    "credit": "Zaian",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "three-gorges-hydropower": {
+    "caption": "Three Gorges Dam on the Yangtze, September 2009",
+    "source": "https://commons.wikimedia.org/wiki/File%3AThree_Gorges_Dam%2C_Yangtze_River%2C_China.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5f/Three_Gorges_Dam%2C_Yangtze_River%2C_China.jpg/330px-Three_Gorges_Dam%2C_Yangtze_River%2C_China.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Three_Gorges_Dam%2C_Yangtze_River%2C_China.jpg?width=480",
+    "credit": "Le Grand Portage",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "seoul-cheonggyecheon": {
+    "caption": "Cheonggyecheon restored stream in Seoul, December 2022",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACheonggyecheon_Seoul_1.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Cheonggyecheon_Seoul_1.jpg/330px-Cheonggyecheon_Seoul_1.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Cheonggyecheon_Seoul_1.jpg?width=480",
+    "credit": "kallerna",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "kalundborg-symbiosis": {
+    "caption": "Kalundborg Eco-Industrial Park seen from Asnaes power station, 2008 (historical context)",
+    "source": "https://commons.wikimedia.org/wiki/File%3AView_from_Asnaes_power_station_Kalundborg_Denmark.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/View_from_Asnaes_power_station_Kalundborg_Denmark.jpg/330px-View_from_Asnaes_power_station_Kalundborg_Denmark.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/View_from_Asnaes_power_station_Kalundborg_Denmark.jpg?width=480",
+    "credit": "Mr3641",
+    "license": "Public domain",
+    "licenseURL": "https://commons.wikimedia.org/wiki/File%3AView_from_Asnaes_power_station_Kalundborg_Denmark.jpg",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "galapagos-isabela-goats": {
+    "caption": "Large tree finch photographed at Alcedo Volcano, 2013 (native habitat context; not evidence of goat impacts)",
+    "source": "https://commons.wikimedia.org/wiki/File%3ACamarhynchus_psittacula.jpeg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Camarhynchus_psittacula.jpeg/330px-Camarhynchus_psittacula.jpeg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Camarhynchus_psittacula.jpeg?width=480",
+    "credit": "Simon J. Tonge",
+    "license": "CC BY 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/3.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "chornobyl-nuclear-risk": {
+    "caption": "New Safe Confinement over reactor 4, October 2017 (not a current condition assessment)",
+    "source": "https://commons.wikimedia.org/wiki/File%3ANSC-Oct-2017.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/NSC-Oct-2017.jpg/330px-NSC-Oct-2017.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/NSC-Oct-2017.jpg?width=480",
+    "credit": "Tim Porter",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
  "st-helens-1980": {
   "caption": "Mount St Helens during its May 1980 eruption",
   "source": "https://commons.wikimedia.org/wiki/File%3AMSH80_eruption_mount_st_helens_05-18-80.jpg",

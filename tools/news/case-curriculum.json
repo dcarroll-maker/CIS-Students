@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": "2.1.0",
-  "reviewDate": "2026-12-20",
+  "version": "2.2.0",
+  "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
       "e-2-5",
@@ -476,6 +476,44 @@
       "e-5-2",
       "e-1-3",
       "e-eth-1"
+    ],
+    "cape-town-day-zero": [
+      "e-4-1",
+      "e-4-2",
+      "e-8-2",
+      "e-6-3"
+    ],
+    "three-gorges-hydropower": [
+      "e-4-1",
+      "e-4-2",
+      "e-7-2",
+      "e-6-3",
+      "e-eth-1"
+    ],
+    "seoul-cheonggyecheon": [
+      "e-8-2",
+      "e-4-1",
+      "e-3-3"
+    ],
+    "kalundborg-symbiosis": [
+      "e-1-2",
+      "e-1-3",
+      "e-7-1",
+      "e-7-3",
+      "e-econ-1"
+    ],
+    "galapagos-isabela-goats": [
+      "e-2-1",
+      "e-2-5",
+      "e-3-2",
+      "e-3-3",
+      "e-eth-1"
+    ],
+    "chornobyl-nuclear-risk": [
+      "e-7-2",
+      "e-7-3",
+      "e-eth-1",
+      "e-law-1"
     ]
   },
   "essApplications": {
@@ -1104,6 +1142,121 @@
         "g-res",
         "g-dev"
       ]
+    },
+    {
+      "id": "cape-town-day-zero",
+      "title": "Cape Town: managing urban water scarcity",
+      "place": "Cape Town, South Africa",
+      "date": "2015–2018 drought; UNICEF guidance 2021",
+      "kind": "Historical water security case",
+      "evidence": "UNICEF reports per-person water use of 220 L/day in 2014 and 120 L/day during 2018 restrictions. The planned Day Zero shutdown did not occur.",
+      "reasoning": "Repeated dry winters reduced reservoir inflows while urban demand remained high. Restrictions and communication reduced demand, allowing stored water to last longer.",
+      "stakeholders": "Households with unequal water access, municipalities, farmers, businesses and water utilities.",
+      "management": "Compare demand restrictions, equitable access to essential water, leakage control and diversified supplies.",
+      "limit": "Per-person averages obscure unequal consumption; avoided shutdown cannot be attributed to restrictions alone.",
+      "source": "https://www.unicef.org/media/95381/file/Urban%20Water%20Scarcity%20guidance%20note.pdf",
+      "task": "Calculate the percentage reduction in per-person water use between 2014 and 2018. Evaluate one response.",
+      "guidance": "(220 − 120) / 220 × 100 ≈ 45.5%; assess effectiveness, equity and drought recurrence.",
+      "topics": [
+        "g-a",
+        "g-g",
+        "g-res"
+      ]
+    },
+    {
+      "id": "three-gorges-hydropower",
+      "title": "Three Gorges Dam: renewable energy and river-system trade-offs",
+      "place": "Three Gorges Dam, Hubei, China",
+      "date": "Reservoir filling began 2003; capacity milestone 2012",
+      "kind": "USGS historical infrastructure facts",
+      "evidence": "USGS records installed generating capacity of 22,500 MW and a reservoir extending about 600 km upstream. Seasonal water availability limits generation.",
+      "reasoning": "Damming stores water and converts gravitational potential energy to electricity. Reservoir creation changes sediment transport, connectivity and land use.",
+      "stakeholders": "Electricity users, relocated communities, downstream farmers, aquatic ecosystems and operators.",
+      "management": "Evaluate hydropower, flood regulation, environmental flow releases, sediment management and compensation.",
+      "limit": "Installed MW is capacity, not annual electricity generation; stated reservoir dimensions do not measure displaced people or ecological impacts.",
+      "source": "https://www.usgs.gov/water-science-school/science/three-gorges-dam-worlds-largest-hydroelectric-plant",
+      "task": "Explain how a dam changes water and sediment transfers and evaluate benefits against environmental costs.",
+      "guidance": "Separate capacity from actual electricity generation; distinguish basin-wide impacts from project benefits.",
+      "topics": [
+        "g-a",
+        "g-res"
+      ]
+    },
+    {
+      "id": "seoul-cheonggyecheon",
+      "title": "Seoul: Cheonggyecheon stream restoration",
+      "place": "Cheonggyecheon, Seoul, South Korea",
+      "date": "2003–2005 project; municipal project record",
+      "kind": "Municipal project dimensions and dates",
+      "evidence": "Seoul Metropolitan Government documents a 5.84 km restoration scope, completed in September 2005, at approximately KRW 386.7 billion in 2005.",
+      "reasoning": "Replacing covered infrastructure with an open water corridor changed public space, connectivity and urban land use. Urban cooling and habitat benefits should be measured rather than assumed.",
+      "stakeholders": "Residents, businesses and street traders, pedestrians, transport users, municipal government and river ecosystems.",
+      "management": "Compare blue-green infrastructure, public access, traffic redistribution, maintenance and protections for affected businesses.",
+      "limit": "Project cost and length do not establish biodiversity gains or equitable benefits; assess before-and-after data and displacement.",
+      "source": "https://english.seoul.go.kr/service/amusement/stream/1-cheonggyecheon/",
+      "task": "Evaluate the contribution of restored urban waterways to sustainable cities.",
+      "guidance": "Use environmental, social and economic criteria, and identify an indicator for each.",
+      "topics": [
+        "g-g",
+        "g-a"
+      ]
+    },
+    {
+      "id": "kalundborg-symbiosis",
+      "title": "Kalundborg: industrial symbiosis and resource cycling",
+      "place": "Kalundborg, Denmark",
+      "date": "Collaboration since 1972; official organisation description",
+      "kind": "Industrial network and material-flow case",
+      "evidence": "The Kalundborg Symbiosis organisation describes cooperation among public and private industrial partners since 1972, exchanging water, energy and materials. Its current description identifies more than 20 resource streams.",
+      "reasoning": "A by-product or surplus from one facility can replace an input at another. Physical proximity and coordinated infrastructure can reduce demand for virgin inputs.",
+      "stakeholders": "Industrial firms, utilities, workers, municipality, residents and regulators.",
+      "management": "Trace actual resource flows, compare virgin-input savings with infrastructure and transport requirements, and monitor life-cycle impacts.",
+      "limit": "Partner-reported stream count is not a mass balance or independent measure of net emissions; the mix of industrial partners changes.",
+      "source": "https://www.symbiosis.dk/en/om-os/",
+      "task": "Draw a simple system model linking inputs, transfers and outputs and evaluate industrial symbiosis.",
+      "guidance": "Distinguish material cycling from energy degradation; use an independent baseline to evaluate avoided resource consumption.",
+      "topics": [
+        "g-res",
+        "g-g"
+      ]
+    },
+    {
+      "id": "galapagos-isabela-goats",
+      "title": "Isabela Island: invasive goats and ecological restoration",
+      "place": "Alcedo Volcano, Isabela, Galápagos, Ecuador",
+      "date": "1970s spread; severe degradation by early 1990s",
+      "kind": "Historical conservation case",
+      "evidence": "Galápagos Conservancy documents invasive goats reaching Alcedo in the 1970s and vegetation loss on its rim by the early 1990s, reducing shade and water availability for giant tortoises.",
+      "reasoning": "Introduced herbivores overgrazed vegetation, altering habitat structure, microclimate and water retention. Native organisms experienced indirect ecosystem changes.",
+      "stakeholders": "Park managers, local residents, conservation scientists, visitors and native species.",
+      "management": "Evaluate eradication, ongoing biosecurity, vegetation monitoring, humane management and community involvement.",
+      "limit": "The conservation organisation describes historic degradation; the evidence is not a controlled experiment or an estimate of current population size.",
+      "source": "https://www.galapagos.org/conservation/project-isabela/",
+      "task": "Explain how an invasive herbivore can affect a native species indirectly and evaluate a conservation response.",
+      "guidance": "Link vegetation removal to shade/water availability; evaluate monitoring and reinvasion risk.",
+      "topics": [
+        "g-e",
+        "g-res"
+      ]
+    },
+    {
+      "id": "chornobyl-nuclear-risk",
+      "title": "Chornobyl: nuclear-energy risk and long-term remediation",
+      "place": "Chornobyl, Ukraine",
+      "date": "26 April 1986 accident; IAEA historical assessment",
+      "kind": "Industrial environmental-risk case",
+      "evidence": "IAEA records the April 1986 accident at Chornobyl, subsequent widespread contamination, relocation and the establishment of an exclusion zone; remediation continues over decades.",
+      "reasoning": "Radioactive release can contaminate environmental stores and move across boundaries. Long-lived contaminants create long-term monitoring and waste-management needs.",
+      "stakeholders": "Displaced communities, workers, neighbouring states, regulators and future generations.",
+      "management": "Discuss containment, long-term monitoring, safe waste management, accountability and the role of safety regulation.",
+      "limit": "A historical accident does not estimate the probability of accidents in current reactor designs; avoid equating exclusion-zone boundaries with uniform contamination.",
+      "source": "https://www-pub.iaea.org/MTCD/Publications/PDF/PUB2022_web.pdf",
+      "task": "Evaluate nuclear energy using both routine environmental impacts and low-frequency, high-consequence risks.",
+      "guidance": "Compare lifecycle benefits/costs, consequences over different timescales and limits of a single historical example.",
+      "topics": [
+        "g-risk",
+        "g-res"
+      ]
     }
   ],
   "geoLinks": {
@@ -1155,6 +1308,35 @@
       "g-f-4",
       "g-res-3",
       "g-dev-3"
+    ],
+    "cape-town-day-zero": [
+      "g-a-3",
+      "g-a-4",
+      "g-g-4",
+      "g-res-2"
+    ],
+    "three-gorges-hydropower": [
+      "g-a-4",
+      "g-res-2",
+      "g-res-3"
+    ],
+    "seoul-cheonggyecheon": [
+      "g-g-3",
+      "g-g-4",
+      "g-a-4"
+    ],
+    "kalundborg-symbiosis": [
+      "g-res-2",
+      "g-res-3",
+      "g-g-4"
+    ],
+    "galapagos-isabela-goats": [
+      "g-e-4",
+      "g-res-3"
+    ],
+    "chornobyl-nuclear-risk": [
+      "g-risk-2",
+      "g-res-3"
     ]
   }
 }

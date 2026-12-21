@@ -1,0 +1,214 @@
+{
+  "date": "2026-12-21",
+  "scope": "Publisher, indexed title/description and source page review; playback not verified; prior video references retained.",
+  "changes": [
+    {
+      "video": "EAN-VRvD8_k",
+      "slot": "publisher classification",
+      "reason": "PBS original science programme, 26m45s provider edition; 2009 case context, not current fish stock data."
+    },
+    {
+      "video": "9mb4wE3UIfs",
+      "slot": "publisher classification",
+      "reason": "PBS science programme, provider edition 26m48s; 2010 ecological context."
+    },
+    {
+      "point": "ess-1-3-12",
+      "slot": "long",
+      "old": "-9iu8TW05TY",
+      "new": "iTiUxA7N47U",
+      "reason": "Research webinar: national footprint, biocapacity and methodology; use chapters 4–24 minutes and per-capita discussion."
+    },
+    {
+      "point": "ess-1-3-13",
+      "slot": "long",
+      "old": "-9iu8TW05TY",
+      "new": "iTiUxA7N47U",
+      "reason": "Research webinar: national footprint, biocapacity and methodology; use chapters 4–24 minutes and per-capita discussion."
+    },
+    {
+      "point": "ess-1-3-15",
+      "slot": "long",
+      "old": "-9iu8TW05TY",
+      "new": "iTiUxA7N47U",
+      "reason": "Research webinar: national footprint, biocapacity and methodology; use chapters 4–24 minutes and per-capita discussion."
+    },
+    {
+      "point": "ess-1-3-14",
+      "slot": "additional",
+      "old": null,
+      "new": "iTiUxA7N47U",
+      "reason": "Footprint accounting includes carbon uptake alongside other land-use components; not a substitute for greenhouse gas inventory accounting."
+    },
+    {
+      "point": "ess-7-1-10",
+      "slot": "long",
+      "old": "yNB0qxy5FUU",
+      "new": "mmmdEK8lHGQ",
+      "reason": "IEA critical minerals outlook: evaluate supply risk, diversification, policy and technology; distinction between current observations and projections."
+    },
+    {
+      "point": "ess-7-1-11",
+      "slot": "long",
+      "old": "yNB0qxy5FUU",
+      "new": "mmmdEK8lHGQ",
+      "reason": "IEA critical minerals outlook: evaluate supply risk, diversification, policy and technology; distinction between current observations and projections."
+    },
+    {
+      "point": "ess-7-1-12",
+      "slot": "long",
+      "old": "yNB0qxy5FUU",
+      "new": "mmmdEK8lHGQ",
+      "reason": "IEA critical minerals outlook: evaluate supply risk, diversification, policy and technology; distinction between current observations and projections."
+    },
+    {
+      "point": "ess-7-1-13",
+      "slot": "long",
+      "old": "yNB0qxy5FUU",
+      "new": "mmmdEK8lHGQ",
+      "reason": "IEA critical minerals outlook: evaluate supply risk, diversification, policy and technology; distinction between current observations and projections."
+    },
+    {
+      "point": "ess-1-1-5",
+      "slot": "long",
+      "old": "gq9sg397ee8",
+      "new": "DMDYYH2b_Fk",
+      "reason": "Official IPBES assessment discussion on values and valuation; supplement the syllabus-specific EVS explanation, especially for surveys."
+    },
+    {
+      "point": "ess-1-1-6",
+      "slot": "long",
+      "old": "gq9sg397ee8",
+      "new": "DMDYYH2b_Fk",
+      "reason": "Official IPBES assessment discussion on values and valuation; supplement the syllabus-specific EVS explanation, especially for surveys."
+    },
+    {
+      "point": "ess-1-1-7",
+      "slot": "long",
+      "old": "gq9sg397ee8",
+      "new": "DMDYYH2b_Fk",
+      "reason": "Official IPBES assessment discussion on values and valuation; supplement the syllabus-specific EVS explanation, especially for surveys."
+    },
+    {
+      "point": "ess-1-1-8",
+      "slot": "long",
+      "old": "gq9sg397ee8",
+      "new": "DMDYYH2b_Fk",
+      "reason": "Official IPBES assessment discussion on values and valuation; supplement the syllabus-specific EVS explanation, especially for surveys."
+    },
+    {
+      "point": "g-b-1-s2",
+      "slot": "long",
+      "old": "Kt33_Xtj3aM",
+      "new": "LhNkUE96L9A",
+      "reason": "NOAA research discussion of ENSO monitoring, prediction and impacts for decision-making."
+    },
+    {
+      "point": "ess-8-3-1",
+      "slot": "long",
+      "old": "oPgugg5-TRA",
+      "new": "704jT5gm9xs",
+      "reason": "UNEP panel on urban pollution and health interventions; retain Delhi documentary and primary pollutant-specific explanation."
+    },
+    {
+      "point": "ess-8-3-2",
+      "slot": "long",
+      "old": "oPgugg5-TRA",
+      "new": "704jT5gm9xs",
+      "reason": "UNEP panel on urban pollution and health interventions; retain Delhi documentary and primary pollutant-specific explanation."
+    },
+    {
+      "point": "ess-8-3-3",
+      "slot": "long",
+      "old": "oPgugg5-TRA",
+      "new": "704jT5gm9xs",
+      "reason": "UNEP panel on urban pollution and health interventions; retain Delhi documentary and primary pollutant-specific explanation."
+    },
+    {
+      "point": "ess-8-3-4",
+      "slot": "long",
+      "old": "oPgugg5-TRA",
+      "new": "704jT5gm9xs",
+      "reason": "UNEP panel on urban pollution and health interventions; retain Delhi documentary and primary pollutant-specific explanation."
+    },
+    {
+      "point": "ess-3-3-1",
+      "slot": "long",
+      "old": "DT4jyC1wvvM",
+      "new": "f3PrZ3P4gkY",
+      "reason": "Kew field documentary illustrates seed collecting, ex situ storage and conservation partnerships."
+    },
+    {
+      "point": "ess-3-3-2",
+      "slot": "long",
+      "old": "DT4jyC1wvvM",
+      "new": "f3PrZ3P4gkY",
+      "reason": "Kew field documentary illustrates seed collecting, ex situ storage and conservation partnerships."
+    },
+    {
+      "point": "ess-3-3-3",
+      "slot": "long",
+      "old": "DT4jyC1wvvM",
+      "new": "f3PrZ3P4gkY",
+      "reason": "Kew field documentary illustrates seed collecting, ex situ storage and conservation partnerships."
+    },
+    {
+      "point": "ess-3-3-2",
+      "slot": "short",
+      "old": "e_m4UnURj2E",
+      "new": "WXfcMNDKoLk",
+      "reason": "Kew official seed bank explanation; original in situ versus ex situ overview retained."
+    },
+    {
+      "point": "g-g-2-s2",
+      "slot": "additional",
+      "old": null,
+      "new": "9BgBqe1d_-A",
+      "reason": "UN Habitat example of suburban sprawl impacts and compact city intervention; original curriculum-specific short retained."
+    },
+    {
+      "point": "ess-8-2-6",
+      "slot": "additional",
+      "old": null,
+      "new": "9BgBqe1d_-A",
+      "reason": "UN Habitat example of suburban sprawl impacts and compact city intervention; original curriculum-specific short retained."
+    },
+    {
+      "point": "g-g-2-s2",
+      "slot": "additional",
+      "old": null,
+      "new": "Nz5DlTnJlDM",
+      "reason": "OECD explains how sprawl is measured and its environmental impacts."
+    },
+    {
+      "point": "ess-8-2-6",
+      "slot": "additional",
+      "old": null,
+      "new": "Nz5DlTnJlDM",
+      "reason": "OECD explains how sprawl is measured and its environmental impacts."
+    },
+    {
+      "point": "ess-4-3-1",
+      "slot": "additional",
+      "old": null,
+      "new": "EAN-VRvD8_k",
+      "reason": "Compare aquaculture with capture fisheries and stock management; not an MSY calculation tutorial."
+    },
+    {
+      "point": "ess-4-3-2",
+      "slot": "additional",
+      "old": null,
+      "new": "EAN-VRvD8_k",
+      "reason": "Compare aquaculture with capture fisheries and stock management; not an MSY calculation tutorial."
+    },
+    {
+      "point": "ess-4-3-6",
+      "slot": "additional",
+      "old": null,
+      "new": "EAN-VRvD8_k",
+      "reason": "Compare aquaculture with capture fisheries and stock management; not an MSY calculation tutorial."
+    }
+  ],
+  "totalVideos": 921,
+  "weakPoints": 171
+}

@@ -296,11 +296,13 @@
     "9mb4wE3UIfs": {
       "id": "9mb4wE3UIfs",
       "title": "Seagrasses and Mangroves - Full Episode",
-      "publisher": "ChangingSeasTV",
+      "publisher": "Changing Seas (South Florida PBS)",
       "watchUrl": "https://www.youtube.com/watch?v=9mb4wE3UIfs",
-      "verification": "Web-indexed YouTube watch result",
-      "sourceType": "Independent / publisher unconfirmed",
-      "thumbnailUrl": "https://i.ytimg.com/vi/9mb4wE3UIfs/mqdefault.jpg"
+      "verification": "PBS programme page and official YouTube description matched 2026-12-21",
+      "sourceType": "Established broadcaster",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9mb4wE3UIfs/mqdefault.jpg",
+      "reviewSource": "https://www.pbs.org/video/changing-seas-seagrasses-and-mangroves/",
+      "reviewNote": "PBS science programme, provider edition 26m48s; 2010 ecological context."
     },
     "RTZg5vaRmwI": {
       "id": "RTZg5vaRmwI",
@@ -3385,11 +3387,13 @@
     "EAN-VRvD8_k": {
       "id": "EAN-VRvD8_k",
       "title": "Farming the Sea - Full Episode",
-      "publisher": "ChangingSeasTV",
+      "publisher": "Changing Seas (South Florida PBS)",
       "watchUrl": "https://www.youtube.com/watch?v=EAN-VRvD8_k",
-      "verification": "Web-indexed YouTube watch result",
-      "sourceType": "Independent / publisher unconfirmed",
-      "thumbnailUrl": "https://i.ytimg.com/vi/EAN-VRvD8_k/mqdefault.jpg"
+      "verification": "PBS programme page and official YouTube description matched 2026-12-21",
+      "sourceType": "Established broadcaster",
+      "thumbnailUrl": "https://i.ytimg.com/vi/EAN-VRvD8_k/mqdefault.jpg",
+      "reviewSource": "https://www.pbs.org/video/changing-seas-farming-the-sea/",
+      "reviewNote": "PBS original science programme, 26m45s provider edition; 2009 case context, not current fish stock data."
     },
     "n6_JLZnQe6Y": {
       "id": "n6_JLZnQe6Y",
@@ -8290,6 +8294,94 @@
       "thumbnailUrl": "https://i.ytimg.com/vi/kxoXqjXzmdk/mqdefault.jpg",
       "reviewSource": "https://www.youtube.com/watch?v=kxoXqjXzmdk",
       "reviewNote": "Case application: Delhi air pollution and unequal health effects."
+    },
+    "iTiUxA7N47U": {
+      "id": "iTiUxA7N47U",
+      "title": "Edition 2025 of National Ecological Footprint and Biocapacity Accounts (1961-2024)",
+      "publisher": "Footprint Partnership / York University Ecological Footprint Initiative",
+      "watchUrl": "https://www.youtube.com/watch?v=iTiUxA7N47U",
+      "verification": "Web-indexed YouTube watch result; publisher and description checked 2026-12-21",
+      "sourceType": "Institutional",
+      "thumbnailUrl": "https://i.ytimg.com/vi/iTiUxA7N47U/mqdefault.jpg",
+      "reviewSource": "https://www.youtube.com/watch?v=iTiUxA7N47U",
+      "reviewNote": "University-led research webinar with chapter timestamps past 47 minutes; footprint accounting methodology, national trade and per-capita figures."
+    },
+    "mmmdEK8lHGQ": {
+      "id": "mmmdEK8lHGQ",
+      "title": "Global Critical Minerals Outlook 2026",
+      "publisher": "IEA Webinars",
+      "watchUrl": "https://www.youtube.com/watch?v=mmmdEK8lHGQ",
+      "verification": "Web-indexed YouTube watch result; publisher and description checked 2026-12-21",
+      "sourceType": "Institutional",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mmmdEK8lHGQ/mqdefault.jpg",
+      "reviewSource": "https://www.youtube.com/watch?v=mmmdEK8lHGQ",
+      "reviewNote": "Official IEA briefing on critical-mineral supply, demand, policy and supply-chain resilience."
+    },
+    "DMDYYH2b_Fk": {
+      "id": "DMDYYH2b_Fk",
+      "title": "IPBES9: Media launch of the Diverse Values and Valuation of Nature (Values Assessment)",
+      "publisher": "IPBES Secretariat",
+      "watchUrl": "https://www.youtube.com/watch?v=DMDYYH2b_Fk",
+      "verification": "Web-indexed YouTube watch result; publisher and description checked 2026-12-21",
+      "sourceType": "Institutional",
+      "thumbnailUrl": "https://i.ytimg.com/vi/DMDYYH2b_Fk/mqdefault.jpg",
+      "reviewSource": "https://www.youtube.com/watch?v=DMDYYH2b_Fk",
+      "reviewNote": "Official assessment launch: diverse values, valuation and policy; extended runtime unverified."
+    },
+    "LhNkUE96L9A": {
+      "id": "LhNkUE96L9A",
+      "title": "How NOAA monitors and predicts the El Niño-Southern Oscillation (ENSO)",
+      "publisher": "NOAASatellites",
+      "watchUrl": "https://www.youtube.com/watch?v=LhNkUE96L9A",
+      "verification": "Web-indexed YouTube watch result; publisher and description checked 2026-12-21",
+      "sourceType": "Institutional",
+      "thumbnailUrl": "https://i.ytimg.com/vi/LhNkUE96L9A/mqdefault.jpg",
+      "reviewSource": "https://www.youtube.com/watch?v=LhNkUE96L9A",
+      "reviewNote": "NOAA research meteorologist explains monitoring, forecasts and decision-making; runtime unverified."
+    },
+    "704jT5gm9xs": {
+      "id": "704jT5gm9xs",
+      "title": "Air Pollution and Urban Health - World Environment Day NYC event",
+      "publisher": "UN Environment Programme",
+      "watchUrl": "https://www.youtube.com/watch?v=704jT5gm9xs",
+      "verification": "Web-indexed YouTube watch result; publisher and description checked 2026-12-21",
+      "sourceType": "Institutional",
+      "thumbnailUrl": "https://i.ytimg.com/vi/704jT5gm9xs/mqdefault.jpg",
+      "reviewSource": "https://www.youtube.com/watch?v=704jT5gm9xs",
+      "reviewNote": "Expert panel on urban air quality, health and mitigation; 2019 figures historical."
+    },
+    "f3PrZ3P4gkY": {
+      "id": "f3PrZ3P4gkY",
+      "title": "Frö - Saving plant species beyond the Arctic Circle | Kew",
+      "publisher": "Royal Botanic Gardens, Kew",
+      "watchUrl": "https://www.youtube.com/watch?v=f3PrZ3P4gkY",
+      "verification": "Web-indexed YouTube watch result; publisher and description checked 2026-12-21",
+      "sourceType": "Institutional",
+      "thumbnailUrl": "https://i.ytimg.com/vi/f3PrZ3P4gkY/mqdefault.jpg",
+      "reviewSource": "https://www.youtube.com/watch?v=f3PrZ3P4gkY",
+      "reviewNote": "Field documentary with chapter timestamps beyond 31 minutes; seed collecting, field conservation and seed bank."
+    },
+    "9BgBqe1d_-A": {
+      "id": "9BgBqe1d_-A",
+      "title": "Urban Sprawl and Compact Cities",
+      "publisher": "UN-Habitat",
+      "watchUrl": "https://www.youtube.com/watch?v=9BgBqe1d_-A",
+      "verification": "Web-indexed YouTube watch result; publisher and description checked 2026-12-21",
+      "sourceType": "Institutional",
+      "thumbnailUrl": "https://i.ytimg.com/vi/9BgBqe1d_-A/mqdefault.jpg",
+      "reviewSource": "https://www.youtube.com/watch?v=9BgBqe1d_-A",
+      "reviewNote": "Sri Lanka example of sprawl and compact-city responses; not a full counterurbanisation explanation."
+    },
+    "Nz5DlTnJlDM": {
+      "id": "Nz5DlTnJlDM",
+      "title": "Urban sprawl: Pushing our cities to their limits",
+      "publisher": "OECD",
+      "watchUrl": "https://www.youtube.com/watch?v=Nz5DlTnJlDM",
+      "verification": "Web-indexed YouTube watch result; publisher and description checked 2026-12-21",
+      "sourceType": "Institutional",
+      "thumbnailUrl": "https://i.ytimg.com/vi/Nz5DlTnJlDM/mqdefault.jpg",
+      "reviewSource": "https://www.youtube.com/watch?v=Nz5DlTnJlDM",
+      "reviewNote": "OECD explanation of sprawl measurement and environmental implications."
     }
   },
   "entries": [
@@ -8663,10 +8755,11 @@
       "label": "ENSO and La Niña: climatic, ecological and economic effects",
       "level": "SL/HL",
       "short": "dzat16LMtQk",
-      "long": "Kt33_Xtj3aM",
+      "long": "LhNkUE96L9A",
       "pairGroup": "g-b-1",
       "context": "ocean currents climate ocean",
       "additional": [
+        "Kt33_Xtj3aM",
         "_Tuou_QcgxI",
         "h8nF0eMXc0Q",
         "xLZoUYFxvd8",
@@ -8680,7 +8773,8 @@
       "reviewViewing": {
         "_Tuou_QcgxI": "ENSO: trace ocean–atmosphere feedback.",
         "dzat16LMtQk": "Compare warm and cool ENSO phases and their Australian climate effects.",
-        "fAvk4RXrW_E": "Explain La Niña rainfall shifts and atmospheric teleconnections."
+        "fAvk4RXrW_E": "Explain La Niña rainfall shifts and atmospheric teleconnections.",
+        "LhNkUE96L9A": "NOAA research discussion of ENSO monitoring, prediction and impacts for decision-making."
       }
     },
     {
@@ -10334,9 +10428,15 @@
       "pairGroup": "g-g-2",
       "context": "urbanization megacities growing cities",
       "additional": [
+        "Nz5DlTnJlDM",
+        "9BgBqe1d_-A",
         "0ULzxD3w_c8"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "9BgBqe1d_-A": "UN Habitat example of suburban sprawl impacts and compact city intervention; original curriculum-specific short retained.",
+        "Nz5DlTnJlDM": "OECD explains how sprawl is measured and its environmental impacts."
+      }
     },
     {
       "id": "g-g-2-s3",
@@ -11789,13 +11889,17 @@
       "label": "Values surveys",
       "level": "SL/HL",
       "short": "-jju7gD2XYE",
-      "long": "gq9sg397ee8",
+      "long": "DMDYYH2b_Fk",
       "pairGroup": "1.1.5-8",
       "context": "environmental ethics conservation community perspectives",
       "additional": [
+        "gq9sg397ee8",
         "LP8ox5XWqAA"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "DMDYYH2b_Fk": "Official IPBES assessment discussion on values and valuation; supplement the syllabus-specific EVS explanation, especially for surveys."
+      }
     },
     {
       "id": "ess-1-1-6",
@@ -11806,14 +11910,18 @@
       "label": "Cultural worldviews",
       "level": "SL/HL",
       "short": "-jju7gD2XYE",
-      "long": "gq9sg397ee8",
+      "long": "DMDYYH2b_Fk",
       "pairGroup": "1.1.5-8",
       "context": "environmental ethics conservation community perspectives",
       "additional": [
+        "gq9sg397ee8",
         "X9wyLFhPCdI",
         "j1_qvXkwxAg"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "DMDYYH2b_Fk": "Official IPBES assessment discussion on values and valuation; supplement the syllabus-specific EVS explanation, especially for surveys."
+      }
     },
     {
       "id": "ess-1-1-7",
@@ -11824,13 +11932,17 @@
       "label": "EVS inputs and outputs",
       "level": "SL/HL",
       "short": "54U37qPbsxE",
-      "long": "gq9sg397ee8",
+      "long": "DMDYYH2b_Fk",
       "pairGroup": "1.1.5-8",
       "context": "environmental ethics conservation community perspectives",
       "additional": [
+        "gq9sg397ee8",
         "-jju7gD2XYE"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "DMDYYH2b_Fk": "Official IPBES assessment discussion on values and valuation; supplement the syllabus-specific EVS explanation, especially for surveys."
+      }
     },
     {
       "id": "ess-1-1-8",
@@ -11841,13 +11953,17 @@
       "label": "Environmental worldview categories",
       "level": "SL/HL",
       "short": "-jju7gD2XYE",
-      "long": "gq9sg397ee8",
+      "long": "DMDYYH2b_Fk",
       "pairGroup": "1.1.5-8",
       "context": "environmental ethics conservation community perspectives",
       "additional": [
+        "gq9sg397ee8",
         "IhXHSYejsr4"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "DMDYYH2b_Fk": "Official IPBES assessment discussion on values and valuation; supplement the syllabus-specific EVS explanation, especially for surveys."
+      }
     },
     {
       "id": "ess-1-1-9",
@@ -12449,10 +12565,16 @@
       "label": "Sustainability indicators",
       "level": "SL/HL",
       "short": "elPdTts3La4",
-      "long": "-9iu8TW05TY",
+      "long": "iTiUxA7N47U",
       "pairGroup": "1.3.12-16",
       "context": "ecological footprint consumption global resources",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "additional": [
+        "-9iu8TW05TY"
+      ],
+      "reviewViewing": {
+        "iTiUxA7N47U": "Research webinar: national footprint, biocapacity and methodology; use chapters 4–24 minutes and per-capita discussion."
+      }
     },
     {
       "id": "ess-1-3-13",
@@ -12463,13 +12585,17 @@
       "label": "Ecological demand",
       "level": "SL/HL",
       "short": "v3TXe8JBE3g",
-      "long": "-9iu8TW05TY",
+      "long": "iTiUxA7N47U",
       "pairGroup": "1.3.12-16",
       "context": "ecological footprint consumption global resources",
       "additional": [
+        "-9iu8TW05TY",
         "w_QyQt25oQM"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "iTiUxA7N47U": "Research webinar: national footprint, biocapacity and methodology; use chapters 4–24 minutes and per-capita discussion."
+      }
     },
     {
       "id": "ess-1-3-14",
@@ -12484,9 +12610,13 @@
       "pairGroup": "1.3.12-16",
       "context": "ecological footprint consumption global resources",
       "additional": [
+        "iTiUxA7N47U",
         "bnaw7OD7A4c"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "iTiUxA7N47U": "Footprint accounting includes carbon uptake alongside other land-use components; not a substitute for greenhouse gas inventory accounting."
+      }
     },
     {
       "id": "ess-1-3-15",
@@ -12497,13 +12627,17 @@
       "label": "Biocapacity",
       "level": "SL/HL",
       "short": "v3TXe8JBE3g",
-      "long": "-9iu8TW05TY",
+      "long": "iTiUxA7N47U",
       "pairGroup": "1.3.12-16",
       "context": "ecological footprint consumption global resources",
       "additional": [
+        "-9iu8TW05TY",
         "3bNi2_zfvYU"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "iTiUxA7N47U": "Research webinar: national footprint, biocapacity and methodology; use chapters 4–24 minutes and per-capita discussion."
+      }
     },
     {
       "id": "ess-1-3-16",
@@ -15162,11 +15296,12 @@
       "label": "Conservation rationales",
       "level": "SL/HL",
       "short": "e_m4UnURj2E",
-      "long": "DT4jyC1wvvM",
+      "long": "f3PrZ3P4gkY",
       "pairGroup": "3.3.1-6",
       "context": "conservation endangered species protected areas",
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "additional": [
+        "DT4jyC1wvvM",
         "2DsnWcWeyoI"
       ],
       "reviewFocus": {
@@ -15174,7 +15309,8 @@
       },
       "reviewRound": "2026-12-21 · fourth review",
       "reviewViewing": {
-        "2DsnWcWeyoI": "Fungal diversity, nutrient cycling and the role of fungi in conservation."
+        "2DsnWcWeyoI": "Fungal diversity, nutrient cycling and the role of fungi in conservation.",
+        "f3PrZ3P4gkY": "Kew field documentary illustrates seed collecting, ex situ storage and conservation partnerships."
       }
     },
     {
@@ -15185,20 +15321,22 @@
       "code": "3.3.2",
       "label": "Ex situ and in situ",
       "level": "SL/HL",
-      "short": "e_m4UnURj2E",
-      "long": "DT4jyC1wvvM",
+      "short": "WXfcMNDKoLk",
+      "long": "f3PrZ3P4gkY",
       "pairGroup": "3.3.1-6",
       "context": "conservation endangered species protected areas",
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "additional": [
-        "WXfcMNDKoLk"
+        "e_m4UnURj2E",
+        "DT4jyC1wvvM"
       ],
       "reviewFocus": {
         "additional": "Kew seed-bank case demonstrates ex situ conservation."
       },
       "reviewRound": "2026-12-21 · fourth review",
       "reviewViewing": {
-        "WXfcMNDKoLk": "Kew seed-bank case demonstrates ex situ conservation."
+        "WXfcMNDKoLk": "Kew official seed bank explanation; original in situ versus ex situ overview retained.",
+        "f3PrZ3P4gkY": "Kew field documentary illustrates seed collecting, ex situ storage and conservation partnerships."
       }
     },
     {
@@ -15210,11 +15348,12 @@
       "label": "Combined approaches",
       "level": "SL/HL",
       "short": "e_m4UnURj2E",
-      "long": "DT4jyC1wvvM",
+      "long": "f3PrZ3P4gkY",
       "pairGroup": "3.3.1-6",
       "context": "conservation endangered species protected areas",
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "additional": [
+        "DT4jyC1wvvM",
         "WXfcMNDKoLk"
       ],
       "reviewFocus": {
@@ -15222,7 +15361,8 @@
       },
       "reviewRound": "2026-12-21 · fourth review",
       "reviewViewing": {
-        "WXfcMNDKoLk": "Kew seed-bank case demonstrates ex situ conservation."
+        "WXfcMNDKoLk": "Kew seed-bank case demonstrates ex situ conservation.",
+        "f3PrZ3P4gkY": "Kew field documentary illustrates seed collecting, ex situ storage and conservation partnerships."
       }
     },
     {
@@ -16052,7 +16192,13 @@
       "long": "Jmi4MGmKpn4",
       "pairGroup": "4.3.1-6",
       "context": "overfishing fisheries collapse",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "additional": [
+        "EAN-VRvD8_k"
+      ],
+      "reviewViewing": {
+        "EAN-VRvD8_k": "Compare aquaculture with capture fisheries and stock management; not an MSY calculation tutorial."
+      }
     },
     {
       "id": "ess-4-3-2",
@@ -16066,7 +16212,13 @@
       "long": "Jmi4MGmKpn4",
       "pairGroup": "4.3.1-6",
       "context": "overfishing fisheries collapse",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "additional": [
+        "EAN-VRvD8_k"
+      ],
+      "reviewViewing": {
+        "EAN-VRvD8_k": "Compare aquaculture with capture fisheries and stock management; not an MSY calculation tutorial."
+      }
     },
     {
       "id": "ess-4-3-3",
@@ -16154,9 +16306,13 @@
       "pairGroup": "4.3.1-6",
       "context": "overfishing fisheries collapse",
       "additional": [
+        "EAN-VRvD8_k",
         "kcH82v7mQqQ"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "EAN-VRvD8_k": "Compare aquaculture with capture fisheries and stock management; not an MSY calculation tutorial."
+      }
     },
     {
       "id": "ess-4-3-7",
@@ -18520,10 +18676,16 @@
       "label": "Resource security",
       "level": "SL/HL",
       "short": "QyeBG8gJnis",
-      "long": "yNB0qxy5FUU",
+      "long": "mmmdEK8lHGQ",
       "pairGroup": "7.1.10-13",
       "context": "global resource security sustainability",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "additional": [
+        "yNB0qxy5FUU"
+      ],
+      "reviewViewing": {
+        "mmmdEK8lHGQ": "IEA critical minerals outlook: evaluate supply risk, diversification, policy and technology; distinction between current observations and projections."
+      }
     },
     {
       "id": "ess-7-1-11",
@@ -18534,10 +18696,16 @@
       "label": "Resource choices",
       "level": "SL/HL",
       "short": "QyeBG8gJnis",
-      "long": "yNB0qxy5FUU",
+      "long": "mmmdEK8lHGQ",
       "pairGroup": "7.1.10-13",
       "context": "global resource security sustainability",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "additional": [
+        "yNB0qxy5FUU"
+      ],
+      "reviewViewing": {
+        "mmmdEK8lHGQ": "IEA critical minerals outlook: evaluate supply risk, diversification, policy and technology; distinction between current observations and projections."
+      }
     },
     {
       "id": "ess-7-1-12",
@@ -18548,10 +18716,16 @@
       "label": "Resource interventions",
       "level": "HL",
       "short": "QyeBG8gJnis",
-      "long": "yNB0qxy5FUU",
+      "long": "mmmdEK8lHGQ",
       "pairGroup": "7.1.10-13",
       "context": "global resource security sustainability",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "additional": [
+        "yNB0qxy5FUU"
+      ],
+      "reviewViewing": {
+        "mmmdEK8lHGQ": "IEA critical minerals outlook: evaluate supply risk, diversification, policy and technology; distinction between current observations and projections."
+      }
     },
     {
       "id": "ess-7-1-13",
@@ -18562,10 +18736,16 @@
       "label": "SDG cooperation",
       "level": "HL",
       "short": "QyeBG8gJnis",
-      "long": "yNB0qxy5FUU",
+      "long": "mmmdEK8lHGQ",
       "pairGroup": "7.1.10-13",
       "context": "global resource security sustainability",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "additional": [
+        "yNB0qxy5FUU"
+      ],
+      "reviewViewing": {
+        "mmmdEK8lHGQ": "IEA critical minerals outlook: evaluate supply risk, diversification, policy and technology; distinction between current observations and projections."
+      }
     },
     {
       "id": "ess-7-1-14",
@@ -19420,10 +19600,16 @@
       "pairGroup": "8.2.1-7",
       "context": "urbanisation megacities urban expansion",
       "additional": [
+        "Nz5DlTnJlDM",
+        "9BgBqe1d_-A",
         "0ULzxD3w_c8",
         "7ACJ9vpBf7g"
       ],
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "reviewViewing": {
+        "9BgBqe1d_-A": "UN Habitat example of suburban sprawl impacts and compact city intervention; original curriculum-specific short retained.",
+        "Nz5DlTnJlDM": "OECD explains how sprawl is measured and its environmental impacts."
+      }
     },
     {
       "id": "ess-8-2-7",
@@ -19571,10 +19757,11 @@
       "label": "Urban emission sources",
       "level": "SL/HL",
       "short": "dNfa-3tNoio",
-      "long": "oPgugg5-TRA",
+      "long": "704jT5gm9xs",
       "pairGroup": "8.3.1-4",
       "context": "urban air pollution health",
       "additional": [
+        "oPgugg5-TRA",
         "kxoXqjXzmdk",
         "3IjuzTchQgQ",
         "lWs9ARjaE2c"
@@ -19586,7 +19773,8 @@
       "reviewRound": "2026-12-21 · fourth review",
       "reviewViewing": {
         "lWs9ARjaE2c": "Historical Delhi case: particulate pollution and traffic policies.",
-        "kxoXqjXzmdk": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson."
+        "kxoXqjXzmdk": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson.",
+        "704jT5gm9xs": "UNEP panel on urban pollution and health interventions; retain Delhi documentary and primary pollutant-specific explanation."
       }
     },
     {
@@ -19598,10 +19786,11 @@
       "label": "Primary pollutants",
       "level": "SL/HL",
       "short": "yGptoO64r3M",
-      "long": "oPgugg5-TRA",
+      "long": "704jT5gm9xs",
       "pairGroup": "8.3.1-4",
       "context": "urban air pollution health",
       "additional": [
+        "oPgugg5-TRA",
         "kxoXqjXzmdk",
         "KY6khpAfnww",
         "lWs9ARjaE2c"
@@ -19613,7 +19802,8 @@
       "reviewRound": "2026-12-21 · fourth review",
       "reviewViewing": {
         "lWs9ARjaE2c": "Historical Delhi case: particulate pollution and traffic policies.",
-        "kxoXqjXzmdk": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson."
+        "kxoXqjXzmdk": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson.",
+        "704jT5gm9xs": "UNEP panel on urban pollution and health interventions; retain Delhi documentary and primary pollutant-specific explanation."
       }
     },
     {
@@ -19625,15 +19815,17 @@
       "label": "Combustion pollution",
       "level": "SL/HL",
       "short": "e6rglsLy1Ys",
-      "long": "oPgugg5-TRA",
+      "long": "704jT5gm9xs",
       "pairGroup": "8.3.1-4",
       "context": "urban air pollution health",
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "additional": [
+        "oPgugg5-TRA",
         "kxoXqjXzmdk"
       ],
       "reviewViewing": {
-        "kxoXqjXzmdk": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson."
+        "kxoXqjXzmdk": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson.",
+        "704jT5gm9xs": "UNEP panel on urban pollution and health interventions; retain Delhi documentary and primary pollutant-specific explanation."
       }
     },
     {
@@ -19645,11 +19837,12 @@
       "label": "Air-quality interventions",
       "level": "SL/HL",
       "short": "e6rglsLy1Ys",
-      "long": "oPgugg5-TRA",
+      "long": "704jT5gm9xs",
       "pairGroup": "8.3.1-4",
       "context": "urban air pollution health",
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "additional": [
+        "oPgugg5-TRA",
         "kxoXqjXzmdk",
         "lWs9ARjaE2c"
       ],
@@ -19659,7 +19852,8 @@
       "reviewRound": "2026-12-21 · fourth review",
       "reviewViewing": {
         "lWs9ARjaE2c": "Historical Delhi case: particulate pollution and traffic policies.",
-        "kxoXqjXzmdk": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson."
+        "kxoXqjXzmdk": "DW News case: explain health inequalities and Delhi pollution; not a full chemistry lesson.",
+        "704jT5gm9xs": "UNEP panel on urban pollution and health interventions; retain Delhi documentary and primary pollutant-specific explanation."
       }
     },
     {
@@ -20597,12 +20791,12 @@
     "geography": {
       "points": 174,
       "any_institutional_media": 174,
-      "primary_institutional_media": 220
+      "primary_institutional_media": 223
     },
     "ess": {
       "points": 481,
       "any_institutional_media": 481,
-      "primary_institutional_media": 602
+      "primary_institutional_media": 622
     }
   }
 }
