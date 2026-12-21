@@ -4,6 +4,11 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Visual case inquiry and photographic comparisons v4.4.0 · 21 December 2026
+- 53 case studies gain a second real photograph or genuine satellite observation, case-specific interpretation prompts, image enlargement and accessible keyboard controls.
+- Case-study gallery view and filters for comparison pairs or satellite observations; downloadable four-stage visual inquiry notes with no sign-in.
+- [Release notes](STUDENT_LEARNING_V440_CHANGELOG.md).
+
 ## Authentic case-study photographs v4.3.0 · 21 December 2026
 - All 134 curated case records have a source-reviewed real photograph or genuine satellite observation, with attribution, caption and original image link.
 - Matching images also appear in case comparison, visual investigation, Geography case revision and digital textbook views.
