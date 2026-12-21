@@ -4,6 +4,10 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Maintenance v4.4.2 · 21 December 2026
+- Align Geography independent-study regression coverage with the current grouped sidebar and More resources control.
+- [Release notes](STUDENT_LEARNING_V442_CHANGELOG.md).
+
 ## Maintenance v4.4.1 · 21 December 2026
 - Keep independent study tabs in sync with fragment navigation; update case browser test for explicit Explore case control.
 - [Release notes](STUDENT_LEARNING_V441_CHANGELOG.md).
