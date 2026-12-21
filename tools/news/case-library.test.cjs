@@ -55,8 +55,8 @@ test("every individual case has an exact unmarked question route for every mappe
 test("extended case dossiers and news briefs preserve original evidence and resolve real case connections",()=>{
  const R=require("./research.js"),topics=require("./topics.json"),news=require("./curated-news.json").articles,byId=new Map(M.records.map(r=>[r.id,r]));
  const briefs=news.filter(a=>a.brief);
- assert.equal(briefs.length,16);
- assert.equal(M.records.filter(r=>r.depth).length,13);
+ assert.equal(briefs.length,22);
+ assert.equal(M.records.filter(r=>r.depth).length,18);
  assert.equal(new Set(news.map(a=>a.url)).size,news.length);
  for(const a of briefs){assert.ok(R.safe(a,topics),a.url);assert.equal(R.sourceKind(a.source),"evidence");assert.equal(R.access(a.source),"preferred");for(const key of ["evidence","process","perspectives","limitation","question"])assert.ok(a.brief[key].length>=35,key);for(const id of a.brief.caseIds){assert.ok(byId.get(id)?.comparison,id);assert.ok(a.brief.cases.find(c=>c.id===id)?.title,id)}}
  for(const r of M.records.filter(r=>r.depth)){const d=r.depth;for(const key of ["analysis","responses","evaluation","question","currentContext"])assert.ok(d[key].length>=35,key);assert.ok(briefs.some(a=>a.url===d.source&&a.date===d.sourceDate));for(const id of d.compare)assert.ok(byId.has(id),id)}

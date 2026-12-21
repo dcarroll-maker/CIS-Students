@@ -1,0 +1,5 @@
+"use strict";(function(g){
+function matchCases(point,records){return records.filter(x=>x.topics.includes(point.topic)).map(record=>{const ep=record.essPoints?.find(x=>x.id===point.id),gp=record.geoStatements?.find(x=>x.id===point.id),note=ep?.application||record.geoPointApplications?.[point.id];const exact=point.subject==="ess"?ep:gp;const strand=point.subject==="ess"?record.essStrands:record.geoStrands;const rank=exact?0:strand?.some(x=>x.id===point.strand)?1:2;return {record,rank,note,scope:["Exact syllabus point","Related subtopic","Wider topic context"][rank]}}).sort((a,b)=>a.rank-b.rank||Number(!!b.note)-Number(!!a.note)).slice(0,3)}
+function matchNews(point,matches,articles){const ids=new Set(matches.map(x=>x.record.id));return (articles||[]).filter(a=>a.brief&&a.topics.includes(point.topic)).sort((a,b)=>Number(b.brief.caseIds.some(x=>ids.has(x)))-Number(a.brief.caseIds.some(x=>ids.has(x)))||b.date.localeCompare(a.date)).slice(0,2)}
+const api={matchCases,matchNews};if(typeof module!=="undefined"&&module.exports)module.exports=api;else g.CISLearningPathways=api;
+})(typeof globalThis!=="undefined"?globalThis:this);

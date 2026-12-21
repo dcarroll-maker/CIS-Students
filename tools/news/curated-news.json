@@ -2687,6 +2687,326 @@
           }
         ]
       }
+    },
+    {
+      "source": "Hong Kong Government",
+      "date": "2026-12-11",
+      "title": "Draft Sharp Island Marine Park map opens for public inspection",
+      "place": "Sharp Island, Hong Kong, China",
+      "url": "https://www.info.gov.hk/gia/general/202612/11/P2026121000549.htm",
+      "topics": [
+        "e-3",
+        "e-4",
+        "e-law",
+        "g-b",
+        "g-e"
+      ],
+      "summary": "The draft covers about 65 hectares east and west of Sharp Island with a 60-day public inspection period.",
+      "keywords": [
+        "draft",
+        "sharp",
+        "island",
+        "marine",
+        "park",
+        "map",
+        "opens",
+        "for",
+        "public",
+        "inspection"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "The draft covers about 65 hectares east and west of Sharp Island with a 60-day public inspection period.",
+        "process": "Protected-area zoning can reduce anchoring and other habitat disturbance if rules are enforced.",
+        "perspectives": "Divers and local businesses depend on access; conservation managers seek reef protection; boat operators may face changed routes.",
+        "limitation": "The proposed map and consultation are policy steps, not completed designation or measured ecological recovery.",
+        "question": "Evaluate how marine zoning could reconcile recreation and coral protection.",
+        "caseIds": [
+          "gbr-zoning-outcomes",
+          "mai-po-ramsar"
+        ],
+        "cases": [
+          {
+            "id": "gbr-zoning-outcomes",
+            "title": "Great Barrier Reef zoning and measured fish outcomes",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "mai-po-ramsar",
+            "title": "Mai Po and Inner Deep Bay Ramsar designation",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "Hong Kong Government",
+      "date": "2026-12-12",
+      "title": "Hong Kong Reef Check reports on 36 survey sites",
+      "place": "Eastern waters, Hong Kong, China",
+      "url": "https://www.info.gov.hk/gia/general/202612/12/P2026121100276.htm",
+      "topics": [
+        "e-2",
+        "e-3",
+        "e-4",
+        "g-b"
+      ],
+      "summary": "The 2026 Reef Check surveyed 36 locations, including 10 in marine parks.",
+      "keywords": [
+        "hong",
+        "kong",
+        "reef",
+        "check",
+        "reports",
+        "on",
+        "36",
+        "survey",
+        "sites"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "The 2026 Reef Check surveyed 36 locations, including 10 in marine parks.",
+        "process": "Repeated coral surveys help establish trends in cover and detect disturbance; sampling design matters.",
+        "perspectives": "Volunteer divers, scientists, marine park managers and recreation operators have different monitoring and management responsibilities.",
+        "limitation": "Selected coral sites do not constitute a random sample of all Hong Kong seabed; survey comparisons require consistent methods.",
+        "question": "Explain how repeated monitoring could evaluate marine park effectiveness.",
+        "caseIds": [
+          "gbr-coral-cover-2025",
+          "gbr-zoning-outcomes"
+        ],
+        "cases": [
+          {
+            "id": "gbr-coral-cover-2025",
+            "title": "Great Barrier Reef: coral cover after mass bleaching",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "gbr-zoning-outcomes",
+            "title": "Great Barrier Reef zoning and measured fish outcomes",
+            "subjects": [
+              "geography"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "Hong Kong Government",
+      "date": "2026-12-16",
+      "title": "Kai Tak elevated transit contract announced",
+      "place": "Kai Tak, Hong Kong, China",
+      "url": "https://www.info.gov.hk/gia/general/202612/16/P2026121600563.htm",
+      "topics": [
+        "e-8",
+        "e-7",
+        "g-g",
+        "g-pop"
+      ],
+      "summary": "The planned system is about 3.5 km with six elevated stations; contract value about HK$3.3 billion and expected completion in 2031.",
+      "keywords": [
+        "kai",
+        "tak",
+        "elevated",
+        "transit",
+        "contract",
+        "announced"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "The planned system is about 3.5 km with six elevated stations; contract value about HK$3.3 billion and expected completion in 2031.",
+        "process": "Transit can integrate housing and employment with other public transport; accessibility depends on route, frequency and transfers.",
+        "perspectives": "Residents may gain access; construction affects nearby businesses; public investment competes with other services.",
+        "limitation": "Length, stations and contract cost are planned inputs, not evidence of ridership, mode shift or emissions reduction.",
+        "question": "Evaluate whether an elevated transit corridor can improve urban sustainability.",
+        "caseIds": [
+          "hk-rail-growth-2026",
+          "curitiba-brt"
+        ],
+        "cases": [
+          {
+            "id": "hk-rail-growth-2026",
+            "title": "Hong Kong rail infrastructure growth",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "curitiba-brt",
+            "title": "Curitiba: bus rapid transit and spatial accessibility",
+            "subjects": [
+              "geography"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "NASA Earth Observatory",
+      "date": "2026-12-11",
+      "title": "Twin cyclones rotate in opposite directions across the equator",
+      "place": "Indian Ocean · north and south of equator",
+      "url": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/?linkId=1054411160",
+      "topics": [
+        "e-6",
+        "e-2",
+        "g-b",
+        "g-climate"
+      ],
+      "summary": "NASA describes NOAA-20 VIIRS imagery acquired on 10 December showing cyclones Kaani and Bertrand on opposite sides of the equator.",
+      "keywords": [
+        "twin",
+        "cyclones",
+        "rotate",
+        "in",
+        "opposite",
+        "directions",
+        "across",
+        "the",
+        "equator"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "NASA describes NOAA-20 VIIRS imagery acquired on 10 December showing cyclones Kaani and Bertrand on opposite sides of the equator.",
+        "process": "The Coriolis effect changes sign across the equator, helping explain opposite rotation; warm ocean water and atmospheric conditions enable development.",
+        "perspectives": "Forecasters interpret satellite data; coastal communities and shipping depend on location-specific warnings.",
+        "limitation": "A single satellite image cannot quantify storm intensity trends or attribute formation to climate change.",
+        "question": "Explain the opposing rotation of the cyclones and identify evidence required to assess risk.",
+        "caseIds": [
+          "hurricane-ian-2022",
+          "enso-2022-2023"
+        ],
+        "cases": [
+          {
+            "id": "hurricane-ian-2022",
+            "title": "Hurricane Ian: coastal hazards in Florida",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "enso-2022-2023",
+            "title": "Contrasting ENSO impacts: Australia and western South America",
+            "subjects": [
+              "geography"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "WHO",
+      "date": "2026-11-30",
+      "title": "South-East Asia climate and public health risk assessment",
+      "place": "South-East Asia WHO region",
+      "url": "https://www.who.int/southeastasia/internal-publications-detail/se-phsa-elnino/",
+      "topics": [
+        "e-6",
+        "e-8",
+        "g-climate",
+        "g-f",
+        "g-risk"
+      ],
+      "summary": "WHO's regional public health risk assessment considers El Niño-related conditions across its South-East Asia Region, with around 1.8 billion people in ten member countries.",
+      "keywords": [
+        "south-east",
+        "asia",
+        "climate",
+        "and",
+        "public",
+        "health",
+        "risk",
+        "assessment"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "WHO's regional public health risk assessment considers El Niño-related conditions across its South-East Asia Region, with around 1.8 billion people in ten member countries.",
+        "process": "Climate anomalies may change heat, water availability and vector habitat; exposure and health-system capacity influence impacts.",
+        "perspectives": "Public health agencies prepare; vulnerable households face uneven exposure; local institutions need usable forecasts.",
+        "limitation": "A regional risk assessment is not observed disease incidence, and risks vary within and between countries.",
+        "question": "Assess how climate-related risk interacts with health vulnerability at different scales.",
+        "caseIds": [
+          "enso-2022-2023",
+          "malaria-2022-23"
+        ],
+        "cases": [
+          {
+            "id": "enso-2022-2023",
+            "title": "Contrasting ENSO impacts: Australia and western South America",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "malaria-2022-23",
+            "title": "Global malaria burden: historical comparison",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "World Bank",
+      "date": "2026-07-31",
+      "title": "Philippines water and sanitation investment targets resilient services",
+      "place": "Bohol, Siargao and Jolo, Philippines",
+      "url": "https://www.worldbank.org/en/news/press-release/2026/07/31/wbg-support-to-help-philippines-expand-resilient-water-and-sanitation-services",
+      "topics": [
+        "e-4",
+        "e-8",
+        "g-a",
+        "g-f",
+        "g-dev"
+      ],
+      "summary": "The project targets resilient water and sanitation services, with an estimated 8,700 jobs five years after completion and 46,500 after 25 years.",
+      "keywords": [
+        "philippines",
+        "water",
+        "and",
+        "sanitation",
+        "investment",
+        "targets",
+        "resilient",
+        "services"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "The project targets resilient water and sanitation services, with an estimated 8,700 jobs five years after completion and 46,500 after 25 years.",
+        "process": "Reliable water and sanitation can improve health and productivity; resilient infrastructure reduces exposure to shocks.",
+        "perspectives": "Households need affordable services; utilities must finance maintenance; local governments balance investment priorities.",
+        "limitation": "Employment estimates are projections, not observed outcomes; service quality, affordability and maintenance require follow-up.",
+        "question": "Evaluate the potential development benefits and limitations of resilient water investment.",
+        "caseIds": [
+          "jordan-singapore-water-security",
+          "sanitation-service-gap"
+        ],
+        "cases": [
+          {
+            "id": "jordan-singapore-water-security",
+            "title": "Contrasting water security: Jordan and Singapore",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "sanitation-service-gap",
+            "title": "Global sanitation service gap",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

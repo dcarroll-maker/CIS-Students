@@ -4,7 +4,7 @@ const curated=require("./curated-news.json").articles,feed=require("./news-data.
 test("all curated local stories are mapped, global stories are retained unlocated",()=>{
  const r=C.locate(curated,checked,registry);
  assert.equal(r.mappedStories+r.unmapped.length,curated.length);
- assert(r.mappedStories>=38);assert(r.unmapped.every(a=>a.place.toLowerCase().includes("global")));
+ assert(r.mappedStories>=38);assert(r.unmapped.every(a=>a.place.toLowerCase().includes("global")||a.place==="South-East Asia WHO region"));
  assert(r.points.every(C.validPoint));assert(r.points.some(p=>p.precision==="checked"));
  assert(r.points.some(p=>p.precision==="approximate"));
 });

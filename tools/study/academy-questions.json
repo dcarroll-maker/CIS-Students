@@ -4560,6 +4560,894 @@
       "skill": "Data interpretation",
       "difficulty": "Intermediate",
       "stimulus": "Food waste at consumer and retail stages (2022 estimates; UNEP Food Waste Index 2024, 27 March 2024) · percent of estimated mass\nHouseholds: 60\nFood service: 28\nRetail: 12\nSource: https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report\nLimitation: Rounded estimates do not measure preventable edible waste alone; production-stage losses are outside these categories."
+    },
+    {
+      "id": "v570-g-pop-worked",
+      "topic": "g-pop",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain how population can increase despite negative natural change.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Hong Kong population change and natural increase · 2021–2025; C&SD April 2026 Monthly Digest, tables 1.1–1.2, p.4\nMid-year population increased from 7,346,100 in 2022 to 7,536,100 in 2023 despite a negative natural increase rate. The published series provides separate birth, death and natural-increase rates; 2025 rates are provisional in this edition.",
+      "source": "https://www.censtatd.gov.hk/en/data/stat_report/product/B1010002/att/B10100022026MM04B0100.pdf",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Population increased by about 190,000 from 2022 to 2023 despite negative natural increase."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Net migration and adjustments can offset more deaths than births; the population balance combines births, deaths and migration."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "The figures alone cannot identify visa categories or precise migration flows; examine the separate migration statistics."
+        }
+      ],
+      "misconception": "Do not equate total population growth with natural increase.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-climate-worked",
+      "topic": "g-climate",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate evacuation as a response to tropical cyclone risk.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 3 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Bangladesh cyclone evacuation and resilience · May 2020; World Bank feature 29 June 2020\nThe World Bank reports approximately 2.4 million people moved to safety as Amphan approached Bangladesh in May 2020.",
+      "source": "https://www.worldbank.org/en/news/feature/2020/06/29/climate-finance-protects-the-vulnerable",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Around 2.4 million people moved to safety as Amphan approached Bangladesh in May 2020."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Forecasts and accessible shelters reduce exposure when warnings are acted upon; transport and local trust affect participation."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Evacuation cannot prevent crop, property or infrastructure losses; compare outcomes with similar hazards and assess who was unable to leave."
+        }
+      ],
+      "misconception": "Evacuation changes vulnerability and exposure, not cyclone magnitude.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-res-worked",
+      "topic": "g-res",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain why reducing food waste can improve resource security.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Food waste at consumer and retail stages · 2022 estimates; UNEP Food Waste Index 2024, 27 March 2024\nUNEP estimated 1.05 billion tonnes of food waste in 2022 at these stages, including inedible parts.",
+      "source": "https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "UNEP estimates 1.05 billion tonnes of food waste at consumer and retail stages in 2022."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Less waste can reduce unnecessary farmland, water, energy and transport demand; prevention may reduce household expenditure."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Inedible parts and geographic differences limit direct estimates of avoidable waste. Prevention alone does not ensure equitable access."
+        }
+      ],
+      "misconception": "Waste mass is not the same as edible food available to redistribute.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-a-worked",
+      "topic": "g-a",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain how freshwater diversion changed the Aral Sea water balance.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Aral Sea: irrigation and water-balance change · Historical USGS Earthshots account; satellite imagery 1964–2024\nUSGS describes annual precipitation below 200 mm and evaporation of about 1,000–1,200 mm, with river inflows essential to lake stability. Historical salinity was around 10 g/L before the 1960s; South Aral salinity later exceeded 100 g/L. Satellite images document spatial shrinkage.",
+      "source": "https://eros.usgs.gov/earthshots/aral-sea-kazakhstan-and-uzbekistan",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Precipitation was below 200 mm annually, while evaporation was 1,000–1,200 mm; river inputs were essential."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Diversion reduces inflow; with evaporation exceeding precipitation, storage decreases and dissolved salts concentrate."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "South Aral salinity exceeded 100 g/L, but basin sections differ; compare river discharge and seasonal balances."
+        }
+      ],
+      "misconception": "Do not describe evaporation as the only cause.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-b-worked",
+      "topic": "g-b",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate the effectiveness of marine protected areas.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 3 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Great Barrier Reef zoning and measured fish outcomes · 2004 zoning change; 2006–2024 monitoring; AIMS review\nThe 2004 rezoning increased the protected no-fishing share from under 5% to above 33%. AIMS reports that coral trout biomass during 2006–2024 averaged 81% higher in protected than fished areas.",
+      "source": "https://www.aims.gov.au/about/aims-impact/great-barrier-reef-marine-park-rezoning-20-years",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "The no-fishing protected area rose from under 5% to above 33%; coral trout biomass was on average 81% higher in protected than fished sites in 2006–2024."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Reduced removal of fish can increase survival, biomass and reproduction; enforceable spatial rules limit fishing pressure."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Habitat and disturbance may differ, and warming crosses boundaries. Pair monitoring with enforcement and climate responses."
+        }
+      ],
+      "misconception": "Protected area percentage is a policy input, not a biodiversity outcome.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-c-worked",
+      "topic": "g-c",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain how Arctic environmental change can create feedbacks and alter livelihoods.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Arctic sea ice and interconnected environmental change · 2005 and 2025 comparison; NOAA Arctic Report Card 2025\nNOAA reports that end-of-summer sea ice extent in 2025 was 28% lower than in 2005. The report also documents thaw-related effects on river chemistry and changes in tundra vegetation.",
+      "source": "https://arctic.noaa.gov/report-card/report-card-2025/executive-summary-2025/",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "NOAA reported 2025 end-of-summer sea ice extent 28% lower than in 2005."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Lower albedo increases absorption, reinforcing warming; ice changes affect access, travel and subsistence practices."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "One extent comparison does not isolate feedbacks or describe all Arctic locations; long-term local and community data are needed."
+        }
+      ],
+      "misconception": "Sea ice melt is not the same direct sea-level contribution as land-ice melt.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-d-worked",
+      "topic": "g-d",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate the influence of vulnerability on earthquake impacts.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 3 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Türkiye earthquakes and differential vulnerability · 6 February 2023; USGS and World Bank assessment 27 February 2023\nUSGS identifies a magnitude 7.8 earthquake in the sequence. A rapid World Bank assessment estimated US$34.2 billion in direct physical damage in Türkiye, with approximately 1.25 million people temporarily without homes.",
+      "source": "https://www.worldbank.org/en/news/press-release/2023/02/27/earthquake-damage-in-turkiye-estimated-to-exceed-34-billion-world-bank-disaster-assessment-report",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "The 2023 sequence included a magnitude 7.8 earthquake; direct physical damage in Türkiye was estimated at US$34.2 billion."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Building construction, enforcement, location and preparedness shape exposure and susceptibility to shaking."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Direct damage excludes some indirect economic and social losses; comparable hazard intensity and local exposure data are required."
+        }
+      ],
+      "misconception": "Magnitude is not a measure of local damage or vulnerability.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-e-worked",
+      "topic": "g-e",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Analyse",
+      "marks": 6,
+      "prompt": "Analyse the risks of dependence on one visitor market.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Hong Kong visitor growth and source-market concentration · 2024–2025; HKSAR Government release, 4 February 2026\nHong Kong received 49.9 million visitor arrivals in 2025 compared with 44.5 million in 2024; approximately 37.8 million in 2025 were from Mainland China.",
+      "source": "https://www.info.gov.hk/gia/general/202602/04/P2026020400277.htm",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Hong Kong recorded 49.9 million visitor arrivals in 2025, about 37.8 million from Mainland China."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Mainland visitors represented about 76%; market concentration can support targeted services but exposes businesses to changes in demand."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Arrivals count trips rather than unique people or spending; origin mix alone cannot establish economic dependency."
+        }
+      ],
+      "misconception": "Arrivals do not measure overnight stays or revenue.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-f-worked",
+      "topic": "g-f",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain why improved sanitation may reduce spatial inequalities in health.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Global sanitation service gap · 2015 and 2024 estimates; WHO sanitation fact sheet\nWHO reports an increase in safely managed sanitation coverage from 48% in 2015 to 58% in 2024. Basic-or-better coverage was 82% in 2024.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/sanitation",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Safely managed sanitation coverage increased from 48% in 2015 to 58% in 2024 globally."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Safe containment and treatment reduce environmental contamination and exposure; access can improve educational and economic participation."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "The 10-percentage-point global rise hides local variation; compare rural/urban access and service reliability."
+        }
+      ],
+      "misconception": "Basic access and safely managed service are different indicators.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-g-worked",
+      "topic": "g-g",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate rail expansion as a sustainable urban strategy.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 3 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Hong Kong rail infrastructure growth · 1979–2026; Transport and Logistics Bureau, November 2026\nThe November 2026 railway network overview reports about 271 km of routes. Initial passenger service began in 1979; later expansions included the 2021 Tuen Ma Line connection and 2022 East Rail cross-harbour extension.",
+      "source": "https://www.tlb.gov.hk/eng/publications/transport/publications/railwaynetworkNov2026.html",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Hong Kong's November 2026 network overview reports about 271 km of routes."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Connecting homes and jobs can reduce car dependence and support dense mixed-use development if services are affordable and frequent."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Construction impacts, accessibility gaps and electricity sources matter; audit travel-time and modal-shift outcomes."
+        }
+      ],
+      "misconception": "Network length does not establish sustainable mobility outcomes.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-power-worked",
+      "topic": "g-power",
+      "subject": "geography",
+      "level": "HL",
+      "paper": "Paper 3",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Discuss",
+      "marks": 12,
+      "prompt": "Discuss how globally concentrated electric vehicle production illustrates economic power.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 4 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Electric car production and spatial concentration · 2024 production; IEA Global EV Outlook 2025\nThe IEA reported 17.3 million electric cars produced worldwide in 2024, of which 12.4 million were produced in China.",
+      "source": "https://www.iea.org/reports/global-ev-outlook-2025/trends-in-the-electric-car-industry-3",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "China produced 12.4 of 17.3 million electric cars globally in 2024, about 72%."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Industrial scale, supplier clusters, skills and investment support concentration; governments and firms influence location and trade."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Production volume does not establish ownership, profit or control of all inputs; compare battery materials and markets."
+        }
+      ],
+      "misconception": "Manufacturing location is not identical to ownership or control.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-dev-worked",
+      "topic": "g-dev",
+      "subject": "geography",
+      "level": "HL",
+      "paper": "Paper 3",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Discuss",
+      "marks": 12,
+      "prompt": "Discuss why electricity access is necessary but insufficient for human development.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 4 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Electricity access and development gaps · 2022–2023; Tracking SDG7 2025, 25 June 2025\nThe 2025 report estimated 666 million people without electricity in 2023, 19 million fewer than in 2022. Nearly 92% of the world population had basic electricity access.",
+      "source": "https://www.worldbank.org/en/news/press-release/2025/06/25/energy-access-has-improved-yet-international-financial-support-still-needed-to-boost-progress-and-address-disparities",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "The 2025 report estimated 666 million people without electricity in 2023, 19 million fewer than in 2022."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Reliable electricity enables study, health services, communication and enterprises; unequal affordability limits benefits."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Basic access masks outages, cost and capacity. Compare service quality and outcomes beyond connection rates."
+        }
+      ],
+      "misconception": "A connection alone does not prove reliable or affordable access.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-g-risk-worked",
+      "topic": "g-risk",
+      "subject": "geography",
+      "level": "HL",
+      "paper": "Paper 3",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Discuss",
+      "marks": 12,
+      "prompt": "Discuss the relationship between global production networks and resilience.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 4 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Toyota: regional production networks and global manufacturing · Toyota calendar year 2025 production reporting\nToyota reports approximately 9.951 million vehicles produced worldwide in 2025, including 3.276 million in Japan. The overseas value is derived by subtraction, not separately reported here.",
+      "source": "https://global.toyota/en/company/profile/production-sales-figures/202512.html",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Toyota reports 9.951 million vehicles produced worldwide in 2025 and 3.276 million in Japan; around 6.675 million overseas by subtraction."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Distributed production can diversify assembly locations, reduce market distance and spread risks; shared suppliers can still transmit disruption."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Country-level volumes hide concentration of specific components. Evaluate supplier diversification and inventory trade-offs."
+        }
+      ],
+      "misconception": "Geographical spread of factories does not guarantee independent supply chains.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-1-worked",
+      "topic": "e-1",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain why a fall in landfill disposal is not sufficient evidence of sustainability.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Hong Kong municipal waste disposal trend · 2022–2024; EPD releases December 2024 and December 2025\nThe reported rate declined over these three years. Disposal to landfill is a different indicator from waste generation.",
+      "source": "https://www.info.gov.hk/gia/general/202512/22/P2025122200312.htm",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Hong Kong reports declining disposal rates over three years; disposal is not the same as generation."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "A system boundary limited to landfill excludes recycling, exports and prevention; feedback and resource flows must be examined."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Compare generation per person, recovered materials and life-cycle impacts to assess total pressure."
+        }
+      ],
+      "misconception": "A lower disposal output does not necessarily mean less consumption.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-2-worked",
+      "topic": "e-2",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain the mechanism by which methylmercury reaches elevated concentrations in predators.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Minamata Bay: methylmercury and food-web contamination · 1956 identification; causation announced 1968\nJapan's Ministry of the Environment reports that the first recognised cases were in Minamata Bay in 1956. In 1968 the government attributed the illness to consumption of seafood contaminated by methylmercury from industrial discharge.",
+      "source": "https://www.env.go.jp/en/chemi/hs/minamata2002/summary.html",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Industrial contamination at Minamata entered aquatic food webs."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Persistent methylmercury is assimilated and retained by organisms; trophic consumption transfers accumulated contaminant to predators."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Concentrations depend on exposure and species; compare measured tissue concentrations rather than assuming equal magnification."
+        }
+      ],
+      "misconception": "Energy declines between trophic levels; pollutant concentration can increase.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-3-worked",
+      "topic": "e-3",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate payments for ecosystem services as a conservation strategy.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 3 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Costa Rica: results-based forest conservation finance · 2018–2019 reductions; World Bank feature 16 November 2022\nWorld Bank reports a US$16.4 million payment associated with independently verified emission reductions, and describes protected areas and payments for environmental services. The programme includes benefit-sharing arrangements for rural and Indigenous communities.",
+      "source": "https://www.worldbank.org/en/news/feature/2022/11/16/costa-rica-s-forest-conservation-pays-off",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "World Bank reports a US$16.4 million payment associated with verified emission reductions in Costa Rica."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Payments can make forest retention financially attractive, maintaining carbon stores and habitat; institutional monitoring supports incentives."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Carbon outcomes do not guarantee species recovery or fair benefit sharing. Assess biodiversity, additionality and participant access."
+        }
+      ],
+      "misconception": "Carbon storage and biodiversity are related but not interchangeable.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-4-worked",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain why groundwater management must account for both water quantity and quality.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Sectoral freshwater demand and groundwater · UN World Water Development Report 2024, statistics page\nUNESCO describes groundwater supplying roughly a quarter of irrigation water and half of domestic freshwater withdrawals.",
+      "source": "https://www.unesco.org/reports/wwdr/en/2024/s",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "UNESCO describes groundwater supplying roughly a quarter of irrigation water and half of domestic freshwater withdrawals."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Extraction above recharge depletes storage; contaminants may persist and move through aquifers, reducing usable supply."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Regional averages hide local aquifer conditions, recharge and pumping; monitor levels and water chemistry."
+        }
+      ],
+      "misconception": "Groundwater is renewable only where recharge and quality allow sustainable use.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-5-worked",
+      "topic": "e-5",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain how irrigation in dry climates can degrade soils.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Aral Sea: irrigation and water-balance change · Historical USGS Earthshots account; satellite imagery 1964–2024\nUSGS describes annual precipitation below 200 mm and evaporation of about 1,000–1,200 mm, with river inflows essential to lake stability. Historical salinity was around 10 g/L before the 1960s; South Aral salinity later exceeded 100 g/L. Satellite images document spatial shrinkage.",
+      "source": "https://eros.usgs.gov/earthshots/aral-sea-kazakhstan-and-uzbekistan",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "In the Aral basin, annual evaporation greatly exceeded rainfall, with river inputs essential."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Irrigation water brings dissolved salts; evaporation and transpiration leave salts in root zones if drainage and leaching are inadequate."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Lake salinity is not a direct measurement of soil salinity; assess soil electrical conductivity and drainage."
+        }
+      ],
+      "misconception": "Do not infer soil salinity directly from lake salinity.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-6-worked",
+      "topic": "e-6",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the relative increase in Mauna Loa annual CO₂ between 1959 and 2025; explain one limitation.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Mauna Loa atmospheric carbon dioxide: annual record · 1959–2025; NOAA file created 5 August 2026\nNOAA GML annual record increases from 315.98 ppm in 1959 to 427.35 ppm in 2025. Measurements through April 1974 originate from Scripps. After the 2022 eruption, observations from December 2022 through 4 July 2023 were taken at Maunakea.",
+      "source": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Annual values are 315.98 ppm and 427.35 ppm respectively."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "427.35 − 315.98 = 111.37 ppm; 111.37 / 315.98 × 100 = 35.25% (approximately 35.2%)."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "One station provides a long-term atmospheric record but is not a complete global network; note the temporary observing-location change after the eruption."
+        }
+      ],
+      "misconception": "An increase of 111.37 ppm is not a 111.37% increase.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-7-worked",
+      "topic": "e-7",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate prevention versus downstream management of food waste.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 3 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Food waste at consumer and retail stages · 2022 estimates; UNEP Food Waste Index 2024, 27 March 2024\nUNEP estimated 1.05 billion tonnes of food waste in 2022 at these stages, including inedible parts.",
+      "source": "https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "UNEP estimated 1.05 billion tonnes of food waste at consumer and retail stages in 2022, including inedible parts."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Prevention avoids production, transport and disposal; composting or digestion can recover resources from unavoidable residues."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Prevention requires behaviour and supply-chain changes; downstream recovery needs collection and controls. Prioritise avoidable waste, then recover unavoidable residues."
+        }
+      ],
+      "misconception": "Not all food waste is avoidable or safe to redistribute.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-8-worked",
+      "topic": "e-8",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain how migration can affect urban resource demand despite negative natural increase.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 2 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Causal explanation",
+      "difficulty": "Standard",
+      "stimulus": "Hong Kong population change and natural increase · 2021–2025; C&SD April 2026 Monthly Digest, tables 1.1–1.2, p.4\nMid-year population increased from 7,346,100 in 2022 to 7,536,100 in 2023 despite a negative natural increase rate. The published series provides separate birth, death and natural-increase rates; 2025 rates are provisional in this edition.",
+      "source": "https://www.censtatd.gov.hk/en/data/stat_report/product/B1010002/att/B10100022026MM04B0100.pdf",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Hong Kong's mid-year population rose from 7.3461 million in 2022 to 7.5361 million in 2023 despite negative natural increase."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Net migration can increase housing, water, transport and waste demand; age and household structure affect per-person consumption."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Population totals do not establish specific consumption changes; compare service use and household size."
+        }
+      ],
+      "misconception": "Population growth alone does not determine environmental impact.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-law-worked",
+      "topic": "e-law",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate legal personhood as a tool for environmental protection.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 3 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Whanganui River: legal personhood and representation · Te Awa Tupua Act 2017, sections 12–19\nSection 14 of the Te Awa Tupua (Whanganui River Claims Settlement) Act 2017 establishes the river entity's legal personhood. The Act provides for Te Pou Tupua and outlines the effect and limits of the legal status.",
+      "source": "https://www.legislation.govt.nz/act/public/2017/7/en/latest/sections/DLM6831487/",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "New Zealand's 2017 Te Awa Tupua Act grants the river entity legal personhood and provides representation."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Recognition enables representation of river interests within legal processes, alongside cultural values and institutional responsibilities."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Legal status alone cannot ensure water quality or biodiversity; assess funding, enforcement, rights and measured outcomes."
+        }
+      ],
+      "misconception": "Personhood does not mean automatic prohibition of all human activities.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-econ-worked",
+      "topic": "e-econ",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate carbon pricing as a response to negative externalities.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 3 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Carbon pricing coverage over a decade · World Bank 2025 report, decade comparison\nThe World Bank's 2025 report describes coverage rising from 12% to 28% over the preceding decade and 80 operating pricing instruments in 2025.",
+      "source": "https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "World Bank reports emissions coverage rose from 12% to 28% over the previous decade in its 2025 report."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "A carbon price transfers part of the external environmental cost to emitters, encouraging substitution and efficiency; revenues may support households."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Coverage does not quantify price, enforcement or emissions effects. Assess distribution, leakage and credible counterfactuals."
+        }
+      ],
+      "misconception": "Carbon pricing coverage is not an emissions-reduction percentage.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
+    },
+    {
+      "id": "v570-e-eth-worked",
+      "topic": "e-eth",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS worked case practice",
+      "practiceType": "Worked response",
+      "command": "Discuss",
+      "marks": 9,
+      "prompt": "Discuss the relevance of environmental justice to sanitation provision.",
+      "practiceGuidance": "Indicative self-assessment (not an official IB markscheme): up to 3 marks each for accurate case evidence, explanation/analysis, and the final task-specific interpretation or evaluation. Compare with the annotated example and consult your teacher for formal marking.",
+      "skill": "Extended response",
+      "difficulty": "Challenge",
+      "stimulus": "Global sanitation service gap · 2015 and 2024 estimates; WHO sanitation fact sheet\nWHO reports an increase in safely managed sanitation coverage from 48% in 2015 to 58% in 2024. Basic-or-better coverage was 82% in 2024.",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/sanitation",
+      "workedResponse": [
+        {
+          "label": "Evidence and application",
+          "text": "Global safely managed sanitation was 58% in 2024, while basic-or-better coverage was 82%."
+        },
+        {
+          "label": "Analysis and mechanism",
+          "text": "Distributional justice focuses on unequal benefits and exposure; procedural justice asks who shapes investments; recognition includes marginalised groups."
+        },
+        {
+          "label": "Qualification and judgement",
+          "text": "Global totals obscure unequal affordability and service quality. Assess disaggregated access and community participation."
+        }
+      ],
+      "misconception": "Equal infrastructure expenditure is not necessarily equitable access.",
+      "selfCheck": [
+        "I used a dated fact or correct calculation.",
+        "I explained a process rather than only describing the evidence.",
+        "I addressed the command term and qualified the evidence."
+      ]
     }
   ]
 }

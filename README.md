@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.7.0 — connected learning pathways, current evidence and worked exam practice
+
+481 ESS retrieval prompts (29 individually written), existing Geography recall retained, point-aware case recommendations and sequential navigation, six institutional news briefs, five extended case dossiers and 24 annotated original exam questions across all topics. [Release notes](STUDENT_LEARNING_V570_CHANGELOG.md).
+
 ## V5.6.0 — precise case applications and repeatable external checks
 
 88 specific ESS applications across 76 understandings, nine additional Geography named-case mappings, 12 improved primary videos and five publisher corrections. A scheduled and manual public URL audit records tentative availability without deleting resources. [Release notes](STUDENT_LEARNING_V560_CHANGELOG.md).

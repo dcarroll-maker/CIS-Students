@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "5.6.0",
+  "version": "5.7.0",
   "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
@@ -1555,6 +1555,72 @@
       "sourceDate": "2026-12-14",
       "compare": [
         "mai-po-ramsar"
+      ]
+    },
+    "gbr-zoning-outcomes": {
+      "analysis": "The 2004 Great Barrier Reef zoning expansion provides a before-policy context; compare it with the proposed Sharp Island zoning and distinguish the policy area from fish biomass outcomes.",
+      "responses": "Test marine zoning with paired protected and fished locations, local stewardship and compliance monitoring.",
+      "evaluation": "Differences in habitat, fishing pressure and survey effort can confound a comparison; compare pre- and post-designation trends and equivalent species.",
+      "question": "Evaluate why the benefits of zoning in Australia cannot automatically be transferred to Hong Kong.",
+      "currentContext": "The draft covers about 65 hectares east and west of Sharp Island with a 60-day public inspection period.",
+      "source": "https://www.info.gov.hk/gia/general/202612/11/P2026121000549.htm",
+      "sourceName": "Hong Kong Government",
+      "sourceDate": "2026-12-11",
+      "compare": [
+        "mai-po-ramsar",
+        "gbr-coral-cover-2025"
+      ]
+    },
+    "gbr-coral-cover-2025": {
+      "analysis": "Compare the AIMS long-term coral series with the local Reef Check sampling framework. Coral cover is a measured indicator, not a complete measure of biodiversity or recovery.",
+      "responses": "Repeat surveys at similar depths and seasons, record heat stress and disturbance, and use site-specific protection.",
+      "evaluation": "Do not compare the count of surveyed sites with percent cover. Site selection and coral composition change interpretation.",
+      "question": "Assess which indicators are needed to judge coral ecosystem resilience across the two regions.",
+      "currentContext": "The 2026 Reef Check surveyed 36 locations, including 10 in marine parks.",
+      "source": "https://www.info.gov.hk/gia/general/202612/12/P2026121100276.htm",
+      "sourceName": "Hong Kong Government",
+      "sourceDate": "2026-12-12",
+      "compare": [
+        "gbr-zoning-outcomes"
+      ]
+    },
+    "hk-rail-growth-2026": {
+      "analysis": "Place the proposed Kai Tak line in the longer history of Hong Kong rail expansion. Compare network connectivity with neighbourhood-scale accessibility.",
+      "responses": "Assess station walkability, feeder connections, reliability and accessibility for different groups; compare with bus-based approaches.",
+      "evaluation": "A route length and contract value are inputs. Ridership, travel-time savings, affordability and modal substitution must be measured after operation.",
+      "question": "Discuss how transport investment might reduce social and environmental inequalities in Hong Kong.",
+      "currentContext": "The planned system is about 3.5 km with six elevated stations; contract value about HK$3.3 billion and expected completion in 2031.",
+      "source": "https://www.info.gov.hk/gia/general/202612/16/P2026121600563.htm",
+      "sourceName": "Hong Kong Government",
+      "sourceDate": "2026-12-16",
+      "compare": [
+        "curitiba-brt"
+      ]
+    },
+    "hurricane-ian-2022": {
+      "analysis": "Compare the physical formation of tropical cyclones in different hemispheres with the observed coastal inundation in Florida. Hazard intensity and societal vulnerability are distinct.",
+      "responses": "Use track, rainfall and surge modelling with evacuation planning, land-use controls and accessible warnings.",
+      "evaluation": "One satellite image illustrates circulation but cannot estimate surge, historical frequency or climate attribution.",
+      "question": "Explain why similar cyclone processes may produce very different human impacts.",
+      "currentContext": "NASA describes NOAA-20 VIIRS imagery acquired on 10 December showing cyclones Kaani and Bertrand on opposite sides of the equator.",
+      "source": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/?linkId=1054411160",
+      "sourceName": "NASA Earth Observatory",
+      "sourceDate": "2026-12-11",
+      "compare": [
+        "enso-2022-2023"
+      ]
+    },
+    "sanitation-service-gap": {
+      "analysis": "Link the 2015–2024 worldwide sanitation coverage trend to targeted investment in Philippine islands. National and global aggregates can hide remote communities.",
+      "responses": "Assess service reliability, affordability, treatment quality and access for low-income households before and after investment.",
+      "evaluation": "Future job estimates do not establish achieved access; compare actual household coverage, quality and service interruptions.",
+      "question": "Evaluate how water and sanitation investment could narrow spatial inequalities.",
+      "currentContext": "The project targets resilient water and sanitation services, with an estimated 8,700 jobs five years after completion and 46,500 after 25 years.",
+      "source": "https://www.worldbank.org/en/news/press-release/2026/07/31/wbg-support-to-help-philippines-expand-resilient-water-and-sanitation-services",
+      "sourceName": "World Bank",
+      "sourceDate": "2026-07-31",
+      "compare": [
+        "jordan-singapore-water-security"
       ]
     }
   },
