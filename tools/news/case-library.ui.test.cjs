@@ -65,3 +65,5 @@ test("coverage audit exposes exact statements and transparent supplementary sour
  assert.match(ids.curAuditBody.textContent,/Columbia Glacier, Alaska/);
  assert.ok(descendants(ids.curAuditBody,x=>x.tagName==="img"&&String(x.src).includes("assets.science.nasa.gov")).length===2);
 });
+
+test("original model answer and recall are available for both subjects, with a working alternative official source",async()=>{for(const subject of ["ess","geography"]){const ids=await setup("subject="+subject+"&case=london-ulez-2024"),panel=ids["curated-case"];assert.match(panel.textContent,/Reveal recall answers/);assert.match(panel.textContent,/Reveal original model response/);assert.match(panel.textContent,/Argument and evidence/);assert.match(panel.textContent,/Justified conclusion/);assert.ok(descendants(panel,x=>x.tagName==="a"&&x.textContent==="Alternative official ULEZ results PDF").some(x=>x.href.includes("london.gov.uk")));}});

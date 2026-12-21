@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "5.4.0",
+  "version": "5.5.0",
   "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
@@ -3115,6 +3115,490 @@
       "question": "Evaluate the role of cybersecurity governance in facilitating resilient global digital flows.",
       "limit": "The index measures national commitments rather than incident rates, individual privacy or all digital travel and passport controls.",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "relative-sea-level",
+      "title": "Relative sea level: uplift, subsidence and global rise",
+      "publisher": "NOAA",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.tidesandcurrents.noaa.gov/trends-and-extremes/",
+      "statements": [
+        "g-b-2-s3"
+      ],
+      "strands": [
+        "e-6-2"
+      ],
+      "cases": [
+        "sand-motor-delfland",
+        "medmerry-realignment"
+      ],
+      "activity": "Select two tide gauges with contrasting trends and compare with global sea-level change. Draw a diagram of a rising land surface versus an expanding ocean; infer what a former shoreline above present sea level might indicate.",
+      "question": "Explain why isostatic rebound and eustatic change can produce different relative sea-level histories.",
+      "limit": "Modern gauge records do not directly date raised beaches, fjords or relict cliffs.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "offshore-energy",
+      "title": "Offshore extraction and economic geography",
+      "publisher": "US Energy Information Administration",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.eia.gov/energyexplained/oil-and-petroleum-products/offshore-oil-and-gas-in-depth.php",
+      "statements": [
+        "g-b-4-s1"
+      ],
+      "strands": [],
+      "cases": [
+        "south-china-sea-arbitration",
+        "suez-disruption"
+      ],
+      "activity": "Use the offshore oil and gas field map to identify a continental shelf cluster; relate depth, access, infrastructure and production costs. Consider contested exclusive economic zones.",
+      "question": "Assess the opportunities and environmental costs of exploiting ocean resources.",
+      "limit": "US oil and gas examples do not quantify deep-sea mineral reserves or prove ownership of contested waters.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "marine-pollution-pathways",
+      "title": "Plastic pollution pathways",
+      "publisher": "NOAA Marine Debris Program",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://marinedebris.noaa.gov/what-marine-debris/plastic",
+      "statements": [
+        "g-b-4-s3"
+      ],
+      "strands": [
+        "e-4-4",
+        "e-7-3"
+      ],
+      "cases": [
+        "rwanda-plastics-law",
+        "minamata-mercury"
+      ],
+      "activity": "Create a source–pathway–receptor diagram for lost fishing gear and land-based packaging; compare persistent plastic with mercury bioaccumulation in the named case.",
+      "question": "Evaluate preventing pollutant release versus removing it after it reaches the sea.",
+      "limit": "The plastic resource does not measure petroleum spills or radioactive releases.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "extreme-region-distribution",
+      "title": "Contrasting extreme environments",
+      "publisher": "NOAA Arctic Report Card",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://arctic.noaa.gov/report-card/report-card-2025/executive-summary-2025/",
+      "statements": [
+        "g-c-1-s1"
+      ],
+      "strands": [],
+      "cases": [
+        "arctic-change-2025",
+        "death-valley",
+        "diavik-mining-2026"
+      ],
+      "activity": "On a world relief map locate the Arctic Circle, Canadian shield mine and Death Valley; add the Himalayas and Sahara as independent examples. Compare latitude, elevation, continentality and rainfall.",
+      "question": "Explain why cold and dry extremes are spatially uneven.",
+      "limit": "The report is Arctic-specific; use an atlas for complete global distribution and periglacial boundaries.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "disaster-risk-trends",
+      "title": "Disaster risk, exposure and preparedness",
+      "publisher": "UNDRR",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.undrr.org/news/sendai-framework-data-shows-both-progress-and-persistent-gaps-reducing-disaster-risk",
+      "statements": [
+        "g-d-2-s3",
+        "g-d-2-s4",
+        "g-d-4-s1",
+        "g-d-4-s2"
+      ],
+      "strands": [],
+      "cases": [
+        "turkiye-earthquakes-2023",
+        "noto-2024",
+        "tonga-damage-recovery",
+        "bangladesh-evacuation-amphan"
+      ],
+      "activity": "Compare mortality rates and preparedness indicators from the Sendai monitoring summary. For two case locations, construct an exposure–vulnerability–capacity table distinguishing isolation, building standards, warning time and recovery access. Evaluate zoning, insurance and monitoring in a hypothetical plan.",
+      "question": "Explain why comparable hazards can generate different losses; evaluate a mix of risk-reduction strategies.",
+      "limit": "Reported losses depend on definitions and reporting; the monitoring summary cannot isolate timing or prove effectiveness of each intervention.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "leisure-access",
+      "title": "Leisure purpose, classification and access",
+      "publisher": "Sport England",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.sportengland.org/news-and-inspiration/england-getting-more-active-not-everyone-benefiting",
+      "statements": [
+        "g-e-1-s1",
+        "g-e-1-s2",
+        "g-e-2-s2"
+      ],
+      "strands": [],
+      "cases": [
+        "england-active-lives",
+        "premier-league-geography",
+        "glastonbury-rural-festival"
+      ],
+      "activity": "Classify daily walking, a stadium match and a music festival by purpose, frequency, participation and catchment scale. Sketch a distance-decay curve and compare local participation with a destination event. Identify access barriers.",
+      "question": "Explain how income, mobility, age and available time shape leisure choices and sphere of influence.",
+      "limit": "The national survey measures activity and does not provide visitor origin distances; the distance-decay curve is a hypothesis.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "tourism-market-change",
+      "title": "Changing global tourism markets",
+      "publisher": "UN Tourism",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.untourism.int/tourism-data/un-tourism-tourism-dashboard",
+      "statements": [
+        "g-e-3-s2",
+        "g-e-4-s3"
+      ],
+      "strands": [],
+      "cases": [
+        "hk-tourism-2025-mix",
+        "venice-access-fee-2026",
+        "svalbard-tourism",
+        "india-diaspora"
+      ],
+      "activity": "Compare visitor arrivals, seasonality and receipts at two destinations; propose how international hotel chains, social-media exposure and diaspora links might shape demand. Separate security shocks from long-term trends.",
+      "question": "Assess how globalisation changes tourism destinations and their dependence on visitor flows.",
+      "limit": "Aggregate arrival statistics do not identify individual TNC ownership, marketing effects or travellers' motives.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "inclusive-sport-legacy",
+      "title": "Olympic and Paralympic legacy",
+      "publisher": "Cour des comptes",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.ccomptes.fr/en/publications/paris-2024-olympic-and-paralympic-games",
+      "statements": [
+        "g-e-4-s4"
+      ],
+      "strands": [],
+      "cases": [
+        "paris-2024-legacy",
+        "england-active-lives"
+      ],
+      "activity": "Read the Paris public audit legacy sections; identify evidence of accessible infrastructure and distinguish event attendance from ongoing participation. Compare with the England activity survey.",
+      "question": "Evaluate whether an international sporting event improves inclusion over the long term.",
+      "limit": "A legacy audit cannot show every disability group or demonstrate causal changes in participation without longitudinal evidence.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "health-transition",
+      "title": "Epidemiological transition and inequality",
+      "publisher": "WHO",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/noncommunicable-diseases",
+      "statements": [
+        "g-f-1-s4"
+      ],
+      "strands": [],
+      "cases": [
+        "malaria-2022-23",
+        "japan-ageing-2024"
+      ],
+      "activity": "Compare communicable and noncommunicable disease burden, accounting for age structure. Sketch a transition model and explain why countries may face both burdens simultaneously.",
+      "question": "Explain why health profiles change with development but do not follow a universal sequence.",
+      "limit": "Global NCD estimates are not age-standardised comparisons of these two cases; obtain country rates separately.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "food-water-gender",
+      "title": "Food systems, inputs and gendered access",
+      "publisher": "FAO",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.fao.org/land-water/water/governance/water-and-gender/en",
+      "statements": [
+        "g-f-2-s1",
+        "g-f-3-s3"
+      ],
+      "strands": [
+        "e-4-2",
+        "e-5-2"
+      ],
+      "cases": [
+        "water-withdrawal-context",
+        "ethiopia-psnp-food-security",
+        "india-panchayat-equity"
+      ],
+      "activity": "Trace irrigation water, fertilizer, energy, human labour and food output through a farm system. Compare access to credit, water rights and equipment by gender. For two foods, seek consistent water-footprint units and distinguish green, blue and grey components.",
+      "question": "Evaluate whether higher productivity alone can deliver food security and equitable health outcomes.",
+      "limit": "This FAO source explains unequal water access; it does not supply product-level energy or water footprints.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "agrifood-diets",
+      "title": "Diet change, food availability and marketing",
+      "publisher": "FAO",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.fao.org/interactive/women-in-agrifood-systems/en/",
+      "statements": [
+        "g-f-3-s2"
+      ],
+      "strands": [],
+      "cases": [
+        "global-food-waste-2022",
+        "ethiopia-psnp-food-security"
+      ],
+      "activity": "Compare food production, retail access and household consumption. Trace how price, marketing, income, retailer influence and time constraints could alter diet. Distinguish evidence on labour access from hypotheses about media.",
+      "question": "Assess how agribusiness and consumer influence can alter nutritional outcomes.",
+      "limit": "The gender report does not quantify advertising effects or diet composition; those require independent dietary and market data.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "alternative-food-technology",
+      "title": "Food technology trade-offs",
+      "publisher": "FAO",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.fao.org/newsroom/detail/fao-report-global-fisheries-and-aquaculture-production-reaches-a-new-record-high/en",
+      "statements": [
+        "g-f-4-s2"
+      ],
+      "strands": [
+        "e-5-2"
+      ],
+      "cases": [
+        "aquaculture-production-2022",
+        "global-food-waste-2022"
+      ],
+      "activity": "Use aquaculture as a starting example of changing production technology. Compare GMO crops, controlled-environment vertical farming and cultured meat using a matrix of energy, land, water, yield and affordability. State which variables still require sourced measurements.",
+      "question": "Evaluate whether technological intensification can improve food security without transferring environmental costs.",
+      "limit": "The fisheries report does not establish impacts of GMOs, vertical farming or cultured meat; the comparison is a research task.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "urban-land-housing",
+      "title": "Land value, housing and urban inequality",
+      "publisher": "UN-Habitat",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://unhabitat.org/media/news/nearly-half-of-humanity-caught-in-a-global-housing-crisis",
+      "statements": [
+        "g-g-1-s2",
+        "g-g-1-s3",
+        "g-g-1-s4",
+        "g-g-3-s4"
+      ],
+      "strands": [],
+      "cases": [
+        "hk-contested-redevelopment",
+        "dhaka-megacity-growth",
+        "seoul-cheonggyecheon"
+      ],
+      "activity": "Draw a bid-rent model and annotate land uses using Kwun Tong. Compare housing affordability and access to infrastructure with Dhaka. Build a deprivation feedback diagram showing employment, housing and services; treat crime as multi-causal, not a consequence of ethnicity or poverty alone.",
+      "question": "Evaluate how land markets and public policy create and respond to spatial inequalities.",
+      "limit": "The housing report supplies global context, not neighbourhood land prices, ethnic distribution or crime rates.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "urban-change",
+      "title": "Urban change beyond population growth",
+      "publisher": "World Bank",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://blogs.worldbank.org/en/endpovertyinsouthasia/how-can-cities-in-bangladesh-become-engines-of-inclusive-growth-",
+      "statements": [
+        "g-g-2-s2",
+        "g-g-2-s4"
+      ],
+      "strands": [],
+      "cases": [
+        "dhaka-megacity-growth",
+        "hk-contested-redevelopment",
+        "curitiba-brt"
+      ],
+      "activity": "Distinguish rural-to-urban migration, suburban relocation and counterurbanisation on a spatial diagram. Use Dhaka growth as a contrast to mature urban redevelopment. Investigate job change with a sectoral employment time series before labelling a district deindustrialised.",
+      "question": "Explain how economic restructuring and transport influence urban population and land-use change.",
+      "limit": "Dhaka growth records do not directly measure suburbanisation, counterurbanisation or factory job loss.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "volcanic-aerosols",
+      "title": "Natural climate forcing: volcanic aerosols",
+      "publisher": "USGS",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.usgs.gov/faqs/do-volcanoes-affect-weather",
+      "statements": [
+        "g-climate-1-s2"
+      ],
+      "strands": [
+        "e-6-2"
+      ],
+      "cases": [
+        "pinatubo-1991",
+        "global-climate-ar6"
+      ],
+      "activity": "Draw radiation arrows showing how volcanic aerosols alter incoming shortwave energy; compare with solar variability and aerosol-related global dimming. Contrast a temporary pulse with sustained greenhouse forcing.",
+      "question": "Explain why natural forcing cannot alone explain long-term warming.",
+      "limit": "Pinatubo is evidence of volcanic forcing, not a measurement of solar cycles or global dimming.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "climate-resource-nexus",
+      "title": "Climate, crops, soil and water security",
+      "publisher": "IPCC",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/chapter-4/",
+      "statements": [
+        "g-climate-2-s4",
+        "g-res-2-s2"
+      ],
+      "strands": [
+        "e-5-1",
+        "e-5-2",
+        "e-6-2"
+      ],
+      "cases": [
+        "loess-restoration",
+        "niger-fmnr",
+        "jordan-singapore-water-security"
+      ],
+      "activity": "Create a food–water–energy nexus diagram linking hotter conditions, irrigation demand, pumping energy, vegetation loss and erosion. Compare rain-fed agriculture and desalination-based responses; specify a scenario and adaptation limit.",
+      "question": "Evaluate how adaptation in one system may increase pressure on another.",
+      "limit": "Regional projections are conditional and cannot be treated as observations or farm-specific yields.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "resource-theory",
+      "title": "Resource theories tested against restoration",
+      "publisher": "World Bank",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.worldbank.org/en/news/feature/2007/03/15/restoring-chinas-loess-plateau",
+      "statements": [
+        "g-res-3-s1"
+      ],
+      "strands": [],
+      "cases": [
+        "loess-restoration",
+        "niger-fmnr",
+        "global-food-waste-2022"
+      ],
+      "activity": "Construct contrasting Malthusian, Boserupian and stewardship explanations. Apply each to restoration and food-waste prevention; identify evidence needed to separate population pressure from governance and technological change.",
+      "question": "To what extent can innovation and stewardship offset resource pressures?",
+      "limit": "Two restoration cases cannot prove a universal theory or remove physical limits.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "global-governance-tax",
+      "title": "Global economic governance and corporate taxation",
+      "publisher": "OECD",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.oecd.org/en/topics/policy-issues/base-erosion-and-profit-shifting-beps.html",
+      "statements": [
+        "g-power-1-s3",
+        "g-risk-1-s3"
+      ],
+      "strands": [],
+      "cases": [
+        "us-china-global-power",
+        "apple-global-network"
+      ],
+      "activity": "Distinguish intergovernmental policy coordination from corporate decision-making. Compare the OECD/G20 tax initiative with the role of lending institutions and energy groupings; diagram profit earned, repatriated and reported in a tax jurisdiction.",
+      "question": "Assess how global institutions and corporate networks influence national economic sovereignty.",
+      "limit": "BEPS is not a complete account of G7, IMF, NDB or OPEC functions and does not establish individual company misconduct.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "debt-and-aid",
+      "title": "Debt stocks, aid and lender influence",
+      "publisher": "World Bank",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.worldbank.org/en/programs/debt-statistics/ids",
+      "statements": [
+        "g-power-2-s2"
+      ],
+      "strands": [],
+      "cases": [
+        "ethiopia-psnp-food-security",
+        "tarbela-expansion"
+      ],
+      "activity": "Choose two reporting countries; compare external debt and debt-service ratios for the same years. Distinguish grants, concessional loans and commercial borrowing. Explain how repayment can constrain future policy.",
+      "question": "Evaluate whether development finance increases or reduces autonomy.",
+      "limit": "Debt tables do not show every aid grant, creditor intention or project outcome.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "trade-and-isolation",
+      "title": "Trade agreements and geographic isolation",
+      "publisher": "WTO",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.wto.org/english/tratop_e/region_e/region_e.htm",
+      "statements": [
+        "g-power-3-s1"
+      ],
+      "strands": [],
+      "cases": [
+        "south-china-sea-arbitration",
+        "suez-disruption",
+        "us-china-global-power"
+      ],
+      "activity": "Use the WTO agreement map to compare two countries' memberships. Distinguish free trade areas from customs unions, economic zones and arrangements for migration; trace a shipping route that crosses jurisdictions.",
+      "question": "Assess the influence of trade blocs and borders on access to markets.",
+      "limit": "The WTO database does not cover every migration agreement or special economic zone.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "landlocked-access",
+      "title": "Landlocked economies and resource access",
+      "publisher": "UNCTAD",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://unctad.org/topic/landlocked-developing-countries/work-on-LLDCs",
+      "statements": [
+        "g-power-3-s3"
+      ],
+      "strands": [],
+      "cases": [
+        "niger-demography-2024",
+        "atacama-lithium",
+        "suez-disruption"
+      ],
+      "activity": "Map Niger's inland access to a coastal port and compare with Chilean lithium export geography; identify border, distance and transshipment friction. Compare natural resource endowment with actual market access.",
+      "question": "Explain how physical geography and connectivity constrain integration.",
+      "limit": "UNCTAD identifies general challenges; route costs and resource revenues need country evidence.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "cultural-exchange",
+      "title": "Cultural diversity, diffusion and local agency",
+      "publisher": "UNESCO",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.unesco.org/en/diversity-cultural-expression?language=en",
+      "statements": [
+        "g-dev-2-s1",
+        "g-dev-2-s2",
+        "g-dev-3-s1"
+      ],
+      "strands": [],
+      "cases": [
+        "india-diaspora",
+        "apple-global-network",
+        "rwanda-plastics-law"
+      ],
+      "activity": "Map diaspora connections and distinguish diffusion, hybrid identity and glocalisation. Compare global brands with local producers and cultural policies; investigate a concrete example of local sourcing or resistance without equating identity with nationality.",
+      "question": "Evaluate whether global interactions strengthen or erode cultural diversity.",
+      "limit": "UNESCO provides conceptual context, not evidence of anti-immigration campaigns or effects of specific local sourcing policies.",
+      "checked": "2026-12-21"
+    },
+    {
+      "id": "network-disruption",
+      "title": "Supply network risks and resilience",
+      "publisher": "OECD",
+      "kind": "Source-led comparative enquiry",
+      "url": "https://www.oecd.org/en/publications/promoting-resilience-and-preparedness-in-supply-chains_be692d01-en.html",
+      "statements": [
+        "g-risk-1-s4",
+        "g-risk-3-s2"
+      ],
+      "strands": [],
+      "cases": [
+        "apple-global-network",
+        "toyota-production-network",
+        "ev-supply-concentration-2025"
+      ],
+      "activity": "Compare a dispersed production network with a proposed reshored network. Score each for cost, diversification, lead time and exposure to technological or nationalist policy changes. Investigate crowdsourcing separately as a strategy for distributed knowledge.",
+      "question": "Evaluate whether reshoring and network diversification improve resilience.",
+      "limit": "The OECD study assesses supply resilience; it does not directly measure crowdsourcing or predict individual firm choices.",
+      "checked": "2026-12-21"
     }
   ],
   "revisionJudgements": {
@@ -3127,5 +3611,85 @@
     "great-barrier-reef": "Local zoning and pollution management can support resilience but cannot independently remove global thermal stress.",
     "montreal-protocol": "International regulation can reduce controlled emissions when compliance is monitored; atmospheric recovery has a delay and variability.",
     "us-acid-rain": "Economic incentives and emissions controls can reduce deposition; ecological recovery also depends on soil and water buffering and timescales."
+  },
+  "examModels": {
+    "mai-po-ramsar": {
+      "claim": "Designation is an enabling condition, not evidence that wetland function is assured. AFCD records approximately 1,540 ha designated in 1995.",
+      "analysis": "Tidal exchange sustains water, sediment and nutrient flows, while connected mangrove, mudflat and pond habitats support organisms at different life stages. Hong Kong's approximately 624 ha mangrove inventory establishes the scale of that habitat, not its condition.",
+      "evaluation": "Neither the designated area nor total mangrove area measures hydrological connectivity or species trends. Repeated condition surveys, bird counts and comparable remote sensing would be stronger evidence of effectiveness.",
+      "judgement": "Protection has most value when it secures connected habitat and active hydrological management; area alone is a weak measure of ecological success."
+    },
+    "hk-disposal-trend": {
+      "claim": "Hong Kong's landfill disposal fell over the reported three years, while Singapore's food-waste recycling rate rose from 13% in 2014 to 18% in 2024. The indicators capture different stages of the material flow.",
+      "analysis": "Prevention reduces the initial resource demand and later waste load. Diversion can reduce disposal but may simply change where materials go; recycling requires collection, processing and an end market.",
+      "evaluation": "A per-person disposal trend cannot be numerically compared with a percentage recycling rate. Waste generation, composition and treatment losses are needed to distinguish prevention from diversion.",
+      "judgement": "Prioritise prevention, with recovery of unavoidable waste as a second measure. Evaluate both cities using consistent per-person generation and final disposal indicators."
+    },
+    "jordan-singapore-water-security": {
+      "claim": "Jordan faces persistent scarcity: the World Bank reported 97 m³ per person annually in 2023, whereas Cape Town experienced an acute drought crisis.",
+      "analysis": "Cape Town's reported water use fell from 220 L per person per day in 2014 to 120 during 2018 restrictions. Demand management can delay shortage but structural scarcity also requires reliable supply. Singapore's diversified sources demonstrate redundancy, albeit with energy and infrastructure costs.",
+      "evaluation": "The two water measures are not comparable: one is annual availability and the other consumption per day. Restriction burdens differ by household income, while desalination can shift impacts to energy systems.",
+      "judgement": "A robust strategy combines long-run supply diversification with demand restraint and equitable basic access; the balance depends on the underlying shortage and local capacity."
+    },
+    "uk-electricity-decarbonisation": {
+      "claim": "UK electricity supply fell from 297,520 GWh in 2015 to 251,641 GWh in 2023, while associated CO₂ fell from 107,572 kt to 46,974 kt.",
+      "analysis": "Dividing emissions by supply gives approximately 362 and 187 g CO₂/kWh respectively. The fall in intensity indicates that lower demand alone cannot account for the emissions decline. Iceland reports approximately 85% of households use geothermal heating, illustrating the role of local resource endowment in replacing fuels.",
+      "evaluation": "Electricity emissions intensity and the proportion of households using geothermal heat have different denominators. Neither describes transport emissions, imported embodied emissions or all energy demand.",
+      "judgement": "Both fuel substitution and efficiency matter, but geology, infrastructure and system boundaries determine transferability. Compare sector-specific intensity trends rather than equating unlike percentages."
+    },
+    "gbr-zoning-outcomes": {
+      "claim": "No-fishing zones can improve targeted fish populations while reefs remain vulnerable to warming. After 2004 rezoning, AIMS reports coral trout biomass averaged 81% higher in protected than fished sites in 2006–2024.",
+      "analysis": "Reduced harvest allows fish to grow and reproduce, supporting biomass. But high sea temperatures cause bleaching independently of fishing pressure; AIMS reported a relative 30.6% coral-cover decline in the southern region after the 2024 disturbance period.",
+      "evaluation": "The two indicators represent different taxa and responses. Site selection, storms and crown-of-thorns outbreaks complicate attribution; a relative percentage decline is not a percentage-point change.",
+      "judgement": "Zoning is valuable for local pressure reduction but cannot substitute for emissions mitigation. A credible evaluation tracks fish, coral, disturbance history and comparable control sites."
+    },
+    "london-ulez-2024": {
+      "claim": "London's report estimates 2024 roadside NO₂ was 27% lower than in a no-ULEZ scenario, while Hong Kong reports roadside NO₂ down 34% from 1999 to 2024.",
+      "analysis": "Fleet standards and incentives reduce emission-intensive journeys or encourage cleaner vehicles. Ambient pollution also responds to weather, background emissions, transport demand and street geometry.",
+      "evaluation": "The London figure is a modelled counterfactual, whereas Hong Kong's is a long-run observed change. They cannot establish which policy is more effective; monitoring stations also conceal exposure inequality.",
+      "judgement": "Both policy programmes can plausibly contribute to cleaner roadside air, but evaluation should compare like-for-like locations, counterfactuals and exposure improvements for vulnerable groups."
+    },
+    "loess-restoration": {
+      "claim": "Restoration can reverse soil degradation through vegetation, but institutional conditions shape durability. World Bank reports perennial vegetation cover on the Loess Plateau rose from 17% to 34%.",
+      "analysis": "Vegetation intercepts rainfall and roots stabilise soil; reduced runoff can limit sediment loss. In Niger, farmer-managed regeneration has been associated with approximately five million hectares of restored landscapes; retaining trees can provide livelihood incentives and improve local soil conditions.",
+      "evaluation": "Percent vegetation cover and hectares restored are not comparable outcome measures. Restrictions on grazing may redistribute livelihood costs, and land tenure and continued maintenance affect persistence.",
+      "judgement": "Large-scale coordination is valuable in eroding watersheds, while locally controlled regeneration may be more adaptable where tenure and farmer incentives support it. Soil-loss and livelihood monitoring are essential."
+    },
+    "montreal-protocol": {
+      "claim": "The phase-out of 99% of controlled ozone-depleting substances is strong evidence of international policy implementation, not immediate recovery.",
+      "analysis": "Reduced emissions of long-lived halogen compounds reduce the future supply of reactive chlorine and bromine in the stratosphere. Recovery is delayed by atmospheric residence times. NASA and NOAA ranked the 2024 Antarctic hole seventh smallest since recovery began in 1992.",
+      "evaluation": "One year's area is affected by polar vortex conditions and temperature; ranking does not establish a stable trend or complete recovery. Compare multi-year ozone columns and concentrations of controlled substances.",
+      "judgement": "The treaty is highly effective in addressing a defined driver, but annual ozone-hole fluctuations require sustained monitoring and continued compliance."
+    },
+    "pinatubo-1991": {
+      "claim": "Volcanic aerosols and greenhouse gases have contrasting radiative effects and timescales. USGS reports that Pinatubo released about 22 million tonnes of SO₂ and regional cooling reached up to 0.5°C.",
+      "analysis": "Stratospheric sulfate particles scatter sunlight, lowering absorbed shortwave energy until aerosols settle. Increased greenhouse gases instead reduce outgoing longwave radiation at a given surface temperature and can persist over much longer timescales.",
+      "evaluation": "Pinatubo's regional cooling is not directly comparable with the IPCC global mean warming of about 1.1°C for 2011–2020 relative to 1850–1900. Spatial extent and baseline differ.",
+      "judgement": "Natural volcanic forcing explains temporary deviations but not the sustained warming trend by itself. Compare forcing mechanism, duration and global spatial response."
+    },
+    "apple-global-network": {
+      "claim": "Apple and Toyota illustrate the geographical separation of corporate control and production. Apple lists Asian outsourcing hubs; Toyota reported roughly 9.951 million vehicles produced worldwide in 2025, including 3.276 million in Japan.",
+      "analysis": "Supplier specialization, market proximity and logistics can reduce unit costs; dispersed networks also create dependence on ports, suppliers and geopolitical conditions. Toyota's derived overseas output is about 6.675 million vehicles, illustrating production outside its home country.",
+      "evaluation": "Corporate filings reveal locations and output but not local labour conditions, regional value capture or supplier bargaining power. Compare wages, profits, skill transfer and supplier concentration before making claims about winners.",
+      "judgement": "Diversification can increase resilience, but network power remains uneven. Assess who controls design, contracts and margins as well as where assembly occurs."
+    },
+    "india-diaspora": {
+      "claim": "Diaspora stock and annual migration flow reveal different aspects of spatial interaction. UN DESA estimated 18 million India-born people lived overseas in 2020; Ireland estimated net migration of 59,700 during the year to April 2025.",
+      "analysis": "Diaspora networks can lower information and settlement costs and sustain cultural and economic connections. Ireland's net figure is the difference between 125,300 immigrants and 65,600 emigrants; positive net migration contributes to population change.",
+      "evaluation": "The India estimate is a stock and Ireland's is a flow; comparing the magnitudes would be misleading. Neither reveals motives, citizenship or distribution within destination cities.",
+      "judgement": "Use stocks for the scale of established networks and gross and net flows for recent demographic change. Network effects are plausible but require evidence on pathways and migrants' decisions."
+    },
+    "hk-contested-redevelopment": {
+      "claim": "Redevelopment can improve access and environmental quality while redistributing land-value gains and displacing existing users. URA identifies approximately 4,763 affected residents in Kwun Tong.",
+      "analysis": "Mixed-use intensification may improve service access and raise land values. Seoul's Cheonggyecheon project restored 5.84 km at around KRW 386.7 billion in 2005, showing a contrasting public-space intervention.",
+      "evaluation": "Affected residents, project length and cost are inputs or exposure measures, not comparable outcomes. Assess compensation, rents, environmental measurements and whether former residents and traders can share benefits.",
+      "judgement": "Success requires affordable access, fair transition arrangements and lasting environmental improvement, not simply higher property values or a visually attractive project."
+    }
+  },
+  "sourceAlternatives": {
+    "london-ulez-2024": {
+      "url": "https://www.london.gov.uk/print/pdf/node/1277791#page=3",
+      "label": "Alternative official ULEZ results PDF"
+    }
   }
 }

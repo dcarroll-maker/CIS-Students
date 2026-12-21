@@ -77,12 +77,12 @@ test("coverage audit distinguishes direct mappings, supplementary enquiry links 
  const g=L.auditCoverage(M,{subject:"geography"}),e=L.auditCoverage(M,{subject:"ess"});
  assert.equal(g.length,174);assert.equal(e.length,30);
  assert.equal(g.filter(x=>x.cases.length>0).length,107);
- assert.equal(g.filter(x=>x.status==="enquiry").length,28);
- assert.equal(g.filter(x=>x.status==="gap").length,39);
+ assert.equal(g.filter(x=>x.status==="enquiry").length,67);
+ assert.equal(g.filter(x=>x.status==="gap").length,0);
  assert.ok(e.every(x=>x.cases.length>0));
  assert.ok(L.auditCoverage(M,{subject:"geography",level:"SL"}).every(x=>x.level!=="HL"));
  const caseIds=new Set(M.records.map(r=>r.id));
- assert.equal(M.enquiries.length,18);
+ assert.equal(M.enquiries.length,41);
  for(const en of M.enquiries){assert.ok(L.safeURL(en.url));assert.ok(en.activity&&en.question&&en.limit&&en.checked);for(const id of en.cases)assert.ok(caseIds.has(id),id);for(const id of en.statements)assert.ok(M.statementMap.has(id));for(const id of en.strands)assert.ok(M.essStrands.some(s=>s.id===id));for(const im of en.images||[])assert.ok(L.safeURL(im.url)&&im.alt&&im.caption)}
 });
 test("only comparable annual numeric extracted observations are charted",()=>{
@@ -91,3 +91,5 @@ test("only comparable annual numeric extracted observations are charted",()=>{
  assert.equal(L.series(M.records.find(r=>r.id==="unhcr-displacement-2026")),null);
  assert.equal(L.series({rows:[["2025",1],["2026",2],["2027",3]],unit:"people",kind:"projection"}),null);
 });
+
+test("model responses preserve original case questions and provide four writing stages",()=>{const rows=M.records.filter(r=>r.examModel);assert.equal(rows.length,12);for(const r of rows){assert.ok(r.comparison?.question);for(const k of ["claim","analysis","evaluation","judgement"])assert.ok(r.examModel[k].length>40);}});

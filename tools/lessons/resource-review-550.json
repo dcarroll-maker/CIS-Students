@@ -1,0 +1,65 @@
+{
+  "version": "5.5.0",
+  "date": "2026-12-21",
+  "scope": "Internal record consistency and targeted external publisher checks; not a full live link or playback audit.",
+  "cases": {
+    "count": 140,
+    "sampleSourceReview": [
+      {
+        "id": "mai-po-ramsar",
+        "result": "Official AFCD topic page opened; exact area not visible in indexed excerpt."
+      },
+      {
+        "id": "jordan-singapore-water-security",
+        "result": "World Bank official project page opened; exact value not visible in indexed excerpt."
+      },
+      {
+        "id": "gbr-zoning-outcomes",
+        "result": "AIMS official report opened; zoning shares visible."
+      },
+      {
+        "id": "london-ulez-2024",
+        "result": "Original URL not accessible via search tool. Official alternative PDF confirms counterfactual 27% estimate.",
+        "alternative": "https://www.london.gov.uk/print/pdf/node/1277791#page=3"
+      },
+      {
+        "id": "loess-restoration",
+        "result": "World Bank project story opened."
+      },
+      {
+        "id": "montreal-protocol",
+        "result": "UNEP Ozone Secretariat facts and figures opened."
+      },
+      {
+        "id": "pinatubo-1991",
+        "result": "USGS volcanic cooling FAQ opened."
+      },
+      {
+        "id": "hk-disposal-trend",
+        "result": "Hong Kong government 2024 waste statistics release opened."
+      }
+    ],
+    "coverage": {
+      "geographyNamed": 107,
+      "geographyAdditionalEnquiries": 67,
+      "geographyUnmapped": 0,
+      "essSubtopicsAndLenses": 30,
+      "partialEvidenceNotFullGuideCoverage": true
+    },
+    "newEnquiries": 23,
+    "modelResponses": 12
+  },
+  "video": {
+    "date": "2026-12-21",
+    "method": "All stored entries structurally reviewed; targeted original publisher titles and descriptions rechecked on the web. No full-playback review or new runtime verification. Original choices retained as alternatives.",
+    "updated": 7,
+    "pointCount": 655,
+    "uniqueVideos": 924,
+    "runtimeVerified": 43
+  },
+  "limitations": [
+    "Existing media and data retained; external live image availability and every dataset link were not individually checked.",
+    "YouTube metadata service was unavailable; indexed publisher metadata is not proof of playback, duration, transcript or classroom suitability.",
+    "Where an enquiry covers only one element or proposes additional research this is stated under evidence limitation."
+  ]
+}

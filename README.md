@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.5.0 — curriculum evidence, comparative exam writing and targeted video quality
+
+23 new primary-source enquiries address 39 previously unmapped Geography statements; 12 original comparative model responses and seven targeted video-pair improvements strengthen both courses without removing existing resources. [Release notes](STUDENT_LEARNING_V550_CHANGELOG.md).
+
 ## V5.4.0 — exam-ready revision, syllabus coverage and authentic evidence
 
 All 140 case profiles gain exam-ready revision panels and the optional revision-card view, with 8 compatible source time-series charts and 18 primary evidence inquiries. The coverage audit distinguishes named-case mappings from partial enquiry support and remaining gaps. [Release notes](STUDENT_LEARNING_V540_CHANGELOG.md).
