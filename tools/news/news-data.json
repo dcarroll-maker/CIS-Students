@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T11:47:35.696599+00:00",
+  "updated": "2026-12-21T12:00:20.890019+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "The New Humanitarian",
@@ -82,6 +82,15 @@
     }
   ],
   "articles": [
+    {
+      "title": "Australians rally against state gov’t plan to scrap First Nations treaty",
+      "url": "https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-21T11:34:23+00:00",
+      "topics": [
+        "e-law"
+      ]
+    },
     {
       "title": "England’s rivers to get 10-year plan to save endangered salmon",
       "url": "https://www.theguardian.com/environment/2026/dec/21/salmon-england-rivers-rescue-plan-endangered-fish-extinction-risk",
