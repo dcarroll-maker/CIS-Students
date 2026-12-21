@@ -18,3 +18,18 @@ body>#ess87-launch.cis-ease-original-launch,body>#v86-launch.cis-ease-original-l
 #v75-app #cis-ess-course-menu .cis-ease-heading,#cis-geography-course-menu .cis-ease-heading{display:block!important;color:#316047!important;font-size:16px!important}
 
 #v75-app #cis-ess-course-menu > .cis-close-ess{display:none!important}#v75-app.v75-menu-open #cis-ess-course-menu > .cis-close-ess{display:block!important;position:sticky;top:0;z-index:4;background:white!important;border:1px solid #d5c4cc!important;min-height:44px!important;margin-bottom:6px!important}
+
+/* v4.8.0: everyday routes first; advanced resources remain in grouped disclosure. */
+.cis-ease-menu .cis-ease-heading{margin:5px 0 1px!important;padding:7px 10px 1px!important;border-top:1px solid #e8dfdf!important}
+.cis-ease-menu > a,.cis-ease-menu > button:not(.v80-launch),.cis-optional-tools > button{min-height:36px!important;padding:7px 11px!important}
+.cis-ease-menu > a[href*="/search.html?subject="]{font-weight:750!important;border:1px solid #c9dbc9!important;background:#edf5ee!important;color:#285338!important;margin:2px 0!important}
+.cis-ease-menu > .cis-course-switch{font-size:13px!important;font-weight:600!important;color:#456354!important;min-height:32px!important;padding:6px 11px!important}
+.cis-ease-menu > .cis-course-switch:first-of-type{margin-top:5px!important}
+.cis-ease-menu > .cis-ease-heading.cis-ease-secondary{color:#536b5c!important;font-size:16px!important}
+.cis-ease-menu:not(.cis-advanced-open) > .cis-ease-heading.cis-ease-secondary{display:none!important}
+#v75-app #cis-ess-course-menu.cis-ease-menu:not(.cis-advanced-open) > .cis-ease-heading.cis-ease-secondary,#cis-geography-course-menu.cis-ease-menu:not(.cis-advanced-open) > .cis-ease-heading.cis-ease-secondary{display:none!important}
+.cis-ease-menu a:focus-visible,.cis-ease-menu button:focus-visible,.cis-mobile-start a:focus-visible{outline:3px solid #ad7b39!important;outline-offset:2px!important}
+.cis-mobile-start{display:none!important}
+@media(max-width:800px){.cis-ease-menu > a,.cis-ease-menu > button:not(.v80-launch),.cis-optional-tools > button{min-height:44px!important;padding:9px 11px!important}.cis-mobile-start{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px!important;margin:12px 0!important}.cis-mobile-start a{display:flex!important;align-items:center;justify-content:center;text-align:center;min-height:44px;padding:8px 4px!important;border:1px solid #d5c4cc!important;border-radius:7px;background:white!important;color:#702438!important;font:650 13px/1.35 system-ui,sans-serif!important;text-decoration:none!important;min-width:0}.cis-mobile-start a:hover{background:#f6edf0!important}}
+@media(max-width:340px){.cis-mobile-start{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media print{.cis-mobile-start{display:none!important}}

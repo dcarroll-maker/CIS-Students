@@ -1,5 +1,9 @@
 # CIS Students
 
+## V4.8.0 — student navigation and simplicity
+
+The ESS and Geography menus now prioritize learning, revision and case studies/news. Specialist resources remain in a grouped expandable menu; all connected learning tools use the same compact navigation and subject-specific home link. See [release notes](STUDENT_LEARNING_V480_CHANGELOG.md).
+
 Public student-facing Geography and ESS learning websites. The teacher workspace, original release archive and private materials remain in CIS-Teaching. These recovered static student editions do not have live teacher publishing or server sync. The embedded ESS practice paper has been excluded pending school release approval. Original school source links may require school sign-in.
 
 GitHub Pages: deploy from main / (root).
