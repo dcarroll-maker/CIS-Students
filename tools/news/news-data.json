@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T04:35:25.613813+00:00",
+  "updated": "2026-12-21T04:42:04.334133+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "The New Humanitarian",
@@ -71,8 +71,8 @@
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": true,
-      "count": 3
+      "ok": false,
+      "count": 0
     },
     {
       "name": "NASA Earth Observatory",
