@@ -1,0 +1,52 @@
+{
+  "version": "5.6.0",
+  "date": "2026-12-21",
+  "scope": "Follow-up to V5.5.0. Editorial exact point applications, targeted original publisher metadata checks, automated public HTTP audit. Not a complete viewing or factual verification.",
+  "geography": {
+    "directStatements": 116,
+    "enquiryOnly": 58,
+    "unmapped": 0,
+    "newDirect": 9
+  },
+  "ess": {
+    "pointApplications": 88,
+    "numberedPoints": 76,
+    "caseProfiles": 38,
+    "subtopicsAndLenses": 30
+  },
+  "videos": {
+    "pointPairs": 655,
+    "uniqueYouTubeVideos": 936,
+    "primaryChoicesChanged": 12,
+    "confirmedPublisherCorrections": 5,
+    "unconfirmedPrimaryPairs": 154,
+    "bothUnconfirmed": 0,
+    "recordedYouTubeRuntimes": 43,
+    "additionalPublisherViewing": {
+      "title": "The Battle to Beat Malaria",
+      "publisher": "PBS NOVA",
+      "runtime": "53:54",
+      "url": "https://www.pbs.org/wgbh/nova/video/the-battle-to-beat-malaria/"
+    }
+  },
+  "externalAudit": {
+    "workflow": "https://github.com/dcarroll-maker/CIS-Students/actions/workflows/external-resource-audit.yml",
+    "method": "Read-only HTTP classification, oEmbed title/publisher where returned, image content-type; sample on push, full on monthly schedule or workflow dispatch. Report is an Actions artifact, not proof of media playback, content or accessibility. No automated removal.",
+    "inventoryEndpoints": 2532,
+    "categories": {
+      "video metadata": 936,
+      "video thumbnail": 936,
+      "publisher video": 1,
+      "case source": 139,
+      "enquiry source": 41,
+      "case photo": 195,
+      "photo attribution": 193,
+      "news source": 91
+    }
+  },
+  "limitations": [
+    "Exact ESS applications cover one or more elements of a numbered understanding, not the entire IB syllabus statement; the remaining points have broader case/strand resources.",
+    "YouTube duration and classroom suitability are not assumed when unknown.",
+    "Official publisher pages may require regional access; a blocked or rate-limited endpoint is inconclusive."
+  ]
+}

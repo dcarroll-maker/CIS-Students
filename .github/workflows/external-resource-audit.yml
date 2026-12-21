@@ -1,0 +1,36 @@
+name: Public external resource audit
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '17 3 2 * *'
+  push:
+    paths:
+      - 'tools/lessons/verify-external-resources.cjs'
+      - 'tools/lessons/verify-external-resources.test.cjs'
+      - '.github/workflows/external-resource-audit.yml'
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate inventory and check classification
+        run: node --test tools/lessons/verify-external-resources.test.cjs
+      - name: Sample on push, full public endpoint audit on schedule or manual run
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ]; then
+            node tools/lessons/verify-external-resources.cjs --sample 6
+          else
+            node tools/lessons/verify-external-resources.cjs
+          fi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: public-external-resource-audit
+          path: external-audit/report.json
+          if-no-files-found: warn

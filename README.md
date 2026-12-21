@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.6.0 — precise case applications and repeatable external checks
+
+88 specific ESS applications across 76 understandings, nine additional Geography named-case mappings, 12 improved primary videos and five publisher corrections. A scheduled and manual public URL audit records tentative availability without deleting resources. [Release notes](STUDENT_LEARNING_V560_CHANGELOG.md).
+
 ## V5.5.0 — curriculum evidence, comparative exam writing and targeted video quality
 
 23 new primary-source enquiries address 39 previously unmapped Geography statements; 12 original comparative model responses and seven targeted video-pair improvements strengthen both courses without removing existing resources. [Release notes](STUDENT_LEARNING_V550_CHANGELOG.md).

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "5.5.0",
+  "version": "5.6.0",
   "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
@@ -1368,6 +1368,31 @@
     "chornobyl-nuclear-risk": [
       "g-risk-2-s1",
       "g-res-3-s3"
+    ],
+    "turkiye-earthquakes-2023": [
+      "g-d-2-s3"
+    ],
+    "tonga-damage-recovery": [
+      "g-d-2-s4",
+      "g-power-2-s2"
+    ],
+    "bangladesh-evacuation-amphan": [
+      "g-d-4-s2"
+    ],
+    "premier-league-geography": [
+      "g-e-2-s2"
+    ],
+    "atacama-lithium": [
+      "g-power-3-s3"
+    ],
+    "pinatubo-1991": [
+      "g-climate-1-s2"
+    ],
+    "india-diaspora": [
+      "g-dev-2-s1"
+    ],
+    "hk-contested-redevelopment": [
+      "g-g-1-s2"
     ]
   },
   "depth": {
@@ -3690,6 +3715,903 @@
     "london-ulez-2024": {
       "url": "https://www.london.gov.uk/print/pdf/node/1277791#page=3",
       "label": "Alternative official ULEZ results PDF"
+    }
+  },
+  "essPointLinks": {
+    "minamata-mercury": [
+      {
+        "id": "ess-2-2-18",
+        "code": "2.2.18",
+        "label": "Persistent pollutants",
+        "topic": "e-2",
+        "strand": "e-2-2",
+        "level": "SL/HL",
+        "application": "Trace methylmercury accumulation and trophic transfer; distinguish biomagnification from energy transfer."
+      },
+      {
+        "id": "ess-4-4-9",
+        "code": "4.4.9",
+        "label": "Water pollutants",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "HL",
+        "application": "Identify an industrial point source, chemical contaminant, seafood exposure pathway and human receptor."
+      },
+      {
+        "id": "ess-hl-c-13",
+        "code": "HL.c.13",
+        "label": "Social and environmental justice",
+        "topic": "e-eth",
+        "strand": "e-eth-1",
+        "level": "HL",
+        "application": "Assess distribution of harm, participation and compensation for fishing households and affected residents."
+      }
+    ],
+    "yellowstone-wolves": [
+      {
+        "id": "ess-2-1-23",
+        "code": "2.1.23",
+        "label": "Keystone species",
+        "topic": "e-2",
+        "strand": "e-2-1",
+        "level": "SL/HL",
+        "application": "Explain how wolves can influence ecosystem structure through prey and vegetation interactions; do not attribute every change solely to wolves."
+      },
+      {
+        "id": "ess-2-2-15",
+        "code": "2.2.15",
+        "label": "Food-web complexity",
+        "topic": "e-2",
+        "strand": "e-2-2",
+        "level": "SL/HL",
+        "application": "Construct a food web linking predators, herbivores and vegetation and explain indirect interactions."
+      },
+      {
+        "id": "ess-3-3-12",
+        "code": "3.3.12",
+        "label": "Rewilding trade-offs",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "HL",
+        "application": "Evaluate predator reintroduction using ecological recovery, livestock conflict and alternative explanations."
+      }
+    ],
+    "gulf-hypoxia-2026": [
+      {
+        "id": "ess-4-4-5",
+        "code": "4.4.5",
+        "label": "Nutrient enrichment",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Trace farm-derived nitrogen and phosphorus to coastal waters through the Mississippi basin."
+      },
+      {
+        "id": "ess-4-4-6",
+        "code": "4.4.6",
+        "label": "Eutrophication sequence",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Link nutrient enrichment, algal growth, microbial decomposition and oxygen depletion in sequence."
+      },
+      {
+        "id": "ess-4-4-11",
+        "code": "4.4.11",
+        "label": "Oxygen depletion",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "HL",
+        "application": "Interpret measured hypoxic area; explain how stratification and weather affect oxygen renewal."
+      },
+      {
+        "id": "ess-4-4-8",
+        "code": "4.4.8",
+        "label": "Nutrient management",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Assess nutrient reduction upstream versus interventions in the receiving coastal waters."
+      },
+      {
+        "id": "ess-2-3-22",
+        "code": "2.3.22",
+        "label": "Human disturbance",
+        "topic": "e-2",
+        "strand": "e-2-3",
+        "level": "HL",
+        "application": "Explain how human nutrient inputs alter nitrogen cycling across a watershed and marine ecosystem."
+      }
+    ],
+    "lake-erie-toledo-2014": [
+      {
+        "id": "ess-4-4-10",
+        "code": "4.4.10",
+        "label": "Toxic blooms",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "HL",
+        "application": "Distinguish cyanobacterial toxin exposure at a water intake from hypoxia caused by decomposition."
+      },
+      {
+        "id": "ess-4-4-3",
+        "code": "4.4.3",
+        "label": "Water quality",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Evaluate incident-specific toxin results as water-quality evidence; do not infer whole-lake conditions."
+      },
+      {
+        "id": "ess-4-2-19",
+        "code": "4.2.19",
+        "label": "Water and health",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Explain the link from nutrient enrichment to drinking-water treatment and disruptions."
+      }
+    ],
+    "gbr-zoning-outcomes": [
+      {
+        "id": "ess-4-3-9",
+        "code": "4.3.9",
+        "label": "Marine reserves",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Compare fish biomass in protected and fished zones after the 2004 rezoning."
+      },
+      {
+        "id": "ess-4-3-14",
+        "code": "4.3.14",
+        "label": "Stock recovery",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "HL",
+        "application": "Use coral trout biomass as a recovery indicator; evaluate site comparability and enforcement."
+      },
+      {
+        "id": "ess-3-3-13",
+        "code": "3.3.13",
+        "label": "Evaluating outcomes",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "HL",
+        "application": "Distinguish zone coverage, fish biomass and coral-cover change when evaluating reserve effectiveness."
+      }
+    ],
+    "gbr-coral-cover-2025": [
+      {
+        "id": "ess-3-2-2",
+        "code": "3.2.2",
+        "label": "Cumulative pressures",
+        "topic": "e-3",
+        "strand": "e-3-2",
+        "level": "SL/HL",
+        "application": "Separate bleaching, storms and crown-of-thorns starfish as overlapping reef pressures."
+      },
+      {
+        "id": "ess-6-2-5",
+        "code": "6.2.5",
+        "label": "Ecosystem impacts",
+        "topic": "e-6",
+        "strand": "e-6-2",
+        "level": "SL/HL",
+        "application": "Apply thermal stress and bleaching to coral-cover observations; distinguish relative decline from percentage points."
+      }
+    ],
+    "arctic-carbon": [
+      {
+        "id": "ess-2-3-2",
+        "code": "2.3.2",
+        "label": "Stocks and reservoirs",
+        "topic": "e-2",
+        "strand": "e-2-3",
+        "level": "SL/HL",
+        "application": "Identify frozen soils as carbon stocks and decomposition and wildfire as transfers."
+      },
+      {
+        "id": "ess-2-3-15",
+        "code": "2.3.15",
+        "label": "Methanogenesis",
+        "topic": "e-2",
+        "strand": "e-2-3",
+        "level": "HL",
+        "application": "Explain why waterlogged thawed soils can favour methane-producing microbial processes."
+      },
+      {
+        "id": "ess-6-2-7",
+        "code": "6.2.7",
+        "label": "Climate system feedbacks",
+        "topic": "e-6",
+        "strand": "e-6-2",
+        "level": "SL/HL",
+        "application": "Draw a positive feedback linking thaw, carbon release and warming; distinguish mechanism from measured net flux."
+      }
+    ],
+    "arctic-change-2025": [
+      {
+        "id": "ess-6-2-10",
+        "code": "6.2.10",
+        "label": "Climate observations",
+        "topic": "e-6",
+        "strand": "e-6-2",
+        "level": "HL",
+        "application": "Interpret the dated NOAA sea-ice extent comparison without treating it as a long-term rate."
+      },
+      {
+        "id": "ess-6-2-7",
+        "code": "6.2.7",
+        "label": "Climate system feedbacks",
+        "topic": "e-6",
+        "strand": "e-6-2",
+        "level": "SL/HL",
+        "application": "Link sea-ice loss to lower albedo and further absorption; distinguish this feedback from permafrost emissions."
+      }
+    ],
+    "mount-st-helens-recovery": [
+      {
+        "id": "ess-2-5-5",
+        "code": "2.5.5",
+        "label": "Primary succession",
+        "topic": "e-2",
+        "strand": "e-2-5",
+        "level": "SL/HL",
+        "application": "Identify bare volcanic deposits as sites for primary succession; distinguish patches with surviving soil and organisms."
+      },
+      {
+        "id": "ess-2-5-6",
+        "code": "2.5.6",
+        "label": "Secondary succession",
+        "topic": "e-2",
+        "strand": "e-2-5",
+        "level": "SL/HL",
+        "application": "Contrast secondary recovery where soil or biological legacies survive with colonisation of bare substrates."
+      },
+      {
+        "id": "ess-2-5-9",
+        "code": "2.5.9",
+        "label": "Alternative trajectories",
+        "topic": "e-2",
+        "strand": "e-2-5",
+        "level": "HL",
+        "application": "Explain why surviving organisms, disturbance intensity and dispersal generate different recovery trajectories."
+      }
+    ],
+    "everglades-python": [
+      {
+        "id": "ess-3-2-3",
+        "code": "3.2.3",
+        "label": "Invasive species",
+        "topic": "e-3",
+        "strand": "e-3-2",
+        "level": "SL/HL",
+        "application": "Explain how an introduced predator can alter native mammal populations and food-web relationships."
+      },
+      {
+        "id": "ess-2-1-9",
+        "code": "2.1.9",
+        "label": "Species interactions",
+        "topic": "e-2",
+        "strand": "e-2-1",
+        "level": "SL/HL",
+        "application": "Apply predator–prey interactions; distinguish association from measured causal effects."
+      }
+    ],
+    "galapagos-isabela-goats": [
+      {
+        "id": "ess-3-2-3",
+        "code": "3.2.3",
+        "label": "Invasive species",
+        "topic": "e-3",
+        "strand": "e-3-2",
+        "level": "SL/HL",
+        "application": "Explain introduced grazing pressure and threats to native island vegetation."
+      },
+      {
+        "id": "ess-3-3-7",
+        "code": "3.3.7",
+        "label": "Natural process recovery",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "SL/HL",
+        "application": "Evaluate removal of introduced goats as restoration of ecological processes rather than a guarantee of full recovery."
+      }
+    ],
+    "tiritiri-matangi-restoration": [
+      {
+        "id": "ess-3-3-3",
+        "code": "3.3.3",
+        "label": "Combined approaches",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "SL/HL",
+        "application": "Compare habitat restoration, pest control and species translocation as complementary conservation approaches."
+      },
+      {
+        "id": "ess-3-3-13",
+        "code": "3.3.13",
+        "label": "Evaluating outcomes",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "HL",
+        "application": "Evaluate outcomes with repeated vegetation and species surveys rather than planting totals alone."
+      }
+    ],
+    "mai-po-ramsar": [
+      {
+        "id": "ess-3-3-5",
+        "code": "3.3.5",
+        "label": "Habitat protection",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "SL/HL",
+        "application": "Use designation and habitat area to identify a protected wetland; evaluate ecological condition separately."
+      },
+      {
+        "id": "ess-hl-a-8",
+        "code": "HL.a.8",
+        "label": "Conventions and protocols",
+        "topic": "e-law",
+        "strand": "e-law-1",
+        "level": "HL",
+        "application": "Apply the Ramsar Convention to a named site and distinguish international designation from local implementation."
+      }
+    ],
+    "whanganui-legal-person": [
+      {
+        "id": "ess-hl-a-11",
+        "code": "HL.a.11",
+        "label": "Legal personhood for nature",
+        "topic": "e-law",
+        "strand": "e-law-1",
+        "level": "HL",
+        "application": "Explain legal personhood for the Whanganui River and distinguish representation and rights from guaranteed ecological outcomes."
+      },
+      {
+        "id": "ess-hl-c-11",
+        "code": "HL.c.11",
+        "label": "Rights-based ethics",
+        "topic": "e-eth",
+        "strand": "e-eth-1",
+        "level": "HL",
+        "application": "Compare rights-based protection and instrumental resource-management approaches."
+      }
+    ],
+    "montreal-protocol": [
+      {
+        "id": "ess-6-4-8",
+        "code": "6.4.8",
+        "label": "Montreal Protocol",
+        "topic": "e-6",
+        "strand": "e-6-4",
+        "level": "SL/HL",
+        "application": "Use reported controlled-substance phase-out as evidence for treaty implementation, not immediate recovery."
+      },
+      {
+        "id": "ess-6-4-9",
+        "code": "6.4.9",
+        "label": "Ozone boundary recovery",
+        "topic": "e-6",
+        "strand": "e-6-4",
+        "level": "SL/HL",
+        "application": "Relate reduced emissions of ozone-depleting substances to delayed recovery of ozone."
+      },
+      {
+        "id": "ess-hl-a-8",
+        "code": "HL.a.8",
+        "label": "Conventions and protocols",
+        "topic": "e-law",
+        "strand": "e-law-1",
+        "level": "HL",
+        "application": "Explain binding international phase-out commitments and the distinction between policy adoption and measured recovery."
+      }
+    ],
+    "antarctic-ozone-2024": [
+      {
+        "id": "ess-6-4-11",
+        "code": "6.4.11",
+        "label": "Antarctic depletion",
+        "topic": "e-6",
+        "strand": "e-6-4",
+        "level": "HL",
+        "application": "Interpret the 2024 ozone-hole ranking and explain why polar conditions produce interannual variability."
+      }
+    ],
+    "noaa-mlo-co2": [
+      {
+        "id": "ess-6-2-10",
+        "code": "6.2.10",
+        "label": "Climate observations",
+        "topic": "e-6",
+        "strand": "e-6-2",
+        "level": "HL",
+        "application": "Interpret the observed atmospheric CO₂ time series, including long-run change and seasonal variability where supported."
+      },
+      {
+        "id": "ess-2-3-2",
+        "code": "2.3.2",
+        "label": "Stocks and reservoirs",
+        "topic": "e-2",
+        "strand": "e-2-3",
+        "level": "SL/HL",
+        "application": "Identify atmospheric CO₂ as a carbon stock concentration; concentration is not an annual emissions flow."
+      }
+    ],
+    "uk-electricity-decarbonisation": [
+      {
+        "id": "ess-6-3-2",
+        "code": "6.3.2",
+        "label": "Decarbonisation",
+        "topic": "e-6",
+        "strand": "e-6-3",
+        "level": "SL/HL",
+        "application": "Calculate electricity CO₂ intensity in 2015 and 2023 using matched generation and emissions units."
+      },
+      {
+        "id": "ess-hl-b-14",
+        "code": "HL.b.14",
+        "label": "Decoupling",
+        "topic": "e-econ",
+        "strand": "e-econ-1",
+        "level": "HL",
+        "application": "Assess relative and absolute decoupling within the electricity sector; national GDP and imported emissions need separate evidence."
+      }
+    ],
+    "cape-town-day-zero": [
+      {
+        "id": "ess-4-2-6",
+        "code": "4.2.6",
+        "label": "Household conservation",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "SL/HL",
+        "application": "Use per-person daily consumption before and during restrictions to calculate change, distinguishing use from availability."
+      },
+      {
+        "id": "ess-4-2-8",
+        "code": "4.2.8",
+        "label": "Mitigating scarcity",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "SL/HL",
+        "application": "Compare demand management with additional supply during a severe drought."
+      },
+      {
+        "id": "ess-6-3-4",
+        "code": "6.3.4",
+        "label": "Adaptation",
+        "topic": "e-6",
+        "strand": "e-6-3",
+        "level": "SL/HL",
+        "application": "Evaluate drought adaptation by reliability, affordability and unequal household access."
+      }
+    ],
+    "jordan-singapore-water-security": [
+      {
+        "id": "ess-4-2-5",
+        "code": "4.2.5",
+        "label": "Scarcity",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "SL/HL",
+        "application": "Compare Jordan's annual water availability with the absolute scarcity reference; distinguish scarcity from short-term restrictions."
+      },
+      {
+        "id": "ess-4-2-14",
+        "code": "4.2.14",
+        "label": "Per capita indicator",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Interpret m³ per person per year as an availability indicator, not consumption or quality."
+      },
+      {
+        "id": "ess-4-2-4",
+        "code": "4.2.4",
+        "label": "Increasing supply",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "SL/HL",
+        "application": "Compare Singapore's diversified supply routes, including reclaimed water and desalination."
+      }
+    ],
+    "singapore-newater": [
+      {
+        "id": "ess-4-2-4",
+        "code": "4.2.4",
+        "label": "Increasing supply",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "SL/HL",
+        "application": "Explain how advanced reclaimed-water treatment adds a source of freshwater supply."
+      },
+      {
+        "id": "ess-4-2-8",
+        "code": "4.2.8",
+        "label": "Mitigating scarcity",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "SL/HL",
+        "application": "Evaluate reclaimed water using reliability, energy demand and demand management."
+      },
+      {
+        "id": "ess-4-4-12",
+        "code": "4.4.12",
+        "label": "Sewage treatment stages",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "HL",
+        "application": "Distinguish conventional wastewater treatment from advanced purification for reuse."
+      }
+    ],
+    "aral-water-balance": [
+      {
+        "id": "ess-4-1-5",
+        "code": "4.1.5",
+        "label": "Human modifications",
+        "topic": "e-4",
+        "strand": "e-4-1",
+        "level": "SL/HL",
+        "application": "Trace changes in river water transfers through irrigation diversion and reduced inflow to the terminal lake."
+      },
+      {
+        "id": "ess-4-1-6",
+        "code": "4.1.6",
+        "label": "Water balance",
+        "topic": "e-4",
+        "strand": "e-4-1",
+        "level": "SL/HL",
+        "application": "Construct an inflow–outflow water balance and link the imbalance to salinity and shrinking water storage."
+      }
+    ],
+    "niger-fmnr": [
+      {
+        "id": "ess-5-2-15",
+        "code": "5.2.15",
+        "label": "Regenerative systems",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "HL",
+        "application": "Explain farmer-managed tree regeneration and evaluate soil, crop and livelihood trade-offs."
+      },
+      {
+        "id": "ess-5-2-9",
+        "code": "5.2.9",
+        "label": "Soil conservation",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "SL/HL",
+        "application": "Relate tree cover and root systems to infiltration, erosion and retention of soil."
+      },
+      {
+        "id": "ess-3-3-11",
+        "code": "3.3.11",
+        "label": "Restoration feedback",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "HL",
+        "application": "Construct a restoration feedback linking vegetation, soil condition and incentives for farmers."
+      }
+    ],
+    "loess-restoration": [
+      {
+        "id": "ess-5-2-9",
+        "code": "5.2.9",
+        "label": "Soil conservation",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "SL/HL",
+        "application": "Explain vegetation cover, terracing and grazing controls as measures to reduce runoff and erosion."
+      },
+      {
+        "id": "ess-5-1-5",
+        "code": "5.1.5",
+        "label": "Soil outputs",
+        "topic": "e-5",
+        "strand": "e-5-1",
+        "level": "SL/HL",
+        "application": "Identify sediment loss as a soil-system output and explain how land management may reduce it."
+      }
+    ],
+    "hk-disposal-trend": [
+      {
+        "id": "ess-7-3-8",
+        "code": "7.3.8",
+        "label": "Sustainable domestic waste",
+        "topic": "e-7",
+        "strand": "e-7-3",
+        "level": "SL/HL",
+        "application": "Compare disposal per capita over time; assess whether reduced disposal reflects prevention or diversion."
+      },
+      {
+        "id": "ess-7-3-7",
+        "code": "7.3.7",
+        "label": "Disposal trade-offs",
+        "topic": "e-7",
+        "strand": "e-7-3",
+        "level": "SL/HL",
+        "application": "Distinguish landfill disposal from generation, recycling and resource recovery."
+      }
+    ],
+    "rwanda-plastics-law": [
+      {
+        "id": "ess-7-3-6",
+        "code": "7.3.6",
+        "label": "Prevention hierarchy",
+        "topic": "e-7",
+        "strand": "e-7-3",
+        "level": "SL/HL",
+        "application": "Apply prevention at source to restrictions on single-use plastic items."
+      },
+      {
+        "id": "ess-hl-a-1",
+        "code": "HL.a.1",
+        "label": "Legal enforcement",
+        "topic": "e-law",
+        "strand": "e-law-1",
+        "level": "HL",
+        "application": "Distinguish statutory prohibition, enforcement responsibilities and actual compliance."
+      }
+    ],
+    "kalundborg-symbiosis": [
+      {
+        "id": "ess-7-3-9",
+        "code": "7.3.9",
+        "label": "Circular material use",
+        "topic": "e-7",
+        "strand": "e-7-3",
+        "level": "SL/HL",
+        "application": "Draw by-product exchanges between industries as circular resource transfers; evaluate remaining upstream inputs."
+      },
+      {
+        "id": "ess-7-1-9",
+        "code": "7.1.9",
+        "label": "Sustainable management",
+        "topic": "e-7",
+        "strand": "e-7-1",
+        "level": "SL/HL",
+        "application": "Assess coordinated industrial reuse against independent measures of net resource savings."
+      }
+    ],
+    "hk-population-change-2021-25": [
+      {
+        "id": "ess-8-1-3",
+        "code": "8.1.3",
+        "label": "Population metrics",
+        "topic": "e-8",
+        "strand": "e-8-1",
+        "level": "SL/HL",
+        "application": "Compare reported population totals and explain why stocks differ from annual flows."
+      }
+    ],
+    "japan-ageing-2024": [
+      {
+        "id": "ess-8-1-10",
+        "code": "8.1.10",
+        "label": "Dependency and momentum",
+        "topic": "e-8",
+        "strand": "e-8-1",
+        "level": "HL",
+        "application": "Use the 65+ share to discuss dependency, distinguishing age share from the dependency ratio."
+      },
+      {
+        "id": "ess-8-1-11",
+        "code": "8.1.11",
+        "label": "Contrasting national patterns",
+        "topic": "e-8",
+        "strand": "e-8-1",
+        "level": "HL",
+        "application": "Compare an ageing national population with a youthful national population using consistent indicators."
+      }
+    ],
+    "curitiba-brt": [
+      {
+        "id": "ess-8-2-8",
+        "code": "8.2.8",
+        "label": "Spatial planning",
+        "topic": "e-8",
+        "strand": "e-8-2",
+        "level": "SL/HL",
+        "application": "Link transport corridors and spatial planning, including access and land use."
+      },
+      {
+        "id": "ess-8-2-9",
+        "code": "8.2.9",
+        "label": "Sustainable planning",
+        "topic": "e-8",
+        "strand": "e-8-2",
+        "level": "SL/HL",
+        "application": "Evaluate dedicated bus corridors and unified fares by access, modal shift and affordability rather than route length alone."
+      }
+    ],
+    "london-ulez-2024": [
+      {
+        "id": "ess-8-3-4",
+        "code": "8.3.4",
+        "label": "Air-quality interventions",
+        "topic": "e-8",
+        "strand": "e-8-3",
+        "level": "SL/HL",
+        "application": "Evaluate the low-emission zone using estimated NO₂ changes relative to a counterfactual, not observed causal proof."
+      },
+      {
+        "id": "ess-8-3-7",
+        "code": "8.3.7",
+        "label": "Emission reduction",
+        "topic": "e-8",
+        "strand": "e-8-3",
+        "level": "SL/HL",
+        "application": "Connect cleaner vehicle standards to reduced emissions; distinguish emissions from ambient concentrations."
+      },
+      {
+        "id": "ess-hl-b-3",
+        "code": "HL.b.3",
+        "label": "Market failure",
+        "topic": "e-econ",
+        "strand": "e-econ-1",
+        "level": "HL",
+        "application": "Apply intervention to external pollution costs; evaluate equity and counterfactual uncertainty."
+      }
+    ],
+    "us-acid-rain": [
+      {
+        "id": "ess-8-3-7",
+        "code": "8.3.7",
+        "label": "Emission reduction",
+        "topic": "e-8",
+        "strand": "e-8-3",
+        "level": "SL/HL",
+        "application": "Relate sulfur-emission controls to observed air and deposition trends."
+      },
+      {
+        "id": "ess-8-3-5",
+        "code": "8.3.5",
+        "label": "Acid deposition chemistry",
+        "topic": "e-8",
+        "strand": "e-8-3",
+        "level": "SL/HL",
+        "application": "Explain conversion of sulfur and nitrogen emissions to acidic compounds and compare observed deposition with emissions."
+      }
+    ],
+    "ev-supply-concentration-2025": [
+      {
+        "id": "ess-7-2-10",
+        "code": "7.2.10",
+        "label": "Battery material challenges",
+        "topic": "e-7",
+        "strand": "e-7-2",
+        "level": "HL",
+        "application": "Distinguish electric car, cathode material and battery-cell production shares; assess supply-chain vulnerability."
+      },
+      {
+        "id": "ess-7-1-21",
+        "code": "7.1.21",
+        "label": "Global interdependence",
+        "topic": "e-7",
+        "strand": "e-7-1",
+        "level": "HL",
+        "application": "Map concentrated production and international dependence without conflating manufacturing and mineral reserves."
+      }
+    ],
+    "global-food-waste-2022": [
+      {
+        "id": "ess-5-2-20",
+        "code": "5.2.20",
+        "label": "Global food distribution",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "HL",
+        "application": "Distinguish food waste at retail, service and household stages from food availability or hunger."
+      },
+      {
+        "id": "ess-7-3-6",
+        "code": "7.3.6",
+        "label": "Prevention hierarchy",
+        "topic": "e-7",
+        "strand": "e-7-3",
+        "level": "SL/HL",
+        "application": "Prioritise waste prevention and distinguish edible from inedible parts in the reported estimate."
+      }
+    ],
+    "ethiopia-psnp-food-security": [
+      {
+        "id": "ess-5-2-12",
+        "code": "5.2.12",
+        "label": "Food access and nutrition",
+        "topic": "e-5",
+        "strand": "e-5-2",
+        "level": "SL/HL",
+        "application": "Use household food-gap evidence to evaluate a safety net as an access intervention, not a crop-yield programme."
+      }
+    ],
+    "costa-rica-forest-finance": [
+      {
+        "id": "ess-hl-b-2",
+        "code": "HL.b.2",
+        "label": "Environmental economics",
+        "topic": "e-econ",
+        "strand": "e-econ-1",
+        "level": "HL",
+        "application": "Explain payments for environmental services as an economic incentive and distinguish participation from causal forest recovery."
+      },
+      {
+        "id": "ess-3-3-13",
+        "code": "3.3.13",
+        "label": "Evaluating outcomes",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "HL",
+        "application": "Evaluate conservation finance using forest condition, additionality and equity rather than enrolment alone."
+      }
+    ],
+    "carbon-price-coverage": [
+      {
+        "id": "ess-hl-b-4",
+        "code": "HL.b.4",
+        "label": "Polluter pays",
+        "topic": "e-econ",
+        "strand": "e-econ-1",
+        "level": "HL",
+        "application": "Connect carbon pricing to polluter-pays incentives; compare coverage with price level and actual emission outcomes."
+      },
+      {
+        "id": "ess-6-3-3",
+        "code": "6.3.3",
+        "label": "Mitigation",
+        "topic": "e-6",
+        "strand": "e-6-3",
+        "level": "SL/HL",
+        "application": "Assess carbon pricing as mitigation; coverage alone does not quantify reductions."
+      }
+    ],
+    "aquaculture-production-2022": [
+      {
+        "id": "ess-4-3-10",
+        "code": "4.3.10",
+        "label": "Aquaculture",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Interpret combined fisheries and aquaculture output; assess feed, habitat and pollution costs separately."
+      },
+      {
+        "id": "ess-4-3-3",
+        "code": "4.3.3",
+        "label": "Seafood demand",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Distinguish total production, consumption and demand; include aquatic animals and algae consistently."
+      }
+    ]
+  },
+  "geoPointApplications": {
+    "turkiye-earthquakes-2023": {
+      "g-d-2-s3": "Building vulnerability, design, tenure and resources affect losses and recovery; direct damage does not quantify each factor."
+    },
+    "tonga-damage-recovery": {
+      "g-d-2-s4": "Island remoteness, damaged cable and marine transport dependence amplified disruption; the event does not quantify the separate timing effect.",
+      "g-power-2-s2": "Compare the later resilience grant and contingent emergency financing; grant and financing option are distinct, not debt relief."
+    },
+    "bangladesh-evacuation-amphan": {
+      "g-d-4-s2": "Forecasts, shelters and evacuation are direct preparedness evidence; the evacuation total is not an estimate of lives saved or insurance effectiveness."
+    },
+    "premier-league-geography": {
+      "g-e-2-s2": "International fan visits demonstrate an international catchment alongside local stadium catchments; visitor origins and distance-decay need further evidence."
+    },
+    "atacama-lithium": {
+      "g-power-3-s3": "Lithium-rich brine illustrates strategic resource availability and arid constraints; it does not measure geographical isolation."
+    },
+    "pinatubo-1991": {
+      "g-climate-1-s2": "Sulphate aerosol scattering and reported regional cooling illustrate a natural volcanic forcing, not changes in solar output."
+    },
+    "india-diaspora": {
+      "g-dev-2-s1": "Country-of-birth stocks demonstrate changing population composition and diaspora connections; they do not measure identity or cultural practices."
+    },
+    "hk-contested-redevelopment": {
+      "g-g-1-s2": "Mixed-use redevelopment and project scale illustrate land-use planning and potential land-value change; no CBD price gradient is measured."
     }
   }
 }
