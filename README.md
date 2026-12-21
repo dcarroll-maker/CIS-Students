@@ -4,6 +4,12 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Digital textbook, examination workshops and visual lab v4.2.0 · 21 December 2026
+- [Digital textbook](tools/lessons/textbook.html?subject=ess) · 481 new ESS point explanations and the existing 174 Geography explanations, topic sources and connected resources.
+- [Exam workshops](tools/study/connected-workshops.html) · 24 extended-response and 10 data-response workshops.
+- [Visual investigations](tools/lessons/visual-lab.html) · 39 interactive models (5 new), 47 concept drawings and source-linked real data and mapped cases.
+- [Release notes](STUDENT_LEARNING_V420_CHANGELOG.md).
+
 ## Simplified public student experience v4.1.1 · 21 December 2026
 - Both course menus prioritise learning, study resources, evidence and examinations; secondary tools remain under More resources.
 - Mobile Geography course menu opens on demand; compact learning-section tabs and expandable course overview.

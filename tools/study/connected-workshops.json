@@ -1,0 +1,800 @@
+{
+  "schema": 1,
+  "scope": "Original student practice; indicative self-review not official examination markschemes. Dated source-linked data extracts retained with limitations.",
+  "questions": [
+    {
+      "id": "v420-g-pop-extended",
+      "topic": "g-pop",
+      "strand": "Paper 2 · Changing population",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the usefulness of demographic transition models for explaining contemporary population change.",
+      "practiceGuidance": "Compare stages and explain mechanisms; use two contrasting places; judge usefulness versus migration, momentum and policy. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "The model explains how declining mortality, then fertility, can produce a period of high natural increase. In Japan, a low fertility and older age profile illustrate late transition pressures, but immigration and age structure can modify growth independently of birth and death rates. Niger offers a contrast in youthful structure and high fertility, yet the timing of transitions varies with education, healthcare, policy and income. The model describes a common sequence, not a universal prediction; use dated age-specific rates and net migration to test it."
+    },
+    {
+      "id": "v420-g-climate-extended",
+      "topic": "g-climate",
+      "strand": "Paper 2 · Global climate",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the relative importance of physical exposure and social vulnerability in determining climate risk.",
+      "practiceGuidance": "Distinguish hazard, exposure and vulnerability; compare scales and specific evidence; reach a conditional judgement. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Physical exposure varies with location, such as low coastal elevation or urban heat. Similar exposure can produce unequal outcomes because housing quality, access to cooling, healthcare, incomes and warnings influence vulnerability. Adaptation can reduce risk despite unchanged physical hazard, while severe events can exceed infrastructure capacity. Compare neighbourhood-level data and climate hazards. Neither exposure nor vulnerability alone explains risk; they interact with adaptive capacity."
+    },
+    {
+      "id": "v420-g-res-extended",
+      "topic": "g-res",
+      "strand": "Paper 2 · Global resource consumption and security",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "To what extent",
+      "marks": 10,
+      "prompt": "To what extent can resource efficiency resolve resource insecurity?",
+      "practiceGuidance": "Explain absolute versus relative savings; use a named nexus example; evaluate diversification, equity and rebound. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Efficiency reduces inputs per unit of service and may reduce reliance on imports, for example efficient buildings and water systems. However, rising demand and rebound can offset savings; imported supply chains can relocate impacts. Hong Kong's diversified water sources show why efficiency works best with supply diversification and governance. Security includes affordability, access and reliable supply, so demand-side efficiency alone cannot address concentrated supply or unstable prices."
+    },
+    {
+      "id": "v420-g-a-extended",
+      "topic": "g-a",
+      "strand": "Option A · Freshwater",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate integrated catchment management as a response to flood risk.",
+      "practiceGuidance": "Explain hydrology, spatial transfer and flood risk; compare two approaches; judge suitability by scale and event magnitude. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Catchment management can combine upstream retention, restored floodplains, permeable surfaces, warnings and engineered storage, reducing runoff peaks or exposure. Singapore's naturalised Kallang River illustrates multifunctional space, while engineered storage such as Hong Kong's Happy Valley can manage local flows where space is limited. Upstream retention may be constrained by saturation and land competition; major events may exceed design standards. A coordinated portfolio with development controls and maintenance is more reliable than an isolated measure."
+    },
+    {
+      "id": "v420-g-b-extended",
+      "topic": "g-b",
+      "strand": "Option B · Oceans and coastal margins",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate managed coastal realignment as a strategy for coastal resilience.",
+      "practiceGuidance": "Link wave energy and sediment; discuss ecological and land-use trade-offs; make a contextual comparison. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Realignment allows chosen land to flood, creating intertidal habitats that dissipate wave energy and reduce pressure behind a new defence line. Medmerry demonstrates accommodation and habitat restoration; hard engineering can remain appropriate for dense assets with little relocation space. Realignment incurs land-use and compensation costs, needs sediment supply and may fail if sea-level rise exceeds accretion. The best strategy depends on coastal processes, assets and an equitable long-term plan."
+    },
+    {
+      "id": "v420-g-c-extended",
+      "topic": "g-c",
+      "strand": "Option C · Extreme environments",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "To what extent",
+      "marks": 10,
+      "prompt": "To what extent can economic development in extreme environments be sustainable?",
+      "practiceGuidance": "Use cold and/or arid examples; balance economic, environmental and social effects; assess resilience and scale. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Tourism and mineral extraction create jobs and infrastructure in marginal environments, but slow ecosystem recovery, remoteness and high resource costs make impacts persistent. Svalbard tourism provides income while increasing transport and visitor pressures; dryland restoration can support livelihoods but depends on water and local participation. Limits on visitor numbers, restoration and alternative livelihoods can reduce impacts; climate change can undermine plans. Sustainability is conditional on respecting ecosystem thresholds and sharing benefits locally."
+    },
+    {
+      "id": "v420-g-d-extended",
+      "topic": "g-d",
+      "strand": "Option D · Geophysical hazards",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the relative importance of monitoring and preparedness in reducing geophysical hazard risk.",
+      "practiceGuidance": "Distinguish prediction, monitoring and preparedness; link response to hazard type; evaluate institutional capacity. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Monitoring can detect some precursors to volcanic activity and support hazard maps and warnings, but earthquake prediction remains limited. Preparedness includes building codes, drills, evacuation access and trusted communications; these reduce vulnerability even with little warning. Mount St Helens demonstrates changing hazards and long-term monitoring, while earthquake-prone Japan illustrates the significance of resilient infrastructure. Effectiveness depends on enforcement, affordability and warning response, so integrated risk reduction is preferable."
+    },
+    {
+      "id": "v420-g-e-extended",
+      "topic": "g-e",
+      "strand": "Option E · Leisure, tourism and sport",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate tourism management policies designed to reduce negative impacts in destinations.",
+      "practiceGuidance": "Explain carrying capacity and leakage; compare approaches; judge based on measured impacts and equity. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Visitor caps, timed access and fees can reduce peak pressure and generate management income, while infrastructure and dispersed itineraries distribute demand. Venice access fees target day visits but do not alone demonstrate reduced congestion; conservation tourism can support community benefits when revenues and decisions are shared. Policies can displace visitors elsewhere or reduce livelihoods. Assess trends in crowding, ecosystem quality, visitor spending and resident well-being, rather than arrivals alone."
+    },
+    {
+      "id": "v420-g-f-extended",
+      "topic": "g-f",
+      "strand": "Option F · Food and health",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the claim that global food insecurity is primarily a problem of insufficient production.",
+      "practiceGuidance": "Distinguish availability, access, utilisation and stability; use examples; evaluate limits of production-focused approaches. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Higher yields can reduce shortages in areas of low land productivity, particularly when resilient crops and water access improve output. However, global availability does not ensure equitable access: poverty, conflict, distribution, price and food losses can prevent consumption. UNEP food-waste estimates highlight potential reductions in loss but not automatic redistribution. Food security requires stable access and nutrition, so production gains should complement poverty reduction, storage and governance."
+    },
+    {
+      "id": "v420-g-g-extended",
+      "topic": "g-g",
+      "strand": "Option G · Urban environments",
+      "subject": "geography",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate green infrastructure as a response to urban environmental inequality.",
+      "practiceGuidance": "Explain two mechanisms; evaluate distribution and displacement; compare with planning or transport approaches. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Trees, parks, wetlands and permeable surfaces cool neighbourhoods, reduce runoff and improve access to recreation. Benefits depend on location, maintenance and accessibility; greening can raise land values and displace poorer residents. High-density Hong Kong requires integration with transit, drainage and affordable housing. Compare temperature and flood indicators with neighbourhood demographics. Green infrastructure is valuable but equitable planning is needed to ensure benefits reach vulnerable residents."
+    },
+    {
+      "id": "v420-g-power-extended",
+      "topic": "g-power",
+      "strand": "Paper 3 HL · Power, places and networks",
+      "subject": "geography",
+      "level": "HL",
+      "paper": "Paper 3",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "To what extent",
+      "marks": 10,
+      "prompt": "To what extent do global production networks redistribute economic power?",
+      "practiceGuidance": "Explain value chains and bargaining; use a named firm; judge across firms, workers and states. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Production networks allow firms to locate stages where costs, skills and infrastructure suit them; suppliers can gain employment, investment and knowledge. Lead firms often retain control of brands, intellectual property and procurement, limiting supplier margins. Apple's outsourced network illustrates geographic separation of production and control; governments and suppliers can build capabilities or regulate labour to negotiate better returns. Power is redistributed unevenly rather than simply transferred from one country to another."
+    },
+    {
+      "id": "v420-g-dev-extended",
+      "topic": "g-dev",
+      "strand": "Paper 3 HL · Human development and diversity",
+      "subject": "geography",
+      "level": "HL",
+      "paper": "Paper 3",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the contribution of education and healthcare to reducing development inequalities.",
+      "practiceGuidance": "Link capabilities and access; evaluate quality, distribution and institutions; reach a balanced judgement. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Education expands skills and participation, while healthcare reduces preventable illness and supports productive lives. Access often differs by gender, income and location; improved national averages may conceal gaps. Rwanda's political representation illustrates how institutions can change distribution, while targeted services and infrastructure enable access. Services alone are insufficient without employment, rights and equitable financing. Examine disaggregated outcomes and longitudinal evidence."
+    },
+    {
+      "id": "v420-g-risk-extended",
+      "topic": "g-risk",
+      "strand": "Paper 3 HL · Global risks and resilience",
+      "subject": "geography",
+      "level": "HL",
+      "paper": "Paper 3",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the benefits and limitations of diversifying global supply chains.",
+      "practiceGuidance": "Explain cascading risk and network dependence; use a named disruption; assess costs and shared dependencies. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Diversifying suppliers and routes reduces dependence on a single chokepoint or region and can improve continuity during disruptions, as Red Sea rerouting shows. Additional inventory and sourcing can raise costs, time and emissions; suppliers may share upstream dependencies, limiting real diversification. Network mapping and scenario testing reveal hidden concentration. Diversification is most effective alongside redundancy, transparent sourcing and contingency plans."
+    },
+    {
+      "id": "v420-e-1-extended",
+      "topic": "e-1",
+      "strand": "Topic 1 · Foundation",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the usefulness of systems models for managing environmental issues.",
+      "practiceGuidance": "Identify boundary, flows and feedback; explain an applied example; evaluate assumptions and validation. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Stock-flow diagrams reveal system boundaries, flows and feedback, helping managers anticipate side effects. A lake nutrient budget can link fertiliser, algal growth and oxygen demand, but simplified parameters may omit internal sediment release, seasonality or stakeholder behaviour. Balancing and reinforcing feedbacks help explain recovery or abrupt change, yet the model must be validated and uncertainty communicated. Use models to test alternatives, not as exact predictions; monitoring and adaptation remain essential."
+    },
+    {
+      "id": "v420-e-2-extended",
+      "topic": "e-2",
+      "strand": "Topic 2 · Ecology",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the effect of human activity on ecosystem productivity and energy transfer.",
+      "practiceGuidance": "Use GPP/NPP correctly; explain energy pathways and human examples; distinguish productivity from integrity. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Nutrient addition can increase producers' GPP when nutrients limit growth, but blooms can reduce light and increase respiratory oxygen demand after decomposition. Deforestation lowers biomass and alters food-web pathways; harvesting consumers can create trophic cascades. NPP equals GPP minus producer respiration and should be measured over comparable intervals. Higher primary production is not always healthier or more diverse. Impact depends on pressure, ecosystem state and recovery feedbacks."
+    },
+    {
+      "id": "v420-e-3-extended",
+      "topic": "e-3",
+      "strand": "Topic 3 · Biodiversity and conservation",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the effectiveness of combining protected areas and ecological restoration.",
+      "practiceGuidance": "Compare conservation strategies; evaluate ecological/social outcomes; use named evidence and limitations. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Protected areas can reduce habitat conversion and exploitation, preserving populations and reference ecosystems; restoration can reconnect fragmented habitats and re-establish ecological processes. Captive breeding may support recovery if threats are controlled. Design, connectivity, enforcement and climate change influence success. Great Barrier Reef zoning can support targeted fish biomass, while coral heat stress may persist. Compare measured population and habitat trends, and include local rights. A combined approach is strongest where root threats are addressed."
+    },
+    {
+      "id": "v420-e-4-extended",
+      "topic": "e-4",
+      "strand": "Topic 4 · Water",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate strategies for improving freshwater security without increasing environmental pressure.",
+      "practiceGuidance": "Explain quantity, quality and access; compare demand and supply; evaluate nexus trade-offs. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Demand reduction through leak repair, efficient irrigation and reuse reduces abstraction and pollution. Supply diversification, such as reservoirs and desalination, can improve drought resilience but may affect river flows, energy demand and brine disposal. Hong Kong's mixed water sources illustrate system trade-offs; sanitation and equitable pricing determine access. Integrated catchment management and environmental flows are necessary to prevent transferring scarcity elsewhere. Evaluate both water consumed and ecosystem quality."
+    },
+    {
+      "id": "v420-e-5-extended",
+      "topic": "e-5",
+      "strand": "Topic 5 · Land",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the claim that intensive agriculture is incompatible with soil sustainability.",
+      "practiceGuidance": "Explain soil processes; compare farming practices; evaluate yield, input and land-use trade-offs. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Intensive systems may increase yield per hectare, potentially reducing land expansion, but tillage, fertiliser excess, compaction and monoculture can degrade soils and biodiversity. Precision nutrient management, rotations, cover crops and organic inputs may maintain fertility while reducing losses. Alternatives may have lower yields or different labour and land requirements. Compare soil organic carbon, erosion, nutrient balances and yield over time; sustainability depends on site-specific management and total food-system effects."
+    },
+    {
+      "id": "v420-e-6-extended",
+      "topic": "e-6",
+      "strand": "Topic 6 · Atmosphere and climate change",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the relative roles of climate mitigation and adaptation.",
+      "practiceGuidance": "Distinguish mechanisms and timescales; use named or clearly specified examples; reach a complementary judgement. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Mitigation reduces future forcing through decarbonisation, methane control and durable sinks; benefits accumulate globally and over time. Adaptation reduces current and unavoidable impacts through heat plans, flood management and resilient crops but may hit limits or transfer risk. Wealth and responsibility differ, so finance and participation matter. Without mitigation, adaptation needs grow; without adaptation, present vulnerability persists. Use complementary responses with evaluated costs, emissions and exposure indicators."
+    },
+    {
+      "id": "v420-e-7-extended",
+      "topic": "e-7",
+      "strand": "Topic 7 · Natural resources",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate circular economy strategies as a response to resource depletion.",
+      "practiceGuidance": "Apply hierarchy and stocks/flows; assess limitations and rebound; use outcome indicators. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Repair, reuse and design for recycling reduce demand for virgin materials and extend product life; recovery can also reduce landfill pressure. However, recycling needs energy, recovered material quality can decline and rising consumption may offset savings. Prevention and product longevity are higher-priority strategies where feasible. Compare life-cycle extraction, energy, material recovery and access to repair rather than recycling percentage alone. Circular strategies slow depletion but cannot create perfectly closed loops."
+    },
+    {
+      "id": "v420-e-8-extended",
+      "topic": "e-8",
+      "strand": "Topic 8 · Human populations and urban systems",
+      "subject": "ess",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the role of urban planning in improving environmental quality and human well-being.",
+      "practiceGuidance": "Link mechanisms to outcomes; evaluate trade-offs and inequality; use local evidence. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Compact mixed development can shorten journeys and support transit, reducing some emissions; green-blue infrastructure reduces heat and runoff. Housing affordability and uneven green access influence who benefits, and dense development may worsen local pollution without ventilation and clean transport. Hong Kong air-quality trends illustrate the need to examine exposure rather than average reductions. Planning is most effective when transport, housing, drainage and biodiversity policies are coordinated."
+    },
+    {
+      "id": "v420-e-law-extended",
+      "topic": "e-law",
+      "strand": "HL lens · Environmental law",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate environmental law as a tool for improving ecosystem integrity.",
+      "practiceGuidance": "Explain enforcement and scales; compare instruments; distinguish legal outcomes from ecological outcomes. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Legal standards and protected areas create enforceable duties and can deter harmful activity through sanctions and liability. Outcomes depend on monitoring, enforcement and institutional resources; rights and participation improve legitimacy. The Montreal Protocol illustrates coordinated controls, but recovery takes time due to persistent substances. Economic incentives and restoration can complement regulation. Assess actual compliance and ecological trends rather than the existence of a law."
+    },
+    {
+      "id": "v420-e-econ-extended",
+      "topic": "e-econ",
+      "strand": "HL lens · Environmental and ecological economics",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the effectiveness of market-based instruments for reducing negative environmental externalities.",
+      "practiceGuidance": "Explain incentives and externalities; compare tax and cap; evaluate enforcement, equity and ecological limits. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "A pollution tax internalises some social cost, raising incentives to reduce emissions; cap-and-trade sets a quantity limit but permit prices vary. Both require reliable measurement and enforcement. Incorrect prices, exemptions, regressive costs and leakage can weaken results; revenue recycling and standards can improve equity and certainty. Evaluate emissions and distribution rather than revenue or coverage alone. Market instruments can help but may not represent irreversible ecological losses or intrinsic values."
+    },
+    {
+      "id": "v420-e-eth-extended",
+      "topic": "e-eth",
+      "strand": "HL lens · Environmental ethics",
+      "subject": "ess",
+      "level": "HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS extended-response workshop",
+      "practiceType": "Extended response skills",
+      "command": "Evaluate",
+      "marks": 10,
+      "prompt": "Evaluate the usefulness of competing ethical frameworks for resolving a conservation conflict.",
+      "practiceGuidance": "Apply at least two frameworks; distinguish intrinsic/instrumental value; recognise affected groups and justify judgement. Indicative self-review: accurate knowledge (0–3), developed reasoning and evidence (0–4), balanced supported judgement (0–3). Not an official IB markscheme.",
+      "skill": "Extended response",
+      "difficulty": "Advanced",
+      "stimulus": "",
+      "sample": "Consequentialist reasoning compares benefits and harms to wildlife and livelihoods; rights-based reasoning may reject displacement without consent even if aggregate benefits are large. Ecocentric approaches emphasise ecosystem integrity, while virtue ethics invites responsible stewardship. A protected-area decision should incorporate ecological evidence, community rights and uncertainty, rather than assuming a single value system resolves conflict. A justified judgement identifies whose interests count and the trade-offs it accepts."
+    },
+    {
+      "id": "v420-g-pop-data",
+      "subject": "geography",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the percentage change in Hong Kong's mid-year population from 2023 to 2025. Explain why this cannot establish natural decrease.",
+      "practiceGuidance": "(7,498,900 − 7,536,100)/7,536,100 ×100 ≈ −0.49%. Population change includes net migration as well as natural change; aligned birth, death and migration data are needed. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "Hong Kong population change and natural increase (2021–2025; C&SD April 2026 Monthly Digest, tables 1.1–1.2, p.4) · people\n2021: 7413100\n2022: 7346100\n2023: 7536100\n2024: 7524100\n2025: 7498900\nSource: https://www.censtatd.gov.hk/en/data/stat_report/product/B1010002/att/B10100022026MM04B0100.pdf\nLimitation: Mid-year totals and calendar-year rates must not be mechanically combined to estimate net migration. Rates are rounded, so subtraction can differ from the separately published natural-increase rate.",
+      "dataset": "hk-population-change-2021-25",
+      "rows": [
+        [
+          "2021",
+          7413100
+        ],
+        [
+          "2022",
+          7346100
+        ],
+        [
+          "2023",
+          7536100
+        ],
+        [
+          "2024",
+          7524100
+        ],
+        [
+          "2025",
+          7498900
+        ]
+      ],
+      "unit": "people",
+      "source": "https://www.censtatd.gov.hk/en/data/stat_report/product/B1010002/att/B10100022026MM04B0100.pdf",
+      "date": "2021–2025; C&SD April 2026 Monthly Digest, tables 1.1–1.2, p.4",
+      "limit": "Mid-year totals and calendar-year rates must not be mechanically combined to estimate net migration. Rates are rounded, so subtraction can differ from the separately published natural-increase rate."
+    },
+    {
+      "id": "v420-g-a-data",
+      "subject": "geography",
+      "topic": "g-a",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the rainfall departure from the 1991–2020 normal, in millimetres and percent. Explain one reason annual totals are insufficient for flood management.",
+      "practiceGuidance": "2558.7−2431.2=127.5 mm; 127.5/2431.2 ×100 ≈5.24%. Peaks, storm duration, antecedent saturation and spatial distribution matter for flood risk. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "Hong Kong rainfall variability in 2025 (2025 observations; HKO annual review, January 2026) · mm annual rainfall\n1991–2020 normal: 2431.2\n2025 annual total: 2558.7\nSource: https://www.hko.gov.hk/en/wxinfo/pastwx/2025/ywx2025.htm\nLimitation: A single year against a normal cannot establish a trend or attribute individual events to climate change.",
+      "dataset": "hk-rainfall-2025",
+      "rows": [
+        [
+          "1991–2020 normal",
+          2431.2
+        ],
+        [
+          "2025 annual total",
+          2558.7
+        ]
+      ],
+      "unit": "mm annual rainfall",
+      "source": "https://www.hko.gov.hk/en/wxinfo/pastwx/2025/ywx2025.htm",
+      "date": "2025 observations; HKO annual review, January 2026",
+      "limit": "A single year against a normal cannot establish a trend or attribute individual events to climate change."
+    },
+    {
+      "id": "v420-g-e-data",
+      "subject": "geography",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the absolute increase in visitor arrivals between 2023 and 2025. Suggest why the change in visits may not match the change in tourism revenue.",
+      "practiceGuidance": "49.89−34=15.89 million arrivals. Spending per visit, length of stay, price changes and visitor mix can vary; arrivals are visits not unique people. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "Hong Kong visitor recovery 2023–2025 (2023–2025; Immigration Department annual reviews) · million arrivals\n2023: 34\n2024: 44.5\n2025: 49.89\nSource: https://www.info.gov.hk/gia/general/202602/13/P2026021300683p.htm\nLimitation: Arrivals count visits, not unique individuals, overnight stays or revenue. The series cannot isolate policy effects.",
+      "dataset": "hk-tourism-recovery-2025",
+      "rows": [
+        [
+          "2023",
+          34
+        ],
+        [
+          "2024",
+          44.5
+        ],
+        [
+          "2025",
+          49.89
+        ]
+      ],
+      "unit": "million arrivals",
+      "source": "https://www.info.gov.hk/gia/general/202602/13/P2026021300683p.htm",
+      "date": "2023–2025; Immigration Department annual reviews",
+      "limit": "Arrivals count visits, not unique individuals, overnight stays or revenue. The series cannot isolate policy effects."
+    },
+    {
+      "id": "v420-g-g-data",
+      "subject": "geography",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the difference between the central and outer London estimated percentage reductions in roadside NO₂. Explain why these data do not establish which residents were exposed to less NO₂.",
+      "practiceGuidance": "54−24=30 percentage points. The comparison is against modelled no-ULEZ scenarios with different baseline concentrations; personal exposure depends on time, location and population distribution. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "London ULEZ: urban air pollution and unequal exposure (2024 modelled concentrations; March 2025 one-year report) · % lower roadside NO₂ versus estimated no-ULEZ scenario\nLondon-wide: 27\nCentral London: 54\nInner London: 29\nOuter London: 24\nSource: https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/environment-and-climate-change-publications/london-wide-ultra-low-emission-zone-one-year-report\nLimitation: Percentages compare with a modelled counterfactual, not a directly observed before/after change. NO₂ is only one pollutant; reductions are not equivalent to changes in mortality or uniform exposure.",
+      "dataset": "london-ulez-2024",
+      "rows": [
+        [
+          "London-wide",
+          27
+        ],
+        [
+          "Central London",
+          54
+        ],
+        [
+          "Inner London",
+          29
+        ],
+        [
+          "Outer London",
+          24
+        ]
+      ],
+      "unit": "% lower roadside NO₂ versus estimated no-ULEZ scenario",
+      "source": "https://www.london.gov.uk/programmes-strategies/environment-and-climate-change/environment-and-climate-change-publications/london-wide-ultra-low-emission-zone-one-year-report",
+      "date": "2024 modelled concentrations; March 2025 one-year report",
+      "limit": "Percentages compare with a modelled counterfactual, not a directly observed before/after change. NO₂ is only one pollutant; reductions are not equivalent to changes in mortality or uniform exposure."
+    },
+    {
+      "id": "v420-g-risk-data",
+      "subject": "geography",
+      "topic": "g-risk",
+      "level": "HL",
+      "paper": "Paper 3",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the percentage of estimated direct physical damage located in Tongatapu. Explain why this share is not an estimate of all social or economic impacts.",
+      "practiceGuidance": "69/90.4 ×100≈76.3%. The report estimates physical damage, excluding many indirect losses, service disruptions and wellbeing impacts. Geographic subset and sector categories overlap. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "Tonga 2022: volcanic hazard impacts and recovery (World Bank rapid assessment 14 February 2022; resilience operation January 2024) · US$ million estimated direct physical damage\nTotal damage: 90.4\nTongatapu damage (subset): 69\nAgricultural sector: 20.9\nInfrastructure: 20.9\nSource: https://www.worldbank.org/en/news/press-release/2022/02/14/tonga-volcanic-eruption-and-tsunami-world-bank-disaster-assessment-report-estimates-damages-at-us-90m\nLimitation: This early assessment estimates direct physical damages, not the total economic loss or long-term wellbeing. Tongatapu is a geographic subset; other rows are sector categories and must not be summed.",
+      "dataset": "tonga-damage-recovery",
+      "rows": [
+        [
+          "Total damage",
+          90.4
+        ],
+        [
+          "Tongatapu damage (subset)",
+          69
+        ],
+        [
+          "Agricultural sector",
+          20.9
+        ],
+        [
+          "Infrastructure",
+          20.9
+        ]
+      ],
+      "unit": "US$ million estimated direct physical damage",
+      "source": "https://www.worldbank.org/en/news/press-release/2022/02/14/tonga-volcanic-eruption-and-tsunami-world-bank-disaster-assessment-report-estimates-damages-at-us-90m",
+      "date": "World Bank rapid assessment 14 February 2022; resilience operation January 2024",
+      "limit": "This early assessment estimates direct physical damages, not the total economic loss or long-term wellbeing. Tongatapu is a geographic subset; other rows are sector categories and must not be summed."
+    },
+    {
+      "id": "v420-e-4-data",
+      "subject": "ess",
+      "topic": "e-4",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the change in safely managed sanitation between 2015 and 2024 in percentage points, then compare the 2024 safely managed and at-least-basic rates. Explain why the two measures must not be added.",
+      "practiceGuidance": "58−48=10 percentage points; 82−58=24 percentage points. Safely managed services are included in at least basic; summing overlaps double counts. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "Global sanitation service gap (2015 and 2024 estimates; WHO sanitation fact sheet) · percent\nSafely managed 2015: 48\nSafely managed 2024: 58\nAt least basic 2024: 82\nSource: https://www.who.int/news-room/fact-sheets/detail/sanitation\nLimitation: Service levels overlap; do not add them. Global aggregates hide inequalities by income, region and settlement.",
+      "dataset": "sanitation-service-gap",
+      "rows": [
+        [
+          "Safely managed 2015",
+          48
+        ],
+        [
+          "Safely managed 2024",
+          58
+        ],
+        [
+          "At least basic 2024",
+          82
+        ]
+      ],
+      "unit": "percent",
+      "source": "https://www.who.int/news-room/fact-sheets/detail/sanitation",
+      "date": "2015 and 2024 estimates; WHO sanitation fact sheet",
+      "limit": "Service levels overlap; do not add them. Global aggregates hide inequalities by income, region and settlement."
+    },
+    {
+      "id": "v420-e-6-data",
+      "subject": "ess",
+      "topic": "e-6",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the change in annual mean atmospheric CO₂ concentration between 2022 and 2025 at Mauna Loa. Explain why this is not the change in annual global emissions.",
+      "practiceGuidance": "427.35−418.53=8.82 ppm. Concentration is an atmospheric stock indicator influenced by emissions and uptake, not an annual flow; this is one station series. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "Mauna Loa atmospheric carbon dioxide: annual record (1959–2025; NOAA file created 5 August 2026) · ppm\n2022: 418.53\n2023: 421.08\n2024: 424.61\n2025: 427.35\nSource: https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt\nLimitation: Station-based annual means, not global averages or annual emissions. Source reports 0.12 ppm uncertainty for each annual value; data can be recalibrated. Site interruption is documented. Credit NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography.",
+      "dataset": "noaa-mlo-co2",
+      "rows": [
+        [
+          "2022",
+          418.53
+        ],
+        [
+          "2023",
+          421.08
+        ],
+        [
+          "2024",
+          424.61
+        ],
+        [
+          "2025",
+          427.35
+        ]
+      ],
+      "unit": "ppm",
+      "source": "https://gml.noaa.gov/webdata/ccgg/trends/co2/co2_annmean_mlo.txt",
+      "date": "1959–2025; NOAA file created 5 August 2026",
+      "limit": "Station-based annual means, not global averages or annual emissions. Source reports 0.12 ppm uncertainty for each annual value; data can be recalibrated. Site interruption is documented. Credit NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography."
+    },
+    {
+      "id": "v420-e-7-data",
+      "subject": "ess",
+      "topic": "e-7",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the relative change in municipal waste disposal per person per day between 2022 and 2024. Explain why disposal data alone cannot demonstrate that waste prevention succeeded.",
+      "practiceGuidance": "(1.40−1.51)/1.51×100≈−7.3%. Waste diversion, recycling, measurement and composition can alter disposal without reducing generation. Compare total waste generated and material flows. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "Hong Kong municipal waste disposal trend (2022–2024; EPD releases December 2024 and December 2025) · kg/person/day\n2022: 1.51\n2023: 1.44\n2024: 1.4\nSource: https://www.info.gov.hk/gia/general/202512/22/P2025122200312.htm\nLimitation: This series measures disposal, not all waste generated or causal impact of a policy. Figures rounded; source-reported annual changes can differ from calculations using rounded rates.",
+      "dataset": "hk-disposal-trend",
+      "rows": [
+        [
+          "2022",
+          1.51
+        ],
+        [
+          "2023",
+          1.44
+        ],
+        [
+          "2024",
+          1.4
+        ]
+      ],
+      "unit": "kg/person/day",
+      "source": "https://www.info.gov.hk/gia/general/202512/22/P2025122200312.htm",
+      "date": "2022–2024; EPD releases December 2024 and December 2025",
+      "limit": "This series measures disposal, not all waste generated or causal impact of a policy. Figures rounded; source-reported annual changes can differ from calculations using rounded rates."
+    },
+    {
+      "id": "v420-e-econ-data",
+      "subject": "ess",
+      "topic": "e-econ",
+      "level": "HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the percentage-point rise and relative increase in carbon-pricing coverage. Explain why greater coverage is insufficient evidence of reduced emissions.",
+      "practiceGuidance": "28−12=16 percentage points; 16/12×100≈133%. Coverage does not establish price levels, exemptions, enforcement, behavioural responses or emissions counterfactuals. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "Carbon pricing coverage over a decade (World Bank 2025 report, decade comparison) · percent\nEarlier coverage, decade comparison: 12\n2025 report coverage: 28\nSource: https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets\nLimitation: The earlier figure is a rounded decade comparison in the 2025 report, not a precisely dated annual series. This does not establish causal effectiveness or current coverage.",
+      "dataset": "carbon-price-coverage",
+      "rows": [
+        [
+          "Earlier coverage, decade comparison",
+          12
+        ],
+        [
+          "2025 report coverage",
+          28
+        ]
+      ],
+      "unit": "percent",
+      "source": "https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets",
+      "date": "World Bank 2025 report, decade comparison",
+      "limit": "The earlier figure is a rounded decade comparison in the 2025 report, not a precisely dated annual series. This does not establish causal effectiveness or current coverage."
+    },
+    {
+      "id": "v420-e-5-data",
+      "subject": "ess",
+      "topic": "e-5",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked data practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the combined share of food waste from food service and retailers. Compare this with the household share and explain one limitation for designing prevention policy.",
+      "practiceGuidance": "28+12=40%; household share 60%, 20 percentage points higher. Estimates include inedible parts and exclude production-stage losses; policy needs avoidable waste and local causes. Award up to 3 marks for method, result and units; up to 3 for correct explanation and interpretation. Indicative practice only.",
+      "skill": "Data interpretation",
+      "difficulty": "Intermediate",
+      "stimulus": "Food waste at consumer and retail stages (2022 estimates; UNEP Food Waste Index 2024, 27 March 2024) · percent of estimated mass\nHouseholds: 60\nFood service: 28\nRetail: 12\nSource: https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report\nLimitation: Rounded estimates do not measure preventable edible waste alone; production-stage losses are outside these categories.",
+      "dataset": "global-food-waste-2022",
+      "rows": [
+        [
+          "Households",
+          60
+        ],
+        [
+          "Food service",
+          28
+        ],
+        [
+          "Retail",
+          12
+        ]
+      ],
+      "unit": "percent of estimated mass",
+      "source": "https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report",
+      "date": "2022 estimates; UNEP Food Waste Index 2024, 27 March 2024",
+      "limit": "Rounded estimates do not measure preventable edible waste alone; production-stage losses are outside these categories."
+    }
+  ]
+}

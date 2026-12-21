@@ -1,0 +1,2038 @@
+{
+  "schema": 1,
+  "scope": "Original concise point-specific teaching explanations aligned to the CIS learning cues for the current 2026 ESS guide. Not reproduced syllabus wording or a substitute for full lessons. Reading links are topic-level references, not individual citations for every sentence.",
+  "sources": {
+    "e-1": [
+      [
+        "UN Sustainable Development Goals",
+        "https://sdgs.un.org/goals"
+      ],
+      [
+        "UNEP Global Resources Outlook",
+        "https://www.unep.org/en/publications/report/global-resources-outlook-2024"
+      ]
+    ],
+    "e-2": [
+      [
+        "OpenStax population and community ecology",
+        "https://openstax.org/books/biology-2e/pages/45-chapter-summary"
+      ],
+      [
+        "OpenStax ecosystem ecology",
+        "https://openstax.org/books/biology-2e/pages/46-chapter-summary"
+      ]
+    ],
+    "e-3": [
+      [
+        "Convention on Biological Diversity global framework",
+        "https://www.cbd.int/gbf"
+      ],
+      [
+        "IUCN Red List",
+        "https://www.iucnredlist.org/"
+      ]
+    ],
+    "e-4": [
+      [
+        "USGS Water Science School",
+        "https://www.usgs.gov/special-topics/water-science-school/water-cycle"
+      ],
+      [
+        "WHO sanitation",
+        "https://www.who.int/news-room/fact-sheets/detail/sanitation"
+      ]
+    ],
+    "e-5": [
+      [
+        "FAO Soils Portal",
+        "https://www.fao.org/land-water/land/land-governance-and-planning/land-resources-planning-toolbox/detail/fao-soils-portal/en"
+      ],
+      [
+        "UNEP food waste",
+        "https://www.unep.org/en/news-and-stories/press-release/world-squanders-over-1-billion-meals-day-un-report"
+      ]
+    ],
+    "e-6": [
+      [
+        "IPCC AR6 Synthesis Report",
+        "https://www.ipcc.ch/report/ar6/syr/summary-for-policymakers/"
+      ],
+      [
+        "UNEP ozone secretariat",
+        "https://ozone.unep.org/treaties/montreal-protocol"
+      ]
+    ],
+    "e-7": [
+      [
+        "UNEP Global Resources Outlook",
+        "https://www.unep.org/en/publications/report/global-resources-outlook-2024"
+      ]
+    ],
+    "e-8": [
+      [
+        "Hong Kong population statistics",
+        "https://www.censtatd.gov.hk/en/web_table.html?id=110-01002"
+      ],
+      [
+        "Hong Kong EPD roadside air quality",
+        "https://www.epd.gov.hk/epd/english/environmentinhk/air/prob_solutions/cleaning_air_atroad.html"
+      ]
+    ],
+    "e-law": [
+      [
+        "UNEP ozone treaty",
+        "https://ozone.unep.org/treaties/montreal-protocol"
+      ],
+      [
+        "Convention on Biological Diversity",
+        "https://www.cbd.int/gbf"
+      ]
+    ],
+    "e-econ": [
+      [
+        "UNEP resources outlook",
+        "https://www.unep.org/en/publications/report/global-resources-outlook-2024"
+      ],
+      [
+        "World Bank carbon pricing",
+        "https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets"
+      ]
+    ],
+    "e-eth": [
+      [
+        "UN Sustainable Development Goals",
+        "https://sdgs.un.org/goals"
+      ],
+      [
+        "Convention on Biological Diversity",
+        "https://www.cbd.int/gbf"
+      ]
+    ]
+  },
+  "records": [
+    {
+      "id": "ess-1-1-1",
+      "explanation": "A viewpoint is an individual interpretation of an environmental issue, influenced by experience, information and values. Different people can accept the same evidence yet recommend different actions."
+    },
+    {
+      "id": "ess-1-1-2",
+      "explanation": "Perspectives develop through education, culture, economic circumstances, political institutions and exposure to environmental experiences. They may change when evidence or personal circumstances change."
+    },
+    {
+      "id": "ess-1-1-3",
+      "explanation": "Values describe what people consider important; priorities rank competing goals. A community valuing clean water may oppose mining even when it brings employment."
+    },
+    {
+      "id": "ess-1-1-4",
+      "explanation": "Decisions reveal values through trade-offs: a government choosing a protected forest over commercial development gives greater weight to long-term ecological benefits than immediate revenue."
+    },
+    {
+      "id": "ess-1-1-5",
+      "explanation": "A values survey uses consistent questions to compare respondents' priorities. Sample representativeness, question wording, response bias and ethical consent affect conclusions."
+    },
+    {
+      "id": "ess-1-1-6",
+      "explanation": "Worldviews are broad culturally shaped beliefs about people's relationship to nature. Indigenous traditions, religious beliefs and industrial societies are diverse rather than internally uniform."
+    },
+    {
+      "id": "ess-1-1-7",
+      "explanation": "An environmental value system takes inputs such as media, culture and evidence and produces judgements, actions and resource choices; outcomes may feed back into beliefs."
+    },
+    {
+      "id": "ess-1-1-8",
+      "explanation": "Ecocentric approaches emphasise ecological integrity, anthropocentric approaches human welfare, and technocentric approaches technological solutions. These are models; actual viewpoints can overlap."
+    },
+    {
+      "id": "ess-1-1-9",
+      "explanation": "Perspectives evolve as scientific findings, environmental incidents, public campaigns and policy change what people know or value. Compare views before and after a documented event."
+    },
+    {
+      "id": "ess-1-1-10",
+      "explanation": "Environmental campaigning, science, law and activism have expanded public awareness from local pollution towards biodiversity and climate. Environmental movements vary across regions and historical periods."
+    },
+    {
+      "id": "ess-1-2-1",
+      "explanation": "A system consists of interacting components within a chosen boundary; changes in one component influence others through transfers, transformations and feedback."
+    },
+    {
+      "id": "ess-1-2-2",
+      "explanation": "Holistic analysis studies relationships and whole-system outcomes rather than isolated parts. A wetland's water regulation depends on soils, vegetation, water flows and land use together."
+    },
+    {
+      "id": "ess-1-2-3",
+      "explanation": "A stock is a quantity stored at a moment; a flow is a rate into or out of a stock. Draw boxes for stores and labelled arrows for flows, with correct units."
+    },
+    {
+      "id": "ess-1-2-4",
+      "explanation": "Transfers move material or energy without changing its form; transformations convert it, as when photosynthesis converts light energy into chemical energy."
+    },
+    {
+      "id": "ess-1-2-5",
+      "explanation": "Open systems exchange matter and energy; closed systems exchange energy but not matter. Earth approximates a closed system for matter but exchanges radiation."
+    },
+    {
+      "id": "ess-1-2-6",
+      "explanation": "Atmosphere, hydrosphere, biosphere and geosphere interact through cycles. Deforestation influences atmospheric carbon, soil erosion, evaporation and stream discharge."
+    },
+    {
+      "id": "ess-1-2-7",
+      "explanation": "System boundaries and scales depend on the question: a pond, catchment or planet can be studied separately, but cross-boundary flows and influences matter."
+    },
+    {
+      "id": "ess-1-2-8",
+      "explanation": "A balancing (negative) feedback counteracts a change: as body temperature rises, sweating increases heat loss. It can reduce a disturbance without eliminating all fluctuations."
+    },
+    {
+      "id": "ess-1-2-9",
+      "explanation": "Dynamic equilibrium occurs when opposing flows balance on average, while individual processes continue. A lake level can remain broadly stable despite continuous inflows and outflows."
+    },
+    {
+      "id": "ess-1-2-10",
+      "explanation": "A reinforcing (positive) feedback amplifies change: warming melts ice, decreases reflectivity and increases absorption. Positive refers to direction, not whether the outcome is desirable."
+    },
+    {
+      "id": "ess-1-2-11",
+      "explanation": "Repeated reinforcing feedback can push systems beyond thresholds; return may require more than simply reversing the original forcing. Not every feedback causes a tipping point."
+    },
+    {
+      "id": "ess-1-2-12",
+      "explanation": "A threshold may lead to a rapid shift in system state, such as a clear shallow lake becoming turbid. Timing and reversibility are often uncertain."
+    },
+    {
+      "id": "ess-1-2-13",
+      "explanation": "Models simplify systems to test ideas, predict consequences or communicate processes. Assumptions and omitted interactions make them approximations, not exact replicas."
+    },
+    {
+      "id": "ess-1-2-14",
+      "explanation": "Uncertainty arises from measurement error, incomplete process understanding, input assumptions and model structure. Compare outputs across scenarios and validate against independent observations."
+    },
+    {
+      "id": "ess-1-2-15",
+      "explanation": "Emergence describes collective properties caused by interacting components, such as self-organised animal behaviour or community-level stability, that cannot be read from single components alone."
+    },
+    {
+      "id": "ess-1-2-16",
+      "explanation": "Resilience is the ability to absorb disturbance or reorganise while retaining essential functions. Distinguish resilience from resistance (little immediate change) and recovery speed."
+    },
+    {
+      "id": "ess-1-2-17",
+      "explanation": "Functional diversity, redundancy, connectivity and stored resources can buffer disruption: varied pollinators may maintain pollination if one species declines."
+    },
+    {
+      "id": "ess-1-2-18",
+      "explanation": "Habitat removal, pollution and simplified food webs can lower resilience by weakening feedbacks or redundancy. Restoration may increase buffering, but context determines the result."
+    },
+    {
+      "id": "ess-1-3-1",
+      "explanation": "Sustainability means maintaining environmental functions and human well-being over time without eroding the resource base on which they depend."
+    },
+    {
+      "id": "ess-1-3-2",
+      "explanation": "Environmental, social and economic dimensions interact; a renewable-energy project can reduce emissions but still create social or ecological impacts. Assess all three."
+    },
+    {
+      "id": "ess-1-3-3",
+      "explanation": "Renewable resource use is sustainable only if harvesting does not exceed renewal and the system retains its regenerative ability; a forest can be renewable but overharvested."
+    },
+    {
+      "id": "ess-1-3-4",
+      "explanation": "Social sustainability includes access to essentials, inclusion, health, education and fair opportunities. Average income alone does not capture how outcomes are distributed."
+    },
+    {
+      "id": "ess-1-3-5",
+      "explanation": "Economic viability means activities can cover costs and support livelihoods over time without transferring unacceptable burdens to society or nature."
+    },
+    {
+      "id": "ess-1-3-6",
+      "explanation": "Intergenerational development considers present needs alongside future generations' ability to meet theirs, recognising that irreversible natural-capital losses can constrain future choices."
+    },
+    {
+      "id": "ess-1-3-7",
+      "explanation": "Depletion occurs when use draws down a stock faster than it is replenished. For non-renewables, efficiency, recycling and substitution may slow extraction but do not renew geological reserves."
+    },
+    {
+      "id": "ess-1-3-8",
+      "explanation": "GDP measures production within an economy, not comprehensive welfare. It can rise during environmental damage and omit unpaid work, distribution and ecosystem degradation."
+    },
+    {
+      "id": "ess-1-3-9",
+      "explanation": "Environmental equity concerns how environmental benefits and burdens are distributed. Compare pollution exposure, access to green space and participation in decisions across groups."
+    },
+    {
+      "id": "ess-1-3-10",
+      "explanation": "Social inequalities influence vulnerability because income, housing, education and political power affect exposure and ability to respond to hazards."
+    },
+    {
+      "id": "ess-1-3-11",
+      "explanation": "Justice can be examined within a community, across nations and between generations. Historical responsibility and current capacity may lead to different proposals for sharing costs."
+    },
+    {
+      "id": "ess-1-3-12",
+      "explanation": "Indicators simplify complex sustainability outcomes into measurable quantities, such as emissions per person and water stress. Use complementary metrics and state their limitations."
+    },
+    {
+      "id": "ess-1-3-13",
+      "explanation": "Ecological footprint estimates demand for biologically productive area associated with consumption and waste absorption under specified assumptions; it is not an exhaustive measure of sustainability."
+    },
+    {
+      "id": "ess-1-3-14",
+      "explanation": "Carbon footprint measures greenhouse gas emissions within a defined boundary, generally expressed as CO₂ equivalents. Distinguish territorial from consumption-based accounting."
+    },
+    {
+      "id": "ess-1-3-15",
+      "explanation": "Biocapacity estimates ecosystems' productive capacity using comparable area equivalents. An ecological deficit signals demand exceeds estimated local capacity, not a direct prediction of collapse."
+    },
+    {
+      "id": "ess-1-3-16",
+      "explanation": "Citizen science can broaden monitoring and public engagement through repeated observations. Training, calibration, geographic sampling and quality checks are important."
+    },
+    {
+      "id": "ess-1-3-17",
+      "explanation": "Sustainability frameworks organise choices and indicators; they may emphasise limits, equity or resource loops. Compare assumptions instead of treating a framework as a measured outcome."
+    },
+    {
+      "id": "ess-1-3-18",
+      "explanation": "The UN Sustainable Development Goals integrate social, environmental and economic objectives. Progress can involve synergies and conflicts, such as energy access versus emissions."
+    },
+    {
+      "id": "ess-1-3-19",
+      "explanation": "The planetary boundaries framework identifies processes that regulate Earth-system stability and proposed safe operating conditions. Global limits do not automatically translate into local quotas."
+    },
+    {
+      "id": "ess-1-3-20",
+      "explanation": "Doughnut economics combines a social foundation with an ecological ceiling; the aim is sufficient human well-being without exceeding ecological limits. Indicators are illustrative and contested."
+    },
+    {
+      "id": "ess-1-3-21",
+      "explanation": "Circularity prioritises reducing material demand, maintaining products, reuse and recovery. Energy losses, contamination and material degradation mean perfectly closed industrial loops are unrealistic."
+    },
+    {
+      "id": "ess-2-1-1",
+      "explanation": "Organisms form populations; interacting populations form communities; communities and abiotic environments form ecosystems. These levels allow ecological questions at different scales."
+    },
+    {
+      "id": "ess-2-1-2",
+      "explanation": "A species is often defined using individuals capable of interbreeding and producing fertile offspring, but this criterion has limitations for asexual organisms, fossils and hybrids."
+    },
+    {
+      "id": "ess-2-1-3",
+      "explanation": "Classification groups organisms using shared characteristics and evolutionary relationships. Taxonomic categories are nested, and scientific names reduce ambiguity across languages."
+    },
+    {
+      "id": "ess-2-1-4",
+      "explanation": "Identification keys use contrasting observable traits at each decision; field guides, photographs and DNA methods can support identification. Record uncertain identifications rather than guessing."
+    },
+    {
+      "id": "ess-2-1-5",
+      "explanation": "A population consists of individuals of one species in a defined area and time. Its size, density and distribution change through births, deaths and movement."
+    },
+    {
+      "id": "ess-2-1-6",
+      "explanation": "Distribution depends on suitable habitat, resources, competitors, predators, dispersal and barriers; distinguish factors controlling occurrence from those controlling local abundance."
+    },
+    {
+      "id": "ess-2-1-7",
+      "explanation": "Temperature, light, water, pH, salinity and nutrients are abiotic variables. Tolerance ranges differ among species and may vary with life stage."
+    },
+    {
+      "id": "ess-2-1-8",
+      "explanation": "A niche includes environmental tolerances, resource use and relationships with other organisms. A habitat is the physical place where an organism lives."
+    },
+    {
+      "id": "ess-2-1-9",
+      "explanation": "Competition, predation, parasitism, mutualism and commensalism differ in effects on partners; real interactions can change with environmental conditions."
+    },
+    {
+      "id": "ess-2-1-10",
+      "explanation": "Carrying capacity is the population size an environment can support under prevailing conditions. It varies as resources, habitat and consumption change."
+    },
+    {
+      "id": "ess-2-1-11",
+      "explanation": "Density-dependent controls strengthen with density, such as competition or disease transmission; density-independent disturbances such as storms do not necessarily strengthen as density rises."
+    },
+    {
+      "id": "ess-2-1-12",
+      "explanation": "Exponential growth creates a J-shaped trajectory under favourable conditions; logistic growth slows towards carrying capacity as limiting factors intensify. Actual populations may overshoot or fluctuate."
+    },
+    {
+      "id": "ess-2-1-13",
+      "explanation": "Human population limits depend on resources, technology, consumption, institutions and ecological impacts. Human carrying capacity is not simply a fixed biological threshold."
+    },
+    {
+      "id": "ess-2-1-14",
+      "explanation": "Human carrying-capacity estimates vary with living standards, agricultural productivity, trade, waste and sustainability criteria; show assumptions and ranges rather than one definitive number."
+    },
+    {
+      "id": "ess-2-1-15",
+      "explanation": "Random, systematic and stratified sampling reduce different forms of bias. Choose representative sampling units, repeat sufficiently and standardise the method."
+    },
+    {
+      "id": "ess-2-1-16",
+      "explanation": "Estimate density using mean count per quadrat area; multiply by total suitable area for abundance. Patchiness and boundary choice affect uncertainty."
+    },
+    {
+      "id": "ess-2-1-17",
+      "explanation": "Lincoln-index estimate N = M × C / R, where M are initially marked, C caught later and R recaptured marked. Assumes mixing, mark retention, equal catchability and negligible demographic change."
+    },
+    {
+      "id": "ess-2-1-18",
+      "explanation": "A community contains populations of multiple species occupying an area and interacting directly or indirectly. Its composition varies with environment and history."
+    },
+    {
+      "id": "ess-2-1-19",
+      "explanation": "Habitat is the place and physical conditions in which a species lives. A species may need several habitats for feeding, breeding or migration."
+    },
+    {
+      "id": "ess-2-1-20",
+      "explanation": "Ecosystems exchange energy and matter across boundaries: sunlight, nutrients, migrating organisms and flowing water connect systems. Matter may cycle internally but systems are open."
+    },
+    {
+      "id": "ess-2-1-21",
+      "explanation": "Ecosystem persistence depends on renewal, energy input, cycling, biodiversity and disturbance regime. Sustainability does not mean an ecosystem must remain static."
+    },
+    {
+      "id": "ess-2-1-22",
+      "explanation": "Land-use change, nutrient enrichment and climate forcing can alter feedbacks and push ecosystems into alternative states, sometimes with delayed or difficult recovery."
+    },
+    {
+      "id": "ess-2-1-23",
+      "explanation": "Keystone species have disproportionately important effects relative to their abundance: predator removal may cascade through prey and vegetation. Importance depends on ecological context."
+    },
+    {
+      "id": "ess-2-1-24",
+      "explanation": "Biosphere integrity concerns biological diversity and ecosystem functioning, including resilience. Loss of genetic, species or functional diversity may weaken system performance."
+    },
+    {
+      "id": "ess-2-1-25",
+      "explanation": "Recovery requires threat reduction, suitable habitat and viable populations; restoration can aid recolonisation, but recovery of composition and function can occur at different rates."
+    },
+    {
+      "id": "ess-2-1-26",
+      "explanation": "Modern classification uses evidence of common ancestry, including molecular sequences and morphology. Cladograms represent hypotheses of branching evolutionary relationships."
+    },
+    {
+      "id": "ess-2-1-27",
+      "explanation": "Similarity may arise through convergent evolution, and gene histories can differ from species histories. Classification schemes change with evidence."
+    },
+    {
+      "id": "ess-2-1-28",
+      "explanation": "A fundamental niche is the set of conditions and resources a species could use without restricting biotic interactions; its realised niche reflects competitors, predators and other constraints."
+    },
+    {
+      "id": "ess-2-1-29",
+      "explanation": "Life histories trade off growth, reproduction and survival. Rapid reproduction can benefit disturbed habitats, whereas investment in survival may suit stable conditions; strategies lie on continua."
+    },
+    {
+      "id": "ess-2-1-30",
+      "explanation": "Extinction risk can rise with small range, low reproductive rate, specialisation and isolated populations. Risk predictions also require actual trends, threats and adaptive capacity."
+    },
+    {
+      "id": "ess-2-2-1",
+      "explanation": "Matter is recycled through biogeochemical processes, while energy enters, changes form and ultimately dissipates as heat. Both connect living and non-living components."
+    },
+    {
+      "id": "ess-2-2-2",
+      "explanation": "The first law states that energy cannot be created or destroyed, only transferred or transformed. Account for all energy, including exported heat and stored chemical energy."
+    },
+    {
+      "id": "ess-2-2-3",
+      "explanation": "Photosynthesis stores light energy chemically; respiration releases chemical energy for cellular work and heat. Transformations change energy form without creating energy."
+    },
+    {
+      "id": "ess-2-2-4",
+      "explanation": "Pigments absorb photons and drive photosynthesis, fixing carbon dioxide into organic matter using water. Only a fraction of incident solar radiation is converted to biomass."
+    },
+    {
+      "id": "ess-2-2-5",
+      "explanation": "Primary producers build organic matter from inorganic sources using light or chemical energy. Their production supplies most food-web energy."
+    },
+    {
+      "id": "ess-2-2-6",
+      "explanation": "Aerobic respiration oxidises organic molecules, consuming oxygen and releasing carbon dioxide, water and energy for cellular processes. Energy is also dissipated as heat."
+    },
+    {
+      "id": "ess-2-2-7",
+      "explanation": "At each energy transformation, some energy disperses as heat and becomes less available for biological work; energy conservation is still satisfied."
+    },
+    {
+      "id": "ess-2-2-8",
+      "explanation": "Not all consumed energy is assimilated; undigested matter, excretion and respiration reduce production available to the next trophic level."
+    },
+    {
+      "id": "ess-2-2-9",
+      "explanation": "Consumers obtain energy by eating organic material. Assimilation excludes unabsorbed material, while production supports growth and reproduction after respiration."
+    },
+    {
+      "id": "ess-2-2-10",
+      "explanation": "Producers are the entry point of most ecosystem energy; decomposers process dead organic matter, supporting nutrient recycling without recycling the lost energy."
+    },
+    {
+      "id": "ess-2-2-11",
+      "explanation": "Trophic levels represent feeding positions, from producers to primary, secondary and higher consumers. Omnivores can occupy more than one trophic level."
+    },
+    {
+      "id": "ess-2-2-12",
+      "explanation": "Energy transfer is limited by uneaten biomass, egestion, excretion and respiration. The fraction passed onward varies between organisms and ecosystems."
+    },
+    {
+      "id": "ess-2-2-13",
+      "explanation": "Gross primary productivity (GPP) is total producer fixation; net primary productivity (NPP) = GPP − producer respiration. Measure as energy or carbon per area per time."
+    },
+    {
+      "id": "ess-2-2-14",
+      "explanation": "Declining usable energy at higher levels generally constrains food-chain length and biomass production; ecosystem productivity and transfer efficiency affect the number of viable levels."
+    },
+    {
+      "id": "ess-2-2-15",
+      "explanation": "Food webs combine interacting feeding pathways, including detrital links. Redundancy may buffer loss of a food source but complex networks can also transmit impacts."
+    },
+    {
+      "id": "ess-2-2-16",
+      "explanation": "Biomass is mass of living material within an area or volume; dry mass makes comparisons less dependent on water content. Distinguish standing biomass from production rate."
+    },
+    {
+      "id": "ess-2-2-17",
+      "explanation": "Pyramids of number and biomass can invert under particular conditions; energy pyramids using consistent area and time remain upright because usable energy declines through transfers."
+    },
+    {
+      "id": "ess-2-2-18",
+      "explanation": "Persistent contaminants may accumulate in tissues when uptake exceeds elimination. Biomagnification is rising contaminant concentration across trophic levels; it differs from bioaccumulation within one organism."
+    },
+    {
+      "id": "ess-2-2-19",
+      "explanation": "Microplastics can be ingested and carry associated chemicals; exposure and biological effects depend on size, polymer, concentrations and context. Do not equate all detection with demonstrated harm."
+    },
+    {
+      "id": "ess-2-2-20",
+      "explanation": "Harvest, pesticide use, habitat change and nutrient pollution can disrupt trophic interactions. Removing a predator or producer can change abundance and ecosystem services indirectly."
+    },
+    {
+      "id": "ess-2-2-21",
+      "explanation": "Autotrophs construct organic compounds from inorganic carbon; heterotrophs obtain organic carbon and energy from other organisms or organic matter."
+    },
+    {
+      "id": "ess-2-2-22",
+      "explanation": "Photoautotrophs use light; chemoautotrophs use energy from oxidation of inorganic substances, such as reduced sulfur compounds near some deep-sea vents."
+    },
+    {
+      "id": "ess-2-2-23",
+      "explanation": "Primary production creates new organic material per area or volume and time. It depends on light or chemical energy, nutrient supply, temperature and water availability."
+    },
+    {
+      "id": "ess-2-2-24",
+      "explanation": "Secondary productivity measures consumer biomass production per time, after accounting for assimilation and respiration. It is not the same as food consumption."
+    },
+    {
+      "id": "ess-2-2-25",
+      "explanation": "NPP supplies producer growth, reproduction and organic matter for consumers and decomposers. Only the consumed and assimilated fraction supports grazing food chains."
+    },
+    {
+      "id": "ess-2-2-26",
+      "explanation": "Sustainable yield is harvest within a resource's capacity to renew without impairing future reproduction and ecosystem function; environmental variability and uncertainty matter."
+    },
+    {
+      "id": "ess-2-2-27",
+      "explanation": "Eating lower on food chains can reduce feed and land requirements, but nutrition, production methods, land suitability and supply chains affect the actual footprint."
+    },
+    {
+      "id": "ess-2-2-28",
+      "explanation": "Trophic transfer efficiency = production of higher level / production of lower level × 100%, using compatible units and time periods. It is not universally 10%."
+    },
+    {
+      "id": "ess-2-2-29",
+      "explanation": "Entropy increases in real energy transformations; usable energy degrades even while total energy is conserved. This constrains net biomass production at successive trophic levels."
+    },
+    {
+      "id": "ess-2-3-1",
+      "explanation": "Biogeochemical cycles move elements through biotic and abiotic stores. Chemical transformations may alter availability while total elemental mass is conserved within a closed boundary."
+    },
+    {
+      "id": "ess-2-3-2",
+      "explanation": "A reservoir stores an element, such as carbon in seawater or rock. Residence time approximates stock divided by outflow under steady-state conditions."
+    },
+    {
+      "id": "ess-2-3-3",
+      "explanation": "Organic carbon is bound in carbon-containing biomolecules and organic material; inorganic carbon includes carbon dioxide and dissolved bicarbonate or carbonate."
+    },
+    {
+      "id": "ess-2-3-4",
+      "explanation": "Photosynthesis, respiration, decomposition, combustion and ocean exchange transfer carbon among atmosphere, biomass, soils and oceans; rates differ greatly."
+    },
+    {
+      "id": "ess-2-3-5",
+      "explanation": "Carbon capture includes biological fixation and engineered separation; long-term removal requires durable storage and accounting for life-cycle emissions and leakage."
+    },
+    {
+      "id": "ess-2-3-6",
+      "explanation": "A carbon budget compares inputs and outputs of a defined system. A sink takes up more carbon than it releases over the specified period; a source does the reverse."
+    },
+    {
+      "id": "ess-2-3-7",
+      "explanation": "Burning fossil fuels transfers long-stored geological carbon to the active atmosphere-ocean-land system, increasing atmospheric carbon dioxide when sinks cannot remove all emissions."
+    },
+    {
+      "id": "ess-2-3-8",
+      "explanation": "Farming alters soil carbon through tillage, vegetation, drainage and organic inputs; livestock and fertiliser management also influence methane and nitrous oxide emissions."
+    },
+    {
+      "id": "ess-2-3-9",
+      "explanation": "Dissolved inorganic carbon occurs mainly as bicarbonate alongside dissolved CO₂ and carbonate; proportions depend on pH and chemistry. Ocean exchange helps redistribute atmospheric carbon."
+    },
+    {
+      "id": "ess-2-3-10",
+      "explanation": "Absorbed CO₂ forms carbonic acid and changes equilibria, increasing hydrogen ions and reducing carbonate availability. This can impede calcification; seawater remains generally alkaline."
+    },
+    {
+      "id": "ess-2-3-11",
+      "explanation": "Mitigation reduces emissions and may increase durable carbon storage. Forest and soil management can help, but permanence, additionality and leakage must be evaluated."
+    },
+    {
+      "id": "ess-2-3-12",
+      "explanation": "Carbonate rocks and sedimentary organic deposits store much geological carbon. Weathering, sedimentation, burial and volcanism operate over longer timescales than respiration."
+    },
+    {
+      "id": "ess-2-3-13",
+      "explanation": "Shells and skeletons made of calcium carbonate can accumulate in sediments and lithify, transferring carbon to longer-lived deposits. Dissolution can reverse storage."
+    },
+    {
+      "id": "ess-2-3-14",
+      "explanation": "Buried organic matter subjected to heat and pressure over geological time can form coal, oil or gas; formation conditions and source material differ."
+    },
+    {
+      "id": "ess-2-3-15",
+      "explanation": "Methanogenic microorganisms produce methane under oxygen-poor conditions, such as wetlands, sediments, ruminant digestive systems and flooded rice soils."
+    },
+    {
+      "id": "ess-2-3-16",
+      "explanation": "Atmospheric methane is removed largely by reaction with hydroxyl radicals and has a substantially shorter atmospheric lifetime than carbon dioxide's long-lived perturbation. Continued emissions maintain elevated concentrations."
+    },
+    {
+      "id": "ess-2-3-17",
+      "explanation": "Most nitrogen is atmospheric N₂, inaccessible to most organisms until fixed. Soils, biomass, sediments and waters contain reactive nitrogen forms."
+    },
+    {
+      "id": "ess-2-3-18",
+      "explanation": "Microorganisms mediate fixation, ammonification, nitrification and denitrification. Oxygen availability, temperature and substrates influence rates."
+    },
+    {
+      "id": "ess-2-3-19",
+      "explanation": "Denitrifying microorganisms reduce nitrate to gaseous forms, commonly under low-oxygen conditions; N₂O can be an intermediate or product."
+    },
+    {
+      "id": "ess-2-3-20",
+      "explanation": "Biological nitrogen fixation converts atmospheric N₂ to ammonia using nitrogenase, including symbiotic bacteria in some legume root nodules."
+    },
+    {
+      "id": "ess-2-3-21",
+      "explanation": "Plants assimilate ammonium or nitrate; feeding transfers nitrogen, decomposition releases ammonium, nitrification forms nitrate, and denitrification returns nitrogen gases."
+    },
+    {
+      "id": "ess-2-3-22",
+      "explanation": "Fertiliser, manure, fossil combustion and land clearing increase reactive nitrogen losses; runoff can eutrophy waters and gaseous losses can pollute air or contribute to warming."
+    },
+    {
+      "id": "ess-2-3-23",
+      "explanation": "The Haber–Bosch process combines nitrogen and hydrogen to make ammonia under industrial conditions; it supports fertiliser supply but requires energy and can cause downstream pollution."
+    },
+    {
+      "id": "ess-2-3-24",
+      "explanation": "The nitrogen planetary boundary concerns human alteration of global nitrogen flows, particularly excessive reactive nitrogen creation. Local impact depends on ecosystem sensitivity and nitrogen pathways."
+    },
+    {
+      "id": "ess-2-3-25",
+      "explanation": "Nutrient governance can combine precision fertilisation, manure management, wastewater treatment, air-emission controls and catchment cooperation; measure losses and food-system trade-offs."
+    },
+    {
+      "id": "ess-2-4-1",
+      "explanation": "Weather describes short-term atmospheric conditions; climate is statistical patterns and variability over longer periods, commonly assessed using multi-decade reference periods."
+    },
+    {
+      "id": "ess-2-4-2",
+      "explanation": "A biome is a broad ecological region characterised by prevailing climate and dominant vegetation or aquatic conditions, containing multiple ecosystems."
+    },
+    {
+      "id": "ess-2-4-3",
+      "explanation": "Temperature, precipitation, seasonality, sunlight and soils influence vegetation and productivity. Aquatic distributions also respond to depth, salinity and dissolved oxygen."
+    },
+    {
+      "id": "ess-2-4-4",
+      "explanation": "Terrestrial biomes include tropical forest, savanna, desert, temperate forest, grassland, boreal forest and tundra; aquatic zones vary by physical and chemical conditions."
+    },
+    {
+      "id": "ess-2-4-5",
+      "explanation": "Differential solar heating drives circulation; rising equatorial air, subtropical descent and midlatitude/polar circulation redistribute heat and moisture. Three-cell models simplify real circulation."
+    },
+    {
+      "id": "ess-2-4-6",
+      "explanation": "Ocean currents transport heat through surface wind-driven circulation and deeper density-driven processes; this modifies regional temperatures and moisture patterns."
+    },
+    {
+      "id": "ess-2-4-7",
+      "explanation": "Warming, altered precipitation and disturbance can shift suitable climate zones poleward or uphill. Migration barriers and soil or species interactions can slow actual biome shifts."
+    },
+    {
+      "id": "ess-2-4-8",
+      "explanation": "Climographs relate monthly or annual temperature and precipitation to biome distributions. Compare seasonality as well as mean totals; equivalent rainfall can support different ecosystems."
+    },
+    {
+      "id": "ess-2-4-9",
+      "explanation": "Altitude, aspect, rain shadows, coastal currents, soils and local disturbance produce exceptions to broad climate–biome patterns."
+    },
+    {
+      "id": "ess-2-4-10",
+      "explanation": "ENSO involves coupled ocean-atmosphere variability in the tropical Pacific; El Niño and La Niña alter sea-surface temperatures and rainfall patterns, with regionally varying teleconnections."
+    },
+    {
+      "id": "ess-2-4-11",
+      "explanation": "The Walker circulation describes tropical east–west atmospheric circulation; trade winds, ocean temperature gradients and upwelling are connected and change during ENSO events."
+    },
+    {
+      "id": "ess-2-4-12",
+      "explanation": "Tropical cyclones form over warm ocean water with sufficient moisture, rotation and favourable vertical wind shear; condensation releases latent heat that supports organised circulation."
+    },
+    {
+      "id": "ess-2-4-13",
+      "explanation": "Warming can intensify rainfall and increase potential storm intensity and surge-related risk; frequency trends and regional changes are more uncertain. Exposure and vulnerability shape impacts."
+    },
+    {
+      "id": "ess-2-5-1",
+      "explanation": "Zonation is spatial change in community composition along an environmental gradient, such as tidal elevation or altitude. It differs from temporal succession."
+    },
+    {
+      "id": "ess-2-5-2",
+      "explanation": "Transects sample at regular intervals along a gradient; measure abiotic variables and abundance using standard methods and replicates. Correlation does not establish cause."
+    },
+    {
+      "id": "ess-2-5-3",
+      "explanation": "Community composition changes as environmental tolerances and species interactions shift. Overlapping ranges produce gradual or patchy transitions rather than perfectly discrete zones."
+    },
+    {
+      "id": "ess-2-5-4",
+      "explanation": "Seral stages are successive community states in a simplified succession sequence. Species modify habitat and alter conditions for later colonists."
+    },
+    {
+      "id": "ess-2-5-5",
+      "explanation": "Primary succession begins on a substrate with little developed soil, such as fresh lava; pioneers may stabilise material and contribute organic matter."
+    },
+    {
+      "id": "ess-2-5-6",
+      "explanation": "Secondary succession follows disturbance where soil or biological legacies remain, generally enabling faster recolonisation than bare substrate. Prior land use affects trajectories."
+    },
+    {
+      "id": "ess-2-5-7",
+      "explanation": "Succession often changes soil depth, organic matter, microclimate, nutrient cycling and productivity as vegetation establishes; patterns vary by habitat."
+    },
+    {
+      "id": "ess-2-5-8",
+      "explanation": "Disturbances remove organisms or alter resources; severity, frequency and surviving legacies influence recovery. Moderate disturbance can maintain some habitat mosaics."
+    },
+    {
+      "id": "ess-2-5-9",
+      "explanation": "Succession can follow alternative paths because of species arrival, land use, climate, invasive species or feedbacks. Recovery need not converge on a single endpoint."
+    },
+    {
+      "id": "ess-2-5-10",
+      "explanation": "GPP may rise as biomass grows, while respiration also increases; NPP can peak earlier and decline or vary later. Use measured production rather than assuming a universal curve."
+    },
+    {
+      "id": "ess-2-5-11",
+      "explanation": "Pioneers often disperse and reproduce rapidly, tolerate exposed conditions and are poor competitors later; late-stage species may invest more in survival and competitive ability."
+    },
+    {
+      "id": "ess-2-5-12",
+      "explanation": "A climax community is a traditional model of a relatively persistent late stage; modern ecology recognises disturbance mosaics, multiple stable states and changing environments."
+    },
+    {
+      "id": "ess-2-5-13",
+      "explanation": "Grazing, mowing, burning and cultivation can maintain earlier successional states. Management goals determine whether such arrest supports biodiversity or degrades ecosystem function."
+    },
+    {
+      "id": "ess-3-1-1",
+      "explanation": "Biodiversity occurs at genetic, species and ecosystem levels. Each captures different variation; high species richness alone does not guarantee genetic or functional diversity."
+    },
+    {
+      "id": "ess-3-1-2",
+      "explanation": "Diversity can provide alternative functions and response strategies after disturbance, supporting resilience. The relationship depends on identity, function and disturbance type."
+    },
+    {
+      "id": "ess-3-1-3",
+      "explanation": "Variation arises through mutation and recombination, while selection, drift and gene flow shape populations. Speciation adds lineages and extinction removes them."
+    },
+    {
+      "id": "ess-3-1-4",
+      "explanation": "Natural selection occurs when heritable differences influence reproductive success under prevailing conditions, changing trait or allele frequencies over generations."
+    },
+    {
+      "id": "ess-3-1-5",
+      "explanation": "Variation, inheritance, differential survival or reproduction and repeated generations together explain selection; individuals do not evolve traits because they need them."
+    },
+    {
+      "id": "ess-3-1-6",
+      "explanation": "Speciation occurs when gene flow between populations becomes sufficiently restricted for lineages to diverge and reproductive isolation to develop."
+    },
+    {
+      "id": "ess-3-1-7",
+      "explanation": "Richness is number of species; evenness is how equally individuals are distributed among species. Two communities with equal richness can differ in dominance."
+    },
+    {
+      "id": "ess-3-1-8",
+      "explanation": "Simpson measures relative abundance: with N total individuals and n_i per species, D = Σn_i(n_i−1)/[N(N−1)] is dominance; 1−D or its reciprocal variants measure diversity. State the convention."
+    },
+    {
+      "id": "ess-3-1-9",
+      "explanation": "Comparable biodiversity measurements help identify change, prioritise management and evaluate outcomes; control effort, season, area and detectability before comparing indices."
+    },
+    {
+      "id": "ess-3-1-10",
+      "explanation": "Genetic variation can enable adaptation and reduce risks from inbreeding; population bottlenecks and fragmentation may eliminate alleles, reducing future options."
+    },
+    {
+      "id": "ess-3-1-11",
+      "explanation": "Geographic separation, differing breeding times, behaviours or genetic incompatibilities can restrict gene flow. Reproductive isolation may develop gradually."
+    },
+    {
+      "id": "ess-3-1-12",
+      "explanation": "Biodiversity varies geographically, often with greater terrestrial richness towards the tropics, influenced by climate, energy, habitat diversity and evolutionary history."
+    },
+    {
+      "id": "ess-3-1-13",
+      "explanation": "Human activities create selection pressures, including pesticides, antibiotics, harvesting and changing climates. Resistant or otherwise favoured variants may increase in frequency."
+    },
+    {
+      "id": "ess-3-1-14",
+      "explanation": "Artificial selection selects parent organisms for desired heritable traits. Productivity gains may trade off with genetic diversity or resilience."
+    },
+    {
+      "id": "ess-3-1-15",
+      "explanation": "Evolution and extinction operate over geological time; chronology based on rock and fossil evidence shows life continually changed long before human history."
+    },
+    {
+      "id": "ess-3-1-16",
+      "explanation": "Fossil assemblages and stratigraphy reveal past organisms and environments; preservation and sampling biases mean the record is incomplete."
+    },
+    {
+      "id": "ess-3-1-17",
+      "explanation": "After mass extinctions, surviving lineages may diversify as ecological opportunities arise. Recovery can take millions of years, so rapid modern losses are not balanced immediately."
+    },
+    {
+      "id": "ess-3-1-18",
+      "explanation": "Anthropocene describes proposed human-dominated Earth-system change. It is widely used informally but has not been ratified as a formal geological epoch."
+    },
+    {
+      "id": "ess-3-1-19",
+      "explanation": "Human land conversion, pollution, species introductions, extraction and climate forcing alter global biodiversity and ecological functioning; pressures interact across scales."
+    },
+    {
+      "id": "ess-3-2-1",
+      "explanation": "Direct threats include habitat conversion, exploitation, invasive species, pollution and climate change; indirect drivers include consumption, governance and economic incentives."
+    },
+    {
+      "id": "ess-3-2-2",
+      "explanation": "Combined pressures can amplify impacts: fragmented habitats reduce migration options while warming changes species' climatic ranges. Attribution requires evidence of interactions."
+    },
+    {
+      "id": "ess-3-2-3",
+      "explanation": "Invasive alien species establish, spread and cause ecological or socioeconomic harm; not every non-native species is invasive. Prevention, rapid response and long-term control differ in feasibility."
+    },
+    {
+      "id": "ess-3-2-4",
+      "explanation": "IUCN Red List categories communicate extinction risk using criteria including decline, range and population size. Threatened categories are Vulnerable, Endangered and Critically Endangered."
+    },
+    {
+      "id": "ess-3-2-5",
+      "explanation": "Conservation status informs prioritisation but resource allocation also considers ecosystem roles, feasibility, cost, local values and the consequences of inaction."
+    },
+    {
+      "id": "ess-3-2-6",
+      "explanation": "Recovery and extinction cases reveal interactions among threats, reproduction, habitat and management. Compare verified population trends and distinguish genuine recovery from reclassification."
+    },
+    {
+      "id": "ess-3-2-7",
+      "explanation": "Common-pool resources are difficult to exclude users from and rival in use; individually beneficial overharvest can reduce collective long-term benefits. Rules and cooperation can prevent depletion."
+    },
+    {
+      "id": "ess-3-2-8",
+      "explanation": "Biodiversity hotspots combine exceptional endemic plant richness with substantial habitat loss. They help target limited resources but omit important habitats outside the criteria."
+    },
+    {
+      "id": "ess-3-2-9",
+      "explanation": "Key Biodiversity Areas identify sites contributing significantly to global persistence of biodiversity using scientific criteria; designation is evidence for prioritisation, not guaranteed legal protection."
+    },
+    {
+      "id": "ess-3-2-10",
+      "explanation": "Agriculture, infrastructure, settlement and conservation compete for land. Spatial planning, productivity, payments and negotiated rights affect the trade-offs."
+    },
+    {
+      "id": "ess-3-2-11",
+      "explanation": "Indigenous peoples and local communities can hold detailed place-based knowledge and effective management institutions. Respect rights, consent and diversity rather than assuming uniform outcomes."
+    },
+    {
+      "id": "ess-3-2-12",
+      "explanation": "Conservation measures can distribute benefits and burdens unequally through access restrictions, displacement or tourism revenues; participation and rights-based governance improve legitimacy."
+    },
+    {
+      "id": "ess-3-2-13",
+      "explanation": "Loss of genetic and functional diversity affects biosphere integrity and Earth-system resilience. Global boundary indicators represent complex processes and retain uncertainty."
+    },
+    {
+      "id": "ess-3-3-1",
+      "explanation": "Conservation can be justified by intrinsic value, ecosystem services, cultural identity, economic benefits and responsibilities to future generations; arguments may reinforce or conflict."
+    },
+    {
+      "id": "ess-3-3-2",
+      "explanation": "In situ conservation protects species and processes in their habitats; ex situ methods maintain organisms or genetic material outside them, such as seed banks or captive breeding."
+    },
+    {
+      "id": "ess-3-3-3",
+      "explanation": "Combining habitat protection with captive propagation or seed banking can reduce extinction risk, but successful release requires suitable habitat, genetic management and threat reduction."
+    },
+    {
+      "id": "ess-3-3-4",
+      "explanation": "The Convention on Biological Diversity addresses conservation, sustainable use and equitable benefit sharing; its global framework guides national action but implementation and monitoring matter."
+    },
+    {
+      "id": "ess-3-3-5",
+      "explanation": "Protected areas, corridors, buffers and habitat management reduce threats and maintain ecological processes. Legal designation alone cannot ensure effective conservation."
+    },
+    {
+      "id": "ess-3-3-6",
+      "explanation": "Reserve design considers size, shape, connectivity, edge effects and representation of habitats. No single configuration works for every species and disturbance regime."
+    },
+    {
+      "id": "ess-3-3-7",
+      "explanation": "Restoring ecological processes such as hydrology, natural regeneration and predator-prey interactions can improve functioning, though interventions may be necessary where threats persist."
+    },
+    {
+      "id": "ess-3-3-8",
+      "explanation": "Restoration seeks to improve degraded ecosystem structure and function and contribute to biosphere integrity; evaluate reference conditions, recovery times and unintended outcomes."
+    },
+    {
+      "id": "ess-3-3-9",
+      "explanation": "Stakeholders may value wildlife, livelihoods, land rights, cultural practice or tourism differently. Assess competing goals without equating a viewpoint with scientific evidence."
+    },
+    {
+      "id": "ess-3-3-10",
+      "explanation": "Evaluate conservation organisations using documented ecological outcomes, financial transparency, long-term monitoring, participation and counterfactuals, not simply the number of projects."
+    },
+    {
+      "id": "ess-3-3-11",
+      "explanation": "Restoration may create reinforcing improvements: vegetation stabilises soil, improves infiltration and permits further growth. Thresholds, invasive species or drought can prevent recovery."
+    },
+    {
+      "id": "ess-3-3-12",
+      "explanation": "Rewilding aims to restore autonomous ecological processes; potential benefits include diversity and trophic functioning, while conflicts may involve land access, crops, livestock and local consent."
+    },
+    {
+      "id": "ess-3-3-13",
+      "explanation": "Use baseline and comparison data on abundance, diversity, habitat condition and social outcomes. Attribution requires considering other changes and monitoring beyond short project periods."
+    },
+    {
+      "id": "ess-3-3-14",
+      "explanation": "Community-based ecotourism can fund conservation and local livelihoods, but visitor pressure, revenue leakage and inequitable benefit sharing may undermine objectives."
+    },
+    {
+      "id": "ess-4-1-1",
+      "explanation": "Solar energy drives evaporation and atmospheric circulation; gravity drives precipitation, runoff and groundwater movement, linking stores through the water cycle."
+    },
+    {
+      "id": "ess-4-1-2",
+      "explanation": "The hydrological cycle connects ocean, atmosphere, land, ice and organisms through transfers and phase changes. Catchments are open subsystems with defined boundaries."
+    },
+    {
+      "id": "ess-4-1-3",
+      "explanation": "Water is stored in oceans, ice, groundwater, surface water, soil, atmosphere and organisms. Store size and residence time vary greatly."
+    },
+    {
+      "id": "ess-4-1-4",
+      "explanation": "Evaporation, transpiration, condensation, precipitation, infiltration, percolation and runoff transfer or transform water across reservoirs. Labelling arrows clarifies direction and process."
+    },
+    {
+      "id": "ess-4-1-5",
+      "explanation": "Dams, drainage, urbanisation, irrigation, groundwater abstraction and deforestation change flow timing, storage and water availability, sometimes shifting risks downstream."
+    },
+    {
+      "id": "ess-4-1-6",
+      "explanation": "A catchment budget compares precipitation and other inputs with evapotranspiration, discharge and withdrawals; imbalance changes storage. Use consistent spatial and temporal units."
+    },
+    {
+      "id": "ess-4-1-7",
+      "explanation": "Water's polarity, solvent properties, high specific heat and anomalous density support life, chemical transport and climate regulation; dissolved substances also affect water quality."
+    },
+    {
+      "id": "ess-4-1-8",
+      "explanation": "The ocean absorbs atmospheric CO₂ through gas exchange; biological production and circulation redistribute carbon. Uptake depends on chemistry, temperature and circulation."
+    },
+    {
+      "id": "ess-4-1-9",
+      "explanation": "Surface-ocean exchange and biomass turnover occur relatively quickly; deep water and buried carbonate or organic sediments can retain carbon for longer periods."
+    },
+    {
+      "id": "ess-4-1-10",
+      "explanation": "Freshwater is densest near 4°C; in seawater, temperature and salinity affect density together. Density differences influence vertical mixing and circulation."
+    },
+    {
+      "id": "ess-4-1-11",
+      "explanation": "A thermocline is a zone of rapid temperature change with depth; it may separate warm surface water from colder deep water and restrict mixing."
+    },
+    {
+      "id": "ess-4-1-12",
+      "explanation": "Warming surface waters can strengthen stratification, altering nutrient supply and oxygen transport. Wind, seasons, salinity and location also affect mixing."
+    },
+    {
+      "id": "ess-4-1-13",
+      "explanation": "Upwelling brings deeper nutrient-rich water into sunlit layers, supporting phytoplankton productivity and fisheries. Winds and current geometry influence where it occurs."
+    },
+    {
+      "id": "ess-4-1-14",
+      "explanation": "Temperature and salinity gradients influence density-driven deep ocean circulation; formation and movement of dense waters redistribute heat and dissolved substances."
+    },
+    {
+      "id": "ess-4-2-1",
+      "explanation": "Safe drinking water requires availability, accessibility and quality suitable for consumption. Improved infrastructure is not sufficient if supply is unreliable or contaminated."
+    },
+    {
+      "id": "ess-4-2-2",
+      "explanation": "Water access is unequal due to income, infrastructure, geography, governance, gender roles and conflict. National averages can hide local inequalities."
+    },
+    {
+      "id": "ess-4-2-3",
+      "explanation": "Population, urbanisation, industrial activity, irrigated farming and changing consumption can increase demand; climate variability alters reliable supply."
+    },
+    {
+      "id": "ess-4-2-4",
+      "explanation": "Reservoirs, groundwater, desalination, reuse and transfers can increase supply. Compare energy needs, ecological effects, affordability, reliability and impacts on other users."
+    },
+    {
+      "id": "ess-4-2-5",
+      "explanation": "Scarcity emerges when demand exceeds accessible quantity or quality, including physical shortage and economic or institutional barriers to use."
+    },
+    {
+      "id": "ess-4-2-6",
+      "explanation": "Households can reduce demand through leak repair, efficient appliances, behavioural changes and appropriate tariffs; equitable access to essential water should be protected."
+    },
+    {
+      "id": "ess-4-2-7",
+      "explanation": "Industry can optimise cooling, recover process water, detect leaks and redesign production. Evaluate absolute withdrawals, consumption and contamination rather than efficiency alone."
+    },
+    {
+      "id": "ess-4-2-8",
+      "explanation": "Integrated scarcity strategies combine demand management, pollution control, diversified supply and protection of catchment flows. A single technology may shift environmental costs elsewhere."
+    },
+    {
+      "id": "ess-4-2-9",
+      "explanation": "Freshwater planetary-boundary approaches consider departures in surface/groundwater and soil moisture processes; global metrics cannot replace catchment-specific assessment."
+    },
+    {
+      "id": "ess-4-2-10",
+      "explanation": "Water governance coordinates allocation, pricing, quality standards, ecosystem requirements and stakeholder rights. Institutions must account for drought, uncertainty and upstream/downstream links."
+    },
+    {
+      "id": "ess-4-2-11",
+      "explanation": "Virtual water is water used to produce traded goods; a water footprint can include rainfall, irrigation and pollution-related components. Compare water source and local scarcity, not volume alone."
+    },
+    {
+      "id": "ess-4-2-12",
+      "explanation": "Citizen monitoring can identify pollution or leaks and increase public participation; train observers, standardise sampling and validate unusual measurements with calibrated methods."
+    },
+    {
+      "id": "ess-4-2-13",
+      "explanation": "Water stress compares demand or withdrawals against renewable availability under a given methodology; scarcity also includes reliability, quality and access. Thresholds and boundaries matter."
+    },
+    {
+      "id": "ess-4-2-14",
+      "explanation": "Renewable freshwater per person can reveal broad pressure but ignores seasonality, uneven distribution, trade, infrastructure and environmental flow needs."
+    },
+    {
+      "id": "ess-4-2-15",
+      "explanation": "Income, prices, subsidies, farming practices and consumption shape demand; institutional access and infrastructure influence whether physical water becomes usable supply."
+    },
+    {
+      "id": "ess-4-2-16",
+      "explanation": "Shared rivers and aquifers connect jurisdictions; dams, abstractions and pollution can create disputes. Cooperation requires negotiated allocation, monitoring and dispute resolution."
+    },
+    {
+      "id": "ess-4-2-17",
+      "explanation": "Industrial responses include closed-loop cooling, process substitution, pretreatment and recycling; they can reduce freshwater withdrawals but may create concentrated wastes or energy costs."
+    },
+    {
+      "id": "ess-4-2-18",
+      "explanation": "Product water footprints include direct and supply-chain water use; evaluate location, timing and water type because equal volumes can have different impacts."
+    },
+    {
+      "id": "ess-4-2-19",
+      "explanation": "Contaminated water and inadequate sanitation can transmit infectious disease; improve treatment, safe storage, sanitation and hygiene. Public-health outcomes depend on reliable access."
+    },
+    {
+      "id": "ess-4-3-1",
+      "explanation": "Phytoplankton, algae and aquatic plants fix carbon in illuminated water; productivity depends on light, nutrients, temperature and mixing."
+    },
+    {
+      "id": "ess-4-3-2",
+      "explanation": "Aquatic foods provide protein, micronutrients and livelihoods; dependence and consumption vary geographically with access, affordability and cultural preferences."
+    },
+    {
+      "id": "ess-4-3-3",
+      "explanation": "Seafood demand responds to population, income, trade and preferences; supply can come from wild capture or aquaculture with distinct environmental effects."
+    },
+    {
+      "id": "ess-4-3-4",
+      "explanation": "Harvest above stock renewal reduces biomass and can alter size, age structure, food webs and genetic characteristics; bycatch can affect non-target species."
+    },
+    {
+      "id": "ess-4-3-5",
+      "explanation": "A fishery can collapse through sustained fishing pressure combined with environmental variation and weak management. Low catches may also reflect effort or market change."
+    },
+    {
+      "id": "ess-4-3-6",
+      "explanation": "Maximum sustainable yield is a modelled long-term catch that can be sustained by stock production under specified conditions. It is not necessarily a safe operational target."
+    },
+    {
+      "id": "ess-4-3-7",
+      "explanation": "Warming, acidification, deoxygenation and changing currents affect habitats, reproduction and distribution, shifting fisheries and livelihoods; responses differ by species."
+    },
+    {
+      "id": "ess-4-3-8",
+      "explanation": "Quotas, effort limits, gear restrictions, seasonal closures and monitoring can constrain harvest or bycatch. Success depends on stock assessment, compliance and governance."
+    },
+    {
+      "id": "ess-4-3-9",
+      "explanation": "Marine protected areas may reduce fishing mortality and protect habitats; spillover benefits depend on size, location, enforcement, mobility and pressure outside boundaries."
+    },
+    {
+      "id": "ess-4-3-10",
+      "explanation": "Aquaculture can increase seafood supply, but feed, waste, disease, escape and habitat impacts vary by species and production system. Compare life-cycle effects."
+    },
+    {
+      "id": "ess-4-3-11",
+      "explanation": "Mixing can supply nutrients to illuminated waters but excessive mixing may reduce light exposure; stratification can limit nutrient replenishment and productivity."
+    },
+    {
+      "id": "ess-4-3-12",
+      "explanation": "Stock assessments estimate biomass, recruitment and mortality using catch, effort, surveys and biological data; uncertainty grows when reporting or sampling is poor."
+    },
+    {
+      "id": "ess-4-3-13",
+      "explanation": "MSY estimates depend on recruitment, natural mortality, stock structure and environmental conditions. Precautionary limits and adaptive monitoring handle uncertainty better than a fixed maximum."
+    },
+    {
+      "id": "ess-4-3-14",
+      "explanation": "Stock recovery involves rebuilding reproductive biomass and age structure through reduced mortality and habitat protection. Recruitment variability can delay recovery."
+    },
+    {
+      "id": "ess-4-3-15",
+      "explanation": "Exclusive economic zones generally give coastal states rights over resource management within up to 200 nautical miles, subject to international law and overlapping claims; migratory stocks require cooperation."
+    },
+    {
+      "id": "ess-4-3-16",
+      "explanation": "Marine mammal harvest raises questions of conservation, welfare, indigenous rights, livelihoods and cultural practice; distinguish ethical arguments from population-status evidence."
+    },
+    {
+      "id": "ess-4-4-1",
+      "explanation": "Water pollution comes from point sources such as discharge pipes and diffuse sources such as agricultural runoff, carrying nutrients, pathogens, sediments or toxic chemicals."
+    },
+    {
+      "id": "ess-4-4-2",
+      "explanation": "Plastic enters marine ecosystems from land and maritime activity; persistence, fragmentation, ingestion and entanglement cause impacts. Prevention at source differs from downstream cleanup."
+    },
+    {
+      "id": "ess-4-4-3",
+      "explanation": "Water quality combines physical, chemical and biological measures, including turbidity, dissolved oxygen, pH, nutrients, contaminants and indicator organisms."
+    },
+    {
+      "id": "ess-4-4-4",
+      "explanation": "Biochemical oxygen demand measures oxygen consumed by microbial decomposition of organic material under defined test conditions, often over five days. High BOD can indicate pollution pressure."
+    },
+    {
+      "id": "ess-4-4-5",
+      "explanation": "Nitrogen and phosphorus enrichment may increase primary production where nutrients limit growth; nutrient source, light, flow and ecosystem sensitivity determine response."
+    },
+    {
+      "id": "ess-4-4-6",
+      "explanation": "Nutrient addition can stimulate blooms; dead organic matter is decomposed, increasing oxygen demand and potentially causing hypoxia, mortality and altered community composition."
+    },
+    {
+      "id": "ess-4-4-7",
+      "explanation": "Pollution can reduce drinking-water supply, fisheries, recreation, biodiversity and nutrient regulation. Economic loss and ecological damage may cross jurisdictional boundaries."
+    },
+    {
+      "id": "ess-4-4-8",
+      "explanation": "Reduce fertiliser and manure losses, restore buffer strips, control wastewater and monitor nutrient loads. Internal sediment stores can delay recovery after external inputs fall."
+    },
+    {
+      "id": "ess-4-4-9",
+      "explanation": "Pollutants include pathogens, nutrients, heavy metals, organic chemicals, sediments and plastics; measure hazard, concentration, exposure and persistence rather than grouping all effects equally."
+    },
+    {
+      "id": "ess-4-4-10",
+      "explanation": "Some algal blooms produce toxins or obstruct water use; not every bloom is toxic. Identify organisms, toxins, nutrient conditions and exposure routes."
+    },
+    {
+      "id": "ess-4-4-11",
+      "explanation": "Oxygen depletion occurs when respiration and decomposition outpace oxygen replenishment. Stratification and high temperatures can worsen low-oxygen conditions."
+    },
+    {
+      "id": "ess-4-4-12",
+      "explanation": "Primary treatment separates solids, secondary treatment uses biological processes to remove organic matter, and advanced stages may remove nutrients or pathogens. Designs vary with effluent standards."
+    },
+    {
+      "id": "ess-4-4-13",
+      "explanation": "Indicator taxa respond differently to oxygen, pollution or habitat; sensitive taxa loss can flag degradation, but natural substrate and seasonal variation influence composition."
+    },
+    {
+      "id": "ess-4-4-14",
+      "explanation": "Biotic indices combine abundance or presence of taxa with sensitivity scores; use a suitable regional protocol and consistent effort rather than universal interpretation."
+    },
+    {
+      "id": "ess-4-4-15",
+      "explanation": "A water quality index integrates multiple measurements into a score using weights and thresholds; it simplifies communication but may hide individual dangerous contaminants."
+    },
+    {
+      "id": "ess-4-4-16",
+      "explanation": "Drinking-water standards specify acceptable microbial, chemical and physical parameters to protect health; water must meet applicable local requirements and be monitored reliably."
+    },
+    {
+      "id": "ess-4-4-17",
+      "explanation": "Community prevention can combine reporting, safe waste disposal, stream monitoring and coordinated action. Verify effectiveness using source reduction and measured water quality."
+    },
+    {
+      "id": "ess-5-1-1",
+      "explanation": "Soil is an open system of mineral material, organic matter, water, air and organisms, exchanging matter and energy with vegetation, atmosphere and bedrock."
+    },
+    {
+      "id": "ess-5-1-2",
+      "explanation": "Soil comprises mineral particles, organic matter, pore air and water; their proportions affect nutrient availability, aeration, structure and water movement."
+    },
+    {
+      "id": "ess-5-1-3",
+      "explanation": "Profiles develop through parent-material weathering, organic inputs, leaching, translocation and biological mixing. Horizons reflect processes and environmental history."
+    },
+    {
+      "id": "ess-5-1-4",
+      "explanation": "Soil inputs include precipitation, litter, weathered minerals, deposited sediment, fertilisers and atmospheric deposition; their quality and rate shape soil fertility."
+    },
+    {
+      "id": "ess-5-1-5",
+      "explanation": "Outputs include runoff, erosion, leaching, harvest removal and gaseous losses; comparing inputs and outputs helps assess nutrient and carbon balances."
+    },
+    {
+      "id": "ess-5-1-6",
+      "explanation": "Transfers move water, dissolved ions and particles through or across horizons by infiltration, leaching, erosion and organism activity without necessarily changing chemical composition."
+    },
+    {
+      "id": "ess-5-1-7",
+      "explanation": "Transformations include weathering, humification, decomposition, mineralisation, immobilisation and changes in chemical forms, mediated by physical, chemical and biological processes."
+    },
+    {
+      "id": "ess-5-1-8",
+      "explanation": "Diagram soil using stocks of water, organic matter and mineral nutrients, with labelled flows such as litterfall, leaching, respiration and harvest; define the system boundary."
+    },
+    {
+      "id": "ess-5-1-9",
+      "explanation": "Soil provides mechanical support, moisture, nutrients and aeration for roots. Plant productivity depends on interacting properties rather than one soil characteristic."
+    },
+    {
+      "id": "ess-5-1-10",
+      "explanation": "Soil organisms—from bacteria and fungi to earthworms—decompose material, cycle nutrients, form aggregates and influence disease and plant growth."
+    },
+    {
+      "id": "ess-5-1-11",
+      "explanation": "Decomposers mineralise organic nutrients into plant-available forms while microorganisms may immobilise nutrients temporarily. Moisture, temperature and substrate control rates."
+    },
+    {
+      "id": "ess-5-1-12",
+      "explanation": "Texture describes relative proportions of sand, silt and clay; it affects pore sizes, infiltration, water retention and nutrient-holding capacity."
+    },
+    {
+      "id": "ess-5-1-13",
+      "explanation": "Sandy soils often drain rapidly; fine-textured soils can retain more water and nutrients but may have aeration or compaction problems. Structure and organic matter modify properties."
+    },
+    {
+      "id": "ess-5-1-14",
+      "explanation": "Soil carbon increases through organic inputs and decreases through decomposition, erosion and disturbance; drainage, climate, vegetation and management alter the balance."
+    },
+    {
+      "id": "ess-5-1-15",
+      "explanation": "Classification groups soils using diagnostic properties and horizons; schemes vary across regions. Classification is a tool for communication and management, not a direct measure of quality."
+    },
+    {
+      "id": "ess-5-1-16",
+      "explanation": "Organic surface layers, topsoil, leached horizons, subsoil accumulation and parent material may occur in a profile, but not every soil contains each horizon."
+    },
+    {
+      "id": "ess-5-1-17",
+      "explanation": "Topsoil generally supports much root growth, biological activity and organic matter; erosion removes this productive layer faster than it may reform."
+    },
+    {
+      "id": "ess-5-1-18",
+      "explanation": "Climate, organisms, relief, parent material and time interact to form soils; human activity can rapidly modify them through cultivation, compaction or contamination."
+    },
+    {
+      "id": "ess-5-1-19",
+      "explanation": "Large sand grains create relatively large pores; clay particles have high surface area and fine pores. Silt has intermediate size, but aggregation changes behaviour."
+    },
+    {
+      "id": "ess-5-1-20",
+      "explanation": "Test pH, texture, organic matter, infiltration or moisture using standardised procedures, replication and appropriate controls; field variability affects representativeness."
+    },
+    {
+      "id": "ess-5-1-21",
+      "explanation": "Soils can release CO₂ from respiration, N₂O from nitrogen transformations and methane in anaerobic conditions; management changes emissions and carbon storage."
+    },
+    {
+      "id": "ess-5-2-1",
+      "explanation": "Productive farmland is finite and unevenly distributed; urban expansion, erosion, salinisation and degradation can reduce its availability or productivity."
+    },
+    {
+      "id": "ess-5-2-2",
+      "explanation": "Land tenure, finance, market access and discrimination can marginalise smallholders or customary users; food production and land rights are linked but distinct."
+    },
+    {
+      "id": "ess-5-2-3",
+      "explanation": "Food output does not guarantee food security. Poverty, conflict, transport, market prices, storage and unequal distribution can limit access despite sufficient aggregate supply."
+    },
+    {
+      "id": "ess-5-2-4",
+      "explanation": "Farm systems vary with climate, soils, topography, water, pests and growing season; similar technologies may perform differently across environments."
+    },
+    {
+      "id": "ess-5-2-5",
+      "explanation": "Farm decisions reflect costs, prices, labour, knowledge, risk, subsidies, tenure and environmental values. Profitability and sustainability may align or conflict."
+    },
+    {
+      "id": "ess-5-2-6",
+      "explanation": "Traditional farming includes diverse locally adapted systems, often relying on local knowledge, crop diversity and labour; ecological and economic outcomes vary widely."
+    },
+    {
+      "id": "ess-5-2-7",
+      "explanation": "Green Revolution technologies combined high-yield varieties, irrigation, fertilisers and pest control. Yield gains improved supply in many regions but resource costs and access were uneven."
+    },
+    {
+      "id": "ess-5-2-8",
+      "explanation": "Fertilisers can correct nutrient limitations and increase yield; excess nutrients may leach, eutrophy waters or produce N₂O. Adjust application to crop need and conditions."
+    },
+    {
+      "id": "ess-5-2-9",
+      "explanation": "Cover crops, contouring, reduced disturbance, terraces, rotations and organic amendments can reduce erosion and maintain soil function; choose methods suited to terrain and farming context."
+    },
+    {
+      "id": "ess-5-2-10",
+      "explanation": "Animal production generally loses energy between trophic levels and may require feed crops; grazing on non-arable land and varied production systems complicate simple comparisons."
+    },
+    {
+      "id": "ess-5-2-11",
+      "explanation": "Sustainable food strategies span production, storage, distribution, diets, waste and governance; evaluate food access, environmental pressures and economic feasibility together."
+    },
+    {
+      "id": "ess-5-2-12",
+      "explanation": "Food security includes availability, access, utilisation and stability; nutrition depends on dietary quality and health as well as calories and food prices."
+    },
+    {
+      "id": "ess-5-2-13",
+      "explanation": "Farm choices such as monoculture versus mixed crops, irrigation methods and pesticide regimes affect biodiversity, water use, yield and labour; trade-offs are site-specific."
+    },
+    {
+      "id": "ess-5-2-14",
+      "explanation": "Agroecology, organic, precision and integrated farming use different principles and technologies. Compare measured outcomes and distinguish certified standards from broad labels."
+    },
+    {
+      "id": "ess-5-2-15",
+      "explanation": "Regenerative approaches aim to restore soil function, diversity and nutrient cycles through practices such as cover crops and rotations; evidence varies by climate and baseline."
+    },
+    {
+      "id": "ess-5-2-16",
+      "explanation": "Greenhouses and vertical farms control climate and water, potentially increasing output per land area; electricity, infrastructure and crop suitability determine net impacts."
+    },
+    {
+      "id": "ess-5-2-17",
+      "explanation": "Dietary footprints depend on ingredients, cultivation, processing, storage, transport and waste; transport distance alone is an unreliable proxy for impact."
+    },
+    {
+      "id": "ess-5-2-18",
+      "explanation": "Wild foods can provide nutrition and income, but harvesting may threaten stocks if renewal is exceeded. Tenure, monitoring and ecological limits shape sustainability."
+    },
+    {
+      "id": "ess-5-2-19",
+      "explanation": "Evaluate claims using comparable life-cycle boundaries, functional units, baseline, measured outcomes and social effects. Beware of shifting burdens across stages or locations."
+    },
+    {
+      "id": "ess-5-2-20",
+      "explanation": "Food systems connect surplus and deficit areas through markets and trade; better storage, infrastructure, income access and governance can reduce food insecurity without simply increasing output."
+    },
+    {
+      "id": "ess-6-1-1",
+      "explanation": "Dry air consists mainly of nitrogen and oxygen, with argon and trace gases; water vapour varies. Small greenhouse-gas concentrations can have important radiative effects."
+    },
+    {
+      "id": "ess-6-1-2",
+      "explanation": "Unequal solar heating by latitude, season and surface properties drives heat redistribution through atmospheric and ocean circulation. Albedo modifies absorbed solar energy."
+    },
+    {
+      "id": "ess-6-1-3",
+      "explanation": "Greenhouse gases absorb particular wavelengths of outgoing infrared radiation and emit radiation in all directions, altering energy transfer between the surface, atmosphere and space."
+    },
+    {
+      "id": "ess-6-1-4",
+      "explanation": "The natural greenhouse effect makes Earth's surface warmer than it would be without infrared-absorbing gases; the enhanced effect results from additional greenhouse-gas forcing."
+    },
+    {
+      "id": "ess-6-1-5",
+      "explanation": "Atmospheric layers are distinguished largely by vertical temperature patterns: troposphere, stratosphere, mesosphere and thermosphere. Weather is concentrated in the troposphere; ozone absorbs UV in the stratosphere."
+    },
+    {
+      "id": "ess-6-1-6",
+      "explanation": "Gravity holds atmospheric gases near Earth; pressure decreases with altitude because less air lies above. Expansion of rising air contributes to cooling."
+    },
+    {
+      "id": "ess-6-1-7",
+      "explanation": "Changes in eccentricity, axial tilt and precession alter seasonal and latitudinal insolation over thousands of years, interacting with ice, greenhouse gases and other feedbacks."
+    },
+    {
+      "id": "ess-6-1-8",
+      "explanation": "Orbital cycles help explain past glacial cycles; the rapid recent warming trend requires other forcing, particularly anthropogenic greenhouse gases, and is not explained by orbital changes alone."
+    },
+    {
+      "id": "ess-6-1-9",
+      "explanation": "Photosynthetic organisms altered atmospheric composition over geological time by fixing carbon and releasing oxygen; burial, respiration and geochemical processes affected long-term concentrations."
+    },
+    {
+      "id": "ess-6-2-1",
+      "explanation": "Climate describes long-term statistics of atmospheric conditions, including means, extremes and variability. Distinguish regional climate effects from global average changes."
+    },
+    {
+      "id": "ess-6-2-2",
+      "explanation": "Fossil fuel combustion, cement production and land-use change emit CO₂; agriculture, waste and energy systems also emit methane and nitrous oxide. Sources and lifetimes differ."
+    },
+    {
+      "id": "ess-6-2-3",
+      "explanation": "Ice cores, tree rings, sediments and corals retain climate-related signals; interpretation requires calibration and dating. Proxies extend records beyond direct measurements but include uncertainty."
+    },
+    {
+      "id": "ess-6-2-4",
+      "explanation": "Increased greenhouse-gas concentrations reduce outgoing infrared energy initially, causing positive radiative forcing; surface and atmospheric warming help restore energy balance at a higher temperature."
+    },
+    {
+      "id": "ess-6-2-5",
+      "explanation": "Climate change alters phenology, ranges, bleaching, fire and habitat suitability. Species differ in dispersal and tolerance; observed impacts can interact with land use and pollution."
+    },
+    {
+      "id": "ess-6-2-6",
+      "explanation": "Heat, rainfall extremes, sea-level rise and changes in agricultural conditions affect health, infrastructure and livelihoods. Vulnerability and adaptation capacity produce unequal consequences."
+    },
+    {
+      "id": "ess-6-2-7",
+      "explanation": "Feedbacks can amplify or damp warming: reduced ice albedo amplifies it, while increased outgoing thermal radiation with temperature counteracts change. Distinguish feedback from external forcing."
+    },
+    {
+      "id": "ess-6-2-8",
+      "explanation": "Climate planetary-boundary metrics describe proposed safe Earth-system conditions; atmospheric concentrations and forcing are related but not identical to local impact thresholds."
+    },
+    {
+      "id": "ess-6-2-9",
+      "explanation": "Stakeholders may differ over policy costs, equity, urgency and risk tolerance. Scientific evidence of warming is not equivalent to a preference for a particular response."
+    },
+    {
+      "id": "ess-6-2-10",
+      "explanation": "Compare instrumental temperature, atmospheric composition, ice, sea level and ocean heat data; use consistent baselines and account for variability and measurement uncertainty."
+    },
+    {
+      "id": "ess-6-2-11",
+      "explanation": "Climate models solve approximate coupled physical equations for atmosphere, oceans, land and ice using grids and parameterisations; observations support calibration and evaluation."
+    },
+    {
+      "id": "ess-6-2-12",
+      "explanation": "Scenarios specify alternative future emissions, land use and socioeconomic conditions. Model projections are conditional outcomes, not exact predictions of future policy or weather."
+    },
+    {
+      "id": "ess-6-2-13",
+      "explanation": "Tipping points are thresholds at which feedbacks can cause substantial self-sustaining changes. Their precise temperatures, reversibility and timescales are uncertain."
+    },
+    {
+      "id": "ess-6-2-14",
+      "explanation": "Linked Earth-system components may transmit changes and increase risks of cascading transitions; potential interactions matter, but specific cascades are not inevitable forecasts."
+    },
+    {
+      "id": "ess-6-2-15",
+      "explanation": "Historical and current emissions, wealth, exposure and adaptive capacity vary across countries and communities; responsibility and vulnerability are distinct dimensions of climate justice."
+    },
+    {
+      "id": "ess-6-3-1",
+      "explanation": "Climate change is a transboundary collective-action problem. Cooperation can align targets, finance, technology and reporting, but national interests and implementation differ."
+    },
+    {
+      "id": "ess-6-3-2",
+      "explanation": "Decarbonisation reduces carbon emissions from energy, industry, transport and buildings. Evaluate absolute emissions, energy demand and life-cycle impacts rather than only emissions per unit."
+    },
+    {
+      "id": "ess-6-3-3",
+      "explanation": "Mitigation reduces greenhouse-gas sources or enhances durable sinks. Examples include low-carbon electricity, electrification, methane control and ecosystem protection."
+    },
+    {
+      "id": "ess-6-3-4",
+      "explanation": "Adaptation reduces harm or exploits beneficial opportunities arising from climate impacts, such as flood-resilient infrastructure and heat-health plans; it differs from reducing emissions."
+    },
+    {
+      "id": "ess-6-3-5",
+      "explanation": "Adaptation planning identifies hazards, exposure and vulnerability, evaluates response options and monitors outcomes. Avoid maladaptation that transfers risk or locks in exposure."
+    },
+    {
+      "id": "ess-6-3-6",
+      "explanation": "Governments, firms, communities and households have different responsibilities, resources and interests; effective responses combine scales and involve affected stakeholders."
+    },
+    {
+      "id": "ess-6-3-7",
+      "explanation": "The UNFCCC and Paris Agreement support collective climate action through national commitments, transparency and cooperation; targets require domestic policies and implementation."
+    },
+    {
+      "id": "ess-6-3-8",
+      "explanation": "IPCC assesses published science and evaluates alternative emissions and development pathways. Its scenarios explore conditional futures; it does not prescribe one political programme."
+    },
+    {
+      "id": "ess-6-3-9",
+      "explanation": "Mitigation technologies include renewables, storage, efficient equipment and carbon capture; effectiveness depends on adoption, energy system, costs and upstream/downstream impacts."
+    },
+    {
+      "id": "ess-6-3-10",
+      "explanation": "Capital costs, institutions, infrastructure, skills, vested interests and distributional impacts can delay implementation. Policy design can address barriers through coordination, finance and transition support."
+    },
+    {
+      "id": "ess-6-3-11",
+      "explanation": "Climate intervention proposals include carbon dioxide removal and solar radiation modification, which differ fundamentally in mechanisms and governance risks; reducing emissions remains central."
+    },
+    {
+      "id": "ess-6-3-12",
+      "explanation": "Education, trusted messengers, lived experience, economic incentives and participation can change views; respectful communication should distinguish evidence, uncertainty and values."
+    },
+    {
+      "id": "ess-6-3-13",
+      "explanation": "Disagreements concern responsibility, fairness, technology trade-offs, targets and burden sharing. Analyse evidence and ethical assumptions instead of treating all disagreement as scientific uncertainty."
+    },
+    {
+      "id": "ess-6-3-14",
+      "explanation": "Collective action requires institutions that align incentives, distribute costs fairly and monitor commitments; individual choices interact with infrastructure, policies and corporate decisions."
+    },
+    {
+      "id": "ess-6-4-1",
+      "explanation": "Solar radiation includes ultraviolet, visible and infrared wavelengths. Atmospheric gases and particles selectively absorb, scatter and transmit radiation."
+    },
+    {
+      "id": "ess-6-4-2",
+      "explanation": "Ultraviolet photons have shorter wavelengths and higher energy than visible photons; UVA, UVB and UVC differ in biological effects and atmospheric absorption."
+    },
+    {
+      "id": "ess-6-4-3",
+      "explanation": "Stratospheric ozone absorbs much harmful UV radiation, particularly UVB and UVC. It is distinct from ground-level ozone, which is an air pollutant."
+    },
+    {
+      "id": "ess-6-4-4",
+      "explanation": "UV exposure can damage DNA, affect photosynthetic organisms and increase risks such as skin cancer and cataracts. Dose and biological protection influence effects."
+    },
+    {
+      "id": "ess-6-4-5",
+      "explanation": "Ozone forms when UV splits oxygen molecules and oxygen atoms combine with O₂; photochemical reactions also destroy ozone, establishing a dynamic balance."
+    },
+    {
+      "id": "ess-6-4-6",
+      "explanation": "Long-lived ozone-depleting substances can reach the stratosphere and release reactive chlorine or bromine, which can catalyse ozone destruction."
+    },
+    {
+      "id": "ess-6-4-7",
+      "explanation": "Reduced stratospheric ozone permits more UVB to reach the surface; actual exposure also depends on clouds, altitude, season, latitude and behaviour."
+    },
+    {
+      "id": "ess-6-4-8",
+      "explanation": "The Montreal Protocol controls production and consumption of ozone-depleting substances through internationally agreed phase-outs and adjustments; recovery takes time due to long atmospheric lifetimes."
+    },
+    {
+      "id": "ess-6-4-9",
+      "explanation": "Controls on ozone-depleting substances have enabled projected gradual recovery of stratospheric ozone. Recovery differs by region and is influenced by atmospheric dynamics."
+    },
+    {
+      "id": "ess-6-4-10",
+      "explanation": "UV can liberate chlorine radicals from compounds; catalytic cycles repeatedly convert ozone to oxygen while regenerating the radical. Bromine chemistry can also contribute."
+    },
+    {
+      "id": "ess-6-4-11",
+      "explanation": "Very cold polar stratospheric conditions promote cloud-surface reactions that activate halogens; returning spring sunlight drives rapid ozone destruction within the polar vortex."
+    },
+    {
+      "id": "ess-6-4-12",
+      "explanation": "Many replacement refrigerants avoid ozone depletion but some have high global warming potential. Alternatives must balance climate effects, safety, energy efficiency and feasibility."
+    },
+    {
+      "id": "ess-6-4-13",
+      "explanation": "Cooling systems emit indirectly through electricity and directly through refrigerant leakage. Assess whole-life refrigerant selection, efficiency, maintenance and end-of-life recovery."
+    },
+    {
+      "id": "ess-7-1-1",
+      "explanation": "Natural resources supply materials and energy from the environment, including minerals, biomass, water and sunlight. Accessibility depends on technology, institutions and ecological limits."
+    },
+    {
+      "id": "ess-7-1-2",
+      "explanation": "Natural capital means environmental stocks that provide benefits, such as forests, aquifers, fertile soils and mineral deposits. Stock condition influences future flows."
+    },
+    {
+      "id": "ess-7-1-3",
+      "explanation": "Natural income is the flow of benefits or goods generated by natural capital; sustainable use generally protects the capacity of the underlying stocks to provide future benefits."
+    },
+    {
+      "id": "ess-7-1-4",
+      "explanation": "The capital perspective connects stocks, service flows and human dependence; economic valuation may support decisions but does not capture every ecological or cultural value."
+    },
+    {
+      "id": "ess-7-1-5",
+      "explanation": "Ecosystem services include provisioning, regulating and cultural benefits; supporting processes enable other services. Avoid counting the same benefit twice."
+    },
+    {
+      "id": "ess-7-1-6",
+      "explanation": "Renewability depends on regeneration timescale and use rate; sunlight is a continuous energy flow, while forests and fisheries renew only if their systems remain viable."
+    },
+    {
+      "id": "ess-7-1-7",
+      "explanation": "Nature has instrumental, relational, cultural and intrinsic values; stakeholders may recognise multiple values even without monetary measurement."
+    },
+    {
+      "id": "ess-7-1-8",
+      "explanation": "Resource value changes with scarcity, technology, culture, prices, knowledge and legal rights. A material may become valuable when new uses or extraction methods emerge."
+    },
+    {
+      "id": "ess-7-1-9",
+      "explanation": "Sustainable management keeps harvest or pollution within regeneration and assimilative capacity while protecting ecosystem functions; monitoring supports adaptive limits."
+    },
+    {
+      "id": "ess-7-1-10",
+      "explanation": "Resource security involves reliable, affordable and accessible supplies with tolerable environmental and social risks. Domestic production is not the only route to security."
+    },
+    {
+      "id": "ess-7-1-11",
+      "explanation": "Resource choices depend on availability, cost, reliability, technology, politics, environmental impacts and social preferences; consider supply chains and long-term risks."
+    },
+    {
+      "id": "ess-7-1-12",
+      "explanation": "Interventions include conservation, recycling, substitutes, sustainable harvest rules, strategic reserves and diversification. Compare unintended consequences and equity."
+    },
+    {
+      "id": "ess-7-1-13",
+      "explanation": "SDG cooperation links resource efficiency, access, poverty, climate and ecosystem goals; implementation requires finance, institutions and indicators at different scales."
+    },
+    {
+      "id": "ess-7-1-14",
+      "explanation": "Environmental impact assessment anticipates impacts of proposed projects, evaluates alternatives and recommends mitigation and monitoring. Its effectiveness depends on scope and enforcement."
+    },
+    {
+      "id": "ess-7-1-15",
+      "explanation": "EIA procedures and thresholds vary by jurisdiction; transparency, public consultation, cumulative impacts and legal oversight influence decisions and outcomes."
+    },
+    {
+      "id": "ess-7-1-16",
+      "explanation": "Public participation can reveal local impacts, improve evidence and legitimacy and influence project alternatives; effective consultation requires access to information and meaningful response."
+    },
+    {
+      "id": "ess-7-1-17",
+      "explanation": "Extraction, processing and transport can create habitat loss, waste, pollution, water demand and emissions. Life-cycle assessment extends analysis beyond the extraction site."
+    },
+    {
+      "id": "ess-7-1-18",
+      "explanation": "Short-term revenue or employment can outweigh long-term costs in decisions if environmental harms are externalised or discounting undervalues future impacts."
+    },
+    {
+      "id": "ess-7-1-19",
+      "explanation": "Resource insecurity arises from concentrated supply, disruption, unequal access, price volatility, degradation and political conflict; diversification and resilience address different risks."
+    },
+    {
+      "id": "ess-7-1-20",
+      "explanation": "Supply strategies increase or diversify available resources; demand strategies reduce use, improve efficiency or substitute products. Combining both can decrease overall pressure."
+    },
+    {
+      "id": "ess-7-1-21",
+      "explanation": "Trade and global production networks connect resource producers and consumers; disruptions, environmental impacts and benefits can be transmitted across borders."
+    },
+    {
+      "id": "ess-7-2-1",
+      "explanation": "Energy resources include renewable flows such as wind and solar, renewable biomass under sustainable use, and finite fossil and nuclear fuels. Distinguish source, carrier and technology."
+    },
+    {
+      "id": "ess-7-2-2",
+      "explanation": "Energy consumption varies with income, climate, transport, settlement, industry, prices and technology. Compare total, per-person and intensity metrics with clear units."
+    },
+    {
+      "id": "ess-7-2-3",
+      "explanation": "Energy sustainability involves reliable access, affordability, emissions, resource depletion, land/material impacts and ecosystem effects; no technology eliminates every impact."
+    },
+    {
+      "id": "ess-7-2-4",
+      "explanation": "Countries choose energy mixes based on resource endowments, grid infrastructure, costs, geography, policy and security. Compare whole-system electricity and total energy use."
+    },
+    {
+      "id": "ess-7-2-5",
+      "explanation": "Variable renewable output may not coincide with demand; storage, demand response, transmission, flexible generation and diverse sources help balance grids, with costs and losses."
+    },
+    {
+      "id": "ess-7-2-6",
+      "explanation": "Efficiency delivers the same service with less energy; conservation reduces demand for a service. Rebound effects can reduce absolute savings as use increases."
+    },
+    {
+      "id": "ess-7-2-7",
+      "explanation": "Energy security concerns uninterrupted, affordable energy under disruptions. Diversification, storage, demand reduction and robust infrastructure can reduce vulnerability."
+    },
+    {
+      "id": "ess-7-2-8",
+      "explanation": "Fossil fuels support existing infrastructure and dense energy services, but combustion emits greenhouse gases and pollutants and extraction alters environments. Transition requires alternatives and planning."
+    },
+    {
+      "id": "ess-7-2-9",
+      "explanation": "Nuclear fission generates low-carbon electricity during operation, with high capital needs, radioactive waste, safety and governance considerations. Compare life-cycle impacts and grid role."
+    },
+    {
+      "id": "ess-7-2-10",
+      "explanation": "Battery supply chains require mined materials, refining and energy; chemistry, recycling, durability and responsible sourcing affect resource pressure and environmental impacts."
+    },
+    {
+      "id": "ess-7-3-1",
+      "explanation": "Waste categories can distinguish material type, origin, hazard, biodegradability and treatment requirements; classification determines appropriate collection and management."
+    },
+    {
+      "id": "ess-7-3-2",
+      "explanation": "Domestic waste includes food, packaging, paper, plastics, glass, metals and other materials. Composition varies with season, income, consumption and collection system."
+    },
+    {
+      "id": "ess-7-3-3",
+      "explanation": "Electronic devices, online shopping, disposable products and changing diets alter waste quantity and composition. Technological design and repairability influence future streams."
+    },
+    {
+      "id": "ess-7-3-4",
+      "explanation": "Waste can cause methane, leachate, air pollution, habitat loss, litter and occupational hazards; collection and disposal costs may be distributed unequally."
+    },
+    {
+      "id": "ess-7-3-5",
+      "explanation": "Assimilative capacity is the ability of an environment to dilute, degrade or retain a pollutant without unacceptable damage; limits vary with chemical, ecosystem and flow conditions."
+    },
+    {
+      "id": "ess-7-3-6",
+      "explanation": "The waste hierarchy prioritises prevention, then reuse, recycling and recovery before disposal. Actual decisions depend on life-cycle impacts, material quality and feasible infrastructure."
+    },
+    {
+      "id": "ess-7-3-7",
+      "explanation": "Landfill, incineration, composting and recycling have different emissions, land requirements, recovery rates and residual wastes; no option is universally best."
+    },
+    {
+      "id": "ess-7-3-8",
+      "explanation": "Household waste strategies include source separation, reduced packaging, repair, composting and convenient collection; monitoring contamination and actual diversion is important."
+    },
+    {
+      "id": "ess-7-3-9",
+      "explanation": "Circular material systems extend product life, maintain value and recover materials, reducing virgin extraction. Energy and material losses, costs and quality constrain cycling."
+    },
+    {
+      "id": "ess-8-1-1",
+      "explanation": "Births and immigration add people to a population. Natural increase excludes migration; use both components to explain change in an open population system."
+    },
+    {
+      "id": "ess-8-1-2",
+      "explanation": "Deaths and emigration remove people. Compare rates as well as counts because larger populations can have greater raw totals even with lower rates."
+    },
+    {
+      "id": "ess-8-1-3",
+      "explanation": "Crude birth/death rates are events per 1,000 people per year; natural increase in percent is (CBR−CDR)/10. Population growth also includes net migration."
+    },
+    {
+      "id": "ess-8-1-4",
+      "explanation": "Projections use assumptions about fertility, mortality and migration to model future age structures and population size. They are conditional, not certain forecasts."
+    },
+    {
+      "id": "ess-8-1-5",
+      "explanation": "Direct policies target fertility or migration through incentives, restrictions or services. Evaluate effectiveness, rights, gender equity and unintended demographic impacts."
+    },
+    {
+      "id": "ess-8-1-6",
+      "explanation": "Indirect policies such as education, employment opportunities, pensions and healthcare can influence fertility, mortality and migration without directly prescribing family size."
+    },
+    {
+      "id": "ess-8-1-7",
+      "explanation": "Population pyramids show age-sex composition; narrow or wide cohorts reflect births, mortality and migration histories. Interpret axes (counts or percentages) and reference date."
+    },
+    {
+      "id": "ess-8-1-8",
+      "explanation": "The demographic transition model describes typical shifts from high birth/death rates to low rates with development. Timing and pathways vary, and the model omits migration."
+    },
+    {
+      "id": "ess-8-1-9",
+      "explanation": "Population pressure interacts with per-person consumption, technology and governance to affect resource use and ecological stress; population size alone does not determine impact."
+    },
+    {
+      "id": "ess-8-1-10",
+      "explanation": "Dependency ratios compare conventional dependent-age groups to working-age groups and are not actual employment ratios. Momentum results from age structure and future births."
+    },
+    {
+      "id": "ess-8-1-11",
+      "explanation": "Countries vary in growth, fertility, survival, age composition and migration; compare places using dated indicators and consider economic, cultural and policy context."
+    },
+    {
+      "id": "ess-8-1-12",
+      "explanation": "Environmental hazards or degradation may drive migration or displacement alongside social, political and economic factors; distinguish sudden displacement from long-term movement and causation uncertainty."
+    },
+    {
+      "id": "ess-8-2-1",
+      "explanation": "Cities contain interacting organisms, built infrastructure and abiotic environments; urban ecology examines biodiversity, resource flows, microclimates and human-environment relationships."
+    },
+    {
+      "id": "ess-8-2-2",
+      "explanation": "Urban environments often have dense buildings, impervious surfaces, altered hydrology, heat islands and concentrated human activity; neighbourhoods differ greatly."
+    },
+    {
+      "id": "ess-8-2-3",
+      "explanation": "Cities are open systems importing water, energy, food and materials and exporting waste, wastewater, emissions and products. Stocks include infrastructure and populations."
+    },
+    {
+      "id": "ess-8-2-4",
+      "explanation": "Urbanisation is an increasing proportion of people living in urban areas; urban growth is an increase in urban population or extent. Definitions vary across countries."
+    },
+    {
+      "id": "ess-8-2-5",
+      "explanation": "Rural–urban migration, international migration, natural increase and administrative reclassification contribute to urban growth; causes vary with employment, services, networks and policy."
+    },
+    {
+      "id": "ess-8-2-6",
+      "explanation": "Suburbanisation moves population and development outward from urban cores, reshaping commuting, land use and infrastructure. It can coexist with central redevelopment."
+    },
+    {
+      "id": "ess-8-2-7",
+      "explanation": "Urban development can fragment habitat, increase runoff, heat and pollution, but density and infrastructure can also support efficient services. Impacts depend on design and governance."
+    },
+    {
+      "id": "ess-8-2-8",
+      "explanation": "Spatial planning coordinates housing, transport, services, industry and open space to manage conflicts and access. Land use decisions can improve or worsen segregation."
+    },
+    {
+      "id": "ess-8-2-9",
+      "explanation": "Sustainable planning considers emissions, resource efficiency, accessibility, public health, resilience and biodiversity. Evaluate social distribution and actual measured outcomes."
+    },
+    {
+      "id": "ess-8-2-10",
+      "explanation": "Ecological planning incorporates green-blue infrastructure, connected habitats, permeable surfaces and ecosystem services within urban design and watershed management."
+    },
+    {
+      "id": "ess-8-2-11",
+      "explanation": "Compact mixed-use development can shorten journeys and support transit, walking and cycling; affordability, public space, ventilation and crowding require attention."
+    },
+    {
+      "id": "ess-8-2-12",
+      "explanation": "Circular city strategies reduce demand and recover water, nutrients, energy and materials. System boundaries and the quality of recovered resources influence effectiveness."
+    },
+    {
+      "id": "ess-8-2-13",
+      "explanation": "Green construction improves operational and embodied impacts through efficient designs, durable materials, reuse and passive cooling. Assess full life-cycle and local climate suitability."
+    },
+    {
+      "id": "ess-8-3-1",
+      "explanation": "Urban emissions originate from road transport, construction, energy generation, industry, domestic combustion and regional transport. Sources vary by city and season."
+    },
+    {
+      "id": "ess-8-3-2",
+      "explanation": "Primary pollutants are emitted directly, including carbon monoxide, nitrogen oxides, sulfur dioxide and particles. Secondary pollutants form through atmospheric chemical reactions."
+    },
+    {
+      "id": "ess-8-3-3",
+      "explanation": "Incomplete combustion produces carbon monoxide and soot; high-temperature combustion promotes nitrogen oxides, and sulfur-containing fuels can produce sulfur dioxide."
+    },
+    {
+      "id": "ess-8-3-4",
+      "explanation": "Air-quality interventions combine cleaner fuels, emission standards, public transport, industrial controls and exposure reduction. Evaluate monitored pollutant concentrations, not merely policies."
+    },
+    {
+      "id": "ess-8-3-5",
+      "explanation": "Sulfur dioxide and nitrogen oxides react in the atmosphere to form sulfuric and nitric acids, contributing to wet and dry deposition that can travel across borders."
+    },
+    {
+      "id": "ess-8-3-6",
+      "explanation": "Acid deposition can acidify soils and lakes, leach base cations, mobilise aluminium and damage sensitive organisms or buildings; buffering geology influences impact."
+    },
+    {
+      "id": "ess-8-3-7",
+      "explanation": "Desulfurisation, low-sulfur fuels, catalytic systems, clean energy and international coordination reduce precursor emissions; benefits depend on coverage and enforcement."
+    },
+    {
+      "id": "ess-8-3-8",
+      "explanation": "Photochemical smog forms when sunlight drives reactions involving nitrogen oxides and volatile organic compounds, producing ozone and other secondary pollutants."
+    },
+    {
+      "id": "ess-8-3-9",
+      "explanation": "Temperature inversions suppress vertical mixing; calm winds and valley terrain can trap pollution. Sunlight, temperature, wind and source location influence episodes."
+    },
+    {
+      "id": "ess-8-3-10",
+      "explanation": "Tropospheric ozone irritates respiratory systems and damages plant tissues, potentially reducing crop yields. It is chemically distinct in role from protective stratospheric ozone."
+    },
+    {
+      "id": "ess-8-3-11",
+      "explanation": "Air pollution can increase illness, healthcare costs, lost work and crop damage; exposure and vulnerability vary with location, income, age and underlying health."
+    },
+    {
+      "id": "ess-hl-a-1",
+      "explanation": "Environmental law establishes enforceable duties, prohibitions and standards; compliance depends on monitoring, sanctions, access to courts and institutional capacity. Law on paper is not proof of implementation."
+    },
+    {
+      "id": "ess-hl-a-2",
+      "explanation": "Regulation can set pollution limits, require permits or protect habitats. Evaluate effectiveness using compliance, environmental response, costs and unintended effects."
+    },
+    {
+      "id": "ess-hl-a-3",
+      "explanation": "Environmental justice includes fair distribution of environmental harms and benefits, meaningful participation and access to remedies. Laws may protect rights yet be unevenly enforced."
+    },
+    {
+      "id": "ess-hl-a-4",
+      "explanation": "Jurisdictions differ in legal traditions, economic resources, political priorities, monitoring and enforcement. Compare actual outcomes and institutions rather than assuming equivalent rules work identically."
+    },
+    {
+      "id": "ess-hl-a-5",
+      "explanation": "Some constitutions recognise environmental rights or duties, creating potential legal grounds for action; interpretation, standing and enforcement vary across legal systems."
+    },
+    {
+      "id": "ess-hl-a-6",
+      "explanation": "Local, national and international laws operate at different scales and can interact. Environmental processes may cross boundaries that do not match institutional jurisdictions."
+    },
+    {
+      "id": "ess-hl-a-7",
+      "explanation": "Transboundary pollution and shared resources require cooperation, notification, monitoring and dispute resolution; sovereignty and enforcement limits can complicate collective protection."
+    },
+    {
+      "id": "ess-hl-a-8",
+      "explanation": "Conventions establish international agreements; protocols may specify measures, commitments or procedures. Ratification, domestic incorporation and enforcement differ between instruments and states."
+    },
+    {
+      "id": "ess-hl-a-9",
+      "explanation": "Agencies, courts, local authorities and international bodies implement or oversee environmental rules. Mandates, budgets, transparency and independence affect effectiveness."
+    },
+    {
+      "id": "ess-hl-a-10",
+      "explanation": "International environmental litigation can address obligations and disputes, depending on jurisdiction and standing. Judgements may clarify duties, but enforcement and remedy remain distinct."
+    },
+    {
+      "id": "ess-hl-a-11",
+      "explanation": "Legal personhood may allow representatives to assert rights or interests of a natural entity, as in the Whanganui River framework; governance and powers depend on specific law."
+    },
+    {
+      "id": "ess-hl-a-12",
+      "explanation": "Legal standards, liability, taxes, tradable permits and subsidies can work together; compare certainty of outcomes, incentives, administrative costs, equity and evasion."
+    },
+    {
+      "id": "ess-hl-b-1",
+      "explanation": "Economic activity transforms inputs into goods and services and generates waste; production and consumption depend on natural systems, labour, capital and institutions."
+    },
+    {
+      "id": "ess-hl-b-2",
+      "explanation": "Environmental economics analyses environmental problems within economic frameworks, including externalities, valuation and efficient allocation; ecological economics stresses biophysical limits and embeddedness."
+    },
+    {
+      "id": "ess-hl-b-3",
+      "explanation": "Market failure occurs when private decisions fail to reflect social costs or benefits, such as pollution imposed on others. Missing markets, information and public goods also matter."
+    },
+    {
+      "id": "ess-hl-b-4",
+      "explanation": "The polluter-pays principle allocates pollution prevention or damage costs to responsible actors; taxes, liability or regulation can internalise costs, depending on implementation."
+    },
+    {
+      "id": "ess-hl-b-5",
+      "explanation": "Greenwashing presents misleading environmental claims or selectively reports favourable information. Check scope, baselines, evidence, independent verification and unreported impacts."
+    },
+    {
+      "id": "ess-hl-b-6",
+      "explanation": "Common-pool resource depletion arises from rival use and difficult exclusion; market price may omit ecological scarcity or non-market values. Collective rules can manage access."
+    },
+    {
+      "id": "ess-hl-b-7",
+      "explanation": "Environmental accounting tracks environmental stocks, flows and sometimes monetary values alongside economic measures; distinguish physical accounts from valuations and recognise non-market limitations."
+    },
+    {
+      "id": "ess-hl-b-8",
+      "explanation": "Use values include direct and indirect benefits; non-use values include existence and bequest values. Valuation methods depend on assumptions and may omit cultural or intrinsic concerns."
+    },
+    {
+      "id": "ess-hl-b-9",
+      "explanation": "Ecological economics treats the economy as embedded in society and the finite biosphere, constrained by material and energy flows and ecosystem regenerative capacity."
+    },
+    {
+      "id": "ess-hl-b-10",
+      "explanation": "Intrinsic value is independent of human usefulness; economic valuation quantifies selected human benefits or costs. Monetary comparisons cannot fully represent intrinsic or sacred values."
+    },
+    {
+      "id": "ess-hl-b-11",
+      "explanation": "GDP growth increases measured production; it does not necessarily indicate improved welfare or sustainability, nor account comprehensively for inequality, unpaid work or resource depletion."
+    },
+    {
+      "id": "ess-hl-b-12",
+      "explanation": "Demand, technology, institutions and distribution influence prosperity and resource use; well-being can improve through health, education and security without equivalent growth in material throughput."
+    },
+    {
+      "id": "ess-hl-b-13",
+      "explanation": "Economic growth may increase extraction and pollution, but impacts depend on sector mix, consumption, energy, efficiency and policy. Use absolute and per-capita indicators."
+    },
+    {
+      "id": "ess-hl-b-14",
+      "explanation": "Relative decoupling means environmental impact grows more slowly than GDP; absolute decoupling means impact falls while GDP grows. Evaluate global supply-chain impacts and duration."
+    },
+    {
+      "id": "ess-hl-b-15",
+      "explanation": "Degrowth proposals advocate planned reduction of excessive material and energy throughput, especially in affluent settings, with attention to welfare and equity; implementation and feasibility are debated."
+    },
+    {
+      "id": "ess-hl-b-16",
+      "explanation": "A steady-state economy aims for stable physical throughput and stocks within ecological limits, rather than continual material expansion; distribution and institutions still matter."
+    },
+    {
+      "id": "ess-hl-b-17",
+      "explanation": "Alternative frameworks include circular economy, doughnut economics and well-being measures; compare objectives, indicators, assumptions and whether ecological ceilings and social needs are met."
+    },
+    {
+      "id": "ess-hl-c-1",
+      "explanation": "Ethics examines what actions and responsibilities are morally justified. Environmental decisions involve competing principles such as harm prevention, fairness, duty and care."
+    },
+    {
+      "id": "ess-hl-c-2",
+      "explanation": "Environmental ethics asks who or what deserves consideration, how values are balanced and what obligations people have toward nature and future generations."
+    },
+    {
+      "id": "ess-hl-c-3",
+      "explanation": "Ethical frameworks may conflict because they prioritise outcomes, rights, duties, character or ecological integrity differently; clarify assumptions before evaluating choices."
+    },
+    {
+      "id": "ess-hl-c-4",
+      "explanation": "Instrumental value refers to usefulness to a valued end, such as forests providing water regulation, livelihoods or recreation; it does not exhaust nature's value."
+    },
+    {
+      "id": "ess-hl-c-5",
+      "explanation": "Intrinsic value is worth independent of usefulness to people or another purpose; recognising it may imply obligations to protect species or ecosystems even without measurable benefits."
+    },
+    {
+      "id": "ess-hl-c-6",
+      "explanation": "Different values may coexist: a wetland can be intrinsically valuable, culturally significant and economically useful. Conflicts arise when decisions cannot satisfy all values."
+    },
+    {
+      "id": "ess-hl-c-7",
+      "explanation": "Moral standing means an entity's interests or worth count ethically in their own right; theories differ about humans, sentient animals, organisms, species and ecosystems."
+    },
+    {
+      "id": "ess-hl-c-8",
+      "explanation": "Environmental ethical approaches include human-centred, animal-centred, life-centred and whole-ecosystem perspectives, each with varied interpretations and implications."
+    },
+    {
+      "id": "ess-hl-c-9",
+      "explanation": "Virtue ethics considers character and dispositions such as responsibility, moderation, humility and care; it asks what a morally good agent would do in context."
+    },
+    {
+      "id": "ess-hl-c-10",
+      "explanation": "Consequentialist approaches judge actions by expected outcomes, such as total well-being or harm; difficulties include uncertainty, aggregation and impacts on minorities."
+    },
+    {
+      "id": "ess-hl-c-11",
+      "explanation": "Rights-based or deontological approaches emphasise duties, constraints and entitlements; outcomes alone may not justify violating protected rights."
+    },
+    {
+      "id": "ess-hl-c-12",
+      "explanation": "An appeal to nature wrongly assumes naturalness alone proves something good or unnaturalness proves it bad. Ethical judgement requires independent reasoning about harms, rights and values."
+    },
+    {
+      "id": "ess-hl-c-13",
+      "explanation": "Social and environmental justice address unequal burdens, recognition, participation and intergenerational responsibilities; compare who benefits, who bears costs and who has decision power."
+    }
+  ]
+}
