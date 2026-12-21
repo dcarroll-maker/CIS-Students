@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.3.0 — full comparative case workshops and stronger current evidence
+
+All 140 curated case profiles include a specifically chosen comparison and original analytical question, with dated evidence and limitations for both; 55 cases link to relevant 2026 reports and 6 additional institutional stories extend the news archive to 91. [Release notes](STUDENT_LEARNING_V530_CHANGELOG.md).
+
 ## V5.2.0 — analytical case studies and verified current affairs
 
 13 existing case profiles gain extended analytical dossiers and 10 December 2026 institutional stories gain evidence, mechanisms, perspectives, limitations and original exam applications. [Release notes](STUDENT_LEARNING_V520_CHANGELOG.md).

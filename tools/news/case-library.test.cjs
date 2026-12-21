@@ -55,9 +55,17 @@ test("every individual case has an exact unmarked question route for every mappe
 test("extended case dossiers and news briefs preserve original evidence and resolve real case connections",()=>{
  const R=require("./research.js"),topics=require("./topics.json"),news=require("./curated-news.json").articles,byId=new Map(M.records.map(r=>[r.id,r]));
  const briefs=news.filter(a=>a.brief);
- assert.equal(briefs.length,10);
+ assert.equal(briefs.length,16);
  assert.equal(M.records.filter(r=>r.depth).length,13);
  assert.equal(new Set(news.map(a=>a.url)).size,news.length);
- for(const a of briefs){assert.ok(R.safe(a,topics),a.url);assert.equal(R.sourceKind(a.source),"evidence");assert.equal(R.access(a.source),"preferred");for(const key of ["evidence","process","perspectives","limitation","question"])assert.ok(a.brief[key].length>=35,key);for(const id of a.brief.caseIds){assert.ok(byId.get(id)?.depth,id);assert.ok(a.brief.cases.find(c=>c.id===id)?.title,id)}}
+ for(const a of briefs){assert.ok(R.safe(a,topics),a.url);assert.equal(R.sourceKind(a.source),"evidence");assert.equal(R.access(a.source),"preferred");for(const key of ["evidence","process","perspectives","limitation","question"])assert.ok(a.brief[key].length>=35,key);for(const id of a.brief.caseIds){assert.ok(byId.get(id)?.comparison,id);assert.ok(a.brief.cases.find(c=>c.id===id)?.title,id)}}
  for(const r of M.records.filter(r=>r.depth)){const d=r.depth;for(const key of ["analysis","responses","evaluation","question","currentContext"])assert.ok(d[key].length>=35,key);assert.ok(briefs.some(a=>a.url===d.source&&a.date===d.sourceDate));for(const id of d.compare)assert.ok(byId.has(id),id)}
+});
+
+test("each of the 140 cases has an individually authored comparative question and valid contrasting case",()=>{
+ const byId=new Map(M.records.map(r=>[r.id,r]));
+ assert.equal(M.records.length,140);assert.equal(Object.keys(supp.comparisons).length,M.records.length);
+ assert.equal(new Set(M.records.map(r=>r.comparison.question)).size,140);
+ for(const r of M.records){assert.ok(r.comparison.question.length>=60,r.id);assert.ok(byId.has(r.comparison.compareId),r.id);assert.notEqual(r.comparison.compareId,r.id);assert.ok(byId.get(r.comparison.compareId).evidence);for(const x of r.comparison.context||[]){assert.ok(L.safeURL(x.url),r.id);assert.ok(x.evidence&&x.limitation&&x.source&&x.date)}}
+ assert.equal(M.records.filter(r=>r.comparison.context?.length).length,55);
 });

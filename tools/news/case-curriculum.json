@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "5.2.0",
+  "version": "5.3.0",
   "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
@@ -1531,6 +1531,1182 @@
       "compare": [
         "mai-po-ramsar"
       ]
+    }
+  },
+  "comparisons": {
+    "st-helens-1980": {
+      "compareId": "mount-st-helens-recovery",
+      "question": "Explain how disturbance magnitude, surviving biological legacies and substrate determine uneven succession; compare eruption footprint with later vegetation evidence."
+    },
+    "mai-po-ramsar": {
+      "compareId": "hk-mangroves-2026",
+      "question": "Evaluate hydrology and habitat connectivity relative to Ramsar designation; distinguish protected area from measured mangrove condition.",
+      "context": [
+        {
+          "title": "Conservation recoveries contrast with freshwater species decline",
+          "date": "2026-12-03",
+          "source": "IUCN",
+          "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+          "evidence": "The sei whale changed from Endangered to Vulnerable and Arabian oryx from Vulnerable to Near Threatened; IUCN reports 44% of assessed freshwater mollusc species face extinction risk.",
+          "limitation": "Red List categories reflect extinction risk rather than an exact population count; an improved category is not proof that all threats have ended."
+        },
+        {
+          "title": "Three Chinese Key Biodiversity Areas recognised",
+          "date": "2026-12-14",
+          "source": "IUCN",
+          "url": "https://iucn.org/story/202612/china-celebrates-recognition-three-new-key-biodiversity-areas?language=en",
+          "evidence": "IUCN identifies Nanji Islands, Fanjingshan and Wuyishan (Jiangxi area) as three newly recognised sites spanning marine and forest habitats.",
+          "limitation": "KBA recognition is not itself proof of legally stronger protection or ecological recovery; compare species trends and management effectiveness."
+        },
+        {
+          "title": "Global Wetland Watch launches high-resolution monitoring",
+          "date": "2026-12-04",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
+          "evidence": "UNEP and partners launched the portal on 4 December 2026; its spatial resolution reaches 10 metres.",
+          "limitation": "Spatial resolution is not classification accuracy; satellite-derived wetland extent is not equivalent to species richness or ecosystem health."
+        }
+      ]
+    },
+    "forced-displacement-2024": {
+      "compareId": "unhcr-displacement-2026",
+      "question": "Distinguish year-end displacement stocks from mid-year legal categories and annual flows; explain why totals cannot simply be added.",
+      "context": [
+        {
+          "title": "Refugee financing pledges leave a large funding gap",
+          "date": "2026-12-01",
+          "source": "UNHCR",
+          "url": "https://www.unhcr.org/news/press-releases/record-1-587-billion-committed-refugees-donors-back-unhcr-s-2027-appeal",
+          "evidence": "Donors pledged US$1.587 billion towards UNHCR's US$7.1 billion 2027 appeal (about 22%).",
+          "limitation": "Pledges are not disbursements, and appeal funding is not a measure of the total global cost or the quality of services."
+        },
+        {
+          "title": "Eastern Chad: humanitarian needs and host-community investment",
+          "date": "2026-12-18",
+          "source": "UNHCR",
+          "url": "https://www.unhcr.org/news/press-releases/unhcr-calls-urgent-aid-and-investment-chad-continues-welcoming-sudanese",
+          "evidence": "On 18 December UNHCR described growing humanitarian needs and requested both immediate support and investment in hosting areas.",
+          "limitation": "An agency press release records reported needs and priorities, not independently measured service outcomes; seek local access and capacity indicators."
+        }
+      ]
+    },
+    "aquaculture-production-2022": {
+      "compareId": "gbr-zoning-outcomes",
+      "question": "Evaluate whether aquaculture growth can relieve pressure on wild stocks without shifting impacts onto water and feed."
+    },
+    "sanitation-service-gap": {
+      "compareId": "hk-water",
+      "question": "Assess how reliable, affordable water and sanitation services interact; compare availability with safely managed service coverage.",
+      "context": [
+        {
+          "title": "Water, sanitation and hygiene: progress and persistent inequalities",
+          "date": "2026-12-08",
+          "source": "WHO",
+          "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3-8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+          "evidence": "WHO estimates unsafe water, sanitation and hygiene caused 1.2 million deaths globally in 2023; improvements prevented an estimated 3.8 million deaths from 2000 onward.",
+          "limitation": "Attributable mortality and averted deaths are modelled estimates, not direct counts; global results cannot be assigned to a named community."
+        }
+      ]
+    },
+    "carbon-price-coverage": {
+      "compareId": "uk-electricity-decarbonisation",
+      "question": "Evaluate whether carbon-pricing coverage predicts electricity emissions intensity; consider fuel substitution and other policies."
+    },
+    "hk-disposal-trend": {
+      "compareId": "singapore-waste",
+      "question": "Compare landfill disposal per person with food-waste recycling; evaluate prevention, diversion and material-flow boundaries.",
+      "context": [
+        {
+          "title": "Hong Kong's Christmas-tree recycling programme",
+          "date": "2026-12-18",
+          "source": "Hong Kong Government",
+          "url": "https://www.info.gov.hk/gia/general/202612/18/P2026121800308.htm",
+          "evidence": "EPD announced a five-day collection period, 7–11 January 2027; collected natural trees will be processed at Y·PARK into products such as mulch and sawdust.",
+          "limitation": "This is a planned programme, not an evaluation. The announcement does not quantify actual tonnes diverted or net lifecycle emissions."
+        }
+      ]
+    },
+    "global-food-waste-2022": {
+      "compareId": "niger-fmnr",
+      "question": "Evaluate food-waste prevention versus upstream restoration and rural production for improving food security and reducing ecological pressure.",
+      "context": [
+        {
+          "title": "Global food prices fall, but rice prices rise",
+          "date": "2026-12-04",
+          "source": "FAO",
+          "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices",
+          "evidence": "The November 2026 FAO index was 132.0, down 1.3% on October but 5.4% higher than November 2025; rice prices rose 4.8% month-on-month.",
+          "limitation": "The index measures international commodity prices, not local grocery costs, nutrition or access; use household income and local price data."
+        }
+      ]
+    },
+    "electricity-access-2023": {
+      "compareId": "bangladesh-offgrid-solar",
+      "question": "Assess decentralised solar electrification using affordability, reliability and maintenance rather than connections alone."
+    },
+    "hk-tourism-recovery-2025": {
+      "compareId": "venice-access-fee-2026",
+      "question": "Evaluate visitor recovery against destination crowding, local spending and demand management; arrivals alone do not measure sustainability.",
+      "context": [
+        {
+          "title": "International tourism growth masks regional differences",
+          "date": "2026-12-07",
+          "source": "UN Tourism",
+          "url": "https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026",
+          "evidence": "UN Tourism estimates 1.2 billion international arrivals from January to September 2026, 1.3% higher than the same months of 2025.",
+          "limitation": "Arrivals count trips rather than unique people; growth is not equivalent to spending, wellbeing or environmental sustainability."
+        }
+      ]
+    },
+    "malaria-2022-23": {
+      "compareId": "ghana-malaria-vaccine",
+      "question": "Evaluate malaria vaccination using age-specific local incidence and coverage; distinguish country pilot outcomes from global estimates.",
+      "context": [
+        {
+          "title": "Malaria progress slows amid uneven health protection",
+          "date": "2026-12-09",
+          "source": "WHO",
+          "url": "https://www.who.int/publications/i/item/9789240127111",
+          "evidence": "WHO estimates 287 million cases and 634,000 deaths in 2025; only 25 of 93 countries reached the incidence milestone.",
+          "limitation": "These are modelled global estimates, not direct counts; changes to surveillance or estimation methods can affect comparisons."
+        }
+      ]
+    },
+    "ev-manufacture-2024": {
+      "compareId": "apple-global-network",
+      "question": "Assess how geographically concentrated electric-car and electronics networks affect supply resilience, value capture and emissions."
+    },
+    "water-withdrawal-context": {
+      "compareId": "aral-water-balance",
+      "question": "Explain how irrigation withdrawals affect water stores and downstream ecosystems; compare sectoral demand with an enclosed lake water budget."
+    },
+    "bangladesh-evacuation-amphan": {
+      "compareId": "bangladesh-coastal",
+      "question": "Evaluate the complementary roles of evacuation, shelters, embankments and social access in cyclone resilience."
+    },
+    "noaa-mlo-co2": {
+      "compareId": "noaa-global-n2o",
+      "question": "Explain why CO₂ ppm and N₂O ppb changes cannot be directly ranked as climate forcing without lifetime and radiative properties."
+    },
+    "noaa-global-n2o": {
+      "compareId": "gulf-hypoxia-2026",
+      "question": "Compare atmospheric and aquatic agricultural nitrogen pathways; evaluate farm source controls without equating their different units."
+    },
+    "aral-water-balance": {
+      "compareId": "murray-darling-integrated-plan",
+      "question": "Evaluate basin allocation rules and environmental flows as responses to the water-budget imbalance created by irrigation diversion.",
+      "context": [
+        {
+          "title": "Global Wetland Watch launches high-resolution monitoring",
+          "date": "2026-12-04",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
+          "evidence": "UNEP and partners launched the portal on 4 December 2026; its spatial resolution reaches 10 metres.",
+          "limitation": "Spatial resolution is not classification accuracy; satellite-derived wetland extent is not equivalent to species richness or ecosystem health."
+        }
+      ]
+    },
+    "costa-rica-forest-finance": {
+      "compareId": "amazon-deforestation-states",
+      "question": "Evaluate additionality, permanence and monitoring of forest-carbon payments against uneven deforestation trends and distinct baselines."
+    },
+    "rwanda-plastics-law": {
+      "compareId": "england-carrier-bag-charge",
+      "question": "Compare statutory plastic restrictions and bag charges through enforcement, substitutes, lifecycle impacts and distributional costs.",
+      "context": [
+        {
+          "title": "Global chemicals framework adopts indicators and implementation measures",
+          "date": "2026-11-21",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/global-chemicals-conference-adopts-measures-track-progress",
+          "evidence": "UNEP reports adoption of an initial indicator set, two implementation programmes and an extension of the framework fund to December 2035.",
+          "limitation": "Agreed indicators and funding arrangements are policy outputs, not evidence that exposure or environmental concentrations already fell."
+        }
+      ]
+    },
+    "whanganui-legal-person": {
+      "compareId": "mekong-consultation",
+      "question": "Evaluate whether legal river representation and transboundary consultation translate into ecological outcomes and decision-making power."
+    },
+    "chesapeake-tmdl": {
+      "compareId": "gulf-hypoxia-2026",
+      "question": "Explain how catchment transport, weather and time lags affect attribution of offshore hypoxia to nutrient regulations.",
+      "context": [
+        {
+          "title": "Global Wetland Watch launches high-resolution monitoring",
+          "date": "2026-12-04",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
+          "evidence": "UNEP and partners launched the portal on 4 December 2026; its spatial resolution reaches 10 metres.",
+          "limitation": "Spatial resolution is not classification accuracy; satellite-derived wetland extent is not equivalent to species richness or ecosystem health."
+        }
+      ]
+    },
+    "room-for-river-nl": {
+      "compareId": "singapore-kallang-park",
+      "question": "Evaluate river widening and urban floodplain restoration using land availability, design capacity and residual risk.",
+      "context": [
+        {
+          "title": "Shaanxi: coordinating climate-resilient urban services",
+          "date": "2026-12-16",
+          "source": "World Bank",
+          "url": "https://www.worldbank.org/en/news/video/2026/12/16/china-building-resilience-creating-opportunity-and-shaping-livable-cities",
+          "evidence": "The World Bank's 16 December video describes the Shaanxi Sustainable Towns Development Initiative supported by the World Bank and KfW.",
+          "limitation": "A project video documents stated goals and activities; it does not establish causal impact or provide a comparable outcome series."
+        }
+      ]
+    },
+    "hk-age-structure-2025": {
+      "compareId": "japan-ageing-2024",
+      "question": "Compare age structures with equivalent age bands and proportions; assess implications for healthcare, labour and migration.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "hk-population-change-2021-25": {
+      "compareId": "singapore-population",
+      "question": "Explain why negative natural increase can coexist with population growth; compare residence definitions and migration accounting.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "amazon-deforestation-states": {
+      "compareId": "costa-rica-forest-finance",
+      "question": "Evaluate forest governance using consistent forest definitions, baselines and long-run monitoring; contrast measured loss with verified payments."
+    },
+    "uk-electricity-decarbonisation": {
+      "compareId": "iceland-geothermal-heating",
+      "question": "Compare grid emissions intensity with renewable heating; assess sector boundaries, fuel mix and demand.",
+      "context": [
+        {
+          "title": "Coal demand rises despite energy-transition progress",
+          "date": "2026-12-17",
+          "source": "IEA",
+          "url": "https://www.iea.org/news/global-coal-demand-rises-in-2026-as-hormuz-crisis-pushes-up-natural-gas-prices",
+          "evidence": "The IEA expects global coal consumption to rise slightly in 2026; it projects growth of about 7% in India while Chinese demand is broadly unchanged.",
+          "limitation": "These are 2026 projections, not final annual consumption data. Demand and traded coal are separate indicators; national mixes differ."
+        }
+      ]
+    },
+    "ev-supply-concentration-2025": {
+      "compareId": "toyota-production-network",
+      "question": "Assess risks arising from concentrated battery-component supply and the trade-offs of geographically diversified vehicle manufacture."
+    },
+    "unhcr-displacement-2026": {
+      "compareId": "syria-forced-migration",
+      "question": "Evaluate how global protection stocks relate to the conditions required for local integration or durable return.",
+      "context": [
+        {
+          "title": "Refugee financing pledges leave a large funding gap",
+          "date": "2026-12-01",
+          "source": "UNHCR",
+          "url": "https://www.unhcr.org/news/press-releases/record-1-587-billion-committed-refugees-donors-back-unhcr-s-2027-appeal",
+          "evidence": "Donors pledged US$1.587 billion towards UNHCR's US$7.1 billion 2027 appeal (about 22%).",
+          "limitation": "Pledges are not disbursements, and appeal funding is not a measure of the total global cost or the quality of services."
+        },
+        {
+          "title": "Eastern Chad: humanitarian needs and host-community investment",
+          "date": "2026-12-18",
+          "source": "UNHCR",
+          "url": "https://www.unhcr.org/news/press-releases/unhcr-calls-urgent-aid-and-investment-chad-continues-welcoming-sudanese",
+          "evidence": "On 18 December UNHCR described growing humanitarian needs and requested both immediate support and investment in hosting areas.",
+          "limitation": "An agency press release records reported needs and priorities, not independently measured service outcomes; seek local access and capacity indicators."
+        }
+      ]
+    },
+    "hk-tourism-2025-mix": {
+      "compareId": "hk-tourism-recovery-2025",
+      "question": "Assess recovery vulnerability to source-market concentration; distinguish overall arrivals from market shares.",
+      "context": [
+        {
+          "title": "International tourism growth masks regional differences",
+          "date": "2026-12-07",
+          "source": "UN Tourism",
+          "url": "https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026",
+          "evidence": "UN Tourism estimates 1.2 billion international arrivals from January to September 2026, 1.3% higher than the same months of 2025.",
+          "limitation": "Arrivals count trips rather than unique people; growth is not equivalent to spending, wellbeing or environmental sustainability."
+        }
+      ]
+    },
+    "arctic-change-2025": {
+      "compareId": "arctic-carbon",
+      "question": "Explain interactions between sea-ice albedo and tundra carbon feedbacks; distinguish measurements, mechanisms and timescales.",
+      "context": [
+        {
+          "title": "Arctic sea-ice minimum: two methods, two estimates",
+          "date": "2026-09-30",
+          "source": "NOAA",
+          "url": "https://usnicweb2.espc.nesdis.noaa.gov/PressRelease/ArcticMinimum2026",
+          "evidence": "USNIC's three-day-average minimum was 4.77 million km² centred on 14 September 2026; its report notes NSIDC estimated 4.60 million km² on 12 September.",
+          "limitation": "Compare like methods over time. One relatively higher minimum does not overturn a long-term declining trend, and extent is not ice volume."
+        }
+      ]
+    },
+    "hk-rail-growth-2026": {
+      "compareId": "curitiba-brt",
+      "question": "Evaluate rail and bus rapid transit strategies by network coverage, cost, capacity, fares and last-mile connectivity."
+    },
+    "hk-harbour-tolls": {
+      "compareId": "london-congestion-charge",
+      "question": "Compare time-varying tunnel charges and area charging through traffic diversion, reliability and distributional equity."
+    },
+    "hk-rainfall-2025": {
+      "compareId": "hk-happy-valley-storage",
+      "question": "Assess why annual rainfall is insufficient to predict drainage overload; compare event intensity, duration and storage capacity."
+    },
+    "hk-mangroves-2026": {
+      "compareId": "mai-po-ramsar",
+      "question": "Evaluate how tidal dynamics, water quality and ecological connectivity support mangroves within a wider wetland mosaic.",
+      "context": [
+        {
+          "title": "Global Wetland Watch launches high-resolution monitoring",
+          "date": "2026-12-04",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
+          "evidence": "UNEP and partners launched the portal on 4 December 2026; its spatial resolution reaches 10 metres.",
+          "limitation": "Spatial resolution is not classification accuracy; satellite-derived wetland extent is not equivalent to species richness or ecosystem health."
+        }
+      ]
+    },
+    "ghana-malaria-vaccine": {
+      "compareId": "malaria-2022-23",
+      "question": "Assess the vaccine programme through age-specific incidence, dose completion and prevention coverage rather than global burden alone.",
+      "context": [
+        {
+          "title": "Malaria progress slows amid uneven health protection",
+          "date": "2026-12-09",
+          "source": "WHO",
+          "url": "https://www.who.int/publications/i/item/9789240127111",
+          "evidence": "WHO estimates 287 million cases and 634,000 deaths in 2025; only 25 of 93 countries reached the incidence milestone.",
+          "limitation": "These are modelled global estimates, not direct counts; changes to surveillance or estimation methods can affect comparisons."
+        }
+      ]
+    },
+    "yemen-cholera-2025": {
+      "compareId": "sanitation-service-gap",
+      "question": "Evaluate water quality, treatment access, surveillance and emergency services as interacting controls of water-borne illness.",
+      "context": [
+        {
+          "title": "Water, sanitation and hygiene: progress and persistent inequalities",
+          "date": "2026-12-08",
+          "source": "WHO",
+          "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3-8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+          "evidence": "WHO estimates unsafe water, sanitation and hygiene caused 1.2 million deaths globally in 2023; improvements prevented an estimated 3.8 million deaths from 2000 onward.",
+          "limitation": "Attributable mortality and averted deaths are modelled estimates, not direct counts; global results cannot be assigned to a named community."
+        }
+      ]
+    },
+    "sudan-famine-2025": {
+      "compareId": "ethiopia-psnp-food-security",
+      "question": "Compare acute famine classification with household food-access survey outcomes; evaluate the distinct roles of emergency and predictable assistance."
+    },
+    "mekong-consultation": {
+      "compareId": "gerd-nile-negotiations",
+      "question": "Evaluate Mekong and Nile negotiation through seasonal flows, upstream energy, downstream livelihoods and enforceability."
+    },
+    "unece-acid-pollution": {
+      "compareId": "us-acid-rain",
+      "question": "Evaluate market-based and transboundary air-pollution controls; distinguish emission reductions from deposition and ecosystem recovery.",
+      "context": [
+        {
+          "title": "Global chemicals framework adopts indicators and implementation measures",
+          "date": "2026-11-21",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/global-chemicals-conference-adopts-measures-track-progress",
+          "evidence": "UNEP reports adoption of an initial indicator set, two implementation programmes and an extension of the framework fund to December 2035.",
+          "limitation": "Agreed indicators and funding arrangements are policy outputs, not evidence that exposure or environmental concentrations already fell."
+        }
+      ]
+    },
+    "hk-happy-valley-storage": {
+      "compareId": "singapore-kallang-park",
+      "question": "Compare underground detention with a naturalised floodplain using maintenance, storage capacity, public space and ecological benefits.",
+      "context": [
+        {
+          "title": "Shaanxi: coordinating climate-resilient urban services",
+          "date": "2026-12-16",
+          "source": "World Bank",
+          "url": "https://www.worldbank.org/en/news/video/2026/12/16/china-building-resilience-creating-opportunity-and-shaping-livable-cities",
+          "evidence": "The World Bank's 16 December video describes the Shaanxi Sustainable Towns Development Initiative supported by the World Bank and KfW.",
+          "limitation": "A project video documents stated goals and activities; it does not establish causal impact or provide a comparable outcome series."
+        }
+      ]
+    },
+    "enso-2022-2023": {
+      "compareId": "hurricane-ian-2022",
+      "question": "Distinguish ENSO teleconnection probabilities from attribution of a specific coastal hazard; assess regional rainfall and ocean patterns.",
+      "context": [
+        {
+          "title": "Record El Niño forecast through early 2027",
+          "date": "2026-12-03",
+          "source": "WMO",
+          "url": "https://wmo.int/media/press-release/record-breaking-el-nino-set-continue-until-least-march-2027",
+          "evidence": "WMO forecasts a mean sea-surface temperature anomaly of about +3.6°C in the central/eastern equatorial Pacific for December 2026–February 2027.",
+          "limitation": "A seasonal forecast is probabilistic, not an observed impact. Teleconnections differ by region; compare local observations and long-term climate trends."
+        }
+      ]
+    },
+    "hurricane-ian-2022": {
+      "compareId": "bangladesh-coastal",
+      "question": "Assess how housing, exposure, warnings and protection affect coastal cyclone impacts; control for contrasting hazard intensity."
+    },
+    "turkiye-earthquakes-2023": {
+      "compareId": "noto-2024",
+      "question": "Compare earthquake vulnerability through building practices, access and demographic structure; magnitude alone does not determine damage."
+    },
+    "kilauea-2018": {
+      "compareId": "hunga-tonga-2022",
+      "question": "Compare lava inundation and submarine volcanic hazards; assess why hazard type changes monitoring, preparation and recovery."
+    },
+    "hunga-tonga-2022": {
+      "compareId": "tonga-damage-recovery",
+      "question": "Distinguish physical volcanic disturbance from economic damage and recovery capacity; compare indicators for the same event."
+    },
+    "dhaka-megacity-growth": {
+      "compareId": "seoul-cheonggyecheon",
+      "question": "Evaluate urban infrastructure, housing and public-space inclusion; compare megacity growth with a specific restoration project at suitable scales.",
+      "context": [
+        {
+          "title": "Shaanxi: coordinating climate-resilient urban services",
+          "date": "2026-12-16",
+          "source": "World Bank",
+          "url": "https://www.worldbank.org/en/news/video/2026/12/16/china-building-resilience-creating-opportunity-and-shaping-livable-cities",
+          "evidence": "The World Bank's 16 December video describes the Shaanxi Sustainable Towns Development Initiative supported by the World Bank and KfW.",
+          "limitation": "A project video documents stated goals and activities; it does not establish causal impact or provide a comparable outcome series."
+        }
+      ]
+    },
+    "covid-pandemic-lessons": {
+      "compareId": "yemen-cholera-2025",
+      "question": "Compare pandemic preparedness with water-borne disease response through surveillance, service access and distinct transmission pathways."
+    },
+    "diavik-mining-2026": {
+      "compareId": "atacama-lithium",
+      "question": "Evaluate mining benefits, water or ecosystem costs, Indigenous or local participation and closure obligations in contrasting environments."
+    },
+    "atacama-lithium": {
+      "compareId": "ev-supply-concentration-2025",
+      "question": "Assess how battery manufacturing demand can transfer water and ecological costs to extraction regions."
+    },
+    "south-china-sea-arbitration": {
+      "compareId": "mekong-consultation",
+      "question": "Evaluate maritime dispute resolution and transboundary river negotiation through legal rulings, sovereign interests and compliance."
+    },
+    "oso-montecito-mass-movement": {
+      "compareId": "hong-kong-po-shan",
+      "question": "Compare slope materials, geology, rainfall and monitoring; assess how engineered slope management addresses distinct processes."
+    },
+    "england-active-lives": {
+      "compareId": "glastonbury-rural-festival",
+      "question": "Assess how leisure accessibility, affordability, transport and participation differ for routine activity and temporary festivals."
+    },
+    "premier-league-geography": {
+      "compareId": "paris-2024-legacy",
+      "question": "Compare recurrent league sport tourism and one-off mega-events; evaluate net benefits, demand displacement and public costs.",
+      "context": [
+        {
+          "title": "International tourism growth masks regional differences",
+          "date": "2026-12-07",
+          "source": "UN Tourism",
+          "url": "https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026",
+          "evidence": "UN Tourism estimates 1.2 billion international arrivals from January to September 2026, 1.3% higher than the same months of 2025.",
+          "limitation": "Arrivals count trips rather than unique people; growth is not equivalent to spending, wellbeing or environmental sustainability."
+        }
+      ]
+    },
+    "glastonbury-rural-festival": {
+      "compareId": "venice-access-fee-2026",
+      "question": "Evaluate visitor pressure, transport, waste and carrying capacity at a rural festival and heritage destination."
+    },
+    "paris-2024-legacy": {
+      "compareId": "premier-league-geography",
+      "question": "Evaluate Olympic legacy and recurrent sports-tourism benefits using public costs, distribution and long-term participation.",
+      "context": [
+        {
+          "title": "International tourism growth masks regional differences",
+          "date": "2026-12-07",
+          "source": "UN Tourism",
+          "url": "https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026",
+          "evidence": "UN Tourism estimates 1.2 billion international arrivals from January to September 2026, 1.3% higher than the same months of 2025.",
+          "limitation": "Arrivals count trips rather than unique people; growth is not equivalent to spending, wellbeing or environmental sustainability."
+        }
+      ]
+    },
+    "akagera-tourism-sharing": {
+      "compareId": "hk-country-parks",
+      "question": "Compare tourism revenue sharing with protected-area recreation; evaluate community benefits, conservation finance and ecological outcomes."
+    },
+    "rwanda-representation": {
+      "compareId": "india-panchayat-equity",
+      "question": "Evaluate quotas and local reservations through participation and influence; distinguish descriptive representation from substantive power."
+    },
+    "msf-sudan-action": {
+      "compareId": "yemen-cholera-2025",
+      "question": "Compare emergency medical assistance and water-borne illness evidence; evaluate service access without treating organisational activity as a health outcome."
+    },
+    "hk-contested-redevelopment": {
+      "compareId": "seoul-cheonggyecheon",
+      "question": "Assess urban redevelopment and restoration through displacement, accessibility, environmental quality and who gains from land-value changes."
+    },
+    "india-diaspora": {
+      "compareId": "ireland-migration-2025",
+      "question": "Distinguish diaspora stock from annual migration balance; explain network effects and demographic change.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "internet-freedom-challenges": {
+      "compareId": "kenya-mobile-finance",
+      "question": "Evaluate connectivity, rights, affordability and geographic exclusion where digital access is restricted or enables financial participation."
+    },
+    "gbr-zoning-outcomes": {
+      "compareId": "gbr-coral-cover-2025",
+      "question": "Evaluate zoning effects on fish biomass relative to coral-cover change; distinguish local protection from global climate pressures."
+    },
+    "vietnam-demographic-dividend": {
+      "compareId": "niger-demography-2024",
+      "question": "Assess education, employment, healthcare and labour-market conditions required for a demographic dividend.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "jordan-singapore-water-security": {
+      "compareId": "cape-town-day-zero",
+      "question": "Compare structural water scarcity with a severe urban drought; evaluate supply diversification, demand reduction and equity.",
+      "context": [
+        {
+          "title": "Funding water security and jobs: promises versus delivery",
+          "date": "2026-12-09",
+          "source": "World Bank",
+          "url": "https://www.worldbank.org/en/news/press-release/2026/12/09/world-bank-group-and-partners-mobilize-investments-expand-water-security-and-jobs",
+          "evidence": "The World Bank describes 18 country compacts and reports multilateral development bank water-sector approvals of US$24.6 billion in 2025, 26% higher than 2024.",
+          "limitation": "Approvals do not equal completed projects or delivered safe water. Disaggregate outcomes by income, settlement type and reliability."
+        },
+        {
+          "title": "Water, sanitation and hygiene: progress and persistent inequalities",
+          "date": "2026-12-08",
+          "source": "WHO",
+          "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3-8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+          "evidence": "WHO estimates unsafe water, sanitation and hygiene caused 1.2 million deaths globally in 2023; improvements prevented an estimated 3.8 million deaths from 2000 onward.",
+          "limitation": "Attributable mortality and averted deaths are modelled estimates, not direct counts; global results cannot be assigned to a named community."
+        }
+      ]
+    },
+    "tarbela-expansion": {
+      "compareId": "three-gorges-hydropower",
+      "question": "Evaluate hydropower expansion versus large impoundment using generation reliability, water allocation and ecological trade-offs; capacity is not output."
+    },
+    "murray-darling-integrated-plan": {
+      "compareId": "aral-water-balance",
+      "question": "Evaluate irrigation benefits against downstream ecosystem requirements, environmental flows and allocation compliance.",
+      "context": [
+        {
+          "title": "Global Wetland Watch launches high-resolution monitoring",
+          "date": "2026-12-04",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
+          "evidence": "UNEP and partners launched the portal on 4 December 2026; its spatial resolution reaches 10 metres.",
+          "limitation": "Spatial resolution is not classification accuracy; satellite-derived wetland extent is not equivalent to species richness or ecosystem health."
+        }
+      ]
+    },
+    "gerd-nile-negotiations": {
+      "compareId": "mekong-consultation",
+      "question": "Assess how information sharing, seasonal flows and agreement enforcement affect Nile and Mekong cooperation."
+    },
+    "ethiopia-psnp-food-security": {
+      "compareId": "sudan-famine-2025",
+      "question": "Compare predictable transfers and emergency access in addressing different dimensions of food insecurity.",
+      "context": [
+        {
+          "title": "Global food prices fall, but rice prices rise",
+          "date": "2026-12-04",
+          "source": "FAO",
+          "url": "https://www.fao.org/newsroom/detail/fao-food-price-index-declines-in-november--led-by-maize-and-sugar-prices",
+          "evidence": "The November 2026 FAO index was 132.0, down 1.3% on October but 5.4% higher than November 2025; rice prices rose 4.8% month-on-month.",
+          "limitation": "The index measures international commodity prices, not local grocery costs, nutrition or access; use household income and local price data."
+        }
+      ]
+    },
+    "tonga-damage-recovery": {
+      "compareId": "hunga-tonga-2022",
+      "question": "Explain why physical damage relative to national income matters for recovery; distinguish hazard intensity and monetary loss."
+    },
+    "japan-ageing-2024": {
+      "compareId": "niger-demography-2024",
+      "question": "Contrast ageing Japan and youthful Niger using comparable proportions; evaluate policy responses to differing dependency and employment needs.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "niger-demography-2024": {
+      "compareId": "vietnam-demographic-dividend",
+      "question": "Assess conditions for a demographic dividend in a youthful population; working-age growth does not guarantee employment.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "london-ulez-2024": {
+      "compareId": "hk-air",
+      "question": "Compare London's estimated ULEZ effect and Hong Kong long-run trends; consider weather, fleet changes and exposure inequalities."
+    },
+    "nyc-heat-vulnerability-2026": {
+      "compareId": "ahmedabad-heat-plan",
+      "question": "Evaluate targeted warnings, access to cooling and vulnerable groups with comparable urban heat-outcome definitions."
+    },
+    "singapore-kallang-park": {
+      "compareId": "hk-happy-valley-storage",
+      "question": "Evaluate ecologically designed floodplain and underground detention using design-event capacity, maintenance and land availability.",
+      "context": [
+        {
+          "title": "Global Wetland Watch launches high-resolution monitoring",
+          "date": "2026-12-04",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
+          "evidence": "UNEP and partners launched the portal on 4 December 2026; its spatial resolution reaches 10 metres.",
+          "limitation": "Spatial resolution is not classification accuracy; satellite-derived wetland extent is not equivalent to species richness or ecosystem health."
+        },
+        {
+          "title": "Shaanxi: coordinating climate-resilient urban services",
+          "date": "2026-12-16",
+          "source": "World Bank",
+          "url": "https://www.worldbank.org/en/news/video/2026/12/16/china-building-resilience-creating-opportunity-and-shaping-livable-cities",
+          "evidence": "The World Bank's 16 December video describes the Shaanxi Sustainable Towns Development Initiative supported by the World Bank and KfW.",
+          "limitation": "A project video documents stated goals and activities; it does not establish causal impact or provide a comparable outcome series."
+        }
+      ]
+    },
+    "gulf-hypoxia-2026": {
+      "compareId": "chesapeake-tmdl",
+      "question": "Evaluate how nutrient lags and annual weather affect hypoxia; compare inputs separately from offshore area."
+    },
+    "sand-motor-delfland": {
+      "compareId": "medmerry-realignment",
+      "question": "Compare sediment nourishment and managed realignment through protection, habitat creation, land acquisition and maintenance."
+    },
+    "medmerry-realignment": {
+      "compareId": "sand-motor-delfland",
+      "question": "Evaluate flood protection and habitat benefits against land-use loss and uncertainty in sea-level rise."
+    },
+    "loess-restoration": {
+      "compareId": "niger-fmnr",
+      "question": "Compare watershed vegetation recovery and farmer-led regeneration; assess soil erosion, tenure and durability of gains."
+    },
+    "svalbard-tourism": {
+      "compareId": "death-valley",
+      "question": "Evaluate climate-related seasonality, infrastructure, safety and carrying capacity in Arctic and desert tourism.",
+      "context": [
+        {
+          "title": "International tourism growth masks regional differences",
+          "date": "2026-12-07",
+          "source": "UN Tourism",
+          "url": "https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026",
+          "evidence": "UN Tourism estimates 1.2 billion international arrivals from January to September 2026, 1.3% higher than the same months of 2025.",
+          "limitation": "Arrivals count trips rather than unique people; growth is not equivalent to spending, wellbeing or environmental sustainability."
+        },
+        {
+          "title": "Arctic sea-ice minimum: two methods, two estimates",
+          "date": "2026-09-30",
+          "source": "NOAA",
+          "url": "https://usnicweb2.espc.nesdis.noaa.gov/PressRelease/ArcticMinimum2026",
+          "evidence": "USNIC's three-day-average minimum was 4.77 million km² centred on 14 September 2026; its report notes NSIDC estimated 4.60 million km² on 12 September.",
+          "limitation": "Compare like methods over time. One relatively higher minimum does not overturn a long-term declining trend, and extent is not ice volume."
+        }
+      ]
+    },
+    "noto-2024": {
+      "compareId": "turkiye-earthquakes-2023",
+      "question": "Compare earthquake exposure and vulnerability using damage relative to assets, accessibility and social support."
+    },
+    "australia-population-patterns": {
+      "compareId": "egypt-nile-distribution",
+      "question": "Explain population concentration through water, terrain, employment and transport; compare settlement density at equivalent scales.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "egypt-nile-distribution": {
+      "compareId": "australia-population-patterns",
+      "question": "Evaluate physical constraints versus historical and economic processes in Nile corridor and Australian metropolitan settlement."
+    },
+    "bangladesh-disaster-displacement": {
+      "compareId": "bangladesh-evacuation-amphan",
+      "question": "Distinguish long-term internal displacement from emergency evacuation; assess repeat hazard exposure and livelihood loss."
+    },
+    "syria-forced-migration": {
+      "compareId": "unhcr-displacement-2026",
+      "question": "Assess host policy, integration and conditions for durable return; distinguish local trajectories from global protection stocks."
+    },
+    "india-panchayat-equity": {
+      "compareId": "rwanda-representation",
+      "question": "Evaluate institutional design, participation and barriers to substantive influence in local and national gender representation."
+    },
+    "apple-global-network": {
+      "compareId": "toyota-production-network",
+      "question": "Assess value-chain control, labour conditions, location decisions and network resilience in electronics and vehicle manufacture."
+    },
+    "toyota-production-network": {
+      "compareId": "ev-supply-concentration-2025",
+      "question": "Compare multinational assembly with concentrated battery supply; distinguish final products and intermediate inputs."
+    },
+    "us-china-global-power": {
+      "compareId": "apple-global-network",
+      "question": "Evaluate national economic scale against corporate value-chain organisation; explain why GDP alone does not measure geopolitical power."
+    },
+    "sahel-restoration-2026": {
+      "compareId": "niger-fmnr",
+      "question": "Compare restoration targets with documented regeneration; assess implementation, additionality and survival of vegetation."
+    },
+    "bangladesh-offgrid-solar": {
+      "compareId": "electricity-access-2023",
+      "question": "Evaluate solar home-system sales against reliable electricity access; consider maintenance and affordability."
+    },
+    "singapore-water-loop": {
+      "compareId": "hk-water",
+      "question": "Assess water reuse and demand projections against imported-water dependence, energy costs and supply resilience."
+    },
+    "morocco-noor-solar": {
+      "compareId": "iceland-geothermal-heating",
+      "question": "Compare solar capacity and geothermal heating; evaluate sectoral use, intermittency, land and lifecycle constraints."
+    },
+    "venice-access-fee-2026": {
+      "compareId": "hk-tourism-recovery-2025",
+      "question": "Evaluate whether tourism policy should optimise visitor numbers, spending, resident wellbeing or environmental pressure.",
+      "context": [
+        {
+          "title": "International tourism growth masks regional differences",
+          "date": "2026-12-07",
+          "source": "UN Tourism",
+          "url": "https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026",
+          "evidence": "UN Tourism estimates 1.2 billion international arrivals from January to September 2026, 1.3% higher than the same months of 2025.",
+          "limitation": "Arrivals count trips rather than unique people; growth is not equivalent to spending, wellbeing or environmental sustainability."
+        }
+      ]
+    },
+    "kenya-mobile-finance": {
+      "compareId": "internet-freedom-challenges",
+      "question": "Assess the role of connectivity, affordability, digital skills and regulation in uneven development and financial inclusion."
+    },
+    "coral-heat-stress": {
+      "compareId": "gbr-coral-cover-2025",
+      "question": "Distinguish global satellite thermal exposure from regional coral cover; assess multiple disturbances and actual mortality."
+    },
+    "death-valley": {
+      "compareId": "svalbard-tourism",
+      "question": "Compare climate-limited tourism in desert and Arctic settings; evaluate seasonality and infrastructure.",
+      "context": [
+        {
+          "title": "International tourism growth masks regional differences",
+          "date": "2026-12-07",
+          "source": "UN Tourism",
+          "url": "https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026",
+          "evidence": "UN Tourism estimates 1.2 billion international arrivals from January to September 2026, 1.3% higher than the same months of 2025.",
+          "limitation": "Arrivals count trips rather than unique people; growth is not equivalent to spending, wellbeing or environmental sustainability."
+        }
+      ]
+    },
+    "arctic-carbon": {
+      "compareId": "arctic-change-2025",
+      "question": "Compare Arctic carbon exchange with cryosphere observations; distinguish flux, extent, fire and interacting feedbacks.",
+      "context": [
+        {
+          "title": "Arctic sea-ice minimum: two methods, two estimates",
+          "date": "2026-09-30",
+          "source": "NOAA",
+          "url": "https://usnicweb2.espc.nesdis.noaa.gov/PressRelease/ArcticMinimum2026",
+          "evidence": "USNIC's three-day-average minimum was 4.77 million km² centred on 14 September 2026; its report notes NSIDC estimated 4.60 million km² on 12 September.",
+          "limitation": "Compare like methods over time. One relatively higher minimum does not overturn a long-term declining trend, and extent is not ice volume."
+        }
+      ]
+    },
+    "hk-air": {
+      "compareId": "london-ulez-2024",
+      "question": "Compare long-term roadside monitoring with a policy counterfactual; evaluate attribution and spatial exposure."
+    },
+    "bangladesh-coastal": {
+      "compareId": "bangladesh-evacuation-amphan",
+      "question": "Evaluate integrated coastal protection and evacuation as complementary, not competing, resilience strategies.",
+      "context": [
+        {
+          "title": "Shaanxi: coordinating climate-resilient urban services",
+          "date": "2026-12-16",
+          "source": "World Bank",
+          "url": "https://www.worldbank.org/en/news/video/2026/12/16/china-building-resilience-creating-opportunity-and-shaping-livable-cities",
+          "evidence": "The World Bank's 16 December video describes the Shaanxi Sustainable Towns Development Initiative supported by the World Bank and KfW.",
+          "limitation": "A project video documents stated goals and activities; it does not establish causal impact or provide a comparable outcome series."
+        }
+      ]
+    },
+    "thames-barrier": {
+      "compareId": "room-for-river-nl",
+      "question": "Compare a movable barrier with river widening through residual risk, flood type, maintenance and changing exposure."
+    },
+    "singapore-waste": {
+      "compareId": "hk-disposal-trend",
+      "question": "Evaluate food-waste recycling and landfill disposal using compatible material-flow boundaries; distinguish generation and disposal."
+    },
+    "world-population": {
+      "compareId": "niger-demography-2024",
+      "question": "Explain why global population averages conceal fertility, age structure and spatial growth; compare a named youthful population.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "singapore-population": {
+      "compareId": "hk-age-structure-2025",
+      "question": "Compare ageing in Singapore and Hong Kong through compatible population definitions and age thresholds; evaluate service needs.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "hk-water": {
+      "compareId": "singapore-water-loop",
+      "question": "Evaluate imported supply and closed-loop reuse through drought resilience, cost, energy and cross-border dependence.",
+      "context": [
+        {
+          "title": "Water, sanitation and hygiene: progress and persistent inequalities",
+          "date": "2026-12-08",
+          "source": "WHO",
+          "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3-8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+          "evidence": "WHO estimates unsafe water, sanitation and hygiene caused 1.2 million deaths globally in 2023; improvements prevented an estimated 3.8 million deaths from 2000 onward.",
+          "limitation": "Attributable mortality and averted deaths are modelled estimates, not direct counts; global results cannot be assigned to a named community."
+        }
+      ]
+    },
+    "suez-disruption": {
+      "compareId": "panama-canal-drought-2024",
+      "question": "Compare shipping-network disruptions at Suez and Panama through rerouting, delay and different constraints; use compatible traffic units."
+    },
+    "minamata-mercury": {
+      "compareId": "lake-erie-toledo-2014",
+      "question": "Compare food-web contamination and acute drinking-water exposure; evaluate source controls, biomonitoring and public health responses.",
+      "context": [
+        {
+          "title": "Global chemicals framework adopts indicators and implementation measures",
+          "date": "2026-11-21",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/global-chemicals-conference-adopts-measures-track-progress",
+          "evidence": "UNEP reports adoption of an initial indicator set, two implementation programmes and an extension of the framework fund to December 2035.",
+          "limitation": "Agreed indicators and funding arrangements are policy outputs, not evidence that exposure or environmental concentrations already fell."
+        }
+      ]
+    },
+    "everglades-python": {
+      "compareId": "galapagos-isabela-goats",
+      "question": "Compare invasive predator and herbivore interventions through ecological recovery, feasibility and non-target effects."
+    },
+    "ipbes-invasive-2023": {
+      "compareId": "everglades-python",
+      "question": "Distinguish established alien species from invasive impacts; compare inventory evidence with observed wildlife encounter trends."
+    },
+    "gbr-coral-cover-2025": {
+      "compareId": "coral-heat-stress",
+      "question": "Evaluate regional reef recovery through thermal stress, cyclones and starfish; exposure does not equal mortality."
+    },
+    "mount-st-helens-recovery": {
+      "compareId": "st-helens-1980",
+      "question": "Explain how substrate, biological legacies, dispersal and moisture shape uneven succession following an eruption."
+    },
+    "antarctic-ozone-2024": {
+      "compareId": "montreal-protocol",
+      "question": "Evaluate long-term ozone regulation against seasonal variation; account for atmospheric dynamics and time lags."
+    },
+    "biodiversity-30x30": {
+      "compareId": "mai-po-ramsar",
+      "question": "Compare international conservation targets with a named designation; evaluate quality, connectivity and management rather than area alone.",
+      "context": [
+        {
+          "title": "Global Wetland Watch launches high-resolution monitoring",
+          "date": "2026-12-04",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
+          "evidence": "UNEP and partners launched the portal on 4 December 2026; its spatial resolution reaches 10 metres.",
+          "limitation": "Spatial resolution is not classification accuracy; satellite-derived wetland extent is not equivalent to species richness or ecosystem health."
+        }
+      ]
+    },
+    "ireland-migration-2025": {
+      "compareId": "hk-population-change-2021-25",
+      "question": "Compare population balance through migration and natural increase; use equivalent residence definitions and time periods.",
+      "context": [
+        {
+          "title": "Demographic components of population ageing",
+          "date": "December 2026",
+          "source": "UN DESA",
+          "url": "https://desapublications.un.org/publications/demographic-components-population-ageing",
+          "evidence": "This technical paper separates the contributions of baseline age structure, fertility, mortality and migration to projected future ageing.",
+          "limitation": "The decomposition is model-based and future outcomes depend on demographic assumptions. Compare the same residence definitions, age groups and time horizons."
+        }
+      ]
+    },
+    "panama-canal-drought-2024": {
+      "compareId": "suez-disruption",
+      "question": "Compare drought-constrained canal transit and separate route disruption; assess trade-offs for local water users and shipping networks."
+    },
+    "lake-erie-toledo-2014": {
+      "compareId": "chesapeake-tmdl",
+      "question": "Evaluate acute drinking-water response versus long-term catchment regulation; consider source control and monitoring.",
+      "context": [
+        {
+          "title": "Water, sanitation and hygiene: progress and persistent inequalities",
+          "date": "2026-12-08",
+          "source": "WHO",
+          "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3-8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+          "evidence": "WHO estimates unsafe water, sanitation and hygiene caused 1.2 million deaths globally in 2023; improvements prevented an estimated 3.8 million deaths from 2000 onward.",
+          "limitation": "Attributable mortality and averted deaths are modelled estimates, not direct counts; global results cannot be assigned to a named community."
+        },
+        {
+          "title": "Global chemicals framework adopts indicators and implementation measures",
+          "date": "2026-11-21",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/global-chemicals-conference-adopts-measures-track-progress",
+          "evidence": "UNEP reports adoption of an initial indicator set, two implementation programmes and an extension of the framework fund to December 2035.",
+          "limitation": "Agreed indicators and funding arrangements are policy outputs, not evidence that exposure or environmental concentrations already fell."
+        }
+      ]
+    },
+    "england-carrier-bag-charge": {
+      "compareId": "rwanda-plastics-law",
+      "question": "Evaluate price incentives and prohibition through behaviour, enforcement, substitutes and lifecycle impacts.",
+      "context": [
+        {
+          "title": "Global chemicals framework adopts indicators and implementation measures",
+          "date": "2026-11-21",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/global-chemicals-conference-adopts-measures-track-progress",
+          "evidence": "UNEP reports adoption of an initial indicator set, two implementation programmes and an extension of the framework fund to December 2035.",
+          "limitation": "Agreed indicators and funding arrangements are policy outputs, not evidence that exposure or environmental concentrations already fell."
+        }
+      ]
+    },
+    "ahmedabad-heat-plan": {
+      "compareId": "nyc-heat-vulnerability-2026",
+      "question": "Assess targeted heat outreach, housing, cooling access and the indicators needed to demonstrate reduced vulnerability."
+    },
+    "iceland-geothermal-heating": {
+      "compareId": "morocco-noor-solar",
+      "question": "Evaluate geothermal heating and solar generation across resource availability, dispatch, energy-service boundaries and lifecycle impact."
+    },
+    "tiritiri-matangi-restoration": {
+      "compareId": "galapagos-isabela-goats",
+      "question": "Compare community island habitat restoration with targeted invasive herbivore removal; assess biosecurity, recovery and durability."
+    },
+    "curitiba-brt": {
+      "compareId": "hk-rail-growth-2026",
+      "question": "Evaluate rail and bus corridors according to frequency, fares, network geometry, accessibility and land-use integration."
+    },
+    "hk-country-parks": {
+      "compareId": "akagera-tourism-sharing",
+      "question": "Compare public recreational conservation with wildlife-tourism revenue sharing; assess finance, access and ecological outcomes.",
+      "context": [
+        {
+          "title": "Three Chinese Key Biodiversity Areas recognised",
+          "date": "2026-12-14",
+          "source": "IUCN",
+          "url": "https://iucn.org/story/202612/china-celebrates-recognition-three-new-key-biodiversity-areas?language=en",
+          "evidence": "IUCN identifies Nanji Islands, Fanjingshan and Wuyishan (Jiangxi area) as three newly recognised sites spanning marine and forest habitats.",
+          "limitation": "KBA recognition is not itself proof of legally stronger protection or ecological recovery; compare species trends and management effectiveness."
+        }
+      ]
+    },
+    "niger-fmnr": {
+      "compareId": "loess-restoration",
+      "question": "Evaluate farmer-managed regeneration and large watershed restoration through tenure, local knowledge, erosion and livelihood outcomes."
+    },
+    "cape-town-day-zero": {
+      "compareId": "jordan-singapore-water-security",
+      "question": "Compare restrictions during Cape Town drought with structural scarcity and diversified supply; evaluate equity, reliability and costs.",
+      "context": [
+        {
+          "title": "Water, sanitation and hygiene: progress and persistent inequalities",
+          "date": "2026-12-08",
+          "source": "WHO",
+          "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3-8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+          "evidence": "WHO estimates unsafe water, sanitation and hygiene caused 1.2 million deaths globally in 2023; improvements prevented an estimated 3.8 million deaths from 2000 onward.",
+          "limitation": "Attributable mortality and averted deaths are modelled estimates, not direct counts; global results cannot be assigned to a named community."
+        }
+      ]
+    },
+    "three-gorges-hydropower": {
+      "compareId": "tarbela-expansion",
+      "question": "Compare a major dam and an existing multipurpose hydropower expansion; assess capacity, seasonal generation, resettlement and ecology."
+    },
+    "seoul-cheonggyecheon": {
+      "compareId": "singapore-kallang-park",
+      "question": "Evaluate urban stream and floodplain restoration through ecosystem services, transport, flood design and public access.",
+      "context": [
+        {
+          "title": "Shaanxi: coordinating climate-resilient urban services",
+          "date": "2026-12-16",
+          "source": "World Bank",
+          "url": "https://www.worldbank.org/en/news/video/2026/12/16/china-building-resilience-creating-opportunity-and-shaping-livable-cities",
+          "evidence": "The World Bank's 16 December video describes the Shaanxi Sustainable Towns Development Initiative supported by the World Bank and KfW.",
+          "limitation": "A project video documents stated goals and activities; it does not establish causal impact or provide a comparable outcome series."
+        }
+      ]
+    },
+    "kalundborg-symbiosis": {
+      "compareId": "singapore-waste",
+      "question": "Compare industrial by-product exchange with food-waste recycling through net resource savings, logistics and markets.",
+      "context": [
+        {
+          "title": "Global chemicals framework adopts indicators and implementation measures",
+          "date": "2026-11-21",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/global-chemicals-conference-adopts-measures-track-progress",
+          "evidence": "UNEP reports adoption of an initial indicator set, two implementation programmes and an extension of the framework fund to December 2035.",
+          "limitation": "Agreed indicators and funding arrangements are policy outputs, not evidence that exposure or environmental concentrations already fell."
+        }
+      ]
+    },
+    "galapagos-isabela-goats": {
+      "compareId": "everglades-python",
+      "question": "Compare invasive herbivore and predator management; evaluate detectability, feasibility, non-target effects and ecological monitoring."
+    },
+    "chornobyl-nuclear-risk": {
+      "compareId": "morocco-noor-solar",
+      "question": "Evaluate low-carbon energy trade-offs through risk, reliability, lifecycle emissions and land or waste impacts without equating technologies."
+    },
+    "global-climate-ar6": {
+      "compareId": "noaa-mlo-co2",
+      "question": "Explain the greenhouse mechanism linking concentrations and warming; distinguish a local long-term concentration series from global attribution.",
+      "context": [
+        {
+          "title": "Arctic sea-ice minimum: two methods, two estimates",
+          "date": "2026-09-30",
+          "source": "NOAA",
+          "url": "https://usnicweb2.espc.nesdis.noaa.gov/PressRelease/ArcticMinimum2026",
+          "evidence": "USNIC's three-day-average minimum was 4.77 million km² centred on 14 September 2026; its report notes NSIDC estimated 4.60 million km² on 12 September.",
+          "limitation": "Compare like methods over time. One relatively higher minimum does not overturn a long-term declining trend, and extent is not ice volume."
+        }
+      ]
+    },
+    "yellowstone-wolves": {
+      "compareId": "gbr-zoning-outcomes",
+      "question": "Compare keystone predator restoration and marine zoning; evaluate trophic mechanisms, stakeholder conflict and confounding processes.",
+      "context": [
+        {
+          "title": "Conservation recoveries contrast with freshwater species decline",
+          "date": "2026-12-03",
+          "source": "IUCN",
+          "url": "https://iucn.org/press-release/202612/sei-whale-and-arabian-oryx-recoveries-highlight-conservation-wins-iucn-red",
+          "evidence": "The sei whale changed from Endangered to Vulnerable and Arabian oryx from Vulnerable to Near Threatened; IUCN reports 44% of assessed freshwater mollusc species face extinction risk.",
+          "limitation": "Red List categories reflect extinction risk rather than an exact population count; an improved category is not proof that all threats have ended."
+        }
+      ]
+    },
+    "hong-kong-po-shan": {
+      "compareId": "oso-montecito-mass-movement",
+      "question": "Assess site-specific geology, drainage, monitoring and exposure when comparing contrasting slope processes and management."
+    },
+    "singapore-newater": {
+      "compareId": "singapore-water-loop",
+      "question": "Evaluate reclaimed water within a diversified portfolio; consider energy use, industrial demand, drought resilience and public acceptance."
+    },
+    "pinatubo-1991": {
+      "compareId": "global-climate-ar6",
+      "question": "Contrast temporary volcanic aerosol cooling and long-term greenhouse warming through radiative mechanisms and timescales."
+    },
+    "hk-waste-2024": {
+      "compareId": "singapore-waste",
+      "question": "Compare landfill disposal and food-waste recycling; assess definitions, material scope and the waste hierarchy."
+    },
+    "great-barrier-reef": {
+      "compareId": "gbr-zoning-outcomes",
+      "question": "Compare World Heritage designation and measured fish outcomes; evaluate enforcement, zoning and climate disturbance."
+    },
+    "montreal-protocol": {
+      "compareId": "antarctic-ozone-2024",
+      "question": "Evaluate phase-out of ozone-depleting substances against variability in annual ozone-hole measures."
+    },
+    "us-acid-rain": {
+      "compareId": "unece-acid-pollution",
+      "question": "Compare US market-based acid-pollution controls and regional cooperation; evaluate deposition, emissions and ecological recovery separately.",
+      "context": [
+        {
+          "title": "Global chemicals framework adopts indicators and implementation measures",
+          "date": "2026-11-21",
+          "source": "UNEP",
+          "url": "https://www.unep.org/en/news-and-stories/press-release/global-chemicals-conference-adopts-measures-track-progress",
+          "evidence": "UNEP reports adoption of an initial indicator set, two implementation programmes and an extension of the framework fund to December 2035.",
+          "limitation": "Agreed indicators and funding arrangements are policy outputs, not evidence that exposure or environmental concentrations already fell."
+        }
+      ]
+    },
+    "hk-annual-temperature": {
+      "compareId": "global-climate-ar6",
+      "question": "Compare Hong Kong annual anomalies with long-period global temperature estimates; evaluate reference baselines and geographic scale."
+    },
+    "hk-public-transport": {
+      "compareId": "curitiba-brt",
+      "question": "Evaluate daily public transport journeys and corridor development through access and quality rather than absolute patronage across cities."
+    },
+    "london-congestion-charge": {
+      "compareId": "hk-harbour-tolls",
+      "question": "Compare London area charging with Hong Kong crossing charges; evaluate displacement, congestion reduction, transport alternatives and equity."
     }
   }
 }

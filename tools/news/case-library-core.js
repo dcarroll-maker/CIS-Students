@@ -28,7 +28,7 @@
       const gs=uniq([...(geoMap.get(r.id)||[]),...(supplement.geoStatementLinks?.[r.id]||[])]).map(id=>statementMap.get(id)).filter(Boolean);
       const extended=[...(geoExtension[r.id]||[]),...(supplement.geoLinks?.[r.id]||[])].map(id=>strandMap.get(id)).filter(Boolean);
       const topics=uniq([...(r.topics||[]),...es.map(s=>s.topic),...gs.map(s=>s.topic),...extended.map(s=>s.topic)]).filter(id=>topicMap.has(id));
-      return {...r,depth:supplement.depth?.[r.id]||null,topics,essStrands:es,geoStatements:gs,geoStrands:extended,concepts:topics.map(id=>conceptMap.get(id)).filter(Boolean)};
+      return {...r,depth:supplement.depth?.[r.id]||null,comparison:supplement.comparisons?.[r.id]||null,topics,essStrands:es,geoStatements:gs,geoStrands:extended,concepts:topics.map(id=>conceptMap.get(id)).filter(Boolean)};
     });
     return {records,units,topicMap,strandMap,essApplications:supplement.essApplications,version:supplement.version};
   }
@@ -36,7 +36,7 @@
     const ts=record.topics.filter(id=>{const t=model.topicMap.get(id);return t&&(!filters.subject||t.subject===filters.subject)&&(!filters.level||filters.level==="HL"||t.level!=="HL")});
     if(!ts.length||filters.topic&&!ts.includes(filters.topic))return false;
     const q=(filters.query||"").toLowerCase().trim().split(/\s+/).filter(Boolean);
-    const index=[record.title,record.place,record.evidence,record.reasoning,record.depth?.analysis,record.depth?.currentContext,record.stakeholders,record.management,record.limit,record.date,record.concepts.map(c=>c.nodes.join(" ")).join(" "),record.essStrands.map(s=>s.title+" "+s.term).join(" "),record.geoStatements.map(s=>s.label).join(" "),ts.map(id=>model.topicMap.get(id).label).join(" "),...ts,record.id].join(" ").toLowerCase();
+    const index=[record.title,record.place,record.evidence,record.reasoning,record.depth?.analysis,record.depth?.currentContext,record.comparison?.question,record.stakeholders,record.management,record.limit,record.date,record.concepts.map(c=>c.nodes.join(" ")).join(" "),record.essStrands.map(s=>s.title+" "+s.term).join(" "),record.geoStatements.map(s=>s.label).join(" "),ts.map(id=>model.topicMap.get(id).label).join(" "),...ts,record.id].join(" ").toLowerCase();
     return q.every(w=>index.includes(w));
   }
   function topicsFor(record,filters,model){return record.topics.map(id=>model.topicMap.get(id)).filter(t=>t&&(!filters.subject||t.subject===filters.subject)&&(!filters.level||filters.level==="HL"||t.level!=="HL")&&(!filters.topic||t.id===filters.topic));}
@@ -60,7 +60,7 @@
   }
   async function loadModel(fetchJSON,newsPath){
     const l=new URL("../lessons/",newsPath),study=new URL("../study/",newsPath);
-    const [base,supp,content,geoLinks,statements,geo,ess,concepts]=await Promise.all([fetchJSON(new URL("research-evidence.json",l)),fetchJSON(new URL("case-curriculum.json?v=5.2.0",newsPath)),fetchJSON(new URL("content.json",study)),fetchJSON(new URL("geo-case-syllabus.json?v=2.2",l)),fetchJSON(new URL("geo-syllabus-map.json",l)),fetchJSON(new URL("curriculum-geo.json",l)),fetchJSON(new URL("curriculum-ess.json",l)),fetchJSON(new URL("topic-concepts.json",l))]);
+    const [base,supp,content,geoLinks,statements,geo,ess,concepts]=await Promise.all([fetchJSON(new URL("research-evidence.json",l)),fetchJSON(new URL("case-curriculum.json?v=5.3.0",newsPath)),fetchJSON(new URL("content.json",study)),fetchJSON(new URL("geo-case-syllabus.json?v=2.2",l)),fetchJSON(new URL("geo-syllabus-map.json",l)),fetchJSON(new URL("curriculum-geo.json",l)),fetchJSON(new URL("curriculum-ess.json",l)),fetchJSON(new URL("topic-concepts.json",l))]);
     return build(base,supp,content.units,geoLinks,statements,geo,ess,concepts);
   }
   const api={build,matches,topicsFor,levelFor,paperFor,examLinks,syllabusURL,linkToCase,safeURL,subjectOf,questionFor,caseExamLinks,loadModel};

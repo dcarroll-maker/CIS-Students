@@ -39,3 +39,12 @@ test("extended evidence is visible in an existing case without hiding historical
  assert.ok(descendants(panel,x=>x.tagName==="a"&&x.textContent==="Read current primary source").some(x=>x.href.includes("iea.org")));
  assert.ok(descendants(panel,x=>x.tagName==="a"&&x.textContent==="Practise case-linked exam questions").length);
 });
+
+test("comparative workshop opens both original evidence sources and a functioning contrasting case link",async()=>{
+ const ids=await setup("subject=geography&case=hong-kong-po-shan"),panel=ids["curated-case"];
+ assert.match(panel.textContent,/Comparative case workshop/);
+ assert.match(panel.textContent,/Original comparative exam-style question/);
+ assert.match(panel.textContent,/site-specific geology, drainage, monitoring and exposure/);
+ assert.equal(descendants(panel,x=>x.tagName==="a"&&x.textContent==="Open original evidence").length,2);
+ const a=descendants(panel,x=>x.tagName==="a"&&x.textContent==="Explore comparison case")[0];assert.equal(new URL(a.href,"https://school.example/tools/news/").searchParams.get("case"),"oso-montecito-mass-movement");
+});

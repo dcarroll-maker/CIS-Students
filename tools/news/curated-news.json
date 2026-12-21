@@ -2148,6 +2148,545 @@
       "summary": "Compare changes in surface water in the Amazon and Pantanal using the reported MapBiomas observations. Evaluate the historical baseline and seasonal variation.",
       "curated": true,
       "atlas": true
+    },
+    {
+      "source": "UN Tourism",
+      "date": "2026-12-07",
+      "title": "International tourism growth masks regional differences",
+      "place": "Global · international tourism",
+      "url": "https://www.untourism.int/news/international-tourism-grew-1-in-Jan-Sep-2026",
+      "topics": [
+        "g-e",
+        "g-dev",
+        "g-risk",
+        "e-8"
+      ],
+      "summary": "International arrivals are recovering unevenly across regions.",
+      "keywords": [
+        "international",
+        "tourism",
+        "growth",
+        "masks",
+        "regional",
+        "differences"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "UN Tourism estimates 1.2 billion international arrivals from January to September 2026, 1.3% higher than the same months of 2025.",
+        "process": "Transport access, costs, purchasing power and perceived risk influence destination choice and seasonal demand.",
+        "perspectives": "Tourism firms seek revenue; communities balance employment with crowding and housing pressure; governments manage infrastructure capacity.",
+        "limitation": "Arrivals count trips rather than unique people; growth is not equivalent to spending, wellbeing or environmental sustainability.",
+        "question": "Evaluate the usefulness of arrival statistics for assessing sustainable tourism development.",
+        "caseIds": [
+          "hk-tourism-recovery-2025",
+          "hk-tourism-2025-mix",
+          "premier-league-geography",
+          "paris-2024-legacy",
+          "svalbard-tourism",
+          "venice-access-fee-2026",
+          "death-valley"
+        ],
+        "cases": [
+          {
+            "id": "hk-tourism-recovery-2025",
+            "title": "Hong Kong visitor recovery 2023–2025",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "hk-tourism-2025-mix",
+            "title": "Hong Kong visitor growth and source-market concentration",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "premier-league-geography",
+            "title": "English Premier League: national league and global connections",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "paris-2024-legacy",
+            "title": "France: Paris 2024 Olympic and Paralympic Games",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "svalbard-tourism",
+            "title": "Svalbard: Arctic settlement and tourism transition",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "venice-access-fee-2026",
+            "title": "Venice: managing day-visitor pressure through access fees",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "death-valley",
+            "title": "Death Valley: extreme heat, access and tourism",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "WHO",
+      "date": "2026-12-08",
+      "title": "Water, sanitation and hygiene: progress and persistent inequalities",
+      "place": "Global · WASH",
+      "url": "https://www.who.int/news/item/08-12-2026-water-sanitation-and-hygiene-improvements-saved-3-8-million-lives-since-2000-yet-the-most-vulnerable-continue-to-bear-the-greatest-burden",
+      "topics": [
+        "g-f",
+        "g-a",
+        "g-dev",
+        "e-4",
+        "e-8",
+        "e-eth"
+      ],
+      "summary": "A health-burden assessment reveals the importance of safe services rather than infrastructure alone.",
+      "keywords": [
+        "water,",
+        "sanitation",
+        "hygiene:",
+        "progress",
+        "persistent",
+        "inequalities"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "WHO estimates unsafe water, sanitation and hygiene caused 1.2 million deaths globally in 2023; improvements prevented an estimated 3.8 million deaths from 2000 onward.",
+        "process": "Safe water and sanitation interrupt exposure pathways; service interruptions can increase disease risk even where infrastructure exists.",
+        "perspectives": "Utilities require funding and maintenance; vulnerable households need affordable reliable services; health agencies monitor incidence and access.",
+        "limitation": "Attributable mortality and averted deaths are modelled estimates, not direct counts; global results cannot be assigned to a named community.",
+        "question": "Evaluate the relative importance of infrastructure and equitable service delivery for reducing water-related health inequalities.",
+        "caseIds": [
+          "sanitation-service-gap",
+          "yemen-cholera-2025",
+          "jordan-singapore-water-security",
+          "hk-water",
+          "lake-erie-toledo-2014",
+          "cape-town-day-zero"
+        ],
+        "cases": [
+          {
+            "id": "sanitation-service-gap",
+            "title": "Global sanitation service gap",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "yemen-cholera-2025",
+            "title": "Yemen cholera: a water-borne disease",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "jordan-singapore-water-security",
+            "title": "Contrasting water security: Jordan and Singapore",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "hk-water",
+            "title": "Hong Kong: diversified water supply and external dependence",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "lake-erie-toledo-2014",
+            "title": "Lake Erie: harmful algal bloom and urban water supply",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "cape-town-day-zero",
+            "title": "Cape Town: managing urban water scarcity",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "UNEP",
+      "date": "2026-12-04",
+      "title": "Global Wetland Watch launches high-resolution monitoring",
+      "place": "Global · wetlands",
+      "url": "https://www.unep.org/en/news-and-stories/press-release/un-partners-launch-high-res-portal-track-changing-wetlands-worldwide",
+      "topics": [
+        "e-2",
+        "e-3",
+        "e-4",
+        "g-a",
+        "g-b",
+        "g-res"
+      ],
+      "summary": "A satellite-based monitoring platform supports comparison of wetland extent and changing hydrology.",
+      "keywords": [
+        "global",
+        "wetland",
+        "watch",
+        "launches",
+        "high-resolution",
+        "monitoring"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "UNEP and partners launched the portal on 4 December 2026; its spatial resolution reaches 10 metres.",
+        "process": "Remote sensing can identify surface water and land-cover changes; field sampling is necessary to validate classes and measure ecological condition.",
+        "perspectives": "Planners need spatial evidence; conservation organisations need reliable habitat data; local users contribute ground knowledge.",
+        "limitation": "Spatial resolution is not classification accuracy; satellite-derived wetland extent is not equivalent to species richness or ecosystem health.",
+        "question": "Evaluate the usefulness and limitations of remotely sensed data for managing wetland ecosystems.",
+        "caseIds": [
+          "mai-po-ramsar",
+          "aral-water-balance",
+          "chesapeake-tmdl",
+          "hk-mangroves-2026",
+          "murray-darling-integrated-plan",
+          "singapore-kallang-park",
+          "biodiversity-30x30"
+        ],
+        "cases": [
+          {
+            "id": "mai-po-ramsar",
+            "title": "Mai Po and Inner Deep Bay Ramsar designation",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "aral-water-balance",
+            "title": "Aral Sea: irrigation and water-balance change",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "chesapeake-tmdl",
+            "title": "Chesapeake Bay: nutrient load governance",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "hk-mangroves-2026",
+            "title": "Hong Kong mangrove conservation and distribution",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "murray-darling-integrated-plan",
+            "title": "Murray–Darling Basin: integrated planning and competing water demands",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "singapore-kallang-park",
+            "title": "Singapore: naturalised river and multifunctional floodplain",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "biodiversity-30x30",
+            "title": "Kunming–Montreal framework: conserving 30% by 2030",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "World Bank",
+      "date": "2026-12-16",
+      "title": "Shaanxi: coordinating climate-resilient urban services",
+      "place": "China",
+      "url": "https://www.worldbank.org/en/news/video/2026/12/16/china-building-resilience-creating-opportunity-and-shaping-livable-cities",
+      "topics": [
+        "g-g",
+        "g-a",
+        "g-climate",
+        "g-dev",
+        "e-4",
+        "e-8",
+        "e-6"
+      ],
+      "summary": "A project video describes cooperation across Shaanxi towns to build climate resilience and essential services.",
+      "keywords": [
+        "shaanxi:",
+        "coordinating",
+        "climate-resilient",
+        "urban",
+        "services"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "The World Bank's 16 December video describes the Shaanxi Sustainable Towns Development Initiative supported by the World Bank and KfW.",
+        "process": "Integrated planning across administrative boundaries can connect drainage, public services and regional adaptation rather than treating neighbourhoods independently.",
+        "perspectives": "Town governments need coordinated infrastructure; residents need reliable and accessible services; lenders need demonstrable outcomes.",
+        "limitation": "A project video documents stated goals and activities; it does not establish causal impact or provide a comparable outcome series.",
+        "question": "Assess the extent to which integrated urban planning can reduce vulnerability while improving access to services.",
+        "caseIds": [
+          "room-for-river-nl",
+          "hk-happy-valley-storage",
+          "dhaka-megacity-growth",
+          "singapore-kallang-park",
+          "bangladesh-coastal",
+          "seoul-cheonggyecheon"
+        ],
+        "cases": [
+          {
+            "id": "room-for-river-nl",
+            "title": "Netherlands: Room for the River",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "hk-happy-valley-storage",
+            "title": "Happy Valley underground stormwater storage",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "dhaka-megacity-growth",
+            "title": "Dhaka: megacity growth and urban planning",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "singapore-kallang-park",
+            "title": "Singapore: naturalised river and multifunctional floodplain",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "bangladesh-coastal",
+            "title": "Bangladesh: integrated coastal climate resilience",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "seoul-cheonggyecheon",
+            "title": "Seoul: Cheonggyecheon stream restoration",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "NOAA",
+      "date": "2026-09-30",
+      "title": "Arctic sea-ice minimum: two methods, two estimates",
+      "place": "Arctic Ocean",
+      "url": "https://usnicweb2.espc.nesdis.noaa.gov/PressRelease/ArcticMinimum2026",
+      "topics": [
+        "g-c",
+        "g-climate",
+        "g-b",
+        "e-6",
+        "e-2"
+      ],
+      "summary": "Different sea-ice products can report different minima for the same season.",
+      "keywords": [
+        "arctic",
+        "sea-ice",
+        "minimum:",
+        "methods,",
+        "estimates"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "USNIC's three-day-average minimum was 4.77 million km² centred on 14 September 2026; its report notes NSIDC estimated 4.60 million km² on 12 September.",
+        "process": "Satellite-derived ice edges and averaging methods influence the estimated extent; seasonal melting and freezing respond to energy exchange.",
+        "perspectives": "Scientists need consistent long-term products; Arctic communities and marine operators need practical local ice information.",
+        "limitation": "Compare like methods over time. One relatively higher minimum does not overturn a long-term declining trend, and extent is not ice volume.",
+        "question": "Explain why methodological differences matter when evaluating changes in Arctic sea ice.",
+        "caseIds": [
+          "arctic-change-2025",
+          "svalbard-tourism",
+          "arctic-carbon",
+          "global-climate-ar6"
+        ],
+        "cases": [
+          {
+            "id": "arctic-change-2025",
+            "title": "Arctic sea ice and interconnected environmental change",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "svalbard-tourism",
+            "title": "Svalbard: Arctic settlement and tourism transition",
+            "subjects": [
+              "geography"
+            ]
+          },
+          {
+            "id": "arctic-carbon",
+            "title": "Arctic tundra: thaw, carbon and environmental change",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "global-climate-ar6",
+            "title": "Global climate change — IPCC AR6",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "source": "UNEP",
+      "date": "2026-11-21",
+      "title": "Global chemicals framework adopts indicators and implementation measures",
+      "place": "Global · chemicals and waste",
+      "url": "https://www.unep.org/en/news-and-stories/press-release/global-chemicals-conference-adopts-measures-track-progress",
+      "topics": [
+        "e-4",
+        "e-7",
+        "e-law",
+        "e-eth",
+        "g-risk",
+        "g-res"
+      ],
+      "summary": "International coordination aims to improve monitoring and governance of chemicals and waste.",
+      "keywords": [
+        "global",
+        "chemicals",
+        "framework",
+        "adopts",
+        "indicators",
+        "implementation",
+        "measures"
+      ],
+      "curated": true,
+      "brief": {
+        "evidence": "UNEP reports adoption of an initial indicator set, two implementation programmes and an extension of the framework fund to December 2035.",
+        "process": "Shared metrics can support monitoring and regulation across supply chains; outcomes depend on national capacity, enforcement and safer alternatives.",
+        "perspectives": "Industries face compliance costs; communities seek lower exposure; countries with limited regulatory capacity need support.",
+        "limitation": "Agreed indicators and funding arrangements are policy outputs, not evidence that exposure or environmental concentrations already fell.",
+        "question": "Evaluate the effectiveness of international cooperation in managing hazardous pollutants.",
+        "caseIds": [
+          "rwanda-plastics-law",
+          "unece-acid-pollution",
+          "minamata-mercury",
+          "lake-erie-toledo-2014",
+          "england-carrier-bag-charge",
+          "kalundborg-symbiosis",
+          "us-acid-rain"
+        ],
+        "cases": [
+          {
+            "id": "rwanda-plastics-law",
+            "title": "Rwanda: plastic waste legislation",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "unece-acid-pollution",
+            "title": "European transboundary air pollution and cooperation",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "minamata-mercury",
+            "title": "Minamata Bay: methylmercury and food-web contamination",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "lake-erie-toledo-2014",
+            "title": "Lake Erie: harmful algal bloom and urban water supply",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "england-carrier-bag-charge",
+            "title": "England: carrier bag charges and consumption behaviour",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "kalundborg-symbiosis",
+            "title": "Kalundborg: industrial symbiosis and resource cycling",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          },
+          {
+            "id": "us-acid-rain",
+            "title": "United States Acid Rain Program",
+            "subjects": [
+              "geography",
+              "ess"
+            ]
+          }
+        ]
+      }
     }
   ]
 }

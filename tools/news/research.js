@@ -2,6 +2,7 @@
 (function(root){
 const sources={
  "BBC News":["bbc.com","bbc.co.uk"],
+ "UN Tourism":["untourism.int"], "NOAA":["noaa.gov"],
  "WMO":["wmo.int"], "IEA":["iea.org"], "UNHCR":["unhcr.org"], "IUCN":["iucn.org"],
  "The Guardian":["theguardian.com"],
  "UN News":["news.un.org"],
@@ -28,7 +29,7 @@ const sources={
  "NPR":["npr.org"],
  "Hong Kong Government":["info.gov.hk"], "Agência Brasil":["agenciabrasil.ebc.com.br"], "UNDP":["undp.org"], "Reef Authority":["gbrmpa.gov.au"], "UK Government":["gov.uk"], "Philippine News Agency":["pna.gov.ph"]
 };
-const preferred=["WMO","IEA","UNHCR","IUCN","Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","ScienceDaily","Our World in Data","The Conversation","Al Jazeera","Associated Press","NPR","UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO","UNDP","Reef Authority","UK Government","Philippine News Agency","Hong Kong Government","Agência Brasil"];
+const preferred=["UN Tourism","NOAA","WMO","IEA","UNHCR","IUCN","Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","ScienceDaily","Our World in Data","The Conversation","Al Jazeera","Associated Press","NPR","UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO","UNDP","Reef Authority","UK Government","Philippine News Agency","Hong Kong Government","Agência Brasil"];
 const access=s=>preferred.includes(s)?"preferred":"variable";
 const accessLabel=s=>access(s)==="preferred"?"Normally free to read":"Access may vary / reading limits";
 const presets={
@@ -64,7 +65,7 @@ function filter(articles,topics,options,now=Date.now()){
  return articles.filter(a=>a.topics.some(id=>ids.has(id))&&(!options.topic||a.topics.includes(options.topic))&&(!options.source||a.source===options.source)&&(!options.kind||sourceKind(a.source)===options.kind)&&(!options.access||options.access!=="open"||access(a.source)==="preferred")&&matches(a,options.query,options.place)&&(!days||Date.parse(a.date)>=now-days*86400000)).sort((a,b)=>(options.access==="priority"&&!options.source?Number(access(b.source)==="preferred")-Number(access(a.source)==="preferred"):0)||Date.parse(b.date)-Date.parse(a.date));
 }
 function searchURL(q,place,topic,subject,group,days,now=new Date()){
- const domainGroups={journalism:["Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","Associated Press","Al Jazeera","The Conversation","NPR"],alljournalism:["BBC News","The Guardian","Reuters","Associated Press","Al Jazeera","The Conversation","Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","NPR"],evidence:["WMO","IEA","UNHCR","IUCN","UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO","Our World in Data","ScienceDaily"]};
+ const domainGroups={journalism:["Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","Associated Press","Al Jazeera","The Conversation","NPR"],alljournalism:["BBC News","The Guardian","Reuters","Associated Press","Al Jazeera","The Conversation","Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","NPR"],evidence:["UN Tourism","NOAA","WMO","IEA","UNHCR","IUCN","UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO","Our World in Data","ScienceDaily"]};
  const groups=domainGroups[group]||[group];const domains=[...new Set(groups.flatMap(x=>sources[x]||[]))];if(!domains.length)return "";
  const clean=s=>String(s||"").replace(/[\r\n]/g," ").replace(/(?:^|\s)(?:site|after|before|inurl|intitle|filetype):[^\s]+/gi," ").trim().slice(0,160);
  const query=clean(q),location=clean(place),fallback=presets[topic]?.[0]||(subject==="ess"?"environment sustainability":subject==="geography"?"geography population climate resources":"environment global development");
@@ -75,7 +76,7 @@ function searchURL(q,place,topic,subject,group,days,now=new Date()){
 }
 function safe(a,topics){try{const u=new URL(a.url),hosts=sources[a.source];return u.protocol==="https:"&&!u.username&&!u.password&&(!u.port||u.port==="443")&&hosts?.some(h=>u.hostname===h||u.hostname.endsWith("."+h))&&typeof a.title==="string"&&a.title.length>0&&a.title.length<=300&&Number.isFinite(Date.parse(a.date))&&Array.isArray(a.topics)&&a.topics.some(id=>topics.some(t=>t.id===id))}catch{return false}}
 function collection(curated,feed,mode){if(mode==="curated")return curated;if(mode==="latest")return feed;const map=new Map();for(const a of [...feed,...curated])if(a&&typeof a.url==="string"){const old=map.get(a.url);map.set(a.url,old?{...old,...a,topics:[...new Set([...(old.topics||[]),...(a.topics||[])])]}:a)}return [...map.values()]}
-const institutional=new Set(["WMO","IEA","UNHCR","IUCN","UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO","Our World in Data","UNDP","Reef Authority","UK Government","Hong Kong Government"]);
+const institutional=new Set(["UN Tourism","NOAA","WMO","IEA","UNHCR","IUCN","UN News","NASA Earth Observatory","WHO","World Bank","IPCC","USGS","UNEP","FAO","Our World in Data","UNDP","Reef Authority","UK Government","Hong Kong Government"]);
 const specialist=new Set(["Mongabay","Carbon Brief","Grist","Inside Climate News","Yale Environment 360","The New Humanitarian","Dialogue Earth","ScienceDaily","The Conversation"]);
 function sourceKind(source){return institutional.has(source)?"evidence":specialist.has(source)?"specialist":"news"}
 function digest(rows,topics,subject="",now=Date.now(),max=6){

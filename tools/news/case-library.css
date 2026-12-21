@@ -32,3 +32,5 @@
 @media print{body.case-print main > :not(#curated),body.case-print #curated > :not(#curated-case){display:none!important}body.case-print #curated,body.case-print #curated-case{padding:0;border:0;background:#fff;margin:0}body.case-print #curated-case a{color:#000!important}}
 
 #curated .cl-depth{margin:18px 0;padding:16px;border:1px solid #b5d3c8;border-left:4px solid #19766b;border-radius:8px;background:#f6faf8}#curated .cl-depth h3{margin:14px 0 5px}#curated .cl-depth h3:first-child{margin-top:0;font-size:1.3rem}#curated .cl-depth-label{color:#17675e;font-size:.84rem;font-weight:650;margin:4px 0}
+
+#curated .cl-workshop .cl-cols{margin:12px 0}#curated .cl-workshop details{margin:12px 0}#curated .cl-workshop summary{font-weight:650;cursor:pointer;color:#175e50}#curated .cl-context>section{margin:10px 0}#curated .cl-workshop .cl-box{overflow-wrap:anywhere}#curated .cl-workshop ol{padding-left:1.4rem;line-height:1.5}
