@@ -3,7 +3,7 @@ const assert=require("node:assert/strict");
 module.exports=async function testCaseLibrary(page,newsBase){
  const base=new URL("case-studies.html",newsBase),exam=new URL("../study/exam.html",newsBase);
  const go=async params=>{const u=new URL(base);u.search=new URLSearchParams(params);await page.goto(u.href);await page.waitForFunction(()=>document.querySelector("#curStatus").textContent.includes("matching case studies"));};
- const explore=async query=>{await page.locator("#curSearch").fill(query);await page.locator("#curGrid button").first().click();await page.locator("#curated-case").waitFor({state:"visible"});};
+ const explore=async query=>{await page.locator("#curSearch").fill(query);await page.locator("#curGrid").getByRole("button",{name:"Explore case",exact:true}).first().click();await page.locator("#curated-case").waitFor({state:"visible"});};
  const openExam=async paper=>{const a=page.locator("#curated-case a").filter({hasText:"Practise this case · "+paper}).first();const href=await a.getAttribute("href");const u=new URL(href,base);assert.equal(u.pathname,exam.pathname);assert.equal(u.searchParams.get("paper"),paper);await page.goto(u.href);await page.waitForFunction(()=>document.querySelector("#selected").textContent.includes("Return to case study and syllabus links"));assert.equal(await page.locator("#paper").inputValue(),paper);assert.equal(await page.locator("#topic").inputValue(),u.searchParams.get("topic"));assert.match(await page.locator("#selected").innerText(),/Unmarked/);return u;};
  await page.setViewportSize({width:1280,height:850});
  await go({subject:"ess",topic:"e-4",level:"SL"});assert.equal(await page.locator("#curSubject").inputValue(),"ess");assert.equal(await page.locator("#curTopic").inputValue(),"e-4");

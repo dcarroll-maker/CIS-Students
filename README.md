@@ -4,6 +4,10 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Maintenance v4.4.1 · 21 December 2026
+- Keep independent study tabs in sync with fragment navigation; update case browser test for explicit Explore case control.
+- [Release notes](STUDENT_LEARNING_V441_CHANGELOG.md).
+
 ## Visual case inquiry and photographic comparisons v4.4.0 · 21 December 2026
 - 53 case studies gain a second real photograph or genuine satellite observation, case-specific interpretation prompts, image enlargement and accessible keyboard controls.
 - Case-study gallery view and filters for comparison pairs or satellite observations; downloadable four-stage visual inquiry notes with no sign-in.
