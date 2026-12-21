@@ -1,0 +1,16 @@
+/* v4.9.0: task-first topic cards and predictable filter controls. */
+.learning-card .learning-actions{display:block!important}
+.learning-card .learning-actions>a{display:inline-flex!important;margin:0 0 7px}
+.cis-related-links{margin:4px 0!important;padding:0!important;border:0!important;background:transparent!important;box-shadow:none!important}
+.cis-related-links summary,.cis-more-categories summary,.cis-search-options summary{font:650 14px/1.35 system-ui;color:#316047;cursor:pointer;padding:9px 0;min-height:40px;box-sizing:border-box}
+.cis-related-grid,.cis-category-grid{display:flex;flex-wrap:wrap;gap:6px;min-width:0}
+.cis-related-grid a{display:inline-flex;align-items:center;padding:8px 10px;min-height:40px;border:1px solid #d5c4cc;border-radius:6px;font-weight:650;font-size:13px;color:#702438;background:white;text-decoration:none}
+.learning-filters .cis-filter-reset{align-self:end;justify-self:start}
+.cis-filter-reset,.cis-filter-chip{background:white!important;color:#702438!important;border:1px solid #d5c4cc!important;border-radius:6px!important;padding:8px 12px!important;font:650 14px/1.35 system-ui!important;min-height:44px!important;cursor:pointer}
+.cis-active-filters{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.cis-active-filters[hidden]{display:none!important}
+.cis-filter-chip{background:#edf5ee!important;color:#285338!important;border-color:#bdd4c0!important}
+.cis-more-categories{flex:1 1 100%;margin:0!important;padding:0!important;border:0!important;background:transparent!important}
+.cis-search-options{margin:5px 0!important;border:0!important;padding:0!important;background:transparent!important}
+.cis-related-links summary:focus-visible,.cis-more-categories summary:focus-visible,.cis-search-options summary:focus-visible,.cis-filter-reset:focus-visible,.cis-filter-chip:focus-visible{outline:3px solid #ad7b39;outline-offset:2px}
+@media(max-width:600px){.cis-related-grid a{min-height:44px}.learning-card .learning-actions>a{min-height:44px}.cis-related-links summary,.cis-more-categories summary{min-height:44px}}

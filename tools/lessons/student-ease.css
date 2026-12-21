@@ -41,3 +41,12 @@ body>#ess87-launch.cis-ease-original-launch,body>#v86-launch.cis-ease-original-l
 
 html body #v75-app #cis-ess-course-menu.v75-sidebar.cis-ease-menu>a#cis-ess-search-all.v75-nav-item{background:#edf5ee!important;color:#285338!important;border:1px solid #c9dbc9!important;box-shadow:none!important;font-weight:750!important}
 html body #v75-app #cis-ess-course-menu.v75-sidebar.cis-ease-menu>a.cis-course-switch.v75-nav-item{font-size:13px!important;font-weight:600!important;color:#456354!important;padding:6px 11px!important}
+
+/* v4.9.0: optional resume links, shown only when existing local history is available. */
+.cis-continue-study{background:white;border:1px solid #d5c4cc;border-left:3px solid #316047;border-radius:8px;padding:12px 14px;margin:10px 0 12px;min-width:0}
+.cis-continue-study h2{font:700 16px/1.35 system-ui;color:#316047;margin:0 0 7px}
+.cis-continue-links{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:7px;min-width:0}
+.cis-continue-links a{display:flex;flex-direction:column;justify-content:center;min-height:44px;padding:8px 10px;border:1px solid #e6dce0;border-radius:6px;color:#702438;font:650 14px/1.4 system-ui;text-decoration:none;overflow-wrap:anywhere;min-width:0;background:#faf5f7}
+.cis-continue-links a small{font:500 12px/1.35 system-ui;color:#536b5c}
+.cis-continue-links a:focus-visible{outline:3px solid #ad7b39;outline-offset:2px}
+@media print{.cis-continue-study{display:none!important}}

@@ -1,5 +1,9 @@
 # CIS Students
 
+## V4.9.0 — faster lesson discovery and study continuity
+
+Topic cards prioritize Open topic, with associated resources available in a compact disclosure. Lesson type filters, clear/reset controls, shareable selections and optional resume links use the existing local resource library. [Release notes](STUDENT_LEARNING_V490_CHANGELOG.md).
+
 ## V4.8.3 — student navigation and simplicity
 
 The ESS and Geography menus now prioritize learning, revision and case studies/news. Specialist resources remain in a grouped expandable menu; all connected learning tools use the same compact navigation and subject-specific home link. Revision is directly available; EE and IA are grouped under More resources. See [release notes](STUDENT_LEARNING_V480_CHANGELOG.md).
