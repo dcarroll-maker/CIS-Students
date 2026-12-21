@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "2.2.0",
+  "version": "2.2.1",
   "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
@@ -1337,6 +1337,37 @@
     "chornobyl-nuclear-risk": [
       "g-risk-2",
       "g-res-3"
+    ]
+  },
+  "geoStatementLinks": {
+    "cape-town-day-zero": [
+      "g-a-3-s1",
+      "g-a-4-s1",
+      "g-g-4-s2",
+      "g-res-2-s1"
+    ],
+    "three-gorges-hydropower": [
+      "g-a-4-s2",
+      "g-a-4-s3",
+      "g-res-2-s1"
+    ],
+    "seoul-cheonggyecheon": [
+      "g-g-3-s3",
+      "g-g-4-s3",
+      "g-g-4-s4"
+    ],
+    "kalundborg-symbiosis": [
+      "g-res-2-s3",
+      "g-res-3-s2",
+      "g-g-4-s3"
+    ],
+    "galapagos-isabela-goats": [
+      "g-e-4-s2",
+      "g-res-3-s3"
+    ],
+    "chornobyl-nuclear-risk": [
+      "g-risk-2-s1",
+      "g-res-3-s3"
     ]
   }
 }

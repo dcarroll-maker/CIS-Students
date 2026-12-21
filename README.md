@@ -4,6 +4,10 @@ Public student-facing Geography and ESS learning websites. The teacher workspace
 
 GitHub Pages: deploy from main / (root).
 
+## Maintenance v4.7.1 · 21 December 2026
+- Keep the original data-bank syllabus mapping contract intact while exposing exact Geography links for the six new curated cases through the case library.
+- [Release notes](STUDENT_LEARNING_V471_CHANGELOG.md).
+
 ## Contrasting case evidence and comparative exam workshops v4.7.0 · 21 December 2026
 - [Case study atlas and revision](tools/news/case-atlas.html): six new publisher-linked cases, mapped and photographed; 140 total curated cases, 123 mapped.
 - Six curated contrasting pairs plus comparative writing workshops for any selected pair: five structured writing fields, evidence guide, self-check, local persistence and export.
