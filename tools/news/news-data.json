@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T04:51:34.784205+00:00",
+  "updated": "2026-12-21T05:08:31.762647+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -66,7 +66,7 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 10
+      "count": 11
     },
     {
       "name": "UN News",
@@ -82,6 +82,16 @@
     }
   ],
   "articles": [
+    {
+      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "source": "The Guardian",
+      "date": "2026-12-21T04:51:16+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
     {
       "title": "Copper mine in Chile still spilling contaminated water into river",
       "url": "https://www.aljazeera.com/news/2026/12/21/copper-mine-in-chile-still-spilling-contaminated-water-into-river?traffic_source=rss",
