@@ -120,16 +120,16 @@
     {
       "id": "ess-1-1-2",
       "explanation": "Perspectives develop through education, culture, economic circumstances, political institutions and exposure to environmental experiences. They may change when evidence or personal circumstances change.",
-      "question": "Without looking at the explanation, explain forming perspectives in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Perspectives develop through education, culture, economic circumstances, political institutions and exposure to environmental experiences. They may change when evidence or personal circumstances change.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "A community changes its view after a polluted river is restored. Explain how perspectives can change.",
+      "answer": "Experience, education and new information shape perspectives. The recovery may alter priorities, but values and economic interests may still differ.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-1-1-3",
       "explanation": "Values describe what people consider important; priorities rank competing goals. A community valuing clean water may oppose mining even when it brings employment.",
-      "question": "Without looking at the explanation, explain values and priorities in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Values describe what people consider important; priorities rank competing goals. A community valuing clean water may oppose mining even when it brings employment.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "A local authority must choose between employment and habitat protection. Explain the difference between values and priorities.",
+      "answer": "Values are what people consider important; priorities rank competing values when making a decision.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-1-1-4",
@@ -204,9 +204,9 @@
     {
       "id": "ess-1-2-4",
       "explanation": "Transfers move material or energy without changing its form; transformations convert it, as when photosynthesis converts light energy into chemical energy.",
-      "question": "Without looking at the explanation, explain transfers and transformations in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Transfers move material or energy without changing its form; transformations convert it, as when photosynthesis converts light energy into chemical energy.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "A river carries organic matter downstream; microbes then respire it. Identify one transfer and one transformation.",
+      "answer": "Downstream movement is a transfer of matter; respiration transforms organic carbon and chemical energy into carbon dioxide and other products.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-1-2-5",
@@ -267,9 +267,9 @@
     {
       "id": "ess-1-2-13",
       "explanation": "Models simplify systems to test ideas, predict consequences or communicate processes. Assumptions and omitted interactions make them approximations, not exact replicas.",
-      "question": "Without looking at the explanation, explain simplified models in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Models simplify systems to test ideas, predict consequences or communicate processes. Assumptions and omitted interactions make them approximations, not exact replicas.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "A simplified population model assumes a constant birth rate. Explain one advantage and limitation.",
+      "answer": "The assumption makes outcomes easier to explore; births actually depend on age structure, policy and other changing conditions, reducing predictive accuracy.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-1-2-14",
@@ -554,9 +554,9 @@
     {
       "id": "ess-2-1-15",
       "explanation": "Random, systematic and stratified sampling reduce different forms of bias. Choose representative sampling units, repeat sufficiently and standardise the method.",
-      "question": "Without looking at the explanation, explain sampling methods in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Random, systematic and stratified sampling reduce different forms of bias. Choose representative sampling units, repeat sufficiently and standardise the method.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Choose a sampling method for vegetation along a moisture gradient.",
+      "answer": "A systematic transect with quadrats at fixed intervals can reveal change across a gradient. Replicate transects and use consistent quadrat size.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-1-16",
@@ -624,9 +624,9 @@
     {
       "id": "ess-2-1-25",
       "explanation": "Recovery requires threat reduction, suitable habitat and viable populations; restoration can aid recolonisation, but recovery of composition and function can occur at different rates.",
-      "question": "Without looking at the explanation, explain biodiversity recovery in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Recovery requires threat reduction, suitable habitat and viable populations; restoration can aid recolonisation, but recovery of composition and function can occur at different rates.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "After disturbance, species richness rises but the original species composition does not return. Is the ecosystem fully recovered?",
+      "answer": "Not necessarily. Richness captures only number of species; composition, abundance, function and reference conditions should also be compared.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-1-26",
@@ -666,9 +666,9 @@
     {
       "id": "ess-2-2-1",
       "explanation": "Matter is recycled through biogeochemical processes, while energy enters, changes form and ultimately dissipates as heat. Both connect living and non-living components.",
-      "question": "Without looking at the explanation, explain matter and energy in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Matter is recycled through biogeochemical processes, while energy enters, changes form and ultimately dissipates as heat. Both connect living and non-living components.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why do nutrients cycle but energy flows through an ecosystem?",
+      "answer": "Matter is reused through biogeochemical processes; energy enters, transfers and dissipates as heat, requiring continuous inputs.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-2-2",
@@ -792,9 +792,9 @@
     {
       "id": "ess-2-2-19",
       "explanation": "Microplastics can be ingested and carry associated chemicals; exposure and biological effects depend on size, polymer, concentrations and context. Do not equate all detection with demonstrated harm.",
-      "question": "Without looking at the explanation, explain microplastic contaminants in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Microplastics can be ingested and carry associated chemicals; exposure and biological effects depend on size, polymer, concentrations and context. Do not equate all detection with demonstrated harm.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain why finding plastic particles in a fish does not alone demonstrate biomagnification.",
+      "answer": "Bioaccumulation within one organism differs from increasing concentration at successive trophic levels; comparable tissue and trophic measurements are needed.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-2-20",
@@ -890,9 +890,9 @@
     {
       "id": "ess-2-3-4",
       "explanation": "Photosynthesis, respiration, decomposition, combustion and ocean exchange transfer carbon among atmosphere, biomass, soils and oceans; rates differ greatly.",
-      "question": "Without looking at the explanation, explain carbon transfers in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Photosynthesis, respiration, decomposition, combustion and ocean exchange transfer carbon among atmosphere, biomass, soils and oceans; rates differ greatly.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Distinguish a carbon transfer from a carbon transformation during forest clearance.",
+      "answer": "Transport of cut timber moves carbon; combustion or decomposition changes organic carbon into CO₂ or other carbon compounds.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-3-5",
@@ -939,9 +939,9 @@
     {
       "id": "ess-2-3-11",
       "explanation": "Mitigation reduces emissions and may increase durable carbon storage. Forest and soil management can help, but permanence, additionality and leakage must be evaluated.",
-      "question": "Without looking at the explanation, explain carbon cycle mitigation in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Mitigation reduces emissions and may increase durable carbon storage. Forest and soil management can help, but permanence, additionality and leakage must be evaluated.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain how restoring a forest could mitigate climate change, and why annual sequestration is not the same as carbon stock.",
+      "answer": "Photosynthesis transfers atmospheric CO₂ to biomass and soils; annual net uptake is a flow, while existing stored carbon is a stock. Disturbance can reverse gains.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-3-12",
@@ -1156,9 +1156,9 @@
     {
       "id": "ess-2-5-4",
       "explanation": "Seral stages are successive community states in a simplified succession sequence. Species modify habitat and alter conditions for later colonists.",
-      "question": "Without looking at the explanation, explain seral stages in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Seral stages are successive community states in a simplified succession sequence. Species modify habitat and alter conditions for later colonists.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "What changes between early and later seral stages?",
+      "answer": "Species composition, soil conditions, biomass, microclimate and interactions may change. Outcomes depend on disturbance and local context.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-5-5",
@@ -1198,9 +1198,9 @@
     {
       "id": "ess-2-5-10",
       "explanation": "GPP may rise as biomass grows, while respiration also increases; NPP can peak earlier and decline or vary later. Use measured production rather than assuming a universal curve.",
-      "question": "Without looking at the explanation, explain productivity through succession in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "GPP may rise as biomass grows, while respiration also increases; NPP can peak earlier and decline or vary later. Use measured production rather than assuming a universal curve.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why might net primary productivity fall in a late-successional forest despite high biomass?",
+      "answer": "Maintenance respiration rises with biomass, reducing NPP relative to GPP; conditions and species composition also matter.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-2-5-11",
@@ -1226,9 +1226,9 @@
     {
       "id": "ess-3-1-1",
       "explanation": "Biodiversity occurs at genetic, species and ecosystem levels. Each captures different variation; high species richness alone does not guarantee genetic or functional diversity.",
-      "question": "Without looking at the explanation, explain levels of biodiversity in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Biodiversity occurs at genetic, species and ecosystem levels. Each captures different variation; high species richness alone does not guarantee genetic or functional diversity.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Distinguish genetic, species and ecosystem diversity using a woodland.",
+      "answer": "Genetic variation within oak populations; different species of plants and animals; variation among woodland, ponds and grassland habitats.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-3-1-2",
@@ -1359,9 +1359,9 @@
     {
       "id": "ess-3-2-1",
       "explanation": "Direct threats include habitat conversion, exploitation, invasive species, pollution and climate change; indirect drivers include consumption, governance and economic incentives.",
-      "question": "Without looking at the explanation, explain direct and indirect threats in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Direct threats include habitat conversion, exploitation, invasive species, pollution and climate change; indirect drivers include consumption, governance and economic incentives.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Distinguish a direct threat to biodiversity from an indirect driver in Amazon deforestation.",
+      "answer": "Clearing is direct habitat loss; demand for agricultural products, infrastructure and policy are indirect drivers.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-3-2-2",
@@ -1450,9 +1450,9 @@
     {
       "id": "ess-3-3-1",
       "explanation": "Conservation can be justified by intrinsic value, ecosystem services, cultural identity, economic benefits and responsibilities to future generations; arguments may reinforce or conflict.",
-      "question": "Without looking at the explanation, explain conservation rationales in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Conservation can be justified by intrinsic value, ecosystem services, cultural identity, economic benefits and responsibilities to future generations; arguments may reinforce or conflict.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Give one ecological and one social reason for protecting country parks.",
+      "answer": "Habitat protection and connectivity preserve ecological functions; recreation, cultural values and environmental education benefit people.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-3-3-2",
@@ -1506,9 +1506,9 @@
     {
       "id": "ess-3-3-9",
       "explanation": "Stakeholders may value wildlife, livelihoods, land rights, cultural practice or tourism differently. Assess competing goals without equating a viewpoint with scientific evidence.",
-      "question": "Without looking at the explanation, explain conservation perspectives in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Stakeholders may value wildlife, livelihoods, land rights, cultural practice or tourism differently. Assess competing goals without equating a viewpoint with scientific evidence.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why might a park manager and local resident disagree over restricted access?",
+      "answer": "Managers may prioritise biodiversity and visitor safety; residents may value access and livelihoods. Consultation can reveal trade-offs.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-3-3-10",
@@ -1562,16 +1562,16 @@
     {
       "id": "ess-4-1-3",
       "explanation": "Water is stored in oceans, ice, groundwater, surface water, soil, atmosphere and organisms. Store size and residence time vary greatly.",
-      "question": "Without looking at the explanation, explain water reservoirs in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Water is stored in oceans, ice, groundwater, surface water, soil, atmosphere and organisms. Store size and residence time vary greatly.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why is a stormwater tank a store, while its pump capacity is a flow?",
+      "answer": "Storage is measured in volume (m³); pump discharge is volume per unit time (m³/s). Capacity is not actual filled volume.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-1-4",
       "explanation": "Evaporation, transpiration, condensation, precipitation, infiltration, percolation and runoff transfer or transform water across reservoirs. Labelling arrows clarifies direction and process.",
-      "question": "Without looking at the explanation, explain water transfers in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Evaporation, transpiration, condensation, precipitation, infiltration, percolation and runoff transfer or transform water across reservoirs. Labelling arrows clarifies direction and process.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain how heavy rainfall can move rapidly through an urban drainage system.",
+      "answer": "Impermeable surfaces reduce infiltration; runoff enters drains, temporary storage and receiving waters. Peak flows depend on rainfall, capacity and antecedent conditions.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-1-5",
@@ -1653,9 +1653,9 @@
     {
       "id": "ess-4-2-2",
       "explanation": "Water access is unequal due to income, infrastructure, geography, governance, gender roles and conflict. National averages can hide local inequalities.",
-      "question": "Without looking at the explanation, explain access inequality in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Water access is unequal due to income, infrastructure, geography, governance, gender roles and conflict. National averages can hide local inequalities.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why can a city have adequate total water supply while some households lack reliable access?",
+      "answer": "Access depends on infrastructure, affordability, quality and continuity; an aggregate water supply measure obscures household inequality.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-2-3",
@@ -1667,9 +1667,9 @@
     {
       "id": "ess-4-2-4",
       "explanation": "Reservoirs, groundwater, desalination, reuse and transfers can increase supply. Compare energy needs, ecological effects, affordability, reliability and impacts on other users.",
-      "question": "Without looking at the explanation, explain increasing supply in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Reservoirs, groundwater, desalination, reuse and transfers can increase supply. Compare energy needs, ecological effects, affordability, reliability and impacts on other users.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Hong Kong receives water from several supply pathways. Explain one benefit of diversification.",
+      "answer": "Different sources reduce dependence on any single supply and may improve resilience. Each has different energy, quality, cost and governance constraints.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-2-5",
@@ -1688,9 +1688,9 @@
     {
       "id": "ess-4-2-7",
       "explanation": "Industry can optimise cooling, recover process water, detect leaks and redesign production. Evaluate absolute withdrawals, consumption and contamination rather than efficiency alone.",
-      "question": "Without looking at the explanation, explain industrial conservation in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Industry can optimise cooling, recover process water, detect leaks and redesign production. Evaluate absolute withdrawals, consumption and contamination rather than efficiency alone.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain how industrial closed-loop water use can reduce withdrawals.",
+      "answer": "Treatment and reuse return process water to production; fewer new withdrawals are needed. Treatment energy, water quality and contaminants limit reuse.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-2-8",
@@ -1709,9 +1709,9 @@
     {
       "id": "ess-4-2-10",
       "explanation": "Water governance coordinates allocation, pricing, quality standards, ecosystem requirements and stakeholder rights. Institutions must account for drought, uncertainty and upstream/downstream links.",
-      "question": "Without looking at the explanation, explain water governance in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Water governance coordinates allocation, pricing, quality standards, ecosystem requirements and stakeholder rights. Institutions must account for drought, uncertainty and upstream/downstream links.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why does a cross-border water supply require governance?",
+      "answer": "Upstream and downstream users face interdependent demand, water quality and drought risks; agreements and monitoring help coordinate allocation.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-2-11",
@@ -1828,9 +1828,9 @@
     {
       "id": "ess-4-3-8",
       "explanation": "Quotas, effort limits, gear restrictions, seasonal closures and monitoring can constrain harvest or bycatch. Success depends on stock assessment, compliance and governance.",
-      "question": "Without looking at the explanation, explain fisheries regulation in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Quotas, effort limits, gear restrictions, seasonal closures and monitoring can constrain harvest or bycatch. Success depends on stock assessment, compliance and governance.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain how a no-fishing area can increase fish biomass.",
+      "answer": "Protection reduces fishing mortality and can allow individuals to grow larger and reproduce. Habitat, compliance and movement affect outcomes.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-3-9",
@@ -1856,9 +1856,9 @@
     {
       "id": "ess-4-3-12",
       "explanation": "Stock assessments estimate biomass, recruitment and mortality using catch, effort, surveys and biological data; uncertainty grows when reporting or sampling is poor.",
-      "question": "Without looking at the explanation, explain stock assessment in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Stock assessments estimate biomass, recruitment and mortality using catch, effort, surveys and biological data; uncertainty grows when reporting or sampling is poor.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why is coral trout biomass not equivalent to number of fish?",
+      "answer": "Biomass sums the mass of organisms; abundance is individual count. Larger fish can increase biomass without an equal increase in abundance.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-3-13",
@@ -1891,9 +1891,9 @@
     {
       "id": "ess-4-4-1",
       "explanation": "Water pollution comes from point sources such as discharge pipes and diffuse sources such as agricultural runoff, carrying nutrients, pathogens, sediments or toxic chemicals.",
-      "question": "Without looking at the explanation, explain pollution sources in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Water pollution comes from point sources such as discharge pipes and diffuse sources such as agricultural runoff, carrying nutrients, pathogens, sediments or toxic chemicals.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Distinguish point-source and diffuse nutrient pollution in a catchment.",
+      "answer": "A discharge pipe is a point source; runoff from many fields is diffuse. Both can contribute to catchment nutrient loads.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-4-2",
@@ -1919,9 +1919,9 @@
     {
       "id": "ess-4-4-5",
       "explanation": "Nitrogen and phosphorus enrichment may increase primary production where nutrients limit growth; nutrient source, light, flow and ecosystem sensitivity determine response.",
-      "question": "Without looking at the explanation, explain nutrient enrichment in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Nitrogen and phosphorus enrichment may increase primary production where nutrients limit growth; nutrient source, light, flow and ecosystem sensitivity determine response.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain why nitrogen and phosphorus controls matter in an algal-bloom catchment.",
+      "answer": "Added nutrients may remove growth limitations and stimulate algae. Respiration and decomposition can consume oxygen; responses also depend on light and flow.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-4-6",
@@ -1940,9 +1940,9 @@
     {
       "id": "ess-4-4-8",
       "explanation": "Reduce fertiliser and manure losses, restore buffer strips, control wastewater and monitor nutrient loads. Internal sediment stores can delay recovery after external inputs fall.",
-      "question": "Without looking at the explanation, explain nutrient management in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Reduce fertiliser and manure losses, restore buffer strips, control wastewater and monitor nutrient loads. Internal sediment stores can delay recovery after external inputs fall.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "A policy establishes a maximum nutrient load. Why is monitoring still needed?",
+      "answer": "A legal limit is a target, not a measured load or ecological outcome. Observe actual inputs, concentrations, oxygen and biological responses over time.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-4-9",
@@ -1996,9 +1996,9 @@
     {
       "id": "ess-4-4-16",
       "explanation": "Drinking-water standards specify acceptable microbial, chemical and physical parameters to protect health; water must meet applicable local requirements and be monitored reliably.",
-      "question": "Without looking at the explanation, explain drinking water standards in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Drinking-water standards specify acceptable microbial, chemical and physical parameters to protect health; water must meet applicable local requirements and be monitored reliably.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why cannot one drinking-water advisory be applied as a universal threshold?",
+      "answer": "Standards depend on contaminant, unit, exposure duration, jurisdiction and regulatory context. Compare current applicable standards.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-4-4-17",
@@ -2815,9 +2815,9 @@
     {
       "id": "ess-7-2-3",
       "explanation": "Energy sustainability involves reliable access, affordability, emissions, resource depletion, land/material impacts and ecosystem effects; no technology eliminates every impact.",
-      "question": "Without looking at the explanation, explain energy sustainability in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Energy sustainability involves reliable access, affordability, emissions, resource depletion, land/material impacts and ecosystem effects; no technology eliminates every impact.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Electricity emissions fall while supply falls. What additional indicator would support comparison?",
+      "answer": "Emissions intensity per unit of electricity separates output from associated emissions; land, materials and reliability still need assessment.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-7-2-4",
@@ -2885,9 +2885,9 @@
     {
       "id": "ess-7-3-3",
       "explanation": "Electronic devices, online shopping, disposable products and changing diets alter waste quantity and composition. Technological design and repairability influence future streams.",
-      "question": "Without looking at the explanation, explain changing waste streams in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Electronic devices, online shopping, disposable products and changing diets alter waste quantity and composition. Technological design and repairability influence future streams.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "A city reports landfill disposal fell. Can it conclude total waste generation fell?",
+      "answer": "No; diversion, recycling or exports can change disposal. Compare total generation, consumption and recovery using consistent boundaries.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-7-3-4",
@@ -2934,16 +2934,16 @@
     {
       "id": "ess-8-1-1",
       "explanation": "Births and immigration add people to a population. Natural increase excludes migration; use both components to explain change in an open population system.",
-      "question": "Without looking at the explanation, explain population inputs in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Births and immigration add people to a population. Natural increase excludes migration; use both components to explain change in an open population system.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "A city's natural increase is negative, but population rises. Explain the possible population input.",
+      "answer": "Net in-migration can more than offset negative natural increase; examine migration and adjustments before assigning exact causes.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-8-1-2",
       "explanation": "Deaths and emigration remove people. Compare rates as well as counts because larger populations can have greater raw totals even with lower rates.",
-      "question": "Without looking at the explanation, explain population outputs in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Deaths and emigration remove people. Compare rates as well as counts because larger populations can have greater raw totals even with lower rates.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Distinguish deaths from net population change.",
+      "answer": "Deaths are one output; net change is births plus in-migration minus deaths and out-migration, with any statistical adjustments.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-8-1-3",
@@ -2976,9 +2976,9 @@
     {
       "id": "ess-8-1-7",
       "explanation": "Population pyramids show age-sex composition; narrow or wide cohorts reflect births, mortality and migration histories. Interpret axes (counts or percentages) and reference date.",
-      "question": "Without looking at the explanation, explain population pyramids in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Population pyramids show age-sex composition; narrow or wide cohorts reflect births, mortality and migration histories. Interpret axes (counts or percentages) and reference date.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why use consistent age bands and units when comparing two population pyramids?",
+      "answer": "Different group widths or counts versus percentages distort shape. Note open-ended older age groups and consistent dates.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-8-1-8",
@@ -3067,9 +3067,9 @@
     {
       "id": "ess-8-2-8",
       "explanation": "Spatial planning coordinates housing, transport, services, industry and open space to manage conflicts and access. Land use decisions can improve or worsen segregation.",
-      "question": "Without looking at the explanation, explain spatial planning in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Spatial planning coordinates housing, transport, services, industry and open space to manage conflicts and access. Land use decisions can improve or worsen segregation.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Why might a new transit line fail to improve accessibility despite adding route length?",
+      "answer": "Frequency, fares, station locations, connections, disability access and travel times influence who benefits.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-8-2-9",
@@ -3109,23 +3109,23 @@
     {
       "id": "ess-8-3-1",
       "explanation": "Urban emissions originate from road transport, construction, energy generation, industry, domestic combustion and regional transport. Sources vary by city and season.",
-      "question": "Without looking at the explanation, explain urban emission sources in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Urban emissions originate from road transport, construction, energy generation, industry, domestic combustion and regional transport. Sources vary by city and season.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Distinguish a transport emission inventory from roadside concentration data.",
+      "answer": "An inventory estimates mass emitted by sources; concentration measures pollutant level in ambient air and depends on dispersion and chemistry.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-8-3-2",
       "explanation": "Primary pollutants are emitted directly, including carbon monoxide, nitrogen oxides, sulfur dioxide and particles. Secondary pollutants form through atmospheric chemical reactions.",
-      "question": "Without looking at the explanation, explain primary pollutants in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Primary pollutants are emitted directly, including carbon monoxide, nitrogen oxides, sulfur dioxide and particles. Secondary pollutants form through atmospheric chemical reactions.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Distinguish primary and secondary air pollutants.",
+      "answer": "Primary pollutants are emitted directly; secondary pollutants form through atmospheric reactions. A pollutant may have both direct and secondary sources.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-8-3-3",
       "explanation": "Incomplete combustion produces carbon monoxide and soot; high-temperature combustion promotes nitrogen oxides, and sulfur-containing fuels can produce sulfur dioxide.",
-      "question": "Without looking at the explanation, explain combustion pollution in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "Incomplete combustion produces carbon monoxide and soot; high-temperature combustion promotes nitrogen oxides, and sulfur-containing fuels can produce sulfur dioxide.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "Explain why switching vehicle technology does not eliminate all urban particulate pollution.",
+      "answer": "Exhaust emissions may fall, but tyre and brake wear, road dust and other sources remain; electricity production affects wider impacts.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-8-3-4",
@@ -3291,9 +3291,9 @@
     {
       "id": "ess-hl-b-4",
       "explanation": "The polluter-pays principle allocates pollution prevention or damage costs to responsible actors; taxes, liability or regulation can internalise costs, depending on implementation.",
-      "question": "Without looking at the explanation, explain polluter pays in your own words. Include the key process, distinction or relationship and an example where appropriate.",
-      "answer": "The polluter-pays principle allocates pollution prevention or damage costs to responsible actors; taxes, liability or regulation can internalise costs, depending on implementation.",
-      "practiceType": "Guided retrieval from lesson notes"
+      "question": "A congestion toll increases the private cost of peak-hour driving. Explain the polluter-pays rationale and one limitation.",
+      "answer": "A charge can internalise congestion or pollution costs and encourage alternatives. It may not match the marginal external cost and may affect households unequally.",
+      "practiceType": "Original point-specific recall"
     },
     {
       "id": "ess-hl-b-5",

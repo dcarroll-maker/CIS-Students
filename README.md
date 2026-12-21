@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.8.0 — curriculum coverage and streamlined resource discovery
+
+38 additional ESS case applications, 12 Geography case-to-point mappings, 38 individually authored recall exercises, 13 improved video selections and nine source-linked quantitative practice questions. Topic textbook links are integrated into lessons and search, and the audit distinguishes exact mappings from wider context. [Release notes](STUDENT_LEARNING_V580_CHANGELOG.md).
+
 ## V5.7.1 — ESS published textbook library
 
 An ESS-only menu entry opens 2024 Oxford and Pearson chapters by syllabus topic, HL lenses, complete Oxford/Pearson/Hodder books and study skills. Links retain school Drive permissions; individual chapters are currently not shared and student access must be authorised by the school. [Release notes](STUDENT_LEARNING_V571_CHANGELOG.md).

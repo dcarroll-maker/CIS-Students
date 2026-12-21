@@ -5448,6 +5448,339 @@
         "I explained a process rather than only describing the evidence.",
         "I addressed the command term and qualified the evidence."
       ]
+    },
+    {
+      "id": "v580-e-4-data",
+      "subject": "ess",
+      "topic": "e-4",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked quantitative practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "A 60,000 m³ storage tank discharges at a constant 1.5 m³/s. Calculate the theoretical time to empty a full tank in hours. Explain two reasons why actual emptying may differ.",
+      "practiceGuidance": "Indicative self-assessment: 2 marks for method and accurate result(s) with units, 2 for explanation or interpretation, and 2 for a well-explained qualification. Original practice, not an IB markscheme.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Happy Valley underground stormwater storage · Construction began 2012; DSD project overview and commissioning report\nDSD describes a 60,000 m³ storage tank beneath the recreation ground, with a roughly 650 m box culvert and pump house rated at 1.5 m³/s peak flow.",
+      "source": "https://www.dsd.gov.hk/EN/HTML/20515.html",
+      "workedResponse": [
+        {
+          "label": "Calculation",
+          "text": "60,000 ÷ 1.5 = 40,000 s; ÷ 3,600 ≈ 11.1 h."
+        },
+        {
+          "label": "Application",
+          "text": "Inflow can continue, pump output may vary, and operating/storage constraints affect discharge."
+        },
+        {
+          "label": "Evidence limitation",
+          "text": "This is a hypothetical calculation from design values, not an observed flood-event result."
+        }
+      ],
+      "misconception": "Peak design rate is not guaranteed sustained flow.",
+      "selfCheck": [
+        "I showed the working and included units.",
+        "I used the correct denominator or comparison.",
+        "I distinguished the measured data from interpretation."
+      ]
+    },
+    {
+      "id": "v580-e-3-data",
+      "subject": "ess",
+      "topic": "e-3",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked quantitative practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Protected coral trout biomass was 81% higher than at fished sites. If the fished-site mean is indexed to 100, calculate the protected-site index. Explain one limitation.",
+      "practiceGuidance": "Indicative self-assessment: 2 marks for method and accurate result(s) with units, 2 for explanation or interpretation, and 2 for a well-explained qualification. Original practice, not an IB markscheme.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Great Barrier Reef zoning and measured fish outcomes · 2004 zoning change; 2006–2024 monitoring; AIMS review\nThe 2004 rezoning increased the protected no-fishing share from under 5% to above 33%. AIMS reports that coral trout biomass during 2006–2024 averaged 81% higher in protected than fished areas.",
+      "source": "https://www.aims.gov.au/about/aims-impact/great-barrier-reef-marine-park-rezoning-20-years",
+      "workedResponse": [
+        {
+          "label": "Calculation",
+          "text": "100 × 1.81 = 181 index units."
+        },
+        {
+          "label": "Application",
+          "text": "Higher biomass can reflect increased survival or larger fish where extraction is restricted."
+        },
+        {
+          "label": "Evidence limitation",
+          "text": "Habitat, site selection and disturbance may differ; the index is not absolute biomass or a causal estimate."
+        }
+      ],
+      "misconception": "81% higher is a relative comparison, not 81 percentage points.",
+      "selfCheck": [
+        "I showed the working and included units.",
+        "I used the correct denominator or comparison.",
+        "I distinguished the measured data from interpretation."
+      ]
+    },
+    {
+      "id": "v580-e-7-data",
+      "subject": "ess",
+      "topic": "e-7",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked quantitative practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Calculate the absolute and relative change in daily MSW disposal per person from 1.44 kg in 2023 to 1.40 kg in 2024. Evaluate one limitation of this indicator.",
+      "practiceGuidance": "Indicative self-assessment: 2 marks for method and accurate result(s) with units, 2 for explanation or interpretation, and 2 for a well-explained qualification. Original practice, not an IB markscheme.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Hong Kong municipal solid waste · See dated evidence and original article\nReported daily municipal solid waste disposal per person fell from 1.44 kg in 2023 to 1.40 kg in 2024.",
+      "source": "https://www.info.gov.hk/gia/general/202512/22/P2025122200312.htm",
+      "workedResponse": [
+        {
+          "label": "Calculation",
+          "text": "1.40 − 1.44 = −0.04 kg per person per day; −0.04 ÷ 1.44 × 100 ≈ −2.78%."
+        },
+        {
+          "label": "Application",
+          "text": "Compare population-normalised disposal across years and distinguish diversion from prevention."
+        },
+        {
+          "label": "Evidence limitation",
+          "text": "Disposal does not measure total generation, recycling quality or life-cycle impacts."
+        }
+      ],
+      "misconception": "A reduction of 0.04 kg is not 4%.",
+      "selfCheck": [
+        "I showed the working and included units.",
+        "I used the correct denominator or comparison.",
+        "I distinguished the measured data from interpretation."
+      ]
+    },
+    {
+      "id": "v580-e-8-data",
+      "subject": "ess",
+      "topic": "e-8",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked quantitative practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Roadside NO₂ fell 34% and fine particulates fell 63% between 1999 and 2024. Express each 2024 value as an index with 1999 = 100. Interpret the difference.",
+      "practiceGuidance": "Indicative self-assessment: 2 marks for method and accurate result(s) with units, 2 for explanation or interpretation, and 2 for a well-explained qualification. Original practice, not an IB markscheme.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Hong Kong roadside air pollution and emissions controls · 1999–2024 comparison; Environmental Protection Department\nEPD reports that roadside annual mean concentrations fell between 1999 and 2024, including a 34% fall for NO₂ and 63% for fine particulates.",
+      "source": "https://www.epd.gov.hk/epd/english/environmentinhk/air/prob_solutions/cleaning_air_atroad.html",
+      "workedResponse": [
+        {
+          "label": "Calculation",
+          "text": "NO₂ index = 66; fine particulate index = 37; difference = 29 index points."
+        },
+        {
+          "label": "Application",
+          "text": "Both fell, but fine particulates show the larger relative decline."
+        },
+        {
+          "label": "Evidence limitation",
+          "text": "Different pollutants have distinct starting concentrations, sources and chemistry; use absolute values and standards for exposure."
+        }
+      ],
+      "misconception": "The indices cannot be compared as absolute concentrations.",
+      "selfCheck": [
+        "I showed the working and included units.",
+        "I used the correct denominator or comparison.",
+        "I distinguished the measured data from interpretation."
+      ]
+    },
+    {
+      "id": "v580-e-econ-data",
+      "subject": "ess",
+      "topic": "e-econ",
+      "level": "HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked quantitative practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Carbon pricing coverage increased from 12% to 28%. Calculate the percentage-point rise and factor increase. Explain one reason this does not demonstrate emissions fell.",
+      "practiceGuidance": "Indicative self-assessment: 2 marks for method and accurate result(s) with units, 2 for explanation or interpretation, and 2 for a well-explained qualification. Original practice, not an IB markscheme.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Carbon pricing coverage over a decade · World Bank 2025 report, decade comparison\nThe World Bank's 2025 report describes coverage rising from 12% to 28% over the preceding decade and 80 operating pricing instruments in 2025.",
+      "source": "https://www.worldbank.org/en/news/press-release/2025/06/10/global-carbon-pricing-mobilizes-over-100-billion-for-public-budgets",
+      "workedResponse": [
+        {
+          "label": "Calculation",
+          "text": "28 − 12 = 16 percentage points; 28 ÷ 12 ≈ 2.33 times the earlier coverage."
+        },
+        {
+          "label": "Application",
+          "text": "A greater share of emissions may face a price incentive, depending on design."
+        },
+        {
+          "label": "Evidence limitation",
+          "text": "Coverage is not effective price or measured emissions change; compare exemptions, enforcement and actual emissions."
+        }
+      ],
+      "misconception": "16 percentage points and 133% relative increase are different.",
+      "selfCheck": [
+        "I showed the working and included units.",
+        "I used the correct denominator or comparison.",
+        "I distinguished the measured data from interpretation."
+      ]
+    },
+    {
+      "id": "v580-g-e-data",
+      "subject": "geography",
+      "topic": "g-e",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked quantitative practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "Hong Kong received 49.9 million visitor arrivals in 2025, including 37.8 million from Mainland China. Calculate the Mainland share and other-origin arrivals. Explain one consequence of concentration.",
+      "practiceGuidance": "Indicative self-assessment: 2 marks for method and accurate result(s) with units, 2 for explanation or interpretation, and 2 for a well-explained qualification. Original practice, not an IB markscheme.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Hong Kong visitor growth and source-market concentration · 2024–2025; HKSAR Government release, 4 February 2026\nHong Kong received 49.9 million visitor arrivals in 2025 compared with 44.5 million in 2024; approximately 37.8 million in 2025 were from Mainland China.",
+      "source": "https://www.info.gov.hk/gia/general/202602/04/P2026020400277.htm",
+      "workedResponse": [
+        {
+          "label": "Calculation",
+          "text": "37.8 ÷ 49.9 × 100 ≈ 75.8%; 49.9 − 37.8 = 12.1 million arrivals."
+        },
+        {
+          "label": "Application",
+          "text": "A concentrated market may help businesses specialise but increases vulnerability to demand shocks in that origin."
+        },
+        {
+          "label": "Evidence limitation",
+          "text": "Visitor arrivals are trips, not unique travellers, revenue or overnight stays."
+        }
+      ],
+      "misconception": "Do not treat source-market share as tourism's GDP contribution.",
+      "selfCheck": [
+        "I showed the working and included units.",
+        "I used the correct denominator or comparison.",
+        "I distinguished the measured data from interpretation."
+      ]
+    },
+    {
+      "id": "v580-g-pop-data",
+      "subject": "geography",
+      "topic": "g-pop",
+      "level": "SL/HL",
+      "paper": "Paper 2",
+      "origin": "Original CIS source-linked quantitative practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "The resident population aged 65+ increased from 12.4% in 2016 to 19.5% in 2026. Calculate the percentage-point and relative changes. Explain a planning consequence.",
+      "practiceGuidance": "Indicative self-assessment: 2 marks for method and accurate result(s) with units, 2 for explanation or interpretation, and 2 for a well-explained qualification. Original practice, not an IB markscheme.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Singapore: ageing and resident population structure · 2016 and 2026; Department of Statistics Population Trends 2026\nSingapore's Department of Statistics reports an increase in the resident population aged 65 or above from 12.4% in 2016 to 19.5% in 2026.",
+      "source": "https://www.singstat.gov.sg/publication-resources/population-trends-2026",
+      "workedResponse": [
+        {
+          "label": "Calculation",
+          "text": "19.5 − 12.4 = 7.1 percentage points; 7.1 ÷ 12.4 × 100 ≈ 57.3%."
+        },
+        {
+          "label": "Application",
+          "text": "Ageing may raise demand for care, accessible transport and housing."
+        },
+        {
+          "label": "Evidence limitation",
+          "text": "A resident-population share is not an absolute count or actual economic dependency ratio."
+        }
+      ],
+      "misconception": "A rise in share does not by itself establish the change in total population.",
+      "selfCheck": [
+        "I showed the working and included units.",
+        "I used the correct denominator or comparison.",
+        "I distinguished the measured data from interpretation."
+      ]
+    },
+    {
+      "id": "v580-g-g-data",
+      "subject": "geography",
+      "topic": "g-g",
+      "level": "SL/HL",
+      "paper": "Paper 1",
+      "origin": "Original CIS source-linked quantitative practice",
+      "practiceType": "Data response",
+      "command": "Calculate",
+      "marks": 6,
+      "prompt": "URA recorded about 4,763 affected residents in one project and 402 in another. Calculate the ratio and identify one limitation when comparing displacement.",
+      "practiceGuidance": "Indicative self-assessment: 2 marks for method and accurate result(s) with units, 2 for explanation or interpretation, and 2 for a well-explained qualification. Original practice, not an IB markscheme.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Hong Kong redevelopment: Kwun Tong and Sham Shui Po · URA project records accessed December 2026; Sham Shui Po completion June 2023\nURA records approximately 4,763 affected residents in its Kwun Tong project and 402 in the smaller Castle Peak Road/Un Chau Street project. Kwun Tong includes phased mixed-use redevelopment; the Sham Shui Po project was completed in 2023 and offered qualifying domestic owner-occupiers a flat-for-flat option alongside cash compensation.",
+      "source": "https://www.ura.org.hk/en/project/redevelopment/kwun-tong-town-centre-project",
+      "workedResponse": [
+        {
+          "label": "Calculation",
+          "text": "4,763 ÷ 402 ≈ 11.85, or about 11.8:1."
+        },
+        {
+          "label": "Application",
+          "text": "The recorded projects differ in scale; service provision and compensation needs may differ."
+        },
+        {
+          "label": "Evidence limitation",
+          "text": "Affected residents are not necessarily displaced, and effects vary by tenure, eligibility and timing."
+        }
+      ],
+      "misconception": "Do not report affected residents as people forcibly displaced.",
+      "selfCheck": [
+        "I showed the working and included units.",
+        "I used the correct denominator or comparison.",
+        "I distinguished the measured data from interpretation."
+      ]
+    },
+    {
+      "id": "v580-g-power-data",
+      "subject": "geography",
+      "topic": "g-power",
+      "level": "HL",
+      "paper": "Paper 3",
+      "origin": "Original CIS source-linked quantitative practice",
+      "practiceType": "Data response",
+      "command": "Compare",
+      "marks": 6,
+      "prompt": "China produced 70% of electric cars and approximately 85% of cathode active materials in 2025. Compare the shares and discuss one implication for production networks.",
+      "practiceGuidance": "Indicative self-assessment: 2 marks for method and accurate result(s) with units, 2 for explanation or interpretation, and 2 for a well-explained qualification. Original practice, not an IB markscheme.",
+      "skill": "Data interpretation",
+      "difficulty": "Standard",
+      "stimulus": "Electric vehicle production networks: China and the world · 2025 data; IEA Global EV Outlook 2026, 20 May 2026\nIEA reports that China produced 70% of electric cars and approximately 85% of cathode active materials in 2025; its battery-cell share exceeded 80%.",
+      "source": "https://www.iea.org/reports/global-ev-outlook-2026/manufacturing-and-trade",
+      "workedResponse": [
+        {
+          "label": "Calculation",
+          "text": "The cathode share is approximately 15 percentage points higher than the electric-car share."
+        },
+        {
+          "label": "Application",
+          "text": "Different stages can have different degrees of clustering; disruption to concentrated inputs may affect assembly elsewhere."
+        },
+        {
+          "label": "Evidence limitation",
+          "text": "Denominators differ; shares cannot be added or used to infer ownership or overall value added."
+        }
+      ],
+      "misconception": "70% + 85% is not a meaningful combined production share.",
+      "selfCheck": [
+        "I showed the working and included units.",
+        "I used the correct denominator or comparison.",
+        "I distinguished the measured data from interpretation."
+      ]
     }
   ]
 }

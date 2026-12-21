@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": "5.7.0",
+  "version": "5.8.0",
   "reviewDate": "2026-12-21",
   "essLinks": {
     "st-helens-1980": [
@@ -1370,7 +1370,8 @@
       "g-res-3-s3"
     ],
     "turkiye-earthquakes-2023": [
-      "g-d-2-s3"
+      "g-d-2-s3",
+      "g-d-2-s2"
     ],
     "tonga-damage-recovery": [
       "g-d-2-s4",
@@ -1380,7 +1381,8 @@
       "g-d-4-s2"
     ],
     "premier-league-geography": [
-      "g-e-2-s2"
+      "g-e-2-s2",
+      "g-e-1-s2"
     ],
     "atacama-lithium": [
       "g-power-3-s3"
@@ -1392,7 +1394,33 @@
       "g-dev-2-s1"
     ],
     "hk-contested-redevelopment": [
-      "g-g-1-s2"
+      "g-g-1-s2",
+      "g-g-1-s3"
+    ],
+    "hk-happy-valley-storage": [
+      "g-a-1-s1"
+    ],
+    "sand-motor-delfland": [
+      "g-b-2-s2",
+      "g-b-2-s4"
+    ],
+    "noto-2024": [
+      "g-d-2-s2"
+    ],
+    "england-active-lives": [
+      "g-e-1-s1"
+    ],
+    "dhaka-megacity-growth": [
+      "g-g-1-s1"
+    ],
+    "loess-restoration": [
+      "g-climate-2-s4"
+    ],
+    "japan-ageing-2024": [
+      "g-f-1-s4"
+    ],
+    "kenya-mobile-finance": [
+      "g-power-2-s3"
     ]
   },
   "depth": {
@@ -3916,6 +3944,24 @@
         "strand": "e-4-2",
         "level": "HL",
         "application": "Explain the link from nutrient enrichment to drinking-water treatment and disruptions."
+      },
+      {
+        "id": "ess-4-4-5",
+        "code": "4.4.5",
+        "label": "Nutrient enrichment",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Link nutrient enrichment to cyanobacterial bloom conditions; the reported toxin concentration is a water-quality outcome rather than a nutrient-load measurement."
+      },
+      {
+        "id": "ess-4-4-16",
+        "code": "4.4.16",
+        "label": "Drinking water standards",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "HL",
+        "application": "Use the temporary drinking-water advisory and reported microcystin levels to discuss water-quality monitoring and decision thresholds without treating an advisory as a universal standard."
       }
     ],
     "gbr-zoning-outcomes": [
@@ -3945,6 +3991,24 @@
         "strand": "e-3-3",
         "level": "HL",
         "application": "Distinguish zone coverage, fish biomass and coral-cover change when evaluating reserve effectiveness."
+      },
+      {
+        "id": "ess-4-3-8",
+        "code": "4.3.8",
+        "label": "Fisheries regulation",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Analyse how no-fishing zones regulate extractive access; the protected share rose from under 5% to above 33% in 2004."
+      },
+      {
+        "id": "ess-4-3-12",
+        "code": "4.3.12",
+        "label": "Stock assessment",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "HL",
+        "application": "Use protected-versus-fished coral trout biomass as one monitoring indicator; biomass is not identical to fish abundance or total fishery stock."
       }
     ],
     "gbr-coral-cover-2025": [
@@ -4223,6 +4287,24 @@
         "strand": "e-econ-1",
         "level": "HL",
         "application": "Assess relative and absolute decoupling within the electricity sector; national GDP and imported emissions need separate evidence."
+      },
+      {
+        "id": "ess-7-2-3",
+        "code": "7.2.3",
+        "label": "Energy sustainability",
+        "topic": "e-7",
+        "strand": "e-7-2",
+        "level": "SL/HL",
+        "application": "Compare electricity supply and CO₂ intensity over time rather than inferring sustainability from output alone; other environmental impacts require additional evidence."
+      },
+      {
+        "id": "ess-7-2-4",
+        "code": "7.2.4",
+        "label": "National energy choice",
+        "topic": "e-7",
+        "strand": "e-7-2",
+        "level": "SL/HL",
+        "application": "Relate grid decarbonisation to changes in the national generation mix; evaluate energy security, costs and emissions together."
       }
     ],
     "cape-town-day-zero": [
@@ -4330,6 +4412,24 @@
         "strand": "e-4-1",
         "level": "SL/HL",
         "application": "Construct an inflow–outflow water balance and link the imbalance to salinity and shrinking water storage."
+      },
+      {
+        "id": "ess-4-1-3",
+        "code": "4.1.3",
+        "label": "Water reservoirs",
+        "topic": "e-4",
+        "strand": "e-4-1",
+        "level": "SL/HL",
+        "application": "Use lake storage and declining inflows to interpret the Aral Sea as a water reservoir in a drainage basin; salinity and water volume are distinct indicators."
+      },
+      {
+        "id": "ess-4-1-4",
+        "code": "4.1.4",
+        "label": "Water transfers",
+        "topic": "e-4",
+        "strand": "e-4-1",
+        "level": "SL/HL",
+        "application": "Trace irrigation abstraction and reduced river transfers to the lake; the precipitation–evaporation contrast shows why inflow matters."
       }
     ],
     "niger-fmnr": [
@@ -4399,6 +4499,15 @@
         "strand": "e-7-3",
         "level": "SL/HL",
         "application": "Distinguish landfill disposal from generation, recycling and resource recovery."
+      },
+      {
+        "id": "ess-7-3-3",
+        "code": "7.3.3",
+        "label": "Changing waste streams",
+        "topic": "e-7",
+        "strand": "e-7-3",
+        "level": "SL/HL",
+        "application": "Use changing landfill disposal rates as a measure of one waste stream; a lower landfill output does not necessarily mean less waste generation."
       }
     ],
     "rwanda-plastics-law": [
@@ -4450,6 +4559,24 @@
         "strand": "e-8-1",
         "level": "SL/HL",
         "application": "Compare reported population totals and explain why stocks differ from annual flows."
+      },
+      {
+        "id": "ess-8-1-1",
+        "code": "8.1.1",
+        "label": "Population inputs",
+        "topic": "e-8",
+        "strand": "e-8-1",
+        "level": "SL/HL",
+        "application": "Use the population balance to distinguish births and in-migration. Growth in the presence of negative natural increase demonstrates why total change is not births alone."
+      },
+      {
+        "id": "ess-8-1-2",
+        "code": "8.1.2",
+        "label": "Population outputs",
+        "topic": "e-8",
+        "strand": "e-8-1",
+        "level": "SL/HL",
+        "application": "Distinguish deaths and outward migration as population outputs; negative natural change does not by itself quantify migration flows."
       }
     ],
     "japan-ageing-2024": [
@@ -4610,6 +4737,15 @@
         "strand": "e-3-3",
         "level": "HL",
         "application": "Evaluate conservation finance using forest condition, additionality and equity rather than enrolment alone."
+      },
+      {
+        "id": "ess-3-3-1",
+        "code": "3.3.1",
+        "label": "Conservation rationales",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "SL/HL",
+        "application": "Compare financial incentives and forest conservation rationales, distinguishing verified emissions reductions from species-level outcomes."
       }
     ],
     "carbon-price-coverage": [
@@ -4651,11 +4787,278 @@
         "level": "SL/HL",
         "application": "Distinguish total production, consumption and demand; include aquatic animals and algae consistently."
       }
+    ],
+    "hk-happy-valley-storage": [
+      {
+        "id": "ess-4-1-3",
+        "code": "4.1.3",
+        "label": "Water reservoirs",
+        "topic": "e-4",
+        "strand": "e-4-1",
+        "level": "SL/HL",
+        "application": "Treat the 60,000 m³ storage tank as a temporary artificial water reservoir; compare design storage capacity with actual occupied volume."
+      },
+      {
+        "id": "ess-4-1-4",
+        "code": "4.1.4",
+        "label": "Water transfers",
+        "topic": "e-4",
+        "strand": "e-4-1",
+        "level": "SL/HL",
+        "application": "Trace stormwater from surface drains into storage and pumped discharge. The 1.5 m³/s rating is a maximum flow, not a measured continuous transfer."
+      }
+    ],
+    "hk-rainfall-2025": [
+      {
+        "id": "ess-4-1-4",
+        "code": "4.1.4",
+        "label": "Water transfers",
+        "topic": "e-4",
+        "strand": "e-4-1",
+        "level": "SL/HL",
+        "application": "Use the 2,558.7 mm annual rainfall and much drier first half to discuss uneven precipitation inputs; rainfall alone does not determine runoff."
+      }
+    ],
+    "hk-water": [
+      {
+        "id": "ess-4-2-4",
+        "code": "4.2.4",
+        "label": "Increasing supply",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "SL/HL",
+        "application": "Identify imported Dongjiang water, local capture, desalination and recycled water as distinct supply pathways; imported water accounted for 60% of use in 2024."
+      },
+      {
+        "id": "ess-4-2-10",
+        "code": "4.2.10",
+        "label": "Water governance",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Compare cross-border supply coordination with local diversification. Imported water dependence is not an indicator of actual shortage."
+      }
+    ],
+    "singapore-water-loop": [
+      {
+        "id": "ess-4-2-7",
+        "code": "4.2.7",
+        "label": "Industrial conservation",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "SL/HL",
+        "application": "Explain how projected growth in non-domestic demand increases the importance of industrial recycling and efficiency. Demand projections are not observations."
+      },
+      {
+        "id": "ess-4-2-10",
+        "code": "4.2.10",
+        "label": "Water governance",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Use NEWater reclamation as one component of an integrated national water-management strategy, distinguishing supply capacity from actual consumption."
+      }
+    ],
+    "chesapeake-tmdl": [
+      {
+        "id": "ess-4-4-1",
+        "code": "4.4.1",
+        "label": "Pollution sources",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Distinguish potential agricultural diffuse runoff and wastewater point sources within a multi-jurisdiction catchment; the legal load limits are not measurements of each source."
+      },
+      {
+        "id": "ess-4-4-5",
+        "code": "4.4.5",
+        "label": "Nutrient enrichment",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Connect nitrogen and phosphorus load limits to nutrient enrichment and algal productivity; legal limits do not establish that enrichment has declined."
+      },
+      {
+        "id": "ess-4-4-8",
+        "code": "4.4.8",
+        "label": "Nutrient management",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Explain how catchment-wide targets and monitoring may reduce inputs of nitrogen and phosphorus, noting enforcement and lag times."
+      }
+    ],
+    "amazon-deforestation-states": [
+      {
+        "id": "ess-3-2-1",
+        "code": "3.2.1",
+        "label": "Direct and indirect threats",
+        "topic": "e-3",
+        "strand": "e-3-2",
+        "level": "SL/HL",
+        "application": "Use clear-cut forest area to identify habitat removal as a direct pressure; underlying economic drivers require independent evidence."
+      },
+      {
+        "id": "ess-2-3-4",
+        "code": "2.3.4",
+        "label": "Carbon transfers",
+        "topic": "e-2",
+        "strand": "e-2-3",
+        "level": "SL/HL",
+        "application": "Explain how removal and burning of forest can alter transfers between biomass, soil and atmosphere; the recorded cleared area is not a direct carbon flux measurement."
+      }
+    ],
+    "hk-country-parks": [
+      {
+        "id": "ess-3-3-1",
+        "code": "3.3.1",
+        "label": "Conservation rationales",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "SL/HL",
+        "application": "Compare biodiversity protection, recreation and education as conservation rationales within Hong Kong's designated country-park system."
+      },
+      {
+        "id": "ess-3-3-9",
+        "code": "3.3.9",
+        "label": "Conservation perspectives",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "SL/HL",
+        "application": "Discuss park visitors, land users and conservation authorities; designation area does not measure their preferences or actual ecological outcomes."
+      }
+    ],
+    "hk-mangroves-2026": [
+      {
+        "id": "ess-3-3-5",
+        "code": "3.3.5",
+        "label": "Habitat protection",
+        "topic": "e-3",
+        "strand": "e-3-3",
+        "level": "SL/HL",
+        "application": "Use AFCD’s estimate of around 624 hectares of mangroves and designated wetland protections to discuss habitat conservation; extent alone does not measure habitat quality."
+      }
+    ],
+    "singapore-waste": [
+      {
+        "id": "ess-7-3-8",
+        "code": "7.3.8",
+        "label": "Sustainable domestic waste",
+        "topic": "e-7",
+        "strand": "e-7-3",
+        "level": "SL/HL",
+        "application": "Compare food-waste recycling rates from 2014 to 2024, noting that recycling does not quantify prevention or total waste generated."
+      }
+    ],
+    "hk-age-structure-2025": [
+      {
+        "id": "ess-8-1-7",
+        "code": "8.1.7",
+        "label": "Population pyramids",
+        "topic": "e-8",
+        "strand": "e-8-1",
+        "level": "SL/HL",
+        "application": "Construct a population pyramid using five-year age bands and sex-specific counts, noting the open-ended 85+ group and rounding."
+      }
+    ],
+    "singapore-population": [
+      {
+        "id": "ess-8-1-7",
+        "code": "8.1.7",
+        "label": "Population pyramids",
+        "topic": "e-8",
+        "strand": "e-8-1",
+        "level": "SL/HL",
+        "application": "Compare the rising proportion of residents aged 65 or above with Hong Kong's age structure; the older-age share alone cannot produce a complete pyramid."
+      }
+    ],
+    "hk-rail-growth-2026": [
+      {
+        "id": "ess-8-2-8",
+        "code": "8.2.8",
+        "label": "Spatial planning",
+        "topic": "e-8",
+        "strand": "e-8-2",
+        "level": "SL/HL",
+        "application": "Examine network expansion as a spatial-planning intervention linking homes, jobs and services; route length alone does not measure accessibility."
+      }
+    ],
+    "hk-public-transport": [
+      {
+        "id": "ess-8-2-8",
+        "code": "8.2.8",
+        "label": "Spatial planning",
+        "topic": "e-8",
+        "strand": "e-8-2",
+        "level": "SL/HL",
+        "application": "Evaluate public transport as a planning intervention using the reported 2025 daily passenger journeys, distinguishing trips from unique passengers."
+      }
+    ],
+    "hk-air": [
+      {
+        "id": "ess-8-3-1",
+        "code": "8.3.1",
+        "label": "Urban emission sources",
+        "topic": "e-8",
+        "strand": "e-8-3",
+        "level": "SL/HL",
+        "application": "Use the roadside monitoring series to discuss traffic-related urban emissions; measured concentrations differ from emission inventories."
+      },
+      {
+        "id": "ess-8-3-2",
+        "code": "8.3.2",
+        "label": "Primary pollutants",
+        "topic": "e-8",
+        "strand": "e-8-3",
+        "level": "SL/HL",
+        "application": "Compare NO₂ and fine particulate concentrations as indicators of urban air quality; pollutant formation can involve secondary processes."
+      },
+      {
+        "id": "ess-8-3-3",
+        "code": "8.3.3",
+        "label": "Combustion pollution",
+        "topic": "e-8",
+        "strand": "e-8-3",
+        "level": "SL/HL",
+        "application": "Connect combustion emissions to traffic and air pollution control, while distinguishing observed roadside trends from the causal effect of any single measure."
+      }
+    ],
+    "hk-harbour-tolls": [
+      {
+        "id": "ess-8-2-8",
+        "code": "8.2.8",
+        "label": "Spatial planning",
+        "topic": "e-8",
+        "strand": "e-8-2",
+        "level": "SL/HL",
+        "application": "Examine time-varying harbour charges as demand management; evaluate redistributed traffic using observed crossing volumes rather than the price schedule alone."
+      },
+      {
+        "id": "ess-hl-b-4",
+        "code": "HL.b.4",
+        "label": "Polluter pays",
+        "topic": "e-econ",
+        "strand": "e-econ-1",
+        "level": "HL",
+        "application": "Discuss congestion pricing as a possible way to internalise traffic-related social costs; a toll schedule alone does not measure full pollution costs."
+      }
+    ],
+    "sanitation-service-gap": [
+      {
+        "id": "ess-4-2-2",
+        "code": "4.2.2",
+        "label": "Access inequality",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "SL/HL",
+        "application": "Contrast safely managed sanitation with basic-or-better coverage: access metrics measure different levels of service, and global averages obscure rural–urban and income inequalities."
+      }
     ]
   },
   "geoPointApplications": {
     "turkiye-earthquakes-2023": {
-      "g-d-2-s3": "Building vulnerability, design, tenure and resources affect losses and recovery; direct damage does not quantify each factor."
+      "g-d-2-s3": "Building vulnerability, design, tenure and resources affect losses and recovery; direct damage does not quantify each factor.",
+      "g-d-2-s2": "Compare the reported magnitude 7.8 with building vulnerability and losses, keeping magnitude separate from recurrence probabilities."
     },
     "tonga-damage-recovery": {
       "g-d-2-s4": "Island remoteness, damaged cable and marine transport dependence amplified disruption; the event does not quantify the separate timing effect.",
@@ -4665,7 +5068,8 @@
       "g-d-4-s2": "Forecasts, shelters and evacuation are direct preparedness evidence; the evacuation total is not an estimate of lives saved or insurance effectiveness."
     },
     "premier-league-geography": {
-      "g-e-2-s2": "International fan visits demonstrate an international catchment alongside local stadium catchments; visitor origins and distance-decay need further evidence."
+      "g-e-2-s2": "International fan visits demonstrate an international catchment alongside local stadium catchments; visitor origins and distance-decay need further evidence.",
+      "g-e-1-s2": "Distinguish spectator sport tourism and participation-based leisure using international fan visits; visits are not unique people or participation counts."
     },
     "atacama-lithium": {
       "g-power-3-s3": "Lithium-rich brine illustrates strategic resource availability and arid constraints; it does not measure geographical isolation."
@@ -4677,7 +5081,33 @@
       "g-dev-2-s1": "Country-of-birth stocks demonstrate changing population composition and diaspora connections; they do not measure identity or cultural practices."
     },
     "hk-contested-redevelopment": {
-      "g-g-1-s2": "Mixed-use redevelopment and project scale illustrate land-use planning and potential land-value change; no CBD price gradient is measured."
+      "g-g-1-s2": "Mixed-use redevelopment and project scale illustrate land-use planning and potential land-value change; no CBD price gradient is measured.",
+      "g-g-1-s3": "Investigate how planning, redevelopment and replacement housing can alter residential patterns; the source does not establish ethnic segregation."
+    },
+    "hk-happy-valley-storage": {
+      "g-a-1-s1": "Identify precipitation and drainage inflows, underground temporary storage and pumped output as parts of the urban drainage-basin system; compare capacity with observed volume."
+    },
+    "sand-motor-delfland": {
+      "g-b-2-s2": "Evaluate sediment redistribution by waves and currents along the Dutch coast. The artificial peninsula provides a deposition and erosion example; it does not demonstrate every coastal landform.",
+      "g-b-2-s4": "Use wind redistribution of supplied sediment into dunes as a named example; the monitoring evidence does not establish every vegetation succession stage."
+    },
+    "noto-2024": {
+      "g-d-2-s2": "Compare shallow earthquake depth, local exposure and damage with the Türkiye sequence; event observations alone do not estimate recurrence."
+    },
+    "england-active-lives": {
+      "g-e-1-s1": "Use changes in English adult activity participation as evidence of one dimension of leisure; compare survey definitions before generalising across societies."
+    },
+    "dhaka-megacity-growth": {
+      "g-g-1-s1": "Use Dhaka’s megacity classification and Bangladesh’s urbanisation figures to discuss urban hierarchy and growth; national totals cannot be interpreted as Dhaka’s own growth."
+    },
+    "loess-restoration": {
+      "g-climate-2-s4": "Apply slope erosion and vegetation restoration to agricultural land vulnerability. Historical restoration evidence does not isolate a climate-change effect on yields."
+    },
+    "japan-ageing-2024": {
+      "g-f-1-s4": "Use population ageing and the 65+ share to discuss rising care demand; age structure alone does not establish patterns of disease prevalence."
+    },
+    "kenya-mobile-finance": {
+      "g-power-2-s3": "Explain how mobile transfers can facilitate remittances and reduce distance barriers. Account ownership does not measure illicit flows or international remittance volumes."
     }
   }
 }

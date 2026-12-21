@@ -76,8 +76,8 @@ test("exam-ready revision uses original dated facts and qualifiers for every cas
 test("coverage audit distinguishes direct mappings, supplementary enquiry links and remaining gaps",()=>{
  const g=L.auditCoverage(M,{subject:"geography"}),e=L.auditCoverage(M,{subject:"ess"});
  assert.equal(g.length,174);assert.equal(e.length,30);
- assert.equal(g.filter(x=>x.cases.length>0).length,116);
- assert.equal(g.filter(x=>x.status==="enquiry").length,58);
+ assert.equal(g.filter(x=>x.cases.length>0).length,127);
+ assert.equal(g.filter(x=>x.status==="enquiry").length,47);
  assert.equal(g.filter(x=>x.status==="gap").length,0);
  assert.ok(e.every(x=>x.cases.length>0));
  assert.ok(L.auditCoverage(M,{subject:"geography",level:"SL"}).every(x=>x.level!=="HL"));
@@ -94,4 +94,4 @@ test("only comparable annual numeric extracted observations are charted",()=>{
 
 test("model responses preserve original case questions and provide four writing stages",()=>{const rows=M.records.filter(r=>r.examModel);assert.equal(rows.length,12);for(const r of rows){assert.ok(r.comparison?.question);for(const k of ["claim","analysis","evaluation","judgement"])assert.ok(r.examModel[k].length>40);}});
 
-test("numbered ESS case applications point to genuine entries and preserve syllabus scope",()=>{const v=require("../lessons/video-library.json"),points=new Map(v.entries.map(x=>[x.id,x]));let n=0;for(const r of M.records)for(const x of r.essPoints){const e=points.get(x.id);assert.ok(e&&e.subject==="ess");for(const k of ["code","label","topic","strand","level"])assert.equal(x[k],e[k]);assert.ok(r.essStrands.some(s=>s.id===x.strand));assert.ok(x.application.length>30);n++}assert.equal(n,88);assert.equal(new Set(M.records.flatMap(r=>r.essPoints.map(x=>x.id))).size,76);});
+test("numbered ESS case applications point to genuine entries and preserve syllabus scope",()=>{const v=require("../lessons/video-library.json"),points=new Map(v.entries.map(x=>[x.id,x]));let n=0;for(const r of M.records)for(const x of r.essPoints){const e=points.get(x.id);assert.ok(e&&e.subject==="ess");for(const k of ["code","label","topic","strand","level"])assert.equal(x[k],e[k]);assert.ok(r.essStrands.some(s=>s.id===x.strand));assert.ok(x.application.length>30);n++}assert.equal(n,126);assert.equal(new Set(M.records.flatMap(r=>r.essPoints.map(x=>x.id))).size,98);});
