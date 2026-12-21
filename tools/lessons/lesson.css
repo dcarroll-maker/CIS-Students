@@ -40,3 +40,10 @@
 .cis-inline-editor button{margin-right:6px}
 @media(max-width:480px){:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section{padding:12px}:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section h2{font-size:20px}}
 @media print{:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-section{box-shadow:none}:is(#lesson,#preview,#releasePreview,#classroomContent) .lesson-table-wrap{overflow:visible}}
+
+/* v5.0.0: quick study routes first; preserve additional lesson resources. */
+.cis-lesson-journey>.cis-lesson-related{flex:1 1 100%;margin:0;padding:0;border:0;background:transparent}
+.cis-lesson-related>summary{cursor:pointer;color:#316047;font:650 14px/1.4 system-ui;padding:8px 0;min-height:40px}
+.cis-lesson-extra{display:flex;flex-wrap:wrap;gap:6px;max-width:100%}
+.cis-lesson-journey[aria-label="Related learning resources"]>a{font-weight:650;min-height:40px;box-sizing:border-box}
+@media(max-width:600px){.cis-lesson-journey[aria-label="Related learning resources"]>a{flex:1 1 28%;text-align:center;min-height:44px}}

@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.0.0 — consistent study pages and direct learning routes
+
+Shared student styling covers 27 study and specialist pages. Published lessons prioritize direct syllabus-linked video, glossary, case and examination routes. Exact numbered point links are preserved between compatible tools; search and additional video loading are streamlined. [Release notes](STUDENT_LEARNING_V500_CHANGELOG.md).
+
 ## V4.9.0 — faster lesson discovery and study continuity
 
 Topic cards prioritize Open topic, with associated resources available in a compact disclosure. Lesson type filters, clear/reset controls, shareable selections and optional resume links use the existing local resource library. [Release notes](STUDENT_LEARNING_V490_CHANGELOG.md).

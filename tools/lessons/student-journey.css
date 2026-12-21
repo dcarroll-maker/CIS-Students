@@ -13,3 +13,8 @@ main .cis-page-links>nav{margin:4px 0!important;max-width:100%}
 @media(max-width:600px){main .cis-journey-bar a,main .cis-section-tabs.cis-journey-tabs a{flex-basis:29%;min-height:44px!important}main .cis-page-links>summary{min-height:44px;align-content:center}}
 @media(max-width:340px){main .cis-journey-bar a,main .cis-section-tabs.cis-journey-tabs a{flex-basis:45%}}
 @media print{main .cis-journey-bar,main .cis-section-tabs.cis-journey-tabs,main .cis-page-links{display:none!important}}
+
+/* v5.0.0: direct textbook route and consistent study-page controls. */
+main .cis-journey-bar a[data-target=textbook]{font-weight:700!important}
+main .cis-journey-bar a,main .cis-section-tabs.cis-journey-tabs a{min-height:40px!important}
+@media(max-width:600px){main .cis-journey-bar a,main .cis-section-tabs.cis-journey-tabs a{min-height:44px!important}}
