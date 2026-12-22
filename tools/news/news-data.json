@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-21T12:31:17.289436+00:00",
+  "updated": "2026-12-22T03:23:57.901326+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 22
+      "count": 18
     },
     {
       "name": "The Conversation",
@@ -60,19 +60,19 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 10
+      "count": 11
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 12
+      "count": 13
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "ok": true,
-      "count": 3
+      "count": 5
     },
     {
       "name": "NASA Earth Observatory",
@@ -83,6 +83,172 @@
   ],
   "articles": [
     {
+      "title": "New flying frog species discovered at a lake high in Sulawesi’s rainforest mountains",
+      "url": "https://news.mongabay.com/2026/12/new-flying-frog-species-discovered-at-a-lake-high-in-sulawesis-rainforest-mountains/",
+      "source": "Mongabay",
+      "date": "2026-12-22T00:11:12+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-21T23:06:49+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-21T22:07:32+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
+      "title": "Caribbean fish conservation must look beyond reefs (commentary)",
+      "url": "https://news.mongabay.com/2026/12/caribbean-fish-conservation-must-look-beyond-reefs-commentary/",
+      "source": "Mongabay",
+      "date": "2026-12-21T21:54:50+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Data Centers Are Coming to a Drought-Prone Texas County. How Much Water Will They Need?",
+      "url": "https://insideclimatenews.org/news/21122026/data-centers-are-coming-to-a-drought-prone-texas-county-how-much-water-will-they-need/",
+      "source": "Inside Climate News",
+      "date": "2026-12-21T21:43:57+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Famine threatens South Sudan as millions face worsening hunger",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-21T21:41:29+00:00",
+      "topics": [
+        "g-f"
+      ]
+    },
+    {
+      "title": "The EPA is shutting down a key tool to fight climate change and pollution",
+      "url": "https://grist.org/accountability/the-epa-is-shutting-down-a-key-tool-to-fight-climate-change-and-pollution/",
+      "source": "Grist",
+      "date": "2026-12-21T20:06:17+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "How a Maasai women’s finance group turned to grassland restoration to hedge against droughts",
+      "url": "https://news.mongabay.com/2026/12/how-a-maasai-womens-finance-group-turned-to-grassland-restoration-to-hedge-against-droughts/",
+      "source": "Mongabay",
+      "date": "2026-12-21T19:27:20+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "How a Galápagos flycatcher is winning the battle against habitat loss",
+      "url": "https://news.mongabay.com/2026/12/how-a-galapagos-flycatcher-is-winning-the-battle-against-habitat-loss/",
+      "source": "Mongabay",
+      "date": "2026-12-21T18:53:54+00:00",
+      "topics": [
+        "e-2",
+        "e-3"
+      ]
+    },
+    {
+      "title": "The Guardian view on the climate crisis: vulnerable communities need our help | Editorial",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/21/the-guardian-view-on-the-climate-crisis-vulnerable-communities-need-our-help",
+      "source": "The Guardian",
+      "date": "2026-12-21T18:30:41+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "A copper mine is still spilling contaminated water into a Chilean river, official says",
+      "url": "https://news.mongabay.com/short-article/2026/12/a-copper-mine-is-still-spilling-contaminated-water-into-a-chilean-river-official-says/",
+      "source": "Mongabay",
+      "date": "2026-12-21T17:53:19+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Oil dislodged from 1953 shipwreck prompts big rescue effort of seabirds",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/storms-northern-california-shipwreck-oil-seabirds",
+      "source": "The Guardian",
+      "date": "2026-12-21T17:08:38+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Anglo American mine’s toxic spill into Chilean river creates environmental crisis",
+      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
+      "source": "The Guardian",
+      "date": "2026-12-21T16:32:03+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Highlands Rewilding warns scientific staff they could lose jobs amid fears firm could close",
+      "url": "https://www.theguardian.com/environment/2026/dec/21/highlands-rewilding-scientific-staff-jobs-fears-scotland",
+      "source": "The Guardian",
+      "date": "2026-12-21T16:00:39+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Scientists make recyclable plastic from carbon dioxide in double advance",
+      "url": "https://www.theguardian.com/science/2026/dec/21/japan-scientists-make-recyclable-plastic-from-carbon-dioxide",
+      "source": "The Guardian",
+      "date": "2026-12-21T13:00:36+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "Maryland’s Leading Public Health Advocates Share Lobbyists With Fossil Fuel Interests, Audit Finds",
+      "url": "https://insideclimatenews.org/news/21122026/marylands-public-health-advocates-share-fossil-fuel-lobbyists/",
+      "source": "Inside Climate News",
+      "date": "2026-12-21T13:00:00+00:00",
+      "topics": [
+        "g-f",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Five children among 19 dead after flash flood engulfs Ecuadorean coastal town",
+      "url": "https://www.bbc.co.uk/news/articles/c8y5542lpp35o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-21T12:47:35+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "g-b",
+        "e-4"
+      ]
+    },
+    {
       "title": "He was a climate change warrior in the Senate. Then he championed Trump’s permitting law",
       "url": "https://www.theguardian.com/environment/2026/dec/21/sheldon-whitehouse-senate-baaja-climate",
       "source": "The Guardian",
@@ -90,6 +256,24 @@
       "topics": [
         "g-climate",
         "e-6"
+      ]
+    },
+    {
+      "title": "Famine projected in three areas of South Sudan by March",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169040",
+      "source": "UN News",
+      "date": "2026-12-21T12:00:00+00:00",
+      "topics": [
+        "g-f"
+      ]
+    },
+    {
+      "title": "Security Council LIVE: Drones, displacement and a widening war in Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169038",
+      "source": "UN News",
+      "date": "2026-12-21T12:00:00+00:00",
+      "topics": [
+        "g-pop"
       ]
     },
     {
@@ -179,16 +363,6 @@
         "g-a",
         "e-4",
         "e-6"
-      ]
-    },
-    {
-      "title": "‘Extremely serious’: Anglo American mine still spilling contaminated water into Chile river, official says",
-      "url": "https://www.theguardian.com/world/2026/dec/21/anglo-american-copper-mine-mapocho-river-chile",
-      "source": "The Guardian",
-      "date": "2026-12-21T04:51:16+00:00",
-      "topics": [
-        "g-a",
-        "e-4"
       ]
     },
     {
