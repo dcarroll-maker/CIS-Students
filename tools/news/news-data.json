@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-23T02:38:35.186844+00:00",
+  "updated": "2026-12-24T02:47:15.737490+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 18
+      "count": 16
     },
     {
       "name": "The Conversation",
@@ -24,19 +24,19 @@
       "name": "Grist",
       "feed": "https://grist.org/feed/",
       "ok": true,
-      "count": 9
+      "count": 11
     },
     {
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 4
+      "count": 5
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 3
+      "count": 4
     },
     {
       "name": "The New Humanitarian",
@@ -48,7 +48,7 @@
       "name": "NPR",
       "feed": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "name": "WHO",
@@ -66,7 +66,7 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "name": "UN News",
@@ -82,6 +82,174 @@
     }
   ],
   "articles": [
+    {
+      "title": "US judge halts Trump administration’s bid to expel Somali refugees",
+      "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-24T01:12:41+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
+      "title": "Floods trap Bolivian miners and Paraguay declares disaster as El Niño bites",
+      "url": "https://www.theguardian.com/world/2026/dec/23/bolivia-reports-35-miners-trapped-after-deadly-floods",
+      "source": "The Guardian",
+      "date": "2026-12-23T22:46:32+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Millions in California brace for ‘king tides’ and flooding amid cold snap",
+      "url": "https://www.theguardian.com/us-news/2026/dec/23/california-king-tides-flooding-cold-snap-weather",
+      "source": "The Guardian",
+      "date": "2026-12-23T21:46:48+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Record El Nino unleashes deadly South American floods ahead of holidays",
+      "url": "https://www.aljazeera.com/news/2026/12/23/record-el-nino-unleashes-deadly-south-american-floods-ahead-of-holidays?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-23T21:32:01+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Drone attacks target three oil tankers near Basra, Iraq halts oil exports",
+      "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-23T19:50:40+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Dozens dead in second landslide to hit Peru in a week",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/23/aje-onl-nf_dozens-dead-in-second-landslide-to-hit-peru-231226?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-23T19:48:32+00:00",
+      "topics": [
+        "g-d"
+      ]
+    },
+    {
+      "title": "A Mining Company Wanted a Law Passed. Its Private Foundation Helped Drum Up Support.",
+      "url": "https://insideclimatenews.org/news/23122026/a-mining-company-wanted-a-law-passed-its-private-foundation-helped-drum-up-support/",
+      "source": "Inside Climate News",
+      "date": "2026-12-23T19:00:00+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Santiago governor says Anglo American should lose mining licence over toxic chemical spill",
+      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "source": "The Guardian",
+      "date": "2026-12-23T15:37:13+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "First ‘state of the Arctic’ report published without NOAA support paints grim picture",
+      "url": "https://news.mongabay.com/short-article/2026/12/first-state-of-the-arctic-report-published-without-noaa-support-paints-grim-picture/",
+      "source": "Mongabay",
+      "date": "2026-12-23T15:14:20+00:00",
+      "topics": [
+        "g-c"
+      ]
+    },
+    {
+      "title": "Bezos Earth Fund’s Cristián Samper on the promise — and limits — of conservation philanthropy",
+      "url": "https://news.mongabay.com/2026/12/bezos-earth-funds-cristian-samper-on-the-promise-and-limits-of-conservation-philanthropy/",
+      "source": "Mongabay",
+      "date": "2026-12-23T14:49:58+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "The Year in Climate: The Planet Kept Warming. The UN Stalled. Voters Revolted.",
+      "url": "https://insideclimatenews.org/news/23122026/2026-year-in-climate/",
+      "source": "Inside Climate News",
+      "date": "2026-12-23T10:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Plastic Recycling’s False Promise Swamps Developing Countries With Waste",
+      "url": "https://insideclimatenews.org/news/23122026/guatemala-plastic-recycling-false-promise/",
+      "source": "Inside Climate News",
+      "date": "2026-12-23T09:55:00+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "California Governor Gavin Newsom’s complicated climate legacy",
+      "url": "https://grist.org/politics/california-governor-gavin-newsoms-complicated-climate-legacy/",
+      "source": "Grist",
+      "date": "2026-12-23T09:45:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Making New York City’s Clean Energy Transition Affordable for All",
+      "url": "https://insideclimatenews.org/news/23122026/making-new-york-citys-clean-energy-transition-affordable-for-all/",
+      "source": "Inside Climate News",
+      "date": "2026-12-23T09:45:00+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "How this monster El Niño is scrambling the animal kingdom",
+      "url": "https://grist.org/extreme-weather/how-this-monster-el-nino-is-scrambling-the-animal-kingdom/",
+      "source": "Grist",
+      "date": "2026-12-23T09:15:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "How climate change is helping trees fight climate change",
+      "url": "https://grist.org/solutions/how-climate-change-is-helping-trees-fight-climate-change/",
+      "source": "Grist",
+      "date": "2026-12-23T09:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Dove population in Bangladesh grows after air rifle ban, but hunting and conflict continue",
+      "url": "https://news.mongabay.com/2026/12/dove-population-in-bangladesh-grows-after-air-rifle-ban-but-hunting-and-conflict-continue/",
+      "source": "Mongabay",
+      "date": "2026-12-23T02:41:29+00:00",
+      "topics": [
+        "g-pop",
+        "e-8"
+      ]
+    },
     {
       "title": "The hazy supply chain behind Chiang Mai’s smoke season",
       "url": "https://news.mongabay.com/2026/12/can-anyone-trace-thailands-corn-a-hazy-supply-chain-undercuts-efforts-to-end-smoke-season/",
@@ -99,16 +267,6 @@
       "date": "2026-12-23T01:50:33+00:00",
       "topics": [
         "e-1"
-      ]
-    },
-    {
-      "title": "Chile charges Anglo American executives over copper mine river spill",
-      "url": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
-      "source": "The Guardian",
-      "date": "2026-12-23T00:44:34+00:00",
-      "topics": [
-        "g-a",
-        "e-4"
       ]
     },
     {
