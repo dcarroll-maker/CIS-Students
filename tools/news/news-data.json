@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-24T02:47:15.737490+00:00",
+  "updated": "2026-12-25T02:40:22.603040+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 16
+      "count": 19
     },
     {
       "name": "The Conversation",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 4
+      "count": 1
     },
     {
       "name": "The New Humanitarian",
@@ -48,31 +48,31 @@
       "name": "NPR",
       "feed": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "name": "WHO",
       "feed": "https://www.who.int/rss-feeds/news-english.xml",
-      "ok": false,
+      "ok": true,
       "count": 0
     },
     {
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 7
+      "count": 9
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 9
+      "count": 11
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 8
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,203 @@
     }
   ],
   "articles": [
+    {
+      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-25T01:21:15+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "DR Congo floods kill at least 115 in Kinshasa",
+      "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-24T23:14:26+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "What wildlife rangers know about hungry elephants could reshape coexistence in Sri Lanka",
+      "url": "https://news.mongabay.com/2026/12/what-wildlife-rangers-know-about-hungry-elephants-could-reshape-coexistence-in-sri-lanka/",
+      "source": "Mongabay",
+      "date": "2026-12-24T22:55:12+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Magenta orchid discovery highlights rich biodiversity in Tanzanian mountains",
+      "url": "https://news.mongabay.com/2026/12/magenta-orchid-discovery-highlights-rich-biodiversity-in-tanzanian-mountains/",
+      "source": "Mongabay",
+      "date": "2026-12-24T21:12:24+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Three killed, several injured in Damascus taxi explosion",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/three-killed-several-injured-in-damascus-taxi-explosion?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-24T19:28:18+00:00",
+      "topics": [
+        "g-a"
+      ]
+    },
+    {
+      "title": "Couple told to move caravan parked outside their flood-wrecked home",
+      "url": "https://www.bbc.co.uk/news/articles/c64ggv8gkwxzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-24T18:33:42+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "26 Bolivian miners trapped by El Niño floods rescued after two days underground",
+      "url": "https://www.theguardian.com/world/2026/dec/24/bolivian-miners-trapped-by-el-nino-floods-rescued-after-two-days-underground",
+      "source": "The Guardian",
+      "date": "2026-12-24T15:23:55+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Five extreme weather events in 2026 where climate change played a central role",
+      "url": "https://news.mongabay.com/short-article/2026/12/five-extreme-weather-events-in-2026-where-climate-change-played-a-central-role/",
+      "source": "Mongabay",
+      "date": "2026-12-24T15:14:29+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "‘Christmastown USA’ built its economy on a snowy fantasy. Warming winters are rewriting the script",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmastown-leavenworth-washington-climate-change",
+      "source": "The Guardian",
+      "date": "2026-12-24T15:00:27+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "New spider species in Thailand camouflages itself with a thick coat of soil",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-spider-species-in-thailand-camouflages-itself-with-a-thick-coat-of-soil/",
+      "source": "Mongabay",
+      "date": "2026-12-24T14:59:44+00:00",
+      "topics": [
+        "e-2",
+        "e-5"
+      ]
+    },
+    {
+      "title": "Botanists discover a new tree species and reclassify another in China",
+      "url": "https://news.mongabay.com/short-article/2026/12/botanists-discover-a-new-tree-species-and-reclassify-another-in-china/",
+      "source": "Mongabay",
+      "date": "2026-12-24T14:47:29+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "Columbia River headwaters offer connected lands for wildlife, even as climate warms",
+      "url": "https://news.mongabay.com/2026/12/columbia-river-headwaters-offer-connected-lands-for-wildlife-even-as-climate-warms/",
+      "source": "Mongabay",
+      "date": "2026-12-24T14:13:48+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-3",
+        "e-4",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Labour faces legal challenge after exempting most brownfield sites from biodiversity rules",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/labour-faces-legal-challenge-after-removing-most-brownfield-sites-from-biodiversity-rules",
+      "source": "The Guardian",
+      "date": "2026-12-24T14:00:26+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Trump administration to scrap rules around preventing methane emissions",
+      "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-administration-methane-rules",
+      "source": "The Guardian",
+      "date": "2026-12-24T13:00:25+00:00",
+      "topics": [
+        "e-6"
+      ]
+    },
+    {
+      "title": "UN rights chief ‘appalled’ by US plan to deport Somali refugees",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169073",
+      "source": "UN News",
+      "date": "2026-12-24T12:00:00+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
+      "title": "UN urges ratification of cybercrime treaty as threat grows",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169069",
+      "source": "UN News",
+      "date": "2026-12-24T12:00:00+00:00",
+      "topics": [
+        "e-law"
+      ]
+    },
+    {
+      "title": "Human-made noise changes 80% of species studied, analysis finds",
+      "url": "https://news.mongabay.com/2026/12/human-made-noise-changes-80-of-species-studied-analysis-finds/",
+      "source": "Mongabay",
+      "date": "2026-12-24T11:41:40+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "Charity plans to restore Devon rainforest ‘where wildlife doesn’t just survive but thrives’",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/devon-plans-for-39000-trees-to-restore-rainforest",
+      "source": "The Guardian",
+      "date": "2026-12-24T11:00:04+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Hurricanes in Hawai‘i Trigger First Payouts From Novel Coral Reef Insurance",
+      "url": "https://insideclimatenews.org/news/24122026/hawaii-hurricanes-coral-reef-insurance-payouts/",
+      "source": "Inside Climate News",
+      "date": "2026-12-24T10:00:00+00:00",
+      "topics": [
+        "g-b",
+        "e-3"
+      ]
+    },
+    {
+      "title": "‘It’s an odd feeling to be studied by a wild animal’: life at a remote penguin research station in Antarctica",
+      "url": "https://www.theguardian.com/environment/2026/dec/24/remote-penguin-research-station-antarctica-petrel-island",
+      "source": "The Guardian",
+      "date": "2026-12-24T09:00:01+00:00",
+      "topics": [
+        "g-c"
+      ]
+    },
     {
       "title": "US judge halts Trump administration’s bid to expel Somali refugees",
       "url": "https://www.aljazeera.com/news/2026/12/24/us-judge-halts-trump-administrations-bid-to-expel-somali-refugees?traffic_source=rss",
@@ -362,6 +559,25 @@
       "date": "2026-12-22T12:25:25+00:00",
       "topics": [
         "e-3"
+      ]
+    },
+    {
+      "title": "World News in Brief: UN aid reaches 95 million people in 2026,Yemen displacement could double, DR Congo Ebola response disrupted",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169058",
+      "source": "UN News",
+      "date": "2026-12-22T12:00:00+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
+      "title": "As super El Niño peaks, impact will last through 2027",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169045",
+      "source": "UN News",
+      "date": "2026-12-22T12:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
       ]
     },
     {
