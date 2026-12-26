@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-25T02:40:22.603040+00:00",
+  "updated": "2026-12-26T02:27:08.776226+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 19
+      "count": 17
     },
     {
       "name": "The Conversation",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "The New Humanitarian",
@@ -66,7 +66,7 @@
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 11
+      "count": 8
     },
     {
       "name": "UN News",
@@ -83,7 +83,65 @@
   ],
   "articles": [
     {
-      "title": "Christmas Eve storm bring flight chaos and flood warnings to US",
+      "title": "Iran threatens US AI infrastructure if war resumes. What is at stake?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/iran-threatens-us-ai-infrastructure-if-war-resumes-what-is-at-stake?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-25T22:13:39+00:00",
+      "topics": [
+        "g-g"
+      ]
+    },
+    {
+      "title": "How is Iran exporting oil despite the US naval blockade?",
+      "url": "https://www.aljazeera.com/news/2026/12/25/how-is-iran-exporting-oil-despite-the-us-naval-blockade?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-25T18:18:20+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
+      "source": "Mongabay",
+      "date": "2026-12-25T14:43:02+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Congo’s endangered gorillas get a ray of hope",
+      "url": "https://news.mongabay.com/short-article/2026/12/congos-endangered-gorillas-get-a-ray-of-hope/",
+      "source": "Mongabay",
+      "date": "2026-12-25T09:22:07+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "As manatees reappear across the Caribbean, conservationists push for regional cooperation",
+      "url": "https://news.mongabay.com/2026/12/as-manatees-reappear-across-the-caribbean-conservationists-push-for-regional-cooperation/",
+      "source": "Mongabay",
+      "date": "2026-12-25T07:00:39+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Indigenous hunters in Canada help scientists detect caribou disease, likely worsened by climate change",
+      "url": "https://news.mongabay.com/2026/12/indigenous-hunters-in-canada-help-scientists-detect-caribou-disease-likely-worsened-by-climate-change/",
+      "source": "Mongabay",
+      "date": "2026-12-25T04:37:44+00:00",
+      "topics": [
+        "g-climate",
+        "g-f",
+        "g-dev",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Christmas Eve storms bring flight chaos and flood warnings to US",
       "url": "https://www.bbc.co.uk/news/articles/c6n88g99jy72o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "date": "2026-12-25T01:21:15+00:00",
