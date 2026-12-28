@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "updated": "2026-12-27T01:43:11.321362+00:00",
+  "updated": "2026-12-28T02:14:43.117646+00:00",
   "sources": [
     {
       "name": "Mongabay",
@@ -30,13 +30,13 @@
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 4
+      "count": 2
     },
     {
       "name": "The New Humanitarian",
@@ -60,7 +60,7 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 9
+      "count": 11
     },
     {
       "name": "The Guardian",
@@ -82,6 +82,84 @@
     }
   ],
   "articles": [
+    {
+      "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
+      "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-28T00:17:14+00:00",
+      "topics": [
+        "g-f"
+      ]
+    },
+    {
+      "title": "Boat accident in Ecuador kills at least six during El Nino-fuelled storms",
+      "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-27T23:11:19+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "El Niño-linked heatwave in Bolivia kills 13, president says",
+      "url": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-27T13:34:38+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Ecuador: El Niño-linked rains leave over 100 dead, trigger oil spill",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169077",
+      "source": "UN News",
+      "date": "2026-12-27T12:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "g-res",
+        "e-6"
+      ]
+    },
+    {
+      "title": "‘My baby cries day and night’: Mothers go hungry as famine threatens South Sudan",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169072",
+      "source": "UN News",
+      "date": "2026-12-27T12:00:00+00:00",
+      "topics": [
+        "g-f"
+      ]
+    },
+    {
+      "title": "China Can Now Produce Much More of the World’s Most Potent Greenhouse Gas",
+      "url": "https://insideclimatenews.org/news/27122026/china-sulfur-hexafluoride-production/",
+      "source": "Inside Climate News",
+      "date": "2026-12-27T09:55:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Beavers and their baby create new wetland habitat",
+      "url": "https://www.bbc.co.uk/news/articles/c8n5056d7nkzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-27T07:14:48+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "Rise in rare bird sightings part of climate change",
+      "url": "https://www.bbc.co.uk/news/articles/cwlyyn0jermzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-27T07:08:19+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
     {
       "title": "Mexico announces seizure of 1.2 tonnes of cocaine off Pacific coast",
       "url": "https://www.aljazeera.com/news/2026/12/26/mexico-announces-seizure-of-1-2-tonnes-of-cocaine-off-pacific-coast?traffic_source=rss",
