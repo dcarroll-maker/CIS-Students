@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-28T02:14:43.117646+00:00",
+  "updated": "2026-12-29T04:17:06.388791+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 17
+      "count": 16
     },
     {
       "name": "The Conversation",
@@ -30,13 +30,13 @@
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 4
+      "count": 3
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 2
+      "count": 0
     },
     {
       "name": "The New Humanitarian",
@@ -72,7 +72,7 @@
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "ok": true,
-      "count": 8
+      "count": 6
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,83 @@
     }
   ],
   "articles": [
+    {
+      "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
+      "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
+      "source": "Mongabay",
+      "date": "2026-12-29T01:41:18+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Four stories of elephants in 2026 and their conservation challenges",
+      "url": "https://news.mongabay.com/short-article/2026/12/four-stories-of-elephants-in-2026-and-their-conservation-challenges/",
+      "source": "Mongabay",
+      "date": "2026-12-28T16:10:56+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Women farmers in India revive threatened Himalayan medicinal plants",
+      "url": "https://news.mongabay.com/short-article/2026/12/women-farmers-in-india-revive-threatened-himalayan-medicinal-plants/",
+      "source": "Mongabay",
+      "date": "2026-12-28T13:51:10+00:00",
+      "topics": [
+        "g-c"
+      ]
+    },
+    {
+      "title": "Adidas, Zara and other major fashion brands linked to Indonesian deforestation through popular textile fabric",
+      "url": "https://news.mongabay.com/2026/12/adidas-zara-and-other-major-fashion-brands-linked-to-indonesian-deforestation-through-popular-textile-fabric/",
+      "source": "Mongabay",
+      "date": "2026-12-28T13:30:36+00:00",
+      "topics": [
+        "e-3",
+        "e-5"
+      ]
+    },
+    {
+      "title": "‘Young people bring ideas’: how a UK climate and nature service could help solve Neets crisis",
+      "url": "https://www.theguardian.com/environment/2026/dec/28/campaign-uk-climate-and-nature-service-neets-youth-jobs",
+      "source": "The Guardian",
+      "date": "2026-12-28T12:00:20+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Conservation storytelling: lessons from the field",
+      "url": "https://news.mongabay.com/short-article/2026/12/conservation-storytelling-lessons-from-the-field/",
+      "source": "Mongabay",
+      "date": "2026-12-28T10:20:19+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Choking fires, deadly heat and devastating floods: 2026 in extreme weather",
+      "url": "https://www.theguardian.com/world/2026/nov/14/fires-heat-floods-extreme-weather-2026",
+      "source": "The Guardian",
+      "date": "2026-12-28T09:56:40+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Rising Groundwater, High Costs Complicate Miami-Dade’s Septic System Overhaul",
+      "url": "https://insideclimatenews.org/news/28122026/rising-groundwater-high-costs-complicate-miami-dades-septic-system-overhaul/",
+      "source": "Inside Climate News",
+      "date": "2026-12-28T09:55:00+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
     {
       "title": "How Trump’s fuel embargo is devastating healthcare in Cuba",
       "url": "https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba?traffic_source=rss",
@@ -96,6 +173,16 @@
       "url": "https://www.aljazeera.com/news/2026/12/27/boat-accident-in-ecuador-kills-at-least-six-during-el-nino-fuelled-storms?traffic_source=rss",
       "source": "Al Jazeera",
       "date": "2026-12-27T23:11:19+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
+      "url": "https://www.theguardian.com/us-news/2026/dec/28/super-el-nino-california-climate",
+      "source": "The Guardian",
+      "date": "2026-12-27T16:00:55+00:00",
       "topics": [
         "g-climate",
         "e-6"
