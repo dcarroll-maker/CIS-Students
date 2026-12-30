@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-29T04:17:06.388791+00:00",
+  "updated": "2026-12-30T02:49:54.386274+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 16
+      "count": 14
     },
     {
       "name": "The Conversation",
@@ -30,13 +30,13 @@
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 3
+      "count": 2
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "The New Humanitarian",
@@ -48,7 +48,7 @@
       "name": "NPR",
       "feed": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 0
+      "count": 1
     },
     {
       "name": "WHO",
@@ -60,19 +60,19 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 11
+      "count": 15
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 13
+      "count": 11
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "ok": true,
-      "count": 6
+      "count": 5
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,155 @@
     }
   ],
   "articles": [
+    {
+      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-30T02:28:36+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "Nigerian presidential candidate pledges to restore fuel subsidies",
+      "url": "https://www.aljazeera.com/news/2026/12/30/nigerian-presidential-candidate-pledges-to-restore-fuel-subsidies?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-30T02:19:40+00:00",
+      "topics": [
+        "e-econ"
+      ]
+    },
+    {
+      "title": "Mine expansion threatens to drown out marine soundscape for whales in Canadian Arctic, WWF warns",
+      "url": "https://news.mongabay.com/2026/12/mine-expansion-threatens-to-drown-out-marine-soundscape-for-whales-in-canadian-arctic-wwf-warns/",
+      "source": "Mongabay",
+      "date": "2026-12-30T01:01:23+00:00",
+      "topics": [
+        "g-b",
+        "g-c"
+      ]
+    },
+    {
+      "title": "8,000-year-old cave art under threat from mining boom in Turkey",
+      "url": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art",
+      "source": "NPR",
+      "date": "2026-12-29T20:01:21+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Flooding and power outages as storms hit US coasts",
+      "url": "https://www.bbc.co.uk/news/videos/c3kgg1ygyq09o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-29T18:15:14+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "g-b",
+        "e-4"
+      ]
+    },
+    {
+      "title": "The Amazon in 2027: Rainforest dodges right-wing sweep, but El Niño and mining loom",
+      "url": "https://news.mongabay.com/2026/12/the-amazon-in-2027-rainforest-dodges-right-wing-sweep-but-el-nino-and-mining-loom/",
+      "source": "Mongabay",
+      "date": "2026-12-29T17:25:59+00:00",
+      "topics": [
+        "g-climate",
+        "g-res",
+        "e-6",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Europe is closing its doors to deforestation. Whether the world can catch up remains unclear",
+      "url": "https://news.mongabay.com/2026/12/europe-is-closing-its-doors-to-deforestation-whether-the-world-can-catch-up-remains-unclear/",
+      "source": "Mongabay",
+      "date": "2026-12-29T14:27:34+00:00",
+      "topics": [
+        "e-3",
+        "e-5"
+      ]
+    },
+    {
+      "title": "Experts predict about 8,350 US deaths and $129bn in damages from Trump methane plan",
+      "url": "https://www.theguardian.com/us-news/2026/dec/29/trump-methane-epa-deaths",
+      "source": "The Guardian",
+      "date": "2026-12-29T11:00:51+00:00",
+      "topics": [
+        "g-a",
+        "e-6"
+      ]
+    },
+    {
+      "title": "An AI listening network could reveal how climate change is affecting Pantanal wildlife",
+      "url": "https://news.mongabay.com/2026/12/an-ai-listening-network-could-reveal-how-climate-change-is-affecting-pantanal-wildlife/",
+      "source": "Mongabay",
+      "date": "2026-12-29T10:58:53+00:00",
+      "topics": [
+        "g-climate",
+        "e-3",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Google pranksters trick tourists into visiting ‘puddle’ in Manchester",
+      "url": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+      "source": "The Guardian",
+      "date": "2026-12-29T10:04:04+00:00",
+      "topics": [
+        "g-e"
+      ]
+    },
+    {
+      "title": "Wildlife shelter to honour farmer",
+      "url": "https://www.bbc.co.uk/news/articles/cm9q89g7j358o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-29T08:11:52+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Cushendun teenager joins project to save hometown coastline",
+      "url": "https://www.bbc.co.uk/news/videos/c6lyyl8rvnzgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-29T06:58:34+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "Sacred forests are often rich in biodiversity. But many are shrinking",
+      "url": "https://news.mongabay.com/short-article/2026/12/sacred-forests-are-often-rich-in-biodiversity-but-many-are-shrinking/",
+      "source": "Mongabay",
+      "date": "2026-12-29T06:17:55+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Ukraine on track to connect most renewable energy in almost five years",
+      "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+      "source": "The Guardian",
+      "date": "2026-12-29T06:00:42+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Climate change amplified most extreme weather events studied in 2026",
+      "url": "https://news.mongabay.com/short-article/2026/12/climate-change-amplified-most-extreme-weather-events-studied-in-2026/",
+      "source": "Mongabay",
+      "date": "2026-12-29T05:12:19+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
     {
       "title": "From ex-poachers to fishers, local communities led Southeast Asia’s conservation wins in 2026",
       "url": "https://news.mongabay.com/2026/12/from-ex-poachers-to-fishers-local-communities-led-southeast-asias-conservation-wins-in-2026/",
@@ -157,6 +306,19 @@
       "topics": [
         "g-a",
         "e-4"
+      ]
+    },
+    {
+      "title": "Tracking pregnant hammerheads reveals migration routes — and gaps in ocean protection",
+      "url": "https://news.mongabay.com/2026/12/tracking-pregnant-hammerheads-reveals-migration-routes-and-gaps-in-ocean-protection/",
+      "source": "Mongabay",
+      "date": "2026-12-28T07:46:41+00:00",
+      "topics": [
+        "g-pop",
+        "g-b",
+        "g-dev",
+        "e-4",
+        "e-8"
       ]
     },
     {
