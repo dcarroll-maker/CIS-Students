@@ -2,6 +2,27 @@
 const http=require("node:http"),fs=require("node:fs"),path=require("node:path"),assert=require("node:assert/strict"),{chromium}=require("playwright");
 const root=path.resolve(__dirname,".."),prefix="/CIS-Students/";
 
+const mentor=require("../tools/study/ee-mentor.js");
+const fresh=mentor.blank();
+assert.equal(mentor.outcome(fresh.checks).label,"Insufficient evidence to assess");
+assert.equal(mentor.outcome({ethics:{status:"blocked"}}).label,"Currently unsuitable");
+assert.equal(mentor.outcome({data:{status:"blocked"}}).label,"Significant barriers");
+assert.equal(mentor.outcome({data:{status:"adjust"}}).label,"Feasible with adjustments");
+const verified=Object.fromEntries(["literature","data","scope","equipment","fieldwork","sampling","analysis","time","ethics","safety","alignment","fallback"].map(k=>[k,{status:"verified",note:"Inspected and recorded the evidence"}]));
+assert.equal(mentor.outcome(verified).label,"Highly feasible (student checks)");
+verified.data.note="";
+assert.equal(mentor.outcome(verified).label,"Insufficient evidence to assess");
+assert.equal(mentor.coach({question:"How does heat affect urban trees?"}).length,13);
+assert.equal(mentor.alternatives({factor:"soil moisture",outcome:"seedling survival",place:"Hong Kong"}).length,3);
+assert.match(mentor.alternatives({factor:"soil moisture",outcome:"seedling survival",place:"Hong Kong"})[0][1],/soil moisture.*seedling survival.*Hong Kong/);
+assert.equal(mentor.methodRank({topic:"enzyme activity",anchor:"Biology"})[0][0],"Controlled laboratory study");
+assert.equal(mentor.methodRank({topic:"spatial transport land",anchor:"Geography"})[0][0],"Spatial comparison");
+assert.equal(mentor.recommend({},"mangrove biodiversity")[0][0],"Hong Kong AFCD");
+assert.equal(mentor.clean({method:{design:"My plan"},checks:{data:{status:"adjust",note:"Need access"}}}).method.design,"My plan");
+assert.equal(mentor.clean({checks:{data:{status:"invented"}}}).checks.data.status,"unknown");
+console.log("PASS connected EE mentor: feasibility categories, context-specific methods, evidence ranking, question coaching and backup cleaning");
+
+
 // Specialist knowledge base regression checks: 150+ distinct queries and all 345 investigation records.
 const eeSource=fs.readFileSync(path.join(root,"tools/study/ee.js"),"utf8");
 const specialist=new Function(eeSource.slice(eeSource.indexOf(" const GeoBio=(()=>{"),eeSource.indexOf(" const topicConcepts="))+"\nreturn GeoBio;")();
