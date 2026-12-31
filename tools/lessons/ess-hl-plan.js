@@ -478,10 +478,11 @@
               ],
               "minutes": 50,
               "textbookChapter": "2.5",
-              "mappingStatus": "Guide-number alignment — teacher review required",
+              "mappingStatus": "Verified against IB ESS guide, first assessment 2026; combined standalone lesson published",
               "lensLinks": [
                 "c"
-              ]
+              ],
+              "existingPublishedId": "hl-succession-strategies-alternative-states"
             },
             {
               "id": "ess-hl-2-5-04",
@@ -494,10 +495,11 @@
               ],
               "minutes": 50,
               "textbookChapter": "2.5",
-              "mappingStatus": "Guide-number alignment — teacher review required",
+              "mappingStatus": "Verified against IB ESS guide, first assessment 2026; combined standalone lesson published",
               "lensLinks": [
                 "c"
-              ]
+              ],
+              "existingPublishedId": "hl-succession-strategies-alternative-states"
             }
           ],
           "guideRange": [
