@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="572.4pt" height="229.3293pt" viewBox="0 0 572.4 229.3293" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-31T20:20:38.375438</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 229.3293 
+L 572.4 229.3293 
+L 572.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.73 111.5265 
+L 148.095 111.5265 
+Q 153.675 111.5265 153.675 106.2597 
+L 153.675 58.8585 
+Q 153.675 53.5917 148.095 53.5917 
+L 26.73 53.5917 
+Q 21.15 53.5917 21.15 58.8585 
+L 21.15 106.2597 
+Q 21.15 111.5265 26.73 111.5265 
+z
+" clip-path="url(#p42f29c54da)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 156.465 111.5265 
+L 277.83 111.5265 
+Q 283.41 111.5265 283.41 106.2597 
+L 283.41 58.8585 
+Q 283.41 53.5917 277.83 53.5917 
+L 156.465 53.5917 
+Q 150.885 53.5917 150.885 58.8585 
+L 150.885 106.2597 
+Q 150.885 111.5265 156.465 111.5265 
+z
+" clip-path="url(#p42f29c54da)" style="fill: #f7e9ed; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 286.2 111.5265 
+L 407.565 111.5265 
+Q 413.145 111.5265 413.145 106.2597 
+L 413.145 58.8585 
+Q 413.145 53.5917 407.565 53.5917 
+L 286.2 53.5917 
+Q 280.62 53.5917 280.62 58.8585 
+L 280.62 106.2597 
+Q 280.62 111.5265 286.2 111.5265 
+z
+" clip-path="url(#p42f29c54da)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 415.935 111.5265 
+L 537.3 111.5265 
+Q 542.88 111.5265 542.88 106.2597 
+L 542.88 58.8585 
+Q 542.88 53.5917 537.3 53.5917 
+L 415.935 53.5917 
+Q 410.355 53.5917 410.355 58.8585 
+L 410.355 106.2597 
+Q 410.355 111.5265 415.935 111.5265 
+z
+" clip-path="url(#p42f29c54da)" style="fill: #f7e9ed; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 26.73 195.7953 
+L 148.095 195.7953 
+Q 153.675 195.7953 153.675 190.5285 
+L 153.675 143.1273 
+Q 153.675 137.8605 148.095 137.8605 
+L 26.73 137.8605 
+Q 21.15 137.8605 21.15 143.1273 
+L 21.15 190.5285 
+Q 21.15 195.7953 26.73 195.7953 
+z
+" clip-path="url(#p42f29c54da)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 156.465 195.7953 
+L 277.83 195.7953 
+Q 283.41 195.7953 283.41 190.5285 
+L 283.41 143.1273 
+Q 283.41 137.8605 277.83 137.8605 
+L 156.465 137.8605 
+Q 150.885 137.8605 150.885 143.1273 
+L 150.885 190.5285 
+Q 150.885 195.7953 156.465 195.7953 
+z
+" clip-path="url(#p42f29c54da)" style="fill: #f7e9ed; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 286.2 195.7953 
+L 407.565 195.7953 
+Q 413.145 195.7953 413.145 190.5285 
+L 413.145 143.1273 
+Q 413.145 137.8605 407.565 137.8605 
+L 286.2 137.8605 
+Q 280.62 137.8605 280.62 143.1273 
+L 280.62 190.5285 
+Q 280.62 195.7953 286.2 195.7953 
+z
+" clip-path="url(#p42f29c54da)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 415.935 195.7953 
+L 537.3 195.7953 
+Q 542.88 195.7953 542.88 190.5285 
+L 542.88 143.1273 
+Q 542.88 137.8605 537.3 137.8605 
+L 415.935 137.8605 
+Q 410.355 137.8605 410.355 143.1273 
+L 410.355 190.5285 
+Q 410.355 195.7953 415.935 195.7953 
+z
+" clip-path="url(#p42f29c54da)" style="fill: #f7e9ed; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #702438" x="286.2" y="19.3575" transform="rotate(-0 286.2 19.3575)">Different isolation mechanisms can reduce gene flow</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="87.4125" y="85.594412" transform="rotate(-0 87.4125 85.594412)">Ancestral population</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 153.117 82.5591 
+Q 153.396 82.5591 151.997949 82.5591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 147.197949 80.1591 
+L 151.997949 82.5591 
+L 147.197949 84.9591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="217.1475" y="85.594412" transform="rotate(-0 217.1475 85.594412)">River separates populations</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 282.852 82.5591 
+Q 283.131 82.5591 281.732949 82.5591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 276.932949 80.1591 
+L 281.732949 82.5591 
+L 276.932949 84.9591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="346.8825" y="85.594412" transform="rotate(-0 346.8825 85.594412)">Reduced gene flow</text>
+   </g>
+   <g id="patch_12">
+    <path d="M 412.587 82.5591 
+Q 412.866 82.5591 411.467949 82.5591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 406.667949 80.1591 
+L 411.467949 82.5591 
+L 406.667949 84.9591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="476.6175" y="85.594412" transform="rotate(-0 476.6175 85.594412)">Possible divergence</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(47.130156 163.704416)">Hawthorn host</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(57.306016 176.022009)">(later fruit)</text>
+   </g>
+   <g id="patch_13">
+    <path d="M 153.117 166.8279 
+Q 153.396 166.8279 151.997949 166.8279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 147.197949 164.4279 
+L 151.997949 166.8279 
+L 147.197949 169.2279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(187.869453 163.704416)">Apple host</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(182.023984 176.022009)">(earlier fruit)</text>
+   </g>
+   <g id="patch_14">
+    <path d="M 282.852 166.8279 
+Q 283.131 166.8279 281.732949 166.8279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 276.932949 164.4279 
+L 281.732949 166.8279 
+L 276.932949 169.2279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(302.954688 163.704416)">Host-associated</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(327.493281 176.022009)">mating</text>
+   </g>
+   <g id="patch_15">
+    <path d="M 412.587 166.8279 
+Q 412.866 166.8279 411.467949 166.8279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 406.667949 164.4279 
+L 411.467949 166.8279 
+L 406.667949 169.2279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="476.6175" y="169.863212" transform="rotate(-0 476.6175 169.863212)">Reduced interbreeding</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p42f29c54da">
+   <rect x="7.2" y="11.4573" width="558" height="210.672"/>
+  </clipPath>
+ </defs>
+</svg>

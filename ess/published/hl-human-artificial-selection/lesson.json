@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "id": "hl-human-artificial-selection",
+  "subject": "ess",
+  "title": "HL 3.1.13–3.1.14 — Human selection and genetic resilience",
+  "level": "HL",
+  "syllabus": "Topic 3.1 – Biodiversity and evolution | HL 3.1.13–3.1.14",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to analyse evidence of human-driven natural selection and evaluate how artificial selection affects genetic diversity and species resilience.\n\n**HL syllabus:** 3.1.13–3.1.14 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Distinguish human-driven natural from artificial selection.\n- Explain how poaching can change inherited traits within populations.\n- Evaluate economic and ecological trade-offs of selective breeding.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
+    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Selective pressure | Environmental factor affecting relative reproductive success. |\n| Natural selection | Differential survival and reproduction due to inherited variation, without deliberate choice of breeders. |\n| Artificial selection | Deliberate selection of parents with desired inherited traits. |\n| Bottleneck | Sharp reduction in population size that may remove genetic variation. |\n| Genetic resilience | Capacity of a population to withstand or recover from disturbance, partly supported by genetic diversity. |",
+    "starter": "## Engage — Why do some elephants lack tusks?\n1. Retrieve selection: inherited trait → differential survival/reproduction → changed frequency.\n2. Watch the introductory HHMI tusklessness clip. Predict whether poaching is natural or artificial selection.\n3. Close devices. Write a mini-whiteboard explanation: humans change the environment, but are they choosing breeding parents?\n**Support:** Survival is not the same as reproduction. **Challenge:** Explain why a trait can have a cost when the environment changes.",
+    "acquire": "## Explore — Gorongosa evidence\nResearchers in Gorongosa National Park, Mozambique, reported that tusklessness among adult female elephants increased from 18.5% before the civil war to 50.9% among female survivors. Among females born after the war it was 33% (rounded); estimated survival advantage about 5.13-fold across the study period (95% confidence interval 3.98–6.60). The evidence is from Campbell-Staton et al. (2021); comparisons refer to cohorts, not annual counts.\n1. In pairs, label the bars and calculate the percentage-point rise and relative increase from pre-war to survivor cohort.\n2. Create a causal model: inherited variation → ivory hunting pressure → differential survival → reproduction → trait frequency change. Each student writes why selection acts on existing variation.\n3. Compare survivors and daughters. A population bottleneck and selection can occur together. Discuss why the data alone do not establish the inheritance mechanism; genomic and mother-offspring evidence strengthen the study.\n**Support:** subtract for percentage points; divide by original for relative change. **Challenge:** interpret uncertainty and distinguish population size from phenotype frequency.\n\n## Explain — Natural versus artificial selection\nHuman influence can alter selective pressures through harvesting, pollution, urban habitats or climate change. Natural selection remains non-deliberate at the level of reproduction. Artificial selection instead chooses particular breeders to increase desired traits (yield, size or resistance). Repeated narrow breeding often reduces allele variation, especially when few lines are repeatedly used. Higher short-term production may conflict with long-term resilience; managed diverse breeding can reduce this risk.\n:::answer Reveal explanation\nThe increase is 32.4 percentage points, or about 175% relative increase (32.4/18.5 × 100). Poaching changes survival, without intentionally choosing breeders. Artificial selection deliberately chooses parents. Loss of alleles can reduce options when conditions change.\n:::",
+    "apply": "## Elaborate — A crop resilience decision\nCommercial Cavendish bananas are propagated vegetatively; genetic similarity can create common susceptibility to Fusarium wilt TR4. This differs from selective breeding itself, although selection and clonal propagation can narrow the genetic base. A narrow breed or variety can deliver predictable output, but if a disease exploits shared susceptibility, losses can be widespread.\nUse the explicitly hypothetical model: 20 plants per plot. Uniform plot 18 susceptible/2 resistant; mixed plot 10 susceptible/10 resistant. A disease removes 80% of susceptible and 10% of resistant plants (expected values, not observations).\n1. Calculate expected survivors for both plots. Compare surviving numbers and explain how genetic diversity may buffer disturbance.\n2. In groups, choose between uniform high-yield planting and a diversified portfolio of cultivars. Include short-term output, costs, disease risk and ecosystem impacts. Suggest conservation of crop wild relatives or seed banks.\n3. Write individual CER: “Artificial selection can improve food production but reduce resilience.” Use a mechanism, quantitative model and a counterpoint.\n**Hong Kong:** Hong Kong depends on food imports; evaluate supplier and variety diversification as a way to reduce exposure to crop disease. Local urban habitats can also change pressures on species, but do not assume particular genetic changes without evidence.\n**Support:** expected survivors = count × survival probability. **Challenge:** identify limitations in model assumptions and explain how deliberate breeding for resistance can preserve multiple breeding lines.\n**International-mindedness:** include growers' incomes, consumers' food prices and conservation of crop genetic resources.\n**TOK:** When does a correlation between survival and a trait justify a causal claim?",
+    "plenary": "## Evaluate — Exit ticket\n1. Distinguish poaching-driven natural selection from artificial selection.\n2. Explain why a genetic bottleneck can reduce resilience.\n3. Recommend a breeding or sourcing strategy that balances food production with genetic diversity.\n**CAS:** With school approval, investigate crop variety diversity in local markets and create an educational display about disease resilience.",
+    "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
+    "further": "Sources and further reading below. Original practice datasets are labelled hypothetical. Textbook planning: Oxford ESS Course Companion, Rutherford and Williams (2024), Topic 3.1, pp. 258–276."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 6
+    },
+    {
+      "key": "acquire",
+      "minutes": 18
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 8
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Distinguish",
+      "marks": 2,
+      "prompt": "Distinguish natural selection driven by human activity from artificial selection."
+    },
+    {
+      "paper": "Paper 1",
+      "level": "HL",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Calculate relative percentage increase in tuskless females from 18.5% to 50.9%. Show working."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Explain",
+      "marks": 3,
+      "prompt": "Explain how ivory poaching changed the proportion of tuskless female elephants."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Evaluate the use of artificial selection to maximize agricultural yield while maintaining resilience."
+    }
+  ],
+  "resources": [
+    {
+      "id": "worksheet",
+      "title": "Printable activities and assessment",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1pNrUPdonFjTM1a9frPLvhUvHK7Z5mRKf/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Print-ready student notes",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1GMcyj_9GRXfBSbN5qHAzpJTabnI-VUub/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-doc",
+      "title": "Editable student notes",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1qMZlE85pexIDcnq3CZ42baTGkn9VSD5-TWOqGW51tiA/edit?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "video",
+      "title": "The Genetics of Tusklessness — HHMI",
+      "url": "https://www.youtube.com/watch?v=2qASknuy3rc",
+      "section": "starter",
+      "type": "video",
+      "source": "The Genetics of Tusklessness — HHMI",
+      "licence": "Official YouTube player",
+      "approved": true
+    },
+    {
+      "id": "elephants",
+      "title": "Gorongosa female tusklessness by cohort",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-human-artificial-selection/elephants.svg",
+      "section": "acquire",
+      "type": "graph",
+      "source": "Gorongosa female tusklessness by cohort",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Prewar 18.5%, survivors 50.9%, born after war about 33%",
+      "displayWidth": 100,
+      "afterBlock": 2
+    },
+    {
+      "id": "crop",
+      "title": "Hypothetical crop disease model",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-human-artificial-selection/crop.svg",
+      "section": "apply",
+      "type": "diagram",
+      "source": "Hypothetical crop disease model",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Uniform 18 susceptible 2 resistant; mixed 10 each; expected survivors 5.4 vs 11",
+      "displayWidth": 100
+    },
+    {
+      "id": "study",
+      "title": "Campbell-Staton et al., Science 2021",
+      "url": "https://pringle.princeton.edu/wp-content/uploads/sites/798/2021/11/2021_Campbell-Staton-et-al.-Science.pdf",
+      "section": "further",
+      "type": "reading",
+      "source": "Campbell-Staton et al., Science 2021",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "fao",
+      "title": "FAO: Fusarium wilt TR4",
+      "url": "https://www.fao.org/transboundary-plant-pests-diseases/news/detail/fighting-the-deadly-disease-that-is-killing-the-world-s-most-exported-fruit/en",
+      "section": "further",
+      "type": "reading",
+      "source": "FAO: Fusarium wilt TR4",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "guide",
+      "title": "Official IB guide p. 57",
+      "url": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf#page=63",
+      "section": "further",
+      "type": "reading",
+      "source": "Official IB guide p. 57",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "case-photo",
+      "title": "African elephant, Gorongosa National Park",
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/African_Elephant_-_Loxodonta_africana%2C_Gorongosa_National_Park%2C_Mozambique_%2845969912001%29.jpg",
+      "section": "apply",
+      "source": "Judy Gallagher · CC BY 2.0",
+      "licence": "Judy Gallagher · CC BY 2.0",
+      "alt": "African elephant, Gorongosa National Park",
+      "displayWidth": 50,
+      "approved": true
+    }
+  ],
+  "approved": true
+}
