@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "id": "iucn-risk-priorities",
+  "subject": "ess",
+  "title": "Extinction risk: interpreting the IUCN Red List and deciding priorities",
+  "level": "SL/HL",
+  "syllabus": "Topic 3.2 – Human impact on biodiversity | SL/HL 3.2.4–3.2.5",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to interpret extinction-risk evidence and justify conservation priorities for different stakeholders.\n\n**SL syllabus (also shared with HL):** 3.2.4–3.2.5 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Outline how the IUCN evaluates extinction risk.\n- Distinguish risk from conservation priority.\n- Justify actions by governments, NGOs and individuals.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
+    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Red List | IUCN classification of species by global extinction risk. |\n| Threatened | Vulnerable, Endangered or Critically Endangered. |\n| Data Deficient | Available evidence is insufficient to assess risk. |\n| Endemism | Restriction to a geographical area. |\n| Population fragmentation | Separation into smaller, isolated groups. |",
+    "starter": "## Engage — Which species is most at risk?\n1. Retrieve two drivers of biodiversity loss.\n2. Watch the Red List introduction; write one purpose of the list.\n3. Devices closed: rank LC, VU and CR on mini-whiteboards. Is a locally common endemic automatically safe?\n**Support:** CR means critically endangered. **Challenge:** What information is missing from a local count?",
+    "acquire": "## Explore — Evidence detective\nUse Activity A. The five evidence dimensions are population reduction, geographic range, small population and decline, very small/restricted population, and quantitative analysis of extinction probability.\n1. In pairs match each fictional case to the most relevant dimension: A: 70% decline over a defined period; B: tiny fragmented range; C: few mature adults and declining; D: tiny stable population; E: modelled extinction probability.\n2. Explain why no precise category can be assigned from these short statements alone.\n3. Each student writes one additional measurement needed.\n**Support:** Underline reduction, range, size or probability. **Challenge:** Explain why uncertainty is not evidence of low risk.\n\n## Explain — Reading the Red List\nRisk categories from lower to greater assessed risk: LC, NT, VU, EN, CR, EW, EX. VU/EN/CR are formally threatened. DD and NE are not risk ranks. Assessment uses standard quantitative criteria with specified time periods and thresholds; meeting any eligible criterion can determine a classification. A category describes extinction risk, not the only determinant of conservation priority. Government laws and funding, NGO research and habitat work, and individual consumer or citizen actions can respond to evidence.",
+    "apply": "## Elaborate — Romer's tree frog: from evidence to action\nThis endemic Hong Kong frog was assessed as Endangered in 2020; AFCD's 2022–2027 action plan describes monitoring and habitat measures. Global risk and local trends must be distinguished.\n1. Groups of three represent government, NGO, resident. Read the case and allocate three hypothetical action tokens: protect breeding sites, survey populations, restore habitat, public outreach.\n2. Agree a priority and defend it with ecological evidence, feasibility and one trade-off.\n3. Independently record your own ranking and explain one change you made after hearing another stakeholder.\n**Support:** Protect ___ because ___. **Challenge:** Explain why an expensive flagship project is not always the best relative priority.\n**TOK:** How should uncertainty influence classification and action?\n**CAS:** Participate in an authorised citizen-science biodiversity survey.\n**International-mindedness:** Compare resources available to conservation agencies in richer and poorer regions.",
+    "plenary": "## Evaluate — Exit ticket\nName two IUCN evidence dimensions; explain why DD is not LC; recommend one conservation action for the frog and justify it using evidence.",
+    "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
+    "further": "Sources and further reading below. Original practice datasets are labelled hypothetical. Textbook planning: Oxford ESS Course Companion, Rutherford and Williams (2024), Topic 3.2, pp. 277–306; Topic 3.3, pp. 307–339."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 6
+    },
+    {
+      "key": "acquire",
+      "minutes": 18
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 8
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Outline",
+      "marks": 3,
+      "prompt": "Outline three evidence dimensions used in IUCN extinction-risk assessments."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Distinguish",
+      "marks": 2,
+      "prompt": "Distinguish Data Deficient from Least Concern."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Justify",
+      "marks": 3,
+      "prompt": "Justify a government or NGO conservation priority for an endemic species whose habitat is fragmented."
+    }
+  ],
+  "resources": [
+    {
+      "id": "worksheet",
+      "title": "Printable activities and assessment",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1dbuxLIm-5k9ngRTUWo04KNY6EZe_7qcW/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Print-ready student notes",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1GPsCjkeSnrLjbra_lsfSGRrRSFkVx5XI/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-doc",
+      "title": "Editable student notes",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1tLFM0EClHaK7SAh1fJeSDbOplXHxa-YcLBxNeoT4c7M/edit?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "video",
+      "title": "The IUCN Red List — Mongabay",
+      "url": "https://www.youtube.com/watch?v=mow8iVT27Sw",
+      "section": "starter",
+      "type": "video",
+      "source": "The IUCN Red List — Mongabay",
+      "licence": "Official YouTube player",
+      "approved": true
+    },
+    {
+      "id": "ladder",
+      "title": "Red List risk categories",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/iucn-risk-priorities/ladder.svg",
+      "section": "acquire",
+      "type": "image",
+      "source": "Red List risk categories",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Red List risk categories",
+      "displayWidth": 50
+    },
+    {
+      "id": "evidence",
+      "title": "Five types of assessment evidence",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/iucn-risk-priorities/evidence.svg",
+      "section": "apply",
+      "type": "image",
+      "source": "Five types of assessment evidence",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Five types of assessment evidence",
+      "displayWidth": 50
+    },
+    {
+      "id": "source-7107765918999523335",
+      "title": "IUCN Red List FAQs",
+      "url": "https://nrl.iucnredlist.org/about/faqs",
+      "section": "further",
+      "type": "reading",
+      "source": "IUCN Red List FAQs",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "source-2011204918337293991",
+      "title": "AFCD Romer’s tree frog action plan 2022–2027",
+      "url": "https://www.afcd.gov.hk/english/conservation/hkbiodiversity/speciesgroup/files/Romers_Tree_Frog_SAP_2022-2027.pdf",
+      "section": "further",
+      "type": "reading",
+      "source": "AFCD Romer’s tree frog action plan 2022–2027",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "case-photo",
+      "title": "Romer’s tree frog",
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Romer%27s_Tree_Frog_%28Liuixalus_romeri%29_%E7%9B%A7%E6%B0%8F%E5%B0%8F%E6%A8%B9%E8%9B%997.jpg",
+      "section": "apply",
+      "source": "Thomas Brown · CC BY 2.0",
+      "licence": "Thomas Brown · CC BY 2.0",
+      "alt": "Romer’s tree frog",
+      "displayWidth": 50,
+      "approved": true
+    }
+  ],
+  "approved": true
+}

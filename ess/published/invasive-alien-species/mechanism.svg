@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="572.4pt" height="229.3293pt" viewBox="0 0 572.4 229.3293" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-31T20:43:34.019398</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 229.3293 
+L 572.4 229.3293 
+L 572.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.73 111.5265 
+L 188.55 111.5265 
+Q 194.13 111.5265 194.13 106.2597 
+L 194.13 58.8585 
+Q 194.13 53.5917 188.55 53.5917 
+L 26.73 53.5917 
+Q 21.15 53.5917 21.15 58.8585 
+L 21.15 106.2597 
+Q 21.15 111.5265 26.73 111.5265 
+z
+" clip-path="url(#p7affe73add)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 199.71 111.5265 
+L 361.53 111.5265 
+Q 367.11 111.5265 367.11 106.2597 
+L 367.11 58.8585 
+Q 367.11 53.5917 361.53 53.5917 
+L 199.71 53.5917 
+Q 194.13 53.5917 194.13 58.8585 
+L 194.13 106.2597 
+Q 194.13 111.5265 199.71 111.5265 
+z
+" clip-path="url(#p7affe73add)" style="fill: #f7e9ed; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 372.69 111.5265 
+L 534.51 111.5265 
+Q 540.09 111.5265 540.09 106.2597 
+L 540.09 58.8585 
+Q 540.09 53.5917 534.51 53.5917 
+L 372.69 53.5917 
+Q 367.11 53.5917 367.11 58.8585 
+L 367.11 106.2597 
+Q 367.11 111.5265 372.69 111.5265 
+z
+" clip-path="url(#p7affe73add)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 26.73 195.7953 
+L 188.55 195.7953 
+Q 194.13 195.7953 194.13 190.5285 
+L 194.13 143.1273 
+Q 194.13 137.8605 188.55 137.8605 
+L 26.73 137.8605 
+Q 21.15 137.8605 21.15 143.1273 
+L 21.15 190.5285 
+Q 21.15 195.7953 26.73 195.7953 
+z
+" clip-path="url(#p7affe73add)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 199.71 195.7953 
+L 361.53 195.7953 
+Q 367.11 195.7953 367.11 190.5285 
+L 367.11 143.1273 
+Q 367.11 137.8605 361.53 137.8605 
+L 199.71 137.8605 
+Q 194.13 137.8605 194.13 143.1273 
+L 194.13 190.5285 
+Q 194.13 195.7953 199.71 195.7953 
+z
+" clip-path="url(#p7affe73add)" style="fill: #f7e9ed; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 372.69 195.7953 
+L 534.51 195.7953 
+Q 540.09 195.7953 540.09 190.5285 
+L 540.09 143.1273 
+Q 540.09 137.8605 534.51 137.8605 
+L 372.69 137.8605 
+Q 367.11 137.8605 367.11 143.1273 
+L 367.11 190.5285 
+Q 367.11 195.7953 372.69 195.7953 
+z
+" clip-path="url(#p7affe73add)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #702438" x="286.2" y="19.3575" transform="rotate(-0 286.2 19.3575)">Introduction, establishment and impact</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="107.64" y="85.318475" transform="rotate(-0 107.64 85.318475)">Human transport</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 195.569684 82.5591 
+Q 196.244842 82.5591 195.242949 82.5591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 190.442949 80.1591 
+L 195.242949 82.5591 
+L 190.442949 84.9591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="280.62" y="85.318475" transform="rotate(-0 280.62 85.318475)">Survival and reproduction</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 368.549684 82.5591 
+Q 369.224842 82.5591 368.222949 82.5591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 363.422949 80.1591 
+L 368.222949 82.5591 
+L 363.422949 84.9591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="453.6" y="85.318475" transform="rotate(-0 453.6 85.318475)">Spread</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="107.64" y="169.587275" transform="rotate(-0 107.64 169.587275)">Dense vine cover</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 195.569684 166.8279 
+Q 196.244842 166.8279 195.242949 166.8279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 190.442949 164.4279 
+L 195.242949 166.8279 
+L 190.442949 169.2279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="280.62" y="169.587275" transform="rotate(-0 280.62 169.587275)">Light reduced</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 368.549684 166.8279 
+Q 369.224842 166.8279 368.222949 166.8279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 363.422949 164.4279 
+L 368.222949 166.8279 
+L 363.422949 169.2279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="453.6" y="169.587275" transform="rotate(-0 453.6 169.587275)">Native plant growth falls</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p7affe73add">
+   <rect x="7.2" y="11.4573" width="558" height="210.672"/>
+  </clipPath>
+ </defs>
+</svg>

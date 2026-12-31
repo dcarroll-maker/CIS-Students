@@ -89,5 +89,40 @@
     "title": "HL 3.1.13–3.1.14 — Human selection and genetic resilience",
     "level": "HL",
     "syllabus": "Topic 3.1 – Biodiversity and evolution | HL 3.1.13–3.1.14"
+  },
+  {
+    "id": "invasive-alien-species",
+    "subject": "ess",
+    "title": "Invasive alien species: why do some introductions become invasions?",
+    "level": "SL/HL",
+    "syllabus": "Topic 3.2 – Human impact on biodiversity | SL/HL 3.2.3"
+  },
+  {
+    "id": "iucn-risk-priorities",
+    "subject": "ess",
+    "title": "Extinction risk: interpreting the IUCN Red List and deciding priorities",
+    "level": "SL/HL",
+    "syllabus": "Topic 3.2 – Human impact on biodiversity | SL/HL 3.2.4–3.2.5"
+  },
+  {
+    "id": "species-conservation-case-studies",
+    "subject": "ess",
+    "title": "Three species, three outcomes: extinction, crisis and recovery",
+    "level": "SL/HL",
+    "syllabus": "Topic 3.2 – Human impact on biodiversity | SL/HL 3.2.6"
+  },
+  {
+    "id": "tragedy-of-commons",
+    "subject": "ess",
+    "title": "The tragedy of the commons: shared resources and collective action",
+    "level": "SL/HL",
+    "syllabus": "Topic 3.2 – Human impact on biodiversity | SL/HL 3.2.7"
+  },
+  {
+    "id": "conservation-strategies",
+    "subject": "ess",
+    "title": "Why conserve biodiversity? Choosing in situ and ex situ strategies",
+    "level": "SL/HL",
+    "syllabus": "Topic 3.3 – Conservation and regeneration | SL/HL 3.3.1–3.3.3"
   }
 ]

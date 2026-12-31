@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="516.6pt" height="208.44pt" viewBox="0 0 516.6 208.44" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-31T20:43:34.242590</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 208.44 
+L 516.6 208.44 
+L 516.6 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 16.61625 117.156 
+L 76.2525 117.156 
+L 76.2525 68.646 
+L 16.61625 68.646 
+z
+" clip-path="url(#pef31507182)" style="fill: #3c7868; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 79.39125 117.156 
+L 139.0275 117.156 
+L 139.0275 68.646 
+L 79.39125 68.646 
+z
+" clip-path="url(#pef31507182)" style="fill: #3c7868; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 142.16625 117.156 
+L 201.8025 117.156 
+L 201.8025 68.646 
+L 142.16625 68.646 
+z
+" clip-path="url(#pef31507182)" style="fill: #702438; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 204.94125 117.156 
+L 264.5775 117.156 
+L 264.5775 68.646 
+L 204.94125 68.646 
+z
+" clip-path="url(#pef31507182)" style="fill: #702438; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 267.71625 117.156 
+L 327.3525 117.156 
+L 327.3525 68.646 
+L 267.71625 68.646 
+z
+" clip-path="url(#pef31507182)" style="fill: #702438; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 330.49125 117.156 
+L 390.1275 117.156 
+L 390.1275 68.646 
+L 330.49125 68.646 
+z
+" clip-path="url(#pef31507182)" style="fill: #4e4e4e; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 393.26625 117.156 
+L 452.9025 117.156 
+L 452.9025 68.646 
+L 393.26625 68.646 
+z
+" clip-path="url(#pef31507182)" style="fill: #4e4e4e; stroke: #ffffff; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="46.1205" y="92.5776" transform="rotate(-0 46.1205 92.5776)">LC</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(35.397375 136.17075)">Least</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(30.168625 145.129)">concern</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="108.8955" y="92.5776" transform="rotate(-0 108.8955 92.5776)">NT</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(99.346125 136.17075)">Near</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(86.7605 145.129)">threatened</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="171.6705" y="92.5776" transform="rotate(-0 171.6705 92.5776)">VU</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="171.6705" y="136.17075" transform="rotate(-0 171.6705 136.17075)">Vulnerable</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="234.4455" y="92.5776" transform="rotate(-0 234.4455 92.5776)">EN</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="234.4455" y="136.17075" transform="rotate(-0 234.4455 136.17075)">Endangered</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="297.2205" y="92.5776" transform="rotate(-0 297.2205 92.5776)">CR</text>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(279.75175 136.17075)">Critically</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(273.143 145.129)">endangered</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="359.9955" y="92.5776" transform="rotate(-0 359.9955 92.5776)">EW</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(346.118625 136.17075)">Extinct</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(356.34925 145.129)">in</text>
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(351.962375 154.08725)">wild</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="422.7705" y="92.5776" transform="rotate(-0 422.7705 92.5776)">EX</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 8px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="422.7705" y="136.17075" transform="rotate(-0 422.7705 136.17075)">Extinct</text>
+   </g>
+   <g id="text_15">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #702438" x="234.4455" y="46.008" transform="rotate(-0 234.4455 46.008)">Threatened categories</text>
+   </g>
+   <g id="text_16">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="233.19" y="191.538" transform="rotate(-0 233.19 191.538)">DD  Data Deficient  •  NE  Not Evaluated  — not assessed risk ranks</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pef31507182">
+   <rect x="7.2" y="7.2" width="502.2" height="194.04"/>
+  </clipPath>
+ </defs>
+</svg>

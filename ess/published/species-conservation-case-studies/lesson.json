@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "species-conservation-case-studies",
+  "subject": "ess",
+  "title": "Three species, three outcomes: extinction, crisis and recovery",
+  "level": "SL/HL",
+  "syllabus": "Topic 3.2 – Human impact on biodiversity | SL/HL 3.2.6",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to compare drivers, ecological and social consequences, and conservation responses for three species with contrasting outcomes.\n\n**SL syllabus (also shared with HL):** 3.2.6 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Compare factors leading to extinction or endangerment.\n- Explain ecological and social impacts of species loss.\n- Evaluate why conservation effectiveness differs among cases.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
+    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Extinction | Death of the last individual of a species. |\n| Bycatch | Unintended capture in fishing gear. |\n| Reintroduction | Return of organisms to part of their former natural range. |\n| Habitat restoration | Actions to recover ecological habitat quality. |\n| Mature individuals | Individuals capable of reproduction in an assessment. |",
+    "starter": "## Engage — One species gone, one at risk, one recovering\n1. Retrieve EX, CR and VU; match each to a possible outcome.\n2. Watch the vaquita clip as a historical stimulus (2016); the case sheet provides later dated evidence.\n3. Close devices. Predict why recovery is possible for some species but not others.",
+    "acquire": "## Explore — Expert jigsaw on paper\n1. Form groups of three. Each member becomes expert on one case in the activity pack: passenger pigeon, vaquita or Iberian lynx.\n2. Annotate driver, population evidence, ecological impact, social impact, conservation response and remaining limitation.\n3. Re-form mixed groups. Each expert teaches their case; every student fills their matrix, not just their own row.\n**Support:** Use headings as sentence starters. **Core:** Complete all three rows. **Challenge:** Distinguish documented outcomes from plausible ecosystem effects.\n\n## Explain — Why outcomes differ\nPassenger pigeon: severe commercial hunting and forest loss; final individual died in 1914. Late captive rescue failed. Forest processes formerly influenced by vast flocks were lost; human communities lost a harvested resource.\nVaquita: gillnet bycatch in Mexico's northern Gulf of California. IWC reports around ten animals observed in surveys between 2019 and 2023; not an exact census. Restrictions and alternative gear must be enforced while addressing fishing livelihoods. Loss could alter food-web interactions, though the magnitude is uncertain.\nIberian lynx: habitat loss, rabbit prey decline and human-related mortality. IUCN reported 62 mature individuals in 2001 and 648 in 2022, and improved category from EN to VU in 2024. Habitat and rabbit recovery, captive breeding, reintroduction and mortality reduction contributed.",
+    "apply": "## Elaborate — Evidence and priorities\n1. Calculate the lynx mature-population increase and percentage increase.\n2. Compare a response that came too late, a response facing enforcement problems, and a multicomponent recovery.\n3. Independently write CER: which transferable lesson should Hong Kong conservation managers use? Connect to habitat restoration or monitoring, without claiming the same species lives locally.\n**Support:** (648 − 62) / 62 × 100. **Challenge:** Explain why a category change does not prove a single intervention caused recovery.\n**TOK:** What evidence is sufficient to attribute recovery to a policy?\n**CAS:** Create a fact-checked species awareness poster for a local conservation group.\n**International-mindedness:** Compare costs to fishers, land managers and conservation organisations.",
+    "plenary": "## Evaluate — Exit ticket\nFor each of three named species, state one driver and one response or outcome; explain one ecological and one social consequence across the cases.",
+    "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
+    "further": "Sources and further reading below. Original practice datasets are labelled hypothetical. Textbook planning: Oxford ESS Course Companion, Rutherford and Williams (2024), Topic 3.2, pp. 277–306; Topic 3.3, pp. 307–339."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 6
+    },
+    {
+      "key": "acquire",
+      "minutes": 18
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 8
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Calculate the percentage increase in mature Iberian lynx from 62 (2001) to 648 (2022). Show working."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Compare",
+      "marks": 4,
+      "prompt": "Compare the drivers and conservation outcomes of the passenger pigeon and vaquita."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 3,
+      "prompt": "Explain one ecological and one social consequence of species decline using a named example."
+    }
+  ],
+  "resources": [
+    {
+      "id": "worksheet",
+      "title": "Printable activities and assessment",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1Te_pC129mO8tHuwxa8dlm1DNARr_JGQN/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Print-ready student notes",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1hjtdwZuAFtWJxkN1LzkdDesWIzIYMQfu/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-doc",
+      "title": "Editable student notes",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1fJJYEaWZN0aURvdPpIWHdqQQFRzN6nVd2LOfdTYCH1A/edit?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "video",
+      "title": "Vaquita — Porpoise Conservation Society (historical stimulus)",
+      "url": "https://www.youtube.com/watch?v=Va__it5_lVg",
+      "section": "starter",
+      "type": "video",
+      "source": "Vaquita — Porpoise Conservation Society (historical stimulus)",
+      "licence": "Official YouTube player",
+      "approved": true
+    },
+    {
+      "id": "lynx",
+      "title": "Iberian lynx mature population",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/species-conservation-case-studies/lynx.svg",
+      "section": "acquire",
+      "type": "image",
+      "source": "Iberian lynx mature population",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Iberian lynx mature population",
+      "displayWidth": 50
+    },
+    {
+      "id": "outcomes",
+      "title": "Three contrasting outcomes",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/species-conservation-case-studies/outcomes.svg",
+      "section": "apply",
+      "type": "image",
+      "source": "Three contrasting outcomes",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Three contrasting outcomes",
+      "displayWidth": 50
+    },
+    {
+      "id": "source-7405527309139059901",
+      "title": "Smithsonian passenger pigeon",
+      "url": "https://www.si.edu/collections/snapshot/last-passenger-pigeon",
+      "section": "further",
+      "type": "reading",
+      "source": "Smithsonian passenger pigeon",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "source-705944325298500817",
+      "title": "IWC vaquita status",
+      "url": "https://iwc.int/about-whales/intro-to-population-status/status-of-whales-graphics/summary-vaquita",
+      "section": "further",
+      "type": "reading",
+      "source": "IWC vaquita status",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "source-485119960621407992",
+      "title": "IUCN Iberian lynx 2024",
+      "url": "https://iucn.org/press-release/202406/iberian-lynx-rebounding-thanks-conservation-action-iucn-red-list",
+      "section": "further",
+      "type": "reading",
+      "source": "IUCN Iberian lynx 2024",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "case-photo",
+      "title": "Martha, last passenger pigeon (mounted specimen)",
+      "type": "image",
+      "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Martha.jpg",
+      "section": "apply",
+      "source": "Public domain",
+      "licence": "Public domain",
+      "alt": "Martha, last passenger pigeon (mounted specimen)",
+      "displayWidth": 50,
+      "approved": true
+    }
+  ],
+  "approved": true
+}
