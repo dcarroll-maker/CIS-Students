@@ -1,0 +1,228 @@
+{
+  "schema": 1,
+  "id": "evolution-natural-selection",
+  "subject": "ess",
+  "title": "3.1.3–3.1.5 — How does natural selection change populations?",
+  "level": "SL/HL",
+  "syllabus": "Topic 3.1 – Biodiversity and evolution | SL/HL 3.1.3–3.1.5",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to explain how natural selection changes inherited characteristics across generations and use real data to evaluate evidence for evolutionary change.\n\n**IB syllabus (shared SL and HL, first assessment 2026):** 3.1.3 — biodiversity arises through evolutionary processes; 3.1.4 — natural selection drives evolutionary change; 3.1.5 — variation, overproduction, competition, differential survival and reproduction.\n\n**Key concepts:** Systems, change, perspectives and sustainability. Connect inherited diversity and resilience from the previous lesson to the capacity of populations to evolve.\n\n## Inquiry questions\n- Distinguish evolution from changes within an individual’s lifetime.\n- Explain how variation, competition and differential reproduction alter a population over generations.\n- Analyse evidence of selection and evaluate a limitation of that evidence.\n\n**ATL:** Thinking — construct a causal explanation and interpret data; social — discuss predictions, challenge misconceptions and verify individual understanding.\n\n**Materials:** Notebook or device, calculator, projected lesson. No separate worksheet is needed.",
+    "notes": "## Five essential terms\n\n| Term | Meaning |\n| --- | --- |\n| Evolution | Cumulative change in inherited characteristics of a population across generations. |\n| Natural selection | Differential survival and reproduction of individuals with heritable traits under particular environmental conditions. |\n| Variation | Differences in characteristics among individuals of the same population. |\n| Selection pressure | Environmental factor that affects survival or reproduction differently depending on traits. |\n| Adaptation | A heritable characteristic that increases relative reproductive success in a particular environment. |\n\n**Remember:** Individuals do not evolve during their lifetimes. Selection acts on existing variation; populations evolve when heritable characteristics change across generations. Fitness means relative reproductive success, not simply size, strength or lifespan.\n\n**Textbook connection:** Oxford ESS Course Companion, Rutherford and Williams (2024), printed pp. 258–259; IB ESS subject guide, printed p. 55. Speciation and details of mutation/recombination will be addressed separately.",
+    "starter": "## Engage · 0–6 min — A drought on an island\n\nThe medium ground finch lives in the Galápagos Islands. Daphne Major is a small volcanic island where Peter and Rosemary Grant studied finch populations. These photographs show the species and island, not measured individuals from the 1977 field study.\n\n1. Look at the finch's beak. Predict how beak structure might affect access to different kinds of seeds (1 min).\n2. In pairs, imagine that a drought reduces small, soft seeds and large, hard seeds remain. Predict which existing finch traits may provide an advantage (2 min).\n3. Recall the previous lesson: explain why variation within a species is important when conditions change. Answer Check 1 independently; revise your explanation if needed (3 min).\n\n**Support:** “Some finches already have ___. During a drought, birds with ___ may be better able to ___.”\n\n**Challenge:** Could the same beak trait be disadvantageous in a different environment? Justify your prediction.\n\n:::answer Check the retrieval response\nInherited variation means individuals can differ in their responses to a disturbance. Beaks that are better at accessing scarce food could increase survival, but whether a trait is advantageous depends on available resources. A drought does not deliberately cause individuals to develop the traits they need.\n:::",
+    "acquire": "## Explore · 6–15 min — What changes in a population?\n\nUse the simplified teaching population below. There are 40 finches of one species: 20 have shallower beaks and 20 have deeper beaks. The drought reduces the amount of available food. All figures in this model are invented for learning, not field observations.\n\n| Stage | Shallower beaks | Deeper beaks | Total |\n| --- | --- | --- | --- |\n| Before drought | 20 | 20 | 40 |\n| Survive drought | 5 | 15 | 20 |\n| Next generation (model) | 10 | 30 | 40 |\n\nModel assumptions: each survivor contributes two surviving offspring to the next generation; offspring are assigned the same beak category as their parent. Real inheritance and reproductive success are more complex. The model omits immigration, new variation and chance.\n\n1. Individually calculate the survival percentage of each beak category (2 min).\n2. In pairs, calculate the percentage of deeper-beaked birds before drought, among survivors and in the modelled next generation. Each student records the three values (3 min).\n3. Compare your numbers with the original model diagram. Explain why the frequency can change even though no bird changes its own beak. Complete Check 2 (4 min).\n\n**Support:** Survival percentage = number surviving ÷ number initially present × 100. Percentage of deeper beaks = deeper-beaked individuals ÷ total individuals × 100.\n\n**Challenge:** Suggest why the actual next generation might not match the modelled 75%, even if deeper-beaked birds survived more often.\n\n:::answer Reveal model calculations\nShallower beak survival = 5 ÷ 20 × 100 = 25%. Deeper beak survival = 15 ÷ 20 × 100 = 75%. Deeper-beaked frequency: 20/40 = 50% before, 15/20 = 75% among survivors, 30/40 = 75% in the modelled offspring generation. The proportional representation changes because individuals survive and reproduce at different rates; no individual changes beak category.\n:::\n\n## Explain · 15–24 min — The mechanism of natural selection\n\nNatural selection operates when inherited variation affects reproductive success in a given environment. Overproduction means more offspring may be produced than limited resources can support. Competition occurs for resources such as food, light, water and territory.\n\n1. In pairs, Partner A traces variation → overproduction → competition in the systems diagram. Partner B traces differential survival/reproduction → inheritance → changed trait frequencies (3 min).\n2. Swap explanations. Independently write one six-step causal chain, using the finches as an example (3 min).\n3. Answer Check 3 and correct any claim that individuals evolve, a new trait appears because it is needed, or survival alone is sufficient (3 min).\n\n**Support:** “Individuals vary in ___. More offspring are born than ___. During ___ they compete for ___. Birds with ___ are more likely to survive and reproduce. Their offspring may inherit ___. Over generations, ___ becomes more common.”\n\n**Challenge:** Explain how selection can change direction if wet conditions restore abundant small seeds, and why evolution is not inevitably progress toward a perfect organism.\n\n:::answer Reveal the causal chain\nInherited differences already exist → more offspring are produced than resources can support → competition for limited food → deeper-beaked birds may feed more successfully and produce relatively more offspring → offspring tend to inherit relevant traits → deeper beaks become more frequent in succeeding generations. Natural selection is context-dependent, not a goal-directed process. Across long timescales, evolutionary processes can produce differences among populations and contribute to biodiversity; the next lesson examines how new species form.\n:::",
+    "apply": "## Elaborate · 24–39 min — Does the evidence support the model?\n\n### Case A — Darwin’s finches, Daphne Major, Galápagos (24–33 min)\n\nA severe drought in 1977 reduced the amount of available seed food. In the Grants' research, small and soft seeds became rarer. Their work found that surviving deeper-beaked medium ground finches could use the remaining harder seeds more effectively, and later offspring resembled their parents. One published synthesis of the study reports rounded average beak depths of 9.2 mm before the drought and 9.7 mm after it.\n\n| Observation | Mean beak depth |\n| --- | --- |\n| Before drought | 9.2 mm |\n| After drought | 9.7 mm |\n\nThe chart uses rounded means reported in the study synthesis. It does not show the distribution, sample sizes or confidence intervals. The separate Grant research account illustrates inherited differences in the 1978 offspring; this provides evidence beyond the before-and-after means alone.\n\n1. In groups of three, assign roles: data reader, explanation builder, sceptic. Calculate the absolute difference and percentage increase in average beak depth (3 min).\n2. Create a CER response to “How did natural selection change beak depth?” State a claim, use both measured means, explain the selection mechanism, then explicitly link back to the question (3 min).\n3. Suggest one additional piece of evidence needed to establish that the observed change is evolutionary rather than a change in which individuals happened to be sampled. Each student writes their own response and completes Check 4 (3 min).\n\n**Support:** Percentage increase = (after − before) ÷ before × 100. “The mean increased from ___ to ___; because ___, individuals with ___ were more likely to reproduce, so ___.”\n\n**Challenge:** Why do the two means alone not demonstrate heritability or exclude migration, chance or sampling bias? What evidence would strengthen the conclusion?\n\n### Case B — Hong Kong and antimicrobial resistance (33–39 min)\n\nThe Hong Kong Centre for Health Protection's 2024 Hospital Authority surveillance report (released January 2026) found that non-susceptibility of E. coli blood isolates to ertapenem increased significantly in both community- and hospital-onset cases from 2016 to 2024, while non-susceptibility to cefepime decreased significantly in both groups. These are observed trends, not evidence that every bacterial population is changing in the same way.\n\nIn a conceptual bacterial population, some cells already carry inherited traits that confer resistance to a particular antibiotic. When exposed, susceptible cells may die or stop reproducing, while resistant cells can contribute disproportionately to subsequent generations. Resistance traits can also spread through genetic exchange. The selective environment and transmission both matter.\n\n1. In pairs, map the same selection mechanism from finches onto bacteria (2 min).\n2. Explain why resistance may increase after exposure without the antibiotic intentionally producing the needed trait. Propose a reason why surveillance trends might differ among antibiotics (2 min).\n3. Complete Check 5, then suggest why monitoring resistance across people, animals and the environment can support sustainable public-health decisions (2 min).\n\n**Support:** “Initial variation → selective pressure → differential reproduction → change in trait frequency.”\n\n**Challenge:** Distinguish a selection explanation from the possibility of transmission of already-resistant strains. Why would different patterns of exposure and infection control complicate conclusions from surveillance data?\n\n**TOK:** How can observations that are consistent with a theory be distinguished from evidence that excludes competing explanations?\n\n**International-mindedness:** Compare ecological field research in Ecuador with Hong Kong public-health surveillance; both require reliable, comparable evidence across time and cooperation across communities.",
+    "plenary": "## Evaluate · 47–50 min — Exit ticket\n\nIndividually write three answers. Then share one with your partner and improve it.\n\n1. Distinguish evolution from a change that occurs during an individual’s lifetime.\n2. Explain the mechanism of natural selection in four or more linked steps, including inherited variation and reproduction.\n3. Identify one piece of evidence supporting finch evolution and one limitation of using only the two mean values.\n\n**Success check:** I can explain a change in the population, identify why the selective advantage depends on the environment, and separate real evidence from the simplified model.\n\n**CAS:** With school approval, create an evidence-based biodiversity or One Health infographic explaining why inherited variation matters during environmental change, using verified sources and avoiding medical advice.",
+    "homework": "## Apply your learning\n\nConstruct a labelled population model for a plant exposed to increasing drought. Show existing heritable variation, competition, different reproductive success and changes in trait frequency across generations.\n\n**Optional challenge:** Explain how a change in environmental conditions could reverse the direction of selection. Link your explanation back to the question of how natural selection contributes to biodiversity.",
+    "further": "## Further learning and sources\n\nThe population table and selection diagrams are original hypothetical classroom models, not observations. Finch means are rounded published values from a synthesis of the Grant field study. The field research and the Hong Kong surveillance report are separate sources of real evidence.\n\nRead Oxford ESS Course Companion (2024), p. 258 for natural selection, and the current IB guide, p. 55 for syllabus scope."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 6
+    },
+    {
+      "key": "acquire",
+      "minutes": 18
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 8
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "command": "Define",
+      "marks": 2,
+      "prompt": "Define evolution.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Using the rounded Daphne Major mean beak depth data, calculate the percentage increase from before to after the drought. Show your working.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 2",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how a drought could lead to evolutionary change in a population of medium ground finches through natural selection. Include variation, overproduction or competition, differential survival and reproduction, and inheritance.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Suggest",
+      "marks": 1,
+      "prompt": "Suggest one additional piece of evidence that would strengthen the claim that the observed beak depth change was evolutionary.",
+      "level": "SL/HL"
+    }
+  ],
+  "resources": [
+    {
+      "id": "finch",
+      "title": "Medium ground finch — Judy Gallagher",
+      "type": "image",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Medium_Ground_Finch.jpeg/960px-Medium_Ground_Finch.jpeg",
+      "section": "starter",
+      "source": "Judy Gallagher, Wikimedia Commons, 2021; unmodified preview",
+      "licence": "CC BY 2.0",
+      "approved": true,
+      "alt": "Geospiza fortis resting on a branch with visible beak",
+      "displayWidth": 100,
+      "afterBlock": 2
+    },
+    {
+      "id": "island",
+      "title": "Daphne Major — Sam L.",
+      "type": "image",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Daphne_Major_-_L.jpg/960px-Daphne_Major_-_L.jpg",
+      "section": "starter",
+      "source": "Sam L., Wikimedia Commons, 2015; unmodified preview",
+      "licence": "CC BY-SA 2.0",
+      "approved": true,
+      "alt": "Aerial photograph of small volcanic Daphne Major island in the Galápagos",
+      "displayWidth": 100,
+      "afterBlock": 2
+    },
+    {
+      "id": "model",
+      "title": "One population, two beak categories — hypothetical counts",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/evolution-natural-selection/population-model.svg",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram; model values, not field observations",
+      "licence": "Original teaching resource",
+      "approved": true,
+      "alt": "Initially 20 shallow and 20 deep, surviving 5 shallow 15 deep, modelled offspring 10 shallow 30 deep",
+      "displayWidth": 100,
+      "afterBlock": 4
+    },
+    {
+      "id": "mechanism",
+      "title": "Natural selection: population change over generations",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/evolution-natural-selection/selection-mechanism.svg",
+      "section": "acquire",
+      "source": "Original CIS systems diagram",
+      "licence": "Original teaching resource",
+      "approved": true,
+      "alt": "Inherited variation, overproduction, resource competition, differential reproductive success, inheritance and changed trait frequency",
+      "displayWidth": 100,
+      "afterBlock": 10
+    },
+    {
+      "id": "graph",
+      "title": "Mean beak depth before and after the drought",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/evolution-natural-selection/finch-evidence.svg",
+      "section": "apply",
+      "source": "Grant (1986), as summarised in Evolution, Chapter 8 (p. 222), rounded mean values",
+      "licence": "Original chart of published figures",
+      "approved": true,
+      "alt": "Paired plotted means 9.2 mm before 1977 drought and 9.7 mm after, difference 0.5 mm",
+      "displayWidth": 100,
+      "afterBlock": 4
+    },
+    {
+      "id": "guide",
+      "title": "Current IB ESS subject guide (first assessment 2026)",
+      "type": "reading",
+      "url": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf#page=61",
+      "section": "further",
+      "source": "IB, printed p. 55",
+      "licence": "Official guide link",
+      "approved": true
+    },
+    {
+      "id": "synthesis",
+      "title": "Published synthesis of the finch evidence (Chapter 8, p. 222)",
+      "type": "reading",
+      "url": "https://ncse.ngo/files/pub/evolution/excerpt--evolution.pdf#page=5",
+      "section": "further",
+      "source": "Evolution chapter excerpt, Grant (1986) data summary",
+      "licence": "Reading source link",
+      "approved": true
+    },
+    {
+      "id": "grant",
+      "title": "Grant & Grant — evolution of Darwin’s finches",
+      "type": "reading",
+      "url": "https://www.wiko-berlin.de/fileadmin/Dateien_Redakteure/pdf/EML/EML_2004_Grant_web.pdf#page=7",
+      "section": "further",
+      "source": "Grant & Grant, Figure 3; parental/offspring beak depth and subsequent changes",
+      "licence": "Research source link",
+      "approved": true
+    },
+    {
+      "id": "study",
+      "title": "Grant & Grant (1980): Finch numbers, foraging and food supply",
+      "type": "reading",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28310626/",
+      "section": "further",
+      "source": "Oecologia 46, 55–62",
+      "licence": "Research source link",
+      "approved": true
+    },
+    {
+      "id": "hk",
+      "title": "Hong Kong antimicrobial resistance surveillance, 2016–2024",
+      "type": "reading",
+      "url": "https://www.chp.gov.hk/en/static/109746.html",
+      "section": "further",
+      "source": "Centre for Health Protection, 2024 Hospital Authority data, January 2026 release",
+      "licence": "Government source link",
+      "approved": true
+    },
+    {
+      "id": "finchcredit",
+      "title": "Finch photograph source and licence",
+      "type": "reading",
+      "url": "https://commons.wikimedia.org/wiki/File:Medium_Ground_Finch.jpeg",
+      "section": "further",
+      "source": "Judy Gallagher, Wikimedia Commons",
+      "licence": "CC BY 2.0",
+      "approved": true
+    },
+    {
+      "id": "islandcredit",
+      "title": "Daphne Major photograph source and licence",
+      "type": "reading",
+      "url": "https://commons.wikimedia.org/wiki/File:Daphne_Major_-_L.jpg",
+      "section": "further",
+      "source": "Sam L., Wikimedia Commons",
+      "licence": "CC BY-SA 2.0",
+      "approved": true
+    },
+    {
+      "id": "ccby",
+      "title": "CC BY 2.0 licence",
+      "type": "reading",
+      "url": "https://creativecommons.org/licenses/by/2.0/",
+      "section": "further",
+      "source": "Creative Commons",
+      "licence": "Licence",
+      "approved": true
+    },
+    {
+      "id": "ccbysa",
+      "title": "CC BY-SA 2.0 licence",
+      "type": "reading",
+      "url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "section": "further",
+      "source": "Creative Commons",
+      "licence": "Licence",
+      "approved": true
+    }
+  ],
+  "approved": true
+}
