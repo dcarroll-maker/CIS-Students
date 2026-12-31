@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="572.4pt" height="229.3293pt" viewBox="0 0 572.4 229.3293" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-31T20:27:31.201262</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 229.3293 
+L 572.4 229.3293 
+L 572.4 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 26.73 108.36642 
+L 177.39 108.36642 
+Q 179.622 108.36642 179.622 106.2597 
+L 179.622 58.8585 
+Q 179.622 56.75178 177.39 56.75178 
+L 26.73 56.75178 
+Q 24.498 56.75178 24.498 58.8585 
+L 24.498 106.2597 
+Q 24.498 108.36642 26.73 108.36642 
+z
+" clip-path="url(#p669217f637)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 199.71 108.36642 
+L 350.37 108.36642 
+Q 352.602 108.36642 352.602 106.2597 
+L 352.602 58.8585 
+Q 352.602 56.75178 350.37 56.75178 
+L 199.71 56.75178 
+Q 197.478 56.75178 197.478 58.8585 
+L 197.478 106.2597 
+Q 197.478 108.36642 199.71 108.36642 
+z
+" clip-path="url(#p669217f637)" style="fill: #f7e9ed; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 372.69 108.36642 
+L 523.35 108.36642 
+Q 525.582 108.36642 525.582 106.2597 
+L 525.582 58.8585 
+Q 525.582 56.75178 523.35 56.75178 
+L 372.69 56.75178 
+Q 370.458 56.75178 370.458 58.8585 
+L 370.458 106.2597 
+Q 370.458 108.36642 372.69 108.36642 
+z
+" clip-path="url(#p669217f637)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 26.73 192.63522 
+L 177.39 192.63522 
+Q 179.622 192.63522 179.622 190.5285 
+L 179.622 143.1273 
+Q 179.622 141.02058 177.39 141.02058 
+L 26.73 141.02058 
+Q 24.498 141.02058 24.498 143.1273 
+L 24.498 190.5285 
+Q 24.498 192.63522 26.73 192.63522 
+z
+" clip-path="url(#p669217f637)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 199.71 192.63522 
+L 350.37 192.63522 
+Q 352.602 192.63522 352.602 190.5285 
+L 352.602 143.1273 
+Q 352.602 141.02058 350.37 141.02058 
+L 199.71 141.02058 
+Q 197.478 141.02058 197.478 143.1273 
+L 197.478 190.5285 
+Q 197.478 192.63522 199.71 192.63522 
+z
+" clip-path="url(#p669217f637)" style="fill: #f7e9ed; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 372.69 192.63522 
+L 523.35 192.63522 
+Q 525.582 192.63522 525.582 190.5285 
+L 525.582 143.1273 
+Q 525.582 141.02058 523.35 141.02058 
+L 372.69 141.02058 
+Q 370.458 141.02058 370.458 143.1273 
+L 370.458 190.5285 
+Q 370.458 192.63522 372.69 192.63522 
+z
+" clip-path="url(#p669217f637)" style="fill: #ebf3ee; stroke: #3c7868; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #702438" x="286.2" y="19.3575" transform="rotate(-0 286.2 19.3575)">Mutation creates alleles; recombination reshuffles them</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(39.238828 79.435616)">Parental chromosomes</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(78.817344 91.753209)">AB  /  ab</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 184.413226 82.5591 
+Q 189.66662 82.5591 193.242964 82.5591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 188.442964 80.1591 
+L 193.242964 82.5591 
+L 188.442964 84.9591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(237.4475 79.435616)">Crossing over</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(216.122109 91.753209)">segments exchanged</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 357.393226 82.5591 
+Q 362.64662 82.5591 366.222964 82.5591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 361.422964 80.1591 
+L 366.222964 82.5591 
+L 361.422964 84.9591 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(408.932188 79.435616)">Recombinants</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(424.777344 91.753209)">Ab  /  aB</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="102.06" y="169.863212" transform="rotate(-0 102.06 169.863212)">Existing allele b</text>
+   </g>
+   <g id="patch_10">
+    <path d="M 184.413226 166.8279 
+Q 189.66662 166.8279 193.242964 166.8279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 188.442964 164.4279 
+L 193.242964 166.8279 
+L 188.442964 169.2279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(234.675156 163.704416)">DNA sequence</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(251.933125 176.022009)">changes</text>
+   </g>
+   <g id="patch_11">
+    <path d="M 357.393226 166.8279 
+Q 362.64662 166.8279 366.222964 166.8279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+    <path d="M 361.422964 164.4279 
+L 366.222964 166.8279 
+L 361.422964 169.2279 
+" style="fill: none; stroke: #702438; stroke-width: 1.5; stroke-linecap: round"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="448.02" y="169.863212" transform="rotate(-0 448.02 169.863212)">New allele b*</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p669217f637">
+   <rect x="7.2" y="11.4573" width="558" height="210.672"/>
+  </clipPath>
+ </defs>
+</svg>
