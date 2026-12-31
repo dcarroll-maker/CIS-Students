@@ -672,7 +672,7 @@ classroomUI=EEClassroom.mount({$,el,button,card,link,save,download,subject,name,
 masterUI=EEMaster.mount({$,el,button,card,link,save,download,subject,name,state:()=>state});
 journeyUI=EEJourney.mount({$,el,button,card,save,subject,state:()=>state});
 studioUI=EEStudio.mount({$,el,button,card,save,subject,state:()=>state});
-mentorUI=EEMentor.mount({$,el,button,card,save,subject,state:()=>state});
+mentorUI=EEMentor.mount({$,el,button,card,save,download,subject,state:()=>state,refreshLiterature:()=>connectedUI.refresh()});
 loadUI();
 journeyUI.startNavigation();
 })();
