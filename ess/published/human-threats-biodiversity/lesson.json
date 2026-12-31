@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "id": "human-threats-biodiversity",
+  "subject": "ess",
+  "title": "3.2.1–3.2.2 — How do human pressures combine to reduce biodiversity?",
+  "level": "SL/HL",
+  "syllabus": "Topic 3.2 – Human impact on biodiversity | SL/HL 3.2.1–3.2.2",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to distinguish direct and indirect threats, explain interacting pressures, and propose a fair investigation of human impact.\n\n**Syllabus:** Topic 3.2 – Human impact on biodiversity | SL/HL 3.2.1–3.2.2 (IB first assessment 2026).\n\n**Key concepts:** Systems, resilience, sustainability, change.\n\n**Inquiry questions:**\n- Distinguish direct and indirect threats in the IB framing.\n- Explain how multiple threats amplify each other.\n- Evaluate a transect investigation of human pressure.\n\n**ATL:** Thinking — interpret evidence and justify conclusions; Social — compare reasoning with a partner.\n\n**Materials:** Printed activity pack, pen, calculator where needed, mini-whiteboard. Project the introductory video, then close student devices.",
+    "notes": "## Five key terms\n\n| Term | Meaning |\n| --- | --- |\n| Direct threat | Removal or exploitation of organisms, e.g. poaching, overharvesting. |\n| Indirect threat | Pressure that alters the habitat or conditions, e.g. pollution, habitat loss, climate change. |\n| Fragmentation | Breaking continuous habitat into smaller, separated patches. |\n| Synergy | Combined pressures produce a stronger effect than either alone, potentially more than additive. |\n| Transect | A line or belt along which samples are taken systematically or randomly within intervals. |",
+    "starter": "## Engage — Identify the threat\n1. Predict two ways people can reduce biodiversity. Name the affected organism and mechanism.\n2. Watch the WWF opening clip; classify examples as direct removal or indirect changes to conditions using the IB definitions.\n3. Close devices. In pairs, sort the six pressure cards on Activity A. Explain a disputed card.\n**Support:** Ask whether organisms are removed directly or their conditions change. **Challenge:** Compare IB usage with IPBES, which calls land use, climate, pollution, exploitation and invasives direct drivers of nature change.",
+    "acquire": "## Explore — Map interacting pressures\n1. On paper classify overharvesting, poaching and illegal pet trade as direct threats; habitat loss, pollution, climate change and invasive alien species as indirect threats in the IB syllabus framing.\n2. Build a systems diagram: habitat fragmentation → smaller isolated populations → lower genetic variation/recolonisation → reduced resilience; warming → thermal stress → reduced survival. Add an arrow to show why the combined effects may be worse.\n3. In pairs, use the pressure cards to identify a stakeholder benefit and ecological cost for two examples.\n\n## Explain — Why a combined effect can be amplified\nUse the conceptual graph (hypothetical resilience score): control 100, warming only 80, habitat loss only 75, both 40. An additive expectation would be 55; the illustration has a larger combined loss. Real interactions can be additive, synergistic or antagonistic; evidence is needed.\n1. Calculate the score expected if losses simply add, then calculate the extra loss in the combined treatment.\n2. Explain why low resilience can make another pressure more damaging.\n:::answer Reveal the model\nLosses 20+25=45; additive predicted score 55. Combined score 40 is 15 lower. Model only: smaller isolated populations may have fewer refuges or less adaptive capacity and therefore be more vulnerable to warming.\n:::",
+    "apply": "## Elaborate — Hong Kong Chinese white dolphins and designing an investigation\nAFCD’s 2023–24 marine mammal monitoring report estimates 34 Chinese white dolphins in the four main occurrence survey areas in 2023, compared with 47 in 2017, 32 in 2018, 52 in 2019, 37 in 2020, 40 in 2021 and 34 in 2022. These are abundance estimates within Hong Kong survey areas, not total global population or total sightings. Habitat use was concentrated west and southwest of Lantau; occurrence in North Lantau declined over the preceding decade. Potential pressures include coastal development, vessel disturbance and changes to prey; the estimates alone do not quantify their causes.\n1. Annotate the graph, calculate the change from 2017 to 2023, and explain why it is not a continuous decline.\n2. In groups, propose one pathway from habitat loss and vessel disturbance to reduced survival/reproduction. Identify a stakeholder and one monitoring indicator; distinguish a plausible mechanism from demonstrated causality.\n3. On Activity B, design replicated belt-transects perpendicular to a path edge. At 0, 5, 10 and 15 m, use identical quadrats to count each plant species. Identify independent variable (distance), dependent variable (species richness or D), two controls and a limitation. Alternative: before/after monitoring with matched comparison sites.\n**Support:** Use the provided transect template. **Challenge:** Explain a confounder such as light, soil or slope; suggest a control/comparison.\n**International-mindedness:** IPBES identifies land-use change, exploitation, climate change, pollution and invasive species as proximate drivers globally; meanings of “direct” differ from IB's teaching distinction.\n**TOK:** When does a correlation become credible evidence of a causal mechanism?",
+    "plenary": "## Evaluate — Exit ticket\n1. Give one direct and one indirect threat and distinguish them.\n2. Explain a two-pressure interaction that can reduce resilience.\n3. Explain one feature that improves a transect's reliability.\n**CAS:** With school approval, survey vegetation at different distances from a campus path and present a low-impact stewardship proposal.",
+    "homework": "Explain the key conclusion to someone who has not studied ESS. Identify a limitation in the evidence.",
+    "further": "Verified reading and source links are listed below. Original practice datasets are labelled as hypothetical."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 6
+    },
+    {
+      "key": "acquire",
+      "minutes": 18
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 8
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "command": "Distinguish",
+      "marks": 2,
+      "prompt": "Distinguish direct and indirect threats using one example of each.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Calculate the change in estimated dolphin abundance between 2017 (47) and 2023 (34), in individuals and percent.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 2",
+      "command": "Explain",
+      "marks": 3,
+      "prompt": "Explain how habitat fragmentation and warming may combine to reduce resilience.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 2",
+      "command": "Suggest",
+      "marks": 2,
+      "prompt": "Suggest two ways to improve a transect investigation of a path’s effect on plant diversity.",
+      "level": "SL/HL"
+    }
+  ],
+  "resources": [
+    {
+      "id": "worksheet",
+      "title": "Printable activities and assessment",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1VDA7931INTf9ncBdWxWA_47w4L1r1E9k/view",
+      "section": "background",
+      "source": "CIS original resource",
+      "licence": "Student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Print-ready student notes",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1S6q79H0a-UOafhLmVHvL8ZMYJAe06BFq/view",
+      "section": "background",
+      "source": "CIS original resource",
+      "licence": "Student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-doc",
+      "title": "Editable student notes",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1sJgbszopJG2F9CrZfzp9SUJ-VK1BOjLEdLeSN1WbNAM/edit",
+      "section": "background",
+      "source": "CIS original resource",
+      "licence": "Student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "video",
+      "title": "Untangled: Biodiversity loss — WWF International",
+      "url": "https://www.youtube.com/watch?v=lcNh_ZS3u-k",
+      "section": "starter",
+      "type": "video",
+      "source": "WWF International, 2022; use introductory excerpt; figures are dated to publication",
+      "licence": "Original teaching resource",
+      "approved": true
+    },
+    {
+      "id": "pressure",
+      "title": "Hypothetical interacting pressures",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/human-threats-biodiversity/pressure.svg",
+      "section": "acquire",
+      "type": "graph",
+      "source": "Original CIS learning resource",
+      "licence": "Original teaching resource",
+      "approved": true,
+      "alt": "Resilience score control 100, warming 80, loss 75, combined 40",
+      "displayWidth": 100,
+      "afterBlock": 6
+    },
+    {
+      "id": "dolphin",
+      "title": "Hong Kong dolphin abundance estimates 2017–2023",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/human-threats-biodiversity/dolphin.svg",
+      "section": "apply",
+      "type": "graph",
+      "source": "Original CIS learning resource",
+      "licence": "Original teaching resource",
+      "approved": true,
+      "alt": "Annual estimates 47,32,52,37,40,34,34",
+      "displayWidth": 100,
+      "afterBlock": 2
+    },
+    {
+      "id": "transect",
+      "title": "Replicated transect plan",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/human-threats-biodiversity/transect.svg",
+      "section": "apply",
+      "type": "diagram",
+      "source": "Original CIS learning resource",
+      "licence": "Original teaching resource",
+      "approved": true,
+      "alt": "Three parallel transects perpendicular to a path with quadrats at 0,5,10,15 m",
+      "displayWidth": 100,
+      "afterBlock": 3
+    },
+    {
+      "id": "afcd",
+      "title": "AFCD marine mammal monitoring report 2023–24",
+      "url": "https://www.afcd.gov.hk/english/conservation/con_mar/con_mar_chi/con_mar_chi_chi/files/FinalReport2023-24_%28MM%29.pdf#page=4",
+      "section": "further",
+      "type": "reading",
+      "source": "AFCD marine mammal monitoring report 2023–24",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "ipbes",
+      "title": "IPBES drivers of biodiversity change",
+      "url": "https://www.ipbes.net/models-drivers-biodiversity-ecosystem-change",
+      "section": "further",
+      "type": "reading",
+      "source": "IPBES drivers of biodiversity change",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "guide",
+      "title": "IB ESS current guide, printed p.58",
+      "url": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf#page=64",
+      "section": "further",
+      "type": "reading",
+      "source": "IB ESS current guide, printed p.58",
+      "licence": "Source link",
+      "approved": true
+    }
+  ],
+  "approved": true
+}
