@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2026-12-30T02:49:54.386274+00:00",
+  "updated": "2026-12-31T02:51:15.554922+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 14
+      "count": 15
     },
     {
       "name": "The Conversation",
@@ -30,13 +30,13 @@
       "name": "Inside Climate News",
       "feed": "https://insideclimatenews.org/feed/",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 1
+      "count": 0
     },
     {
       "name": "The New Humanitarian",
@@ -48,7 +48,7 @@
       "name": "NPR",
       "feed": "https://feeds.npr.org/1004/rss.xml",
       "ok": true,
-      "count": 1
+      "count": 2
     },
     {
       "name": "WHO",
@@ -60,7 +60,7 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 15
+      "count": 14
     },
     {
       "name": "The Guardian",
@@ -72,7 +72,7 @@
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "ok": true,
-      "count": 5
+      "count": 4
     },
     {
       "name": "NASA Earth Observatory",
@@ -83,12 +83,181 @@
   ],
   "articles": [
     {
-      "title": "Four dead after storms in US northeast as West Coast braces for severe weather",
-      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "title": "England's record-breaking coastal path facing rerouting in battle with sea",
+      "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "date": "2026-12-30T02:28:36+00:00",
+      "date": "2026-12-31T00:10:50+00:00",
       "topics": [
         "g-b"
+      ]
+    },
+    {
+      "title": "Environmental crises gripped Southeast Asia’s air, water and wildlife in 2026",
+      "url": "https://news.mongabay.com/2026/12/environmental-crises-gripped-southeast-asias-air-water-and-wildlife-in-2026/",
+      "source": "Mongabay",
+      "date": "2026-12-30T22:00:18+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Powerful storm pummels California, flooding streets and submerging vehicles",
+      "url": "https://www.bbc.co.uk/news/videos/c8wyy7er7zxdo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-30T21:31:57+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Global temperatures rise again as record-breaking El Niño wreaks havoc",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/temperatures-rise-again-el-nino-wreaks-havoc-pacific",
+      "source": "The Guardian",
+      "date": "2026-12-30T19:50:05+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Cacti, the plants built for drought, can’t cope with climate extremes",
+      "url": "https://news.mongabay.com/2026/12/cacti-the-plants-built-for-drought-are-running-out-of-ways-to-cope-with-climate-extremes/",
+      "source": "Mongabay",
+      "date": "2026-12-30T17:56:23+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "url": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought",
+      "source": "NPR",
+      "date": "2026-12-30T17:31:40+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Sculpture exhibition draws on stranded whales to highlight polluted oceans",
+      "url": "https://www.theguardian.com/environment/2026/dec/30/sculpture-exhibition-stranded-whales-polluted-oceans",
+      "source": "The Guardian",
+      "date": "2026-12-30T16:00:24+00:00",
+      "topics": [
+        "g-b",
+        "e-4"
+      ]
+    },
+    {
+      "title": "A calming swim in the ocean is the perfect antidote to these anxiety-inducing times | Clarke Gayford",
+      "url": "https://www.theguardian.com/commentisfree/2026/dec/31/a-calming-swim-in-the-ocean-is-the-perfect-antidote-to-these-head-spinning-times",
+      "source": "The Guardian",
+      "date": "2026-12-30T14:00:25+00:00",
+      "topics": [
+        "g-b",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Six dead during US East Coast storm as West Coast braces for own disruption",
+      "url": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-30T12:01:59+00:00",
+      "topics": [
+        "g-b"
+      ]
+    },
+    {
+      "title": "The Environmental Consequences of Desalination in Corpus Christi",
+      "url": "https://insideclimatenews.org/news/30122026/the-environmental-consequences-of-desalination-in-corpus-christi/",
+      "source": "Inside Climate News",
+      "date": "2026-12-30T10:30:00+00:00",
+      "topics": [
+        "e-4"
+      ]
+    },
+    {
+      "title": "Endangered Malayan tapirs fall through the cracks in Indonesia’s conservation planning",
+      "url": "https://news.mongabay.com/2026/12/endangered-malayan-tapirs-fall-through-the-cracks-in-indonesias-conservation-planning/",
+      "source": "Mongabay",
+      "date": "2026-12-30T08:43:35+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Polluted soils release arsenic into water at old mine site on Indigenous lands in Canada’s north",
+      "url": "https://news.mongabay.com/2026/12/polluted-soils-release-arsenic-into-water-at-old-mine-site-on-northern-canadas-indigenous-lands/",
+      "source": "Mongabay",
+      "date": "2026-12-30T07:00:18+00:00",
+      "topics": [
+        "g-dev",
+        "e-5"
+      ]
+    },
+    {
+      "title": "What is the state of wildlife and nature in the West?",
+      "url": "https://www.bbc.co.uk/news/articles/cwdd8dyy6861o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-30T06:20:43+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Unique, ancient reef off Canada’s coast threatened by fishing, climate change",
+      "url": "https://news.mongabay.com/2026/12/ancient-reef-off-canadas-coast-threatened-by-fishing-climate-change/",
+      "source": "Mongabay",
+      "date": "2026-12-30T06:10:41+00:00",
+      "topics": [
+        "g-climate",
+        "g-b",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Off Canada’s Pacific coast, scientists and Indigenous nations uncover the secrets of the deep",
+      "url": "https://news.mongabay.com/2026/12/off-canadas-pacific-coast-scientists-and-indigenous-nations-uncover-the-secrets-of-the-deep/",
+      "source": "Mongabay",
+      "date": "2026-12-30T06:10:31+00:00",
+      "topics": [
+        "g-b",
+        "g-dev"
+      ]
+    },
+    {
+      "title": "Funai warned Brazil authorities of risk over a year before invasion of Ituna/Itatá Indigenous land",
+      "url": "https://news.mongabay.com/2026/12/funai-warned-brazil-authorities-of-risk-over-a-year-before-invasion-of-ituna-itata-indigenous-land/",
+      "source": "Mongabay",
+      "date": "2026-12-30T06:00:07+00:00",
+      "topics": [
+        "g-dev"
+      ]
+    },
+    {
+      "title": "Ocean conservation made progress in 2026 but 30 by 30 target remains off track, experts say",
+      "url": "https://news.mongabay.com/short-article/2026/12/ocean-conservation-made-progress-in-2026-but-30-by-30-target-remains-off-track-experts-say/",
+      "source": "Mongabay",
+      "date": "2026-12-30T05:32:17+00:00",
+      "topics": [
+        "g-b",
+        "e-3",
+        "e-4"
+      ]
+    },
+    {
+      "title": "An Australian lizard finds allies in Indigenous rangers",
+      "url": "https://news.mongabay.com/short-article/2026/12/an-australian-lizard-finds-allies-in-indigenous-rangers/",
+      "source": "Mongabay",
+      "date": "2026-12-30T04:59:45+00:00",
+      "topics": [
+        "g-dev"
       ]
     },
     {
