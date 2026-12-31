@@ -714,7 +714,17 @@
       ],
       "task": "Draw a time-sequence of ecological change using a real monitored or local recovering habitat. Distinguish producer NPP from ecosystem net production and connect changing reproductive strategies to competition.",
       "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
+      "lensMinutes": 0,
+      "publishedLessons": [
+        {
+          "id": "hl-succession-pathways-productivity",
+          "label": "Prior lesson: 2.5.9–2.5.10"
+        },
+        {
+          "id": "hl-succession-strategies-alternative-states",
+          "label": "New lesson: 2.5.11–2.5.13 (includes 2.5.11)"
+        }
+      ]
     },
     {
       "id": "hl-period-019",
@@ -735,7 +745,13 @@
       ],
       "task": "Compare grazing or predator effects using a documented managed landscape and Yellowstone. Explain how repeated disturbance can redirect succession; distinguish an alternative-state hypothesis from demonstrated persistence.",
       "assessment": "Use named evidence, accurate terminology and a justified explanation or judgement. Record the source, date, unit and limitations.",
-      "lensMinutes": 0
+      "lensMinutes": 0,
+      "publishedLessons": [
+        {
+          "id": "hl-succession-strategies-alternative-states",
+          "label": "New lesson: 2.5.11–2.5.13 (includes 2.5.12–2.5.13)"
+        }
+      ]
     },
     {
       "id": "hl-period-020",
