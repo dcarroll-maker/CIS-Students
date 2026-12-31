@@ -1,0 +1,182 @@
+{
+  "schema": 1,
+  "id": "hl-hotspots-kba-priority",
+  "subject": "ess",
+  "title": "HL 3.2.8–3.2.9 — Where should biodiversity conservation be prioritised?",
+  "level": "HL",
+  "syllabus": "Topic 3.2 – Human impact on biodiversity | HL 3.2.8–3.2.9",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to analyse how habitat destruction threatens biodiversity hotspots and justify priorities for two named Key Biodiversity Areas (KBAs).\n\n**HL syllabus:** 3.2.8–3.2.9 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Explain why habitat loss in tropical hotspots can cause disproportionate global biodiversity loss.\n- Distinguish a biodiversity hotspot from a KBA.\n- Evaluate the case for protecting Inner Deep Bay and Danum Valley.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
+    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Hotspot | A region with at least 1,500 endemic vascular plant species and at least 70% loss of original natural vegetation. |\n| KBA | A site contributing significantly to the global persistence of biodiversity. |\n| Endemism | Restriction of a species to a particular geographical region. |\n| Irreplaceability | The extent to which a site cannot be substituted in meeting a conservation target. |\n| Habitat fragmentation | Division of continuous habitat into smaller, separated patches. |",
+    "starter": "## Engage — A small area with a global impact\n1. Retrieve the two hotspot criteria from 3.1.12 on mini-whiteboards. This is retrieval, not the new lesson.\n2. Watch BirdLife’s KBA overview. Predict why a site with relatively few species might still be a global conservation priority.\n3. Close devices. Compare the two site cards with your partner.\n**Support:** A species found nowhere else is ___. **Challenge:** Why does richness alone fail to identify irreplaceable sites?",
+    "acquire": "## Explore — Two priority sites\nUse printed Activity A. Conservation International identifies 36 hotspots; remaining habitat covers about 2.5% of Earth’s land area. The Indo-Burma and Sundaland regions include species-rich tropical habitats subject to intense land-use pressures.\n1. Locate Inner Deep Bay and Danum Valley on the regional map; identify different habitats and pressures.\n2. Read the site cards: Inner Deep Bay/Shenzhen River catchment supports migratory waterbirds including black-faced spoonbill; Danum Valley in Sabah protects lowland rainforest that supports Bornean orangutans and Bornean elephants.\n3. Each student constructs a threat → ecological process → global consequence chain for one site, then swaps with a partner and completes the other.\n**Support:** Loss of stopover habitat → less feeding → ___. **Challenge:** Explain why migratory connectivity matters even if a species breeds elsewhere.\n\n## Explain — Prioritisation and global persistence\nA hotspot is a broad threatened region; a KBA is a site identified through standard biodiversity criteria. KBA recognition does not itself impose legal protection. Habitat destruction can reduce population size, isolate populations, disrupt migration, and eliminate narrowly distributed species. Tropical regions often face financial and development constraints, but this varies by country and community; international financing and equitable partnerships can help. Priorities should use threat, irreplaceability, ecological integrity and practical feasibility, rather than area or number of species alone.",
+    "apply": "## Elaborate — Conservation investment panel\n1. Pairs use the printed decision matrix: assess both sites against irreplaceability, threat urgency, connectedness and feasibility. Use evidence rather than invented site scores.\n2. Compare two hypothetical forest fragments of equal size: one supports a single endemic species found nowhere else; the other supports more widespread species. Which would you prioritise and why?\n3. Individually write a CER recommendation for one named KBA, then identify a limitation of allocating funds on a single criterion.\n**Support:** Prioritise ___ because evidence shows ___. **Challenge:** Consider whether a joint investment across sites better protects a migratory population.\n**TOK:** How can standardised criteria help and constrain conservation decisions?\n**CAS:** With school approval, support a local waterbird or wetland monitoring activity.\n**International-mindedness:** Compare funding and development responsibilities between Hong Kong, Malaysia and international partners.",
+    "plenary": "## Evaluate — Exit ticket\nDistinguish a hotspot from a KBA, name both studied sites, and explain why habitat loss at one site can cause global biodiversity loss.",
+    "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
+    "further": "Sources and further reading below. Original practice datasets are labelled hypothetical. Textbook planning: Oxford ESS Course Companion, Rutherford and Williams (2024), Topic 3.2, pp. 298–306; Topic 3.3, pp. 307–339."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 6
+    },
+    {
+      "key": "acquire",
+      "minutes": 18
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 8
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Distinguish",
+      "marks": 2,
+      "prompt": "Distinguish a biodiversity hotspot from a Key Biodiversity Area."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two reasons why habitat loss within a tropical biodiversity hotspot may disproportionately reduce global biodiversity."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Justify",
+      "marks": 4,
+      "prompt": "Using Inner Deep Bay and Danum Valley, justify why both are global conservation priorities."
+    }
+  ],
+  "resources": [
+    {
+      "id": "worksheet",
+      "title": "Printable activities and assessment",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1ZzDzNq4Mlmt5ptIqxDeSnSemuvKSWMmA/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Print-ready student notes",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1fm_PC9KnNsgKJZuJlqi52Lux0kOO3aT0/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-doc",
+      "title": "Editable student notes",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1dTr35cS3qbKG7I1RexAaykjDS-j4Q327EmVQ4nnjw3o/edit?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "video",
+      "title": "BirdLife International — Overview of Key Biodiversity Areas",
+      "url": "https://www.youtube.com/watch?v=D17-HI7RiFk",
+      "section": "starter",
+      "type": "video",
+      "source": "BirdLife International — Overview of Key Biodiversity Areas",
+      "licence": "Official YouTube player",
+      "approved": true
+    },
+    {
+      "id": "map",
+      "title": "Regional map of two Key Biodiversity Areas",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-hotspots-kba-priority/map.svg",
+      "section": "acquire",
+      "type": "image",
+      "source": "Regional map of two Key Biodiversity Areas",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Regional map of two Key Biodiversity Areas",
+      "displayWidth": 50
+    },
+    {
+      "id": "priority",
+      "title": "Threat to global biodiversity — causal model",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-hotspots-kba-priority/priority.svg",
+      "section": "apply",
+      "type": "image",
+      "source": "Threat to global biodiversity — causal model",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Threat to global biodiversity — causal model",
+      "displayWidth": 50
+    },
+    {
+      "id": "hotspots",
+      "title": "Conservation International — biodiversity hotspots",
+      "url": "https://www.conservation.org/learning/biodiversity-hotspots?showpage=Biodiversity",
+      "section": "further",
+      "type": "reading",
+      "source": "Conservation International — biodiversity hotspots",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "deepbay",
+      "title": "KBA: Inner Deep Bay and Shenzhen River catchment",
+      "url": "https://www.keybiodiversityareas.org/en/site/factsheet/16078/site",
+      "section": "further",
+      "type": "reading",
+      "source": "KBA: Inner Deep Bay and Shenzhen River catchment",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "danum",
+      "title": "KBA: Danum Valley",
+      "url": "https://www.keybiodiversityareas.org/en/site/factsheet/16012",
+      "section": "further",
+      "type": "reading",
+      "source": "KBA: Danum Valley",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "sabah",
+      "title": "Sabah Tourism Board — Danum Valley",
+      "url": "https://sabahtourism.com/destination/danum-valley-conservation-area/?locale=en",
+      "section": "further",
+      "type": "reading",
+      "source": "Sabah Tourism Board — Danum Valley",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "case-photo",
+      "title": "Black-faced spoonbill wintering in Hong Kong",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-hotspots-kba-priority/case-photo.svg",
+      "section": "apply",
+      "source": "Charles Lam · CC BY-SA 2.0 (resized); https://commons.wikimedia.org/wiki/File:Platalea_minor.jpg",
+      "licence": "Charles Lam · CC BY-SA 2.0",
+      "alt": "Black-faced spoonbill wintering in Hong Kong",
+      "displayWidth": 50,
+      "approved": true
+    }
+  ],
+  "approved": true
+}
