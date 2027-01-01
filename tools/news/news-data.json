@@ -1,18 +1,18 @@
 {
   "schema": 1,
-  "updated": "2026-12-31T02:51:15.554922+00:00",
+  "updated": "2027-01-01T02:55:20.584577+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 15
+      "count": 19
     },
     {
       "name": "The Conversation",
       "feed": "https://theconversation.com/global/articles.atom",
       "ok": true,
-      "count": 2
+      "count": 3
     },
     {
       "name": "Carbon Brief",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 0
+      "count": 2
     },
     {
       "name": "The New Humanitarian",
@@ -60,7 +60,7 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 14
+      "count": 10
     },
     {
       "name": "The Guardian",
@@ -72,7 +72,7 @@
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
       "ok": true,
-      "count": 4
+      "count": 6
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,190 @@
     }
   ],
   "articles": [
+    {
+      "title": "Indonesia’s new packaging waste rules could boost reuse, but recycling remains the priority",
+      "url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
+      "source": "Mongabay",
+      "date": "2027-01-01T01:37:52+00:00",
+      "topics": [
+        "e-7"
+      ]
+    },
+    {
+      "title": "Kenya aid cuts deepen refugee hunger",
+      "url": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2027-01-01T00:32:37+00:00",
+      "topics": [
+        "g-pop",
+        "g-f"
+      ]
+    },
+    {
+      "title": "Cities across the world are welcoming 2027",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2026-12-31T20:14:31+00:00",
+      "topics": [
+        "g-g",
+        "e-8"
+      ]
+    },
+    {
+      "title": "Nepal’s high-tech solutions to human-wildlife conflict struggled to scale up in 2026",
+      "url": "https://news.mongabay.com/2026/12/nepals-high-tech-solutions-to-human-wildlife-conflict-struggled-to-scale-up-in-2026/",
+      "source": "Mongabay",
+      "date": "2026-12-31T15:54:23+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Sunny side up: Spain goes all out for solar as it keeps electricity prices low",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/spain-goes-all-out-for-solar-as-it-keeps-electricity-prices-low",
+      "source": "The Guardian",
+      "date": "2026-12-31T15:38:06+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Indian farmers ask for permission to kill themselves after El Niño ruins crops",
+      "url": "https://www.theguardian.com/environment/2026/dec/31/indian-farmers-el-nino-ruins-crops",
+      "source": "The Guardian",
+      "date": "2026-12-31T14:49:08+00:00",
+      "topics": [
+        "g-climate",
+        "e-5",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Conservationists optimistic Florida flamingos can flourish after long absence",
+      "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
+      "source": "The Guardian",
+      "date": "2026-12-31T14:43:00+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "‘This is Indigenous sovereignty at work’: A new model for conservation in Canada’s North",
+      "url": "https://news.mongabay.com/2026/12/this-is-indigenous-sovereignty-at-work-a-new-model-for-conservation-in-canadas-north/",
+      "source": "Mongabay",
+      "date": "2026-12-31T12:28:31+00:00",
+      "topics": [
+        "g-dev",
+        "e-3"
+      ]
+    },
+    {
+      "title": "Gaza farmers slowly return to damaged fields",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169094",
+      "source": "UN News",
+      "date": "2026-12-31T12:00:00+00:00",
+      "topics": [
+        "g-a"
+      ]
+    },
+    {
+      "title": "Refugee and migrant deaths at sea rise despite fewer crossings",
+      "url": "https://news.un.org/feed/view/en/story/2026/12/1169092",
+      "source": "UN News",
+      "date": "2026-12-31T12:00:00+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
+      "title": "Climate change puts migratory animals, ecosystems and local economies at risk",
+      "url": "https://news.mongabay.com/2026/12/climate-change-puts-migratory-animals-ecosystems-and-local-economies-at-risk/",
+      "source": "Mongabay",
+      "date": "2026-12-31T11:23:42+00:00",
+      "topics": [
+        "g-climate",
+        "e-2",
+        "e-6"
+      ]
+    },
+    {
+      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
+      "url": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir",
+      "source": "NPR",
+      "date": "2026-12-31T11:13:35+00:00",
+      "topics": [
+        "g-c"
+      ]
+    },
+    {
+      "title": "Officially declared extinct in 2026: A look back at some of the species we lost",
+      "url": "https://news.mongabay.com/short-article/2026/12/officially-declared-extinct-in-2026-a-look-back-at-some-of-the-species-we-lost/",
+      "source": "Mongabay",
+      "date": "2026-12-31T07:46:24+00:00",
+      "topics": [
+        "e-2"
+      ]
+    },
+    {
+      "title": "The local costs of mining in 2026",
+      "url": "https://news.mongabay.com/short-article/2026/12/the-local-costs-of-mining-in-2026/",
+      "source": "Mongabay",
+      "date": "2026-12-31T07:06:58+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Maasai women are cleaning up a Kenyan river, but the biggest threats lie beyond their reach",
+      "url": "https://news.mongabay.com/2026/12/maasai-women-are-cleaning-up-a-kenyan-river-but-the-biggest-threats-lie-beyond-their-reach/",
+      "source": "Mongabay",
+      "date": "2026-12-31T07:00:56+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Record rainfall and summer heatwaves, NI's weather in 2026",
+      "url": "https://www.bbc.co.uk/news/articles/c6kgrxe2k4g8o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-31T06:52:41+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "How heatwaves are causing mass fish deaths",
+      "url": "https://www.bbc.co.uk/news/articles/cqz0k57p1rvgo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2026-12-31T06:10:39+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "The year in insects: New species described and emerging conservation challenges",
+      "url": "https://news.mongabay.com/short-article/2026/12/the-year-in-insects-new-species-described-and-emerging-conservation-challenges/",
+      "source": "Mongabay",
+      "date": "2026-12-31T04:29:16+00:00",
+      "topics": [
+        "e-2",
+        "e-3"
+      ]
+    },
+    {
+      "title": "Taiwan’s wind energy ambition collides with island’s endangered white dolphins",
+      "url": "https://news.mongabay.com/2026/12/taiwans-wind-energy-ambition-collides-with-islands-endangered-white-dolphins/",
+      "source": "Mongabay",
+      "date": "2026-12-31T03:00:21+00:00",
+      "topics": [
+        "e-3",
+        "e-7"
+      ]
+    },
     {
       "title": "England's record-breaking coastal path facing rerouting in battle with sea",
       "url": "https://www.bbc.co.uk/news/articles/cmkggw51egl3o?at_medium=RSS&at_campaign=rss",
