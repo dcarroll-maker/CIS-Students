@@ -7,7 +7,7 @@
   "syllabus": "Topic 4.1 – Water systems | HL 4.1.8–4.1.9",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to analyse short- and long-term ocean carbon sequestration and explain how uptake of atmospheric CO₂ changes seawater chemistry and ecosystems.\n\n**HL syllabus:** 4.1.8–4.1.9 (first assessment 2026).\n\n**Key concepts:** Systems, change, equilibrium, resilience and sustainability.\n\n**Inquiry questions:**\n- Distinguish physical and biological carbon pumps.\n- Explain why CO₂ uptake leads to ocean acidification.\n- Evaluate limits to the ocean carbon sink.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
-    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Carbon sink | A system that absorbs more carbon than it releases over a specified period. |\n| Sequestration | Transfer and storage of carbon away from the atmosphere. |\n| Acidification | A decrease in pH caused here by dissolved CO₂. |\n| Carbonate ion | CO₃²⁻, a building block of calcium carbonate shells and skeletons. |\n| Biological pump | Transfer of organic carbon from surface waters to depth by biological activity. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Carbon sink | A system that absorbs more carbon than it releases over a specified period. |\n| Sequestration | Transfer and storage of carbon away from the atmosphere. |\n| Acidification | A decrease in pH caused here by dissolved CO₂. |\n| Carbonate ion | CO₃²⁻, a building block of calcium carbonate shells and skeletons. |\n| Biological pump | Transfer of organic carbon from surface waters to depth by biological activity. |\n| Physical carbon pump | Transfer of dissolved carbon into deeper waters by solubility and circulation. |\n| Buffering | Resistance of a chemical system to a change in pH. |\n\n",
     "starter": "## Engage — Carbon removal with a cost\n1. Retrieve one carbon store and one flux from Topic 2.3.\n2. Watch the NOAA acidification demonstration. Predict whether CO₂ removal from the atmosphere can harm marine organisms.\n3. Close devices. Use the printed carbon cards.\n**Support:** Sink means net uptake rather than permanent storage. **Challenge:** Can seawater acidify while staying alkaline?",
     "acquire": "## Explore — Card sequence and pH\n1. In pairs, sort cards into the physical pathway (air-sea exchange, dissolved carbon, downward transport) and biological pathway (photosynthesis, food webs, sinking particles, decomposition/burial).\n2. Annotate stores and flows using boxes and arrows; add time labels: rapid surface exchange, centuries of ocean transport, very long sediment storage.\n3. NOAA reports ocean absorption of about 30% of emitted CO₂; surface ocean pH has fallen by roughly 0.1 unit since industrialisation. Using pH 8.2 and 8.1, calculate the relative H⁺ increase: 10^(8.2−8.1)−1. Convert to percentage.\n**Support:** use 10^0.1=1.259. **Challenge:** Separate storage at depth from geological sequestration.\n\n## Explain — Mechanisms and limits\nCO₂ exchanges with the atmosphere; dissolved CO₂ forms carbonic acid which partly dissociates, increasing H⁺ and bicarbonate. H⁺ combines with carbonate, reducing availability of carbonate for calcification. The pH falls but typical seawater remains above 7. Cold dense waters can transport dissolved inorganic carbon into the deep ocean. Photosynthesis incorporates carbon into biomass; some organic matter and calcium carbonate particles sink. Most organic matter is remineralised; a small fraction is buried in sediments, storing carbon over geological timescales; under suitable conditions organic deposits can become fossil fuels. Warming reduces physical solubility, stronger stratification can restrict transport, and carbonate buffering changes as dissolved carbon accumulates; the sink is not unlimited.",
     "apply": "## Elaborate — Ocean carbon accounting\n1. Read the NOAA evidence card and build a consequence chain: fossil CO₂ → ocean uptake → pH/carbonate change → calcifier stress → food web and livelihood impacts.\n2. Pair discussion: Hong Kong oyster farming and coastal calcifiers could face changes in carbonate chemistry; local salinity and respiration also influence pH. Identify data required to assess the risk locally rather than assuming global pH applies at every site.\n3. Individually write CER evaluating “the ocean will solve the CO₂ problem”.\n**Support:** ocean uptake moderates atmospheric increase but… **Challenge:** explain why biological carbon is not automatically permanently removed.\n**TOK:** How can global mean data hide local variability?\n**CAS:** Create a shellfish-and-carbon-cycle awareness poster for the school.\n**International-mindedness:** Consider shellfish growers and coastal consumers in different regions.",
@@ -63,9 +63,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1EEOGCxYLIPcJWyZx2JBrgu5vswwFwK70/view?usp=drivesdk",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1dcHpEzryas-VKT2ybh-GyXEnEy_Mf7bA/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
@@ -73,7 +73,7 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
       "url": "https://drive.google.com/file/d/1M0gBcHarOf7O7aeql5nYzKl9GApE6hiB/view?usp=drivesdk",
       "section": "background",
@@ -83,9 +83,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1V2P_BIjG1YEaa6Xw5nHcSmw2hulH2ClMH-A3ofUcm9c/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1SAT92WdsBpOehTfcuRKuKk5eSLfj0VBrCyfXAqB26e8/edit?usp=drivesdk",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",

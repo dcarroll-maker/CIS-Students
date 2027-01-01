@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.2 – Human impact on biodiversity | SL/HL 3.2.6",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to compare drivers, ecological and social consequences, and conservation responses for three species with contrasting outcomes.\n\n**SL syllabus (also shared with HL):** 3.2.6 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Compare factors leading to extinction or endangerment.\n- Explain ecological and social impacts of species loss.\n- Evaluate why conservation effectiveness differs among cases.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
-    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Extinction | Death of the last individual of a species. |\n| Bycatch | Unintended capture in fishing gear. |\n| Reintroduction | Return of organisms to part of their former natural range. |\n| Habitat restoration | Actions to recover ecological habitat quality. |\n| Mature individuals | Individuals capable of reproduction in an assessment. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Extinction | Death of the last individual of a species. |\n| Bycatch | Unintended capture in fishing gear. |\n| Reintroduction | Return of organisms to part of their former natural range. |\n| Habitat restoration | Actions to recover ecological habitat quality. |\n| Mature individuals | Individuals capable of reproduction in an assessment. |\n| Population recovery | Increase in abundance, distribution or viability after decline. |\n| Mitigation | Action that reduces the severity of a damaging pressure. |\n\n",
     "starter": "## Engage — One species gone, one at risk, one recovering\n1. Retrieve EX, CR and VU; match each to a possible outcome.\n2. Watch the vaquita clip as a historical stimulus (2016); the case sheet provides later dated evidence.\n3. Close devices. Predict why recovery is possible for some species but not others.",
     "acquire": "## Explore — Expert jigsaw on paper\n1. Form groups of three. Each member becomes expert on one case in the activity pack: passenger pigeon, vaquita or Iberian lynx.\n2. Annotate driver, population evidence, ecological impact, social impact, conservation response and remaining limitation.\n3. Re-form mixed groups. Each expert teaches their case; every student fills their matrix, not just their own row.\n**Support:** Use headings as sentence starters. **Core:** Complete all three rows. **Challenge:** Distinguish documented outcomes from plausible ecosystem effects.\n\n## Explain — Why outcomes differ\nPassenger pigeon: severe commercial hunting and forest loss; final individual died in 1914. Late captive rescue failed. Forest processes formerly influenced by vast flocks were lost; human communities lost a harvested resource.\nVaquita: gillnet bycatch in Mexico's northern Gulf of California. IWC reports around ten animals observed in surveys between 2019 and 2023; not an exact census. Restrictions and alternative gear must be enforced while addressing fishing livelihoods. Loss could alter food-web interactions, though the magnitude is uncertain.\nIberian lynx: habitat loss, rabbit prey decline and human-related mortality. IUCN reported 62 mature individuals in 2001 and 648 in 2022, and improved category from EN to VU in 2024. Habitat and rabbit recovery, captive breeding, reintroduction and mortality reduction contributed.",
     "apply": "## Elaborate — Evidence and priorities\n1. Calculate the lynx mature-population increase and percentage increase.\n2. Compare a response that came too late, a response facing enforcement problems, and a multicomponent recovery.\n3. Independently write CER: which transferable lesson should Hong Kong conservation managers use? Connect to habitat restoration or monitoring, without claiming the same species lives locally.\n**Support:** (648 − 62) / 62 × 100. **Challenge:** Explain why a category change does not prove a single intervention caused recovery.\n**TOK:** What evidence is sufficient to attribute recovery to a policy?\n**CAS:** Create a fact-checked species awareness poster for a local conservation group.\n**International-mindedness:** Compare costs to fishers, land managers and conservation organisations.",
@@ -63,9 +63,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1Te_pC129mO8tHuwxa8dlm1DNARr_JGQN/view?usp=drivesdk",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/18J7zz2HSaT7sLRU6Aeeotm1emflDR2gM/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
@@ -73,7 +73,7 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
       "url": "https://drive.google.com/file/d/1hjtdwZuAFtWJxkN1LzkdDesWIzIYMQfu/view?usp=drivesdk",
       "section": "background",
@@ -83,9 +83,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1fJJYEaWZN0aURvdPpIWHdqQQFRzN6nVd2LOfdTYCH1A/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1_yh0nxpoQDToGdpaeYd1VOrB1x6sOW9AV0emYSHu0Yk/edit?usp=drivesdk",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",

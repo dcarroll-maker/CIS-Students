@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.1 – Biodiversity and evolution | HL 3.1.12",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to explain spatial variation in species richness and endemism, and apply biodiversity hotspot criteria to evaluate conservation priorities.\n\n**HL syllabus:** 3.1.12 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Explain why many species-rich regions occur in tropical biomes.\n- Distinguish species-rich regions from formal biodiversity hotspots.\n- Evaluate conservation prioritization using endemism and habitat loss.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
-    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Hotspot | Region of exceptional endemic plant diversity and substantial loss of native vegetation. |\n| Endemic | Native to and restricted to a particular region. |\n| Species richness | Number of species in a defined area. |\n| Latitudinal gradient | Broad tendency for richness to decrease from equator toward poles. |\n| Habitat heterogeneity | Variation in habitats or environmental conditions within an area. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Hotspot | Region of exceptional endemic plant diversity and substantial loss of native vegetation. |\n| Endemic | Native to and restricted to a particular region. |\n| Species richness | Number of species in a defined area. |\n| Latitudinal gradient | Broad tendency for richness to decrease from equator toward poles. |\n| Habitat heterogeneity | Variation in habitats or environmental conditions within an area. |\n| Primary productivity | Rate at which producers fix energy into organic matter. |\n| Biome | Large ecological region defined by climate and characteristic communities. |\n\n",
     "starter": "## Engage — Where should conservation funding go?\n1. Look at the world schematic; predict why many hotspots occur near the tropics.\n2. Watch the opening excerpt of California Academy of Sciences' hotspot introduction (stop once both criteria have been introduced). Identify two criteria.\n3. Close devices. On a whiteboard, draw two regions: both rich in species but one has far more endemic species and habitat loss. Which might be a formal hotspot?\n**Support:** Native does not always mean endemic. **Challenge:** Identify a reason a species-rich intact region would not qualify.",
     "acquire": "## Explore — Interpret the spatial pattern\nMany tropical biomes have high richness: warmth, sunlight and moisture support productivity, diverse vertical habitats and year-round resource availability; long evolutionary histories and heterogeneous landscapes may provide more niches. Regional history and past climate disturbances are important; latitude alone does not determine richness. Rare and endangered species often have small, fragmented ranges, so their distribution can be more uneven than total richness. The saola (Pseudoryx nghetinhensis), listed as Critically Endangered by IUCN, is restricted to forested parts of the Annamite Mountains and nearby lowlands of Vietnam and Laos; its narrow range makes habitat loss and other threats especially consequential. Rarity and extinction risk are distinct concepts.\n1. In pairs, annotate the model linking energy/water, habitat structure, niches and diversification. Identify a competing explanation.\n2. Use the origin/remaining vegetation graph and classify the hypothetical regions.\n| Region | Endemic plants | Original area (km²) | Remaining (km²) |\n| --- | --- | --- | --- |\n| A | 1,800 | 100,000 | 20,000 |\n| B | 4,000 | 100,000 | 45,000 |\n| C | 1,200 | 50,000 | 5,000 |\n| D | 1,500 | 80,000 | 24,000 |\n3. Calculate percent remaining and percent lost. Individually decide whether each qualifies.\n**Support:** remaining/original × 100; loss = 100 − remaining%. **Challenge:** Compare richness to endemic richness and explain the threshold discontinuity.\n\n## Explain — The hotspot definition\nConservation International uses at least 1,500 endemic vascular plant species and at least 70% loss of original natural vegetation. This is a prioritization framework, not a measure of every aspect of biodiversity. It recognizes 36 global hotspots, with remaining habitat covering about 2.5% of Earth's land surface. Many are tropical, but Mediterranean and other non-tropical hotspots also occur. Endemic species lost locally may be lost globally.\n:::answer Reveal region classifications\nA: 80% lost, qualifies. B: 55% lost, does not. C: 90% lost, too few endemic plants. D: 70% lost, qualifies exactly. Both criteria are required; threats elsewhere remain important.\n:::",
     "apply": "## Elaborate — Local to global priorities\n**Indo-Burma:** variable habitats include evergreen forest and limestone karst; karst can support locally restricted plants, reptiles and other taxa. **Mediterranean Basin:** a recognized hotspot outside the equatorial tropics; climatic and geological history create many narrow-range plants, while land conversion threatens vegetation.\n**Hong Kong:** AFCD records Romer's tree frog as endemic. Its habitat includes wooded areas near breeding water. Development at Chek Lap Kok prompted captive breeding and translocation. Local endemism does not establish that Hong Kong itself satisfies the global hotspot criteria.\n1. In groups, assign roles: ecologist, affected resident, conservation funder. Rank hypothetical A–D for immediate attention, considering endemism, habitat loss, feasibility and livelihoods.\n2. Each individual writes a CER explaining one advantage and one limitation of hotspot funding.\n3. Recommend a specific action for a small local endemic population and a monitoring indicator (breeding habitat availability or verified observations).\n**Support:** Claim + two data values + reason. **Challenge:** Evaluate false negatives, such as intact rare habitat or non-plant endemics.\n**International-mindedness:** Conservation decisions affect livelihoods, indigenous/local knowledge and land access; avoid treating residents as obstacles.\n**TOK:** How do quantitative thresholds shape what counts as important biodiversity?",
@@ -70,9 +70,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1egMn4TAO0YkwyB4CzYZXOVE9sEfE8Cxg/view?usp=drivesdk",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1lrk96pn03SDjoVmLMlIaOvSoCqZNirMT/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
@@ -80,7 +80,7 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
       "url": "https://drive.google.com/file/d/1oZtAQ-mqR2Xw9r-u7ZMZjomEzyID9z3v/view?usp=drivesdk",
       "section": "background",
@@ -90,9 +90,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1aSxpwopRdhMigfFRkxvcDVfmeD4Q-8W4PXzUcPMc94A/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1LGaz3gC9pV4LMhgYO0OGvEI6PLC49pl2AXMw8zQpL5w/edit?usp=drivesdk",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",

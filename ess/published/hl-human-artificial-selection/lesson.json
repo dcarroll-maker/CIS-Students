@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.1 – Biodiversity and evolution | HL 3.1.13–3.1.14",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to analyse evidence of human-driven natural selection and evaluate how artificial selection affects genetic diversity and species resilience.\n\n**HL syllabus:** 3.1.13–3.1.14 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Distinguish human-driven natural from artificial selection.\n- Explain how poaching can change inherited traits within populations.\n- Evaluate economic and ecological trade-offs of selective breeding.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
-    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Selective pressure | Environmental factor affecting relative reproductive success. |\n| Natural selection | Differential survival and reproduction due to inherited variation, without deliberate choice of breeders. |\n| Artificial selection | Deliberate selection of parents with desired inherited traits. |\n| Bottleneck | Sharp reduction in population size that may remove genetic variation. |\n| Genetic resilience | Capacity of a population to withstand or recover from disturbance, partly supported by genetic diversity. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Selective pressure | Environmental factor affecting relative reproductive success. |\n| Natural selection | Differential survival and reproduction due to inherited variation, without deliberate choice of breeders. |\n| Artificial selection | Deliberate selection of parents with desired inherited traits. |\n| Bottleneck | Sharp reduction in population size that may remove genetic variation. |\n| Genetic resilience | Capacity of a population to withstand or recover from disturbance, partly supported by genetic diversity. |\n| Allele frequency | Proportion of gene copies represented by an allele in a population. |\n| Inbreeding | Reproduction between genetically related individuals. |\n\n",
     "starter": "## Engage — Why do some elephants lack tusks?\n1. Retrieve selection: inherited trait → differential survival/reproduction → changed frequency.\n2. Watch the opening excerpt of the HHMI tusklessness clip (stop after the case is introduced). Predict whether poaching is natural or artificial selection.\n3. Close devices. Write a mini-whiteboard explanation: humans change the environment, but are they choosing breeding parents?\n**Support:** Survival is not the same as reproduction. **Challenge:** Explain why a trait can have a cost when the environment changes.",
     "acquire": "## Explore — Gorongosa evidence\nResearchers in Gorongosa National Park, Mozambique, reported that tusklessness among adult female elephants increased from 18.5% before the civil war to 50.9% among female survivors. Among females born after the war it was 33% (rounded); estimated survival advantage about 5.13-fold across the study period (95% confidence interval 3.98–6.60). The evidence is from Campbell-Staton et al. (2021); comparisons refer to cohorts, not annual counts.\n1. In pairs, label the bars and calculate the percentage-point rise and relative increase from pre-war to survivor cohort.\n2. Create a causal model: inherited variation → ivory hunting pressure → differential survival → reproduction → trait frequency change. Each student writes why selection acts on existing variation.\n3. Compare survivors and daughters. A population bottleneck and selection can occur together. Discuss why the data alone do not establish the inheritance mechanism; genomic and mother-offspring evidence strengthen the study.\n**Support:** subtract for percentage points; divide by original for relative change. **Challenge:** interpret uncertainty and distinguish population size from phenotype frequency.\n\n## Explain — Natural versus artificial selection\nHuman influence can alter selective pressures through harvesting, pollution, urban habitats or climate change. Natural selection remains non-deliberate at the level of reproduction. Artificial selection instead chooses particular breeders to increase desired traits (yield, size or resistance). Repeated narrow breeding often reduces allele variation, especially when few lines are repeatedly used. Higher short-term production may conflict with long-term resilience; managed diverse breeding can reduce this risk.\n:::answer Reveal explanation\nThe increase is 32.4 percentage points, or about 175% relative increase (32.4/18.5 × 100). Poaching changes survival, without intentionally choosing breeders. Artificial selection deliberately chooses parents. Loss of alleles can reduce options when conditions change.\n:::",
     "apply": "## Elaborate — A crop resilience decision\nCommercial Cavendish bananas are propagated vegetatively; genetic similarity can create common susceptibility to Fusarium wilt TR4. This differs from selective breeding itself, although selection and clonal propagation can narrow the genetic base. A narrow breed or variety can deliver predictable output, but if a disease exploits shared susceptibility, losses can be widespread.\nUse the explicitly hypothetical model: 20 plants per plot. Uniform plot 18 susceptible/2 resistant; mixed plot 10 susceptible/10 resistant. A disease removes 80% of susceptible and 10% of resistant plants (expected values, not observations).\n1. Calculate expected survivors for both plots. Compare surviving numbers and explain how genetic diversity may buffer disturbance.\n2. In groups, choose between uniform high-yield planting and a diversified portfolio of cultivars. Include short-term output, costs, disease risk and ecosystem impacts. Suggest conservation of crop wild relatives or seed banks.\n3. Write individual CER: “Artificial selection can improve food production but reduce resilience.” Use a mechanism, quantitative model and a counterpoint.\n**Hong Kong:** Hong Kong depends on food imports; evaluate supplier and variety diversification as a way to reduce exposure to crop disease. Local urban habitats can also change pressures on species, but do not assume particular genetic changes without evidence.\n**Support:** expected survivors = count × survival probability. **Challenge:** identify limitations in model assumptions and explain how deliberate breeding for resistance can preserve multiple breeding lines.\n**International-mindedness:** include growers' incomes, consumers' food prices and conservation of crop genetic resources.\n**TOK:** When does a correlation between survival and a trait justify a causal claim?",
@@ -70,9 +70,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1pNrUPdonFjTM1a9frPLvhUvHK7Z5mRKf/view?usp=drivesdk",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1zzaFTclbCvwerBA-P8jkyh3j_ndSqaTy/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
@@ -80,7 +80,7 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
       "url": "https://drive.google.com/file/d/1GMcyj_9GRXfBSbN5qHAzpJTabnI-VUub/view?usp=drivesdk",
       "section": "background",
@@ -90,9 +90,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1qMZlE85pexIDcnq3CZ42baTGkn9VSD5-TWOqGW51tiA/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/15Vg8sRcoin0HfLQnUbLjDMiDJYqqFcOXurEebv-GN4M/edit?usp=drivesdk",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",

@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.3 – Conservation and regeneration | HL 3.3.10",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to evaluate how media, response speed, diplomacy, finance and political influence affect international, governmental and NGO conservation outcomes.\n\n**HL syllabus:** 3.3.10 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Compare the powers and constraints of three types of conservation organisations.\n- Analyse five factors influencing success.\n- Evaluate the contribution of Ramsar, AFCD and WWF-Hong Kong to wetland conservation.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
-    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Intergovernmental agreement | An agreement between governments that creates shared commitments. |\n| Governmental organisation | A public authority implementing laws, policy and management. |\n| NGO | A non-governmental organisation operating independently of government. |\n| Diplomacy | Negotiation and coordination between governments and other actors. |\n| Political influence | Ability to shape policy, funding or decision-making. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Intergovernmental agreement | An agreement between governments that creates shared commitments. |\n| Governmental organisation | A public authority implementing laws, policy and management. |\n| NGO | A non-governmental organisation operating independently of government. |\n| Diplomacy | Negotiation and coordination between governments and other actors. |\n| Political influence | Ability to shape policy, funding or decision-making. |\n| Accountability | Responsibility to explain decisions and report outcomes to stakeholders. |\n| Enforcement | Actions that ensure agreed rules are followed. |\n\n",
     "starter": "## Engage — Who can actually protect a wetland?\n1. Project a brief excerpt of Mai Po Marshes — Hong Kong’s Wetland Superstar (the original is 10 minutes; use the opening segment).\n2. On mini-whiteboards, name one organisation that can enforce law and one that can mobilise public support.\n3. Close devices and predict why conservation organisations need each other.\n**Support:** An NGO advocates; government has legal powers. **Challenge:** Why might media visibility not translate into biodiversity recovery?",
     "acquire": "## Explore — Three organisations, five factors\nUse Activity A. The Ramsar Convention on Wetlands creates intergovernmental commitments; Hong Kong's Mai Po Inner Deep Bay site was designated in 1995 (about 1,500 ha). AFCD has public responsibilities and a black-faced spoonbill action plan (2024–2028). WWF-Hong Kong has managed Mai Po since 1983.\n1. In expert groups, examine one organisation; identify its powers, limitations and the five success factors: media, speed, diplomacy, finances, political influence.\n2. Re-form mixed groups. Each expert explains the organisation's role; each student completes the comparison matrix.\n3. Use AFCD evidence: global spoonbill counts exceeded 6,000 in 2023; Deep Bay averaged 7.5% of global population during winter 2018–2022. Discuss why these data support global importance but do not prove an individual agency caused recovery.\n**Support:** Role → capacity → constraint. **Challenge:** Identify a counterfactual and a monitoring design.\n\n## Explain — Organisational effectiveness\nInternational frameworks can coordinate range states but depend on national implementation and diplomacy. Public authorities can regulate, designate, fund and enforce but are constrained by priorities, budgets, procedures and political choices. NGOs may mobilise public support, raise funds, research and manage habitats, but cannot generally enforce law independently. Rapid responses are valuable for sudden threats; long-term monitoring, diplomacy, funding and political influence matter for sustained outcomes. Media can attract funding or distort attention toward charismatic species.",
     "apply": "## Elaborate — A wetland emergency\n1. Consider a fictional sudden deterioration in mudflat habitat and an upstream cross-border pollution concern. Allocate tasks to Ramsar partners, AFCD and WWF-Hong Kong: emergency monitoring, legal response, international coordination, public communication, long-term restoration.\n2. Identify one constraint in each organisation's intervention. Propose a collaborative response with a lead actor and monitoring indicator.\n3. Individually write an evidence-based evaluation of which factor most limits success in this scenario, and explain why a different factor might dominate in another situation.\n**Support:** Because organisation X has ___, it can ___. **Challenge:** Explain how media and political influence might interact with funding and diplomacy.\n**TOK:** How can we separate conservation impact from publicity?\n**CAS:** Produce a fact-checked conservation awareness resource for a local group with permission.\n**International-mindedness:** Migratory species link jurisdictions; negotiate responsibility across East Asian flyway partners.",
@@ -63,9 +63,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/14QbZB5JREAy984bO6-tCt5lB-XTDrO-k/view?usp=drivesdk",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1J1nj7zRzpe5V3h3I7wvhZQnW4vi0sN7y/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
@@ -73,7 +73,7 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
       "url": "https://drive.google.com/file/d/13smn4n0-VpScUynHVVXdrm1KEXDxIb6G/view?usp=drivesdk",
       "section": "background",
@@ -83,9 +83,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1gUMRG037MPTe4I6vl_dR5bV7Tba1hWkG5sFM3uShfLM/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1CIkLcFh1EFy3LE6NORd-bP0q3k4ye8jpWF7VVDTxQns/edit?usp=drivesdk",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",

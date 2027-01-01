@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.3 – Conservation and regeneration | HL 3.3.11–3.3.12",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to construct a positive feedback model of biodiversity recovery and evaluate rewilding benefits and limitations, including food production trade-offs.\n\n**HL syllabus:** 3.3.11–3.3.12 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Explain how restoring ecological processes may produce a reinforcing feedback loop.\n- Analyse biodiversity evidence from Knepp.\n- Evaluate rewilding versus agricultural land use.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
-    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Positive feedback | A reinforcing loop in which a change amplifies the initial change. |\n| Alternative stable states | Different persistent community configurations possible under similar external conditions. |\n| Rewilding | Restoration of ecological processes with reduced ongoing human management. |\n| Trophic interaction | Feeding relationship affecting organisms and ecosystem processes. |\n| Opportunity cost | Value of an alternative use forgone. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Positive feedback | A reinforcing loop in which a change amplifies the initial change. |\n| Alternative stable states | Different persistent community configurations possible under similar external conditions. |\n| Rewilding | Restoration of ecological processes with reduced ongoing human management. |\n| Trophic interaction | Feeding relationship affecting organisms and ecosystem processes. |\n| Opportunity cost | Value of an alternative use forgone. |\n| Trophic cascade | Indirect ecological changes across trophic levels. |\n| Ecological threshold | Point at which a small additional pressure can trigger substantial system change. |\n\n",
     "starter": "## Engage — Can natural processes restore themselves?\n1. Watch the opening of the Natural History Museum Knepp film. Identify an animal that shapes habitats.\n2. Retrieve positive versus negative feedback, using mini-whiteboards.\n3. Close devices; predict whether a reinforcing loop necessarily improves ecosystems.\n**Support:** Positive means reinforcing, not good. **Challenge:** How can the same feedback structure amplify degradation?",
     "acquire": "## Explore — Build and test a feedback loop\n1. Use Activity A to arrange the printed variable cards: native vegetation, food/shelter, animal survival and reproduction, seed dispersal, vegetation recruitment. Connect variables with signed arrows, closing a loop.\n2. Trace the effect of an initial increase through the loop; then trace a drought-driven decrease. Identify limiting factors and possible balancing feedbacks.\n3. Each student draws an annotated loop and explains why reinforcement can support a shift into a different persistent community state. A reinforcing loop is necessary but not sufficient for alternative stable states; the model is a hypothesis.\n**Support:** More food → more survival (+); more seed dispersal → more recruitment (+). **Challenge:** Discuss overgrazing, nonlinear thresholds and evidence needed to establish causality.\n\n## Explain — Knepp and rewilding\nKnepp Wildland in Sussex transitioned from intensive farming in 2001 across approximately 3,500 acres. Free-roaming cattle, pigs, ponies and deer shape a mosaic of grassland, scrub and woodland. Disturbance creates varied niches; vegetation and animal interactions can support recruitment and reproduction. Knepp reports about one-quarter of the 80 Sussex turtle-dove territories estimated in 2019 were at the estate. This is a spatial comparison, not a time series or proof of a specific feedback. Research design should compare baseline and reference sites and account for wider changes. Rewilding can improve biodiversity, carbon storage and tourism but involves opportunity costs, potential food-production displacement, management needs, wildlife conflicts and uncertainty.",
     "apply": "## Elaborate — Land-use decision\n1. In pairs, calculate estimated Knepp turtle-dove territories from county survey data (80 × 0.25). Explain the denominator and what this does not prove.\n2. Use the decision sheet to evaluate a hypothetical farm conversion: retain productive fields, rewild marginal portions, or rewild entire estate. Compare food, biodiversity, farmer income, connectivity, potential leakage and monitoring.\n3. Individually write a CER judgement about the conditions under which rewilding is preferable. Include feedback evidence and a limitation. Connect to Hong Kong habitat restoration: e.g. restore native cover or hydrology, then monitor recruitment.\n**Support:** A benefit, cost and condition for success. **Challenge:** Consider whether agriculture displaced elsewhere could reduce net global gains.\n**TOK:** When do observational patterns justify claims about causal feedback?\n**CAS:** Join an authorised native habitat restoration or monitoring activity.\n**International-mindedness:** Land-use trade-offs differ where food security, tenure, climate and rural incomes differ.",
@@ -63,9 +63,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1sv2fydoHC-HXA3zt_e96v3uIVMVbx0Ip/view?usp=drivesdk",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1_JvEa-dMlIEips2y3x_rjEMzZE2HFLzN/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
@@ -73,7 +73,7 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
       "url": "https://drive.google.com/file/d/1pC5Ho7sJS0DVfUXKMCdmnFBUr_XRWc7t/view?usp=drivesdk",
       "section": "background",
@@ -83,9 +83,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1oKTay5hTsUcykWdkvCYibV5H7rpaNmJ5BQPccmM64t8/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1yYD12ybKYlBR_kK7uowe8u5vrs8udPgs1QOc2RdxVC8/edit?usp=drivesdk",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",

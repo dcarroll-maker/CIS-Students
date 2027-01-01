@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.1 – Biodiversity and evolution | SL/HL 3.1.8",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to calculate and interpret Simpson’s reciprocal index, and design comparable sampling to evaluate change.\n\n**Syllabus:** Topic 3.1 – Biodiversity and evolution | SL/HL 3.1.8 (IB first assessment 2026).\n\n**Key concepts:** Biodiversity, models, evidence, sustainability.\n\n**Inquiry questions:**\n- Calculate D using a given formula.\n- Explain how richness and evenness influence D.\n- Evaluate whether sampling supports comparisons over time.\n\n**ATL:** Thinking — interpret evidence and justify conclusions; Social — compare reasoning with a partner.\n\n**Materials:** Printed activity pack, pen, calculator where needed, mini-whiteboard. Project the introductory video, then close student devices.",
-    "notes": "## Five key terms\n\n| Term | Meaning |\n| --- | --- |\n| N | Total individuals across all species. |\n| n | Number of individuals in one species. |\n| Σ | Sum across all species. |\n| Simpson’s reciprocal index | D = N(N−1) / Σ n(n−1), a numerical measure of species diversity. |\n| Replicate | Independent repeat sample using the same method. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| N | Total individuals across all species. |\n| n | Number of individuals in one species. |\n| Σ | Sum across all species. |\n| Simpson’s reciprocal index | D = N(N−1) / Σ n(n−1), a numerical measure of species diversity. |\n| Replicate | Independent repeat sample using the same method. |\n| Species richness | Number of species in the sampled community. |\n| Evenness | Similarity of the relative abundances of species. |\n\n",
     "starter": "## Engage — Same richness, different diversity?\n1. Retrieve the two measures of species diversity on a mini-whiteboard.\n2. Watch the opening explanation of Simpson’s reciprocal index; note how it combines richness and abundance.\n3. Close devices and predict which sample below should have larger D. Discuss why.",
     "acquire": "## Explore — Calculate by hand\nUse Activity A; the formula required by IB is D = N(N−1) / Σ n(n−1). N is total individuals, n is the abundance of each species. Use this reciprocal form, not 1−D or the original probability index.\n\n| Species | Site A | Site B |\n| --- | --- | --- |\n| 1 | 10 | 31 |\n| 2 | 10 | 5 |\n| 3 | 10 | 3 |\n| 4 | 10 | 1 |\n\n1. In pairs, calculate n(n−1) for each row in A; check the sum with a partner.\n2. Independently calculate all values for B and both D results to two decimal places.\n3. Annotate the chart and compare the two values. Write down what the model cannot tell you.\n**Support:** First row A = 10×9=90; N=40. **Challenge:** Predict what happens if one species has all individuals; consider the case where every species has only one individual.\n\n## Explain — Interpreting D\nFor N>1 and a nonzero denominator, the reciprocal index is at least 1, with larger values indicating higher measured diversity, generally when richness or evenness rises. The finite-sample formula can give values above richness in small samples. If every species has exactly one individual the denominator is zero; report the index as undefined rather than dividing by zero.\n:::answer Reveal calculation\nA: numerator 40×39=1560; denominator 4×90=360; D=4.33. B: denominator 930+20+6+0=956; D=1.63. A has greater measured diversity. One species only gives D=1. No universal threshold defines a healthy ecosystem.\n:::",
     "apply": "## Elaborate — School fieldwork and Hong Kong monitoring\nAFCD’s 2024 Hong Kong Reef Check used 106 dive teams and 33 sites under international survey standards; all 20 assigned indicator groups were recorded. It reported coral cover and indicator abundance, not Simpson’s D for the whole ecosystem.\n1. On Activity B, use the simulated sampling grid to choose four quadrats using random numbers. Tally species in each selected quadrat, pool counts and compute D. Compare with another pair's sample.\n2. Decide how to compare two similar sites or repeat a survey next year: specify quadrat size, number, method, timing, identification and replication.\n3. Write a CER explaining why a change in D cannot establish that a specific human activity caused the change.\n**Support:** Fill the calculation table first. **Challenge:** Explain why unequal count sizes, rare species and pooled samples affect interpretation.\n**International-mindedness:** Standardised protocols enable comparison across countries, but local ecologists must interpret different natural baselines.\n**TOK:** What is lost when a whole community becomes one number?",
@@ -70,9 +70,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1d_JTf-AgBpwxUbTjwbPdkZ7I5U653Kb3/view",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1i7K-os1SkwLqIkpbstoShkTo7HAwH4-K/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "CIS original resource",
       "licence": "Student-domain reader",
@@ -80,9 +80,9 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
-      "url": "https://drive.google.com/file/d/1DNJhLrXbEH5jrY7Jf-08EMUmBq2hsKUB/view",
+      "url": "https://drive.google.com/file/d/1DNJhLrXbEH5jrY7Jf-08EMUmBq2hsKUB/view?usp=drivesdk",
       "section": "background",
       "source": "CIS original resource",
       "licence": "Student-domain reader",
@@ -90,9 +90,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/10BOmAQiN4Ew8_8RutZDhJJy4z1XEXLkCPmlvplWFRZI/edit",
+      "url": "https://docs.google.com/document/d/11lyzUGI-Mg8TZN9Zyn7waK2jmRe0VIaPzMGux5nEqKU/edit?usp=drivesdk",
       "section": "background",
       "source": "CIS original resource",
       "licence": "Student-domain reader",

@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.1 – Biodiversity and evolution | SL/HL 3.1.7",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to distinguish richness from evenness and use abundance data to compare species diversity.\n\n**Syllabus:** Topic 3.1 – Biodiversity and evolution | SL/HL 3.1.7 (IB first assessment 2026).\n\n**Key concepts:** Biodiversity, systems, resilience.\n\n**Inquiry questions:**\n- Distinguish richness and evenness.\n- Compare communities with equal richness but different abundance distributions.\n- Evaluate whether counts alone justify a conservation decision.\n\n**ATL:** Thinking — interpret evidence and justify conclusions; Social — compare reasoning with a partner.\n\n**Materials:** Printed activity pack, pen, calculator where needed, mini-whiteboard. Project the introductory video, then close student devices.",
-    "notes": "## Five key terms\n\n| Term | Meaning |\n| --- | --- |\n| Species richness | Number of distinct species in a community. |\n| Abundance | Number of individuals of a species in a defined sample. |\n| Relative abundance | Proportion of the total sample belonging to a species. |\n| Evenness | How similar species abundances are. |\n| Species diversity | Combined consideration of richness and evenness. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Species richness | Number of distinct species in a community. |\n| Abundance | Number of individuals of a species in a defined sample. |\n| Relative abundance | Proportion of the total sample belonging to a species. |\n| Evenness | How similar species abundances are. |\n| Species diversity | Combined consideration of richness and evenness. |\n| Sampling effort | Amount of time, space or number of samples used to collect data. |\n| Dominance | Concentration of abundance in one or a few species. |\n\n",
     "starter": "## Engage — Which community is more diverse?\n1. Look at the projected community abundance model and predict what a biodiversity survey should measure.\n2. Watch the introductory clip; identify the difference between numbers of species and numbers of individuals.\n3. Close devices. On a whiteboard, draw two communities with four species each, but different evenness. Explain to a partner.\n**Support:** Use four colours or symbols. **Challenge:** Can richness rise while evenness falls?",
     "acquire": "## Explore — Count, compare and justify\nUse Activity A. These are hypothetical equal-area plant samples, not field observations.\n\n| Species | A | B | C |\n| --- | --- | --- | --- |\n| 1 | 10 | 31 | 15 |\n| 2 | 10 | 5 | 15 |\n| 3 | 10 | 3 | 10 |\n| 4 | 10 | 1 | 0 |\n\n1. Individually calculate richness and total abundance for A, B and C.\n2. In pairs, calculate relative abundance for species 1 in A and B. Annotate the bar chart and rank A and B for evenness.\n3. Discuss A versus C: which has higher richness, and which has the more balanced distribution? Do not assume richness and evenness always change together.\n**Support:** Relative abundance = count / total × 100. **Core:** Justify using both measures. **Challenge:** Design a fourth community with higher richness but low evenness.\n\n## Explain — What does diversity actually measure?\nRichness counts species, evenness describes how balanced their abundances are. Two communities with the same richness can have very different dominance patterns. A high individual count is not necessarily a diverse community.\n1. Each pair exchanges a labelled bar chart with another pair.\n2. Each student writes a two-sentence comparison supported by figures. Complete the knowledge checks before progressing.\n:::answer Reveal model reasoning\nA and B both have richness 4 and N=40. A has equal abundance; B is dominated by species 1 (77.5% versus 25% in A). C has richness 3 and N=40. Its three species have relatively similar abundance, but it contains fewer species than A.\n:::",
     "apply": "## Elaborate — Hong Kong Reef Check\nAFCD's 2024 survey covered 33 sites and recorded all 20 assigned indicator species across the survey. Coral cover varied between 12.8% and 75.1%; 11 sites exceeded 50%. The survey is part of an internationally standardised monitoring programme. Coral cover measures habitat coverage, not the evenness of fish communities.\n1. In groups, decide which data measure richness, which measure cover, and what extra data are required for evenness.\n2. Design a comparable survey of two school garden plots: equal area, similar time/conditions, random or systematic replication and consistent identification.\n3. Complete an individual CER response: “Is high coral cover sufficient evidence of high species diversity?” Use the data and acknowledge a limitation.\n**Support:** Claim + evidence + reasoning; distinguish cover from count. **Challenge:** Evaluate detection bias for cryptic species.\n**International-mindedness:** Compare Hong Kong's volunteer Reef Check with international standardised monitoring; discuss why local expertise matters.\n**TOK:** How does choosing an indicator group influence what we think we know about biodiversity?",
@@ -70,9 +70,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1CSR5bumUAlXuToMhWzzX2-Z5aaORP9YG/view",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Rzf6_NnyALGjzz44k9N7P51IvTwMViNM/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "CIS original resource",
       "licence": "Student-domain reader",
@@ -80,9 +80,9 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
-      "url": "https://drive.google.com/file/d/16TlJIUA60Oq0fZNQERfmqLmSQCPfzkyU/view",
+      "url": "https://drive.google.com/file/d/16TlJIUA60Oq0fZNQERfmqLmSQCPfzkyU/view?usp=drivesdk",
       "section": "background",
       "source": "CIS original resource",
       "licence": "Student-domain reader",
@@ -90,9 +90,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1Z4n-Tjptl7izs4jqcsGhVVYexOEBhk0QL5dRUXBOYU8/edit",
+      "url": "https://docs.google.com/document/d/1o7-tJ9AnfAnDzfNJUD_b8BeGq4LHKKDKMSJxl1oEXYw/edit?usp=drivesdk",
       "section": "background",
       "source": "CIS original resource",
       "licence": "Student-domain reader",

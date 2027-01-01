@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.2 – Human impact on biodiversity | HL 3.2.10",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to evaluate the conflict between palm oil expansion, sustainable development and biodiversity conservation in Malaysian and Indonesian Borneo.\n\n**HL syllabus:** 3.2.10 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Explain why palm oil production expands in species-rich regions.\n- Analyse the land-use trade-off using actual global data.\n- Evaluate policies that protect biodiversity while supporting livelihoods.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
-    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Opportunity cost | The value of the next-best alternative forgone. |\n| Monoculture | Cultivation dominated by one crop species. |\n| Externality | A cost or benefit not included in the private market transaction. |\n| Leakage | Displacement of an environmental impact to another location. |\n| Certification | Verification of compliance with a specified production standard. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Opportunity cost | The value of the next-best alternative forgone. |\n| Monoculture | Cultivation dominated by one crop species. |\n| Externality | A cost or benefit not included in the private market transaction. |\n| Leakage | Displacement of an environmental impact to another location. |\n| Certification | Verification of compliance with a specified production standard. |\n| Land-use change | Conversion of land from one use or cover type to another. |\n| Yield | Output of a crop per unit area or time. |\n\n",
     "starter": "## Engage — Which oil needs least land?\n1. Look at the Sabah plantation photograph. Contrast habitat structure with forest.\n2. Watch the IUCN palm-oil video; identify one biodiversity issue and one development benefit.\n3. Close devices; predict whether a blanket palm-oil boycott always reduces land conversion.\n**Support:** Yield = output per unit area. **Challenge:** What would consumers use instead?",
     "acquire": "## Explore — Data and land-use model\nIUCN’s 2018 brief reported that palm oil produced about 35% of global vegetable oil on less than 10% of land allocated to oil crops; about 85% of palm-oil supply came from Indonesia and Malaysia. Dates matter: these are historic global estimates, not current annual values.\n1. Use Activity A to calculate an approximate palm-oil output-per-land-share ratio using 10 as an upper bound; compare 35/10 with 65/90 for other oil crops. Treat these as approximate comparative ratios, not measured yields.\n2. For a hypothetical 100-unit demand, compare converting existing cropland versus clearing rainforest. Explain why yield alone cannot decide sustainability.\n3. Each student sketches a chain linking demand, expansion, forest fragmentation and species decline.\n**Support:** Percent output ÷ percent land. **Challenge:** Explain how lower demand, higher yield or shifts to other oils might alter total land use.\n\n## Explain — Conflict and trade-offs\nOil palm is productive in tropical regions and supports export earnings, employment and smallholder incomes. Expansion into forests and peatlands can remove habitat, isolate orangutan populations, release carbon and reduce ecosystem services. Market prices may omit these external costs. A blanket substitution may increase land demand elsewhere; certification, traceability, no-deforestation rules, protecting high conservation value sites and improving yields on existing farmland can reduce harms, but depend on implementation, land rights, enforcement and avoiding leakage.",
     "apply": "## Elaborate — Stakeholder negotiation\n1. In groups of four, use the role cards: smallholder, producer, conservation scientist, local community. Each proposes one policy and identifies a cost.\n2. Negotiate a three-part plan: protect intact forest and corridors; improve livelihoods/yields on existing land; monitor supply chains and enforce rules.\n3. Independently write CER: recommend a policy bundle instead of a blanket boycott; include a counterargument and monitoring indicator.\n**Support:** Benefit to ___, cost to ___; monitor ___. **Challenge:** Distinguish genuine reduced loss from displacement to unmonitored sites.\n**TOK:** When do economic indicators omit ecological or cultural value?\n**CAS:** Audit palm-oil product labels with school approval and explore responsible sourcing claims.\n**International-mindedness:** Explore consumer responsibility in Hong Kong and economic livelihoods in producing countries.",
@@ -63,9 +63,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1KdDSMUEHnR0ylHKu5RTPyV7SFxV3AFjm/view?usp=drivesdk",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1-FqCATjyc1HBSs26gW9FmX3DBNaG4ZIB/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
@@ -73,7 +73,7 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
       "url": "https://drive.google.com/file/d/1Kk25SLHrOrB8S9jkqYVZxMkU9NwX62rk/view?usp=drivesdk",
       "section": "background",
@@ -83,9 +83,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1E1SL0KoPFMZ5vv7ZOOq2666Mrwdvpho-s9bo8-_L3L0/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1Ag9haUjggmGmbGIC1whe_4QyIgYfe6cTZCXqClZCqS0/edit?usp=drivesdk",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",

@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.3 – Conservation and regeneration | SL/HL 3.3.1–3.3.3",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to justify biodiversity conservation and compare species-based and habitat-based strategies using named examples.\n\n**SL syllabus (also shared with HL):** 3.3.1–3.3.3 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Explain different justifications for conserving biodiversity.\n- Distinguish in situ and ex situ strategies.\n- Evaluate mixed approaches and flagship roles.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
-    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| In situ | Conservation within natural habitats. |\n| Ex situ | Conservation outside natural habitats. |\n| Flagship species | A species used to mobilise public support. |\n| Keystone species | A species with a disproportionately large ecological influence. |\n| Endangered species | Species in the IUCN EN category facing very high extinction risk. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| In situ | Conservation within natural habitats. |\n| Ex situ | Conservation outside natural habitats. |\n| Flagship species | A species used to mobilise public support. |\n| Keystone species | A species with a disproportionately large ecological influence. |\n| Endangered species | Species in the IUCN EN category facing very high extinction risk. |\n| Intrinsic value | Value of nature independent of its usefulness to humans. |\n| Ecosystem service | Benefit people obtain from ecosystems. |\n\n",
     "starter": "## Engage — Where should conservation happen?\n1. Watch the Svalbard seed vault video; identify what is being conserved and where.\n2. Retrieve one reason biodiversity supports resilience.\n3. Close devices. On mini-whiteboards classify habitat protection and seed storage.\n**Challenge:** Can either be sufficient alone?",
     "acquire": "## Explore — Strategy sort on paper\n1. In pairs, sort case cards: Svalbard seed storage, Chengdu panda breeding, Mai Po habitat management, Sichuan panda reserves, CITES trade restrictions, Romer's frog mixed approach.\n2. Label in situ, ex situ, regulatory or mixed. Explain each placement.\n3. Each student selects two clear in situ and two ex situ examples and writes a reason.\n**Support:** In situ = on-site in natural habitat. **Challenge:** Explain why CITES is species-focused regulation, not captive breeding.\n\n## Explain — Values and methods\nConservation can be justified aesthetically (beauty), ecologically (ecosystem function/resilience), economically (services/livelihoods), ethically (intrinsic value or responsibility), and socially (culture, identity, recreation). In situ protection sustains ecological interactions; ex situ preserves genetic material or populations outside habitat but cannot alone maintain ecosystems. Species-based measures target particular species; habitat-based approaches address assemblages and processes. Flagships attract support, whereas keystones have disproportionate functional effects; one species can be both but this is not automatic.",
     "apply": "## Elaborate — A realistic conservation portfolio\nSvalbard holds duplicate crop seed samples; these insure collections against loss but do not protect wild habitat. Chengdu breeds pandas ex situ; Sichuan Giant Panda Sanctuaries protect 924,500 ha (UNESCO listed area). Mai Po conserves wetland habitat in Hong Kong; Romer's tree frog conservation combines captive breeding/translocation and habitat protection.\n1. Groups choose a portfolio for a threatened endemic frog with three action tokens. Use the strategy cards and five value lenses.\n2. Explain how each action addresses a different threat. State a trade-off and indicator of success.\n3. Each student records a separate justification and evaluates a flagship campaign compared with targeted habitat protection.\n**Support:** Action → threat reduced → expected outcome. **Challenge:** Discuss representation of non-charismatic species.\n**TOK:** Is intrinsic value measurable, and should it have to be?\n**CAS:** With school approval, support awareness or a habitat stewardship activity linked to Mai Po or another local habitat.\n**International-mindedness:** Compare cultural, economic and ecological priorities for conservation across communities.",
@@ -63,9 +63,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1dfgf41Nb7YfU7WpAZJzLS_rDYAFSrus3/view?usp=drivesdk",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1_9ufY0-9wifjfHiulZJKunK0LKXNoDrZ/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
@@ -73,7 +73,7 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
       "url": "https://drive.google.com/file/d/1K5FCMktItaMBBHzz26wPXASNkU1Cm8e4/view?usp=drivesdk",
       "section": "background",
@@ -83,9 +83,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1-qqxJoq1owNJn0cq5wZ8bJIP9MPJUDQ9Yk5QKcz3PB4/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1i_aRGfYOniJ0FKX05R9m_o039_N4Qbxx7cMCv4NqYU8/edit?usp=drivesdk",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",

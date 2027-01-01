@@ -1,0 +1,16 @@
+#lesson .ess-opening-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0}
+#lesson .ess-opening-card{display:flex;align-items:center;gap:14px;border:1px solid #d6c6cc;border-radius:12px;padding:12px;background:#fff;color:#46242f;text-decoration:none;overflow:hidden}
+#lesson .ess-opening-card img{width:37%;max-height:145px;object-fit:contain;border-radius:5px;margin:0;align-self:center}
+#lesson .ess-opening-card h3{margin:0 0 6px;font-size:1.04rem}#lesson .ess-opening-card p{margin:0;font-size:.95rem;color:#41464c}
+#lesson .ess-reading-help{font-size:.84rem;color:#5a5a5a}
+#lesson .ess-activity-preview,#lesson .ess-skill-check{border:1px solid #dbc3cc;border-left:4px solid #76273c;padding:16px;margin:18px 0;background:#f8f6f7;border-radius:9px}
+#lesson .ess-activity-preview h3,#lesson .ess-skill-check h3{margin:0 0 8px;color:#67273c}
+#lesson .ess-activity-actions{display:flex;flex-wrap:wrap;gap:10px;margin:10px 0;align-items:center}
+#lesson .ess-activity-actions a,#lesson .ess-activity-actions button{background:#fff;border:1px solid #b49ba6;border-radius:6px;padding:9px 13px;color:#67273c;font-weight:650;font-size:.94rem;text-decoration:none;cursor:pointer}
+#lesson .ess-preview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+#lesson .ess-preview-grid a:only-child{grid-column:1/-1;max-width:660px;width:100%;justify-self:center}
+#lesson .ess-preview-grid img{display:block;width:100%;height:auto;margin:0;background:#fff;border:1px solid #ddd;box-shadow:0 2px 6px #0001}
+#lesson .ess-skill-check summary{cursor:pointer;font-weight:650;color:#67273c}
+@media(max-width:640px){#lesson .ess-opening-grid,#lesson .ess-preview-grid{grid-template-columns:1fr}#lesson .ess-opening-card img{max-height:110px}}
+@media print{#lesson .ess-opening-grid,#lesson .ess-activity-actions,#lesson .ess-reading-help{display:none!important}}
+[data-classroom-toolbar] .cis-classroom-controls input[aria-label="Activity timer minutes"],[data-classroom-toolbar] .cis-classroom-controls output,[data-classroom-toolbar] .cis-classroom-controls button:nth-of-type(3),[data-classroom-toolbar] .cis-classroom-controls button:nth-of-type(4),[data-classroom-toolbar] .cis-classroom-controls button:nth-of-type(5){display:none!important}

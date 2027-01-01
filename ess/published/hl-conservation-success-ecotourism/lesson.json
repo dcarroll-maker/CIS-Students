@@ -7,7 +7,7 @@
   "syllabus": "Topic 3.3 – Conservation and regeneration | HL 3.3.13–3.3.14",
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to evaluate conservation success at three levels and assess the ecological and social trade-offs of ecotourism in a named protected area.\n\n**HL syllabus:** 3.3.13–3.3.14 (first assessment 2026).\n\n**Key concepts:** Systems, change, equilibrium, resilience and sustainability.\n\n**Inquiry questions:**\n- Evaluate the success of the Green Belt Movement using three criteria.\n- Explain how ecotourism can link local livelihoods and biodiversity.\n- Justify visitor management in Mai Po.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
-    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Output | An activity or product delivered by a project. |\n| Outcome | A change in ecological or social conditions resulting from action. |\n| Ecotourism | Responsible nature-focused travel intended to benefit conservation and communities. |\n| Leakage | Revenue leaving the local economy rather than benefiting residents. |\n| Counterfactual | An estimate of what would have happened without the intervention. |",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Output | An activity or product delivered by a project. |\n| Outcome | A change in ecological or social conditions resulting from action. |\n| Ecotourism | Responsible nature-focused travel intended to benefit conservation and communities. |\n| Leakage | Revenue leaving the local economy rather than benefiting residents. |\n| Counterfactual | An estimate of what would have happened without the intervention. |\n| Baseline | Measurement of conditions before an intervention. |\n| Stakeholder | Person or group affected by or able to influence a decision. |\n\n",
     "starter": "## Engage — What counts as success?\n1. On a whiteboard, write one ecological indicator and one social indicator of rewilding success.\n2. Watch WWF’s ecotourism stimulus. Identify a benefit the film claims and one piece of evidence that would test it.\n3. Close devices. Work with the evidence cards in Activity A.\n**Support:** Trees planted is an output; surviving native trees are an outcome. **Challenge:** Why might tourism revenue obscure who benefits?",
     "acquire": "## Explore — Evidence audit: Kenya\n1. Read the Green Belt Movement case card: established in 1977, it trains communities, especially women, in tree planting, restoration and livelihoods. Goldman Environmental Prize reports over 51 million trees planted and more than 5,000 nurseries.\n2. In pairs, classify each piece of evidence under the project goals, community reception, and whether it is the best conservation approach. Add a missing measure for each.\n3. Individually write one supported judgement and one limitation. Do not equate trees planted with trees surviving or biodiversity restored.\n**Support:** “The evidence indicates ___, but we would need ___.” **Challenge:** Propose a matched comparison area and discuss selection bias.\n\n## Explain — Three-level evaluation and tourism\nAssess whether planned targets were met, whether affected communities received and supported the project, and whether the strategy was the best available conservation option. Use baseline and follow-up data, representative stakeholder views, biodiversity indicators, costs and a credible comparison. At Mai Po, WWF-Hong Kong manages guided public eco-visits on designated trails with interpretation and birdwatching hides. Revenue and education can fund management and build community support, but disturbance, trampling, transport emissions, inequitable distribution and dependence on tourism are potential costs. Namibia’s 2023 community conservation report records N$111.17 million from tourism out of N$166.86 million total cash and in-kind community benefits. This is aggregate economic evidence, not proof of biodiversity improvement at Mai Po or Namibia.",
     "apply": "## Elaborate — Paper visitor-management panel\n1. Use Activity B: calculate Namibia’s tourism share of benefits. Identify two limitations of that metric.\n2. Four roles (reserve manager, local resident, tour operator, conservation scientist) propose a visitor policy for Mai Po. Each records a preferred strategy and the indicator to monitor.\n3. Individually construct a CER recommending regulated ecotourism or another strategy; include a counterargument.\n**Support:** Visitor caps → less disturbance → ___; revenue → habitat management → ___. **Challenge:** Design a neutral questionnaire question to test community reception and identify sampling bias.\n**TOK:** Whose knowledge should count when different stakeholders disagree about conservation success?\n**CAS:** With school approval, organise a wetland awareness campaign or responsible visit.\n**International-mindedness:** Compare Kenyan grassroots restoration, Namibian community benefits and Hong Kong visitor governance.",
@@ -63,9 +63,9 @@
   "resources": [
     {
       "id": "worksheet",
-      "title": "Printable activities and assessment",
-      "type": "pdf",
-      "url": "https://drive.google.com/file/d/1h76zf-KzLWFFiw7q7RBxZSJJm6WnsbPK/view?usp=drivesdk",
+      "title": "Editable activity pack · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1r-k6IKmNv2L4Wo5pGD8v_T1ZgfhFXZR1/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
@@ -73,7 +73,7 @@
     },
     {
       "id": "notes-pdf",
-      "title": "Print-ready student notes",
+      "title": "Student notes · Print PDF",
       "type": "pdf",
       "url": "https://drive.google.com/file/d/1pcd4zQjtAwgaV4K-G-VzjwWJd5mWCNvD/view?usp=drivesdk",
       "section": "background",
@@ -83,9 +83,9 @@
     },
     {
       "id": "notes-doc",
-      "title": "Editable student notes",
+      "title": "Student notes · Google Docs",
       "type": "document",
-      "url": "https://docs.google.com/document/d/1KLsKsC1q1sa1XsABDQbhWoHHmQ-ofjddVsUtZzYG4pk/edit?usp=drivesdk",
+      "url": "https://docs.google.com/document/d/1NX2cQTa-Z93rvU43QOG1yaSP3FD1wW_xrxDxWTo_7pw/edit?usp=drivesdk",
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
