@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.11.0 — expanded examination writing centre
+
+Five paper-first guides, eight reusable CER workshop modes, an essay studio, data and evidence practice, model writing and command terms. 812 consolidated exercises and 67 focused practice sets. [Release notes](EXAM_WRITING_V5110_CHANGELOG.md).
+
 ## V5.10.1 — exam guide navigation
 
 Prominent exam writing links in both course menus and assessment hubs, with cache-busted navigation assets. [Release notes](EXAM_WRITING_V5100_CHANGELOG.md).
