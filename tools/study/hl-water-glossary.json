@@ -1,0 +1,437 @@
+[
+  {
+    "id": "e-4-hl-blue-water",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Blue water",
+    "definition": "Surface water and groundwater in rivers, lakes and aquifers.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-green-water",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Green water",
+    "definition": "Precipitation held as soil moisture available to vegetation and evapotranspiration.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-environmental-flow",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Environmental flow",
+    "definition": "Flow quantity, timing and quality required to sustain freshwater ecosystems and dependent people.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-abstraction",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Abstraction",
+    "definition": "Removal of water from a natural store or flow.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-governance",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Governance",
+    "definition": "Institutions, rules, monitoring and accountability shaping decisions.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-virtual-water",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Virtual water",
+    "definition": "Water used along a product's supply chain, effectively embodied in traded goods.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-green-footprint",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Green footprint",
+    "definition": "Rainwater consumed by production, generally through crop evapotranspiration.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-blue-footprint",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Blue footprint",
+    "definition": "Surface/groundwater consumed, not simply all withdrawals.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-grey-footprint",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Grey footprint",
+    "definition": "Theoretical dilution volume required to meet a specified water-quality standard.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-citizen-science",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Citizen science",
+    "definition": "Public participation in scientific data gathering or analysis using shared methods.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-physical-scarcity",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Physical scarcity",
+    "definition": "Insufficient available water relative to needs.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-economic-scarcity",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Economic scarcity",
+    "definition": "Water access constrained by infrastructure, finance or institutions.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-renewable-internal-freshwater",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Renewable internal freshwater",
+    "definition": "River flow and groundwater recharge generated from precipitation within a country.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-per-capita-availability",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Per-capita availability",
+    "definition": "Resource volume divided by population, typically m³/person/year.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-water-stress-ratio",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Water stress ratio",
+    "definition": "Withdrawal or demand divided by available supply under a specified indicator definition.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-aggregate-indicator",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Aggregate indicator",
+    "definition": "Summary statistic potentially obscuring spatial and temporal variation.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-transboundary-basin",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Transboundary basin",
+    "definition": "Drainage basin crossing jurisdictional borders.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-riparian-state",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Riparian state",
+    "definition": "Jurisdiction sharing a watercourse.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-inter-basin-transfer",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Inter-basin transfer",
+    "definition": "Movement of water from one drainage basin to another.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-barrage",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Barrage",
+    "definition": "Barrier across a channel or estuary used to control flow or retain water.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-aquifer-storage-and-recovery-asr",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Aquifer storage and recovery (ASR)",
+    "definition": "Injection or recharge of water into an aquifer for later recovery.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-managed-aquifer-recharge-mar",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Managed aquifer recharge (MAR)",
+    "definition": "Purposeful augmentation of groundwater recharge, including infiltration systems.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-cloud-seeding",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Cloud seeding",
+    "definition": "Attempt to modify suitable cloud microphysics to enhance precipitation.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-brine",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Brine",
+    "definition": "Concentrated saline reject stream from desalination.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-recovery-ratio",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Recovery ratio",
+    "definition": "Product water volume divided by feed volume.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-energy-intensity",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Energy intensity",
+    "definition": "Energy consumed per unit product, e.g. kWh/m³.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-saline-intrusion",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Saline intrusion",
+    "definition": "Movement of saline water into an aquifer or river previously fresher.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-safely-managed-drinking-water",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Safely managed drinking water",
+    "definition": "Improved source on premises, available when needed and free from specified contamination under JMP definition.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-hl-sanitation",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "HL",
+    "term": "Sanitation",
+    "definition": "Safe management of human excreta and access to hygienic facilities.",
+    "strands": [
+      "e-4-2"
+    ],
+    "sources": [
+      "Original CIS HL lesson definition"
+    ],
+    "aliases": []
+  }
+]

@@ -1286,9 +1286,7 @@
       "limit": "Does not predict date of collapse or local extraction cap.",
       "source": "https://doi.org/10.1126/sciadv.adh2458",
       "task": "Evaluate the role of local water-use regulation and international cooperation in reducing risks from freshwater change. Refer to a named example and at least two HL lenses.",
-      "topics": [
-        "g-a"
-      ]
+      "topics": []
     },
     {
       "id": "hl-cotton-footprints",
@@ -1345,7 +1343,7 @@
       "id": "hl-neskantaga-water-equity",
       "title": "Neskantaga First Nation and drinking-water equity",
       "place": "Ontario, Canada",
-      "date": "Wired for water: electrification of desalination",
+      "date": "2024 joint statement, 29-year advisory",
       "kind": "HL water evidence",
       "evidence": "2024 joint statement marked 29 years under a drinking-water advisory and CAD 29.4 million in retrofit investments.",
       "reasoning": "National abundance does not ensure safe service; governance, treatment, maintenance and rights matter.",
@@ -2944,6 +2942,26 @@
     "london-congestion-charge": {
       "compareId": "hk-harbour-tolls",
       "question": "Compare London area charging with Hong Kong crossing charges; evaluate displacement, congestion reduction, transport alternatives and equity."
+    },
+    "hl-freshwater-boundary-2023": {
+      "compareId": "aral-water-balance",
+      "question": "Compare a global freshwater-change boundary with the Aral Sea water balance. Explain why a global risk signal cannot define a local allocation."
+    },
+    "hl-cotton-footprints": {
+      "compareId": "aral-water-balance",
+      "question": "Compare modeled cotton footprints with the Aral Sea basin. Evaluate why a total footprint may conceal local blue-water ecosystem impacts."
+    },
+    "hl-water-stress-wdi": {
+      "compareId": "jordan-singapore-water-security",
+      "question": "Compare internal renewable water resources in Jordan and Canada with the Singapore water security case. Explain why different indicators lead to different conclusions."
+    },
+    "hl-dongjiang-capacity": {
+      "compareId": "singapore-newater",
+      "question": "Compare Hong Kong’s Dongjiang transfer with Singapore NEWater. Evaluate how each portfolio reduces one dependency but creates different energy and governance constraints."
+    },
+    "hl-neskantaga-water-equity": {
+      "compareId": "sanitation-service-gap",
+      "question": "Compare Neskantaga’s dated drinking-water advisory with the global sanitation service gap. Evaluate why national or global resource abundance does not ensure equitable access."
     }
   },
   "enquiries": [

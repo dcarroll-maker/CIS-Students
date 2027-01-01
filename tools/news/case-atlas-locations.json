@@ -1291,7 +1291,7 @@
         "label": "Three Gorges Dam, Hubei, China",
         "coords": [
           30.82,
-          111.0
+          111
         ],
         "region": "Asia"
       }
@@ -1335,6 +1335,86 @@
         ],
         "region": "Europe"
       }
+    ],
+    "hl-cotton-footprints": [
+      {
+        "label": "India, national context",
+        "coords": [
+          22,
+          79
+        ],
+        "region": "Asia"
+      },
+      {
+        "label": "China, national context",
+        "coords": [
+          35,
+          105
+        ],
+        "region": "Asia"
+      },
+      {
+        "label": "Uzbekistan, national context",
+        "coords": [
+          41,
+          64
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hl-water-stress-wdi": [
+      {
+        "label": "Jordan, national context",
+        "coords": [
+          31,
+          36
+        ],
+        "region": "Asia"
+      },
+      {
+        "label": "India, national context",
+        "coords": [
+          22,
+          79
+        ],
+        "region": "Asia"
+      },
+      {
+        "label": "Ghana, national context",
+        "coords": [
+          8,
+          -1
+        ],
+        "region": "Africa"
+      },
+      {
+        "label": "Canada, national context",
+        "coords": [
+          56,
+          -106
+        ],
+        "region": "North America"
+      }
+    ],
+    "hl-dongjiang-capacity": [
+      {
+        "label": "Dongjiang–Hong Kong, regional context",
+        "coords": [
+          23,
+          114
+        ],
+        "region": "Asia"
+      }
+    ],
+    "hl-neskantaga-water-equity": [
+      {
+        "label": "Northern Ontario, regional context (not community coordinates)",
+        "coords": [
+          52,
+          -87
+        ],
+        "region": "North America"
+      }
     ]
   },
   "unmapped": [
@@ -1354,6 +1434,7 @@
     "global-climate-ar6",
     "montreal-protocol",
     "ipbes-invasive-2023",
-    "biodiversity-30x30"
+    "biodiversity-30x30",
+    "hl-freshwater-boundary-2023"
   ]
 }

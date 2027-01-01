@@ -79,6 +79,13 @@ for group,short,long in [('e-2','NPP','Net primary productivity (NPP)'),('e-2','
             target[prop]=list(dict.fromkeys(target[prop]+old[prop]))
         if short not in target['aliases']:target['aliases'].append(short)
 data={'version':'1.1.0','groups':list(groups.values()),'strands':[{'id':s['id'],'topic':s['topic'],'label':s['title']} for s in strands.values()],'entries':sorted(records.values(),key=lambda x:(x['subject'],x['term'].casefold(),x['topic']))}
+# Additional published HL water terms, kept as a source-controlled supplement.
+extra=read(here/'hl-water-glossary.json')
+known={r['id'] for r in data['entries']}
+for r in extra:
+    if r['id'] not in known:
+        data['entries'].append(r)
+        known.add(r['id'])
 (here/'glossary.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
 from collections import Counter
 print(len(data['entries']), Counter(r['subject'] for r in data['entries']),Counter(r['level'] for r in data['entries']))

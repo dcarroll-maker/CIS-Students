@@ -3,6 +3,63 @@
 // Images are contextual unless their caption explicitly identifies the event.
 (function(root){
  const records={
+
+  "hl-freshwater-boundary-2023": {
+    "caption": "Contextual illustration of freshwater disruption: abandoned ships on the former Aral Sea, Kazakhstan (not global boundary measurement).",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAralShip.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/AralShip.jpg/330px-AralShip.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/AralShip.jpg?width=480",
+    "credit": "Staecker",
+    "license": "Public domain",
+    "licenseURL": "https://commons.wikimedia.org/wiki/File%3AAralShip.jpg",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "hl-cotton-footprints": {
+    "caption": "Contextual irrigation example in Karnataka, India (not a verified cotton field or footprint measurement).",
+    "source": "https://commons.wikimedia.org/wiki/File%3AWater_flowing_from_an_irrigation_pipe_into_agricultural_farmland_in_Raichur%2C_Karnataka%2C_India.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Water_flowing_from_an_irrigation_pipe_into_agricultural_farmland_in_Raichur%2C_Karnataka%2C_India.jpg/330px-Water_flowing_from_an_irrigation_pipe_into_agricultural_farmland_in_Raichur%2C_Karnataka%2C_India.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Water_flowing_from_an_irrigation_pipe_into_agricultural_farmland_in_Raichur%2C_Karnataka%2C_India.jpg?width=480",
+    "credit": "Nanditha Gogate, WELL Labs",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "hl-water-stress-wdi": {
+    "caption": "Contextual drought example at Cape Town's Theewaterskloof Dam, 2018 (not the WDI indicator or a pictured study country).",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATheewaterskloof_sandscape_2018-03-11.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Theewaterskloof_sandscape_2018-03-11.jpg/330px-Theewaterskloof_sandscape_2018-03-11.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Theewaterskloof_sandscape_2018-03-11.jpg?width=480",
+    "credit": "Zaian",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "hl-dongjiang-capacity": {
+    "caption": "High Island Reservoir, Hong Kong, 2023 (regional freshwater context; not Dongjiang transfer infrastructure).",
+    "source": "https://commons.wikimedia.org/wiki/File%3AHigh_Island_Reservoir_2023072302.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/High_Island_Reservoir_2023072302.jpg/330px-High_Island_Reservoir_2023072302.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/High_Island_Reservoir_2023072302.jpg?width=480",
+    "credit": "Huangdan2060",
+    "license": "CC BY 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "hl-neskantaga-water-equity": {
+    "caption": "Comparative sanitation context: Malawi pit latrine and handwashing facility (not Neskantaga or Canada).",
+    "source": "https://commons.wikimedia.org/wiki/File%3APit_latrine_with_handwashing_facility_%286618612005%29.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Pit_latrine_with_handwashing_facility_%286618612005%29.jpg/330px-Pit_latrine_with_handwashing_facility_%286618612005%29.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Pit_latrine_with_handwashing_facility_(6618612005).jpg?width=480",
+    "credit": "SuSanA Secretariat",
+    "license": "CC BY 2.0",
+    "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  }
+,
 "cape-town-day-zero": {
     "caption": "Exposed reservoir bed at Theewaterskloof Dam, March 2018 (regional water supply)",
     "source": "https://commons.wikimedia.org/wiki/File%3ATheewaterskloof_sandscape_2018-03-11.jpg",
