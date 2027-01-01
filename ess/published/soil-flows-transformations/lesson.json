@@ -1,0 +1,395 @@
+{
+  "schema": 1,
+  "id": "soil-flows-transformations",
+  "subject": "ess",
+  "title": "5.1.4–5.1.8 — How do inputs, outputs and transformations regulate soil?",
+  "level": "SL",
+  "syllabus": "Topic 5.1 – Soil | SL 5.1.4–5.1.8",
+  "sections": {
+    "background": "**Learning objective:** Construct a soil-system flow diagram and distinguish transfers from transformations using measured or estimated soil-loss evidence.\n\n**SL syllabus:** 5.1.4–5.1.8 (first assessment 2026).\n\n**Success criteria:** Classify input/output, transfer/transformation; relate soil to water, carbon and nitrogen cycles; interpret erosion rates.\n\n**Key concepts:** Systems, cycling, sustainability, change\n\n**Inquiry questions:**\n- When does movement become loss?\n- How does soil link the water and nutrient cycles?\n- Can soil conservation be evaluated statistically?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Input | Matter or energy entering a system. |\n| Output | Matter or energy leaving a system. |\n| Transfer | Movement of matter or energy without change of form. |\n| Transformation | Change of physical or chemical form. |\n| Infiltration | Entry of water into soil. |\n| Percolation | Downward movement through pore space. |\n| Leaching | Movement of dissolved substances with water. |\n| Salinization | Accumulation of soluble salts in soil. |\n| Erosion | Removal and transport of soil particles. |",
+    "starter": "## Engage — retrieve and predict\n\nSort rainfall, decomposition, root uptake, leaching, litterfall and weathering into processes; explain boundary dependence.\n\nWatch the introductory video. Identify a flow and transformation; decide whether it crosses your chosen boundary.\n\n:::answer Check the retrieval\nRainfall/litter inputs; decomposition/weathering transformations; uptake output; leaching within a profile transfer, beyond it output.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Inputs and outputs\n\nLitter, dead organisms, manure, weathered minerals, deposition, rainfall and energy are inputs; fertiliser, irrigation and compost may be human additions. Water evaporation, gas diffusion, heat loss, root uptake, leaching beyond the system boundary and erosion are outputs. Decomposition changes substances and can produce gaseous outputs. Root uptake is an output from the soil compartment but remains within the wider ecosystem.\n\n### Transfers\n\nWater enters at the surface, then percolates through pores. Dissolved nutrients may move downward by leaching; water can flow into or out of a defined patch. Fauna mix organic and mineral matter and modify aeration. Wind or water erosion transfers particles and becomes an output when material leaves the selected system. A transfer across one horizon is not necessarily a loss from the whole soil.\n\n### Transformations\n\nPhysical and chemical weathering alter parent material; saprotrophs decompose organic matter. Nutrient cycling changes chemical forms, making some mineral nutrients available. Evaporation is a change of state. Salt accumulation may follow irrigation and evapotranspiration where drainage is inadequate; salts can concentrate even if no new mineral type forms. Distinguish the concentration process from movement.\n\n### Draw the system\n\nUse rectangles for water, organic matter and mineral nutrient stores, arrows for litter input, mineralisation, root uptake, leaching, respiration, erosion and gaseous losses; mark boundary and direction. Add processes linking soil to the hydrological, carbon and nitrogen cycles. No arrow without a named process. Stocks are amounts and flows are rates.\n\n### Evidence of conservation\n\nThe US National Resources Inventory estimates cropland sheet/rill water erosion and wind erosion. Changes between 1982 and 2017 illustrate that losses can change with land use and conservation practices; a national average masks crop and regional variation and cannot isolate one policy. Hong Kong's CEDD slope greening is a local example of vegetation cover and slope management; erosion and landslides are distinct processes.\n\n### US cropland erosion rates, 1982 and 2017\n\nUSDA NRI national survey estimates, reported in US tons per acre per year. Water erosion shown is sheet and rill erosion, not all forms. Neither trend establishes a single cause.\n\n| Process and year | US tons/acre/year |\n| --- | --- |\n| Water 1982 | 3.89 |\n| Water 2017 | 2.67 |\n| Wind 1982 | 3.24 |\n| Wind 2017 | 1.96 |\n\n**Source:** USDA NRCS National Resources Inventory — 2017 report, p. 2-8: https://www.nrcs.usda.gov/sites/default/files/2023-03/2017NRISummary_Final.pdf#page=15\n\n**Misconception:** Not all soil transfers reduce the stock: material moving within one soil profile remains inside the boundary.\n\n**Check:** Define input.\n\n:::answer Reveal knowledge check response\nEntry into system.\n:::\n\n\n**Check:** Define output.\n\n:::answer Reveal knowledge check response\nExit from system.\n:::\n\n\n**Check:** Name a natural input.\n\n:::answer Reveal knowledge check response\nLitter, rain or minerals.\n:::\n\n\n**Check:** Name a managed input.\n\n:::answer Reveal knowledge check response\nFertiliser or irrigation.\n:::\n\n\n**Check:** Define infiltration.\n\n:::answer Reveal knowledge check response\nWater enters soil.\n:::\n\n\n**Check:** Define percolation.\n\n:::answer Reveal knowledge check response\nWater moves down through soil.\n:::\n\n\n**Check:** What is leaching?\n\n:::answer Reveal knowledge check response\nDissolved substances move with water.\n:::\n\n\n**Check:** Why is decomposition a transformation?\n\n:::answer Reveal knowledge check response\nOrganic compounds are altered.\n:::\n\n\n**Check:** Why is erosion an output?\n\n:::answer Reveal knowledge check response\nParticles leave the defined soil system.\n:::\n\n\n**Check:** Name one gaseous output.\n\n:::answer Reveal knowledge check response\nCO₂ from respiration.\n:::\n\n\n**Check:** Why may salts accumulate?\n\n:::answer Reveal knowledge check response\nEvaporation and inadequate flushing concentrate them.\n:::\n\n\n**Check:** What is a flow rate?\n\n:::answer Reveal knowledge check response\nQuantity per unit time.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Draw a system\n\nMake a labelled flow diagram with three storages, two inputs, two outputs and a transformation.\n\n:::answer Check your reasoning\nWater, mineral nutrients, organic C; rain/litter; leaching/respiration; mineralisation.\n:::\n\n\n### Data investigation\n\nCalculate percentage fall in water and wind erosion; compare and identify one limitation.\n\n:::answer Check your reasoning\n31.4% water, 39.5% wind; national averages and different processes.\n:::\n\n\n### Salinization\n\nSketch an irrigated soil in a dry climate. Trace salts during evaporation and propose one management response.\n\n:::answer Check your reasoning\nEvaporation leaves salts; drainage and appropriate irrigation can reduce accumulation; water supply and disposal matter.\n:::\n\n\n### Model evaluation\n\nCompare runoff and leaching for a covered versus bare surface, then identify a confounder.\n\n:::answer Check your reasoning\nCover may reduce surface erosion; infiltration varies by structure, antecedent moisture, slope; need repeated controlled observation.\n:::\n\n\n### CER paragraph\n\nUse NRI evidence to explain why erosion should be represented as an output.\n\n:::answer Check your reasoning\nRates from 3.89 to 2.67 for water; removal crosses boundary; measured trend not proof of cause.\n:::\n\n\n**Support:** Use arrows labelled IN, OUT, TRANSFER, CHANGE and a calculator formula.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Use a different boundary encompassing the entire catchment; discuss which outputs become internal transfers.\n\n### CER paragraph practice\n\nExplain why vegetation cover can help conserve soil.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: All rain going into soil is leaching and all outputs are bad.\n\nIdentify two problems. Define each process and choose a system boundary; use a clear mechanism.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: cover can reduce particle output. Evidence: US water erosion declined from 3.89 to 2.67 tons/acre/year across the period. Reasoning: litter shields soil from rainfall and roots stabilise aggregates, reducing detachment. Qualification: aggregate estimates do not establish that vegetation alone caused the decline.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nDistinguish a transfer from a transformation with one soil example each.\n\n:::answer Check exit ticket\nPercolation moves water; decomposition changes organic matter into other substances.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nDefine input. [2]\n\n:::answer Check response\nEntry into system.\n:::\n\n\nDefine output. [2]\n\n:::answer Check response\nExit from system.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\nWater ~31.4% (2); wind ~39.5% (2); wind decline larger by ~8.1 percentage points (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nUp to 7 linked points with examples including inputs, outputs, transfers, transformations and cycling.\n:::\n",
+    "further": "### TOK\n\nCan a system boundary change the answer to an apparently simple classification question?\n\n### CAS\n\nPlan a school garden ground-cover comparison without disturbing slopes.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and compare",
+      "marks": 5,
+      "prompt": "Calculate the percentage reduction in both erosion rates, then compare them."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 7,
+      "prompt": "Explain how inputs, outputs, transfers and transformations interact within a soil system."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/assets/2b796095e95a51957399cc65.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/assets/b0456302e14a9dc02f612b88.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/assets/a56dc8ddc07640ae7f460a1a.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation",
+      "title": "Data Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/assets/90b59913d77bbe2eeea9e04c.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/assets/35f10383ec6bbf4204f180f2.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/assets/c6e891663d8e3f0666c5960b.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/assets/e8a1941c7e06706704116685.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/assets/91aaffd1bf1f7f878f6c3e53.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/12SbfNgvR_t0P2YCMmdkCzq1S1oegVdN3l4-Lrh1W1M4",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/17TD_l6OeH19p8V1Qp8A6WVLYX2BWdWPFxCIEUsrdRLg",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/105nr3_6eEZCns1dWmbw95gKubjpXolIQl4R-22mGW3g",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1GBOt4Od6574oVxmRKZQbVuX9fyf-qNa2_aB00gZj1xw",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1vb2nwwi2qQn5tvBdPR52FP_Muh32ayyc0IwTyB-f2G0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1A-GQz4pFS6ih-qYj5KGVYczd1ygLhOt9hG2RcAfbmA0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation-doc",
+      "title": "Data Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1ILxMCnbyyDmW5FGGzNXhKvnwgObjCWT9Axi1e0LOp80",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/19XM9wbuSQ8fm_CoJALeE9-HApr78ArX0F1BlHtQ5kN8",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "NRCS — National Resources Inventory",
+      "type": "reading",
+      "url": "https://www.nrcs.usda.gov/nri",
+      "section": "further",
+      "source": "NRCS",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Hong Kong CEDD — landslip prevention and slope vegetation",
+      "type": "reading",
+      "url": "https://www.cedd.gov.hk/eng/about-us/achievements/geotechnical/preventive/index.html",
+      "section": "further",
+      "source": "Hong Kong CEDD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Purdue Extension: soil profiles",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=xoTd7ctj-e0",
+      "section": "starter",
+      "source": "Purdue Extension",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Soil Health Institute: Living Soil Film",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=ntJouJhLM48",
+      "section": "further",
+      "source": "Soil Health Institute",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "FAO: soil profile characteristics",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=dM08O1jC9uo",
+      "section": "further",
+      "source": "FAO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/data.csv",
+      "section": "further",
+      "source": "USDA NRCS National Resources Inventory",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — US cropland sheet/rill and wind erosion rates",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/chart.png",
+      "section": "acquire",
+      "source": "USDA NRCS National Resources Inventory · 2017 report, p. 2-8",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "US cropland sheet/rill and wind erosion rates; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How do inputs, outputs and transformations regulate soil?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "USDA NRCS National Resources Inventory — original data",
+      "type": "reading",
+      "url": "https://www.nrcs.usda.gov/sites/default/files/2023-03/2017NRISummary_Final.pdf#page=15",
+      "section": "further",
+      "source": "USDA NRCS National Resources Inventory",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "visual-1",
+      "title": "Water movement",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/visual-1.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Water movement: Rain; Infiltration; Percolation; Leaching. Leaching involves dissolved substances; the same flow may cross a horizon or leave the soil.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-2",
+      "title": "Erosion pathway",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/visual-2.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Erosion pathway: Rain / wind; Particle detachment; Transport; Soil output. Cover and soil structure may reduce detachment.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-3",
+      "title": "Salt accumulation",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/visual-3.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Salt accumulation: Irrigation; Dissolved salts; Water evaporates; Salts concentrate. Drainage and input chemistry matter; conditions determine risk.",
+      "displayWidth": 100
+    },
+    {
+      "id": "data-provenance",
+      "title": "Dataset provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-flows-transformations/dataset-provenance.txt",
+      "section": "further",
+      "source": "USDA NRCS National Resources Inventory",
+      "licence": "Original source summary",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

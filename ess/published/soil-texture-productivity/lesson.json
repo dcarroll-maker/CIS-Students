@@ -1,0 +1,429 @@
+{
+  "schema": 1,
+  "id": "soil-texture-productivity",
+  "subject": "ess",
+  "title": "5.1.12–5.1.13 — Which soil texture is best for growing plants?",
+  "level": "SL",
+  "syllabus": "Topic 5.1 – Soil | SL 5.1.12–5.1.13",
+  "sections": {
+    "background": "**Learning objective:** Compare how texture and humus affect drainage, water retention, aeration and primary productivity.\n\n**SL syllabus:** 5.1.12–5.1.13 (first assessment 2026).\n\n**Success criteria:** Identify particle classes; conduct a fair comparison; interpret water-capacity intervals; justify suitability for a specified plant.\n\n**Key concepts:** Productivity, trade-offs, measurement, systems\n\n**Inquiry questions:**\n- Why does water drain more quickly from some soils?\n- Does holding the most water necessarily mean supplying most to roots?\n- How does humus influence productivity?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Texture | Relative proportions of mineral particle sizes, with organic matter affecting physical behaviour. |\n| Sand | Relatively coarse mineral grains (0.05–2 mm USDA). |\n| Silt | Intermediate grains (0.002–0.05 mm USDA). |\n| Clay | Fine particles below 0.002 mm USDA. |\n| Loam | Balanced mineral texture class, not equal thirds. |\n| Drainage | Movement of surplus water out of soil. |\n| Water retention | Water held against gravitational drainage. |\n| Plant-available water | Water between field capacity and permanent wilting point. |\n| Aggregation | Clustering of particles into stable structural units. |",
+    "starter": "## Engage — retrieve and predict\n\nRank sand, silt and clay by particle size; predict drainage under comparable conditions.\n\nWatch the introductory video. Identify the particle groups and explain why pore sizes affect both retained water and air.\n\n:::answer Check the retrieval\nSand > silt > clay; sandy material often drains faster, but structure modifies.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Texture versus structure\n\nSand, silt and clay are size fractions of the mineral soil measured by mass on the fine-earth fraction; they sum to 100%. Humus affects physical feel, aggregation and pore behaviour but is not a fourth percentage on the mineral texture triangle. Texture is relatively stable; structure can change rapidly through compaction, tillage and organic inputs.\n\n### Particle properties\n\nSand generally has larger pores and lower retention; clay-rich soil has fine pores and often holds more total water. Fine pores may hold water too tightly for roots; compaction and waterlogging can reduce oxygen. Silt and loam can offer useful balances, but texture does not predict every property; clay mineralogy, aggregation and organic matter matter.\n\n### Humus and productivity\n\nPartially decomposed organic matter helps aggregation, water retention and nutrient storage, while stable pores can improve aeration and infiltration. Excessive saturation, low nutrients, drought or compaction can restrict root function. A dryland crop and a wetland plant have different requirements; there is no universally best soil.\n\n### Water-capacity evidence\n\nNRCS's Nebraska irrigation guidance gives ranges of plant-available water by soil class in the surface 0–12 inch layer. This is a reference estimate, not a direct Hong Kong field measurement. Notice that loam may retain more available water than a clay class despite clay retaining high total water; differences also reflect structure and mineralogy.\n\n### Practical\n\nUse equal-volume teacher-prepared clean soil columns with identical containers, mesh, compaction, starting moisture and water additions. Collect drainage after a common endpoint. Repeat at least three independent columns per soil. Calculate retained added water as input minus collected drainage if evaporative losses are negligible; this is not direct plant-available capacity. A settling jar estimates particle layers but flocculation/organic debris can bias it; use approved texture feel key and safe wet samples.\n\n### USDA Nebraska available-water capacity, top 12 inches\n\nSelected published ranges; the plotted values use midpoints as a comparison aid, not new measurements. Units inches water per inch soil. Clay class here has less than 50% clay; use exact class labels.\n\n| Soil class | Midpoint (in/in) | Published range (in/in) |\n| --- | --- | --- |\n| Sands | 0.08 | 0.07–0.09 |\n| Sandy loams | 0.14 | 0.13–0.15 |\n| Loam | 0.21 | 0.20–0.22 |\n| Clays (<50% clay) | 0.14 | 0.12–0.16 |\n\n**Source:** USDA NRCS Nebraska Irrigation Guide — April 2005, Table NE2-16: https://efotg.sc.egov.usda.gov/references/Public/NE/NIG_Amend4_TableNE2-16_pg37.pdf\n\n**Misconception:** Greater total water retention does not always mean greater plant-available water, and humus is not a fourth fraction on a mineral texture triangle.\n\n**Check:** Define texture.\n\n:::answer Reveal knowledge check response\nRelative proportions of mineral particle sizes.\n:::\n\n\n**Check:** Which is coarsest?\n\n:::answer Reveal knowledge check response\nSand.\n:::\n\n\n**Check:** Which is finest?\n\n:::answer Reveal knowledge check response\nClay.\n:::\n\n\n**Check:** What is soil structure?\n\n:::answer Reveal knowledge check response\nArrangement of particles and pores.\n:::\n\n\n**Check:** What is drainage?\n\n:::answer Reveal knowledge check response\nMovement of excess water out of soil.\n:::\n\n\n**Check:** What is water retention?\n\n:::answer Reveal knowledge check response\nWater held in soil.\n:::\n\n\n**Check:** Why can clay hold unavailable water?\n\n:::answer Reveal knowledge check response\nFine pores bind some water tightly.\n:::\n\n\n**Check:** How does humus affect structure?\n\n:::answer Reveal knowledge check response\nCan support aggregation and pore stability.\n:::\n\n\n**Check:** Why does air matter?\n\n:::answer Reveal knowledge check response\nAerobic roots and organisms require oxygen.\n:::\n\n\n**Check:** Do mineral fractions include humus?\n\n:::answer Reveal knowledge check response\nNo, mineral fractions sum to 100%.\n:::\n\n\n**Check:** What does a midpoint represent?\n\n:::answer Reveal knowledge check response\nCentral value of a published interval, not a new measurement.\n:::\n\n\n**Check:** Why repeat columns?\n\n:::answer Reveal knowledge check response\nEstimate variation and improve reliability.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Texture key\n\nUse a teacher-provided USDA texture triangle or feel key to classify 40% sand, 40% silt, 20% clay. Why is humus excluded from that calculation?\n\n:::answer Check your reasoning\nLoam; mineral fine-earth fractions sum to 100%.\n:::\n\n\n### Capacity calculation\n\nUse midpoint values to estimate plant-available water in 12 inches of sands and loam; compare.\n\n:::answer Check your reasoning\n0.96 in and 2.52 in, loam about 2.63 times; not a measured field value.\n:::\n\n\n### Drainage practical\n\nDesign equal-volume replicated columns and collect drainage for a fixed time; calculate input minus collected water.\n\n:::answer Check your reasoning\nStandardise moisture, volume, packing, water, time; independent columns; retained added water only.\n:::\n\n\n### Decision\n\nChoose soil for a drought-sensitive garden crop with regular irrigation and justify considering water, oxygen and nutrients.\n\n:::answer Check your reasoning\nLoam may balance available water and aeration, but crop, irrigation and structure matter.\n:::\n\n\n### CER paragraph\n\nExplain why clay-rich soil may not always produce the best growth.\n\n:::answer Check your reasoning\nHigh retention can be tightly bound and poor aeration; compare published loam vs clay ranges.\n:::\n\n\n**Support:** Use a worked calculation (0.08 × 12) and a particle-size comparison table.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Design a second factor experiment distinguishing organic matter from mineral texture.\n\n### CER paragraph practice\n\nExplain why a loam may support crop growth better than sand in a dry period.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Clay is always best because it contains the most water.\n\nIdentify two problems. Distinguish total and available water, identify root oxygen needs and qualify.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: loam often supplies more available water. Evidence: NRCS reference midpoint 0.21 in/in vs sand 0.08. Reasoning: finer pores retain water after drainage, allowing root uptake. Qualification: crop, structure, nutrient supply and irrigation modify results.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain the difference between texture and structure, then give one effect of humus.\n\n:::answer Check exit ticket\nTexture is mineral particle proportions; structure is arrangement, aggregation and pores; humus may improve aggregate stability and water retention.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nDefine texture. [2]\n\n:::answer Check response\nRelative proportions of mineral particle sizes.\n:::\n\n\nWhich is coarsest? [2]\n\n:::answer Check response\nSand.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n0.96 in (2); 2.52 in (2); reference estimates and site variability (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\n7–9: accurate causal links for sand, silt, clay, humus, trade-offs and qualified conclusion; 4–6 partial balance; 1–3 generic claims.\n:::\n",
+    "further": "### TOK\n\nWhy are model reference values not substitutes for measurement?\n\n### CAS\n\nPropose low-risk water-retention testing for a school garden.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and compare",
+      "marks": 5,
+      "prompt": "Calculate midpoint-based available water in a 12-inch layer of sands and loam and state one limitation."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate how soil texture and organic matter influence primary productivity."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/assets/f712cbbfc6e976aa02c4fb84.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/assets/38b42284c1b05b37ea469619.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/assets/540ad3d723f9aee82455b69f.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation",
+      "title": "Data Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/assets/936681b435f11c99c8d576f5.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/assets/fad401ef962847fa7b7ffcdc.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/assets/5c92ae719e4700b9b93e0d4a.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/assets/aa65742a7930431465355308.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "soil-drainage-practical",
+      "title": "Soil Drainage Practical · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/assets/a34bebbea183ae704d195474.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/assets/fcec15ff44186c5e437ddaa3.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1YkE9lo_9N6QS3hhEuN0fn4J-Pr1JhABjrWTwNnyRelM",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1UY1F_mGoSaagEhtJWf07V1NowrUzHhgEDGNnIql6GE8",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1jtTv-78CrPnHQ1a2FCLMu9xczbpX7uNobw6YEvVwqt8",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation-doc",
+      "title": "Data Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1hMIQQH3vi63lhvwohrMuKR3Bn1JJN-ppzvzKpikd1m0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1RsA6jwBusEng9Ep0K6jPNjbvsHzKy1lm6dxoxhJdjyE",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/11ilrc2n5-mZqvGpD1l3LRbYs04Em5K3MwP3QLA7VL5U",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1skl8mGJQxzU7134wpls3ni0GyZv_KirF2VWTgBY7OgE",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "soil-drainage-practical-doc",
+      "title": "Soil Drainage Practical · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/15pNzwcI1UPQJRhBcPXgrQUr4sJS52YV7wuQ15mLkCpM",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1ixsq_cJNXJb1HIf50_juScIV-AItYcftB48YTU43lwA",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "NRCS — soil moisture estimate guide",
+      "type": "reading",
+      "url": "https://nrcspad.sc.egov.usda.gov/Distributioncenter/pdf.aspx?productID=199",
+      "section": "further",
+      "source": "NRCS",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "USDA NRCS hosted nutrient management handbook",
+      "type": "reading",
+      "url": "https://efotg.sc.egov.usda.gov/references/public/va/MidAtlanticNMHdbk.pdf#page=43",
+      "section": "further",
+      "source": "USDA NRCS hosted nutrient management handbook",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Purdue Extension: soil texture",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=8nU26sXVNS4",
+      "section": "starter",
+      "source": "Purdue Extension",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Soil Health Institute: Living Soil Film",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=ntJouJhLM48",
+      "section": "further",
+      "source": "Soil Health Institute",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "FAO: soil profile characteristics",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=dM08O1jC9uo",
+      "section": "further",
+      "source": "FAO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/data.csv",
+      "section": "further",
+      "source": "USDA NRCS Nebraska Irrigation Guide",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Plant-available water capacity: range midpoints",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/chart.png",
+      "section": "acquire",
+      "source": "USDA NRCS Nebraska Irrigation Guide · April 2005, Table NE2-16",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Plant-available water capacity: range midpoints; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Which soil texture is best for growing plants?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "USDA NRCS Nebraska Irrigation Guide — original data",
+      "type": "reading",
+      "url": "https://efotg.sc.egov.usda.gov/references/Public/NE/NIG_Amend4_TableNE2-16_pg37.pdf",
+      "section": "further",
+      "source": "USDA NRCS Nebraska Irrigation Guide",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "visual-1",
+      "title": "Drainage experiment",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/visual-1.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Drainage experiment: Matched columns; Equal water input; Collect drainage; Compare repeats. Retention of added water is not plant-available water capacity.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-2",
+      "title": "Total vs available",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/visual-2.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Total vs available: Water enters; Drainage; Held water; Accessible fraction. Some water is held too tightly for plant roots.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-3",
+      "title": "Humus effects",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/visual-3.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Humus effects: Organic inputs; Aggregates; Pore stability; Water + oxygen. Response depends on structure, moisture and management.",
+      "displayWidth": 100
+    },
+    {
+      "id": "data-provenance",
+      "title": "Dataset provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/dataset-provenance.txt",
+      "section": "further",
+      "source": "USDA NRCS Nebraska Irrigation Guide",
+      "licence": "Original source summary",
+      "approved": true
+    },
+    {
+      "id": "texture-triangle-example",
+      "title": "Reading a mineral texture triangle",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-texture-productivity/texture-triangle-example.png",
+      "section": "acquire",
+      "source": "Original CIS scientific teaching model",
+      "licence": "Original schematic",
+      "alt": "Ternary diagram with a plotted example of 40 percent sand, 40 percent silt and 20 percent clay, a loam.",
+      "displayWidth": 100,
+      "approved": true
+    }
+  ],
+  "approved": true
+}

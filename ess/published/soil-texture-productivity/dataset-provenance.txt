@@ -1,0 +1,5 @@
+USDA Nebraska available-water capacity, top 12 inches
+USDA NRCS Nebraska Irrigation Guide — April 2005, Table NE2-16
+https://efotg.sc.egov.usda.gov/references/Public/NE/NIG_Amend4_TableNE2-16_pg37.pdf
+Selected published ranges; the plotted values use midpoints as a comparison aid, not new measurements. Units inches water per inch soil. Clay class here has less than 50% clay; use exact class labels.
+Data extracted or derived as described; do not treat reference estimates as site measurements.

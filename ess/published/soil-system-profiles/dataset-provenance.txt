@@ -1,0 +1,5 @@
+Illustrative Mid-Atlantic surface soil composition by volume
+Mid-Atlantic Nutrient Management Handbook, USDA NRCS hosted — 2006, Fig. 3.1
+https://efotg.sc.egov.usda.gov/references/public/va/MidAtlanticNMHdbk.pdf#page=43
+An instructional approximation using endpoints of the handbook ranges: 45% mineral and 5% organic matter, with ideal pore space divided equally between water and air. This is a conceptual reference, not a measured Hong Kong soil.
+Data extracted or derived as described; do not treat reference estimates as site measurements.

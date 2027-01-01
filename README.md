@@ -190,3 +190,6 @@ V5.17.2: canonical video IDs restored for three newly reviewed clips; corrected 
 
 
 V5.17.2: release-versioned catalogue data and explicit existing Lake Erie visual-inquiry regression target.
+
+## V5.18.0 — SL Topic 5.1 Soil
+Five SL published lessons covering 5.1.1–5.1.14, with printable and editable resources, diagrams, provenance, source investigations, original examination practice and an interactive carbon stock model. [Release notes](ESS_SL_SOIL_V5180_CHANGELOG.md). [SL library](tools/lessons/?subject=ess&level=SL&q=soil).

@@ -390,5 +390,40 @@
     "title": "4.4.7–4.4.8 — How can polluted aquatic ecosystems be restored?",
     "level": "SL",
     "syllabus": "Topic 4.4 – Water pollution | SL 4.4.7–4.4.8"
+  },
+  {
+    "id": "soil-system-profiles",
+    "subject": "ess",
+    "title": "5.1.1–5.1.3 — Why is soil a living system rather than just dirt?",
+    "level": "SL",
+    "syllabus": "Topic 5.1 – Soil | SL 5.1.1–5.1.3"
+  },
+  {
+    "id": "soil-flows-transformations",
+    "subject": "ess",
+    "title": "5.1.4–5.1.8 — How do inputs, outputs and transformations regulate soil?",
+    "level": "SL",
+    "syllabus": "Topic 5.1 – Soil | SL 5.1.4–5.1.8"
+  },
+  {
+    "id": "soil-biodiversity-nutrient-cycling",
+    "subject": "ess",
+    "title": "5.1.9–5.1.11 — How does life beneath our feet support plant productivity?",
+    "level": "SL",
+    "syllabus": "Topic 5.1 – Soil | SL 5.1.9–5.1.11"
+  },
+  {
+    "id": "soil-texture-productivity",
+    "subject": "ess",
+    "title": "5.1.12–5.1.13 — Which soil texture is best for growing plants?",
+    "level": "SL",
+    "syllabus": "Topic 5.1 – Soil | SL 5.1.12–5.1.13"
+  },
+  {
+    "id": "soil-carbon-climate",
+    "subject": "ess",
+    "title": "5.1.14 — When do soils become carbon sinks or carbon sources?",
+    "level": "SL",
+    "syllabus": "Topic 5.1 – Soil | SL 5.1.14"
   }
 ]

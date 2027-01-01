@@ -1,0 +1,5 @@
+Estimated proportion of species associated with soil in selected taxa
+Anthony et al., PNAS — 2023
+https://pmc.ncbi.nlm.nih.gov/articles/PMC10437432/
+Anthony et al. (2023) combined literature estimates for taxonomic groups; the values are percentages of each group's species, not percentages of the entire soil community. The global estimate is 59 ± 15%.
+Data extracted or derived as described; do not treat reference estimates as site measurements.

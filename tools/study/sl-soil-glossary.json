@@ -1,0 +1,497 @@
+[
+  {
+    "id": "e-5-sl-soil-soil",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Soil",
+    "definition": "Dynamic mixture of mineral particles, organic matter, organisms, water and air.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-opensystem",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Open system",
+    "definition": "A system exchanging both matter and energy across its boundary.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-weathering",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Weathering",
+    "definition": "Breakdown or alteration of material in place.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-porosity",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Porosity",
+    "definition": "Fraction of a volume occupied by pores.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-input",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Input",
+    "definition": "Matter or energy entering a system.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-output",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Output",
+    "definition": "Matter or energy leaving a system.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-transfer",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Transfer",
+    "definition": "Movement of matter or energy without change of form.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-transformation",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Transformation",
+    "definition": "Change of physical or chemical form.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-infiltration",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Infiltration",
+    "definition": "Entry of water into soil.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-percolation",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Percolation",
+    "definition": "Downward movement through pore space.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-seedbank",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Seed bank",
+    "definition": "Viable seeds stored in soil.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-nutrient",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Nutrient",
+    "definition": "Element or compound required for growth.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-npk",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "NPK",
+    "definition": "Nitrogen, phosphorus and potassium, key plant nutrients.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-detritivore",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Detritivore",
+    "definition": "Organism consuming dead organic material.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-saprotroph",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Saprotroph",
+    "definition": "Organism digesting dead material externally and absorbing products.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-mineralisation",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Mineralisation",
+    "definition": "Conversion of organic nutrients to inorganic forms.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-primaryproductivity",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Primary productivity",
+    "definition": "Rate of biomass or chemical energy fixation by producers.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-sand",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Sand",
+    "definition": "Relatively coarse mineral grains (0.05–2 mm USDA).",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-silt",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Silt",
+    "definition": "Intermediate grains (0.002–0.05 mm USDA).",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-clay",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Clay",
+    "definition": "Fine particles below 0.002 mm USDA.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-loam",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Loam",
+    "definition": "Balanced mineral texture class, not equal thirds.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-drainage",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Drainage",
+    "definition": "Movement of surplus water out of soil.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-waterretention",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Water retention",
+    "definition": "Water held against gravitational drainage.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-plantavailablewater",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Plant-available water",
+    "definition": "Water between field capacity and permanent wilting point.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-aggregation",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Aggregation",
+    "definition": "Clustering of particles into stable structural units.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-carbonstock",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Carbon stock",
+    "definition": "Amount of carbon held at a given moment.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-carbonsink",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Carbon sink",
+    "definition": "System taking up more carbon than it releases over a defined period.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-carbonsource",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Carbon source",
+    "definition": "System releasing more carbon than it takes up over a period.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-carbonflux",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Carbon flux",
+    "definition": "Rate of carbon transfer.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-soilorganiccarbon",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Soil organic carbon",
+    "definition": "Carbon in soil organic compounds.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-respiration",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Respiration",
+    "definition": "Metabolic release of energy, often releasing CO₂.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-peat",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Peat",
+    "definition": "Accumulated partially decomposed organic matter in wet conditions.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-5-sl-soil-carbonbalance",
+    "topic": "e-5",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Carbon balance",
+    "definition": "Inputs minus outputs over a stated boundary and time.",
+    "strands": [
+      "e-5-1"
+    ],
+    "sources": [
+      "Original CIS SL soil systems lesson definition"
+    ],
+    "aliases": []
+  }
+]

@@ -1,0 +1,5 @@
+US cropland erosion rates, 1982 and 2017
+USDA NRCS National Resources Inventory — 2017 report, p. 2-8
+https://www.nrcs.usda.gov/sites/default/files/2023-03/2017NRISummary_Final.pdf#page=15
+USDA NRI national survey estimates, reported in US tons per acre per year. Water erosion shown is sheet and rill erosion, not all forms. Neither trend establishes a single cause.
+Data extracted or derived as described; do not treat reference estimates as site measurements.

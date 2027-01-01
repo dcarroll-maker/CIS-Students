@@ -1,0 +1,493 @@
+{
+  "schema": 1,
+  "id": "soil-carbon-climate",
+  "subject": "ess",
+  "title": "5.1.14 — When do soils become carbon sinks or carbon sources?",
+  "level": "SL",
+  "syllabus": "Topic 5.1 – Soil | SL 5.1.14",
+  "sections": {
+    "background": "**Learning objective:** Explain soil carbon balance and compare carbon storage in contrasting terrestrial ecosystems.\n\n**SL syllabus:** 5.1.14 (first assessment 2026).\n\n**Success criteria:** Distinguish store/sink/source; explain decomposition controls; interpret historical IPCC stock data and limitations.\n\n**Key concepts:** Climate, carbon cycling, systems, sustainability\n\n**Inquiry questions:**\n- How can a soil hold a large carbon stock yet release carbon?\n- Why does carbon accumulate in some cold or waterlogged soils?\n- What evidence establishes a net sink?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Carbon stock | Amount of carbon held at a given moment. |\n| Carbon sink | System taking up more carbon than it releases over a defined period. |\n| Carbon source | System releasing more carbon than it takes up over a period. |\n| Carbon flux | Rate of carbon transfer. |\n| Soil organic carbon | Carbon in soil organic compounds. |\n| Respiration | Metabolic release of energy, often releasing CO₂. |\n| Peat | Accumulated partially decomposed organic matter in wet conditions. |\n| Carbon balance | Inputs minus outputs over a stated boundary and time. |",
+    "starter": "## Engage — retrieve and predict\n\nClassify 225 Gt C stored, 5 g C/m²/year entering, and 7 g C/m²/year leaving; determine illustrative net balance.\n\nWatch the introductory video. Identify one carbon input and one output; distinguish carbon stored from a change in storage.\n\n:::answer Check the retrieval\nStock; input flux; output flux; net −2 g C/m²/year, source in the defined period.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Stocks and flows\n\nSoil carbon comes from litter, roots, exudates and other organic inputs. Decomposition and respiration release carbon, while erosion and dissolved organic exports can move it. If inputs exceed losses, stock grows and soil is a net sink within the stated boundary. If losses exceed inputs, it is a net source. A large stock alone says nothing about current flux.\n\n### Biomes\n\nWarm moist tropical forests have large plant biomass and rapid decomposition of litter where oxygen and moisture allow microbial activity; many tropical soils therefore have comparatively low carbon density relative to cold or waterlogged systems, although tropical soils vary and some have substantial stocks. Cold tundra slows biological reactions; wetland waterlogging restricts oxygen, allowing peat accumulation. Temperate grassland roots contribute large belowground inputs. Temperature, moisture, vegetation, minerals, depth and disturbance interact.\n\n### Management\n\nMaintaining vegetation and organic inputs, reducing erosion and avoiding unnecessary disturbance can support storage; drainage of carbon-rich wetlands can accelerate decomposition. Changing temperature or moisture can alter both inputs and decomposition. Wetlands may emit methane even while storing carbon; carbon stock and total greenhouse warming are different questions. Do not assume one practice has the same effect in every environment.\n\n### Interpreting stock evidence\n\nIPCC's 2000 global carbon inventory table reports broad biome-scale stocks to 1 m depth. Forest and soil stocks differ by biome and area; totals are not density. The table is a historical compilation with substantial uncertainties, not current flux or local measurements. Compare soil share of combined carbon and, with reliable area values, density; do not infer net sink from stock alone.\n\n### Hong Kong context\n\nA wetland, woodland and managed lawn may differ in waterlogging and organic inputs. Hong Kong wetlands provide carbon-cycle context but no site-specific rates are assumed. Test hypotheses with repeated, equivalent-depth samples and measured bulk density when qualified; design a hypothetical investigation rather than disturbing protected wetlands. Compare soil carbon changes over time while accounting for fluxes.\n\n### IPCC historical soil and vegetation carbon stock by biome\n\nIPCC Special Report on Land Use, Land-Use Change and Forestry (2000), table 1; soil to 1 m, global biome totals in Gt C. Selected biomes; totals reflect area as well as density. Estimates are historical and uncertain.\n\n| Biome | Soil stock (Gt C) | Vegetation stock (Gt C) |\n| --- | --- | --- |\n| Tropical forests | 216 | 212 |\n| Temperate grasslands | 295 | 9 |\n| Tundra | 121 | 6 |\n| Wetlands | 225 | 15 |\n\n**Source:** IPCC — 2000, Table 1: https://www.ipcc.ch/site/assets/uploads/2018/03/srl-en-1.pdf#page=9\n\n**Misconception:** A large carbon stock does not imply a current sink; global biome totals are not per-hectare densities.\n\n**Check:** Define carbon stock.\n\n:::answer Reveal knowledge check response\nCarbon quantity held.\n:::\n\n\n**Check:** Define flux.\n\n:::answer Reveal knowledge check response\nTransfer rate.\n:::\n\n\n**Check:** Define sink.\n\n:::answer Reveal knowledge check response\nNet uptake over period.\n:::\n\n\n**Check:** Define source.\n\n:::answer Reveal knowledge check response\nNet release over period.\n:::\n\n\n**Check:** Name a soil carbon input.\n\n:::answer Reveal knowledge check response\nLitter, roots or exudates.\n:::\n\n\n**Check:** Name a loss pathway.\n\n:::answer Reveal knowledge check response\nRespiration, erosion, dissolved export.\n:::\n\n\n**Check:** Why can tundra accumulate carbon?\n\n:::answer Reveal knowledge check response\nCold slows decomposition.\n:::\n\n\n**Check:** Why can wetlands accumulate peat?\n\n:::answer Reveal knowledge check response\nOxygen-poor conditions slow aerobic decomposition.\n:::\n\n\n**Check:** Why is grassland soil important?\n\n:::answer Reveal knowledge check response\nRoot inputs belowground.\n:::\n\n\n**Check:** Why is total not density?\n\n:::answer Reveal knowledge check response\nBiome areas differ.\n:::\n\n\n**Check:** Can wetlands emit methane while storing carbon?\n\n:::answer Reveal knowledge check response\nYes.\n:::\n\n\n**Check:** What proves sink status?\n\n:::answer Reveal knowledge check response\nNet carbon balance or repeated stock change over defined interval.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Biome comparison\n\nSketch a causal model for tropical forest versus cold tundra and wetland; explain controls.\n\n:::answer Check your reasoning\nWarm conditions may increase decomposition; cold limits rates, flooding restricts oxygen; distinguish input differences.\n:::\n\n\n### Stock percentages\n\nCalculate soil share of combined soil and vegetation C for tropical forest and temperate grassland. Explain why a total is not density.\n\n:::answer Check your reasoning\n216/428=50.5%; 295/304=97.0%; biome areas vary.\n:::\n\n\n### Scenario modelling\n\nFor fictional 100 carbon units stock, compare annual inputs/outputs 8/5 and 8/11 over three identical years. Explain simplification.\n\n:::answer Check your reasoning\n109, 91; fixed rates and no changing feedback, stock units illustrative.\n:::\n\n\n### Evaluate management\n\nEvaluate wetland drainage and grassland restoration with two trade-offs.\n\n:::answer Check your reasoning\nDrainage can accelerate respiration; restoration may increase root input; land-use needs, water availability, methane and time matter.\n:::\n\n\n### CER\n\nExplain why a large carbon store cannot prove current sink status.\n\n:::answer Check your reasoning\nStock measures accumulated carbon; net flux over time required; IPCC historical estimates are stocks only.\n:::\n\n\n**Support:** Use input minus output and add/subtract; calculate soil/(soil+vegetation) ×100.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Design a matched-depth soil carbon monitoring plan; distinguish SOC concentration, bulk density and stock, and consider greenhouse gas trade-offs.\n\n### CER paragraph practice\n\nExplain why wetland conservation may protect soil carbon.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Wetlands have lots of carbon so they must remove more carbon every year.\n\nIdentify two problems. Use stock and rate separately; show the balance and qualify the historical data.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: preserving wet conditions can slow aerobic decomposition. Evidence: historical IPCC estimate for wetland soils totals 225 Gt C to 1 m globally. Reasoning: saturation limits oxygen, allowing organic matter to accumulate; drainage may increase respiration. Qualification: global stock does not establish current net uptake, and methane flux also matters.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nA soil stores 100 units and receives 6, loses 9 over a year. State net change and sink or source.\n\n:::answer Check exit ticket\n−3 units, ending 97; net source for that interval.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nDefine carbon stock. [2]\n\n:::answer Check response\nCarbon quantity held.\n:::\n\n\nDefine flux. [2]\n\n:::answer Check response\nTransfer rate.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n50.5% (2); 97.0% (2); historical totals not current flux or area-normalised density (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\n7–9: precise stock/flux distinction, biome mechanisms and management trade-offs, evidence and conclusion; 4–6 partial; 1–3 assertions.\n:::\n",
+    "further": "### TOK\n\nHow does the decision to measure stocks or fluxes change conclusions about climate regulation?\n\n### CAS\n\nInvestigate non-invasive ways to communicate the value of Hong Kong wetlands and school green spaces.\n\nContinue revision: use the publisher resources and comparative evidence.\n\n### Cumulative Topic 5.1 formative assessment\n\nUse the printable assessment in the resource panel. Complete independently, then check using the teacher-led review.\n\n1. Source A: Calculate modelled pore space and the mineral-to-organic matter ratio. [2]\n\n2. Source B: Calculate percentage reduction in water erosion between 1982 and 2017. [2]\n\n3. Source C: Compare fungal and termite soil associations and give a limitation. [3]\n\n4. Source D: Estimate available water in 12 inches of sand and loam using midpoints. [2]\n\n5. Source E: Explain why the two highest shown soil stocks cannot identify current sinks. [3]\n\n6. Distinguish a transfer from a transformation. [2]\n\n7. Explain one role of detritivores. [2]\n\n8. Explain one effect of humus on soil functioning. [2]\n\n9. Distinguish a carbon store from a sink. [2]\n\n10a. Outline two soil inputs and two outputs. [4]\n\n10b. Explain how soil texture and organic matter influence primary productivity. [7]\n\n10c. Evaluate soil carbon storage and management in contrasting ecosystems. [9]"
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and evaluate",
+      "marks": 5,
+      "prompt": "Calculate soil stock as share of soil plus vegetation for tropical forests and grasslands, state one limitation."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate the role of soil systems in climate regulation with examples from contrasting biomes."
+    }
+  ],
+  "resources": [
+    {
+      "id": "assessment-reflection",
+      "title": "Assessment Reflection · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/86e0d99d98f3a2ea790ce7fb.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "assessment-resource-booklet",
+      "title": "Assessment Resource Booklet · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/76a5c3fbf446b06dcd17fcab.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "carbon-model-investigation",
+      "title": "Carbon Model Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/2716ea260d50feed24e451a5.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/cd4e96279494e04d86cdc5c1.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/25de8e9227f05d0acf81a4ab.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/3e6c23eab690c20ad7f9432e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cumulative-assessment",
+      "title": "Cumulative Assessment · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/a060f8a289408d2445a24d6b.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation",
+      "title": "Data Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/0c466e095f9f49f99dfa70fa.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/b4e34f317f991a8088727a29.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/362c5e9b211538b56286e71e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/ad8607af2d9834f904688285.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/assets/908d0c9ce1d7e0ea59eb7235.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "carbon-model-investigation-doc",
+      "title": "Carbon Model Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1DxnB_1mjnadxSC-mmafQnErRd7wDR0D-0oizpbxJm88",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1nuAxe4600zagxg0Y2BfVzom44tzLF9DfZ-3jm7ihjJU",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1S7twSs-WCFY1DcXV-9GlHu5U8XQoPGDf0sgvoSR1-6Y",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "assessment-resource-booklet-doc",
+      "title": "Assessment Resource Booklet · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1uqzPOGUNhflLZXOHmKOdM-gZKSY9jyB9cXAH3q-pdKE",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1gH1YNK89TlY0d5JGFhW-86txxTAp0rsbcTOhhKpyHQs",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "assessment-reflection-doc",
+      "title": "Assessment Reflection · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1gdSg67DtIFdz-u7VYKERptAd69wiYpg7Vt3qxJ-EU-o",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation-doc",
+      "title": "Data Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Nz6Vbw93rCdPuvipumFIwavSluGzVYpGF1IuAOogdW0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cumulative-assessment-doc",
+      "title": "Cumulative Assessment · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1csNhdndZkaI6ewlw-NAuo0BfKmTtD0pPcp65_qzXcbo",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1E-u8DUBg-sK7EjoQUpvPuc4jV-JxPH0q_7U7em24NYw",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1VXV766OTrl5mac3GS_xx-NY25-vSxm2vnLDR7IC5T4o",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1NSlzeMLd0m17f9AwRpfYk9wtMQcjyVS33FsFoN-TkF4",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1DygRpAuReMGTtwIN6OmcJWphSvO3D9GHKR83eubi8rU",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "IPCC — reference soil carbon stocks by climate/soil",
+      "type": "reading",
+      "url": "https://archive.ipcc-nggip.iges.or.jp/public/gpglulucf/gpglulucf_files/Chp3/Chp3_2_Forest_Land.pdf#page=21",
+      "section": "further",
+      "source": "IPCC",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "FAO — Global Soil Partnership",
+      "type": "reading",
+      "url": "https://www.fao.org/global-soil-partnership/en/",
+      "section": "further",
+      "source": "FAO",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Universitat Politècnica de València: carbon cycle in soil",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=dGlYtAgahK4",
+      "section": "starter",
+      "source": "Universitat Politècnica de València",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Soil Health Institute: Living Soil Film",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=ntJouJhLM48",
+      "section": "further",
+      "source": "Soil Health Institute",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "National Geographic: Flora, Fauna, Funga",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=2DsnWcWeyoI",
+      "section": "further",
+      "source": "National Geographic",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/data.csv",
+      "section": "further",
+      "source": "IPCC",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Historical global soil carbon stocks by biome",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/chart.png",
+      "section": "acquire",
+      "source": "IPCC · 2000, Table 1",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Historical global soil carbon stocks by biome; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: When do soils become carbon sinks or carbon sources?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "IPCC — original data",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/site/assets/uploads/2018/03/srl-en-1.pdf#page=9",
+      "section": "further",
+      "source": "IPCC",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "visual-1",
+      "title": "Warm moist forest",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/visual-1.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Warm moist forest: High litter input; Warm conditions; Fast microbial\nactivity; Rapid turnover. Not a universal rule; soil type and moisture modify storage.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-2",
+      "title": "Wetland carbon",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/visual-2.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Wetland carbon: Waterlogging; Low oxygen; Slower aerobic\ndecay; Peat storage. Methane emissions may occur; stock is not a net climate forcing measure.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-3",
+      "title": "Evidence of sink",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/visual-3.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Evidence of sink: Defined boundary; Measure inputs; Measure outputs; Net change. A high stock does not establish a current sink.",
+      "displayWidth": 100
+    },
+    {
+      "id": "data-provenance",
+      "title": "Dataset provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/dataset-provenance.txt",
+      "section": "further",
+      "source": "IPCC",
+      "licence": "Original source summary",
+      "approved": true
+    },
+    {
+      "id": "simulation",
+      "title": "Interactive soil carbon balance model",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-carbon-climate/simulation/",
+      "section": "apply",
+      "source": "Original CIS educational model",
+      "licence": "Original classroom illustration",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

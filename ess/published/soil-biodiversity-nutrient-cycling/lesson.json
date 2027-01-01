@@ -1,0 +1,395 @@
+{
+  "schema": 1,
+  "id": "soil-biodiversity-nutrient-cycling",
+  "subject": "ess",
+  "title": "5.1.9–5.1.11 — How does life beneath our feet support plant productivity?",
+  "level": "SL",
+  "syllabus": "Topic 5.1 – Soil | SL 5.1.9–5.1.11",
+  "sections": {
+    "background": "**Learning objective:** Explain soil's role in plant growth, biodiversity and nutrient recycling.\n\n**SL syllabus:** 5.1.9–5.1.11 (first assessment 2026).\n\n**Success criteria:** Link water, nutrients and root support; distinguish detritivores and saprotrophs; evaluate biodiversity estimates.\n\n**Key concepts:** Biodiversity, productivity, cycles, sustainability\n\n**Inquiry questions:**\n- Why can soil biodiversity support ecosystem functioning?\n- Where does plant carbon come from?\n- How do soils release nutrients from litter?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Seed bank | Viable seeds stored in soil. |\n| Nutrient | Element or compound required for growth. |\n| NPK | Nitrogen, phosphorus and potassium, key plant nutrients. |\n| Detritivore | Organism consuming dead organic material. |\n| Saprotroph | Organism digesting dead material externally and absorbing products. |\n| Mineralisation | Conversion of organic nutrients to inorganic forms. |\n| Humus | Relatively stable, partly decomposed organic matter. |\n| Primary productivity | Rate of biomass or chemical energy fixation by producers. |",
+    "starter": "## Engage — retrieve and predict\n\nWhere does plant dry biomass carbon mainly originate? What do roots take in?\n\nWatch the introductory video. List three soil organism groups and distinguish how they contribute to recycling.\n\n:::answer Check the retrieval\nAtmospheric CO₂; roots take up water and dissolved minerals.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Supporting plants\n\nA soil stores water, seeds, and most essential mineral nutrients; anchors roots and provides oxygen through pores. Roots absorb dissolved ions including nitrogen, phosphorus and potassium. Plants obtain carbon primarily by photosynthetic fixation of atmospheric CO₂, not by absorbing humus. Growth can be limited by nutrient availability, moisture, aeration, temperature or light.\n\n### The soil community\n\nSoil contains bacteria, archaea, fungi, protists and animals of many sizes, plus roots. Organisms interact through food webs: earthworms fragment residues; fungi and bacteria chemically decompose organic compounds; predators and parasites regulate populations. Mycorrhizal associations can improve nutrient uptake in exchange for plant carbon. Species-rich soil is not automatically more productive; functional composition matters.\n\n### Recycling\n\nLitter is an input. Detritivores fragment it, increasing exposed surface; saprotrophs enzymatically digest and mineralise organic nutrients. Inorganic forms enter soil solution and roots may absorb them. Some nutrients remain immobilised in microbial biomass or leave by leaching; carbon returns through respiration. Temperature, water, oxygen, substrate and pH influence rates.\n\n### Case evidence\n\nAnthony, Bender and van der Heijden (2023) synthesised literature to estimate that about 59 ± 15% of Earth's species are associated with soil. Different groups show different fractions: this is a literature-based uncertain estimate, not counts from one plot. Some organisms live partly in soil; categories and total species estimates affect results. It supports conservation but does not quantify the nutrient recycling rate.\n\n### Hong Kong context\n\nCompare leaf litter in a teacher-approved woodland and managed garden. Predict effects of litter removal on habitat and organic inputs; use non-destructive observations. A school compost system illustrates organic decomposition, but pathogen risk and feedstock must be managed by staff. Do not culture unknown microbes or handle animal waste.\n\n### Estimated proportion of species associated with soil in selected taxa\n\nAnthony et al. (2023) combined literature estimates for taxonomic groups; the values are percentages of each group's species, not percentages of the entire soil community. The global estimate is 59 ± 15%.\n\n| Group | Species associated with soil (%) |\n| --- | --- |\n| Enchytraeid worms | 98.6 |\n| Fungi | 90 |\n| Plants | 85.5 |\n| Termites | 84.2 |\n\n**Source:** Anthony et al., PNAS — 2023: https://pmc.ncbi.nlm.nih.gov/articles/PMC10437432/\n\n**Misconception:** Plants obtain carbon from atmospheric CO₂; organic matter is not their direct principal carbon source.\n\n**Check:** Define seed bank.\n\n:::answer Reveal knowledge check response\nViable seeds stored in soil.\n:::\n\n\n**Check:** Name three key nutrients.\n\n:::answer Reveal knowledge check response\nN, P, K.\n:::\n\n\n**Check:** Where does plant carbon originate?\n\n:::answer Reveal knowledge check response\nAtmospheric CO₂.\n:::\n\n\n**Check:** Name a detritivore.\n\n:::answer Reveal knowledge check response\nEarthworm.\n:::\n\n\n**Check:** Name a saprotroph.\n\n:::answer Reveal knowledge check response\nMany fungi or bacteria.\n:::\n\n\n**Check:** What does fragmentation do?\n\n:::answer Reveal knowledge check response\nIncreases exposed surface.\n:::\n\n\n**Check:** Define mineralisation.\n\n:::answer Reveal knowledge check response\nOrganic nutrients converted to inorganic forms.\n:::\n\n\n**Check:** What is microbial immobilisation?\n\n:::answer Reveal knowledge check response\nInorganic nutrients incorporated into microbial biomass.\n:::\n\n\n**Check:** What gas can respiration release?\n\n:::answer Reveal knowledge check response\nCO₂.\n:::\n\n\n**Check:** What does 59 ±15% represent?\n\n:::answer Reveal knowledge check response\nAn uncertain global species-association estimate.\n:::\n\n\n**Check:** Why not add taxa percentages?\n\n:::answer Reveal knowledge check response\nDifferent group denominators.\n:::\n\n\n**Check:** Name a limiting condition for decomposition.\n\n:::answer Reveal knowledge check response\nTemperature, oxygen or moisture.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Food-web model\n\nConnect litter, earthworm, bacteria/fungi, soil mineral nutrients, roots and plant biomass with labelled arrows.\n\n:::answer Check your reasoning\nLitter fragmented; decomposers transform; mineral nutrients absorbed; litter returns; respiration releases CO₂.\n:::\n\n\n### Evidence analysis\n\nCalculate difference between the largest and smallest displayed group fraction and interval implied by 59 ± 15%. Explain why not to add group percentages.\n\n:::answer Check your reasoning\n14.4 percentage points; 44–74%; different denominators, taxonomic definitions and estimates.\n:::\n\n\n### Design an investigation\n\nPlan a litter cover comparison using matched quadrats, percentage cover and observable invertebrates without removal.\n\n:::answer Check your reasoning\nEqual area, repeated plots, observer consistency, access permission, moisture and season controls.\n:::\n\n\n### Nutrient tracing\n\nExplain how removing litter might alter nitrogen availability and plant growth over time.\n\n:::answer Check your reasoning\nLess organic input and substrate for decomposers, possibly lower mineral N supply; other inputs and immobilisation affect timing.\n:::\n\n\n### CER paragraph\n\nExplain why soil biodiversity matters to land ecosystems using PNAS evidence.\n\n:::answer Check your reasoning\nLarge soil association across groups supports habitat significance; functions depend on identities and environmental conditions.\n:::\n\n\n**Support:** Use the provided litter-to-root sequence and distinguish fragmentation from digestion.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Evaluate whether species richness or functional measures such as decomposition mass loss are better indicators for your question.\n\n### CER paragraph practice\n\nExplain how soil biodiversity contributes to ecosystem functioning.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Earthworms make all plants get carbon from soil.\n\nIdentify two problems. Separate nutrient recycling from photosynthesis; support the claim with a quantified estimate and limit.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: diverse functional groups support recycling. Evidence: the 2023 PNAS estimate suggests about 59% of species are soil-associated (±15 points). Reasoning: litter fragmentation and microbial digestion release nutrients that producers can absorb. Qualification: richness alone does not measure decomposition or productivity.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nTrace one nitrogen atom from litter to plant tissue, distinguishing detritivores and saprotrophs.\n\n:::answer Check exit ticket\nFragmentation by detritivore; microbial decomposition/mineralisation releases inorganic nutrient; root uptake and incorporation into tissue.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nDefine seed bank. [2]\n\n:::answer Check response\nViable seeds stored in soil.\n:::\n\n\nName three key nutrients. [2]\n\n:::answer Check response\nN, P, K.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n14.4 percentage points (2); 44–74% (2); literature-based, definitions/uncertainty (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nUp to 7 valid links: water, aeration, support, nutrients, litter fragmentation, mineralisation, uptake, carbon fixation.\n:::\n",
+    "further": "### TOK\n\nHow do definitions of habitat affect global biodiversity estimates?\n\n### CAS\n\nDevelop a school litter/compost awareness activity with staff supervision.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and evaluate",
+      "marks": 5,
+      "prompt": "Calculate the range of selected taxon values and the interval implied by the global estimate; state a limitation."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 7,
+      "prompt": "Explain how soil organisms and soil components contribute to primary productivity."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/assets/2a9c82e59c2ddc5335681ede.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/assets/3880d0c8a80590d2582d00a9.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/assets/7571d1791b47489369ea0ce0.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation",
+      "title": "Data Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/assets/4e838aac0ef5f7e21fc567cd.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/assets/955adc91983cbf328587cba9.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/assets/6731a59965ac4d39b0e7e252.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/assets/3dbd2332d4408f7c0abad8c9.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/assets/a68c99b87f63fc02b3736246.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1h97jHTNArPHCJ9RccA5fYo1E1UUeulZIhXnTFVaM1uo",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1yN_AKnBa8mBvOE3FWKKiRjFTFjHXP8SqaIvHAFwQmj4",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/17V0QUFS2MIEaoAGVby-rTeviqAI9I7KzD38ZSYo45Z0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation-doc",
+      "title": "Data Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/19MKyXGZ_0_7ZvZBiwTnhVJNLDqyBzQQ9Ge53MbBki_w",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1rKuU7iQ_C9H0oFcx6Mj7ALad6jWLyeYqgj8eQLY4FXY",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Z1jO0toFGELdbOrXmS-EhiDNUVgb9yV8bUSaaJxAYrw",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1rochQybfoX0t78T5Z5922HWVQ_zlI22oJ-HSQWXL8cQ",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1HMsexYssaJLgaU1JxRoVFoyZ51-DwfKqtsxGcF8zJgA",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "FAO — Global Soil Partnership",
+      "type": "reading",
+      "url": "https://www.fao.org/global-soil-partnership/en/",
+      "section": "further",
+      "source": "FAO",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Hong Kong CEDD — vegetation cover",
+      "type": "reading",
+      "url": "https://www.cedd.gov.hk/eng/about-us/achievements/geotechnical/preventive/index.html",
+      "section": "further",
+      "source": "Hong Kong CEDD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "FAO: Keep soil alive, protect soil biodiversity",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=hbdsHOnd_gw",
+      "section": "starter",
+      "source": "FAO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "FAO: Soil biodiversity 101",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=iTlJeGgMTFE",
+      "section": "further",
+      "source": "FAO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "National Geographic: Flora, Fauna, Funga",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=2DsnWcWeyoI",
+      "section": "further",
+      "source": "National Geographic",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/data.csv",
+      "section": "further",
+      "source": "Anthony et al., PNAS",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Soil-associated species in selected groups",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/chart.png",
+      "section": "acquire",
+      "source": "Anthony et al., PNAS · 2023",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Soil-associated species in selected groups; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How does life beneath our feet support plant productivity?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Anthony et al., PNAS — original data",
+      "type": "reading",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10437432/",
+      "section": "further",
+      "source": "Anthony et al., PNAS",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "visual-1",
+      "title": "Plant carbon",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/visual-1.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Plant carbon: Atmospheric CO₂; Photosynthesis; Plant biomass; Litter and roots. Carbon enters soil mainly through plant organic inputs.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-2",
+      "title": "Soil biodiversity",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/visual-2.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Soil biodiversity: Habitat; Diverse organisms; Distinct functions; Ecosystem support. Species richness is not a direct measure of ecosystem process rates.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-3",
+      "title": "Nutrient limitation",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/visual-3.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Nutrient limitation: Low available N; Restricted uptake; Reduced growth; Lower litter input. Potential feedback; other resources may limit growth.",
+      "displayWidth": 100
+    },
+    {
+      "id": "data-provenance",
+      "title": "Dataset provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/soil-biodiversity-nutrient-cycling/dataset-provenance.txt",
+      "section": "further",
+      "source": "Anthony et al., PNAS",
+      "licence": "Original source summary",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

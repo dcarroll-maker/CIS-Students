@@ -1,0 +1,5 @@
+IPCC historical soil and vegetation carbon stock by biome
+IPCC — 2000, Table 1
+https://www.ipcc.ch/site/assets/uploads/2018/03/srl-en-1.pdf#page=9
+IPCC Special Report on Land Use, Land-Use Change and Forestry (2000), table 1; soil to 1 m, global biome totals in Gt C. Selected biomes; totals reflect area as well as density. Estimates are historical and uncertain.
+Data extracted or derived as described; do not treat reference estimates as site measurements.
