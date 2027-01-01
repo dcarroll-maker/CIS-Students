@@ -320,5 +320,40 @@
     "title": "4.2.18–4.2.19 — Who bears the environmental and social costs of freshwater production?",
     "level": "HL",
     "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.18–4.2.19"
+  },
+  {
+    "id": "aquatic-food-webs-demand",
+    "subject": "ess",
+    "title": "4.3.1–4.3.3 — How do aquatic ecosystems feed the world?",
+    "level": "SL",
+    "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.1–4.3.3"
+  },
+  {
+    "id": "fisheries-collapse-msy",
+    "subject": "ess",
+    "title": "4.3.4–4.3.6 — Why do fisheries collapse, and can fishing be sustainable?",
+    "level": "SL",
+    "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.4–4.3.6"
+  },
+  {
+    "id": "aquatic-climate-acidification",
+    "subject": "ess",
+    "title": "4.3.7 — How are climate change and ocean acidification threatening aquatic life?",
+    "level": "SL",
+    "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.7"
+  },
+  {
+    "id": "marine-protection-fisheries",
+    "subject": "ess",
+    "title": "4.3.8–4.3.9 — Can marine protection support fishing communities?",
+    "level": "SL",
+    "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.8–4.3.9"
+  },
+  {
+    "id": "sustainable-aquaculture",
+    "subject": "ess",
+    "title": "4.3.10 — Is aquaculture the solution to the global seafood crisis?",
+    "level": "SL",
+    "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.10"
   }
 ]

@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "id": "aquatic-food-webs-demand",
+  "subject": "ess",
+  "title": "4.3.1–4.3.3 — How do aquatic ecosystems feed the world?",
+  "level": "SL",
+  "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.1–4.3.3",
+  "sections": {
+    "background": "**Learning objective:** Explain how primary producers support aquatic food webs and analyse why global demand for aquatic foods has increased.\n\n**SL syllabus:** 4.3.1–4.3.3 (first assessment 2026).\n\n**Success criteria:** Distinguish phytoplankton and macrophytes; construct an energy-flow model; calculate production and consumption changes; explain a demand driver using evidence.\n\n**Key concepts:** Systems, energy transfer, food security, sustainability\n\n**Inquiry questions:**\n- What fuels an aquatic food web?\n- How do food choices and population change affect demand?\n- Can more production improve food security without greater environmental pressure?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Phytoplankton | Microscopic photosynthetic organisms drifting in water. |\n| Macrophyte | Aquatic plant or large alga visible without a microscope; emergent, floating or submerged. |\n| Primary producer | Organism converting inorganic carbon into organic matter using an energy source. |\n| Primary productivity | Rate of biomass or energy production by primary producers. |\n| Trophic level | Feeding position within a food chain. |\n| Capture fishery | Harvest of wild aquatic organisms. |\n| Aquaculture | Farming aquatic organisms through managed cultivation. |\n| Apparent consumption | Food available per person estimated from supply and uses; not measured individual intake. |",
+    "starter": "## Engage — retrieve and predict\n\nSketch a pond with submerged plants and floating phytoplankton. Label where light enters and consumers feed. Predict which producer may be disadvantaged by turbidity.\n\nWatch the introductory video. Identify one producer and two consumers from the first film; explain an arrow. In the FAO report video identify the distinction between capture and farming and one sustainability challenge.\n\n:::answer Check the retrieval\nReduced light penetration limits photosynthesis; submerged producers are especially affected when light cannot reach them.\n:::\n",
+    "acquire": "## Explore and explain\n\n### The energy base\n\nPhotosynthesis converts light energy into chemical energy in organic matter. Phytoplankton include diatoms and other microscopic photosynthetic organisms; macrophytes include submerged pondweed, floating duckweed and emergent reeds. Both provide food and habitat. Aquatic producers need light, carbon dioxide and nutrients; productivity can be restricted by light penetration, temperature and nutrient availability. Chlorophyll is not a direct measure of all ecosystem production.\n\n### Food webs and energy\n\nArrows point from food to consumer, showing energy transfer. A plankton food chain may link phytoplankton → zooplankton → sardine → tuna. A coastal food web also links macroalgae or seagrass to grazing invertebrates and fish. Detritus feeds decomposers and detritivores, returning nutrients to the producer pool. Energy is lost through respiration, waste and uneaten material at each transfer. If transfer efficiency is assumed to be 10%, 10,000 kJ of producer biomass supports about 1,000 kJ of primary consumer and 100 kJ of secondary consumer biomass. Actual transfer efficiency varies. Hence harvesting organisms lower in a food chain can use production more efficiently; food suitability and ecosystem roles still matter.\n\n### Aquatic food diversity\n\nHumans eat fish, molluscs, crustaceans and aquatic plants: local Hong Kong examples include farmed grouper and carp; globally Bangladesh consumes cultured freshwater carp, and Japan consumes marine fish and edible seaweed such as nori. Bivalves filter plankton; seaweed is itself a producer. Freshwater and marine systems differ in salinity, organisms and access. Aquatic foods provide protein and micronutrients, income and employment. Availability does not imply equitable access: distribution, affordability, processing and culture shape consumption.\n\n### Capture versus cultivation\n\nCapture fisheries remove organisms from wild populations; aquaculture manages growth in ponds, cages or other systems. Both can contribute to food supply; wild capture depends on recruitment and ecosystem health, whereas farms depend on inputs, disease control, water quality and suitability of species. Total tonnage includes non-food uses and algae in some series. Compare aquatic animal production separately from algae.\n\n### Demand and trade\n\nPopulation growth can increase total demand even when per-capita consumption stays constant. Rising income, urbanisation, changing preferences, cold chains and global trade can increase access and demand. Per-capita apparent availability rose from around 9.1 kg in 1961 to 21.3 kg estimated for 2024; this combines different FAO report editions and should be treated as an approximate long-run comparison. Dietary patterns in Bangladesh, Japan and Hong Kong differ with culture, wealth and availability; do not infer actual diets from global supply statistics.\n\n### Local-global connection\n\nHong Kong AFCD describes fishponds mainly in the northwestern New Territories, and marine fish culture zones producing grouper, snapper and other species. Imports supply much of the seafood market, so consumer choices may affect production far away. Bangladesh is a major inland fisheries and aquaculture country; fish provides food and livelihoods but household purchasing power and local distribution remain important. Food security has availability, access, utilisation and stability dimensions.\n\n### Global aquatic animal food availability, selected years\n\nFAO 2024 report reports approximately 9.1 kg per person in 1961 and 20.6 in 2021; SOFIA 2026 reports 21.1 in 2023 and estimates 21.3 in 2024. The 2024 estimate is provisional. The selected years are not an annual time series; availability is calculated from food balance, not observed intake. Revisions between FAO editions may affect precise comparability.\n\n| Year | Apparent availability (kg/person/year) |\n| --- | --- |\n| 1961 | 9.1 |\n| 2021 | 20.6 |\n| 2023 | 21.1 |\n| 2024 (estimate) | 21.3 |\n\n**Source:** Food and Agriculture Organization (FAO) — SOFIA 2024 and 2026 release summaries; selected years: https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/\n\n**Misconception:** Food-web arrows point from food to consumer. Apparent consumption is not a food diary and higher global production does not prove equal access.\n\n**Check:** What is phytoplankton?\n\n:::answer Reveal knowledge check response\nMicroscopic photosynthetic plankton.\n:::\n\n\n**Check:** Give a macrophyte example.\n\n:::answer Reveal knowledge check response\nSubmerged pondweed or emergent reed.\n:::\n\n\n**Check:** What process introduces energy to a photosynthetic food web?\n\n:::answer Reveal knowledge check response\nPhotosynthesis.\n:::\n\n\n**Check:** Why is energy lost between trophic levels?\n\n:::answer Reveal knowledge check response\nRespiration, waste and uneaten material.\n:::\n\n\n**Check:** Distinguish wild capture and aquaculture.\n\n:::answer Reveal knowledge check response\nWild stocks are harvested; farmed organisms are cultivated.\n:::\n\n\n**Check:** Give a local aquatic food example.\n\n:::answer Reveal knowledge check response\nHong Kong cultured grouper or carp.\n:::\n\n\n**Check:** Is a bigger catch always greater productivity?\n\n:::answer Reveal knowledge check response\nNo; catch also reflects effort, management, technique and stocks.\n:::\n\n\n**Check:** Can demand increase while per-capita consumption stays fixed?\n\n:::answer Reveal knowledge check response\nYes, population can grow.\n:::\n\n\n**Check:** Why might supply fail to improve food security?\n\n:::answer Reveal knowledge check response\nAffordability, unequal distribution and loss of access.\n:::\n\n\n**Check:** Does a producer consume other organisms for photosynthesis?\n\n:::answer Reveal knowledge check response\nNo: producers fix inorganic carbon using light; some organisms have mixed strategies.\n:::\n\n\n**Check:** Do global food balances measure individual intake?\n\n:::answer Reveal knowledge check response\nNo, they estimate apparent availability.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Food-web construction\n\nDraw phytoplankton, zooplankton, sardine, tuna, seaweed, grazing shellfish and detritus/decomposers. Use arrows to show energy direction; mark producers. Explain what happens if phytoplankton productivity falls.\n\n:::answer Check your reasoning\nPhytoplankton → zooplankton → sardine → tuna; seaweed → grazing organisms; filter-feeding bivalves may consume plankton, decomposers use detritus. Lower primary production may reduce food for consumers.\n:::\n\n\n### Energy-transfer calculation\n\nA model producer community stores 10,000 kJ of biomass. Assume 10% transfer at each step. Calculate energy at three subsequent trophic levels and percentage retained by the third consumer. Why is this an illustration not a measurement?\n\n:::answer Check your reasoning\n1,000, 100, 10 kJ; 10/10,000 × 100 = 0.1%. Actual transfer efficiency and food-web links vary.\n:::\n\n\n### Data interpretation\n\nCalculate the absolute and approximate percentage increase between 1961 and estimated 2024; compare 2023 and 2024. Explain a limitation.\n\n:::answer Check your reasoning\n12.2 kg/person/year; 12.2/9.1 × 100 ≈ 134%. Final difference 0.2 kg. Values from different editions; 2024 estimated; no annual trend details.\n:::\n\n\n### Local and global food security\n\nCompare Hong Kong grouper and Bangladesh carp systems. Identify one role of culture, trade or purchasing power and distinguish food production from food access. Use AFCD and FAO sources.\n\n:::answer Check your reasoning\nBoth supply aquatic animal food; Hong Kong marine cages versus freshwater farms in Bangladesh. Local production or imports do not guarantee affordable access.\n:::\n\n\n### Claim workshop\n\nUse one quantified demand trend and one mechanism to construct a claim about rising seafood demand. Evaluate one alternative explanation.\n\n:::answer Check your reasoning\nDemand likely grows with population and per-capita availability; data show availability, not preference alone. Trade and production changes can also explain trends.\n:::\n\n\n**Support:** Use producer → consumer arrows, a trophic level word bank and the percentage-change template (new − old)/old × 100.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Explain why a short food chain does not automatically make all aquatic farming sustainable; compare edible yield, inputs, ecological impacts and distribution.\n\n### CER paragraph practice\n\nExplain why increasing demand for aquatic foods may create ecosystem pressure.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: People eat more fish because it is healthy and the ocean has lots of fish.\n\nIdentify two problems. State a precise claim, use the data with units and year, explain a driver and qualify your inference.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Increasing demand may increase pressure on wild stocks. Evidence: FAO apparent availability increased from about 9.1 to 21.3 kg/person/year between 1961 and estimated 2024. Reasoning: if extra demand is met by fishing beyond stock replenishment, removals reduce reproductive biomass and can disrupt food webs. Link: farming and effective management may change the relationship, so the data alone do not prove overfishing.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nDraw a three-organism aquatic food chain and explain one reason growing demand may affect it.\n\n:::answer Check exit ticket\nPhytoplankton → zooplankton → sardine; greater harvest can reduce sardine stocks if removal exceeds replenishment, changing predator food supply.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nWhat is phytoplankton? [2]\n\n:::answer Check response\nMicroscopic photosynthetic plankton.\n:::\n\n\nGive a macrophyte example. [2]\n\n:::answer Check response\nSubmerged pondweed or emergent reed.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n12.2 kg/person/year (1); 134% approximately (2 including working); population/income/preference or trade mechanism (1); estimate/revisions/availability not actual intake (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nExplain producer photosynthesis (1), phytoplankton/macrophytes (1), energy transfer/loss (1), local e.g. HK grouper (1), global e.g. Bangladesh carp (1), two linked demand drivers (2).\n:::\n",
+    "further": "### TOK\n\nHow do choices of data indicator change our interpretation of food security?\n\n### CAS\n\nCreate a source-based guide distinguishing wild capture and farmed seafood at a local market without recording customer information.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and explain",
+      "marks": 5,
+      "prompt": "Using the FAO table calculate the absolute and percentage change from 1961 to 2024, then explain one possible driver and one limitation of these data."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 7,
+      "prompt": "Explain how aquatic primary production supports food production and why global demand for aquatic animal foods may increase. Include local and global examples."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/assets/6fdcd7315de245537f36a9b6.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/assets/be5a5aca5f05bf59a97fe925.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/assets/d728741d2ee9b265faaa030a.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/assets/b7df12c68eeba572ead8e3f6.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/assets/8e8c7e5b8ee274f6fbdcf6b5.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/assets/5dc36cfb7caf827c75449bf7.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/assets/708c5718fd8083e927f75029.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "FAO SOFIA 2024 historical context",
+      "type": "reading",
+      "url": "https://www.fao.org/newsroom/detail/fao-report-global-fisheries-and-aquaculture-production-reaches-a-new-record-high/en/",
+      "section": "further",
+      "source": "FAO SOFIA 2024 historical context",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Hong Kong AFCD agriculture and fisheries factsheet",
+      "type": "reading",
+      "url": "https://www.afcd.gov.hk/english/publications/fact_sheet/files/EN_Fact_Sheet_Agriculture_Fisheries.pdf",
+      "section": "further",
+      "source": "Hong Kong AFCD agriculture and fisheries factsheet",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "FAO global aquatic food trade",
+      "type": "reading",
+      "url": "https://www.fao.org/in-action/globefish/news-events/news/news-detail/global-aquatic-food-trade---the-latest-findings-from-sofia-2026/en",
+      "section": "further",
+      "source": "FAO global aquatic food trade",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Vermont Public: Aquatic Food Webs",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=roRQQZlGIvM",
+      "section": "starter",
+      "source": "Vermont Public",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "FAO: The State of World Fisheries and Aquaculture 2024",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=WUvmWr3Vkws",
+      "section": "further",
+      "source": "FAO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/data.csv",
+      "section": "further",
+      "source": "Food and Agriculture Organization (FAO)",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Selected global aquatic animal food availability",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/chart.png",
+      "section": "acquire",
+      "source": "Food and Agriculture Organization (FAO) · SOFIA 2024 and 2026 release summaries; selected years",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Selected global aquatic animal food availability; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How do aquatic ecosystems feed the world?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Food and Agriculture Organization (FAO) — original data",
+      "type": "reading",
+      "url": "https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/",
+      "section": "further",
+      "source": "Food and Agriculture Organization (FAO)",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1xwLo6dzZM0UgkrgniWoyiz4G8QiNunfZodR8w3XARoc",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1558nc2UcgsATes9r6qFd6UG_DCken_kECI9gTBgUSlU",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/17slsX7lvbsRIDutbjTFe0YPxXTjuq5gAaKsEk-i74Hw",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1LbsM200WJLHRPrlbEgK4Wf39EcKB32bpgUjbJlCGPN0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/13lsISoYtRITTziBEZcoki85i7Z5ZQ5ecDTZN4SJFcRY",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1nKebjIhhdLtZoC3gD-m62XAG17SWQe5Wp3HxiFzAuw0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Sn0KVk32LRIXUWqWOw_nN5f_Y2Q0D5CcJyXj6oaACds",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

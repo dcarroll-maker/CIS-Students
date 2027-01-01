@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "id": "aquatic-climate-acidification",
+  "subject": "ess",
+  "title": "4.3.7 — How are climate change and ocean acidification threatening aquatic life?",
+  "level": "SL",
+  "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.7",
+  "sections": {
+    "background": "**Learning objective:** Explain ocean warming and acidification and analyse their different and combined effects on aquatic food webs.\n\n**SL syllabus:** 4.3.7 (first assessment 2026).\n\n**Success criteria:** Distinguish warming and acidification; explain bleaching and reduced calcification; quantify coral-cover change; plan a safe carbonate-model investigation.\n\n**Key concepts:** Climate, systems, resilience, disturbance, ecosystem services\n\n**Inquiry questions:**\n- Why can warmer water bleach coral?\n- Can water become more acidic and still be alkaline?\n- How do we distinguish climate impacts from other disturbances?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Ocean warming | Increase in ocean temperature as heat accumulates in the climate system. |\n| Ocean acidification | Decrease in ocean pH primarily caused by uptake of anthropogenic carbon dioxide. |\n| pH | Logarithmic measure of hydrogen ion activity. |\n| Calcification | Formation of calcium carbonate structures by organisms. |\n| Coral bleaching | Loss of symbiotic algae or their pigments under stress, exposing white coral skeleton. |\n| Symbiosis | Close relationship between different species. |\n| Hypoxia | Low dissolved oxygen. |\n| Coral cover | Proportion of surveyed area occupied by live coral. |",
+    "starter": "## Engage — retrieve and predict\n\nUse the original healthy/stressed coral schematic. Explain why a bleached coral may still be alive; predict its energy intake after algae loss.\n\nWatch the introductory video. Identify how added carbon dioxide changes seawater; explain why the demonstration is not the ocean. In the AIMS video identify a question about coral heat tolerance; discuss what field or experimental evidence would support an answer.\n\n:::answer Check the retrieval\nLoss of symbiotic algae reduces photosynthetic sugars; coral tissues can remain alive. Recovery depends on intensity and duration of stress.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Warming and marine heatwaves\n\nOceans absorb much of the excess heat associated with greenhouse gas forcing. Heat stress can exceed organism tolerance, affect metabolism, reproduction and distribution, and shift fisheries. Warm water generally holds less dissolved oxygen, although mixing and biological processes also matter. Freshwater organisms can be threatened by warming and altered seasonal water conditions too.\n\n### Coral bleaching mechanism\n\nReef-building corals host photosynthetic symbiotic algae whose sugars support coral metabolism. Prolonged excessive heat and light stress disrupt the symbiosis; coral may expel algae or lose pigments and appear pale. Bleached coral is alive but energy-limited. If stress ends it may recover; severe/prolonged stress can cause mortality. Loss of live corals and reef structure reduces habitat complexity and changes species composition, potentially affecting fisheries, tourism and coastal protection. Responses vary among species and sites.\n\n### Carbon dioxide and pH\n\nDissolved CO₂ reacts with water, increasing hydrogen ion concentration (H⁺) and reducing pH. Surface ocean average pH has fallen from about 8.2 before industrialisation to around 8.1. Water remains alkaline: acidification means a change toward acidity, not necessarily pH below 7. A decrease of 0.1 pH corresponds approximately to 10^0.1 ≈ 1.26 times hydrogen ion activity; the scale is logarithmic. Added H⁺ reacts with carbonate ions, reducing carbonate availability.\n\n### Calcifiers and food webs\n\nOysters, some plankton and corals build calcium carbonate shells or skeletons. Lower carbonate availability can make calcification more energetically costly and can affect survival, especially during vulnerable early life stages. Existing shell material may dissolve in undersaturated conditions; responses vary with species, adaptation and local chemistry. Shellfish hatcheries and fish feeding on calcifying plankton can be affected, but not every species declines. Acidification and warming can act together with pollution and overharvest.\n\n### Great Barrier Reef case\n\nAIMS long-term monitoring documented major coral cover declines following 2024 mass bleaching, with the north and south especially affected. Cyclones and crown-of-thorns starfish also influenced coral loss. Hard coral cover is a measured proportion averaged across surveyed reefs, not a count of individual corals, species diversity or a direct fisheries yield measure. Protection and local stress reduction may build resilience; greenhouse gas mitigation addresses the global driver. The 2024/25 survey provides a historical comparison, not a claim about current coral cover.\n\n### Practical model\n\nUse standardized pieces of non-living calcium carbonate (e.g. chalk of verified composition) and teacher-prepared diluted vinegar solutions as a simplified carbonate dissolution model. Acid strength and chemistry are unlike real ocean acidification; do not model living coral tolerance. Compare mass change over a fixed interval; keep mass/surface area, temperature, volume, time and mixing constant, record pH before and after, use water control, at least three repeats and standardized drying. Eye protection, small quantities and teacher approval; no live animals, tasting or concentrated acids. A change in model mass is not a direct estimate of future reef loss.\n\n### Great Barrier Reef regional hard coral cover, 2024 and 2025\n\nAIMS long-term monitoring surveyed 124 reefs for the 2024/25 report. Region-wide average cover (% area) fell in all three regions after mass bleaching. Survey periods and disturbances vary; AIMS reports credible intervals. Regional averages conceal individual reef variation; causation is supported by heat and disturbance observations rather than by these six means alone.\n\n| Region | 2024 cover (%) | 2025 cover (%) |\n| --- | --- | --- |\n| Northern | 39.8 | 30.0 |\n| Central | 33.2 | 28.6 |\n| Southern | 38.9 | 26.9 |\n\n**Source:** Australian Institute of Marine Science — Annual Summary Report of Coral Reef Condition 2024/25: https://www.aims.gov.au/monitoring-great-barrier-reef/gbr-condition-summary-2024-25\n\n**Misconception:** Bleaching is not always death, acidification is not the same as ocean warming, and pH 8.1 is still alkaline.\n\n**Check:** What causes coral bleaching?\n\n:::answer Reveal knowledge check response\nStress disrupts symbiosis and algae/pigment loss.\n:::\n\n\n**Check:** Is bleached coral necessarily dead?\n\n:::answer Reveal knowledge check response\nNo; it may recover.\n:::\n\n\n**Check:** What does pH measure?\n\n:::answer Reveal knowledge check response\nHydrogen ion activity on a logarithmic scale.\n:::\n\n\n**Check:** Why is falling ocean pH described as acidification?\n\n:::answer Reveal knowledge check response\nHydrogen ion activity increases even if seawater remains alkaline.\n:::\n\n\n**Check:** What is calcification?\n\n:::answer Reveal knowledge check response\nBuilding calcium carbonate structures.\n:::\n\n\n**Check:** Name a calcifying aquatic organism.\n\n:::answer Reveal knowledge check response\nCorals, oysters or some plankton.\n:::\n\n\n**Check:** How does CO₂ affect carbonate availability?\n\n:::answer Reveal knowledge check response\nIncreased H⁺ reacts with carbonate, reducing available carbonate ions.\n:::\n\n\n**Check:** What does coral cover measure?\n\n:::answer Reveal knowledge check response\nShare of sampled area covered by live coral.\n:::\n\n\n**Check:** Which region lost most percentage points?\n\n:::answer Reveal knowledge check response\nSouthern, 12.0 points.\n:::\n\n\n**Check:** Does coral cover prove acidification caused loss?\n\n:::answer Reveal knowledge check response\nNo; heat, cyclones, predators and other factors affect it.\n:::\n\n\n**Check:** Why use non-living material in the model?\n\n:::answer Reveal knowledge check response\nAvoid harm to organisms; model carbonate dissolution, not live physiology.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Coral-cover investigation\n\nCalculate percentage-point and relative percentage changes for each region. Rank relative losses. Identify a limitation.\n\n:::answer Check your reasoning\nN −9.8 pp, ~24.6%; C −4.6 pp, ~13.9%; S −12 pp, ~30.8% using rounded values. South greatest, north next. Means conceal site variation; report's unrounded estimates may differ slightly.\n:::\n\n\n### Acidification calculation\n\nCompare pH 8.2 and 8.1. Use 10^(8.2−8.1). Is 8.1 acidic or alkaline? Explain two implications.\n\n:::answer Check your reasoning\nRatio ≈1.26, about 26% higher hydrogen ion activity; still alkaline; carbonate availability decreases and calcification can become harder.\n:::\n\n\n### Investigation design\n\nPlan the non-living carbonate analogue experiment. Choose independent/dependent/control variables, repeats, measurement, hypothesis, graph and safety. Distinguish the model from actual ocean conditions.\n\n:::answer Check your reasoning\nVary diluted vinegar pH; measure mass change after fixed time; same material, starting mass/surface area, temperature, volume, mixing and drying; water control, ≥3 repeats. Predict more mass loss at lower pH. Plot means with range. Goggles, small safe amounts, no live organisms; vinegar chemistry not ocean.\n:::\n\n\n### Food-web systems\n\nTrace one causal chain from a heatwave through coral habitat and fish populations to coastal incomes. Add an alternative disturbance and one response.\n\n:::answer Check your reasoning\nHeat stress → bleaching → prolonged stress/mortality → loss of reef habitat → some dependent fish decline → fisheries/tourism risks. Cyclones or predators also cause losses. Local management plus mitigation.\n:::\n\n\n### CER mechanism\n\nWrite one paragraph distinguishing warming-driven bleaching and acidification-driven calcification effects, then use an AIMS numerical example.\n\n:::answer Check your reasoning\nSeparate heat and pH mechanisms. In southern region cover fell 38.9 to 26.9%; observed loss associated with heat plus other disturbances. Acidification does not equal direct bleaching.\n:::\n\n\n**Support:** Use the two causal chains and label hydrogen ions/pH with a word bank; subtract percentages in percentage points before calculating relative change.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Design additional sampling or a comparison site to test whether temperature or other disturbances explain coral cover changes.\n\n### CER paragraph practice\n\nExplain how a climate-driven change in an aquatic ecosystem can affect food production.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: The reef is losing coral because acidic water boils it.\n\nIdentify two problems. Separate CO₂ chemistry from thermal stress, cite a coral-cover change and explain a mechanism.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Marine heat stress threatens reef-dependent fisheries. Evidence: southern GBR hard coral cover declined from 38.9% to 26.9% in AIMS 2024–2025 estimates. Reasoning: stress can disrupt coral symbiosis, and prolonged bleaching can cause coral mortality and habitat loss, reducing shelter and food for dependent fish. Link: catches also depend on effort and management; cover is not a direct yield measure.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain one mechanism of ocean acidification, one warming impact and a difference between them.\n\n:::answer Check exit ticket\nAbsorbed CO₂ increases H⁺, reducing pH and carbonate; warming can disrupt coral symbiosis causing bleaching. Different drivers/mechanisms can interact.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nWhat causes coral bleaching? [2]\n\n:::answer Check response\nStress disrupts symbiosis and algae/pigment loss.\n:::\n\n\nIs bleached coral necessarily dead? [2]\n\n:::answer Check response\nNo; it may recover.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n−12.0 percentage points (1); 12/38.9×100 (1) ≈30.8% decline (1); heat-induced bleaching mortality or other documented disturbance (1); averages do not isolate cause (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nHeat stress (1), algae loss/bleaching (1), persistent stress and habitat loss (1), CO₂ lowers pH (1), carbonate/calcification effect (1), linked food-web effect (1), GBR specific evidence (1).\n:::\n",
+    "further": "### TOK\n\nWhy might a simple carbonate model be useful without predicting exact coral mortality?\n\n### CAS\n\nCreate a source-linked visual explaining bleaching and acidification without using misleading images.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and suggest",
+      "marks": 5,
+      "prompt": "Calculate the southern region's change in percentage points and relative percentage decline. Suggest a reason for the decline and state a limitation."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 7,
+      "prompt": "Explain how climate change and ocean acidification can affect aquatic food webs, using a named example."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/assets/bcf534647eac013d82ffd440.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/assets/a71497f66939daf1f4d46859.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/assets/cef054a73640d11f6f18e3b9.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/assets/d040989f129f5d75dbe48d03.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/assets/e55a0d53932c961917187958.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/assets/ae0cc9f8f7d6f624816e0d75.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/assets/f0fca95235fc7783af167a7c.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "NOAA — ocean acidification science",
+      "type": "reading",
+      "url": "https://noaa.gov/education/resource-collections/ocean-coasts-education-resources/ocean-acidification",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "AIMS 2025 release and regional evidence",
+      "type": "reading",
+      "url": "https://www.aims.gov.au/information-centre/news-and-stories/great-barrier-reef-more-volatile-sharp-declines-coral-cover",
+      "section": "further",
+      "source": "AIMS 2025 release and regional evidence",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "NOAA — video resources",
+      "type": "reading",
+      "url": "https://sanctuaries.noaa.gov/education/teachers/ocean-acidification/videos.html",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "NOAA: Ocean Acidification Demonstration",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=xuttOKcTPQs",
+      "section": "starter",
+      "source": "NOAA",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Australian Institute of Marine Science: The genes of heat tolerant corals on the Great Barrier Reef",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=uFCojXVAKyw",
+      "section": "further",
+      "source": "Australian Institute of Marine Science",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "FAO: Climate Change Effects on Fisheries",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=OQ-fS2TZX_Y",
+      "section": "further",
+      "source": "FAO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/data.csv",
+      "section": "further",
+      "source": "Australian Institute of Marine Science",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Great Barrier Reef hard coral cover, regional averages",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/chart.png",
+      "section": "acquire",
+      "source": "Australian Institute of Marine Science · Annual Summary Report of Coral Reef Condition 2024/25",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Great Barrier Reef hard coral cover, regional averages; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How are climate change and ocean acidification threatening aquatic life?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Australian Institute of Marine Science — original data",
+      "type": "reading",
+      "url": "https://www.aims.gov.au/monitoring-great-barrier-reef/gbr-condition-summary-2024-25",
+      "section": "further",
+      "source": "Australian Institute of Marine Science",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1dRNo4y1YxnWxHzG2JOM3tFEOpnMDwCmAUc2mlMwHvU4",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1IXRBYso3SyOECVZwZYI6VM_unZHYH5JB0GXBA6EBhvE",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1zjWtYkG0I5D6ebTC2TjnByPiXwcunBmqa40s_M-uQlQ",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1zx3NE-aiCqCz1TnUw9Zl1mpbTer0CYmr9vRJ6oCers8",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1QfxfuJFq1WnM9oynpVZdTyrg0ippH8y9eBqgqsrMf3g",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/18yYCd4Kjhy87iBZOP5jSgGy-zdBcNQOQNFdLfswhyTM",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1DTX6-fCSmuL2z5SITznxOutuSDqoqHFu_F2JiqlBW9s",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

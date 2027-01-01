@@ -1,0 +1,347 @@
+{
+  "schema": 1,
+  "id": "marine-protection-fisheries",
+  "subject": "ess",
+  "title": "4.3.8–4.3.9 — Can marine protection support fishing communities?",
+  "level": "SL",
+  "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.8–4.3.9",
+  "sections": {
+    "background": "**Learning objective:** Evaluate regulatory, spatial and consumer strategies for sustainable aquatic food production using marine protected area evidence.\n\n**SL syllabus:** 4.3.8–4.3.9 (first assessment 2026).\n\n**Success criteria:** Explain at least five management methods; distinguish protected and no-take areas; calculate Cabo Pulmo biomass change; recommend a justified strategy with trade-offs.\n\n**Key concepts:** Governance, conservation, equity, sustainable yield, spatial scale\n\n**Inquiry questions:**\n- What does a fishing permit actually control?\n- How might reserves benefit fisheries outside their boundaries?\n- Who bears the short-term costs and long-term benefits?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Permit | Authorisation to participate in a regulated fishing activity. |\n| Quota | Maximum allowed harvest within a specified period or stock. |\n| Closed season | Period when specified harvesting is prohibited. |\n| Mesh size | Size of net openings, which can select organism size. |\n| Marine protected area (MPA) | Marine area managed for conservation with specified permitted activities. |\n| No-take zone | Area where extractive activities such as fishing are prohibited. |\n| Spillover | Movement of organisms or larvae from protected to surrounding areas. |\n| Biomass | Mass of living organisms in a defined area. |\n| Certification | Assessment against specified production or management standards. |",
+    "starter": "## Engage — retrieve and predict\n\nMatch quota, permit, closed season, mesh size, zone and label to their immediate mechanism. Explain two limits.\n\nWatch the introductory video. Identify a mechanism by which protection supports aquatic food webs. In Cabo Pulmo distinguish community actions, conservation outcomes and any claims about livelihoods; compare with the study.\n\n:::answer Check the retrieval\nQuota limits catch; permit limits authorised participants; closure protects season; mesh selects sizes; zone protects space; label informs purchasing. Monitoring and displacement/price can limit effectiveness.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Methods of regulation\n\nPermits can constrain entry, quotas constrain legal catch, gear limits such as minimum mesh sizes can allow smaller individuals to escape, seasonal closures protect spawning periods, and spatial zones protect habitats. Each can reduce mortality but relies on management design, monitoring, enforcement and fair allocation. Illegal, unreported or displaced fishing can undermine restrictions. Match intervention to the pressure: lost gear needs retrieval and prevention, incidental capture may need selective gear, depleted stock needs mortality reduction.\n\n### Measures at multiple scales\n\nInternational cooperation helps with migratory and shared stocks, reporting and coordinated limits; national rules establish permits, quota limits and closures; local fishing communities participate in monitoring and enforce agreed boundaries. Consumers can use traceable seafood information and certification, choose appropriate species and reduce waste. Labels are not proof of zero impact and affordability/availability limit choice.\n\n### Marine protection and ecological mechanisms\n\nMPAs protect areas and can include different zones; some allow regulated fishing, others prohibit extraction. Reduced fishing mortality can permit fish to grow larger, reproduce and rebuild biomass. Nursery areas provide shelter; adult fish or offspring may move into surrounding waters, potentially supporting catches. Spillover depends on movement, currents, boundaries, reserve size, habitat and external pressure. Designated area is not equivalent to actual protection. Compare effects on biomass inside and outside reserves, catches, biodiversity and socioeconomic outcomes.\n\n### Cabo Pulmo, Gulf of California, Mexico\n\nCabo Pulmo National Park was established in 1995. Community support and enforcement helped make it a well-protected reserve. A peer-reviewed survey compared fish biomass in 1999 and 2009, reporting a large rise from 0.75 to 4.24 t/ha at Cabo Pulmo. Recreational tourism can add economic opportunities; benefits and access are not automatically equal. Inside-reserve biomass recovery is evidence for ecological benefit but not a direct measure of all fishing yields, spillover or income.\n\n### Hong Kong comparison\n\nHong Kong manages marine parks, marine reserves, fishing and mariculture zones under distinct rules. A ban on trawling in Hong Kong waters took effect in late 2012; artificial reefs provide habitat for feeding or shelter in suitable locations. Use AFCD official maps and current park regulations; not every park is a no-take reserve. Compare local goals with Cabo Pulmo, evaluating compliance, habitat quality and scientific surveys.\n\n### Evaluation across scales\n\nUse ecological measures (spawning biomass, habitat, bycatch, diversity), economic measures (income, catch per effort, enforcement cost), and social outcomes (equity, access, food supply). Short-term effort displacement and income loss can be real. Co-designed zones, transition support and adaptive monitoring may improve outcomes; habitat protection does not substitute for controls on fishing beyond the zone or global climate mitigation.\n\n### Cabo Pulmo fish biomass in 1999 and 2009\n\nAburto-Oropeza et al. (2011) surveyed reef fish at Cabo Pulmo and comparison locations. Total fish biomass inside the park rose from a mean 0.75 t/ha to 4.24 t/ha. This is measured biomass per hectare from underwater surveys, not tonnes of commercial landings. Enforcement and ecological context matter; baseline and comparison sites improve interpretation without constituting a randomized experiment.\n\n| Survey year | Fish biomass (t/ha) |\n| --- | --- |\n| 1999 | 0.75 |\n| 2009 | 4.24 |\n\n**Source:** Aburto-Oropeza et al., PLOS ONE — 2011, Large Recovery of Fish Biomass in a No-Take Marine Reserve: https://pmc.ncbi.nlm.nih.gov/articles/PMC3155316/\n\n**Misconception:** Not all MPAs are no-take, and more fish biomass inside a reserve is not automatic evidence of increased fishing income outside.\n\n**Check:** Define a quota.\n\n:::answer Reveal knowledge check response\nA limit on permitted harvest.\n:::\n\n\n**Check:** What does a seasonal closure protect?\n\n:::answer Reveal knowledge check response\nOften vulnerable breeding or migration periods.\n:::\n\n\n**Check:** How can mesh restrictions reduce impact?\n\n:::answer Reveal knowledge check response\nAllow small fish to escape, depending on gear/species.\n:::\n\n\n**Check:** What distinguishes no-take from some MPAs?\n\n:::answer Reveal knowledge check response\nExtraction is prohibited in no-take zones; some MPAs permit regulated uses.\n:::\n\n\n**Check:** Define spillover.\n\n:::answer Reveal knowledge check response\nMovement of adults or larvae into surrounding environments.\n:::\n\n\n**Check:** Why protect spawning habitat?\n\n:::answer Reveal knowledge check response\nIt can improve reproductive success and recruitment.\n:::\n\n\n**Check:** What does t/ha measure?\n\n:::answer Reveal knowledge check response\nBiomass per area.\n:::\n\n\n**Check:** Does designation ensure compliance?\n\n:::answer Reveal knowledge check response\nNo; implementation and monitoring matter.\n:::\n\n\n**Check:** Give an individual response.\n\n:::answer Reveal knowledge check response\nChoose traceable sustainable seafood or reduce waste.\n:::\n\n\n**Check:** What is an international response?\n\n:::answer Reveal knowledge check response\nCoordinated catch limits or reporting for shared stocks.\n:::\n\n\n**Check:** Why assess livelihoods?\n\n:::answer Reveal knowledge check response\nBenefits and short-term costs may differ among groups.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Data comparison\n\nCalculate the absolute and percentage change in Cabo Pulmo biomass. Explain how this evidence differs from catch data.\n\n:::answer Check your reasoning\n3.49 t/ha; 3.49/.75×100 ≈465%, original paper reports 463% from unrounded data. Biomass per area not landed catch.\n:::\n\n\n### Map and zoning challenge\n\nOpen the AFCD marine park page/map. Locate one protected area and a fish culture zone using official maps; record location and restrictions as stated. On a hypothetical coast identify a nursery, reef, fishing community and shipping approach. Design a no-take core plus regulated zone.\n\n:::answer Check your reasoning\nPlace nursery/reef near protected core, keep access routes and compatible fishing areas, account for connectivity and enforcement. Use map legend/rules rather than infer restrictions from designation.\n:::\n\n\n### Stakeholder negotiation\n\nRepresent small-scale fishers, conservation agency, tourism operators and consumers. Negotiate two restrictions, one support action and a monitoring indicator. Each gives a reason.\n\n:::answer Check your reasoning\nExample: seasonal closure plus no-take nursery; transition support or co-management; monitor biomass, catch per unit effort and household income; explain tensions.\n:::\n\n\n### Spillover evidence\n\nDraw adult and larval movement from a reserve. Propose a before-after comparison of inside and outside outcomes and a confounder.\n\n:::answer Check your reasoning\nMeasure biomass and recruitment both inside and matched unprotected area before and after; monitor effort, habitats and currents. Spillover is not established by inside biomass alone.\n:::\n\n\n### CER counterargument\n\nWrite a claim using Cabo Pulmo evidence, then a counterargument about fishing livelihoods or governance; finish with a condition for success.\n\n:::answer Check your reasoning\nProtected area can rebuild stocks; 0.75 to 4.24 t/ha. Cost/displacement or weak enforcement can limit outcomes. Combine co-management, monitoring and wider quotas.\n:::\n\n\n**Support:** Use the intervention–mechanism–benefit–limitation matrix; draw a labelled reserve diagram and calculate using original value.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Compare an MPA with harvest regulation using evidence and multiple criteria; explain why not all well-designed MPAs produce equivalent outcomes.\n\n### CER paragraph practice\n\nEvaluate whether marine protected areas are sufficient to maintain sustainable fisheries.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: MPAs stop fishing everywhere, so fishers always make more money.\n\nIdentify two problems. Distinguish designation and restrictions, use biological evidence, identify a social trade-off, conclude conditionally.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Well-protected areas can restore reproductive biomass but require complementary management. Evidence: Cabo Pulmo surveys found 0.75 to 4.24 t/ha from 1999 to 2009. Reasoning: lower fishing mortality allows survival, growth and reproduction; adults or larvae may disperse. Counterargument: displaced effort and poor enforcement can undermine wider gains. Link: combine no-take nursery protection with catch controls and community participation.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nPropose one spatial and one non-spatial fisheries measure; justify how they complement each other.\n\n:::answer Check exit ticket\nProtect a spawning habitat with a no-take zone and cap catches elsewhere, reducing local and wider mortality.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nDefine a quota. [2]\n\n:::answer Check response\nA limit on permitted harvest.\n:::\n\n\nWhat does a seasonal closure protect? [2]\n\n:::answer Check response\nOften vulnerable breeding or migration periods.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n3.49 t/ha (1); formula and ≈465% (2; accept source-reported 463% if explained); ecological recovery can support spillover (1); no direct outside catch evidence (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nOriginal guidance 7–9: clear mechanisms incl. nursery/spillover, Cabo Pulmo evidence, limits/enforcement/displacement, compare other measures, supported judgment; 4–6 linked partial analysis; 1–3 limited assertions.\n:::\n",
+    "further": "### TOK\n\nWhich types of evidence should count when declaring a protected area successful?\n\n### CAS\n\nUse official marine park maps to create a stewardship poster explaining local restrictions and why they matter.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and evaluate",
+      "marks": 5,
+      "prompt": "Calculate the percentage increase in fish biomass at Cabo Pulmo using rounded values and evaluate one inference about fisheries outside the park."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate marine protected areas as a strategy for maintaining sustainable aquatic food production."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/assets/f3c9cfafc300df6f385aaecc.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/assets/80fa3f3d850b908d7f460f7b.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/assets/ff3743e58fb35d980def8097.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/assets/a43bc78e38228706d896ed5f.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/assets/662516c8f781a2bb0c6e1cca.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/assets/2535523438131a8540828a6d.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/assets/77c56f22521e1c22dc15179e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "Scripps Institution of Oceanography — Cabo Pulmo recovery",
+      "type": "reading",
+      "url": "https://scripps.ucsd.edu/news/hidden-baja-undersea-park-worlds-most-robust-marine-reserve",
+      "section": "further",
+      "source": "Scripps Institution of Oceanography",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Smithsonian Ocean — Cabo Pulmo protected area",
+      "type": "reading",
+      "url": "https://ocean.si.edu/conservation/solutions-success-stories/cabo-pulmo-protected-area",
+      "section": "further",
+      "source": "Smithsonian Ocean",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "Hong Kong AFCD fisheries conservation",
+      "type": "reading",
+      "url": "https://www.afcd.gov.hk/english/publications/fact_sheet/files/EN_Fact_Sheet_Agriculture_Fisheries.pdf",
+      "section": "further",
+      "source": "Hong Kong AFCD fisheries conservation",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-3",
+      "title": "AFCD — Marine parks and marine reserve",
+      "type": "reading",
+      "url": "https://www.afcd.gov.hk/english/country/cou_vis/cou_vis_mar/cou_vis_mar.html",
+      "section": "further",
+      "source": "AFCD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Fisheries and Oceans Canada: Marine Protected Areas",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=fnz-JszBVNM",
+      "section": "starter",
+      "source": "Fisheries and Oceans Canada",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "National Geographic: How One Community Saved Its Fish",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=h4HzJSUPlH4",
+      "section": "further",
+      "source": "National Geographic",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "FAO: Management procedures — A new era for sustainable fisheries",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=kcH82v7mQqQ",
+      "section": "further",
+      "source": "FAO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/data.csv",
+      "section": "further",
+      "source": "Aburto-Oropeza et al., PLOS ONE",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Cabo Pulmo surveyed total fish biomass",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/chart.png",
+      "section": "acquire",
+      "source": "Aburto-Oropeza et al., PLOS ONE · 2011, Large Recovery of Fish Biomass in a No-Take Marine Reserve",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Cabo Pulmo surveyed total fish biomass; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Can marine protection support fishing communities?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Aburto-Oropeza et al., PLOS ONE — original data",
+      "type": "reading",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3155316/",
+      "section": "further",
+      "source": "Aburto-Oropeza et al., PLOS ONE",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1GmJUNaVDNlqwnnjNj-q5RwTKeTYZZ6rGH0CFO4LpBos",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1_uMGf7EJPncnkznOUuz7eiY0e_9N9bzcpOkSAw0pplk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1jmBQ4frmSJxOLkpiNX1wgiAtqqElFmmkCq13QuNDYzA",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1MV_txNnjLjjgvi9CZGul1-sP39tD82iWp0gPqTbQ3Sg",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1ires-UNZ7oNjgPSvIbM-TcutnYnPxCfA1SoEEe5wMGk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1gcWqnSCvcWxRScxpbFg1xdvfy_Bz39vuOeh0IP_xTqg",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/13qJEkg_-cKCAUfMNazPB6ptRkqJHzwidMW0ufjxX4XI",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

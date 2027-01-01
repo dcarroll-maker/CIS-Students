@@ -529,6 +529,21 @@
     ],
     "hl-neskantaga-water-equity": [
       "e-4-2"
+    ],
+    "sl-fao-aquatic-food-demand": [
+      "e-4-3"
+    ],
+    "sl-northern-cod-landings": [
+      "e-4-3"
+    ],
+    "sl-gbr-coral-cover-2025": [
+      "e-4-3"
+    ],
+    "sl-cabo-pulmo-biomass": [
+      "e-4-3"
+    ],
+    "sl-hk-aquaculture-2024": [
+      "e-4-3"
     ]
   },
   "essApplications": {
@@ -1355,6 +1370,81 @@
       "topics": [
         "g-a"
       ]
+    },
+    {
+      "id": "sl-fao-aquatic-food-demand",
+      "title": "Global aquatic food availability, 1961–2024",
+      "place": "Global",
+      "date": "1961, 2021, 2023 and 2024 estimated",
+      "kind": "SL data enquiry",
+      "evidence": "FAO reports global apparent aquatic food availability at 9.1 kg/person/year in 1961 and estimated 21.3 in 2024.",
+      "reasoning": "Demand and supply respond to population, incomes, changing diets, trade and production; food availability is not individual intake.",
+      "stakeholders": "Fishing communities, consumers, scientific agencies, regulators and marine ecosystems",
+      "management": "Compare consumption, capture and aquaculture data with aligned definitions; prioritise sustainable supply and food access.",
+      "limit": "Data are selected estimates from different FAO report editions and cannot establish individual consumption or causation.",
+      "source": "https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/",
+      "task": "Use the evidence to explain the mechanism, evaluate one response and explain one limitation. Refer to the linked lesson for source practice.",
+      "topics": []
+    },
+    {
+      "id": "sl-northern-cod-landings",
+      "title": "Northern cod collapse — Newfoundland and Labrador",
+      "place": "Eastern Canada",
+      "date": "1968–1992 selected landings",
+      "kind": "SL data enquiry",
+      "evidence": "DFO reports 810,014 tonnes in 1968 and 40,956 tonnes in 1992 for NAFO 2J3KL.",
+      "reasoning": "Fishing mortality exceeded replenishment; reduced biomass and recruitment undermined fisheries alongside other changes.",
+      "stakeholders": "Fishing communities, consumers, scientific agencies, regulators and marine ecosystems",
+      "management": "Assess effort limits, quotas, closures, surveys and livelihood transition.",
+      "limit": "Landings are not a stock census; management and effort affect catches, and the 1992 restriction influenced landings.",
+      "source": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294166.pdf#page=56",
+      "task": "Use the evidence to explain the mechanism, evaluate one response and explain one limitation. Refer to the linked lesson for source practice.",
+      "topics": []
+    },
+    {
+      "id": "sl-gbr-coral-cover-2025",
+      "title": "Great Barrier Reef coral-cover losses, 2024–2025",
+      "place": "Australia",
+      "date": "2024–2025 AIMS regional averages",
+      "kind": "SL data enquiry",
+      "evidence": "Northern coral cover 39.8 to 30.0%, central 33.2 to 28.6%, southern 38.9 to 26.9%.",
+      "reasoning": "Heat stress can disrupt coral symbiosis, and prolonged bleaching can damage habitat and food webs; other disturbances also matter.",
+      "stakeholders": "Fishing communities, consumers, scientific agencies, regulators and marine ecosystems",
+      "management": "Compare local stress reduction with climate mitigation and ecological monitoring.",
+      "limit": "Regional means do not show every reef; they do not isolate acidification or directly measure fisheries yield.",
+      "source": "https://www.aims.gov.au/monitoring-great-barrier-reef/gbr-condition-summary-2024-25",
+      "task": "Use the evidence to explain the mechanism, evaluate one response and explain one limitation. Refer to the linked lesson for source practice.",
+      "topics": []
+    },
+    {
+      "id": "sl-cabo-pulmo-biomass",
+      "title": "Cabo Pulmo marine reserve fish biomass",
+      "place": "Baja California Sur, Mexico",
+      "date": "1999–2009, study published 2011",
+      "kind": "SL data enquiry",
+      "evidence": "Surveyed mean fish biomass increased from 0.75 to 4.24 t/ha following well-enforced reserve protection.",
+      "reasoning": "Reduced fishing mortality supports growth, reproduction and population recovery; potential spillover depends on movement and surrounding effort.",
+      "stakeholders": "Fishing communities, consumers, scientific agencies, regulators and marine ecosystems",
+      "management": "Community co-management, no-take areas and broader harvest controls with social monitoring.",
+      "limit": "Inside-reserve biomass does not prove outside catch or income rose; habitat and governance context matters.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3155316/",
+      "task": "Use the evidence to explain the mechanism, evaluate one response and explain one limitation. Refer to the linked lesson for source practice.",
+      "topics": []
+    },
+    {
+      "id": "sl-hk-aquaculture-2024",
+      "title": "Hong Kong pond and marine fish production",
+      "place": "Hong Kong",
+      "date": "2024 AFCD fact sheet",
+      "kind": "SL data enquiry",
+      "evidence": "Fish ponds 1,349 t, HK$37 million; marine fish culture 626 t, HK$66 million.",
+      "reasoning": "Farmed foods support availability but wastewater, feed, disease, escapes and habitat burdens depend on production system.",
+      "stakeholders": "Fishing communities, consumers, scientific agencies, regulators and marine ecosystems",
+      "management": "Evaluate siting, feed management, containment, water-quality monitoring and nutrient recovery.",
+      "limit": "Output value is not profit or sustainability; excludes imports, wild capture and other categories.",
+      "source": "https://www.afcd.gov.hk/english/publications/fact_sheet/files/EN_Fact_Sheet_Agriculture_Fisheries.pdf#page=3",
+      "task": "Use the evidence to explain the mechanism, evaluate one response and explain one limitation. Refer to the linked lesson for source practice.",
+      "topics": []
     }
   ],
   "geoLinks": {
@@ -2962,6 +3052,26 @@
     "hl-neskantaga-water-equity": {
       "compareId": "sanitation-service-gap",
       "question": "Compare Neskantaga’s dated drinking-water advisory with the global sanitation service gap. Evaluate why national or global resource abundance does not ensure equitable access."
+    },
+    "sl-fao-aquatic-food-demand": {
+      "compareId": "aquaculture-production-2022",
+      "question": "Compare Global aquatic food availability, 1961–2024 with the linked contrasting case. Explain differences in ecological evidence and evaluate management or production outcomes."
+    },
+    "sl-northern-cod-landings": {
+      "compareId": "gbr-zoning-outcomes",
+      "question": "Compare Northern cod collapse — Newfoundland and Labrador with the linked contrasting case. Explain differences in ecological evidence and evaluate management or production outcomes."
+    },
+    "sl-gbr-coral-cover-2025": {
+      "compareId": "gbr-zoning-outcomes",
+      "question": "Compare Great Barrier Reef coral-cover losses, 2024–2025 with the linked contrasting case. Explain differences in ecological evidence and evaluate management or production outcomes."
+    },
+    "sl-cabo-pulmo-biomass": {
+      "compareId": "gbr-zoning-outcomes",
+      "question": "Compare Cabo Pulmo marine reserve fish biomass with the linked contrasting case. Explain differences in ecological evidence and evaluate management or production outcomes."
+    },
+    "sl-hk-aquaculture-2024": {
+      "compareId": "aquaculture-production-2022",
+      "question": "Compare Hong Kong pond and marine fish production with the linked contrasting case. Explain differences in ecological evidence and evaluate management or production outcomes."
     }
   },
   "enquiries": [
@@ -3943,6 +4053,96 @@
       "activity": "At 135,000 m³/day and 2.5–6 kWh/m³, calculate daily MWh and a hypothetical emissions range at 0.4 kg CO₂e/kWh. State explicitly which assumptions are simulated.",
       "question": "Using the IEA range and WSD design capacity estimate upper and lower daily electricity needs. Evaluate one limitation of using these results to estimate environmental impact.",
       "limit": "Dated statement, not current advisory status or health outcome count.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "sl-fao-aquatic-food-demand-enquiry",
+      "title": "Global aquatic food availability, 1961–2024",
+      "publisher": "www.fao.org",
+      "kind": "Original source-linked classroom data",
+      "url": "https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/",
+      "statements": [],
+      "strands": [
+        "e-4-3"
+      ],
+      "cases": [
+        "sl-fao-aquatic-food-demand"
+      ],
+      "activity": "Open the complete published lesson at https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-food-webs-demand/ and complete its source-data exercise and CER task.",
+      "question": "Explain one mechanism and evaluate a response using appropriate source evidence.",
+      "limit": "Data are selected estimates from different FAO report editions and cannot establish individual consumption or causation.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "sl-northern-cod-landings-enquiry",
+      "title": "Northern cod collapse — Newfoundland and Labrador",
+      "publisher": "waves-vagues.dfo-mpo.gc.ca",
+      "kind": "Original source-linked classroom data",
+      "url": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294166.pdf#page=56",
+      "statements": [],
+      "strands": [
+        "e-4-3"
+      ],
+      "cases": [
+        "sl-northern-cod-landings"
+      ],
+      "activity": "Open the complete published lesson at https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/ and complete its source-data exercise and CER task.",
+      "question": "Explain one mechanism and evaluate a response using appropriate source evidence.",
+      "limit": "Landings are not a stock census; management and effort affect catches, and the 1992 restriction influenced landings.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "sl-gbr-coral-cover-2025-enquiry",
+      "title": "Great Barrier Reef coral-cover losses, 2024–2025",
+      "publisher": "www.aims.gov.au",
+      "kind": "Original source-linked classroom data",
+      "url": "https://www.aims.gov.au/monitoring-great-barrier-reef/gbr-condition-summary-2024-25",
+      "statements": [],
+      "strands": [
+        "e-4-3"
+      ],
+      "cases": [
+        "sl-gbr-coral-cover-2025"
+      ],
+      "activity": "Open the complete published lesson at https://dcarroll-maker.github.io/CIS-Students/ess/published/aquatic-climate-acidification/ and complete its source-data exercise and CER task.",
+      "question": "Explain one mechanism and evaluate a response using appropriate source evidence.",
+      "limit": "Regional means do not show every reef; they do not isolate acidification or directly measure fisheries yield.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "sl-cabo-pulmo-biomass-enquiry",
+      "title": "Cabo Pulmo marine reserve fish biomass",
+      "publisher": "pmc.ncbi.nlm.nih.gov",
+      "kind": "Original source-linked classroom data",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3155316/",
+      "statements": [],
+      "strands": [
+        "e-4-3"
+      ],
+      "cases": [
+        "sl-cabo-pulmo-biomass"
+      ],
+      "activity": "Open the complete published lesson at https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-protection-fisheries/ and complete its source-data exercise and CER task.",
+      "question": "Explain one mechanism and evaluate a response using appropriate source evidence.",
+      "limit": "Inside-reserve biomass does not prove outside catch or income rose; habitat and governance context matters.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "sl-hk-aquaculture-2024-enquiry",
+      "title": "Hong Kong pond and marine fish production",
+      "publisher": "www.afcd.gov.hk",
+      "kind": "Original source-linked classroom data",
+      "url": "https://www.afcd.gov.hk/english/publications/fact_sheet/files/EN_Fact_Sheet_Agriculture_Fisheries.pdf#page=3",
+      "statements": [],
+      "strands": [
+        "e-4-3"
+      ],
+      "cases": [
+        "sl-hk-aquaculture-2024"
+      ],
+      "activity": "Open the complete published lesson at https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/ and complete its source-data exercise and CER task.",
+      "question": "Explain one mechanism and evaluate a response using appropriate source evidence.",
+      "limit": "Output value is not profit or sustainability; excludes imports, wild capture and other categories.",
       "checked": "2027-01-01"
     }
   ],
@@ -5661,6 +5861,106 @@
         "strand": "e-4-2",
         "level": "HL",
         "application": "Simulated RO takes 100 m³ at 35 kg salt/m³; 45 m³ product with negligible salt. Find brine volume and concentration; explain ecological risk and one data requirement."
+      }
+    ],
+    "sl-fao-aquatic-food-demand": [
+      {
+        "id": "ess-4-3-1",
+        "code": "4.3.1",
+        "label": "Aquatic producers",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Global aquatic food availability, 1961–2024 evidence to explain aquatic producers; identify a data limitation and justify one conclusion."
+      },
+      {
+        "id": "ess-4-3-2",
+        "code": "4.3.2",
+        "label": "Aquatic food consumption",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Global aquatic food availability, 1961–2024 evidence to explain aquatic food consumption; identify a data limitation and justify one conclusion."
+      },
+      {
+        "id": "ess-4-3-3",
+        "code": "4.3.3",
+        "label": "Seafood demand",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Global aquatic food availability, 1961–2024 evidence to explain seafood demand; identify a data limitation and justify one conclusion."
+      }
+    ],
+    "sl-northern-cod-landings": [
+      {
+        "id": "ess-4-3-4",
+        "code": "4.3.4",
+        "label": "Overharvesting",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Northern cod collapse — Newfoundland and Labrador evidence to explain overharvesting; identify a data limitation and justify one conclusion."
+      },
+      {
+        "id": "ess-4-3-5",
+        "code": "4.3.5",
+        "label": "Fishery collapse",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Northern cod collapse — Newfoundland and Labrador evidence to explain fishery collapse; identify a data limitation and justify one conclusion."
+      },
+      {
+        "id": "ess-4-3-6",
+        "code": "4.3.6",
+        "label": "MSY principle",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Northern cod collapse — Newfoundland and Labrador evidence to explain msy principle; identify a data limitation and justify one conclusion."
+      }
+    ],
+    "sl-gbr-coral-cover-2025": [
+      {
+        "id": "ess-4-3-7",
+        "code": "4.3.7",
+        "label": "Ocean change and fisheries",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Great Barrier Reef coral-cover losses, 2024–2025 evidence to explain ocean change and fisheries; identify a data limitation and justify one conclusion."
+      }
+    ],
+    "sl-cabo-pulmo-biomass": [
+      {
+        "id": "ess-4-3-8",
+        "code": "4.3.8",
+        "label": "Fisheries regulation",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Cabo Pulmo marine reserve fish biomass evidence to explain fisheries regulation; identify a data limitation and justify one conclusion."
+      },
+      {
+        "id": "ess-4-3-9",
+        "code": "4.3.9",
+        "label": "Marine reserves",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Cabo Pulmo marine reserve fish biomass evidence to explain marine reserves; identify a data limitation and justify one conclusion."
+      }
+    ],
+    "sl-hk-aquaculture-2024": [
+      {
+        "id": "ess-4-3-10",
+        "code": "4.3.10",
+        "label": "Aquaculture",
+        "topic": "e-4",
+        "strand": "e-4-3",
+        "level": "SL/HL",
+        "application": "Use the Hong Kong pond and marine fish production evidence to explain aquaculture; identify a data limitation and justify one conclusion."
       }
     ]
   },

@@ -177,3 +177,7 @@ Existing lesson and data assets are retained. The public case library includes o
 ## ESS SL water security V5.14.0 · 1 January 2027
 - Five additional lessons complete SL Topic 4.2 (4.2.4–4.2.8). [SL lesson library](tools/lessons/?subject=ess&level=SL).
 - [Release notes and verification](ESS_SL_WATER_SECURITY_V5140_CHANGELOG.md).
+
+## ESS SL aquatic food production V5.16.0 · 1 January 2027
+- Five full SL lessons, 4.3.1–4.3.10, with source data, exam writing practice, printable and editable resources, and a fish-stock classroom simulation.
+- [SL lesson library](tools/lessons/?subject=ess&level=SL) · [Release notes](ESS_SL_AQUATIC_FOOD_V5160_CHANGELOG.md).

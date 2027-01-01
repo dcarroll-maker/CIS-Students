@@ -3,6 +3,40 @@
 // Images are contextual unless their caption explicitly identifies the event.
 (function(root){
  const records={
+"sl-fao-aquatic-food-demand": {
+  "caption": "Contextual fish farming cages, not worldwide production measurement.",
+  "source": "https://commons.wikimedia.org/wiki/File%3AFish_farming_in_cage.jpg",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Fish_farming_in_cage.jpg/330px-Fish_farming_in_cage.jpg",
+  "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish_farming_in_cage.jpg?width=480",
+  "credit": "DelwarHossain",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "",
+  "kind": "Photograph"
+},
+"sl-gbr-coral-cover-2025": {
+  "caption": "Great Barrier Reef underwater photograph, historical context; not AIMS 2024/25 survey site.",
+  "source": "https://commons.wikimedia.org/wiki/File%3AGreat_Barrier_Reef_005_%285389541898%29.jpg",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/Great_Barrier_Reef_005_%285389541898%29.jpg/330px-Great_Barrier_Reef_005_%285389541898%29.jpg",
+  "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Great_Barrier_Reef_005_(5389541898).jpg?width=480",
+  "credit": "Steve Evans from Citizen of the World",
+  "license": "CC BY 2.0",
+  "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+  "attribution": "",
+  "kind": "Photograph"
+},
+"sl-hk-aquaculture-2024": {
+  "caption": "Contextual example of fish farming cages; not verified Hong Kong location.",
+  "source": "https://commons.wikimedia.org/wiki/File%3AFish_farming_in_cage.jpg",
+  "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Fish_farming_in_cage.jpg/330px-Fish_farming_in_cage.jpg",
+  "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Fish_farming_in_cage.jpg?width=480",
+  "credit": "DelwarHossain",
+  "license": "CC BY-SA 4.0",
+  "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "attribution": "",
+  "kind": "Photograph"
+},
+
 
   "hl-freshwater-boundary-2023": {
     "caption": "Contextual illustration of freshwater disruption: abandoned ships on the former Aral Sea, Kazakhstan (not global boundary measurement).",

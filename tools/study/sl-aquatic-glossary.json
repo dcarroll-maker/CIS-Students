@@ -1,0 +1,467 @@
+[
+  {
+    "id": "e-4-sl-fish-phytoplankton",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Phytoplankton",
+    "definition": "Microscopic photosynthetic organisms drifting in water.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-macrophyte",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Macrophyte",
+    "definition": "Aquatic plant or large alga visible without a microscope; emergent, floating or submerged.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-primaryproducer",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Primary producer",
+    "definition": "Organism converting inorganic carbon into organic matter using an energy source.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-primaryproductivity",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Primary productivity",
+    "definition": "Rate of biomass or energy production by primary producers.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-trophiclevel",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Trophic level",
+    "definition": "Feeding position within a food chain.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-capturefishery",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Capture fishery",
+    "definition": "Harvest of wild aquatic organisms.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-apparentconsumption",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Apparent consumption",
+    "definition": "Food available per person estimated from supply and uses; not measured individual intake.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-fishingeffort",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Fishing effort",
+    "definition": "Amount of fishing activity, such as boat-days or gear deployed.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-stock",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Stock",
+    "definition": "A managed population or group of fish.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-overfishing",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Overfishing",
+    "definition": "Fishing mortality that exceeds a sustainable level.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-ghostfishing",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Ghost fishing",
+    "definition": "Continued capture by discarded or lost fishing gear.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-bottomtrawling",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Bottom trawling",
+    "definition": "Dragging fishing gear along the seabed, potentially disturbing habitats.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-quota",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Quota",
+    "definition": "Limit on allowable catch.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-oceanwarming",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Ocean warming",
+    "definition": "Increase in ocean temperature as heat accumulates in the climate system.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-coralbleaching",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Coral bleaching",
+    "definition": "Loss of symbiotic algae or their pigments under stress, exposing white coral skeleton.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-symbiosis",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Symbiosis",
+    "definition": "Close relationship between different species.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-hypoxia",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Hypoxia",
+    "definition": "Low dissolved oxygen.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-coralcover",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Coral cover",
+    "definition": "Proportion of surveyed area occupied by live coral.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-permit",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Permit",
+    "definition": "Authorisation to participate in a regulated fishing activity.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-closedseason",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Closed season",
+    "definition": "Period when specified harvesting is prohibited.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-meshsize",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Mesh size",
+    "definition": "Size of net openings, which can select organism size.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-notakezone",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "No-take zone",
+    "definition": "Area where extractive activities such as fishing are prohibited.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-spillover",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Spillover",
+    "definition": "Movement of organisms or larvae from protected to surrounding areas.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-biomass",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Biomass",
+    "definition": "Mass of living organisms in a defined area.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-certification",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Certification",
+    "definition": "Assessment against specified production or management standards.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-mariculture",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Mariculture",
+    "definition": "Aquaculture in marine environments.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-extensivesystem",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Extensive system",
+    "definition": "Production using relatively low external inputs and stocking intensity.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-intensivesystem",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Intensive system",
+    "definition": "Production with higher stocking and managed inputs per area or volume.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-escapee",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Escapee",
+    "definition": "Farmed organism that escapes into the wild.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-recirculatingaquaculturesystem",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Recirculating aquaculture system (RAS)",
+    "definition": "System treating and reusing a proportion of culture water.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  },
+  {
+    "id": "e-4-sl-fish-integratedmultitrophicaquaculture",
+    "topic": "e-4",
+    "subject": "ess",
+    "level": "SL/HL",
+    "term": "Integrated multi-trophic aquaculture (IMTA)",
+    "definition": "Co-cultivation of organisms at different trophic levels to use some nutrients and wastes.",
+    "strands": [
+      "e-4-3"
+    ],
+    "sources": [
+      "Original CIS SL aquatic food lesson definition"
+    ],
+    "aliases": []
+  }
+]

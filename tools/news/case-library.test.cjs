@@ -62,10 +62,10 @@ test("extended case dossiers and news briefs preserve original evidence and reso
  for(const r of M.records.filter(r=>r.depth)){const d=r.depth;for(const key of ["analysis","responses","evaluation","question","currentContext"])assert.ok(d[key].length>=35,key);assert.ok(briefs.some(a=>a.url===d.source&&a.date===d.sourceDate));for(const id of d.compare)assert.ok(byId.has(id),id)}
 });
 
-test("each of the 145 cases has an individually authored comparative question and valid contrasting case",()=>{
+test("each of the 150 cases has an individually authored comparative question and valid contrasting case",()=>{
  const byId=new Map(M.records.map(r=>[r.id,r]));
- assert.equal(M.records.length,145);assert.equal(Object.keys(supp.comparisons).length,M.records.length);
- assert.equal(new Set(M.records.map(r=>r.comparison.question)).size,145);
+ assert.equal(M.records.length,150);assert.equal(Object.keys(supp.comparisons).length,M.records.length);
+ assert.equal(new Set(M.records.map(r=>r.comparison.question)).size,150);
  for(const r of M.records){assert.ok(r.comparison.question.length>=60,r.id);assert.ok(byId.has(r.comparison.compareId),r.id);assert.notEqual(r.comparison.compareId,r.id);assert.ok(byId.get(r.comparison.compareId).evidence);for(const x of r.comparison.context||[]){assert.ok(L.safeURL(x.url),r.id);assert.ok(x.evidence&&x.limitation&&x.source&&x.date)}}
  assert.equal(M.records.filter(r=>r.comparison.context?.length).length,55);
 });
@@ -82,7 +82,7 @@ test("coverage audit distinguishes direct mappings, supplementary enquiry links 
  assert.ok(e.every(x=>x.cases.length>0));
  assert.ok(L.auditCoverage(M,{subject:"geography",level:"SL"}).every(x=>x.level!=="HL"));
  const caseIds=new Set(M.records.map(r=>r.id));
- assert.equal(M.enquiries.length,46);
+ assert.equal(M.enquiries.length,51);
  for(const en of M.enquiries){assert.ok(L.safeURL(en.url));assert.ok(en.activity&&en.question&&en.limit&&en.checked);for(const id of en.cases)assert.ok(caseIds.has(id),id);for(const id of en.statements)assert.ok(M.statementMap.has(id));for(const id of en.strands)assert.ok(M.essStrands.some(s=>s.id===id));for(const im of en.images||[])assert.ok(L.safeURL(im.url)&&im.alt&&im.caption)}
 });
 test("only comparable annual numeric extracted observations are charted",()=>{
@@ -94,4 +94,4 @@ test("only comparable annual numeric extracted observations are charted",()=>{
 
 test("model responses preserve original case questions and provide four writing stages",()=>{const rows=M.records.filter(r=>r.examModel);assert.equal(rows.length,12);for(const r of rows){assert.ok(r.comparison?.question);for(const k of ["claim","analysis","evaluation","judgement"])assert.ok(r.examModel[k].length>40);}});
 
-test("numbered ESS case applications point to genuine entries and preserve syllabus scope",()=>{const v=require("../lessons/video-library.json"),points=new Map(v.entries.map(x=>[x.id,x]));let n=0;for(const r of M.records)for(const x of r.essPoints){const e=points.get(x.id);assert.ok(e&&e.subject==="ess");for(const k of ["code","label","topic","strand","level"])assert.equal(x[k],e[k]);assert.ok(r.essStrands.some(s=>s.id===x.strand));assert.ok(x.application.length>30);n++}assert.equal(n,167);assert.equal(new Set(M.records.flatMap(r=>r.essPoints.map(x=>x.id))).size,134);});
+test("numbered ESS case applications point to genuine entries and preserve syllabus scope",()=>{const v=require("../lessons/video-library.json"),points=new Map(v.entries.map(x=>[x.id,x]));let n=0;for(const r of M.records)for(const x of r.essPoints){const e=points.get(x.id);assert.ok(e&&e.subject==="ess");for(const k of ["code","label","topic","strand","level"])assert.equal(x[k],e[k]);assert.ok(r.essStrands.some(s=>s.id===x.strand));assert.ok(x.application.length>30);n++}assert.equal(n,177);assert.equal(new Set(M.records.flatMap(r=>r.essPoints.map(x=>x.id))).size,139);});

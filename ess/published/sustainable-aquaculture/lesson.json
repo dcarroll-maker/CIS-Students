@@ -1,0 +1,393 @@
+{
+  "schema": 1,
+  "id": "sustainable-aquaculture",
+  "subject": "ess",
+  "title": "4.3.10 — Is aquaculture the solution to the global seafood crisis?",
+  "level": "SL",
+  "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.10",
+  "sections": {
+    "background": "**Learning objective:** Evaluate the extent to which different aquaculture systems can increase food production while limiting environmental impacts.\n\n**SL syllabus:** 4.3.10 (first assessment 2026).\n\n**Success criteria:** Distinguish four farmed organism groups; interpret production and value; explain environmental impacts and mitigations; write a balanced assessment with named evidence.\n\n**Key concepts:** Food security, resource efficiency, pollution, sustainability, trade-offs\n\n**Inquiry questions:**\n- How does farming differ from wild harvesting?\n- Do different farmed species have the same impacts?\n- Can aquaculture reduce fishing pressure without moving environmental burdens?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Aquaculture | Managed farming of aquatic organisms. |\n| Mariculture | Aquaculture in marine environments. |\n| Extensive system | Production using relatively low external inputs and stocking intensity. |\n| Intensive system | Production with higher stocking and managed inputs per area or volume. |\n| Feed conversion ratio | Feed mass used per unit biomass gained; compare on consistent basis. |\n| Eutrophication | Nutrient enrichment stimulating excessive producer growth and sometimes oxygen depletion. |\n| Escapee | Farmed organism that escapes into the wild. |\n| Recirculating aquaculture system (RAS) | System treating and reusing a proportion of culture water. |\n| Integrated multi-trophic aquaculture (IMTA) | Co-cultivation of organisms at different trophic levels to use some nutrients and wastes. |",
+    "starter": "## Engage — retrieve and predict\n\nClassify salmon cage, carp pond, oyster lines and seaweed cultivation: organism group, feeding mode and environment. Identify one output and potential impact each.\n\nWatch the introductory video. Identify two anticipated benefits and one challenge in FAO's video. In PBS compare farming methods, waste and feed; the programme is historical, not current production data.\n\n:::answer Check the retrieval\nSalmon fed marine fish; carp freshwater fish (varied feeding); oysters marine bivalves filter feed; seaweed photosynthetic marine algae. Waste/parasites, pond effluent, siting and gear respectively.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Food production and farm systems\n\nAquaculture cultivates fish (carp, salmon, grouper), molluscs (oysters, mussels), crustaceans (shrimp) and aquatic plants/algae (seaweed). Freshwater ponds, marine cages, tanks and suspended lines differ in water exchange, density, feeding and siting. Extensive ponds may rely partly on natural productivity; intensive cages typically use formulated feed and management. No single environmental profile represents all farms. FAO reports 103 million tonnes of farmed aquatic animals versus 92 million capture in 2024; animals and algae should not be combined indiscriminately.\n\n### Benefits and limits\n\nFarming may supply predictable food, jobs and income and reduce dependence on some wild stocks. Cultivating lower trophic-level organisms can reduce direct feed needs. But farmed fish may use ingredients derived from wild fisheries; farming can stimulate demand rather than directly substitute for capture. Evaluate edible output, feed sources, emissions, water, habitat and socioeconomic context.\n\n### Environmental burdens\n\nUneaten feed and faeces add organic matter and nutrients; microbes decompose waste and consume dissolved oxygen, potentially causing eutrophication or benthic impacts in poorly flushed areas. Dense stocking can increase disease and parasites; use of medicines or antifouling chemicals can affect non-target organisms if not properly managed. Escaped farmed fish can compete, transmit pathogens or interbreed with wild fish. Genetically modified escapees may raise additional concerns in some systems; avoid assuming all farmed fish are GM. Conversion of mangroves for shrimp ponds removes nursery habitat, biodiversity and coastal protection.\n\n### Norwegian salmon case\n\nMarine cage salmon farming provides food and exports but releases waste to surrounding waters and can spread sea lice or disease, while escaped salmon may interact with wild populations. Site selection, limits on biomass, monitoring benthic conditions and lice, health management, good net maintenance and alternative containment reduce certain effects; feed sourcing and energy burdens require separate evaluation. Avoid claiming all Norwegian farms have identical impacts.\n\n### Asia and Hong Kong examples\n\nShrimp farming in parts of Asia has converted mangroves; well-sited farms on already-modified land and restoration where appropriate reduce further habitat loss, although disease, effluent and land tenure remain concerns. AFCD 2024 data report freshwater pond and marine fish culture output, with pond polyculture mainly in the northwestern New Territories and marine cages supplying grouper and snapper. Water exchange, stocking and local assimilative capacity affect impacts. Different production and value per tonne do not establish profit or sustainability.\n\n### Management design\n\nMatch controls to the mechanism. Feed optimisation reduces waste; appropriate stocking and health monitoring reduce disease pressure; safe medicine use and containment reduce impacts; site selection and effluent treatment protect sensitive coastlines. RAS reuses treated water and can improve containment, but requires energy, infrastructure and treatment of concentrated waste. IMTA combines fed fish with suitable seaweeds or filter feeders that can use some dissolved or particulate nutrients; uptake varies by conditions and not all wastes are removed. Compare lifecycle impacts and site-specific monitoring.\n\n### Synoptic assessment\n\nEvaluate environmental, economic and social dimensions with evidence instead of selecting farming or fishing by default. Mariculture may grow while wild capture stays relatively stable. Compare realistic alternatives and identify residual impacts. A strong conclusion specifies which systems, under what controls, and for whose needs aquaculture is beneficial.\n\n### Hong Kong aquaculture production and estimated value, 2024\n\nAFCD fact sheet reports local pond fish and marine fish culture production and estimated value in 2024. The value is output value, not profit or retail price. Excludes capture fisheries, imports and other categories. Compare unit values as an indicative calculation, not environmental performance.\n\n| Production system | Output (tonnes) | Value (HK$ million) |\n| --- | --- | --- |\n| Fish ponds | 1349 | 37 |\n| Marine fish culture | 626 | 66 |\n\n**Source:** Hong Kong Agriculture, Fisheries and Conservation Department — Agriculture and Fisheries factsheet, 2024 figures: https://www.afcd.gov.hk/english/publications/fact_sheet/files/EN_Fact_Sheet_Agriculture_Fisheries.pdf#page=3\n\n**Misconception:** Aquaculture does not necessarily reduce fishing effort, and high production value is not proof of sustainability. IMTA removes some nutrients, not all wastes.\n\n**Check:** Define aquaculture.\n\n:::answer Reveal knowledge check response\nManaged cultivation of aquatic organisms.\n:::\n\n\n**Check:** Give two farmed organism groups.\n\n:::answer Reveal knowledge check response\nFish, molluscs, crustaceans or seaweed.\n:::\n\n\n**Check:** How do cage wastes affect oxygen?\n\n:::answer Reveal knowledge check response\nDecomposition of organic waste consumes oxygen.\n:::\n\n\n**Check:** Why can shrimp pond conversion harm ecosystems?\n\n:::answer Reveal knowledge check response\nMangrove loss removes habitat, coastal protection and carbon storage.\n:::\n\n\n**Check:** What is an escapee?\n\n:::answer Reveal knowledge check response\nFarmed organism that escapes to the wild.\n:::\n\n\n**Check:** Why can high stocking density increase disease?\n\n:::answer Reveal knowledge check response\nClose contact facilitates transmission.\n:::\n\n\n**Check:** What does RAS do?\n\n:::answer Reveal knowledge check response\nTreats and recirculates water, with energy/waste treatment needs.\n:::\n\n\n**Check:** How can seaweed help IMTA?\n\n:::answer Reveal knowledge check response\nTakes up dissolved nutrients during growth.\n:::\n\n\n**Check:** Does farming automatically protect wild fish?\n\n:::answer Reveal knowledge check response\nNo; demand and feed can still drive wild harvest.\n:::\n\n\n**Check:** What is a limitation of value per tonne?\n\n:::answer Reveal knowledge check response\nDoes not represent profit, impacts or equitable access.\n:::\n\n\n**Check:** Give a viable mitigation pathway.\n\n:::answer Reveal knowledge check response\nFeed optimisation limits wasted nutrients; monitoring and suitable sites reduce local impacts.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Local quantitative comparison\n\nCalculate total reported cultured fish output, each system's percentage share and estimated output value per tonne. Compare which produced more and which had higher value per tonne.\n\n:::answer Check your reasoning\n1,975 t. Ponds 68.3%, marine 31.7%. HK$37m/1349 ≈27,428/t; HK$66m/626 ≈105,431/t. Marine higher unit value; not profit or sustainability.\n:::\n\n\n### Global comparison\n\nFAO reports aquatic animal production 94.4 million t farmed in 2022 and 103 million t in 2024, capture 92 million t in 2024. Calculate farming share 2024 and approximate growth since 2022, then explain why this does not prove wild catch falls.\n\n:::answer Check your reasoning\n103/(103+92)×100≈52.8%; growth (103−94.4)/94.4×100≈9.1%. Different survey editions; capture can remain high and farm feed may depend on wild fish.\n:::\n\n\n### Environmental impact assessment\n\nA proposed salmon cage is in a poorly flushed bay near a nursery habitat. Identify two input→process→impact pathways. Compare moving the site, reducing density, selective feed and RAS. Propose monitoring.\n\n:::answer Check your reasoning\nFeed/faeces → decomposition → oxygen depletion; density → disease/parasites; move to suitable site and monitor benthos/oxygen and health; RAS reduces discharge pathways but needs treatment/energy.\n:::\n\n\n### Design challenge\n\nDesign a hypothetical fish/seaweed/bivalve system. Label dissolved nutrients, particles, water, feed and harvest. Explain one limit of each component.\n\n:::answer Check your reasoning\nSeaweed uses dissolved nutrients; bivalves filter appropriate suspended particles; fish need feed/health control. Uptake varies; unassimilated wastes and disease risks remain. Avoid unsuitable species combinations.\n:::\n\n\n### Evidence-based debate\n\nShould aquatic foods increasingly come from farming rather than capture? Weigh food availability, ecosystem impact and community outcomes. Use at least two named examples and one limitation.\n\n:::answer Check your reasoning\nConditional: farming can supplement wild harvest, e.g. HK pond/cage output; Norwegian cage concerns and Asia mangrove conversion show externalities. Choose well-managed suitable species, habitats, feed and equitable access.\n:::\n\n\n**Support:** Use input → process → impact → mitigation organiser; for HK dollar value convert millions before division.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Compare two systems using life-cycle boundaries, explain feed dependence and residual burdens; propose an indicator that could overturn your recommendation.\n\n### CER paragraph practice\n\nEvaluate the contribution of aquaculture to sustainable seafood supply.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Farmed fish are sustainable because they are not caught in the ocean.\n\nIdentify two problems. Make a conditional claim, use named and quantitative evidence, explain two impact mechanisms, compare management and include a supported judgment.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Aquaculture can increase supply but sustainability depends on system design. Evidence: Hong Kong AFCD recorded 1,349 t pond fish and 626 t marine-culture output in 2024; globally FAO estimates 103 million t farmed aquatic animals in 2024. Reasoning: farming controls growth and provides food, but cage wastes can stimulate microbial oxygen demand and disease may spread at high density. Counterargument: RAS or suitable IMTA and siting may reduce some impacts but entail residual energy/management costs. Judgment: prioritise appropriate species, feed, sites and monitored environmental outcomes, not production alone.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain one aquaculture impact and a management technique that reduces it; include a limitation.\n\n:::answer Check exit ticket\nUneaten feed decomposes and consumes oxygen; feeding management reduces inputs; wastes remain and monitoring is necessary.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nDefine aquaculture. [2]\n\n:::answer Check response\nManaged cultivation of aquatic organisms.\n:::\n\n\nGive two farmed organism groups. [2]\n\n:::answer Check response\nFish, molluscs, crustaceans or seaweed.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n626/(1349+626)×100≈31.7% (2); 66,000,000/626≈ HK$105,431/t (2); value not profit/ecological or social outcome (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nOriginal teaching guidance 7–9: explain supply/benefits and named system, multiple impact mechanisms, effective mitigation, residual trade-offs and justified conclusion with named data; 4–6 partial balanced evidence; 1–3 limited facts.\n:::\n",
+    "further": "### TOK\n\nHow do system boundaries change whether a farming technology appears sustainable?\n\n### CAS\n\nCompare two seafood production methods using public evidence and prepare a balanced consumer-information card.\n\nContinue revision: use the publisher resources and comparative evidence.\n\n### Cumulative Topic 4.3 formative assessment\n\nUse the printable assessment in the resource panel. Complete independently, then check using the teacher-led review.\n\n1. Source A: Calculate the absolute and percentage change in estimated global aquatic food availability from 1961 to 2024. [3]\n\n2. Source B: Calculate the percentage decrease in reported northern cod landings between 1968 and 1992. [2]\n\n3. Source C: Compare changes in coral cover in the northern and southern GBR, including units. [2]\n\n4. Source D: Explain one mechanism linking reduced fishing mortality to higher fish biomass. [2]\n\n5. Source E: Calculate marine fish culture's percentage share of combined output and state a limitation of the data. [3]\n\n6. Distinguish phytoplankton and macrophytes. [2]\n\n7. Explain how ghost fishing can affect an aquatic food web. [2]\n\n8. Explain one effect of ocean acidification on a shell-forming organism. [2]\n\n9. Outline how a seasonal closure can contribute to sustainable harvest. [2]\n\n10a. Outline two drivers of rising global aquatic food demand. [4]\n\n10b. Explain how fishing practices and excessive effort may cause fisheries collapse. Illustrate using a named example. [7]\n\n10c. Evaluate the extent to which marine protection and aquaculture can together help achieve sustainable aquatic food production. Use named examples. [9]"
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and compare",
+      "marks": 5,
+      "prompt": "Calculate marine fish culture's share of the two systems' output and its approximate estimated value per tonne. State one limitation of using value per tonne to assess sustainability."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "To what extent can aquaculture contribute to sustainable global food production? Use a named aquaculture system and management technique."
+    }
+  ],
+  "resources": [
+    {
+      "id": "assessment-reflection",
+      "title": "Assessment Reflection · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/be5d4343fcdfb5dacb3c3a6b.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "assessment-resource-booklet",
+      "title": "Assessment Resource Booklet · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/6063dfdc09cb690c4b71053b.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/bf4a2dc1f4dc538f0938f758.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/40d90ee82727e57fd45f9c24.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/02cbada587b9a885be2bca6a.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cumulative-assessment",
+      "title": "Cumulative Assessment · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/08e8493084bd7084411d24eb.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/e52fe195d88c3ad7826741ed.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/744bf847b01c287576dc62c2.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/96a49b1ec467494831fcb673.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/assets/259a832b3994a3b0769ade92.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "FAO SOFIA 2026 global data",
+      "type": "reading",
+      "url": "https://www.fao.org/newsroom/detail/sofia-2026--global-fisheries-and-aquaculture-production-reaches-new-highs/",
+      "section": "further",
+      "source": "FAO SOFIA 2026 global data",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "FAO — marine and coastal aquaculture in the Asia-Pacific",
+      "type": "reading",
+      "url": "https://www.fao.org/family-farming/detail/en/c/1740260/",
+      "section": "further",
+      "source": "FAO",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "PBS — Farming the Sea",
+      "type": "reading",
+      "url": "https://www.pbs.org/video/changing-seas-farming-the-sea/",
+      "section": "further",
+      "source": "PBS",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "FAO: Blue Transformation – Sustainable Aquaculture",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=vn3u1ypnRjs",
+      "section": "starter",
+      "source": "FAO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "South Florida PBS Changing Seas: Farming the Sea",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=EAN-VRvD8_k",
+      "section": "further",
+      "source": "South Florida PBS Changing Seas",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/data.csv",
+      "section": "further",
+      "source": "Hong Kong Agriculture, Fisheries and Conservation Department",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Hong Kong cultured fish output in 2024",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/chart.png",
+      "section": "acquire",
+      "source": "Hong Kong Agriculture, Fisheries and Conservation Department · Agriculture and Fisheries factsheet, 2024 figures",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Hong Kong cultured fish output in 2024; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/sustainable-aquaculture/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Is aquaculture the solution to the global seafood crisis?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Hong Kong Agriculture, Fisheries and Conservation Department — original data",
+      "type": "reading",
+      "url": "https://www.afcd.gov.hk/english/publications/fact_sheet/files/EN_Fact_Sheet_Agriculture_Fisheries.pdf#page=3",
+      "section": "further",
+      "source": "Hong Kong Agriculture, Fisheries and Conservation Department",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "assessment-reflection-doc",
+      "title": "Assessment Reflection · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1RwA-q-VuitGB_WuOa6v4z7Zem435cZpbIWCeMIeJST0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "assessment-resource-booklet-doc",
+      "title": "Assessment Resource Booklet · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/179QWHbU-eR6H22RdDrVNZ41jFC2ALpglA2gzVwEZoPI",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1RkHJo9ZTv2yK71RBnE7OjHzPUzEgaG5gV1iKOY-Q9kQ",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/16yR8z8S5YdoCBIXtP1cIu-uMkpNrh7lRD0ruFGAAG2k",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1wUAO5c3Imp_QHW1GlYUh1tXqSeIavUTmWx_mSfle0kc",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cumulative-assessment-doc",
+      "title": "Cumulative Assessment · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/19s4Czu-X6cp7_St9qE7icaxJU1EZX0nl85zbPulwD8E",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Mqhon-YdhbHCwQx6NfWwfFZIW8VcGO1d5efCrBkqm6c",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1JSz9HOTBi-LacmWNF3xMSJcytS2HlyRdRgVTzqmGTYo",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1aERD6ZfkYWNzm7x_Dsr5TdYrgmFKcT61UJ78Xh6vDAs",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1MZhzoAl-lbeuP2j8xO4wu1ozakbZloaoeVueaGxfyHQ",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

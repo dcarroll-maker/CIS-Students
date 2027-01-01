@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "id": "fisheries-collapse-msy",
+  "subject": "ess",
+  "title": "4.3.4–4.3.6 — Why do fisheries collapse, and can fishing be sustainable?",
+  "level": "SL",
+  "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.4–4.3.6",
+  "sections": {
+    "background": "**Learning objective:** Explain destructive harvesting and fisheries collapse and interpret the maximum sustainable yield model to evaluate fishing limits.\n\n**SL syllabus:** 4.3.4–4.3.6 (first assessment 2026).\n\n**Success criteria:** Distinguish harvest, biomass and effort; explain three unsustainable practices; analyse northern cod landings; interpret the MSY curve and justify a precautionary strategy.\n\n**Key concepts:** Renewable resources, feedback, sustainability, tragedy of the commons\n\n**Inquiry questions:**\n- Why can catches fall even as effort increases?\n- What caused the Newfoundland collapse?\n- Can an estimated maximum be a safe target?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Fishing effort | Amount of fishing activity, such as boat-days or gear deployed. |\n| Stock | A managed population or group of fish. |\n| Recruitment | Addition of young fish to the stock or fishable population. |\n| Overfishing | Fishing mortality that exceeds a sustainable level. |\n| Bycatch | Unintentionally caught species or sizes. |\n| Ghost fishing | Continued capture by discarded or lost fishing gear. |\n| Bottom trawling | Dragging fishing gear along the seabed, potentially disturbing habitats. |\n| Maximum sustainable yield (MSY) | Highest sustained annual yield predicted under the model's conditions. |\n| Quota | Limit on allowable catch. |",
+    "starter": "## Engage — retrieve and predict\n\nClassify selective gear, lost nets, bottom trawling and seasonal closure as pressure, mitigation or context-dependent. Justify.\n\nWatch the introductory video. Explain why a renewable stock may become depleted. In DW's West African case identify one economic driver and one livelihood impact; distinguish that case from northern cod. In FAO identify one science-based response.\n\n:::answer Check the retrieval\nLost nets create ghost fishing; bottom trawling can damage habitat; selective gear mitigates bycatch; seasonal closures mitigate during vulnerable stages; intensity and enforcement matter.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Renewable but finite\n\nA fish stock increases through reproduction and growth and decreases through natural mortality and fishing removals. When fishing removes more biomass than net biological production, the stock declines. Fewer mature fish may reduce recruitment; altered size structure and food webs can make recovery difficult. Demand, subsidies, fleet capacity and open access can encourage competing fishers to harvest before others.\n\n### Destructive methods\n\nBottom trawling can disturb benthic habitats, remove structural organisms and catch non-target species; effects depend on habitat, gear and intensity. Lost nets and traps continue capturing organisms (ghost fishing). Destructive use of poisons and explosives harms target and other organisms and habitat; it is unsustainable and should be prevented and enforced against. These practices differ from regulated fishing using selective methods. Bycatch may include juvenile fish, turtles and marine mammals.\n\n### Stocks versus landings\n\nLandings are fish brought ashore, not all fish caught or the stock remaining. Effort, technology, discards, regulations, prices and reporting affect landings. Catch per unit effort can provide an indicator but is not a direct census; highly efficient fleets can mask declining abundance. Independent surveys and biological information improve conclusions.\n\n### Northern cod: Newfoundland and Labrador\n\nThe northern cod stock off Labrador and eastern Newfoundland (NAFO 2J3KL) supported coastal fisheries for centuries. Industrial fishing capacity expanded after the 1950s; annual reported landings peaked near 810,000 t in 1968. Heavy exploitation, uncertain stock estimates and environmental/ecological changes combined. In 1992 a moratorium was announced as biomass collapsed, disrupting fishing income, communities and processing jobs. Limited reopening and rebuilding strategies followed, but recovery has been variable and slower than expected. Do not equate the entire Grand Banks region with a single stock or infer biomass from landings.\n\n### MSY model\n\nAt low effort, increasing effort tends to increase long-term catch. At intermediate effort, surplus population growth supports the largest long-term sustainable annual yield. Beyond that point, fishing reduces the biomass available to reproduce and long-term yield may decline even with greater effort. An effort–yield curve is a simplified equilibrium model, not an observed annual catch graph. Use MSY to guide catch limits but do not assume a universal quota; the estimate depends on population growth, ecology and data quality. The SL interpretation is the curve and the rationale for caps, not advanced stock modelling.\n\n### Feedback and response\n\nA declining stock can initially encourage fishers to increase effort to maintain income. This can intensify mortality and reduce biomass further, a reinforcing feedback. Reducing effort, protecting spawning grounds, quotas and monitoring can limit pressure. Hong Kong introduced a trawling ban in late 2012 to help restore seabed habitats and depleted fisheries; assess success using measured indicators rather than assuming a regulation guarantees recovery.\n\n### Northern cod reported landings, selected years\n\nCanadian DFO assessment model Table A1 reports landings for cod in NAFO 2J3KL. These selected years are observed reported landings, not biomass, total removals or standardized effort. Values rounded to tonnes for classroom use. 1992 is a moratorium year; annual catches are affected by regulation and changing effort.\n\n| Year | Reported landings (tonnes) |\n| --- | --- |\n| 1968 | 810014 |\n| 1989 | 253990 |\n| 1992 | 40956 |\n\n**Source:** Fisheries and Oceans Canada (DFO) — Extending the Northern Cod Assessment Model, Part I, Table A1: https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294166.pdf#page=56\n\n**Misconception:** Landings are not biomass. MSY graph describes sustained equilibrium yield, not catch per boat or immediate catch following increased effort.\n\n**Check:** What is a fish stock?\n\n:::answer Reveal knowledge check response\nA population or managed group of fish.\n:::\n\n\n**Check:** Define bycatch.\n\n:::answer Reveal knowledge check response\nUnintended organisms or sizes caught.\n:::\n\n\n**Check:** What is ghost fishing?\n\n:::answer Reveal knowledge check response\nLost gear continues capturing organisms.\n:::\n\n\n**Check:** Why can bottom trawling damage food webs?\n\n:::answer Reveal knowledge check response\nIt disturbs benthic habitats and can remove non-target organisms.\n:::\n\n\n**Check:** What happened to northern cod in 1992?\n\n:::answer Reveal knowledge check response\nCommercial moratorium following severe depletion.\n:::\n\n\n**Check:** Define MSY.\n\n:::answer Reveal knowledge check response\nHighest long-term annual catch sustainable under specified conditions.\n:::\n\n\n**Check:** Does more effort always yield more fish in the long term?\n\n:::answer Reveal knowledge check response\nNo; overexploitation reduces biomass and sustained yield.\n:::\n\n\n**Check:** Why does catch not measure stock directly?\n\n:::answer Reveal knowledge check response\nEffort, gear, reporting and rules affect catch.\n:::\n\n\n**Check:** What is recruitment?\n\n:::answer Reveal knowledge check response\nYoung fish enter the stock or fishable population.\n:::\n\n\n**Check:** Is a quota an observed recovery?\n\n:::answer Reveal knowledge check response\nNo; it is a management measure.\n:::\n\n\n**Check:** Why may a very small stock recover slowly?\n\n:::answer Reveal knowledge check response\nLow reproductive biomass and adverse environmental conditions can limit recruitment.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Historical source analysis\n\nCalculate the absolute and percentage decline in recorded landings 1968–1992. Compare 1968–1989. Give one reason a lower landing does not directly measure stock change.\n\n:::answer Check your reasoning\n769,058 t; 94.94% decline. 556,024 t or 68.64% decline to 1989. Regulation and effort also alter landings.\n:::\n\n\n### Shared-stock simulation\n\nUse paper tokens: start 40 fish, four teams simultaneously choose 0–10 fish each, deduct total up to available stock. Add floor(0.5 × survivors), cap stock at 40. Repeat six rounds; record start, catch and end. Play again with a negotiated cap. All values simulated.\n\n:::answer Check your reasoning\nIf total catch 24 from 40, survivors 16, recruitment 8, end 24. If 8 caught, survivors 32, add 16, capped at 40. Compare trajectories; simple recruitment rule and equal access are assumptions.\n:::\n\n\n### MSY graph workshop\n\nUse the original model curve: effort 0–10 units, yield = effort × (10 − effort) tonnes (hypothetical). Calculate yield at efforts 2, 5, 8 and 10; locate MSY and explain why effort 8 is not better than 5.\n\n:::answer Check your reasoning\n16, 25, 16, 0 tonnes. MSY 25 at effort 5; sustained excessive effort lowers equilibrium biomass. Not an empirical estimate or curve for Newfoundland.\n:::\n\n\n### Causal chains and stakeholders\n\nDraw a reinforcing loop linking pressure, biomass, income and effort. Discuss government, fishers, processors and conservation scientists. Recommend a response with a short-term cost and long-term benefit.\n\n:::answer Check your reasoning\nHigh effort → low biomass → reduced catch/income → pressure to increase effort. Caps, closures and transition support can reduce mortality; livelihood costs require fair management.\n:::\n\n\n### Independent judgement\n\nIs the 1992 moratorium proof that the stock recovered? Select two biological indicators and one social indicator to evaluate recovery.\n\n:::answer Check your reasoning\nNo: a rule is not an outcome. Spawning biomass, recruitment, age structure and independent surveys; income/employment. Compare time series and confounding factors.\n:::\n\n\n**Support:** Label x axis effort and y axis sustained yield; use calculation template. Work with stock and catch as distinct variables.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Compare multiple hypotheses for collapse and identify evidence distinguishing them; explain why an effort cap below a modelled maximum may reduce risk.\n\n### CER paragraph practice\n\nExplain why rising fishing effort can eventually reduce sustainable yield.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: A 95% fall in landings means 95% of the fish died.\n\nIdentify two problems. Use the exact measured variable and explain why effort, rules and stock biology all matter.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Higher effort beyond sustainable capacity reduces long-run yield. Evidence: DFO recorded 810,014 t in 1968 and 40,956 t in 1992 for northern cod landings, a fall near 95%. Reasoning: mortality can exceed reproduction, reducing future biomass and recruitment. Link: landings alone do not prove biomass decline, so use stock surveys and historical management evidence too.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain the difference between a stock, its annual landings and its maximum sustainable yield.\n\n:::answer Check exit ticket\nStock is population/biomass; landings are an annual observed removal brought ashore; MSY is a modelled sustainable annual catch.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nWhat is a fish stock? [2]\n\n:::answer Check response\nA population or managed group of fish.\n:::\n\n\nDefine bycatch. [2]\n\n:::answer Check response\nUnintended organisms or sizes caught.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\nDifference 769,058 t (1); divide by 810,014 and multiply by 100 (1); ≈94.9% (1); falling catch consistent with depletion (1); effort, reporting or moratorium confounds (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nUse original 9-mark teaching band: 7–9 integrated definition, effort–yield mechanism, quota benefits, Newfoundland evidence, limits of estimates/compliance, precautionary conclusion; 4–6 partial linked argument; 1–3 fragmentary. Accept alternatives.\n:::\n",
+    "further": "### TOK\n\nHow should managers act when estimates of a threshold are uncertain?\n\n### CAS\n\nDesign a ghost-gear prevention awareness poster based on credible fisheries sources.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and interpret",
+      "marks": 5,
+      "prompt": "Calculate the 1968–1992 percentage fall in landings. Explain why this evidence is consistent with but cannot alone prove a stock collapse."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Discuss",
+      "marks": 9,
+      "prompt": "Discuss whether maximum sustainable yield is sufficient to prevent fisheries collapse. Refer to a named example."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/assets/006b617c9d2f35cfd3f28763.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/assets/96c1347e40451daa28fff5ec.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/assets/a85c3985809ec8299ac4290c.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/assets/c12d660849804f29930bdcac.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/assets/f0f0123a0572b1bc355ff7a1.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/assets/3694fb9cb255202c072def0d.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/assets/71db1bbd1d4afb908748d6b3.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "DFO — 2J3KL rebuilding plan",
+      "type": "reading",
+      "url": "https://www.dfo-mpo.gc.ca/fisheries-peches/ifmp-gmp/cod-morue/2020/cod-atl-morue-2020-eng.html",
+      "section": "further",
+      "source": "DFO",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Hong Kong AFCD trawling ban and fisheries conservation",
+      "type": "reading",
+      "url": "https://www.afcd.gov.hk/english/publications/fact_sheet/files/EN_Fact_Sheet_Agriculture_Fisheries.pdf",
+      "section": "further",
+      "source": "Hong Kong AFCD trawling ban and fisheries conservation",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Marine Stewardship Council: Overfishing explained",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=i2Y6czZV8w8",
+      "section": "starter",
+      "source": "Marine Stewardship Council",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "DW Documentary: Raid on the Atlantic — Overfishing and exploitation of the sea",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=yL7fhb5bj28",
+      "section": "further",
+      "source": "DW Documentary",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "FAO: Management procedures — A new era for sustainable fisheries",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=kcH82v7mQqQ",
+      "section": "further",
+      "source": "FAO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/data.csv",
+      "section": "further",
+      "source": "Fisheries and Oceans Canada (DFO)",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Northern cod landings (selected years)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/chart.png",
+      "section": "acquire",
+      "source": "Fisheries and Oceans Canada (DFO) · Extending the Northern Cod Assessment Model, Part I, Table A1",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Northern cod landings (selected years); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Why do fisheries collapse, and can fishing be sustainable?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Fisheries and Oceans Canada (DFO) — original data",
+      "type": "reading",
+      "url": "https://waves-vagues.dfo-mpo.gc.ca/library-bibliotheque/41294166.pdf#page=56",
+      "section": "further",
+      "source": "Fisheries and Oceans Canada (DFO)",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "stock-simulation",
+      "title": "Shared fish stock simulation — run and compare six rounds",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/fisheries-collapse-msy/simulation/",
+      "section": "apply",
+      "source": "Original CIS teaching simulation",
+      "licence": "Original student resource",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1A81hX-7WqI91NV7aLAXu53kphBdsiItfcaxdTUraZb4",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/14ZmwluuKlz1g4QtbPekaGAX-jbF8emFAywFI8Tm2bI8",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1QgP1inPUqQoK5o3901XbnrjfXyLrIkJS6cUc6z-qoM4",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1rvz3wvAyyvt91uqtl3KWFQ4-N7hwY96r8Omi4IpTkTU",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Hxmb1KhKq6a_XET54CWsATBaZrDTPJPco8XNLE1TVsk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/18FdzixvotAE61wNK7yMu9h7lFsdgCz3EsWb0wx9fWjc",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Q1HXbo1Q2d5LLokNhC2ksHSdq8TILz32-360-j6hz_U",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

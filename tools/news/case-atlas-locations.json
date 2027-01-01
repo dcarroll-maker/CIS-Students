@@ -1415,6 +1415,46 @@
         ],
         "region": "North America"
       }
+    ],
+    "sl-northern-cod-landings": [
+      {
+        "label": "Northern cod offshore Newfoundland (regional)",
+        "coords": [
+          49,
+          -51
+        ],
+        "region": "North America"
+      }
+    ],
+    "sl-gbr-coral-cover-2025": [
+      {
+        "label": "Great Barrier Reef (regional)",
+        "coords": [
+          -18.5,
+          147.2
+        ],
+        "region": "Oceania"
+      }
+    ],
+    "sl-cabo-pulmo-biomass": [
+      {
+        "label": "Cabo Pulmo National Park",
+        "coords": [
+          23.44,
+          -109.43
+        ],
+        "region": "North America"
+      }
+    ],
+    "sl-hk-aquaculture-2024": [
+      {
+        "label": "Hong Kong (regional)",
+        "coords": [
+          22.36,
+          114.15
+        ],
+        "region": "Asia"
+      }
     ]
   },
   "unmapped": [
@@ -1435,6 +1475,7 @@
     "montreal-protocol",
     "ipbes-invasive-2023",
     "biodiversity-30x30",
-    "hl-freshwater-boundary-2023"
+    "hl-freshwater-boundary-2023",
+    "sl-fao-aquatic-food-demand"
   ]
 }
