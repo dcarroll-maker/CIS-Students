@@ -4,6 +4,63 @@
 (function(root){
  const records={
 
+  "sl-victoria-harbour-do": {
+    "caption": "Tourists beside Victoria Harbour, Hong Kong — contextual illustration, not the reported dataset measurement.",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATourists_in_front_of_Victoria_Harbour.png",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tourists_in_front_of_Victoria_Harbour.png/330px-Tourists_in_front_of_Victoria_Harbour.png",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Tourists_in_front_of_Victoria_Harbour.png?width=480",
+    "credit": "User Alanmak on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "sl-plastic-waste-2019": {
+    "caption": "Plastic shopping carrier bags — contextual illustration, not the reported dataset measurement.",
+    "source": "https://commons.wikimedia.org/wiki/File%3AShopping_plastic_bags.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Shopping_plastic_bags.jpg/500px-Shopping_plastic_bags.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Shopping_plastic_bags.jpg?width=480",
+    "credit": "Peteruetz",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "sl-tolo-bod": {
+    "caption": "Victoria Harbour, Hong Kong — regional urban marine context, not Tolo Harbour.",
+    "source": "https://commons.wikimedia.org/wiki/File%3ATourists_in_front_of_Victoria_Harbour.png",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Tourists_in_front_of_Victoria_Harbour.png/330px-Tourists_in_front_of_Victoria_Harbour.png",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Tourists_in_front_of_Victoria_Harbour.png?width=480",
+    "credit": "User Alanmak on en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "attribution": "",
+    "kind": "Photograph"
+  },
+  "sl-gulf-hypoxia-2025": {
+    "caption": "Satellite image of Mississippi River discharge into the Gulf — contextual illustration, not the reported dataset measurement.",
+    "source": "https://commons.wikimedia.org/wiki/File%3AMississippiRiver_GulfMex_MODIS_2004jul-aug.jpg",
+    "thumbnail": "https://upload.wikimedia.org/wikipedia/commons/f/f7/MississippiRiver_GulfMex_MODIS_2004jul-aug.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/MississippiRiver_GulfMex_MODIS_2004jul-aug.jpg?width=480",
+    "credit": "Jesse Allen, NASA Earth Observatory",
+    "license": "Public domain",
+    "licenseURL": "https://commons.wikimedia.org/wiki/File%3AMississippiRiver_GulfMex_MODIS_2004jul-aug.jpg",
+    "attribution": "",
+    "kind": "Satellite observation"
+  },
+  "sl-chesapeake-progress-2024": {
+    "caption": "Algal bloom in the Potomac watershed, 2007 — contextual illustration, not the reported dataset measurement.",
+    "source": "https://commons.wikimedia.org/wiki/File%3AAlgae_bloom_in_Reflecting_Pool%2C_Washington%2C_DC._2007_Potomac_River%2C_Chesapeake_Bay_watershed._USEPA_photo_by_Eric_Vance_%2813765593285%29.jpg",
+    "thumbnail": "https://commons.wikimedia.org/wiki/Special:FilePath/Algae_bloom_in_Reflecting_Pool%2C_Washington%2C_DC._2007_Potomac_River%2C_Chesapeake_Bay_watershed._USEPA_photo_by_Eric_Vance_(13765593285).jpg?width=480",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Algae_bloom_in_Reflecting_Pool%2C_Washington%2C_DC._2007_Potomac_River%2C_Chesapeake_Bay_watershed._USEPA_photo_by_Eric_Vance_(13765593285).jpg?width=480",
+    "credit": "Eric Vance, US EPA",
+    "license": "Public domain",
+    "licenseURL": "https://commons.wikimedia.org/wiki/File%3AAlgae_bloom_in_Reflecting_Pool%2C_Washington%2C_DC._2007_Potomac_River%2C_Chesapeake_Bay_watershed._USEPA_photo_by_Eric_Vance_%2813765593285%29.jpg",
+    "attribution": "",
+    "kind": "Photograph"
+  }
+,
+
   "sl-northern-cod-landings": {
     "caption": "Atlantic cod from the Belgian North Sea, showing the same species; not a Newfoundland stock observation.",
     "source": "https://commons.wikimedia.org/wiki/File:Gadus_morhua_(head).jpg",

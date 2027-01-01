@@ -181,3 +181,6 @@ Existing lesson and data assets are retained. The public case library includes o
 ## ESS SL aquatic food production V5.16.0 · 1 January 2027
 - Five full SL lessons, 4.3.1–4.3.10, with source data, exam writing practice, printable and editable resources, and a fish-stock classroom simulation.
 - [SL lesson library](tools/lessons/?subject=ess&level=SL) · [Release notes](ESS_SL_AQUATIC_FOOD_V5160_CHANGELOG.md).
+
+## V5.17.0 — SL Topic 4.4 Water pollution
+Five SL published lessons, 57 resource packs, source data, diagrams and model. See ESS_SL_WATER_POLLUTION_V5170_CHANGELOG.md.

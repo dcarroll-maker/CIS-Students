@@ -80,7 +80,7 @@ for group,short,long in [('e-2','NPP','Net primary productivity (NPP)'),('e-2','
         if short not in target['aliases']:target['aliases'].append(short)
 data={'version':'1.1.0','groups':list(groups.values()),'strands':[{'id':s['id'],'topic':s['topic'],'label':s['title']} for s in strands.values()],'entries':sorted(records.values(),key=lambda x:(x['subject'],x['term'].casefold(),x['topic']))}
 # Additional published HL water terms, kept as a source-controlled supplement.
-extra=read(here/'hl-water-glossary.json')+read(here/'sl-aquatic-glossary.json')
+extra=read(here/'hl-water-glossary.json')+read(here/'sl-aquatic-glossary.json')+read(here/'sl-pollution-glossary.json')
 known={r['id'] for r in data['entries']}
 for r in extra:
     if r['id'] not in known:

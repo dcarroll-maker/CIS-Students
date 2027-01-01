@@ -544,6 +544,21 @@
     ],
     "sl-hk-aquaculture-2024": [
       "e-4-3"
+    ],
+    "sl-victoria-harbour-do": [
+      "e-4-4"
+    ],
+    "sl-plastic-waste-2019": [
+      "e-4-4"
+    ],
+    "sl-tolo-bod": [
+      "e-4-4"
+    ],
+    "sl-gulf-hypoxia-2025": [
+      "e-4-4"
+    ],
+    "sl-chesapeake-progress-2024": [
+      "e-4-4"
     ]
   },
   "essApplications": {
@@ -1444,6 +1459,81 @@
       "limit": "Output value is not profit or sustainability; excludes imports, wild capture and other categories.",
       "source": "https://www.afcd.gov.hk/english/publications/fact_sheet/files/EN_Fact_Sheet_Agriculture_Fisheries.pdf#page=3",
       "task": "Use the evidence to explain the mechanism, evaluate one response and explain one limitation. Refer to the linked lesson for source practice.",
+      "topics": []
+    },
+    {
+      "id": "sl-victoria-harbour-do",
+      "title": "Victoria Harbour water pollution monitoring",
+      "place": "Hong Kong",
+      "date": "2024 EPD Appendix B-9",
+      "kind": "SL data enquiry",
+      "evidence": "VM4 DO 6.0 mg/L; VM2 and VM6 5.6 mg/L; 12 samples per site.",
+      "reasoning": "Sewage and runoff deliver pollutants; oxygen is affected by decomposition and mixing.",
+      "stakeholders": "Residents, affected communities, regulators, water managers and ecosystems",
+      "management": "HATS intercepts and treats sewage; monitor multiple indicators.",
+      "limit": "Annual summaries cannot identify causes or reveal short-lived extremes.",
+      "source": "https://www.epd.gov.hk/epd/sites/default/files/epd/english/environmentinhk/water/hkwqrc/files/waterquality/annual-report/marinereport2024.pdf",
+      "task": "Use the evidence to explain a mechanism and evaluate a response. Complete the linked source-data and CER investigation.",
+      "topics": []
+    },
+    {
+      "id": "sl-plastic-waste-2019",
+      "title": "Global plastic waste treatment shares",
+      "place": "Global",
+      "date": "OECD 2022 report; 2019 estimates",
+      "kind": "SL data enquiry",
+      "evidence": "353 Mt generated; 9% recycled, 19% incinerated, about 50% landfilled, 22% uncontrolled disposal/open burning/leakage.",
+      "reasoning": "Persistent plastic travels through rivers and currents or fragments; waste management limits inputs.",
+      "stakeholders": "Residents, affected communities, regulators, water managers and ecosystems",
+      "management": "Prioritise source reduction, collection and targeted cleanup.",
+      "limit": "Combined 22% category does not represent ocean leakage; rounded model estimates.",
+      "source": "https://www.oecd.org/en/publications/global-plastics-outlook_de747aef-en.html",
+      "task": "Use the evidence to explain a mechanism and evaluate a response. Complete the linked source-data and CER investigation.",
+      "topics": []
+    },
+    {
+      "id": "sl-tolo-bod",
+      "title": "Tolo Harbour and Channel water quality",
+      "place": "Tolo Harbour, Hong Kong",
+      "date": "2024 EPD Appendix B-5",
+      "kind": "SL data enquiry",
+      "evidence": "TM2 BOD 1.6 mg/L and bottom DO 6.8; TM8 BOD 0.8 and bottom DO 5.1.",
+      "reasoning": "BOD is incubation oxygen consumption; actual oxygen also depends on temperature and mixing.",
+      "stakeholders": "Residents, affected communities, regulators, water managers and ecosystems",
+      "management": "Compare multiple variables in repeated sampling; investigate sources before targeted reduction.",
+      "limit": "Annual summaries cannot establish sample-level causal association.",
+      "source": "https://www.epd.gov.hk/epd/sites/default/files/epd/english/environmentinhk/water/hkwqrc/files/waterquality/annual-report/marinereport2024.pdf",
+      "task": "Use the evidence to explain a mechanism and evaluate a response. Complete the linked source-data and CER investigation.",
+      "topics": []
+    },
+    {
+      "id": "sl-gulf-hypoxia-2025",
+      "title": "Gulf summer hypoxic zone measurements",
+      "place": "Northern Gulf of Mexico (regional)",
+      "date": "2023–2025 NOAA annual cruises",
+      "kind": "SL data enquiry",
+      "evidence": "2023 3,058 mi²; 2024 6,705 mi²; 2025 4,402 mi² of bottom-water hypoxia.",
+      "reasoning": "Nutrient enrichment and decomposition can consume oxygen; circulation and weather affect conditions.",
+      "stakeholders": "Residents, affected communities, regulators, water managers and ecosystems",
+      "management": "Reduce nutrient inputs and monitor actual bottom oxygen and area.",
+      "limit": "Selected summer survey snapshots, not annual averages or forecasts.",
+      "source": "https://coastalscience.noaa.gov/news/below-average-summer-2025-dead-zone-measured-in-gulf/",
+      "task": "Use the evidence to explain a mechanism and evaluate a response. Complete the linked source-data and CER investigation.",
+      "topics": []
+    },
+    {
+      "id": "sl-chesapeake-progress-2024",
+      "title": "Chesapeake Bay nutrient management progress",
+      "place": "Chesapeake Bay, USA",
+      "date": "Bay Barometer 2024–2025; CAST 2024",
+      "kind": "SL data enquiry",
+      "evidence": "Estimated proportion of necessary reductions achieved: nitrogen 59%, phosphorus 92%, sediment 100%.",
+      "reasoning": "Upstream prevention and release reduction can lower loading, but recovery depends on ecological response and lag.",
+      "stakeholders": "Residents, affected communities, regulators, water managers and ecosystems",
+      "management": "Compare farm nutrient management, wastewater improvements and habitat restoration; monitor actual response.",
+      "limit": "Modelled progress toward required reductions, not observed concentration changes or standards attainment.",
+      "source": "https://www.chesapeakebay.net/files/Bay-Barometer-2024%E2%80%932025-FINAL-WEB-1.pdf#page=8",
+      "task": "Use the evidence to explain a mechanism and evaluate a response. Complete the linked source-data and CER investigation.",
       "topics": []
     }
   ],
@@ -3072,6 +3162,26 @@
     "sl-hk-aquaculture-2024": {
       "compareId": "aquaculture-production-2022",
       "question": "Compare Hong Kong pond and marine fish production with the linked contrasting case. Explain differences in ecological evidence and evaluate management or production outcomes."
+    },
+    "sl-victoria-harbour-do": {
+      "compareId": "sl-tolo-bod",
+      "question": "Compare source pathways and monitoring evidence in Victoria Harbour and Tolo Harbour."
+    },
+    "sl-plastic-waste-2019": {
+      "compareId": "rwanda-plastics-law",
+      "question": "Compare global waste treatment with Rwanda's policy; distinguish an estimated outcome from a management instrument."
+    },
+    "sl-tolo-bod": {
+      "compareId": "sl-victoria-harbour-do",
+      "question": "Compare the role and limitations of DO and BOD as indicators in two Hong Kong water bodies."
+    },
+    "sl-gulf-hypoxia-2025": {
+      "compareId": "lake-erie-toledo-2014",
+      "question": "Compare Gulf hypoxic area with Lake Erie bloom impacts; distinguish oxygen depletion and drinking-water risk."
+    },
+    "sl-chesapeake-progress-2024": {
+      "compareId": "sl-gulf-hypoxia-2025",
+      "question": "Compare modelled Chesapeake management progress with measured Gulf hypoxic area; assess how to judge recovery."
     }
   },
   "enquiries": [
@@ -4144,6 +4254,96 @@
       "question": "Explain one mechanism and evaluate a response using appropriate source evidence.",
       "limit": "Output value is not profit or sustainability; excludes imports, wild capture and other categories.",
       "checked": "2027-01-01"
+    },
+    {
+      "id": "sl-victoria-harbour-do-enquiry",
+      "title": "Victoria Harbour water pollution monitoring",
+      "publisher": "www.epd.gov.hk",
+      "kind": "Original source-linked classroom data",
+      "url": "https://www.epd.gov.hk/epd/sites/default/files/epd/english/environmentinhk/water/hkwqrc/files/waterquality/annual-report/marinereport2024.pdf",
+      "statements": [],
+      "strands": [
+        "e-4-4"
+      ],
+      "cases": [
+        "sl-victoria-harbour-do"
+      ],
+      "activity": "Open https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-sources/ and complete its source-data exercise and CER task.",
+      "question": "Compare source pathways and monitoring evidence in Victoria Harbour and Tolo Harbour.",
+      "limit": "Annual summaries cannot identify causes or reveal short-lived extremes.",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "sl-plastic-waste-2019-enquiry",
+      "title": "Global plastic waste treatment shares",
+      "publisher": "www.oecd.org",
+      "kind": "Original source-linked classroom data",
+      "url": "https://www.oecd.org/en/publications/global-plastics-outlook_de747aef-en.html",
+      "statements": [],
+      "strands": [
+        "e-4-4"
+      ],
+      "cases": [
+        "sl-plastic-waste-2019"
+      ],
+      "activity": "Open https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/ and complete its source-data exercise and CER task.",
+      "question": "Compare global waste treatment with Rwanda's policy; distinguish an estimated outcome from a management instrument.",
+      "limit": "Combined 22% category does not represent ocean leakage; rounded model estimates.",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "sl-tolo-bod-enquiry",
+      "title": "Tolo Harbour and Channel water quality",
+      "publisher": "www.epd.gov.hk",
+      "kind": "Original source-linked classroom data",
+      "url": "https://www.epd.gov.hk/epd/sites/default/files/epd/english/environmentinhk/water/hkwqrc/files/waterquality/annual-report/marinereport2024.pdf",
+      "statements": [],
+      "strands": [
+        "e-4-4"
+      ],
+      "cases": [
+        "sl-tolo-bod"
+      ],
+      "activity": "Open https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/ and complete its source-data exercise and CER task.",
+      "question": "Compare the role and limitations of DO and BOD as indicators in two Hong Kong water bodies.",
+      "limit": "Annual summaries cannot establish sample-level causal association.",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "sl-gulf-hypoxia-2025-enquiry",
+      "title": "Gulf summer hypoxic zone measurements",
+      "publisher": "coastalscience.noaa.gov",
+      "kind": "Original source-linked classroom data",
+      "url": "https://coastalscience.noaa.gov/news/below-average-summer-2025-dead-zone-measured-in-gulf/",
+      "statements": [],
+      "strands": [
+        "e-4-4"
+      ],
+      "cases": [
+        "sl-gulf-hypoxia-2025"
+      ],
+      "activity": "Open https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/ and complete its source-data exercise and CER task.",
+      "question": "Compare Gulf hypoxic area with Lake Erie bloom impacts; distinguish oxygen depletion and drinking-water risk.",
+      "limit": "Selected summer survey snapshots, not annual averages or forecasts.",
+      "checked": "2027-01-02"
+    },
+    {
+      "id": "sl-chesapeake-progress-2024-enquiry",
+      "title": "Chesapeake Bay nutrient management progress",
+      "publisher": "www.chesapeakebay.net",
+      "kind": "Original source-linked classroom data",
+      "url": "https://www.chesapeakebay.net/files/Bay-Barometer-2024%E2%80%932025-FINAL-WEB-1.pdf#page=8",
+      "statements": [],
+      "strands": [
+        "e-4-4"
+      ],
+      "cases": [
+        "sl-chesapeake-progress-2024"
+      ],
+      "activity": "Open https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/ and complete its source-data exercise and CER task.",
+      "question": "Compare modelled Chesapeake management progress with measured Gulf hypoxic area; assess how to judge recovery.",
+      "limit": "Modelled progress toward required reductions, not observed concentration changes or standards attainment.",
+      "checked": "2027-01-02"
     }
   ],
   "revisionJudgements": {
@@ -5961,6 +6161,88 @@
         "strand": "e-4-3",
         "level": "SL/HL",
         "application": "Use the Hong Kong pond and marine fish production evidence to explain aquaculture; identify a data limitation and justify one conclusion."
+      }
+    ],
+    "sl-victoria-harbour-do": [
+      {
+        "id": "ess-4-4-1",
+        "code": "4.4.1",
+        "label": "Pollution sources",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Use the Victoria Harbour water pollution monitoring evidence to explain pollution sources; identify a data limitation and justify one conclusion."
+      }
+    ],
+    "sl-plastic-waste-2019": [
+      {
+        "id": "ess-4-4-2",
+        "code": "4.4.2",
+        "label": "Marine plastic debris",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Use the Global plastic waste treatment shares evidence to explain marine plastic debris; identify a data limitation and justify one conclusion."
+      }
+    ],
+    "sl-tolo-bod": [
+      {
+        "id": "ess-4-4-3",
+        "code": "4.4.3",
+        "label": "Water quality",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Use the Tolo Harbour and Channel water quality evidence to explain water quality; identify a data limitation and justify one conclusion."
+      },
+      {
+        "id": "ess-4-4-4",
+        "code": "4.4.4",
+        "label": "BOD indicator",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Use the Tolo Harbour and Channel water quality evidence to explain bod indicator; identify a data limitation and justify one conclusion."
+      }
+    ],
+    "sl-gulf-hypoxia-2025": [
+      {
+        "id": "ess-4-4-5",
+        "code": "4.4.5",
+        "label": "Nutrient enrichment",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Use the Gulf summer hypoxic zone measurements evidence to explain nutrient enrichment; identify a data limitation and justify one conclusion."
+      },
+      {
+        "id": "ess-4-4-6",
+        "code": "4.4.6",
+        "label": "Eutrophication sequence",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Use the Gulf summer hypoxic zone measurements evidence to explain eutrophication sequence; identify a data limitation and justify one conclusion."
+      }
+    ],
+    "sl-chesapeake-progress-2024": [
+      {
+        "id": "ess-4-4-7",
+        "code": "4.4.7",
+        "label": "Ecosystem service loss",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Use the Chesapeake Bay nutrient management progress evidence to explain ecosystem service loss; identify a data limitation and justify one conclusion."
+      },
+      {
+        "id": "ess-4-4-8",
+        "code": "4.4.8",
+        "label": "Nutrient management",
+        "topic": "e-4",
+        "strand": "e-4-4",
+        "level": "SL/HL",
+        "application": "Use the Chesapeake Bay nutrient management progress evidence to explain nutrient management; identify a data limitation and justify one conclusion."
       }
     ]
   },

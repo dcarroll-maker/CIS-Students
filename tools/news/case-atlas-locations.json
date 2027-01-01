@@ -1455,6 +1455,46 @@
         ],
         "region": "Asia"
       }
+    ],
+    "sl-victoria-harbour-do": [
+      {
+        "label": "Hong Kong (regional)",
+        "coords": [
+          22.29,
+          114.17
+        ],
+        "region": "Asia"
+      }
+    ],
+    "sl-tolo-bod": [
+      {
+        "label": "Tolo Harbour, Hong Kong (regional)",
+        "coords": [
+          22.45,
+          114.21
+        ],
+        "region": "Asia"
+      }
+    ],
+    "sl-gulf-hypoxia-2025": [
+      {
+        "label": "Northern Gulf of Mexico (regional) (regional)",
+        "coords": [
+          28.8,
+          -90.5
+        ],
+        "region": "North America"
+      }
+    ],
+    "sl-chesapeake-progress-2024": [
+      {
+        "label": "Chesapeake Bay, USA (regional)",
+        "coords": [
+          38.1,
+          -76.2
+        ],
+        "region": "North America"
+      }
     ]
   },
   "unmapped": [
@@ -1476,6 +1516,7 @@
     "ipbes-invasive-2023",
     "biodiversity-30x30",
     "hl-freshwater-boundary-2023",
-    "sl-fao-aquatic-food-demand"
+    "sl-fao-aquatic-food-demand",
+    "sl-plastic-waste-2019"
   ]
 }

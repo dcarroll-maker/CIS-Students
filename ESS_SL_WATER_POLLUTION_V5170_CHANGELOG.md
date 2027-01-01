@@ -1,0 +1,3 @@
+# V5.17.0 — ESS SL Water Pollution
+
+Five SL lessons covering 4.4.1–4.4.8. Includes 46 student and 11 private teacher PDFs/Docs, 25 original conceptual diagrams and graphs, 60 checks, 30 tasks, 40-mark assessment with sources, practical and model investigations. Five cases, eight point mappings, five CSV datasets and provenance, revised video links, 42 glossary entries. All previous lessons preserved. Source metadata screened; full playback and durations not verified. Diagrams conceptual (not survey maps); contextual case photos. IA and systems skills delivered within lessons; standalone central-tool changes limited to linked data, case, glossary, video and lesson catalogues. Deploy through existing GitHub Pages pipeline; open ESS SL lesson catalogue.

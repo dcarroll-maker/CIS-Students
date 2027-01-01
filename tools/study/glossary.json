@@ -13425,6 +13425,636 @@
         "Original CIS SL aquatic food lesson definition"
       ],
       "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-waterpollution",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Water pollution",
+      "definition": "Introduction of material or energy that causes harmful changes in water or aquatic ecosystems.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-diffusepollution",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Diffuse pollution",
+      "definition": "Pollution from dispersed sources, often transported in runoff.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-effluent",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Effluent",
+      "definition": "Liquid discharge from an activity or treatment process.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-sewage",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Sewage",
+      "definition": "Wastewater containing human waste and other domestic discharges.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-receptor",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Receptor",
+      "definition": "Organism, community or environmental system experiencing exposure.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-catchment",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Catchment",
+      "definition": "Land area draining to a common outlet.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-macroplastic",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Macroplastic",
+      "definition": "Larger plastic litter; often defined as particles/items over 5 mm.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-microplastic",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Microplastic",
+      "definition": "Plastic particle smaller than 5 mm.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-primarymicroplastic",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Primary microplastic",
+      "definition": "Particle manufactured or released already at small size.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-secondarymicroplastic",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Secondary microplastic",
+      "definition": "Fragment formed by breakdown of larger items.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-gyre",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Gyre",
+      "definition": "Large rotating system of ocean currents.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-entanglement",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Entanglement",
+      "definition": "Organism trapped or constrained by debris.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-trophictransfer",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Trophic transfer",
+      "definition": "Movement of material between organisms through feeding.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-circulareconomy",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Circular economy",
+      "definition": "System designed to retain material in use and reduce waste.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-turbidity",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Turbidity",
+      "definition": "Optical scattering caused by suspended particles, often measured in NTU.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-totalsuspendedsolidstss",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Total suspended solids (TSS)",
+      "definition": "Mass concentration of suspended material, typically mg/L.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-secchidepth",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Secchi depth",
+      "definition": "Depth at which a standard disc disappears from view, in metres.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-waterqualityindexwqi",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Water quality index (WQI)",
+      "definition": "Composite representation combining selected indicators.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-calibration",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Calibration",
+      "definition": "Comparing and adjusting measuring equipment against a known standard.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-replicate",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Replicate",
+      "definition": "Independent repeated observation or sample.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-limitingnutrient",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Limiting nutrient",
+      "definition": "Nutrient whose availability constrains growth.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-algalbloom",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Algal bloom",
+      "definition": "Rapid increase or accumulation of algae or other phytoplankton.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-decomposition",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Decomposition",
+      "definition": "Breakdown of organic matter by organisms.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-anoxia",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Anoxia",
+      "definition": "Absence or near absence of dissolved oxygen.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-chlorophylla",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Chlorophyll-a",
+      "definition": "Photosynthetic pigment often used as an indicator of algal biomass.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-stratification",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Stratification",
+      "definition": "Formation of water layers of different density that limit vertical mixing.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-ecosystemservices",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Ecosystem services",
+      "definition": "Benefits people obtain from ecosystems.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-provisioningservices",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Provisioning services",
+      "definition": "Material benefits such as food and water.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-culturalservices",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Cultural services",
+      "definition": "Non-material benefits such as recreation and aesthetics.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-regulatingservices",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Regulating services",
+      "definition": "Benefits from processes that regulate environmental conditions.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-sourceprevention",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Source prevention",
+      "definition": "Changing activities to reduce pollutant generation.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-releasereduction",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Release reduction",
+      "definition": "Reducing pollutant transfer into the environment.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-remediation",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Remediation",
+      "definition": "Actions to remove or reduce existing contamination or its effects.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-restoration",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Restoration",
+      "definition": "Assisting recovery of degraded ecosystem structure and function.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-pollutantloading",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Pollutant loading",
+      "definition": "Quantity of a pollutant delivered per time or event.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-bioaccumulation",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Bioaccumulation",
+      "definition": "Build-up of a substance within an organism over time.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-biomagnification",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Biomagnification",
+      "definition": "Increase in concentration of a persistent substance across trophic levels.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-oxygenreplenishment",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Oxygen replenishment",
+      "definition": "Addition of dissolved oxygen by mixing, air-water exchange or photosynthesis.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-nutrientinterception",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Nutrient interception",
+      "definition": "Capturing nutrients before they reach a receiving water body.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-waterqualityobjective",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Water Quality Objective",
+      "definition": "Defined environmental water quality target for a designated water body.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-organicloading",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Organic loading",
+      "definition": "Introduction of biodegradable organic material into an aquatic system.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
+    },
+    {
+      "id": "e-4-sl-pollution-nutrientlegacy",
+      "topic": "e-4",
+      "subject": "ess",
+      "level": "SL/HL",
+      "term": "Nutrient legacy",
+      "definition": "Nutrients retained in soils or sediments that may continue to affect water quality after inputs decline.",
+      "strands": [
+        "e-4-4"
+      ],
+      "sources": [
+        "Original CIS SL water pollution lesson definition"
+      ],
+      "aliases": []
     }
   ]
 }

@@ -1,0 +1,447 @@
+{
+  "schema": 1,
+  "id": "eutrophication-systems",
+  "subject": "ess",
+  "title": "4.4.5–4.4.6 — How can excess nutrients cause aquatic ecosystem collapse?",
+  "level": "SL",
+  "syllabus": "Topic 4.4 – Water pollution | SL 4.4.5–4.4.6",
+  "sections": {
+    "background": "**Learning objective:** Construct and explain a causal systems model of eutrophication and interpret authentic hypoxia data.\n\n**SL syllabus:** 4.4.5–4.4.6 (first assessment 2026).\n\n**Success criteria:** Explain limiting nutrients; sequence bloom, decomposition and oxygen loss; interpret survey area changes; evaluate a model.\n\n**Key concepts:** Nutrient cycling, productivity, feedback, resilience\n\n**Inquiry questions:**\n- When does nutrient enrichment stimulate growth?\n- Why do blooms sometimes lead to low oxygen?\n- What can a model and a real survey each tell us?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Eutrophication | Nutrient enrichment of water that can stimulate excessive primary production. |\n| Limiting nutrient | Nutrient whose availability constrains growth. |\n| Algal bloom | Rapid increase or accumulation of algae or other phytoplankton. |\n| Decomposition | Breakdown of organic matter by organisms. |\n| Hypoxia | Low dissolved oxygen; threshold depends on context. |\n| Anoxia | Absence or near absence of dissolved oxygen. |\n| Chlorophyll-a | Photosynthetic pigment often used as an indicator of algal biomass. |\n| Stratification | Formation of water layers of different density that limit vertical mixing. |",
+    "starter": "## Engage — retrieve and predict\n\nDescribe a green-water image without assuming cause. State two hypotheses and measurements to distinguish them.\n\nWatch the introductory video. Identify the nutrient pathway and the oxygen consequence from the NOAA film; draw the intermediate processes from FuseSchool; in PBS identify the evidence for an intervention.\n\n:::answer Check the retrieval\nAlgal growth versus sediment/other discoloration; chlorophyll, turbidity, nutrients, microscopy.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Nutrient limitation\n\nNitrogen and phosphorus are essential to primary producers. More nutrients increase growth only when previously limiting and other conditions allow it; light, temperature and circulation also matter. Human inputs include fertiliser, sewage, detergents and some industrial sources. Natural nutrient enrichment also occurs, but rapid anthropogenic loading can intensify it.\n\n### Bloom to oxygen depletion\n\nExcess phytoplankton reduces light penetration, affecting submerged plants. When algae and plants die, decomposers break down organic material and respire, consuming oxygen. Water may become hypoxic or anoxic where demand exceeds replenishment. Fish and invertebrates can move, become stressed or die depending on tolerance and mobility. Bloom photosynthesis may temporarily raise surface DO by day; lower oxygen often occurs deeper or at night, so avoid a single simplistic trajectory.\n\n### Replenishment and thresholds\n\nOxygen diffuses from air and is generated during photosynthesis; mixing brings oxygen to deeper layers. Warm water generally holds less oxygen and can increase metabolic demand. Density stratification can limit replenishment. An illustrative reinforcing pathway occurs where loss of submerged plants and sediment disturbance increase turbidity, further suppressing plants. Not every system shows the same feedback or threshold.\n\n### Measured Gulf hypoxia\n\nNOAA-supported annual summer cruises measure bottom-water DO and estimate the area at or below 2 mg/L. The observed areas for 2023, 2024 and 2025 vary substantially. River nutrient loads, water flow, winds, storms, mixing and survey timing matter. These are survey-based spatial estimates, not direct values of algal biomass or year-round area. NOAA's forecast and observed area must not be mixed.\n\n### Lake Erie and Tolo Harbour\n\nLake Erie nutrient inputs, particularly phosphorus in the western basin, contribute to blooms; public NOAA forecasts and satellite products monitor them. Tolo Harbour has limited exchange with open waters compared with exposed coast, so nutrient load and oxygen balance are relevant. EPD monitoring provides local evidence; use measured nutrients, chlorophyll-a and bottom DO rather than assuming all green water is harmful or all hypoxia is eutrophication.\n\n### Model investigation\n\nA model can vary nutrient loading, water temperature and mixing to explore mechanisms, using illustrative units and simplified relationships. Change one input at a time; compare time series, identify lag between biomass and oxygen response, and explain missing processes. It cannot predict a specific lake without calibration, hydrodynamics and validation.\n\n### Annual Gulf summer hypoxic zone survey\n\nNOAA-supported monitoring cruises, measured area of bottom water with DO ≤ 2 mg/L, selected years (square miles). Survey snapshots vary with weather and hydrology; not annual averages or a prediction.\n\n| Survey year | Measured area (mi²) |\n| --- | --- |\n| 2023 | 3058 |\n| 2024 | 6705 |\n| 2025 | 4402 |\n\n**Source:** NOAA — 2023, 2024 and 2025 survey releases: https://coastalscience.noaa.gov/news/below-average-summer-2025-dead-zone-measured-in-gulf/\n\n**Misconception:** Nutrients do not directly remove oxygen; microbes respire during decomposition. Not all nutrient enrichment produces a bloom and high DO at the surface does not rule out hypoxia at depth.\n\n**Check:** Which nutrients commonly limit growth?\n\n:::answer Reveal knowledge check response\nNitrate/nitrogen and phosphate/phosphorus.\n:::\n\n\n**Check:** Is every enrichment a bloom?\n\n:::answer Reveal knowledge check response\nNo; limitation and other conditions matter.\n:::\n\n\n**Check:** Why does an algal bloom reduce light?\n\n:::answer Reveal knowledge check response\nAbsorption and shading.\n:::\n\n\n**Check:** Why can BOD rise?\n\n:::answer Reveal knowledge check response\nMore biodegradable material.\n:::\n\n\n**Check:** What consumes oxygen during decomposition?\n\n:::answer Reveal knowledge check response\nMicrobial respiration.\n:::\n\n\n**Check:** Define hypoxia.\n\n:::answer Reveal knowledge check response\nLow dissolved oxygen.\n:::\n\n\n**Check:** Define anoxia.\n\n:::answer Reveal knowledge check response\nAbsence or near absence of oxygen.\n:::\n\n\n**Check:** Why may surface DO rise in daylight?\n\n:::answer Reveal knowledge check response\nPhotosynthesis produces oxygen.\n:::\n\n\n**Check:** What limits deep-water oxygen refill?\n\n:::answer Reveal knowledge check response\nStratification/weak mixing.\n:::\n\n\n**Check:** What did NOAA measure?\n\n:::answer Reveal knowledge check response\nSummer bottom-water hypoxic area.\n:::\n\n\n**Check:** Is a simulation measured evidence?\n\n:::answer Reveal knowledge check response\nNo; model output.\n:::\n\n\n**Check:** Why may fish leave an affected area?\n\n:::answer Reveal knowledge check response\nAvoid unsuitable oxygen concentrations.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Sequence cards\n\nOrder nutrient input, growth, shading, mortality, decomposition, respiration, oxygen depletion and fish stress. Add two conditions.\n\n:::answer Check your reasoning\nNutrient input → growth if limiting → shading/death → decomposition/respiration → oxygen depletion → stress; light/mixing.\n:::\n\n\n### Gulf data\n\nCalculate percentage increase 2023–24 and percentage decrease 2024–25. Explain why trends need multiple years.\n\n:::answer Check your reasoning\n119.3% increase; 34.3% decrease; weather, flow, timing and interannual variation.\n:::\n\n\n### Systems model\n\nDraw stock or state variables: nutrients, algal biomass, dead organic material, oxygen. Label positive or negative causal arrows; identify replenishment flows.\n\n:::answer Check your reasoning\nNutrients + algae; death + detritus; respiration − oxygen; mixing + oxygen; conditional links.\n:::\n\n\n### Simulation enquiry\n\nRun low/high nutrient scenarios with temperature and mixing fixed; then change mixing alone. Export and compare minimum oxygen and peak biomass.\n\n:::answer Check your reasoning\nHigh inputs increase growth/decomposition under model assumptions; increased mixing replenishes DO; values artificial.\n:::\n\n\n### Exam explanation\n\nExplain why an algal bloom can be associated with both high and low DO, and link to time/depth.\n\n:::answer Check your reasoning\nDaytime surface photosynthesis adds oxygen; nighttime or deeper decomposition consumes it; stratification limits refill.\n:::\n\n\n**Support:** Use causal arrow cards and percentage change formula; identify oxygen additions and removals in different colours.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Explain how nutrient retention and recovery lag can complicate management; test a contrasting mixing scenario and justify limits of the model.\n\n### CER paragraph practice\n\nExplain how agricultural nutrient runoff can cause a hypoxic zone.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Fertiliser uses up oxygen as soon as it enters the water.\n\nIdentify two problems. Explain each intermediate biological step; use observed evidence cautiously.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: excess nutrient inputs can increase oxygen consumption. Evidence: NOAA documented 6,705 mi² hypoxic bottom waters in summer 2024. Reasoning: if nutrients limit phytoplankton, growth and subsequent decomposition increase microbial respiration; weak mixing may limit replenishment. Link: area alone cannot isolate runoff from weather or hydrology.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nConstruct a six-arrow eutrophication sequence ending in fish stress.\n\n:::answer Check exit ticket\nNutrient input → bloom → mortality/dead matter → decomposition → microbial respiration → oxygen decline → fish stress.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nWhich nutrients commonly limit growth? [2]\n\n:::answer Check response\nNitrate/nitrogen and phosphate/phosphorus.\n:::\n\n\nIs every enrichment a bloom? [2]\n\n:::answer Check response\nNo; limitation and other conditions matter.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n34.3% decrease (2); two relevant limitations from weather, timing, water flow, only three years (2); units/recognition of area not oxygen concentration (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nUp to 7: nutrients/limitation, growth, shading or death, decomposers, respiration, oxygen decline, consequences or conditional mixing/warming.\n:::\n",
+    "further": "### TOK\n\nHow can a model be useful without making a calibrated prediction?\n\n### CAS\n\nUse official algal bloom monitoring to explain nutrient prevention in a source-attributed infographic.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and evaluate",
+      "marks": 5,
+      "prompt": "Calculate percentage change in area from 2024 to 2025; explain two limitations of comparing three survey years."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 7,
+      "prompt": "Explain the sequence by which nutrient inputs can affect oxygen and aquatic consumers, including one condition affecting severity."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/assets/3a37642c2f0f68d8ee8743e2.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/assets/d598bfc143966ff1047e6b68.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/assets/a7f965efc330645cbbfdec95.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation",
+      "title": "Data Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/assets/9a2fc1394442105aa29516fa.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/assets/fc4073c1052a19725557a35c.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/assets/e1c88b26761e3ce61a1ff562.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/assets/79a3964e648a1e5fc45da7ba.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "simulation-investigation",
+      "title": "Simulation Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/assets/ba1c2dc575a5423094350737.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/assets/2710f091bf69cfca60eb3abc.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "NOAA — 2023 measured area",
+      "type": "reading",
+      "url": "https://www.noaa.gov/news-release/noaa-and-partners-announce-below-average-dead-zone-measured-in-gulf-of-mexico",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "NOAA — 2024 measured area",
+      "type": "reading",
+      "url": "https://noaa.gov/news-release/gulf-of-mexico-dead-zone-larger-than-average-scientists-find",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "NOAA — Lake Erie harmful algal bloom monitoring",
+      "type": "reading",
+      "url": "https://www.glerl.noaa.gov/res/HABs_and_Hypoxia/",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-3",
+      "title": "EPD — Tolo Harbour local data",
+      "type": "reading",
+      "url": "https://www.epd.gov.hk/epd/sites/default/files/epd/english/environmentinhk/water/hkwqrc/files/waterquality/annual-report/marinereport2024.pdf",
+      "section": "further",
+      "source": "EPD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "NOAAVisualizations: The Dead Zone",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=a8ae2vq45eA",
+      "section": "starter",
+      "source": "NOAAVisualizations",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "FuseSchool: What Is Eutrophication?",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=6LAT1gLMPu4",
+      "section": "further",
+      "source": "FuseSchool",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "Detroit PBS: Great Lakes Now — The Algae Crisis",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=VTO0VYqpeBQ",
+      "section": "further",
+      "source": "Detroit PBS",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/data.csv",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Gulf summer hypoxic zone area, 2023–25",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/chart.png",
+      "section": "acquire",
+      "source": "NOAA · 2023, 2024 and 2025 survey releases",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Gulf summer hypoxic zone area, 2023–25; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How can excess nutrients cause aquatic ecosystem collapse?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "NOAA — original data",
+      "type": "reading",
+      "url": "https://coastalscience.noaa.gov/news/below-average-summer-2025-dead-zone-measured-in-gulf/",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "visual-1",
+      "title": "Light and plants",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/visual-1.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Light and plants: Dense phytoplankton; Light decreases; Plant growth falls; Habitat changes. Shading and mortality may increase dead organic matter.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-2",
+      "title": "Oxygen balance",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/visual-2.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Oxygen balance: Air / mixing; Photosynthesis; Microbial demand; Net oxygen. Replenishment and consumption compete; depth and time matter.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-3",
+      "title": "Conditional reinforcing pathway",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/visual-3.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Conditional reinforcing pathway: Plants decline; Sediment disturbed; Turbidity rises; Plant light falls. May reinforce plant decline in some shallow systems; not universal.",
+      "displayWidth": 100
+    },
+    {
+      "id": "eutrophication-model",
+      "title": "Eutrophication systems model — run and export",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/simulation/",
+      "section": "apply",
+      "source": "Original CIS educational model",
+      "licence": "Original student resource",
+      "approved": true
+    },
+    {
+      "id": "data-provenance",
+      "title": "Dataset provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/eutrophication-systems/dataset-provenance.txt",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Original source summary",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1HP9_IRJhWrURfH2mThjgyszEtgcAhIJyOYppYlEtaL0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1A7feqZpNVXydMAPwrXG64j7bvZX11DrGHUxXKia7qI8",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1jHZoxXxtIjurDMfzvyJSYsXVxrG0hetgmIfpLZbk9-8",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation-doc",
+      "title": "Data Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/158C0_nlPV4CeDB3UzUet4n6sgp7H-RJjEDBGlns46Zs",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1HiEH3fn5aFNvJUtVQT11ylcAYvxRfTaD3QgKPRlHkF0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1RWqSC1xE_wy4yj14kifjgkUAdZ4Y71znp3AVTGvZmcs",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1bnDX_uUkKZcxOqAR55-_5bszFdw58R81WqPE_2SWj7o",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "simulation-investigation-doc",
+      "title": "Simulation Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1GhAFgkyQw87UksXsFDAez9bWMwyU39kgK8WGI782_1A",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1pgRq6d2rqZcHAlU4d_ASBI-Y3QWwYc8MuSJQLKO6cQg",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

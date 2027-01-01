@@ -1,0 +1,481 @@
+{
+  "schema": 1,
+  "id": "water-pollution-management",
+  "subject": "ess",
+  "title": "4.4.7–4.4.8 — How can polluted aquatic ecosystems be restored?",
+  "level": "SL",
+  "syllabus": "Topic 4.4 – Water pollution | SL 4.4.7–4.4.8",
+  "sections": {
+    "background": "**Learning objective:** Evaluate impacts on ecosystem services and compare interventions at three management levels.\n\n**SL syllabus:** 4.4.7–4.4.8 (first assessment 2026).\n\n**Success criteria:** Identify ecosystem services affected; classify management by level; compare modelled progress and observed outcomes; defend an evidence-based judgement.\n\n**Key concepts:** Ecosystem services, trade-offs, sustainability, environmental management\n\n**Inquiry questions:**\n- Who loses when oxygen declines?\n- Which management level addresses the cause?\n- How do we judge whether recovery is actually happening?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Ecosystem services | Benefits people obtain from ecosystems. |\n| Provisioning services | Material benefits such as food and water. |\n| Cultural services | Non-material benefits such as recreation and aesthetics. |\n| Regulating services | Benefits from processes that regulate environmental conditions. |\n| Source prevention | Changing activities to reduce pollutant generation. |\n| Release reduction | Reducing pollutant transfer into the environment. |\n| Remediation | Actions to remove or reduce existing contamination or its effects. |\n| Restoration | Assisting recovery of degraded ecosystem structure and function. |",
+    "starter": "## Engage — retrieve and predict\n\nList three affected services and identify who depends on them. Explain a causal link from hypoxia.\n\nWatch the introductory video. Identify one farming practice and explain how it changes nutrient pathways. In HATS, identify what is intercepted and which indicators should be monitored. In PBS compare two stakeholders.\n\n:::answer Check the retrieval\nFishing income/food, recreation, aesthetics; low oxygen reduces accessible habitat; blooms limit use.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Ecosystem services\n\nEutrophication can reduce fishery productivity or accessible fishing grounds, aquatic recreation, tourism and visual amenity. Dense blooms, odour or potentially harmful organisms can restrict access and affect wellbeing. Ecological effects change food webs and habitats. A policy impacts fishers, residents, farmers and tourism businesses unevenly; consider distribution of costs and benefits.\n\n### Level 1: change activities\n\nPrevent inputs by reducing unnecessary fertiliser, testing soil, matching crop demand, improving product design and changing land-use practice. Benefits may reduce future load at source; uptake depends on incentives, enforcement and alternatives. Costs can fall on farmers or producers; transition support may improve equity.\n\n### Level 2: reduce release\n\nIntercept or treat pollutants before they reach water: nutrient removal at wastewater works, vegetated buffer strips, retention ponds and suitable constructed wetlands. Effectiveness depends on design, pollutant type, hydrology and maintenance; concentrated waste still needs disposition. HATS targets sewage collection and treatment; do not assume it eliminates all nutrients or all eutrophication.\n\n### Level 3: clean up and restore\n\nWhere justified, remove accumulated organic matter or nutrient-rich sediment, restore wetlands or submerged vegetation, or use carefully designed aeration to reduce immediate oxygen stress. Sediment disturbance and disposal can cause harm; aeration may address symptoms not external inputs. Restoration may be slow because internal nutrient stores, lost habitats and altered communities persist.\n\n### Chesapeake Bay\n\nA multi-jurisdiction partnership implements nutrient and sediment reduction practices, including agriculture and wastewater improvements. CAST estimates in 2024 indicated 59% of necessary nitrogen reductions, 92% phosphorus and 100% sediment reductions achieved. These are estimated progress against required reductions, not percentage decline in concentrations or water-quality attainment. Monitoring is needed to test real ecological outcomes; loads also vary with rainfall.\n\n### Evaluation and transfer\n\nCompare Lake Erie nutrient controls, Tolo Harbour monitoring and local wastewater management. Prefer prevention combined with release reduction and evidence-led restoration; the appropriate mix depends on source and baseline. Define success using load, concentration, biological indicators, access, cost, maintenance, fairness and timescale. A stated target or installed practice is not proof of full recovery.\n\n### Decision process\n\nIdentify dominant sources through evidence; specify management objective and baseline; compare realistic options; consider implementation and stakeholder costs; monitor indicators over time and adjust. Use a reasoned judgement rather than listing strategies.\n\n### Chesapeake Bay modelled progress toward required reductions, 2024\n\nChesapeake Bay Program Bay Barometer 2024–25 (CAST estimates): percentages of the necessary reductions associated with implemented practices. These are modelled progress figures, not measured water quality, and not comparable to percentage change in concentration.\n\n| Pollutant | Required reduction achieved (%) |\n| --- | --- |\n| Nitrogen | 59 |\n| Phosphorus | 92 |\n| Sediment | 100 |\n\n**Source:** Chesapeake Bay Program — Bay Barometer 2024–2025; 2024 CAST estimates: https://www.chesapeakebay.net/files/Bay-Barometer-2024%E2%80%932025-FINAL-WEB-1.pdf#page=8\n\n**Misconception:** A completed treatment facility or 100% of a modelled required sediment reduction does not prove all water quality goals are attained. Cleanup alone rarely prevents new inputs.\n\n**Check:** Name a provisioning service.\n\n:::answer Reveal knowledge check response\nFish for food.\n:::\n\n\n**Check:** Name a cultural service.\n\n:::answer Reveal knowledge check response\nRecreation or aesthetics.\n:::\n\n\n**Check:** Why might hypoxia reduce fisheries?\n\n:::answer Reveal knowledge check response\nHabitat stress and displacement.\n:::\n\n\n**Check:** What is level 1?\n\n:::answer Reveal knowledge check response\nChange human activities to prevent generation.\n:::\n\n\n**Check:** What is level 2?\n\n:::answer Reveal knowledge check response\nReduce pollutant release.\n:::\n\n\n**Check:** What is level 3?\n\n:::answer Reveal knowledge check response\nClean up or remediate existing pollution.\n:::\n\n\n**Check:** Classify efficient fertiliser use.\n\n:::answer Reveal knowledge check response\nLevel 1.\n:::\n\n\n**Check:** Classify wastewater nutrient removal.\n\n:::answer Reveal knowledge check response\nLevel 2.\n:::\n\n\n**Check:** Classify targeted sediment removal.\n\n:::answer Reveal knowledge check response\nLevel 3.\n:::\n\n\n**Check:** What does CAST estimate?\n\n:::answer Reveal knowledge check response\nManagement progress toward needed reductions.\n:::\n\n\n**Check:** Is a modelled reduction proof of water quality attainment?\n\n:::answer Reveal knowledge check response\nNo.\n:::\n\n\n**Check:** Why may recovery lag?\n\n:::answer Reveal knowledge check response\nStored nutrients or habitat change persist.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Three-level sorting\n\nClassify precision fertiliser, wastewater nutrient removal, buffer strips, targeted aeration and sediment removal. Explain a borderline case.\n\n:::answer Check your reasoning\nPrecision fertiliser L1; wastewater and buffer L2; aeration/sediment remediation L3; depending on intent buffer restoration may also assist recovery.\n:::\n\n\n### Evaluate progress\n\nCalculate remaining required reductions in each CAST category and compare. Can you infer the % Bay meeting standards?\n\n:::answer Check your reasoning\n41%, 8%, 0% of required reductions remain under model; no, different indicators.\n:::\n\n\n### Role-play\n\nFarmers, government, fishers, residents and NGOs negotiate a 100-point investment. Explain trade-offs and measures of success.\n\n:::answer Check your reasoning\nNo single right answer; combine source prevention, treatment and evidence-led remediation, support affected groups, monitor actual loads and ecology.\n:::\n\n\n### Comparative enquiry\n\nCompare Hong Kong HATS and Chesapeake Bay. Identify a different source profile and a matching indicator.\n\n:::answer Check your reasoning\nUrban sewage interception versus mixed basin sources; monitor microbial/DO and nutrients at HK stations; nutrient load/DO/chlorophyll in Bay.\n:::\n\n\n### Independent essay\n\nEvaluate the relative importance of prevention, reducing release and restoration using named evidence; finish with a condition-based judgement.\n\n:::answer Check your reasoning\nCompare effectiveness for ongoing and legacy pollution, costs, equity, lag; modelled Bay progress not observed attainment; prioritise mix depending on source.\n:::\n\n\n**Support:** Use three columns for management levels and sentence starters for trade-off judgements.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Design monitoring that evaluates actual outcomes after policy implementation; distinguish changing river flow, load, concentration and ecological response.\n\n### CER paragraph practice\n\nEvaluate why nutrient prevention should be combined with release reduction and restoration.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: The government built a treatment facility so the water is now sustainable.\n\nIdentify two problems. Use one case figure, compare levels, distinguish policy from outcome and state a justified condition.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: source prevention limits future loading, while other levels address residual releases and legacy damage. Evidence: Chesapeake CAST estimates 59% of required N reduction by 2024 despite implemented practices. Reasoning: multiple sources and stored nutrients maintain pressure; interception and targeted recovery complement prevention. Link: observed loads, bottom oxygen and ecosystem services must verify outcomes.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nChoose one strategy at each management level for a nutrient-polluted lake, with an indicator of success.\n\n:::answer Check exit ticket\nMatch fertiliser to crop demand; wastewater nutrient removal; restore vegetation where appropriate; monitor load, chlorophyll, DO and services.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nName a provisioning service. [2]\n\n:::answer Check response\nFish for food.\n:::\n\n\nName a cultural service. [2]\n\n:::answer Check response\nRecreation or aesthetics.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\nCorrect comparison of 59,92,100% (2); remaining 41,8,0 (1); model vs observation and additional indicator (2).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\n7–9: accurate levels, comparative mechanisms and named evidence; ecological/social trade-offs and constraints; supported conclusion. 4–6 partial comparative explanation; 1–3 assertions; 0 irrelevant.\n:::\n",
+    "further": "### TOK\n\nWhat should count as success: compliance, measured recovery, community access or all three?\n\n### CAS\n\nPropose a practical school nutrient-reduction or coastal litter action with measurable outcomes.\n\nContinue revision: use the publisher resources and comparative evidence.\n\n### Cumulative Topic 4.4 formative assessment\n\nUse the printable assessment in the resource panel. Complete independently, then check using the teacher-led review.\n\n1. Source A: Calculate the range in the reported DO at Victoria Harbour stations and identify the station with the highest value. [2]\n\n2. Source B: Estimate the mass of 2019 global plastic waste ultimately recycled, using 353 Mt total. [2]\n\n3. Source C: Compare BOD and bottom DO at stations TM2 and TM8; give one reason the data cannot prove a causal link. [3]\n\n4. Source D: Calculate percentage decrease in summer hypoxic area from 2024 to 2025. [2]\n\n5. Source E: Compare reduction progress and explain why it cannot establish ecological recovery. [3]\n\n6. Distinguish point-source and diffuse pollution. [2]\n\n7. Outline two consequences of marine plastic pollution. [2]\n\n8. Define BOD and state the standard BOD₅ test temperature. [2]\n\n9. Outline two ecosystem services affected by eutrophication. [2]\n\n10a. Outline two sources of nutrient loading and their pathways. [4]\n\n10b. Explain how eutrophication can lead to hypoxic water and affect aquatic organisms. [7]\n\n10c. Evaluate three levels of management for reducing eutrophication impacts using named examples. [9]"
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Interpret and evaluate",
+      "marks": 5,
+      "prompt": "Compare 2024 Chesapeake Bay progress across pollutants; explain why this source alone cannot establish ecological recovery."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate the effectiveness of the three pollution management levels in reducing impacts of eutrophication. Use named examples."
+    }
+  ],
+  "resources": [
+    {
+      "id": "assessment-reflection",
+      "title": "Assessment Reflection · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/d8a61d1f4428006f7018beef.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "assessment-resource-booklet",
+      "title": "Assessment Resource Booklet · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/0b261c232df8e5c0381bf991.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/f3428818725cfc9453532dc2.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/bdb41d2ef180ff2da4c501c7.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/1bc604eef61f56a73e852cf9.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cumulative-assessment",
+      "title": "Cumulative Assessment · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/c4109935973cd9f72e89f116.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation",
+      "title": "Data Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/ecc87198ea6799516322ae46.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/fbc673461fe655fdf51077b8.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/09f5964e95e0b9d196650a87.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/d5cd5ab4ddfd362e985e0da4.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/assets/8e36e84829d9881376983f90.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "Chesapeake Bay Program — clean water goals",
+      "type": "reading",
+      "url": "https://www.chesapeakebay.net/what/goals/clean-water",
+      "section": "further",
+      "source": "Chesapeake Bay Program",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Hong Kong EPD — Victoria Harbour management",
+      "type": "reading",
+      "url": "https://www.epd.gov.hk/epd/english/environmentinhk/water/cleanharbour/about.html",
+      "section": "further",
+      "source": "Hong Kong EPD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "Hong Kong EPD — marine monitoring",
+      "type": "reading",
+      "url": "https://www.epd.gov.hk/epd/sites/default/files/epd/english/environmentinhk/water/hkwqrc/files/waterquality/annual-report/marinereport2024.pdf",
+      "section": "further",
+      "source": "Hong Kong EPD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-3",
+      "title": "NOAA — Gulf hypoxia results",
+      "type": "reading",
+      "url": "https://coastalscience.noaa.gov/news/below-average-summer-2025-dead-zone-measured-in-gulf/",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Detroit PBS: Algae Blooms — Freshwater & Farming",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=_PFiv8L-eBI",
+      "section": "starter",
+      "source": "Detroit PBS",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Institution of Civil Engineers: Harbour Area Treatment Scheme",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=7dHIjuWVUvo",
+      "section": "further",
+      "source": "Institution of Civil Engineers",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "Detroit PBS: Great Lakes Now — The Algae Crisis",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=VTO0VYqpeBQ",
+      "section": "further",
+      "source": "Detroit PBS",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/data.csv",
+      "section": "further",
+      "source": "Chesapeake Bay Program",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Chesapeake Bay estimated management progress, 2024",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/chart.png",
+      "section": "acquire",
+      "source": "Chesapeake Bay Program · Bay Barometer 2024–2025; 2024 CAST estimates",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Chesapeake Bay estimated management progress, 2024; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How can polluted aquatic ecosystems be restored?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Chesapeake Bay Program — original data",
+      "type": "reading",
+      "url": "https://www.chesapeakebay.net/files/Bay-Barometer-2024%E2%80%932025-FINAL-WEB-1.pdf#page=8",
+      "section": "further",
+      "source": "Chesapeake Bay Program",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "visual-1",
+      "title": "Prevention on farms",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/visual-1.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Prevention on farms: Soil nutrient test; Match fertiliser\nto demand; Lower surplus; Less runoff risk. Effect depends on uptake, weather and implementation.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-2",
+      "title": "Release reduction",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/visual-2.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Release reduction: Nutrient-bearing\nwastewater; Treatment /\ninterception; Lower discharge; Monitor response. A treatment facility is not proof of ecosystem recovery.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-3",
+      "title": "Evidence of recovery",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/visual-3.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Evidence of recovery: Implemented action; Load / concentration; DO + biology; Services / access. Compare baseline and repeated monitoring; account for weather and lag.",
+      "displayWidth": 100
+    },
+    {
+      "id": "data-provenance",
+      "title": "Dataset provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-pollution-management/dataset-provenance.txt",
+      "section": "further",
+      "source": "Chesapeake Bay Program",
+      "licence": "Original source summary",
+      "approved": true
+    },
+    {
+      "id": "assessment-reflection-doc",
+      "title": "Assessment Reflection · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1B52j-i5JDobmQfzJHZ2uh85G3jShuZZAEnIaa7bsyOI",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "assessment-resource-booklet-doc",
+      "title": "Assessment Resource Booklet · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1P0kzZxxsv1hVt1CIAk22AhE9uh753UXVBCGdrXrfmQY",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1V7tSIpK0vdQN7EUAYXRhVXaeoc_7nApvrhxf1_R2VQY",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1SivkLvcRqwDkXhH7bYivTI0aEJIFShs0IAmqzt5IwYE",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1ideG2QxFNZyFN_6tykIKT_NXbd73Joi7Re2ipUOUCVM",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cumulative-assessment-doc",
+      "title": "Cumulative Assessment · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Q4SdA7p9w9l8sECjm78q_TETYXy5YvJRvDSQ32t_ajk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation-doc",
+      "title": "Data Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1B9lzbTAOZD8I_F6odpffXEThgSEgNk-p_plYyWyw-P0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1NVDM2ssC7Fip7lnbYVteHGEYMblya1TC5gz3R2SPiYU",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1RjRbE0537QUb-MBymW1OE4HHuatpQEkjzCGHfPh1S4E",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1EXSFdJ_H4HewTxcWCxD7JFOZovrLhXwl6v5kQLHNHZI",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1-VBKZ2VK_3-D1P_k_d3xVIsv7oP0dBaFxFL7Zns7ir0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

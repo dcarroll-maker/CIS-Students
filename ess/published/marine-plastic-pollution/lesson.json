@@ -1,0 +1,427 @@
+{
+  "schema": 1,
+  "id": "marine-plastic-pollution",
+  "subject": "ess",
+  "title": "4.4.2 — Can we solve the ocean plastic pollution crisis?",
+  "level": "SL",
+  "syllabus": "Topic 4.4 – Water pollution | SL 4.4.2",
+  "sections": {
+    "background": "**Learning objective:** Explain marine plastic pathways and impacts and evaluate prevention, interception and removal.\n\n**SL syllabus:** 4.4.2 (first assessment 2026).\n\n**Success criteria:** Distinguish macro- and microplastics; explain gyre accumulation; interpret global waste statistics; justify a management strategy.\n\n**Key concepts:** Systems, persistence, circular economy, sustainability\n\n**Inquiry questions:**\n- Why do plastics accumulate far from land?\n- What does particle size change?\n- Which intervention best addresses the source?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Macroplastic | Larger plastic litter; often defined as particles/items over 5 mm. |\n| Microplastic | Plastic particle smaller than 5 mm. |\n| Primary microplastic | Particle manufactured or released already at small size. |\n| Secondary microplastic | Fragment formed by breakdown of larger items. |\n| Gyre | Large rotating system of ocean currents. |\n| Entanglement | Organism trapped or constrained by debris. |\n| Trophic transfer | Movement of material between organisms through feeding. |\n| Circular economy | System designed to retain material in use and reduce waste. |",
+    "starter": "## Engage — retrieve and predict\n\nChoose three items (bottle, fishing line, synthetic fibre). Predict how each reaches sea.\n\nWatch the introductory video. Identify two pathways; distinguish visible debris from microscopic particles. For the UN film, identify the intervention level and whose responsibilities are emphasised. In FRONTLINE, contrast contaminants and evidence with plastic.\n\n:::answer Check the retrieval\nUrban waste via drains; gear lost at sea; fibres via washing wastewater.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Land to sea\n\nPlastic items can escape collection systems, be discarded or lost, and travel via storm drains, rivers and coastal runoff. Fishing gear and shipping are marine sources. Plastic persistence depends on polymer, sunlight, oxygen, temperature and mechanical wear. Fragmentation produces smaller pieces rather than necessarily removing polymer mass.\n\n### Ocean gyres\n\nWind-driven surface currents, Coriolis effects and convergence help concentrate buoyant debris in subtropical gyres. The North Pacific accumulation zone is a diffuse region with variable concentration, not a continuous floating island. Some plastics sink, beach, fragment, or are transported away. Mapping surface concentrations misses material in sediment and water columns.\n\n### Biological impacts\n\nLarge debris may entangle animals or be ingested; physical blockage, reduced feeding and injury can follow. Small particles may be ingested by plankton, shellfish and fish and transferred through feeding. Plastics can contain additives or adsorb some contaminants; exposure and toxicity vary. Trophic transfer is documented, but biomagnification is not universal for particles or chemicals and depends on uptake, persistence and elimination. Avoid claiming all seafood or all microplastics have a proven human-health effect.\n\n### Waste system\n\nOECD estimates global plastic waste grew from 156 Mt in 2000 to 353 Mt in 2019. In 2019 only 9% was ultimately recycled, 19% incinerated, about half landfilled and 22% uncontrolled disposal/open burning/leakage. The latter is not all ocean plastic. OECD estimates 22 Mt of plastic materials leaked to the environment in 2019, including land and water.\n\n### Management\n\nPrevention: redesign, reuse, reduce unnecessary single-use products and gear loss. Interception: improved collection, drain traps and river capture. Removal: targeted beach and floating debris clean-up; it can reduce immediate wildlife exposure but cannot recover all microscopic particles or solve future leakage. Evaluate lifecycle impacts, operating costs, ecosystem disturbance and waste disposal. Producer responsibility can change design incentives but requires enforcement.\n\n### Hong Kong and North Pacific\n\nCoastal litter can come from local recreation, fishing, urban runoff or distant sources; currents obscure attribution. Hong Kong EPD marine refuse monitoring and clean shoreline programmes connect prevention and clean-up. Compare a local beach with the offshore gyre: the spatial scales, debris composition, accessibility and management costs differ substantially.\n\n### Safe fieldwork\n\nUse observation only on a school-approved route: fixed 10 m transects on paths, three comparable plots per site, tally visible categories from a distance. Do not touch sharps, waste or enter water. Record time, weather and recent cleaning if known. Use counts per metre or area consistently; no personal identifiers or photographs of people.\n\n### Global plastic waste treatment shares, 2019\n\nOECD Global Plastics Outlook (2022), modelled global estimates for 2019. Rounded categories add to 100%; sanitary landfill is approximately 50%. Uncontrolled disposal/open burning/leakage is a combined category, not marine leakage alone.\n\n| Treatment or disposal | Share (%) |\n| --- | --- |\n| Recycled | 9 |\n| Incinerated | 19 |\n| Sanitary landfill (approx.) | 50 |\n| Uncontrolled / burned / leaked | 22 |\n\n**Source:** OECD — 2022 report; 2019 estimates: https://www.oecd.org/en/publications/global-plastics-outlook_de747aef-en.html\n\n**Misconception:** The garbage patch is not a solid island and the 22% OECD category is not the percentage entering the ocean. Microplastic transfer does not prove universal biomagnification.\n\n**Check:** Define microplastic.\n\n:::answer Reveal knowledge check response\nPlastic particle smaller than 5 mm.\n:::\n\n\n**Check:** Name a secondary source.\n\n:::answer Reveal knowledge check response\nFragmentation of a larger item.\n:::\n\n\n**Check:** What moves floating debris?\n\n:::answer Reveal knowledge check response\nCurrents and winds.\n:::\n\n\n**Check:** Why can gyres accumulate debris?\n\n:::answer Reveal knowledge check response\nSurface convergence.\n:::\n\n\n**Check:** What is entanglement?\n\n:::answer Reveal knowledge check response\nTrapping or restriction by debris.\n:::\n\n\n**Check:** Does all plastic float?\n\n:::answer Reveal knowledge check response\nNo; density, fouling and other processes affect buoyancy.\n:::\n\n\n**Check:** What is trophic transfer?\n\n:::answer Reveal knowledge check response\nTransfer via feeding.\n:::\n\n\n**Check:** Is trophic transfer automatically biomagnification?\n\n:::answer Reveal knowledge check response\nNo.\n:::\n\n\n**Check:** What fraction was recycled in 2019?\n\n:::answer Reveal knowledge check response\n9%, OECD estimate.\n:::\n\n\n**Check:** Does all uncontrolled waste enter ocean?\n\n:::answer Reveal knowledge check response\nNo.\n:::\n\n\n**Check:** Give a source-prevention strategy.\n\n:::answer Reveal knowledge check response\nReuse or redesign.\n:::\n\n\n**Check:** Why is cleanup alone insufficient?\n\n:::answer Reveal knowledge check response\nOngoing inputs and unrecoverable particles remain.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Gyre model\n\nDraw a schematic Pacific map with converging surface currents and accumulation zone; label the zone diffuse, not solid.\n\n:::answer Check your reasoning\nConverging circulation retains some floating debris; sinking/fragmentation also occur.\n:::\n\n\n### Waste data\n\nUsing 353 Mt total, estimate recycled and uncontrolled/burned/leaked amounts. Compare ratios and limitations.\n\n:::answer Check your reasoning\n31.77 Mt recycled; 77.66 Mt combined category; roughly 2.44 times; rounded, modelled, not solely ocean.\n:::\n\n\n### Field enquiry\n\nDesign matched litter transects at two school-approved sites, with fixed area, three replicates and no handling. Identify bias.\n\n:::answer Check your reasoning\nCount per plot or metre, identical time/area; cleaning, wind, observer visibility, weather.\n:::\n\n\n### Decision matrix\n\nAllocate 100 imaginary budget units to redesign, collection, interception and cleanup. Justify against two criteria.\n\n:::answer Check your reasoning\nNo single optimum; prevention reduces future waste; interception addresses leakage; targeted cleanup reduces present exposure; cost/equity constraints.\n:::\n\n\n### CER paragraph\n\nCompare prevention and ocean removal using the OECD evidence.\n\n:::answer Check your reasoning\nOnly 9% recycled; redesign/collection may reduce input, cleanup treats accumulated material; both needed for legacy debris.\n:::\n\n\n**Support:** Label routes using the provided four-step model and calculate 353 × percentage / 100.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Explain why a high recycling rate might not reduce marine leakage if total consumption increases; design indicators tracking both mass and location.\n\n### CER paragraph practice\n\nEvaluate why prevention may be more effective than relying on ocean cleanup.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Recycling everything will remove the garbage patch.\n\nIdentify two problems. Separate future input and existing stock; use data with units and explain one limitation.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: prevention reduces new inputs across pathways. Evidence: OECD estimated 353 Mt global plastic waste in 2019, only 9% ultimately recycled. Reasoning: improved design and collection can intercept material before fragmentation, while dispersed particles are costly and difficult to remove. Link: targeted cleanup remains valuable for existing debris and immediate risks.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nGive an example of prevention, interception and removal and explain which addresses a source.\n\n:::answer Check exit ticket\nReuse/redesign prevents generation; a river trap intercepts transport; beach cleanup removes accumulated debris.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nDefine microplastic. [2]\n\n:::answer Check response\nPlastic particle smaller than 5 mm.\n:::\n\n\nName a secondary source. [2]\n\n:::answer Check response\nFragmentation of a larger item.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n31.77 million t (2); 77.66 million t (2); combined category not marine leakage or rounding/model uncertainty (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\n7–9: clear mechanisms and two management levels; case evidence; comparison of cost, implementation and ecological limits; justified judgement. 4–6 partial balance; 1–3 limited assertions.\n:::\n",
+    "further": "### TOK\n\nHow can monitoring distinguish particle number, mass and ecological risk?\n\n### CAS\n\nPropose an evidence-based reduction of avoidable plastic in one school activity.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and evaluate",
+      "marks": 5,
+      "prompt": "Use the OECD figures to estimate the tonnes recycled and the combined uncontrolled/burned/leaked amount; explain one limitation."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate strategies for reducing marine plastic pollution, using named examples."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/assets/d4591e9b23c2c9f550e0eada.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/assets/6f638948946e95a03d64418f.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/assets/c75e45751202ccc07b9144cd.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation",
+      "title": "Data Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/assets/d53aee25a1ab017db361d68d.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/assets/a42cd5c95fa5534a74af30c4.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/assets/7277ac5ec770774714c43316.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "plastic-litter-investigation",
+      "title": "Plastic Litter Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/assets/1f7adea28af507573f3de97a.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/assets/c78386bd11f8edf7cec97239.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/assets/7f876e0b457ad4cede22e75a.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "NOAA — garbage patches",
+      "type": "reading",
+      "url": "https://marinedebris.noaa.gov/discover-marine-debris/garbage-patches",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "NOAA — microplastics",
+      "type": "reading",
+      "url": "https://oceanservice.noaa.gov/facts/microplastics.html",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "Hong Kong EPD — clean shorelines",
+      "type": "reading",
+      "url": "https://www.epd.gov.hk/epd/english/environmentinhk/water/clean_shorelines/clean_shorelines.html",
+      "section": "further",
+      "source": "Hong Kong EPD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "NOAA: What is Marine Debris?",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=PKfdfxmTsK4",
+      "section": "starter",
+      "source": "NOAA",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "United Nations: Fighting Plastic Pollution",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=fYzPZtXPSZg",
+      "section": "further",
+      "source": "United Nations",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "PBS FRONTLINE: Poisoned Waters",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=pAghNloeD5Y",
+      "section": "further",
+      "source": "PBS FRONTLINE",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/data.csv",
+      "section": "further",
+      "source": "OECD",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Global plastic waste by treatment, 2019",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/chart.png",
+      "section": "acquire",
+      "source": "OECD · 2022 report; 2019 estimates",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Global plastic waste by treatment, 2019; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Can we solve the ocean plastic pollution crisis?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "OECD — original data",
+      "type": "reading",
+      "url": "https://www.oecd.org/en/publications/global-plastics-outlook_de747aef-en.html",
+      "section": "further",
+      "source": "OECD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "visual-1",
+      "title": "Fragmentation",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/visual-1.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Fragmentation: Large item; UV + abrasion; Smaller fragments; Microplastics. Fragmentation does not necessarily remove plastic mass.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-2",
+      "title": "Gyre convergence",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/visual-2.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Gyre convergence: Wind + currents; Converging flow; Floating debris; Diffuse zone. Schematic mechanism: not a solid island; location and concentration change.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-3",
+      "title": "Food-web exposure",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/visual-3.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Food-web exposure: Small particles; Plankton ingestion; Fish feeding; Variable retention. Trophic transfer ≠ universal biomagnification.",
+      "displayWidth": 100
+    },
+    {
+      "id": "data-provenance",
+      "title": "Dataset provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/marine-plastic-pollution/dataset-provenance.txt",
+      "section": "further",
+      "source": "OECD",
+      "licence": "Original source summary",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/13QGxABfXmHKjz644s0pHaqhwQjQA2pWdxfUE-eVsSik",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1MxWKcxx_55ZiDRulRMunkcsX5xjLILRNHQZMwdCxt-I",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1aCMDNcB0aoXVS7nB98y9S5XvGUenCqCCokCEn0OaR54",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation-doc",
+      "title": "Data Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1kshPSpl0zo5ipZvYQtbvJ6Rv4VC-UzwKVqcxIQWhI0k",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1HFD3npFPdTunxE65b8fpbSELiHAsg3CslL1rD13Fr1g",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1wRHzBFRUPEKbmeL7ATKi6ggFYNuY5XMg3BHX3mrvUl8",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "plastic-litter-investigation-doc",
+      "title": "Plastic Litter Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1T-_2He_5NPzUxTSXETfeJbyGDZFrZ4KTCc9hydnWcVQ",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1KQnQ8qSFWq2Ol-DfFuVOpxvMlkK_drGDPccet335ubE",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1QTb_7cMLQ8GHWcIWFrGD0uNPy4dCcfF3NbT7BG_X4V0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

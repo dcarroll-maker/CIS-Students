@@ -1,0 +1,417 @@
+{
+  "schema": 1,
+  "id": "water-quality-bod",
+  "subject": "ess",
+  "title": "4.4.3–4.4.4 — How do scientists determine whether water is polluted?",
+  "level": "SL",
+  "syllabus": "Topic 4.4 – Water pollution | SL 4.4.3–4.4.4",
+  "sections": {
+    "background": "**Learning objective:** Apply multiple water quality indicators and explain biochemical oxygen demand using Hong Kong monitoring evidence.\n\n**SL syllabus:** 4.4.3–4.4.4 (first assessment 2026).\n\n**Success criteria:** Match indicators and methods; distinguish DO and BOD; compare station data with units; design repeatable safe sampling.\n\n**Key concepts:** Measurement, evidence, organic pollution, uncertainty\n\n**Inquiry questions:**\n- Can apparently clear water be polluted?\n- Why does BOD differ from dissolved oxygen?\n- How can sampling design improve reliability?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Dissolved oxygen (DO) | Concentration of oxygen dissolved in water, commonly mg/L. |\n| Biochemical oxygen demand (BOD) | Oxygen used by microorganisms decomposing biodegradable organic material under specified conditions. |\n| Turbidity | Optical scattering caused by suspended particles, often measured in NTU. |\n| Total suspended solids (TSS) | Mass concentration of suspended material, typically mg/L. |\n| Secchi depth | Depth at which a standard disc disappears from view, in metres. |\n| Water quality index (WQI) | Composite representation combining selected indicators. |\n| Calibration | Comparing and adjusting measuring equipment against a known standard. |\n| Replicate | Independent repeated observation or sample. |",
+    "starter": "## Engage — retrieve and predict\n\nCompare two transparent sample pictures, one with dissolved nutrients and one without. Can appearance establish water quality?\n\nWatch the introductory video. Identify how a DO probe is used and one measurement precaution; explain how the laboratory BOD indicator differs from DO using the second video; in the documentary identify a monitoring limitation.\n\n:::answer Check the retrieval\nNo. Need chemical and biological evidence.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Physical measurements\n\nTemperature affects organism metabolism and oxygen solubility. Turbidity is an optical measure; TSS is gravimetric mass concentration, so they are related but not identical. A Secchi disc provides a transparency measure in suitable waters. Compare depth, weather, mixing and instrument method. Clear water can contain dissolved substances or pathogens.\n\n### Chemical and biological evidence\n\nDO supports aerobic respiration. pH describes hydrogen ion activity on a logarithmic scale. Nitrate and phosphate are nutrients; particular metals may be toxic at elevated concentrations depending on chemical form and exposure. Biological characteristics include abundance or condition of organisms, but detailed named biotic index calculations are HL only. No single measurement tells the whole story; a WQI summarises selected variables and may conceal extremes.\n\n### BOD versus DO\n\nDO is oxygen present at sampling. BOD is oxygen consumed during a standard incubation, typically five days at 20°C with light excluded, expressed in mg oxygen/L. A higher BOD suggests greater biodegradable organic loading under test conditions. Simple difference in DO applies only to ideal undiluted samples with adequate initial oxygen; professional methods may require dilution, blanks and correction. A sample with high BOD may still have high initial DO. Do not equate BOD with concentration of all pollutants.\n\n### Monitoring decisions\n\nUse calibrated pH/DO probes and thermometer, Secchi disc where safe, approved nutrient test kits, and consistent depth/method. Repeat at comparable times and conditions; include field blanks where appropriate. Sampling after rain may differ from dry weather. Record detection limits, units, temperature, tide, station, date and depth. Distinguish precision (repeatability) from validity (measuring the intended question).\n\n### Tolo Harbour evidence\n\nEPD monitors Tolo Harbour and channel stations. The 2024 annual summaries show variation in BOD and bottom DO. BOD is not a direct measure of all ecosystem stress; bottom DO is influenced by mixing, depth, temperature and oxygen demand. Multiple parameters, sample-level values and matched dates would improve interpretation. Annual averages can mask brief low-oxygen episodes.\n\n### Practical and IA design\n\nUse teacher-prepared clean water samples, not sewage or unknown water. Compare turbidity of known suspended clay concentrations or dissolved oxygen of equilibrated water at safe temperatures. Calibrate probes per manual, allow equilibration, measure three independently prepared replicates per treatment, control volume and method, record uncertainties. For fieldwork observe from safe approved land with teacher-prepared samples; never enter water, taste samples or culture microbes. Secondary-data alternative: compare multiple stations or matched months in EPD reports.\n\n### Tolo Harbour and Channel, 2024\n\nEPD Appendix B-5, seven stations, 12 samples each. Annual summaries of five-day BOD and bottom DO in mg/L; BOD and bottom DO refer to different measurements, not directly paired bottle tests. All reported values rounded.\n\n| Station | BOD₅ (mg/L) | Bottom DO (mg/L) |\n| --- | --- | --- |\n| TM2 | 1.6 | 6.8 |\n| TM3 | 1.6 | 6.0 |\n| TM4 | 1.5 | 6.0 |\n| TM5 | 1.1 | 6.6 |\n| TM6 | 1.2 | 5.4 |\n| TM7 | 1.2 | 5.7 |\n| TM8 | 0.8 | 5.1 |\n\n**Source:** Hong Kong Environmental Protection Department — 2024 Appendix B-5: https://www.epd.gov.hk/epd/sites/default/files/epd/english/environmentinhk/water/hkwqrc/files/waterquality/annual-report/marinereport2024.pdf\n\n**Misconception:** BOD is not the oxygen present in water; a high BOD is not a direct measure of all pollution, and clear water need not be clean.\n\n**Check:** What is DO?\n\n:::answer Reveal knowledge check response\nOxygen dissolved in water.\n:::\n\n\n**Check:** What are typical DO units?\n\n:::answer Reveal knowledge check response\nmg/L.\n:::\n\n\n**Check:** What is BOD?\n\n:::answer Reveal knowledge check response\nOxygen consumed by microbial decomposition under specified conditions.\n:::\n\n\n**Check:** Standard BOD₅ temperature?\n\n:::answer Reveal knowledge check response\n20°C.\n:::\n\n\n**Check:** Why incubate in dark?\n\n:::answer Reveal knowledge check response\nAvoid photosynthetic oxygen addition.\n:::\n\n\n**Check:** What measures transparency?\n\n:::answer Reveal knowledge check response\nSecchi disc in suitable water.\n:::\n\n\n**Check:** Is turbidity identical to TSS?\n\n:::answer Reveal knowledge check response\nNo; optical scattering versus mass concentration.\n:::\n\n\n**Check:** Why record temperature?\n\n:::answer Reveal knowledge check response\nAffects solubility and metabolism.\n:::\n\n\n**Check:** Why calibrate?\n\n:::answer Reveal knowledge check response\nImprove measurement accuracy.\n:::\n\n\n**Check:** Why replicate?\n\n:::answer Reveal knowledge check response\nEstimate variability and reliability.\n:::\n\n\n**Check:** What can WQI hide?\n\n:::answer Reveal knowledge check response\nIndividual extremes and weighting effects.\n:::\n\n\n**Check:** Does high BOD necessarily mean low initial DO?\n\n:::answer Reveal knowledge check response\nNo.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Match method to variable\n\nMatch probe, thermometer, Secchi disc, filter/dry/weigh and nutrient kit to indicators. State units.\n\n:::answer Check your reasoning\nDO mg/L, pH unitless, temperature °C, Secchi m, TSS mg/L, nutrients mg/L.\n:::\n\n\n### Station analysis\n\nCalculate BOD range and bottom DO range. Compare TM2 and TM8; does the pattern prove causality?\n\n:::answer Check your reasoning\nBOD 0.8 mg/L; bottom DO 1.7 mg/L; TM2 both higher, so BOD alone does not determine bottom DO; mixing, temperature, season.\n:::\n\n\n### BOD calculation\n\nIllustrative undiluted sample starts at 8.0 mg/L and ends at 4.6 mg/L after five days at 20°C, no blank correction. Calculate oxygen used. Why not equivalent to Tolo data?\n\n:::answer Check your reasoning\n3.4 mg/L; lab incubation single bottle versus annual monitoring summary; standard methods may require correction.\n:::\n\n\n### Safe investigation\n\nDesign how known clay concentration affects turbidity using independently prepared clean samples at three concentrations, three repeats, constant volume and instrument method. Record raw data only.\n\n:::answer Check your reasoning\nIndependent concentration; dependent NTU; controls volume, mixing, time; replicate and calibrate; no unknown water.\n:::\n\n\n### IA reasoning\n\nWrite a focused research question about station or seasonal variation; identify two confounds and additional data.\n\n:::answer Check your reasoning\nE.g. how does bottom DO vary among Tolo stations in 2024? Confounds depth, temperature, currents; matched monthly data and depth.\n:::\n\n\n**Support:** Use an indicator/method matching table, subtract smaller value from larger, and state mg/L.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Evaluate whether comparing annual station summaries can establish association; propose paired sample-level analysis controlling temperature and depth.\n\n### CER paragraph practice\n\nExplain why a single water-quality measure is insufficient.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: The lowest BOD must mean the highest dissolved oxygen.\n\nIdentify two problems. Use two station values for both indicators, and explain distinct processes and limitations.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: multiple indicators identify different conditions. Evidence: TM2 BOD 1.6 mg/L and bottom DO 6.8 mg/L, TM8 0.8 and 5.1. Reasoning: BOD estimates oxygen consumption in incubation, DO reflects mixing, temperature and respiration in situ. Link: use paired observations, nutrients and physical measurements before attributing causes.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nDistinguish DO and BOD and give one reason to record temperature.\n\n:::answer Check exit ticket\nDO present; BOD oxygen used in specified incubation; temperature affects oxygen solubility and metabolism.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nWhat is DO? [2]\n\n:::answer Check response\nOxygen dissolved in water.\n:::\n\n\nWhat are typical DO units? [2]\n\n:::answer Check response\nmg/L.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\nBOD values 1.6 vs 0.8 (1), DO 6.8 vs 5.1 (1), units (1), alternative driver with explanation (2).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nBOD definition and treatment relevance (2); two other indicators, method and reason (4); limitation/triangulation (1).\n:::\n",
+    "further": "### TOK\n\nWhen can a composite score conceal important environmental conditions?\n\n### CAS\n\nDesign a school water-monitoring awareness display using public datasets, not unapproved samples.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Compare and explain",
+      "marks": 5,
+      "prompt": "Compare TM2 and TM8 BOD and bottom DO, and explain why these annual records cannot prove that BOD caused DO differences."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 7,
+      "prompt": "Explain how water quality monitoring using three indicators including BOD can inform pollution management."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/assets/afba827ca9bc328186b85fa6.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/assets/555b0cb5a84a286caf3e5caf.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/assets/df35b427316b2cd815b16554.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation",
+      "title": "Data Investigation · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/assets/b2ee5b3ff38b1b372ec8d085.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/assets/795a3f6eba54a9d3bfd7c55a.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/assets/d56703f293028c32f8c0cd1d.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/assets/237cc60ced52071298a0b7f3.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/assets/34665de0e6038e5dbf79e85f.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "water-quality-practical",
+      "title": "Water Quality Practical · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/assets/2081450d4155f5bc444234aa.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "USGS — dissolved oxygen and water",
+      "type": "reading",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/dissolved-oxygen-and-water",
+      "section": "further",
+      "source": "USGS",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "EPD — water quality resources",
+      "type": "reading",
+      "url": "https://www.epd.gov.hk/epd/english/environmentinhk/water/hkwqrc/overview/index.html",
+      "section": "further",
+      "source": "EPD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Texas Stream Team (Meadows Center): Dissolved Oxygen Monitoring",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=-SFh9yf7fJ4",
+      "section": "starter",
+      "source": "Texas Stream Team (Meadows Center)",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "University of Georgia: Measuring biochemical oxygen demand",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=WCBOSYPSEwA",
+      "section": "further",
+      "source": "Vellidis Research Group at the University of Georgia",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video2",
+      "title": "PBS FRONTLINE: Poisoned Waters",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=pAghNloeD5Y",
+      "section": "further",
+      "source": "PBS FRONTLINE",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "data-csv",
+      "title": "Download source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/data.csv",
+      "section": "further",
+      "source": "Hong Kong Environmental Protection Department",
+      "licence": "Source values with provenance in lesson",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Tolo Harbour BOD₅ and bottom DO, 2024",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/chart.png",
+      "section": "acquire",
+      "source": "Hong Kong Environmental Protection Department · 2024 Appendix B-5",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Tolo Harbour BOD₅ and bottom DO, 2024; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How do scientists determine whether water is polluted?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Hong Kong Environmental Protection Department — original data",
+      "type": "reading",
+      "url": "https://www.epd.gov.hk/epd/sites/default/files/epd/english/environmentinhk/water/hkwqrc/files/waterquality/annual-report/marinereport2024.pdf",
+      "section": "further",
+      "source": "Hong Kong Environmental Protection Department",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "visual-1",
+      "title": "BOD₅ measurement",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/visual-1.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "BOD₅ measurement: Initial DO; 5 days / 20°C\nDark incubation; Final DO; Difference / correction. Ideal undiluted illustration; standard methods may need blanks/dilution.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-2",
+      "title": "Sound sampling",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/visual-2.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Sound sampling: Calibrate; Matched sites\nand depths; Replicate; Record uncertainty. Keep measurement conditions consistent and record confounders.",
+      "displayWidth": 100
+    },
+    {
+      "id": "visual-3",
+      "title": "Interpretation of DO",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/visual-3.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Interpretation of DO: Temperature; Mixing / aeration; Respiration +\nphotosynthesis; Observed DO. An indicator integrates processes; cannot identify a pollutant alone.",
+      "displayWidth": 100
+    },
+    {
+      "id": "data-provenance",
+      "title": "Dataset provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-quality-bod/dataset-provenance.txt",
+      "section": "further",
+      "source": "Hong Kong Environmental Protection Department",
+      "licence": "Original source summary",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Dy9zPacc2hRPPpDEV4wzYQwv82qXsngfCsRyPAGD4OU",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/14vmVp-9zRdk-y6Sol0CbnrYjHNVSamnigQ1sYwjFMKQ",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1LxZ3ieMONNTI0JJsdmI5-l-qfsqVDJ6N-aepn__2drE",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "data-investigation-doc",
+      "title": "Data Investigation · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/18bn3AiJ8Ymhq-4zwMmM8UpH5t1o_qFwRMuCHI8BtAtc",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/14eHLkO6PRrMneQNqPcjS-Ydyx-NirCbLF54KGFXZDIE",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1dYgesffyNAPwAGXxtsWN0iBx5nZ7dr6GnJvXlb_fxQQ",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1364oN6Q-YgYMFttchPY-NnjxLjES5JIBUJwudQ9opWs",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1dumjvYaYZPvP2A-3qeUU4UQ2VyM1xohJeBsCEU_2QX0",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "water-quality-practical-doc",
+      "title": "Water Quality Practical · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/12VyoFsInPOiLpo-C8xLIDVHt9fHVn1mgKfWcd2JLV2E",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-facing educational material",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

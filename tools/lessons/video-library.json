@@ -8620,6 +8620,30 @@
       "watchUrl": "https://www.youtube.com/watch?v=h4HzJSUPlH4",
       "thumbnailUrl": "https://i.ytimg.com/vi/h4HzJSUPlH4/mqdefault.jpg",
       "verification": "Publisher and description checked in indexed YouTube result 2027-01-01; playback/runtime not verified"
+    },
+    "7dHIjuWVUvo": {
+      "title": "Harbour Area Treatment Scheme (HATS)",
+      "publisher": "Institution of Civil Engineers",
+      "watchUrl": "https://www.youtube.com/watch?v=7dHIjuWVUvo",
+      "thumbnailUrl": "https://i.ytimg.com/vi/7dHIjuWVUvo/mqdefault.jpg",
+      "sourceType": "Institutional",
+      "verification": "Web-indexed title, publisher and description screened 2027-01-02; playback and runtime not verified"
+    },
+    "-SFh9yf7fJ4": {
+      "title": "Standard Core Water Quality Dissolved Oxygen Monitoring",
+      "publisher": "Texas Stream Team (Meadows Center)",
+      "watchUrl": "https://www.youtube.com/watch?v=-SFh9yf7fJ4",
+      "thumbnailUrl": "https://i.ytimg.com/vi/-SFh9yf7fJ4/mqdefault.jpg",
+      "sourceType": "Institutional",
+      "verification": "Web-indexed title, publisher and description screened 2027-01-02; playback and runtime not verified"
+    },
+    "WCBOSYPSEwA": {
+      "title": "Measuring Biochemical Oxygen Demand (BOD) in Water Samples",
+      "publisher": "Vellidis Research Group at the University of Georgia",
+      "watchUrl": "https://www.youtube.com/watch?v=WCBOSYPSEwA",
+      "thumbnailUrl": "https://i.ytimg.com/vi/WCBOSYPSEwA/mqdefault.jpg",
+      "sourceType": "Institutional",
+      "verification": "Web-indexed title, publisher and description screened 2027-01-02; playback and runtime not verified"
     }
   },
   "entries": [
@@ -17095,11 +17119,17 @@
       "code": "4.4.1",
       "label": "Pollution sources",
       "level": "SL/HL",
-      "short": "ekACmEJLK2Q",
+      "short": "7dHIjuWVUvo",
       "long": "pAghNloeD5Y",
       "pairGroup": "4.4.1-4",
       "context": "freshwater marine pollution",
-      "reviewStatus": "Runtime unverified"
+      "reviewStatus": "Runtime unverified",
+      "additional": [
+        "ekACmEJLK2Q"
+      ],
+      "reviewViewing": {
+        "7dHIjuWVUvo": "Hong Kong HATS: follow sewage interception and treatment; distinguish installation from measured outcomes."
+      }
     },
     {
       "id": "ess-4-4-2",
@@ -17134,11 +17164,17 @@
       "code": "4.4.3",
       "label": "Water quality",
       "level": "SL/HL",
-      "short": "GNGKsubYJ9U",
+      "short": "-SFh9yf7fJ4",
       "long": "pAghNloeD5Y",
       "pairGroup": "4.4.1-4",
       "context": "freshwater marine pollution",
-      "reviewStatus": "Runtime unverified"
+      "reviewStatus": "Runtime unverified",
+      "additional": [
+        "GNGKsubYJ9U"
+      ],
+      "reviewViewing": {
+        "-SFh9yf7fJ4": "DO monitoring technique: identify measurement precautions and contrast DO with other indicators."
+      }
     },
     {
       "id": "ess-4-4-4",
@@ -17148,11 +17184,17 @@
       "code": "4.4.4",
       "label": "BOD indicator",
       "level": "SL/HL",
-      "short": "v33CgWJ2TZ0",
+      "short": "WCBOSYPSEwA",
       "long": "pAghNloeD5Y",
       "pairGroup": "4.4.1-4",
       "context": "freshwater marine pollution",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "additional": [
+        "v33CgWJ2TZ0"
+      ],
+      "reviewViewing": {
+        "WCBOSYPSEwA": "University laboratory explanation: distinguish incubation-based oxygen demand from initial dissolved oxygen."
+      }
     },
     {
       "id": "ess-4-4-5",
@@ -17239,15 +17281,15 @@
       "code": "4.4.8",
       "label": "Nutrient management",
       "level": "SL/HL",
-      "short": "6LAT1gLMPu4",
+      "short": "_PFiv8L-eBI",
       "long": "VTO0VYqpeBQ",
       "pairGroup": "4.4.5-11",
       "context": "Lake Erie toxic algal blooms eutrophication",
       "additional": [
-        "_PFiv8L-eBI",
         "I27YMe7uisg",
         "a8ae2vq45eA",
-        "B-s-3u6oe_U"
+        "B-s-3u6oe_U",
+        "6LAT1gLMPu4"
       ],
       "reviewStatus": "Publisher requires preview; Runtime unverified",
       "reviewFocus": {
@@ -17257,7 +17299,7 @@
       "reviewViewing": {
         "B-s-3u6oe_U": "Lake Erie field case: connect algal blooms, enrichment and ecological consequences.",
         "VTO0VYqpeBQ": "Detroit PBS in-depth Lake Erie bloom case: connect nutrient enrichment, water supply, management and impacts; original retained.",
-        "_PFiv8L-eBI": "Apply phosphorus runoff and farming management to the Lake Erie case."
+        "_PFiv8L-eBI": "Detroit PBS: compare farm nutrient controls with other management levels."
       }
     },
     {
@@ -21461,7 +21503,7 @@
     "ess": {
       "points": 481,
       "any_institutional_media": 481,
-      "primary_institutional_media": 654
+      "primary_institutional_media": 657
     }
   },
   "qualityAudit": {

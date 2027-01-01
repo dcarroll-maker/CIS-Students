@@ -355,5 +355,40 @@
     "title": "4.3.10 — Is aquaculture the solution to the global seafood crisis?",
     "level": "SL",
     "syllabus": "Topic 4.3 – Aquatic food production systems | SL 4.3.10"
+  },
+  {
+    "id": "water-pollution-sources",
+    "subject": "ess",
+    "title": "4.4.1 — Why are aquatic ecosystems becoming polluted?",
+    "level": "SL",
+    "syllabus": "Topic 4.4 – Water pollution | SL 4.4.1"
+  },
+  {
+    "id": "marine-plastic-pollution",
+    "subject": "ess",
+    "title": "4.4.2 — Can we solve the ocean plastic pollution crisis?",
+    "level": "SL",
+    "syllabus": "Topic 4.4 – Water pollution | SL 4.4.2"
+  },
+  {
+    "id": "water-quality-bod",
+    "subject": "ess",
+    "title": "4.4.3–4.4.4 — How do scientists determine whether water is polluted?",
+    "level": "SL",
+    "syllabus": "Topic 4.4 – Water pollution | SL 4.4.3–4.4.4"
+  },
+  {
+    "id": "eutrophication-systems",
+    "subject": "ess",
+    "title": "4.4.5–4.4.6 — How can excess nutrients cause aquatic ecosystem collapse?",
+    "level": "SL",
+    "syllabus": "Topic 4.4 – Water pollution | SL 4.4.5–4.4.6"
+  },
+  {
+    "id": "water-pollution-management",
+    "subject": "ess",
+    "title": "4.4.7–4.4.8 — How can polluted aquatic ecosystems be restored?",
+    "level": "SL",
+    "syllabus": "Topic 4.4 – Water pollution | SL 4.4.7–4.4.8"
   }
 ]
