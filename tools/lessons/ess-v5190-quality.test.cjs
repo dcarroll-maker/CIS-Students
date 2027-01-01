@@ -17,3 +17,5 @@ test("published ESS records have valid exam practice for both papers, safe appro
   }
 });
 test("legacy upgrade no longer injects teacher document links or auto-plays duplicate video previews",()=>{const js=fs.readFileSync(path.join(__dirname,"ess-upgrade.js"),"utf8");assert.ok(!js.includes("m.teacher"));assert.ok(js.includes("primaryVideo"));assert.ok(!C.markschemes.ess);});
+
+test("legacy lesson layouts do not access removed markscheme anchors or expose teacher links",()=>{for(const entry of cat){const p=path.join(root,"ess","published",entry.id,"lesson-layout.js");if(!fs.existsSync(p))continue;const js=fs.readFileSync(p,"utf8");assert.ok(!js.includes('querySelector("#markscheme")'),entry.id);assert.ok(!js.includes("Teacher-only guide and formal markscheme"),entry.id);assert.doesNotThrow(()=>new Function(js),entry.id);}const record=require("../../ess/published/iucn-risk-priorities/lesson.json");assert.ok(record.resources.some(r=>r.id==="video"&&r.type==="video"));});

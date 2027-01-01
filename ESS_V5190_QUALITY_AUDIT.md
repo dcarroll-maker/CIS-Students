@@ -23,3 +23,7 @@ Baseline V5.18.0 (a4db1ab2b5ec1ca1c52cded4588e5106d7606d48); 2 January 2027. Off
 
 ## Outstanding work before a world-class certification
 Complete full scientific claim/source comparison and student resource content inspection, verify captions/playback of every unique video and the separate revision video library, retest the 54 external retrieval failures, confirm all deployed asset responses (particularly historic imagery), inspect older PDFs and Docs page-by-page, test with a separate student account and in a real lesson, then rate each rubric item using concrete evidence. Build missing dedicated lessons according to teaching sequence rather than labelling point-index revision entries as delivered lessons. Complete direct case and CER integration where missing. Do not label this audit fully complete until these checks pass.
+
+## V5.19.1 compatibility correction
+
+Live verification found 28 legacy layout scripts still attempted to access a removed markscheme anchor. These scripts now leave the existing student feedback section intact, without exposing restricted guides or folders. All 56 linked legacy teacher items were independently checked in Drive permission metadata and were owner-only. The replacement IUCN video keeps the legacy resource identifier. Cache versions were updated for the affected layouts. Previous audit limits remain.

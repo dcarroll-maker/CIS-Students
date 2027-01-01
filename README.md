@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.19.1 — legacy lesson compatibility and teacher-link privacy
+
+Removed the legacy markscheme-link injection from 28 lesson layout scripts; preserved the IUCN intro resource identifier. The original 56 teacher-only Drive items remain owner-only. [Audit and release notes](ESS_V5190_QUALITY_AUDIT.md).
+
 ## V5.19.0 — ESS lesson quality audit and priority upgrades
 
 60 published lesson records reviewed at source level, 20 new Paper 1 evidence investigations and printable/editable tasks, shared curriculum labels clarified, private teacher links removed, and focused video improvements. [Audit and release notes](ESS_V5190_QUALITY_AUDIT.md) · [Coverage matrix](ESS_V5190_COVERAGE_MATRIX.csv) · [Lesson tracker](ESS_V5190_LESSON_AUDIT.csv).
