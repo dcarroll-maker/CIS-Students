@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.19.2 — browser regression expectations
+
+Updated the browser tests to verify that private markscheme links are absent, video previews open only on request, and the added Paper 1 questions remain present.
+
 ## V5.19.1 — legacy lesson compatibility and teacher-link privacy
 
 Removed the legacy markscheme-link injection from 28 lesson layout scripts; preserved the IUCN intro resource identifier. The original 56 teacher-only Drive items remain owner-only. [Audit and release notes](ESS_V5190_QUALITY_AUDIT.md).

@@ -27,3 +27,7 @@ Complete full scientific claim/source comparison and student resource content in
 ## V5.19.1 compatibility correction
 
 Live verification found 28 legacy layout scripts still attempted to access a removed markscheme anchor. These scripts now leave the existing student feedback section intact, without exposing restricted guides or folders. All 56 linked legacy teacher items were independently checked in Drive permission metadata and were owner-only. The replacement IUCN video keeps the legacy resource identifier. Cache versions were updated for the affected layouts. Previous audit limits remain.
+
+## V5.19.2 browser test update
+
+The existing browser suite expected two restricted marking links and automatically opened video cards. Updated assertions to require no restricted links, intentional preview interaction and the newly added questions. Existing checks for classroom mode, formative answers and mobile layout remain.
