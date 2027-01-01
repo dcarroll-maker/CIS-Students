@@ -285,5 +285,40 @@
     "title": "4.2.8 — What makes national water management effective? Singapore and Jordan",
     "level": "SL",
     "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.8"
+  },
+  {
+    "id": "hl-freshwater-boundary-governance",
+    "subject": "ess",
+    "title": "4.2.9–4.2.10 — Are humans exceeding the planet's freshwater limits?",
+    "level": "HL",
+    "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.9–4.2.10"
+  },
+  {
+    "id": "hl-water-footprints-citizen-science",
+    "subject": "ess",
+    "title": "4.2.11–4.2.12 — Can water footprints and citizen science improve water security?",
+    "level": "HL",
+    "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.11–4.2.12"
+  },
+  {
+    "id": "hl-water-stress-comparison",
+    "subject": "ess",
+    "title": "4.2.13–4.2.15 — Why does water stress vary between societies?",
+    "level": "HL",
+    "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.13–4.2.15"
+  },
+  {
+    "id": "hl-transboundary-industrial-water",
+    "subject": "ess",
+    "title": "4.2.16–4.2.17 — Can technology and cooperation resolve water conflicts?",
+    "level": "HL",
+    "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.16–4.2.17"
+  },
+  {
+    "id": "hl-water-production-equity",
+    "subject": "ess",
+    "title": "4.2.18–4.2.19 — Who bears the environmental and social costs of freshwater production?",
+    "level": "HL",
+    "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.18–4.2.19"
   }
 ]

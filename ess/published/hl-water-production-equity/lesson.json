@@ -1,0 +1,379 @@
+{
+  "schema": 1,
+  "id": "hl-water-production-equity",
+  "subject": "ess",
+  "title": "4.2.18–4.2.19 — Who bears the environmental and social costs of freshwater production?",
+  "level": "HL",
+  "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.18–4.2.19",
+  "sections": {
+    "background": "**Learning objective:** Critically evaluate industrial freshwater impacts, mitigation and unequal access to safe water and sanitation using evidence and HL lenses.\n\n**HL syllabus:** 4.2.18–4.2.19 (first assessment 2026).\n\n**Key concepts:** Environmental justice, externalities, systems, health, sustainability; HL.a law, HL.b economics, HL.c ethics\n\n**Inquiry questions:**\n- Where do desalination's energy and material outputs go?\n- Why can high national water availability coexist with unsafe household water?\n- How should a project balance environmental costs and equitable essential access?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Brine | Concentrated saline reject stream from desalination. |\n| Recovery ratio | Product water volume divided by feed volume. |\n| Energy intensity | Energy consumed per unit product, e.g. kWh/m³. |\n| Externality | Cost or benefit borne by others outside a transaction. |\n| Saline intrusion | Movement of saline water into an aquifer or river previously fresher. |\n| Environmental justice | Fair distribution of environmental benefits and burdens, meaningful participation and recognition. |\n| Safely managed drinking water | Improved source on premises, available when needed and free from specified contamination under JMP definition. |\n| Sanitation | Safe management of human excreta and access to hygienic facilities. |",
+    "starter": "## Engage — retrieve and predict\n\nDraw feed → treatment → RO → product and brine. Label pumping energy, greenhouse emissions if fossil electricity, intake effects, chemicals, noise and outfall monitoring.\n\nWatch the introductory video. List intake, energy and reject-stream impacts. For further viewing, use the UNEP brine webinar and the dated Global News community report linked below; assess what each source can and cannot tell us.\n\n:::answer Check the retrieval\nInputs water, electricity, chemicals; permeate and concentrate exit; impacts at intake, energy source, equipment and brine outfall. Cleaner power does not remove other impacts.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Life-cycle impact pathway\n\nIntake may entrain organisms; pretreatment uses filters and chemicals; pressure-driven RO produces permeate and concentrated brine. A simplified salt balance relates feed and concentrate if product salt is negligible. Energy depends on salinity, recovery, membrane condition, pressure, intake, post-treatment and energy recovery. Fossil generation adds greenhouse gas and local air pollution; machinery and construction cause noise. Thermal plants use heat and electricity, so electrical-only comparisons are misleading.\n\n### Brine and aquifers\n\nDense brine can sink and alter near-bed salinity and oxygen conditions, affecting benthic organisms; chemicals and temperature may add stress. Outfalls and diffusers increase dilution; monitor salinity/temperature and ecological indicators. Resource recovery may reduce waste but requires a market and energy; zero-liquid-discharge can be costly. Groundwater overpumping lowers freshwater head, allowing saline intrusion from coasts or deeper formations. Managed abstraction/recharge may slow intrusion; contamination and slow recovery remain concerns.\n\n### Gulf and Hong Kong\n\nDesalination supports arid Gulf cities including the UAE, with historical thermal plants and newer membrane technology. The energy system determines emissions, and the enclosed Gulf is sensitive to cumulative discharges. IEA reports seawater RO electricity about 2.5–6 kWh/m³ including desalination and related processes; cite range rather than assign a UAE plant value. WSD TKO first-stage design capacity 135,000 m³/day illustrates diversification, not actual output or measured energy intensity. Energy recovery and cleaner generation reduce impacts but do not eliminate intake and brine effects.\n\n### Water, sanitation and development\n\nUnsafe water and inadequate sanitation increase exposure to faecal pathogens and diarrhoeal disease; safe sanitation prevents contamination along pathways. Illness, time collecting water and unreliable service affect attendance, care work and income. Treatment infrastructure alone does not ensure affordability, reliability or culturally acceptable access. SDG 6 considers quality, quantity, sanitation and participation. Do not equate clear water with safe water.\n\n### Neskantaga First Nation, Canada\n\nA 2024 joint statement from Indigenous Services Canada and Neskantaga leadership marked 29 years under a drinking-water advisory and described CAD 29.4 million in investments in plant retrofits. Use dated evidence—not an assertion about current status—and acknowledge the community's leadership, rights and lived experience. Canada's 2022 internal renewable resource figure (73,170 m³/person/year) highlights national abundance versus local service inequality. The advisory duration is evidence for a named marginalised community; it is not a count of households affected or a measured disease prevalence. Consultation, training, maintenance, funding and safe monitoring matter.\n\n### Compare Uganda or Jordan\n\nWHO/UNICEF JMP 2022 estimates for Uganda safely managed drinking water: rural 9%, urban 45%; aggregate gap does not describe every household or an identifiable urban neighbourhood. UNICEF Jordan documents intermittent piping despite high connection rates. Compare rural/urban and Indigenous inequality mechanisms without treating groups as homogeneous. Seek local voices and verify service definitions.\n\n### HL lens synthesis\n\nLaw: water rights, pollution standards and meaningful participation; economics: lifecycle energy, tariffs, externalities and affordability; ethics: who receives reliable supply, who bears brine impacts and who participates in decisions? Compare risk mitigation and distributive outcomes, not merely total litres produced.\n\n### Seawater reverse osmosis electricity and capacity — bounded estimate\n\nIEA reports a typical range of 2.5–6 kWh/m³ for seawater RO including desalination and related steps. These are general technology estimates, not measured TKO or UAE plant data. At WSD TKO design capacity 135,000 m³/day, calculate illustrative energy requirements if operating at full capacity and within this range.\n\n| IEA scenario | Electricity (kWh/m³) |\n| --- | --- |\n| Lower reported bound | 2.5 |\n| Upper reported bound | 6.0 |\n\n**Source:** International Energy Agency — Wired for water: electrification of desalination: https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination\n\n**Misconception:** A large national water resource does not mean everyone receives safe water; desalination renewables do not eliminate brine, intake, noise or distributional costs.\n\n**Check:** Why can concentrated brine harm benthic organisms?\n\n:::answer Reveal knowledge check response\nHigher salinity changes osmotic conditions; dense plume may alter near-bed habitat.\n:::\n\n\n**Check:** Why can RO electricity differ by plant?\n\n:::answer Reveal knowledge check response\nFeed salinity, recovery, membrane, pressure, energy recovery and other process boundaries differ.\n:::\n\n\n**Check:** What does a drinking-water advisory establish?\n\n:::answer Reveal knowledge check response\nA documented service safety concern at a time; it does not directly measure disease prevalence or all community members' access.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Energy bounds\n\nAt 135,000 m³/day and 2.5–6 kWh/m³, calculate daily MWh and a hypothetical emissions range at 0.4 kg CO₂e/kWh. State explicitly which assumptions are simulated.\n\n:::answer Check your reasoning\n337.5–810 MWh/day; 135–324 tonnes CO₂e/day. Full design capacity, IEA generic intensity and 0.4 factor are illustrative; not measured plant or local grid values.\n:::\n\n\n### Salt mass balance\n\nSimulated RO takes 100 m³ at 35 kg salt/m³; 45 m³ product with negligible salt. Find brine volume and concentration; explain ecological risk and one data requirement.\n\n:::answer Check your reasoning\n55 m³, salt mass≈3,500 kg, concentration≈63.6 kg/m³; near-bed plume may alter osmotic conditions. Need background salinity, discharge flow, currents and ecological tolerance.\n:::\n\n\n### Environmental justice evidence\n\nUsing 2024 Neskantaga statement and 2022 Canada renewable water data, explain why the advisory and 29.4 million CAD retrofit spending cannot be inferred from resource abundance. Compare Uganda rural 9%, urban 45% safely managed use in 2022; calculate gap.\n\n:::answer Check your reasoning\nInfrastructure, maintenance, governance and historical inequality determine safe service; spending is input not proof of outcomes; 36 pp gap, different scale and indicator, no claim of causal equivalence.\n:::\n\n\n### Mitigation decision\n\nCompare clean electricity, energy recovery, intake design, diffuser, reduced chemical dosing, demand management and better distribution. Rank three for coastal city; explain residual impact and equity safeguard.\n\n:::answer Check your reasoning\nConditional e.g. conserve and repair first, recovery/clean energy reduce emissions, diffuser/ecological monitoring reduce local plume; cannot eliminate all effects; lifeline supply and stakeholder participation.\n:::\n\n\n### Synoptic debate\n\nA water authority claims that expanding RO alone achieves SDG 6. Use environmental law, economics and ethics to rebut or qualify. Include one quantitative fact and a judgement with monitoring indicators.\n\n:::answer Check your reasoning\nRO expands dependable supply but not assured access/sanitation; brine standards, energy/external costs and tariffs, Indigenous/community rights; monitor affordability, reliability, quality, emissions and ecosystems. Conditional portfolio.\n:::\n\n\n**Support:** Multiply volume by energy intensity and convert kWh to MWh by dividing by 1,000. Separate evidence of inequality from explanation.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Evaluate marginal cost and marginal ecological harm of additional water relative to reducing leakage; identify sensitivity to power mix and recovery ratio.\n\n### CER paragraph practice\n\nEvaluate whether renewable-powered desalination can resolve water insecurity sustainably.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Renewable energy makes desalination completely sustainable.\n\nIdentify two problems. Use quantitative evidence, explain residual impacts and inequitable access, conclude conditionally.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: clean electricity lowers operational emissions but is insufficient alone. Evidence: IEA RO range 2.5–6 kWh/m³; Neskantaga's advisory lasted 29 years by 2024 despite Canada's high renewable resources. Reasoning: brine/intake persist and safe access needs reliable affordable treatment/distribution and sanitation. Link: integrate low-impact production, conservation, service investment and justice safeguards.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nIdentify one environmental cost and one social barrier that remain even if a desalination plant uses renewable electricity.\n\n:::answer Check exit ticket\nBrine plume/intake/noise remain; affordability, network reliability or sanitation may still limit access.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nWhy can concentrated brine harm benthic organisms? [2]\n\n:::answer Check response\nHigher salinity changes osmotic conditions; dense plume may alter near-bed habitat.\n:::\n\n\nWhy can RO electricity differ by plant? [2]\n\n:::answer Check response\nFeed salinity, recovery, membrane, pressure, energy recovery and other process boundaries differ.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n337.5 and 810 MWh/day (2 each with working); general technology range and capacity are not measured throughput/energy; need actual grid and process impact data (2).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nIndicative: UAE or Hong Kong energy, brine and mitigation; residual externalities and lifecycle costs; safe service/access and affordability/justice; named Neskantaga counterexample if relevant; reasoned conditional judgement. Best fit.\n:::\n",
+    "further": "### TOK\n\nWhose evidence should define acceptable risk and equitable water access?\n\n### CAS\n\nPrepare a respectful, source-based SDG6 advocacy display, foregrounding community agency.\n\nContinue revision: use the publisher resources and comparative evidence.\n\n### Cumulative Topic 4.2 formative assessment\n\nUse the printable assessment in the resource panel. Complete independently, then check using the teacher-led review.\n\n1. Source A (Richardson et al. 2023): blue boundary 10.2%, estimate 18.2%; green boundary 11.1%, estimate 15.8%. Calculate blue exceedance in percentage points and as a percentage of boundary. [3]\n\n2. Explain one reason the global boundary cannot determine a river's local extraction cap. [2]\n\n3. Source B (WFN historical estimates): cotton China 6,000 L/kg; India 22,500 L/kg. Calculate difference for a 250 g shirt and explain one limitation in inferring ecological impact. [3]\n\n4. Source C (WDI 2022): Jordan 61 and Canada 73,170 m³/person/year internal renewable freshwater. Explain why this evidence is insufficient to compare safe drinking-water access, referring to the Neskantaga 2024 statement. [4]\n\n5. Distinguish blue-water consumption from blue-water withdrawal. [2]\n\n6. Explain one limitation of citizen-science nitrate monitoring and a practical improvement. [2]\n\n7. Explain how managed aquifer recharge may address water stress and one environmental constraint. [4]\n\n8a. Outline two strategies for reducing the environmental impacts of freshwater production. [4]\n\n8b. Explain how water stress can arise from socioeconomic differences and transboundary disputes, referring to named examples. [7]\n\n8c. Evaluate the extent to which industrial freshwater supply and cooperative water governance can deliver environmentally sustainable and equitable water access. Use named examples and the HL lenses. [9]"
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "HL",
+      "command": "Calculate and evaluate",
+      "marks": 6,
+      "prompt": "Using the IEA range and WSD design capacity estimate upper and lower daily electricity needs. Evaluate one limitation of using these results to estimate environmental impact."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate the environmental and social costs of industrial freshwater production in a named society, integrating at least two HL lenses."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/assets/d6a7d5ab86129709c99946bb.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/assets/728c02bd7412386d93a21be5.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/assets/28fafda384151f7fc0eb341b.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cumulative-assessment",
+      "title": "Cumulative Assessment · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/assets/5628113ed4e566a3a68d63d4.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/assets/89b949013bd0cf4b877d6e99.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/assets/1bbce8555239ccc6d8755bf6.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/assets/a0c7fd3109084fe3d6480f4f.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/assets/7a98f5238f819ff64f992671.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "WSD — Tseung Kwan O desalination plant design capacity",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/en/core-businesses/major-infrastructure-projects/tko-desalination-plant/index.html",
+      "section": "further",
+      "source": "WSD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Canada — Neskantaga First Nation joint statement, 2024",
+      "type": "reading",
+      "url": "https://www.canada.ca/en/indigenous-services-canada/news/2024/02/neskantaga-first-nation-and-canada-continue-to-make-progress-resolving-canadas-longest-drinking-water-advisory.html",
+      "section": "further",
+      "source": "Canada",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "UNEP — sustainable desalination and brine webinar",
+      "type": "reading",
+      "url": "https://wedocs.unep.org/items/e8f54ab5-447b-4615-aadc-e43c46e74985",
+      "section": "further",
+      "source": "UNEP",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-3",
+      "title": "WHO/UNICEF JMP household data",
+      "type": "reading",
+      "url": "https://washdata.org/data/household",
+      "section": "further",
+      "source": "WHO/UNICEF JMP household data",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-4",
+      "title": "UN — Sustainable Development Goal 6",
+      "type": "reading",
+      "url": "https://sdgs.un.org/goals/goal6",
+      "section": "further",
+      "source": "UN",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-5",
+      "title": "Global News — Neskantaga 29-year advisory, dated report",
+      "type": "reading",
+      "url": "https://globalnews.ca/video/10776616/health-matters-first-nations-community-has-been-under-boil-water-advisory-for-29-years/",
+      "section": "further",
+      "source": "Global News",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "National Library of Medicine: Desalination and trade-offs",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=ETPJ8B1gpO0",
+      "section": "starter",
+      "source": "National Library of Medicine",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — IEA seawater RO electricity range (kWh/m³)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/chart.png",
+      "section": "acquire",
+      "source": "International Energy Agency · Wired for water: electrification of desalination",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "IEA seawater RO electricity range (kWh/m³); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Who bears the environmental and social costs of freshwater production?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "International Energy Agency — original data",
+      "type": "reading",
+      "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination",
+      "section": "further",
+      "source": "International Energy Agency",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "community-video",
+      "title": "CBC News: Neskantaga First Nation drinking-water advisory (2020)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=tt1a4by_vqw",
+      "section": "further",
+      "source": "CBC News: The National",
+      "licence": "External publisher video; historical context",
+      "approved": true
+    },
+    {
+      "id": "doc-case-study-data",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1XtNlz5qt-C7S0dZP-4qBN7eaeRAAn4gkoo6qyvcdwC8",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-cer-writing",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1WbV16BupwAhNPax515XLGpC9B6XuDxEk9B7yloZg1jQ",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-classroom-activities",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1u8gVqzBOmGVeMUtOdY-YVIcKDlrv33c7Q80xJIrY2Fk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-cumulative-assessment",
+      "title": "Cumulative Assessment · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1we66a3_JJFPJz_7-98IQ8-JV5QtAj8AHVGIlhuBOoHo",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exam-practice",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1bZCqPDvp4vt04udqkAFLNm-TLHB7EH87y0gEPPSZhxE",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exit-ticket",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1CpSGkYqDMl7EiFPUw5G8Svj7SGAlE86N6EmXbkrIVMM",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-revision-summary",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1d5Jo26r787k-EEl2FpZ7_3FAcWpp41tUbydo2_vKDqQ",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-student-notes",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1L_OMCjJNIdn3Ki9qyckaCJFn-8qhcaZIc4D6xORRExI",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "dataset-csv",
+      "title": "Download attributed source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-production-equity/data.csv",
+      "section": "further",
+      "source": "International Energy Agency",
+      "licence": "Source data attributed",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

@@ -1,0 +1,327 @@
+{
+  "schema": 1,
+  "id": "hl-water-footprints-citizen-science",
+  "subject": "ess",
+  "title": "4.2.11–4.2.12 — Can water footprints and citizen science improve water security?",
+  "level": "HL",
+  "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.11–4.2.12",
+  "sections": {
+    "background": "**Learning objective:** Evaluate footprint accounting and citizen-generated evidence for water decisions, including validity, uncertainty and equity.\n\n**HL syllabus:** 4.2.11–4.2.12 (first assessment 2026).\n\n**Key concepts:** Measurement, systems, sustainability, trade, evidence; HL.b economics and HL.c ethics\n\n**Inquiry questions:**\n- How can a consumer's water use occur overseas?\n- Does the same footprint impose equal ecological cost everywhere?\n- When is volunteer monitoring sufficiently reliable for a management decision?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Virtual water | Water used along a product's supply chain, effectively embodied in traded goods. |\n| Water footprint | Indicator of consumptive water use and pollution appropriation over a defined process or supply-chain boundary. |\n| Green footprint | Rainwater consumed by production, generally through crop evapotranspiration. |\n| Blue footprint | Surface/groundwater consumed, not simply all withdrawals. |\n| Grey footprint | Theoretical dilution volume required to meet a specified water-quality standard. |\n| Citizen science | Public participation in scientific data gathering or analysis using shared methods. |\n| Precision | Closeness of repeated readings. |\n| Validity | Whether a method measures the intended quantity. |\n| Sampling bias | Systematic distortion from non-representative site/time selection. |",
+    "starter": "## Engage — retrieve and predict\n\nTrace a cotton shirt from rainfall/irrigation through crop, processing, transport and purchase. Label direct/indirect and blue/green/grey.\n\nWatch the introductory video. Identify one place where consumption and water use are separated. For the kit demonstration list three procedural controls and one potential measurement error.\n\n:::answer Check the retrieval\nRainfall/soil ET green; irrigation consumed blue; pollution dilution-equivalent grey; washing at home direct. Define system boundary before summing.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Follow the supply chain\n\nDirect water includes water used in a home or factory; indirect water supports raw materials, processing and energy. A product footprint can include multiple countries. Importing cotton or food shifts water demands to producer basins; this may reduce pressure at home but externalise environmental cost. Avoid double-counting intermediate goods when summing consumption.\n\n### Three footprint components\n\nGreen water is rain-derived soil moisture consumed; blue is consumed surface/groundwater, lost through evaporation, incorporation or transfer out of a defined basin/time boundary. Withdrawal can be larger because return flows re-enter the basin. Grey footprint estimates dilution needed: pollutant load / (maximum accepted concentration − natural background concentration). Units are m³/time if load is mass/time and concentrations mass/m³. It is not actual water withdrawn, nor a treatment recommendation. If multiple pollutants are evaluated, the limiting pollutant methodology matters.\n\n### Cotton and geographic context\n\nHistorical Water Footprint Network estimates compare cotton fabric made from different producer origins. Crop yield, climate, irrigation efficiency, rainfall, pollution standards and accounting conventions affect L/kg. A large green footprint in a humid place can have lower scarcity impact than a smaller blue footprint in a depleted basin; green water can still compete with ecosystems. Aral Sea cotton irrigation illustrates local blue-water harm. Avoid treating national historical averages as current factory-specific measures.\n\n### Citizen science and data quality\n\nEarthwatch FreshWater Watch trains volunteers to use a shared protocol and upload observations; frequent sampling can reveal patterns official stations miss. Volunteers may preferentially sample accessible sites or weekends, color strips have limited resolution, turbidity varies with storms and light, contamination may distort tests. Replication, blanks, calibration, paired samples and documented metadata improve confidence. Open data allow scrutiny; protect sensitive ecological/site or personal details. Volunteers support but do not replace certified treatment compliance testing.\n\n### Field investigation\n\nUse only safe teacher-approved access points; no entry into waterways, ingestion or sampling during flooding. Sample from bank with supervised equipment or use teacher-collected samples. Record site code, date/time, recent rain, temperature, turbidity and nitrate/phosphate test ranges using a standard kit. Use duplicates and a known standard if available, note detection limits and unit convention (nitrate-N versus nitrate ion). Collect upstream/downstream at similar times; avoid attributing causation without discharge/land use data. Compare with Hong Kong EPD monitoring.\n\n### Ethics and economics\n\nFootprint labels can guide purchasing, but oversimplified labels can penalise producers unfairly if local scarcity is ignored. Open monitoring creates collective knowledge; unequal digital access and site safety can bias participation. Decision-makers should triangulate volunteer results with accredited monitoring and local communities.\n\n### Historical estimated cotton-fabric water footprints by producer origin\n\nWater Footprint Network product gallery, based on Mekonnen and Hoekstra's 1996–2005 modelling, gives estimates in litres per kilogram of cotton fabric. These values include green, blue and grey components and are historical model outputs, not measured current withdrawals or comparable environmental impact scores.\n\n| Producer origin | Total (L/kg) |\n| --- | --- |\n| China | 6000 |\n| USA | 8100 |\n| India | 22500 |\n| Pakistan | 9600 |\n| Uzbekistan | 9200 |\n| Global average | 10000 |\n\n**Source:** Water Footprint Network product gallery — cotton — 1996–2005 modelling: https://tools.waterfootprint.org/product-gallery/details.php?product=16\n\n**Misconception:** Grey water footprint is a calculated pollution assimilation indicator, not the volume of polluted water. Clear-looking water is not necessarily safe drinking water.\n\n**Check:** How do blue water withdrawal and consumption differ?\n\n:::answer Reveal knowledge check response\nWithdrawn water may return; consumed water is not available in the defined place/time owing to evaporation, incorporation or transfer.\n:::\n\n\n**Check:** What must a citizen-science dataset record?\n\n:::answer Reveal knowledge check response\nStandard protocol, date/time, site, units, observations, method/detection limits and quality flags.\n:::\n\n\n**Check:** Why not rank cotton sustainability using total L/kg alone?\n\n:::answer Reveal knowledge check response\nScarcity, component mix, season, pollution impacts, yield and model uncertainty differ.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Calculate footprint and compare\n\nEstimate footprint of a 250 g shirt from India and China. Calculate difference and ratio; state why the larger number may not mean greater local ecological harm.\n\n:::answer Check your reasoning\n5,625 L and 1,500 L; difference 4,125 L; ratio 3.75. Component mix, local scarcity/pollution, season and model uncertainty matter.\n:::\n\n\n### Grey water model\n\nSimulated farm discharges 20 kg nitrate-N/day; standard 10 mg/L nitrate-N, background 2 mg/L. Convert 8 mg/L to kg/m³ then compute theoretical grey footprint. Discuss one limitation.\n\n:::answer Check your reasoning\n8 mg/L=0.008 kg/m³; 20/0.008=2,500 m³/day dilution-equivalent. It is not actual water; ignores variable flow, pollutant mix, effects and legal context.\n:::\n\n\n### Citizen-science reliability\n\nSimulated volunteers report upstream nitrate-N (mg/L): 0.5, 0.5, 1.0; downstream 2.0, 3.0, 3.0. Calculate mean and range at each; identify sampling limitation and redesign. Do not treat as actual HK data.\n\n:::answer Check your reasoning\nUpstream mean 0.67, range 0.5; downstream mean 2.67, range 1.0. Coarse test categories mean exact estimates uncertain; repeat across dates, paired sample/time, stream flow, kit standard and accredited lab.\n:::\n\n\n### Design an IA-style inquiry\n\nPropose a question relating stream nitrate and land use. Specify independent variable/proxy, dependent variable with units, controls, replication, site selection, safe procedure and ethical/open data management. Draw recording table.\n\n:::answer Check your reasoning\nE.g. compare upstream/downstream matched reaches, nitrate-N mg/L, paired visits and recent rainfall, duplicates/calibration, site code, no unsafe access. Association does not prove land-use effect; additional sources needed.\n:::\n\n\n### Decision memo\n\nRetailer can source cotton at two origins. Choose evidence required beyond total footprint; give priority decision and counterargument. Explain trade-offs for producers, consumers and basins.\n\n:::answer Check your reasoning\nRequest blue/green/grey breakdown, season/basin scarcity, audit and farmer livelihoods; lower total alone insufficient. Prefer verified lower scarcity-impact sourcing with transition support; conditional conclusion.\n:::\n\n\n**Support:** Multiply litres per kg by mass in kg. Use a separate column for units and uncertainty; use a fixed site-record template.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Design a scarcity-weighted comparison and explain why it requires independently sourced temporal and geographic data.\n\n### CER paragraph practice\n\nEvaluate whether a lower cotton water footprint necessarily indicates more sustainable production.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Indian cotton is three times worse than Chinese cotton because the footprint is larger.\n\nIdentify two problems. Quantify with units, distinguish ecological impact from historical estimates and identify a context-dependent criterion.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: total footprint is informative but insufficient. Evidence: historical estimates 6,000 L/kg China versus 22,500 India. Reasoning: totals combine rainwater, consumed rivers/aquifers and hypothetical pollution dilution; ecological harm depends on local scarcity and ecosystem needs. Link: verify basin-specific blue and grey impacts before labeling one source sustainable.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nGive one limitation of volunteer nitrate data and one practical improvement; explain why a water footprint is not a direct measure of ecosystem damage.\n\n:::answer Check exit ticket\nE.g. biased accessible sites; stratified safe sampling and standard calibration. Footprints do not account fully for local scarcity and ecosystem vulnerability.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nHow do blue water withdrawal and consumption differ? [2]\n\n:::answer Check response\nWithdrawn water may return; consumed water is not available in the defined place/time owing to evaporation, incorporation or transfer.\n:::\n\n\nWhat must a citizen-science dataset record? [2]\n\n:::answer Check response\nStandard protocol, date/time, site, units, observations, method/detection limits and quality flags.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\nPakistan 7,680 L (1); India 18,000 L (1); difference 10,320 L or ratio 2.34 (2); component/scarcity/context explanation (2).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nIndicative: supply-chain transparency and location-specific accounting, historical model assumptions, Earthwatch spatial coverage and sampling bias, accredited cross-checking; producer equity, policy design, supported judgement. Best fit markbands.\n:::\n",
+    "further": "### TOK\n\nHow do measurement conventions influence which environmental problems become visible?\n\n### CAS\n\nDesign a safe school citizen-science plan using existing published water-quality data or supervised sampling.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "HL",
+      "command": "Calculate and analyse",
+      "marks": 6,
+      "prompt": "Use the cotton data to calculate the total footprint for 0.8 kg of fabric sourced from Pakistan and India; compare and explain one limitation in drawing environmental conclusions."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate the extent to which product water footprints and citizen science can improve freshwater management in a named context."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/assets/c337f16efff02fd41a6eadcd.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/assets/17d2bb46613953251e585dcf.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/assets/9ab85dca8bcdc00c2da179ee.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/assets/8d2ca39cfd51989f06cdefba.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/assets/5bba56ee327e3a0264d08446.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/assets/f3097fdc48fc7c6dbfdf0f2c.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/assets/40d081f7cacf50c2548da1a8.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "Earthwatch Europe — Evenlode catchment 2024 monitoring report",
+      "type": "reading",
+      "url": "https://earthwatch.org.uk/wp-content/uploads/2025/06/Water-Quality-in-the-Evenlode-Catchment-2024.pdf",
+      "section": "further",
+      "source": "Earthwatch Europe",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "PBS — virtual water documentary extract",
+      "type": "reading",
+      "url": "https://www.pbs.org/video/virtual-water-egcydx/",
+      "section": "further",
+      "source": "PBS",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "Hong Kong EPD river water quality",
+      "type": "reading",
+      "url": "https://www.epd.gov.hk/epd/english/environmentinhk/water/river_water_quality/rwq.html",
+      "section": "further",
+      "source": "Hong Kong EPD river water quality",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "PBS: H2O — Virtual Water",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=4HC6bibnw6o",
+      "section": "starter",
+      "source": "PBS",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Earthwatch Europe: FreshWater Watch sampling kit, Maynooth researcher",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=0yhpyHFkGkk",
+      "section": "further",
+      "source": "Earthwatch Europe",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Estimated cotton fabric footprint (L/kg; historical)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/chart.png",
+      "section": "acquire",
+      "source": "Water Footprint Network product gallery — cotton · 1996–2005 modelling",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Estimated cotton fabric footprint (L/kg; historical); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Can water footprints and citizen science improve water security?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Water Footprint Network product gallery — cotton — original data",
+      "type": "reading",
+      "url": "https://tools.waterfootprint.org/product-gallery/details.php?product=16",
+      "section": "further",
+      "source": "Water Footprint Network product gallery — cotton",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "doc-case-study-data",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1LuuJw1lOleEvzPiefb_-mXJCyjqJC68L6yT4hpDRf-s",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-cer-writing",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1MHGkgNcHMdA-TyMLakBgzDnBLpjbobWp4_pEG5DrJoY",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-classroom-activities",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/11_TpyqsRGGc3Fqhb1ytplqQMRo0oZAc081Jzb1k2if4",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exam-practice",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1bY1XtvOE9a9lDe__fvKCcH5PY0s5H7afNyX5mhCrdfw",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exit-ticket",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1e-E2sP2mR9_P8ACo91ZS3e8QWkHjelnvwrctlns_AMI",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-revision-summary",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1MNlvTLJh-QQhW2lqFLszeoTBMiSC9jjLP4KGRoILgf8",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-student-notes",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1srszaMrNXb0HFQH-lPYOOGBabQV8JwiJBMz2576jnfc",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "dataset-csv",
+      "title": "Download attributed source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-footprints-citizen-science/data.csv",
+      "section": "further",
+      "source": "Water Footprint Network product gallery — cotton",
+      "licence": "Source data attributed",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

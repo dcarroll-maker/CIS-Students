@@ -1,0 +1,337 @@
+{
+  "schema": 1,
+  "id": "hl-freshwater-boundary-governance",
+  "subject": "ess",
+  "title": "4.2.9–4.2.10 — Are humans exceeding the planet's freshwater limits?",
+  "level": "HL",
+  "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.9–4.2.10",
+  "sections": {
+    "background": "**Learning objective:** Evaluate freshwater change as an Earth-system risk and the effectiveness of governance at contrasting scales.\n\n**HL syllabus:** 4.2.9–4.2.10 (first assessment 2026).\n\n**Key concepts:** Systems, resilience, thresholds, sustainability, governance; HL.a law, HL.b economics, HL.c ethics\n\n**Inquiry questions:**\n- Why can both floods and drought signal freshwater boundary transgression?\n- How do abstraction and land-use change alter green and blue water?\n- Who should regulate shared water and allocate losses in drought?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Blue water | Surface water and groundwater in rivers, lakes and aquifers. |\n| Green water | Precipitation held as soil moisture available to vegetation and evapotranspiration. |\n| Planetary boundary | Science-informed guardrail beyond which Earth-system risk increases, not a prediction of instantaneous collapse. |\n| Environmental flow | Flow quantity, timing and quality required to sustain freshwater ecosystems and dependent people. |\n| Abstraction | Removal of water from a natural store or flow. |\n| Groundwater recharge | Infiltration that reaches the saturated aquifer. |\n| Common-pool resource | Resource from which exclusion is costly and one user's consumption can reduce others' access. |\n| Governance | Institutions, rules, monitoring and accountability shaping decisions. |",
+    "starter": "## Engage — retrieve and predict\n\nDraw a water budget for a catchment. Where are blue water, green water and transfers? Predict two effects of replacing a forest with irrigated crops.\n\nWatch the introductory video. Identify one pressure and one response in UNEP's introduction. For the scientific explanation, distinguish streamflow from soil moisture and note why both high and low departures matter.\n\n:::answer Check the retrieval\nBlue: river/aquifer; green: soil moisture. Potentially greater runoff after compaction and altered ET, with increased irrigation withdrawals; effect depends on crops and soils.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Prerequisite and competing measures\n\nRecall the hydrological cycle, water budget and scarcity from SL 4.1–4.2. Earlier planetary-boundary work used aggregate consumptive blue-water use in cubic kilometres per year. The 2023 freshwater-change framework instead distinguishes altered streamflow (blue) and root-zone soil moisture (green), including unusually wet as well as dry conditions. It estimates the share of global land area with departures beyond pre-industrial variability. The metric is not a percentage of Earth's water that has disappeared, and its global threshold is not a local extraction limit.\n\n### The coupled system\n\nRainfall partitions into interception, infiltration, runoff and evapotranspiration. Forest clearance changes interception and transpiration, while compaction reduces infiltration and can intensify runoff; irrigation raises local soil moisture but redirects blue water from rivers or aquifers. Groundwater extraction beyond recharge lowers hydraulic head, which may reduce baseflow, dry connected wetlands and enable saline intrusion. Where sediment compacts, lost storage capacity may not recover even if groundwater levels rise.\n\n### Thresholds and feedback\n\nLower lake levels concentrate dissolved salts; higher salinity changes biological communities and may collapse fisheries. Desiccated lake beds expose sediment transported by wind; degraded livelihoods may encourage further intensive extraction. Soil-moisture deficits can reduce evapotranspiration, raising sensible heating and amplifying drought in some settings. These are context-dependent reinforcing mechanisms, not universal inevitable tipping points. Rewetting may reverse some effects but not extinctions or irreversible compaction.\n\n### Aral Sea: a closed basin\n\nNASA Landsat images show major contraction between 1973 and 2000 after irrigation diversions from the Amu Darya and Syr Darya. Reduced inflow with evaporation continuing shrank the endorheic lake, concentrated salts and harmed fisheries. Compare recovery of parts of the northern lake with persistent southern loss; the same basin illustrates how management and location shape recovery. Use the original NASA images and record date/scale before drawing conclusions.\n\n### Governance at scales\n\nLocal drought restrictions (Cape Town's 2018 50 L/person/day target) and pressure reduction can reduce withdrawals quickly. Metering, enforceable abstraction licences, seasonal environmental-flow requirements and aquifer monitoring can constrain aggregate use. Prices may discourage discretionary consumption but without lifeline provision burden households with little discretionary use. Collective action includes participation, sanctions and dispute mechanisms. International agreements should specify data sharing, drought response, equitable allocation and environmental protection.\n\n### Hong Kong and the Rhine\n\nHong Kong's Dongjiang agreement and water transfer reduce local drought exposure, but upstream water quality and regional demand remain shared risks. The International Commission for the Protection of the Rhine illustrates basin-wide cooperation on pollution and flood risk among several jurisdictions. Agreement effectiveness depends on monitoring, enforceability and adaptation; no single global regulator can allocate all rivers.\n\n### HL lens synthesis\n\nLaw: compare enforceability of local rules with international agreements. Economics: scarcity pricing and external costs of extraction; who funds monitoring? Ethics: minimum access and future generations versus present production. A defensible recommendation specifies which indicator, which scale, who monitors, and how burdens are shared.\n\n### Freshwater change boundaries in the 2023 assessment\n\nRichardson et al. (2023), Table 1, report boundary and assessed values for global land area with unusually altered hydrological conditions. These are percentage-area indicators, not litres withdrawn. Compare the difference in percentage points and proportional overshoot; do not infer a single date of collapse.\n\n| Indicator | Boundary (%) | 2023 assessment (%) |\n| --- | --- | --- |\n| Blue water | 10.2 | 18.2 |\n| Green water | 11.1 | 15.8 |\n\n**Source:** Richardson et al., Science Advances 9, eadh2458 — 2023; Table 1: https://doi.org/10.1126/sciadv.adh2458\n\n**Misconception:** Freshwater change is not simply the sum of water used; the 2023 metric measures departures in blue and green water. Crossing a boundary increases risk rather than proving immediate collapse.\n\n**Check:** What is green water?\n\n:::answer Reveal knowledge check response\nWater held in soil for vegetation and evapotranspiration.\n:::\n\n\n**Check:** Why can groundwater depletion reduce river flow?\n\n:::answer Reveal knowledge check response\nReduced hydraulic head can reduce discharge from aquifers to streams.\n:::\n\n\n**Check:** Why may a global boundary not determine a local permit?\n\n:::answer Reveal knowledge check response\nSeasonal hydrology, recharge, ecosystem needs and existing pressures vary by basin.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Quantify the boundary\n\nCalculate the percentage-point and proportional exceedance for both indicators. Which is further beyond its boundary by each measure? Explain what a proportional overshoot does not show.\n\n:::answer Check your reasoning\nBlue: 8.0 pp, 8/10.2 ×100=78.4%; green: 4.7 pp, 4.7/11.1 ×100=42.3%. Blue on both measures. Not a forecast of tipping time or regional risk.\n:::\n\n\n### Satellite evidence inquiry\n\nOpen NASA Landsat sequence. Compare 1973 and 2000 shoreline extent, identify the two rivers on the publisher material, annotate a sketch. Separate visible evidence from inferred process and identify a limitation of comparing images.\n\n:::answer Check your reasoning\nVisible contracted shoreline and exposed lakebed; irrigation diversion reduces inflow while ET persists. Season, image date, spectral bands, scale and cloud differ; satellite area alone cannot yield volume or salinity.\n:::\n\n\n### Aquifer model\n\nSimulated catchment recharge=70 million m³/year, environmental baseflow requirement=20, pumping=65. Calculate annual storage change if all other fluxes are balanced. Add seasonal drought reducing recharge by 15%. Diagram feedback to wetland biodiversity.\n\n:::answer Check your reasoning\n70−20−65=−15 million m³/year; 59.5−20−65=−25.5. Lower head reduces baseflow, dries wetland; impact not automatically reversible.\n:::\n\n\n### Governance negotiation\n\nCape Town household, irrigator, wetland manager and municipality each propose a drought rule. Agree a minimum allocation, monitoring trigger, temporary restriction and appeal. Compare with shared-basin agreement and explain enforcement.\n\n:::answer Check your reasoning\nE.g. protect essential household access and environmental flows, restrict nonessential uses, meter abstraction, publish reservoir trigger/appeal. International coordination requires consent, data sharing and dispute processes; no one answer.\n:::\n\n\n### Evaluate counterargument\n\nClaim: global boundary breach justifies identical extraction caps everywhere. Refute or qualify with one local case and one scientific metric.\n\n:::answer Check your reasoning\nGlobal indicator masks seasonal/basin variability; local caps based on recharge, environmental flows and needs. Aral illustrates harm but not identical limits; monitor and adapt.\n:::\n\n\n**Support:** Use percentage-point subtraction then divide the difference by boundary for proportional exceedance. Label stores, flows and signs.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Distinguish a global risk guardrail from a demonstrated regional tipping point and evaluate uncertainty in setting permits.\n\n### CER paragraph practice\n\nEvaluate the usefulness of freshwater boundary indicators for regional governance.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: The boundary is exceeded, so all countries should stop using water.\n\nIdentify two problems. Specify the indicator, contrast global and local scales, use a named case and qualify a policy recommendation.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Global freshwater indicators justify urgent action but cannot specify local caps. Evidence: reported blue-water area exceeds its boundary by 8 pp; Aral Sea contraction follows major irrigation diversions. Reasoning: global departures reveal systemic risk, while extraction limits must reflect local recharge and flow. Qualification: transparent basin monitoring and equitable restrictions turn the global warning into enforceable policy.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain why green-water change can accompany blue-water depletion and propose a governance response.\n\n:::answer Check exit ticket\nIrrigation redirects rivers/aquifers to soil moisture; higher local green water may coincide with reduced blue storage. Use locally monitored abstraction and environmental-flow requirements, with equity safeguards.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nWhat is green water? [2]\n\n:::answer Check response\nWater held in soil for vegetation and evapotranspiration.\n:::\n\n\nWhy can groundwater depletion reduce river flow? [2]\n\n:::answer Check response\nReduced hydraulic head can reduce discharge from aquifers to streams.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n78.4% (2); green 42.3% or 4.7 pp vs 8.0 pp (2); regional seasonal/recharge/flow context plus consequence for policy (2).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nIndicative: local restrictions and monitoring in Cape Town; regional Dongjiang/Rhine institutional cooperation; equity and environmental-flow trade-offs; costs, compliance and differing interests. Best responses weigh efficacy by timescale and make a qualified judgement. Use best-fit 1–3 / 4–6 / 7–9 guidance.\n:::\n",
+    "further": "### TOK\n\nHow do scientists convert continuous uncertainty into a boundary used for policy?\n\n### CAS\n\nCompare published catchment conservation measures and propose a school water stewardship action.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "HL",
+      "command": "Calculate and evaluate",
+      "marks": 6,
+      "prompt": "Using the table, calculate the relative exceedance of the blue-water boundary. Compare green water and evaluate one limitation of using global percentage-area values to set local abstraction policy."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate the role of local water-use regulation and international cooperation in reducing risks from freshwater change. Refer to a named example and at least two HL lenses."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/assets/7e602951d84f4c1e4f6fd520.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/assets/8813f3861aea2a180de97c2a.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/assets/dce43abb39328d733eda521e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/assets/c35241bc331e608cbed1fca2.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/assets/89381b7e18d30da3a7d64024.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/assets/022d5940979b523c60874743.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/assets/02e712fb9e8ba00b0b177fff.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "NASA Landsat — Aral Sea imagery 1973–2000",
+      "type": "reading",
+      "url": "https://science.nasa.gov/earth/earth-observatory/the-shrinking-aral-sea-1396/",
+      "section": "further",
+      "source": "NASA Landsat",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Cape Town — 2018 drought target and measures",
+      "type": "reading",
+      "url": "https://www.capetown.gov.za/media-and-news/day-zero-projection-moves-out-due-to-declining-agricultural-usage/",
+      "section": "further",
+      "source": "Cape Town",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "WSD — Dongjiang agreements and water conservation mechanism",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/en/core-businesses/water-resources/dongjiang-water/index.html",
+      "section": "further",
+      "source": "WSD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-3",
+      "title": "International Commission for the Protection of the Rhine",
+      "type": "reading",
+      "url": "https://www.iksr.org/en/",
+      "section": "further",
+      "source": "International Commission for the Protection of the Rhine",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "UN Environment Programme: Water and the triple planetary crisis",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=KV418mKncAg",
+      "section": "starter",
+      "source": "UN Environment Programme",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Planetary Boundaries Science / PIK researcher: Saving the Water Cycle",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=gIIXiGvhBmM",
+      "section": "further",
+      "source": "Planetary Boundaries Science / PIK researcher",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Freshwater change: boundary and assessed values (%)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/chart.png",
+      "section": "acquire",
+      "source": "Richardson et al., Science Advances 9, eadh2458 · 2023; Table 1",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Freshwater change: boundary and assessed values (%); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Are humans exceeding the planet's freshwater limits?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Richardson et al., Science Advances 9, eadh2458 — original data",
+      "type": "reading",
+      "url": "https://doi.org/10.1126/sciadv.adh2458",
+      "section": "further",
+      "source": "Richardson et al., Science Advances 9, eadh2458",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "doc-case-study-data",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1TnPo-9FGGlSzX3o6M0BwR6MROaXPZCgDZ_dGXDUw86k",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-cer-writing",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1oTgLXPfMHPpU5jY2HRGeJoNiHZRyN0vughiChKWRaIU",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-classroom-activities",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1KJitCabFyC8mY3e8N9vvh-y9cVPVG40z_fdW7OznW7Y",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exam-practice",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1KaB-t0NF-kz1C33oB7C3Zbznad9uhyOFjiLns_J0LoQ",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exit-ticket",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1UMoKPi-eo-MxIUPWHqGL4sgycKy6fa84Qpsrl8pmOqs",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-revision-summary",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1wYoodPCQ9zL4LjaeEkx3RwrpfX2CyvvCq0RvbNNobco",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-student-notes",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1g6ke0mTGdjsKKLywCL-SX0Rb8GBz7NZTbRwbTPbes50",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "dataset-csv",
+      "title": "Download attributed source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-freshwater-boundary-governance/data.csv",
+      "section": "further",
+      "source": "Richardson et al., Science Advances 9, eadh2458",
+      "licence": "Source data attributed",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

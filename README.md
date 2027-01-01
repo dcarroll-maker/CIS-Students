@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.15.0 — ESS HL water access and security
+
+Five published HL lessons covering 4.2.9–4.2.19, illustrated data investigations, CER and Paper 1/2 practice, cumulative formative assessment and expanded glossary, case and video indexes. [Release notes](ESS_HL_WATER_SECURITY_V5150_CHANGELOG.md).
+
 ## V5.11.0 — expanded examination writing centre
 
 Five paper-first guides, eight reusable CER workshop modes, an essay studio, data and evidence practice, model writing and command terms. 812 consolidated exercises and 67 focused practice sets. [Release notes](EXAM_WRITING_V5110_CHANGELOG.md).

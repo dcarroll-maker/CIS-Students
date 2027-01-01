@@ -1,0 +1,347 @@
+{
+  "schema": 1,
+  "id": "hl-transboundary-industrial-water",
+  "subject": "ess",
+  "title": "4.2.16–4.2.17 — Can technology and cooperation resolve water conflicts?",
+  "level": "HL",
+  "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.16–4.2.17",
+  "sections": {
+    "background": "**Learning objective:** Evaluate basin governance and industrial water strategies through historical context, scientific mechanisms and evidence-based trade-offs.\n\n**HL syllabus:** 4.2.16–4.2.17 (first assessment 2026).\n\n**Key concepts:** Systems, cooperation, power, sustainability; HL.a law, HL.b economics, HL.c ethics\n\n**Inquiry questions:**\n- How can a non-consumptive dam still alter downstream security?\n- Which industrial interventions move water and which increase usable supply?\n- How should competing basin users share cost and drought risk?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Transboundary basin | Drainage basin crossing jurisdictional borders. |\n| Riparian state | Jurisdiction sharing a watercourse. |\n| Inter-basin transfer | Movement of water from one drainage basin to another. |\n| Barrage | Barrier across a channel or estuary used to control flow or retain water. |\n| Aquifer storage and recovery (ASR) | Injection or recharge of water into an aquifer for later recovery. |\n| Managed aquifer recharge (MAR) | Purposeful augmentation of groundwater recharge, including infiltration systems. |\n| Cloud seeding | Attempt to modify suitable cloud microphysics to enhance precipitation. |\n| Environmental flow | Flow regime necessary to sustain aquatic ecosystems and livelihoods. |",
+    "starter": "## Engage — retrieve and predict\n\nSketch Blue Nile from Ethiopia to Khartoum and main Nile through Egypt to Mediterranean; add White Nile joining at Khartoum. Label upstream/downstream and draw direction. Explain flow timing conflict.\n\nWatch the introductory video. Identify two stakeholder interests in the historical DW report; distinguish filling from long-term operation. In PUB's video trace three functions and explain why it is not simply a dam.\n\n:::answer Check the retrieval\nEthiopia upstream Blue Nile; Sudan at confluence; Egypt downstream. Storage timing, drought release and sediment alter supplies; hydroelectricity is not necessarily consumptive except evaporation etc.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Shared basin and historical politics\n\nThe Blue Nile originates in Ethiopia and joins the White Nile at Khartoum, Sudan; the main Nile then flows into Egypt. Egypt and Sudan's historic allocations, upstream development ambitions and the timing of GERD storage/release create competing expectations. The 2015 Declaration of Principles provides a framework for cooperation, not an automatic resolution of all operational disputes. Ethiopia seeks hydropower and development; downstream states seek predictable flow and drought protection. Hydropower largely passes water, but filling, evaporation and operation alter timing and risks. Avoid presenting one government claim as settled hydrology.\n\n### Mekong and cooperation\n\nUpstream and tributary dams can alter sediment, fish migration and seasonal pulses important to fisheries and floodplains. Trade-offs include renewable electricity, revenues and regional electricity demand versus downstream livelihoods. Mekong River Commission provides information and consultation among member countries; upstream non-member participation and enforcement limits matter. Use basin institutions and stakeholder evidence rather than universal conclusions.\n\n### Dams, transfers and barrages\n\nDams retain wet-season water and release it during dry periods but change flow, sediment and habitat; reservoir evaporation reduces yield. Pipelines, canals and tankers move water, not create it; pumping elevation, leaks, source-basin rights and energy determine economic and ecological costs. Tankers are useful emergency supplies but expensive at scale. Singapore's Marina Barrage controls sea exchange, stores freshwater and manages floods using gates/pumps; salinity and catchment pollution require management.\n\n### Atmospheric and small-scale techniques\n\nCloud seeding requires suitable clouds and relies on microphysical processes; effectiveness is weather-dependent and uncertain, not a means of making rain from clear skies. Solar distillation evaporates and condenses water using sunlight, often low output per area. Dew harvesting condenses atmospheric moisture on surfaces cooled below dew point; yield depends on humidity, temperature, area and energy. These may suit small or remote needs, not necessarily city-scale demand.\n\n### Treatment and desalination\n\nTreatment removes contaminants using physical, biological and chemical barriers tailored to source and intended use; it increases usable water without creating freshwater molecules. Reverse osmosis separates salts with applied pressure and membranes; intake, pretreatment, energy and brine management matter. Evaluate life-cycle cost, source quality, reliable output and emissions, not nameplate capacity alone.\n\n### Aquifer storage and recharge\n\nRecharge basins infiltrate suitable source water through soil; ASR often uses wells to inject and later recover treated water. Aquifers store water with less surface evaporation; geology, source quality, groundwater chemistry, clogging, recovery efficiency and monitoring constrain performance. Managed recharge does not create water and could mobilise contaminants; use hydrogeological assessment and appropriate treatment. Compare with surface reservoirs.\n\n### Hong Kong and Singapore\n\nWSD reports Dongjiang supply capacity increased from 68 million m³/year in the 1960s to 820 million in 2024. This is capacity, not observed annual use. Agreements specify a ceiling and adjusted payment linked to actual use. Singapore's Marina Barrage catchment is 10,000 ha; multifunctional design creates water supply, flood relief and recreation. Neither technology removes dependence on institutions, catchment quality or energy.\n\n### Decision criteria\n\nLaw: data sharing, equitable/reasonable use and dispute resolution; economics: capital, operating cost, reliability and externalities; ethics: ecosystem flows, consent and displacement. Evaluate portfolios rather than assume a single technology suits every basin.\n\n### Hong Kong Dongjiang supply capacity, WSD historical comparison\n\nWSD Annual Report 2024/25, p.47, records annual supply capacity at 68 million m³ in the 1960s and 820 million m³ in 2024. Figures are capacity, not actual annual deliveries. Compare growth and discuss local dependence on a shared regional resource.\n\n| Period | Capacity (million m³/year) |\n| --- | --- |\n| 1960s | 68 |\n| 2024 | 820 |\n\n**Source:** Hong Kong WSD Annual Report 2024/25 — p.47, historical and 2024 capacity: https://www.wsd.gov.hk/filemanager/common/annual_report/2024_25/assets/pdf/WSD_AR24-25.pdf\n\n**Misconception:** Hydropower is not identical to irrigation consumption: storage operations may affect timing and evaporation even where most water passes downstream. Cloud seeding needs suitable meteorological conditions.\n\n**Check:** What is the key difference between a transfer and treatment?\n\n:::answer Reveal knowledge check response\nA transfer moves water geographically; treatment makes water usable for a purpose.\n:::\n\n\n**Check:** Why is ASR site-dependent?\n\n:::answer Reveal knowledge check response\nAquifer permeability, capacity, chemistry, source-water quality and recoverability vary.\n:::\n\n\n**Check:** Why can cooperation fail despite agreement?\n\n:::answer Reveal knowledge check response\nDiffering interests, uncertain flows, weak monitoring/enforcement and contested allocation.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Capacity interpretation\n\nCalculate the absolute and percentage increase in Hong Kong Dongjiang capacity and the multiple. Explain why a capacity ceiling does not equal delivery.\n\n:::answer Check your reasoning\n752 million m³/year, 752/68×100=1106%, ~12.1-fold. Actual supply responds to demand, rainfall, storage, operations and agreement.\n:::\n\n\n### Technology matrix\n\nCompare dams, transfers/tankers, barrages, cloud seeding, seawater RO, solar distillation, dew harvesting, treatment, ASR and managed recharge. Record mechanism, context, energy, ecosystem impact and limitation for each.\n\n:::answer Check your reasoning\nUse notes: storage vs transfer vs treatment; weather-dependent cloud/dew; low area productivity distillation; RO energy/brine; ASR geology and contamination; conditional/ranked by context.\n:::\n\n\n### Barrage water budget\n\nSimulated urban catchment area=10,000 ha (PUB's real area), annual rainfall=2 m, effective collection fraction 0.35. Estimate theoretical gross annual capture. Why is it not PUB measured yield?\n\n:::answer Check your reasoning\n10,000×10,000 m²×2×0.35=70 million m³/year. Illustrative rainfall and fraction; losses, storage, timing, water quality and flood operating rules vary.\n:::\n\n\n### ASR model and trade-off\n\nSimulated aquifer injection 12 million m³, recovered 9 million m³, pumping energy 0.4 kWh/m³ injected and 0.3 kWh/m³ recovered. Compute recovery efficiency and energy per m³ recovered; note risks.\n\n:::answer Check your reasoning\n75%; 4.8+2.7=7.5 GWh; 7.5/9=0.833 kWh/m³ recovered. Illustrative not universal; pretreatment, geology, mixing, clogging and monitoring excluded.\n:::\n\n\n### Basin negotiation and secondary research\n\nRepresent Ethiopia, Sudan, Egypt and ecosystem/livelihood interests. Agree a seasonal release rule, drought trigger, shared measurements, dispute process and benefit-sharing. Use named source and note what remains disputed; then compare feasibility with Hong Kong agreement.\n\n:::answer Check your reasoning\nConditional release tied to observed inflow/storage, transparent gauges, flexible drought rules and ecological minimum; hydropower benefits/risks shared. Not a real treaty; evaluate consent, enforcement and historic claims.\n:::\n\n\n**Support:** Distinguish storage from flow, transfer from production, and observed data from simulated design. Use scale and direction arrows.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Design robust choice if recharge and future inflow are uncertain; include sensitivity to drought and distributional costs.\n\n### CER paragraph practice\n\nEvaluate the case for linking major industrial water projects to adaptive basin agreements.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Building dams solves water stress because dams create water.\n\nIdentify two problems. Explain storage and timing, weigh downstream impacts and propose a conditional governance mechanism.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: adaptive governance is necessary when supply infrastructure crosses jurisdictions. Evidence: Dongjiang capacity rose from 68 to 820 million m³/year; GERD changes release timing while producing hydropower. Reasoning: infrastructure can enhance supply or energy but shared drought and operational risks persist. Link: transparent seasonal triggers and equitable benefits are more robust than fixed infrastructure alone.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain one technological and one institutional factor that determine the sustainability of a shared river supply.\n\n:::answer Check exit ticket\nE.g. treatment/flow regulation reduces quality or timing risk; an enforceable agreement with monitoring coordinates drought allocation and ecosystem flows.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nWhat is the key difference between a transfer and treatment? [2]\n\n:::answer Check response\nA transfer moves water geographically; treatment makes water usable for a purpose.\n:::\n\n\nWhy is ASR site-dependent? [2]\n\n:::answer Check response\nAquifer permeability, capacity, chemistry, source-water quality and recoverability vary.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n(820−68)/68×100≈1106% (2); two developed reasons, e.g. source drought/water quality; institutional dependence, energy or regional competition (2 each).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nIndicative: GERD timing, benefits/risks and cooperative monitoring; Dongjiang transfer and Marina storage/ASR contrasted, costs and ecological impacts; legal/economic/ethical lenses; contextual judgement. Best fit.\n:::\n",
+    "further": "### TOK\n\nHow do historical treaties and competing knowledge claims affect what counts as a fair allocation?\n\n### CAS\n\nDesign a short evidence-based public consultation simulation on regional water infrastructure.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "HL",
+      "command": "Calculate and evaluate",
+      "marks": 6,
+      "prompt": "Calculate the proportional increase in Dongjiang capacity from the 1960s to 2024. Explain two reasons why a larger transfer capacity may not ensure long-term water security."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate industrial strategies and transboundary cooperation as responses to water stress. Refer to a named basin and compare two technological approaches."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/assets/c5f60fed8d024e5ade8fb525.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/assets/7cfe1c0b3f51ab00b61e42cf.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/assets/1db3f887d7d02a02c3da91b6.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/assets/18af73a0f95e006448838772.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/assets/922d53d3c22f098d0a945248.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/assets/4394802fb4496a4f1098315d.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/assets/2946a425588964463bfb2a7e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "WSD — Dongjiang agreements",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/en/core-businesses/water-resources/dongjiang-water/index.html",
+      "section": "further",
+      "source": "WSD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "PUB — Marina Barrage",
+      "type": "reading",
+      "url": "https://www.pub.gov.sg/Public/Places-of-Interest/Marina-Barrage",
+      "section": "further",
+      "source": "PUB",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "Mekong River Commission",
+      "type": "reading",
+      "url": "https://www.mrcmekong.org/",
+      "section": "further",
+      "source": "Mekong River Commission",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-3",
+      "title": "BBC Africa — GERD interview and context",
+      "type": "reading",
+      "url": "https://www.youtube.com/watch?v=rO3PUGzcYSw",
+      "section": "further",
+      "source": "BBC Africa",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-4",
+      "title": "USGS — artificial recharge and groundwater",
+      "type": "reading",
+      "url": "https://www.usgs.gov/special-topics/water-science-school/science/artificial-recharge-groundwater",
+      "section": "further",
+      "source": "USGS",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "DW News: Ethiopia starts filling disputed Nile dam (2020 historical context)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=yYaYCklXCIk",
+      "section": "starter",
+      "source": "DW News",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Singapore PUB: Building a Barrage, Creating an Icon",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=6HrDA6yzZAU",
+      "section": "further",
+      "source": "Singapore PUB",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Dongjiang supply capacity (million m³/year)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/chart.png",
+      "section": "acquire",
+      "source": "Hong Kong WSD Annual Report 2024/25 · p.47, historical and 2024 capacity",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Dongjiang supply capacity (million m³/year); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Can technology and cooperation resolve water conflicts?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Hong Kong WSD Annual Report 2024/25 — original data",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/filemanager/common/annual_report/2024_25/assets/pdf/WSD_AR24-25.pdf",
+      "section": "further",
+      "source": "Hong Kong WSD Annual Report 2024/25",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "doc-case-study-data",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1pMKDG4r6hubAYFesMZTdfb-iYbW2LKF_zv6czDm2Wvs",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-cer-writing",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1uw-A3o4sLYfqxOpjQTLnUX3j9kKO687HIWnTdlSaN1I",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-classroom-activities",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Et0FA_wsxDWOfHweUXpxSSxNPLjjDWr_gDiVeFbqj6Q",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exam-practice",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1_HdbppxywGW3uKMK1egA0F7B4zFKJppQCgU-iGC2o5c",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exit-ticket",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/11wBMTfCRBXDYho3j6anUDjcZth34GQETphMRTaiBaNg",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-revision-summary",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/13xZUO-aghz5ZljY5nBDoeTKyzimyOwULi54x-ohsukk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-student-notes",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Llf6SBTA0TVbVIZadnnmhMbosUc0u2WUKYcSGbZeZ90",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "dataset-csv",
+      "title": "Download attributed source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-transboundary-industrial-water/data.csv",
+      "section": "further",
+      "source": "Hong Kong WSD Annual Report 2024/25",
+      "licence": "Source data attributed",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

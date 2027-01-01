@@ -7,7 +7,7 @@
   },
   "essGuide": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf",
   "geographyMap": "geo-syllabus-map.json",
-  "scope": "Geography: all 174 statements in the CIS syllabus map, which uses school identifiers. ESS: all 481 numbered understandings from the public 2026 assessment guide, including HL lenses. ESS labels are original short learning cues, not reproduced syllabus text. Short explainers are point-linked; extended videos may be reused across a related concept group and provide context rather than exhaustive coverage. Runtimes appear only when supplied in retrieved metadata. Links are actual indexed video watch URLs; playback, regional availability and every transcript are not independently certified. Source-quality audit: source categories identify publisher type, not IB endorsement. New selections are researched through published titles, publisher names and descriptions; some cover only a component of a multi-part understanding. Prior clips remain available as additional viewing. Second catalogue review: title, publisher and syllabus mapping; not full playback. Longer contextual videos may be related rather than exhaustive. Third review: rechecked remaining unconfirmed primary publisher names by exact watch ID and prioritized point-specific technical lessons and factual documentaries. Metadata screening only; not a transcript/playback audit. Fourth review: primary-pair metadata audit, targeted replacements, supplemental case evidence and viewing focus; no claim of full playback or transcript verification. Fifth review: targeted ecology, evolution, climate and ENSO metadata corrections; past choices retained as supplementary viewing. V5.9.0: 11 previously indexed supplementary choices promoted after targeted publisher/title relevance review; no new runtime verification.",
+  "scope": "Geography: all 174 statements in the CIS syllabus map, which uses school identifiers. ESS: all 481 numbered understandings from the public 2026 assessment guide, including HL lenses. ESS labels are original short learning cues, not reproduced syllabus text. Short explainers are point-linked; extended videos may be reused across a related concept group and provide context rather than exhaustive coverage. Runtimes appear only when supplied in retrieved metadata. Links are actual indexed video watch URLs; playback, regional availability and every transcript are not independently certified. Source-quality audit: source categories identify publisher type, not IB endorsement. New selections are researched through published titles, publisher names and descriptions; some cover only a component of a multi-part understanding. Prior clips remain available as additional viewing. Second catalogue review: title, publisher and syllabus mapping; not full playback. Longer contextual videos may be related rather than exhaustive. Third review: rechecked remaining unconfirmed primary publisher names by exact watch ID and prioritized point-specific technical lessons and factual documentaries. Metadata screening only; not a transcript/playback audit. Fourth review: primary-pair metadata audit, targeted replacements, supplemental case evidence and viewing focus; no claim of full playback or transcript verification. Fifth review: targeted ecology, evolution, climate and ENSO metadata corrections; past choices retained as supplementary viewing. V5.9.0: 11 previously indexed supplementary choices promoted after targeted publisher/title relevance review; no new runtime verification. V5.15.0: 11 HL water points updated with verified publisher/title metadata; existing videos retained as supplementary.",
   "videos": {
     "EHU6siauFPU": {
       "id": "EHU6siauFPU",
@@ -8521,6 +8521,78 @@
       "verification": "Original publisher indexed title and description checked 2026-12-21; runtime and playback not independently verified",
       "sourceType": "Established broadcaster",
       "thumbnailUrl": "https://i.ytimg.com/vi/ZfSHp5OEGk8/mqdefault.jpg"
+    },
+    "KV418mKncAg": {
+      "id": "KV418mKncAg",
+      "title": "Water and the triple planetary crisis",
+      "publisher": "UN Environment Programme",
+      "sourceType": "Institutional",
+      "watchUrl": "https://www.youtube.com/watch?v=KV418mKncAg",
+      "thumbnailUrl": "https://i.ytimg.com/vi/KV418mKncAg/mqdefault.jpg",
+      "verification": "Publisher/title/description verified via web result; playback and runtime not verified"
+    },
+    "0yhpyHFkGkk": {
+      "id": "0yhpyHFkGkk",
+      "title": "How to use your FreshWater Watch kit",
+      "publisher": "Earthwatch Europe",
+      "sourceType": "Institutional",
+      "watchUrl": "https://www.youtube.com/watch?v=0yhpyHFkGkk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/0yhpyHFkGkk/mqdefault.jpg",
+      "verification": "Publisher/title/description verified via web result; playback and runtime not verified"
+    },
+    "I80-UpaCsT8": {
+      "id": "I80-UpaCsT8",
+      "title": "Mapping Water Risk with Aqueduct (2013 introduction)",
+      "publisher": "World Resources Institute",
+      "sourceType": "Institutional",
+      "watchUrl": "https://www.youtube.com/watch?v=I80-UpaCsT8",
+      "thumbnailUrl": "https://i.ytimg.com/vi/I80-UpaCsT8/mqdefault.jpg",
+      "verification": "Publisher/title/description verified via web result; playback and runtime not verified"
+    },
+    "mSBfOUH4vmU": {
+      "id": "mSBfOUH4vmU",
+      "title": "Improving water supply for better livelihoods in the south of Jordan",
+      "publisher": "UNICEF",
+      "sourceType": "Institutional",
+      "watchUrl": "https://www.youtube.com/watch?v=mSBfOUH4vmU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/mSBfOUH4vmU/mqdefault.jpg",
+      "verification": "Publisher/title/description verified via web result; playback and runtime not verified"
+    },
+    "yYaYCklXCIk": {
+      "id": "yYaYCklXCIk",
+      "title": "Ethiopia starts filling disputed River Nile dam (2020)",
+      "publisher": "DW News",
+      "sourceType": "Established broadcaster",
+      "watchUrl": "https://www.youtube.com/watch?v=yYaYCklXCIk",
+      "thumbnailUrl": "https://i.ytimg.com/vi/yYaYCklXCIk/mqdefault.jpg",
+      "verification": "Publisher/title/description verified via web result; playback and runtime not verified"
+    },
+    "6HrDA6yzZAU": {
+      "id": "6HrDA6yzZAU",
+      "title": "Building a Barrage, Creating an Icon",
+      "publisher": "Singapore PUB",
+      "sourceType": "Institutional",
+      "watchUrl": "https://www.youtube.com/watch?v=6HrDA6yzZAU",
+      "thumbnailUrl": "https://i.ytimg.com/vi/6HrDA6yzZAU/mqdefault.jpg",
+      "verification": "Publisher/title/description verified via web result; playback and runtime not verified"
+    },
+    "ETPJ8B1gpO0": {
+      "id": "ETPJ8B1gpO0",
+      "title": "Desalination and trade-offs",
+      "publisher": "National Library of Medicine",
+      "sourceType": "Institutional",
+      "watchUrl": "https://www.youtube.com/watch?v=ETPJ8B1gpO0",
+      "thumbnailUrl": "https://i.ytimg.com/vi/ETPJ8B1gpO0/mqdefault.jpg",
+      "verification": "Publisher/title/description verified via web result; playback and runtime not verified"
+    },
+    "tt1a4by_vqw": {
+      "id": "tt1a4by_vqw",
+      "title": "Neskantaga First Nation fights for end to 25-year boil water advisory (2020)",
+      "publisher": "CBC News: The National",
+      "sourceType": "Established broadcaster",
+      "watchUrl": "https://www.youtube.com/watch?v=tt1a4by_vqw",
+      "thumbnailUrl": "https://i.ytimg.com/vi/tt1a4by_vqw/mqdefault.jpg",
+      "verification": "Publisher/title/description verified via web result; playback and runtime not verified"
     }
   },
   "entries": [
@@ -16464,11 +16536,14 @@
       "code": "4.2.9",
       "label": "Freshwater boundary",
       "level": "HL",
-      "short": "gIIXiGvhBmM",
-      "long": "C65iqOSCZOY",
+      "short": "KV418mKncAg",
+      "long": "gIIXiGvhBmM",
       "pairGroup": "4.2.9-12",
-      "context": "global water resource governance",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "context": "Are humans exceeding the planet's freshwater limits?",
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified",
+      "additional": [
+        "C65iqOSCZOY"
+      ]
     },
     {
       "id": "ess-4-2-10",
@@ -16478,11 +16553,14 @@
       "code": "4.2.10",
       "label": "Water governance",
       "level": "HL",
-      "short": "gIIXiGvhBmM",
-      "long": "C65iqOSCZOY",
+      "short": "KV418mKncAg",
+      "long": "gIIXiGvhBmM",
       "pairGroup": "4.2.9-12",
-      "context": "global water resource governance",
-      "reviewStatus": "Publisher requires preview; Runtime unverified"
+      "context": "Are humans exceeding the planet's freshwater limits?",
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified",
+      "additional": [
+        "C65iqOSCZOY"
+      ]
     },
     {
       "id": "ess-4-2-11",
@@ -16495,8 +16573,9 @@
       "short": "4HC6bibnw6o",
       "long": "C65iqOSCZOY",
       "pairGroup": "4.2.9-12",
-      "context": "global water resource governance",
-      "reviewStatus": "Runtime unverified"
+      "context": "Can water footprints and citizen science improve water security?",
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified",
+      "additional": []
     },
     {
       "id": "ess-4-2-12",
@@ -16506,12 +16585,13 @@
       "code": "4.2.12",
       "label": "Citizen monitoring",
       "level": "HL",
-      "short": "CQcZJ7teDUM",
+      "short": "0yhpyHFkGkk",
       "long": "wFktK7DbUJw",
       "pairGroup": "4.2.9-12",
-      "context": "global water resource governance",
-      "reviewStatus": "Runtime unverified",
+      "context": "Can water footprints and citizen science improve water security?",
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified",
       "additional": [
+        "CQcZJ7teDUM",
         "C65iqOSCZOY"
       ]
     },
@@ -16523,12 +16603,14 @@
       "code": "4.2.13",
       "label": "Stress versus scarcity",
       "level": "HL",
-      "short": "E6pjj2gVnWA",
-      "long": "VfDc7rRGkzk",
+      "short": "I80-UpaCsT8",
+      "long": "mSBfOUH4vmU",
       "pairGroup": "4.2.13-19",
-      "context": "water conflict desalination water access",
-      "reviewStatus": "Publisher requires preview; Runtime unverified",
+      "context": "Why does water stress vary between societies?",
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified",
       "additional": [
+        "E6pjj2gVnWA",
+        "VfDc7rRGkzk",
         "5WTkvkQSOn4"
       ]
     },
@@ -16540,12 +16622,14 @@
       "code": "4.2.14",
       "label": "Per capita indicator",
       "level": "HL",
-      "short": "M8Rf7l5bUwA",
-      "long": "VfDc7rRGkzk",
+      "short": "I80-UpaCsT8",
+      "long": "mSBfOUH4vmU",
       "pairGroup": "4.2.13-19",
-      "context": "water conflict desalination water access",
-      "reviewStatus": "Runtime unverified",
+      "context": "Why does water stress vary between societies?",
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified",
       "additional": [
+        "M8Rf7l5bUwA",
+        "VfDc7rRGkzk",
         "M7BbY7XaSdU",
         "5WTkvkQSOn4"
       ]
@@ -16558,12 +16642,13 @@
       "code": "4.2.15",
       "label": "Socioeconomic drivers",
       "level": "HL",
-      "short": "TsMbDRAgxH4",
+      "short": "mSBfOUH4vmU",
       "long": "VfDc7rRGkzk",
       "pairGroup": "4.2.13-19",
-      "context": "water conflict desalination water access",
-      "reviewStatus": "Runtime unverified",
+      "context": "Why does water stress vary between societies?",
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified",
       "additional": [
+        "TsMbDRAgxH4",
         "5WTkvkQSOn4"
       ]
     },
@@ -16575,15 +16660,16 @@
       "code": "4.2.16",
       "label": "Cross-border disputes",
       "level": "HL",
-      "short": "tsjH9owqHpQ",
+      "short": "yYaYCklXCIk",
       "long": "lzTf0pCQHlo",
       "pairGroup": "4.2.13-19",
-      "context": "water conflict desalination water access",
+      "context": "Can technology and cooperation resolve water conflicts?",
       "additional": [
+        "tsjH9owqHpQ",
         "-h44vQiddcc",
         "5WTkvkQSOn4"
       ],
-      "reviewStatus": "Runtime unverified"
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified"
     },
     {
       "id": "ess-4-2-17",
@@ -16593,12 +16679,13 @@
       "code": "4.2.17",
       "label": "Industrial responses",
       "level": "HL",
-      "short": "M8Rf7l5bUwA",
+      "short": "6HrDA6yzZAU",
       "long": "VfDc7rRGkzk",
       "pairGroup": "4.2.13-19",
-      "context": "water conflict desalination water access",
-      "reviewStatus": "Runtime unverified",
+      "context": "Can technology and cooperation resolve water conflicts?",
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified",
       "additional": [
+        "M8Rf7l5bUwA",
         "eA49LHx3VJc",
         "5WTkvkQSOn4"
       ]
@@ -16611,12 +16698,13 @@
       "code": "4.2.18",
       "label": "Production impacts",
       "level": "HL",
-      "short": "M8Rf7l5bUwA",
+      "short": "ETPJ8B1gpO0",
       "long": "VfDc7rRGkzk",
       "pairGroup": "4.2.13-19",
-      "context": "water conflict desalination water access",
-      "reviewStatus": "Runtime unverified",
+      "context": "Who bears the environmental and social costs of freshwater production?",
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified",
       "additional": [
+        "M8Rf7l5bUwA",
         "SQ-l0ZJa9Mg",
         "5WTkvkQSOn4"
       ]
@@ -16629,15 +16717,16 @@
       "code": "4.2.19",
       "label": "Water and health",
       "level": "HL",
-      "short": "lrg4kjEKk7A",
+      "short": "tt1a4by_vqw",
       "long": "z9g4wFmW4FY",
       "pairGroup": "4.2.13-19",
-      "context": "water conflict desalination water access",
+      "context": "Who bears the environmental and social costs of freshwater production?",
       "additional": [
+        "lrg4kjEKk7A",
         "-KxhPpt7Axw",
         "5WTkvkQSOn4"
       ],
-      "reviewStatus": "Runtime unverified"
+      "reviewStatus": "V5.15.0 targeted metadata review; runtime and playback unverified"
     },
     {
       "id": "ess-4-3-1",

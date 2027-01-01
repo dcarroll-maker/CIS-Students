@@ -514,6 +514,21 @@
       "e-7-3",
       "e-eth-1",
       "e-law-1"
+    ],
+    "hl-freshwater-boundary-2023": [
+      "e-4-2"
+    ],
+    "hl-cotton-footprints": [
+      "e-4-2"
+    ],
+    "hl-water-stress-wdi": [
+      "e-4-2"
+    ],
+    "hl-dongjiang-capacity": [
+      "e-4-2"
+    ],
+    "hl-neskantaga-water-equity": [
+      "e-4-2"
     ]
   },
   "essApplications": {
@@ -1256,6 +1271,91 @@
       "topics": [
         "g-risk",
         "g-res"
+      ]
+    },
+    {
+      "id": "hl-freshwater-boundary-2023",
+      "title": "Freshwater planetary boundary assessment (2023)",
+      "place": "Global",
+      "date": "2023; Table 1",
+      "kind": "HL water evidence",
+      "evidence": "Richardson et al. report 18.2% blue-water and 15.8% green-water area indicators, above 10.2% and 11.1% boundaries.",
+      "reasoning": "Global area metric signals risk; local allocation needs basin observations.",
+      "stakeholders": "Water users, regulators, affected communities and ecosystems",
+      "management": "Claim: global boundary breach justifies identical extraction caps everywhere. Refute or qualify with one local case and one scientific metric.",
+      "limit": "Does not predict date of collapse or local extraction cap.",
+      "source": "https://doi.org/10.1126/sciadv.adh2458",
+      "task": "Evaluate the role of local water-use regulation and international cooperation in reducing risks from freshwater change. Refer to a named example and at least two HL lenses.",
+      "topics": [
+        "g-a"
+      ]
+    },
+    {
+      "id": "hl-cotton-footprints",
+      "title": "Cotton fabric water-footprint comparison",
+      "place": "China, India, USA, Pakistan, Uzbekistan",
+      "date": "1996–2005 modelling",
+      "kind": "HL water evidence",
+      "evidence": "Historical WFN estimates 6,000 L/kg China versus 22,500 L/kg India.",
+      "reasoning": "Supply chains externalise water use; impact depends on blue/green/grey components and local context.",
+      "stakeholders": "Water users, regulators, affected communities and ecosystems",
+      "management": "Retailer can source cotton at two origins. Choose evidence required beyond total footprint; give priority decision and counterargument. Explain trade-offs for producers, consumers and basins.",
+      "limit": "Historical modeled averages, not current factory measurements.",
+      "source": "https://tools.waterfootprint.org/product-gallery/details.php?product=16",
+      "task": "Evaluate the extent to which product water footprints and citizen science can improve freshwater management in a named context.",
+      "topics": [
+        "g-a"
+      ]
+    },
+    {
+      "id": "hl-water-stress-wdi",
+      "title": "Renewable internal water and accessibility",
+      "place": "Jordan, India, Ghana, Canada",
+      "date": "2022, rounded",
+      "kind": "HL water evidence",
+      "evidence": "2022 WDI values 61, 1,014, 914 and 73,170 m³/person/year respectively.",
+      "reasoning": "Aggregate resource availability differs from safe reliable service and regional demand.",
+      "stakeholders": "Water users, regulators, affected communities and ecosystems",
+      "management": "For Jordan, choose two policies: leakage reduction, desalination, groundwater controls, tariff reform or reuse. Explain effect on different indicators, unintended consequence and equity safeguard.",
+      "limit": "Excludes transboundary inflows and masks seasonal and distributional variation.",
+      "source": "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+      "task": "Discuss why different socioeconomic and physical contexts result in contrasting water stress, referring to two named societies and considering environmental justice.",
+      "topics": [
+        "g-a"
+      ]
+    },
+    {
+      "id": "hl-dongjiang-capacity",
+      "title": "Dongjiang transfer and shared water governance",
+      "place": "Hong Kong and Guangdong",
+      "date": "p.47, historical and 2024 capacity",
+      "kind": "HL water evidence",
+      "evidence": "WSD reports growth in supply capacity from 68 million m³/year in 1960s to 820 million in 2024.",
+      "reasoning": "Transfer and agreements improve security but depend on regional demand, quality and drought.",
+      "stakeholders": "Water users, regulators, affected communities and ecosystems",
+      "management": "Represent Ethiopia, Sudan, Egypt and ecosystem/livelihood interests. Agree a seasonal release rule, drought trigger, shared measurements, dispute process and benefit-sharing. Use named source and note what remains disputed; then compare feasibility with Hong Kong agreement.",
+      "limit": "Capacity is not measured delivery.",
+      "source": "https://www.wsd.gov.hk/filemanager/common/annual_report/2024_25/assets/pdf/WSD_AR24-25.pdf",
+      "task": "Evaluate industrial strategies and transboundary cooperation as responses to water stress. Refer to a named basin and compare two technological approaches.",
+      "topics": [
+        "g-a"
+      ]
+    },
+    {
+      "id": "hl-neskantaga-water-equity",
+      "title": "Neskantaga First Nation and drinking-water equity",
+      "place": "Ontario, Canada",
+      "date": "Wired for water: electrification of desalination",
+      "kind": "HL water evidence",
+      "evidence": "2024 joint statement marked 29 years under a drinking-water advisory and CAD 29.4 million in retrofit investments.",
+      "reasoning": "National abundance does not ensure safe service; governance, treatment, maintenance and rights matter.",
+      "stakeholders": "Water users, regulators, affected communities and ecosystems",
+      "management": "A water authority claims that expanding RO alone achieves SDG 6. Use environmental law, economics and ethics to rebut or qualify. Include one quantitative fact and a judgement with monitoring indicators.",
+      "limit": "Dated statement, not current advisory status or health outcome count.",
+      "source": "https://www.canada.ca/en/indigenous-services-canada/news/2024/02/neskantaga-first-nation-and-canada-continue-to-make-progress-resolving-canadas-longest-drinking-water-advisory.html",
+      "task": "Evaluate the environmental and social costs of industrial freshwater production in a named society, integrating at least two HL lenses.",
+      "topics": [
+        "g-a"
       ]
     }
   ],
@@ -3736,6 +3836,96 @@
       "question": "Evaluate whether reshoring and network diversification improve resilience.",
       "limit": "The OECD study assesses supply resilience; it does not directly measure crowdsourcing or predict individual firm choices.",
       "checked": "2026-12-21"
+    },
+    {
+      "id": "enquiry-hl-freshwater-boundary-2023",
+      "title": "Freshwater change boundaries in the 2023 assessment",
+      "publisher": "Richardson et al., Science Advances 9, eadh2458",
+      "kind": "Source-linked quantitative investigation",
+      "url": "https://doi.org/10.1126/sciadv.adh2458",
+      "statements": [],
+      "strands": [
+        "e-4-2"
+      ],
+      "cases": [
+        "hl-freshwater-boundary-2023"
+      ],
+      "activity": "Calculate the percentage-point and proportional exceedance for both indicators. Which is further beyond its boundary by each measure? Explain what a proportional overshoot does not show.",
+      "question": "Using the table, calculate the relative exceedance of the blue-water boundary. Compare green water and evaluate one limitation of using global percentage-area values to set local abstraction policy.",
+      "limit": "Does not predict date of collapse or local extraction cap.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "enquiry-hl-cotton-footprints",
+      "title": "Historical estimated cotton-fabric water footprints by producer origin",
+      "publisher": "Water Footprint Network product gallery — cotton",
+      "kind": "Source-linked quantitative investigation",
+      "url": "https://tools.waterfootprint.org/product-gallery/details.php?product=16",
+      "statements": [],
+      "strands": [
+        "e-4-2"
+      ],
+      "cases": [
+        "hl-cotton-footprints"
+      ],
+      "activity": "Estimate footprint of a 250 g shirt from India and China. Calculate difference and ratio; state why the larger number may not mean greater local ecological harm.",
+      "question": "Use the cotton data to calculate the total footprint for 0.8 kg of fabric sourced from Pakistan and India; compare and explain one limitation in drawing environmental conclusions.",
+      "limit": "Historical modeled averages, not current factory measurements.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "enquiry-hl-water-stress-wdi",
+      "title": "Renewable internal freshwater resources per capita, 2022",
+      "publisher": "World Bank WDI / FAO AQUASTAT",
+      "kind": "Source-linked quantitative investigation",
+      "url": "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+      "statements": [],
+      "strands": [
+        "e-4-2"
+      ],
+      "cases": [
+        "hl-water-stress-wdi"
+      ],
+      "activity": "Calculate Jordan's internal resource as a percentage of 1,700. How many times larger is Canada's value than India's? Classify four countries using the screening threshold, then qualify.",
+      "question": "Calculate the shortfall between India's internal renewable value and 1,700; express as percentage of threshold. Compare Jordan and Canada and explain a limitation of the data.",
+      "limit": "Excludes transboundary inflows and masks seasonal and distributional variation.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "enquiry-hl-dongjiang-capacity",
+      "title": "Hong Kong Dongjiang supply capacity, WSD historical comparison",
+      "publisher": "Hong Kong WSD Annual Report 2024/25",
+      "kind": "Source-linked quantitative investigation",
+      "url": "https://www.wsd.gov.hk/filemanager/common/annual_report/2024_25/assets/pdf/WSD_AR24-25.pdf",
+      "statements": [],
+      "strands": [
+        "e-4-2"
+      ],
+      "cases": [
+        "hl-dongjiang-capacity"
+      ],
+      "activity": "Calculate the absolute and percentage increase in Hong Kong Dongjiang capacity and the multiple. Explain why a capacity ceiling does not equal delivery.",
+      "question": "Calculate the proportional increase in Dongjiang capacity from the 1960s to 2024. Explain two reasons why a larger transfer capacity may not ensure long-term water security.",
+      "limit": "Capacity is not measured delivery.",
+      "checked": "2027-01-01"
+    },
+    {
+      "id": "enquiry-hl-neskantaga-water-equity",
+      "title": "Seawater reverse osmosis electricity and capacity — bounded estimate",
+      "publisher": "International Energy Agency",
+      "kind": "Source-linked quantitative investigation",
+      "url": "https://www.iea.org/commentaries/wired-for-water-how-electrification-is-transforming-desalination",
+      "statements": [],
+      "strands": [
+        "e-4-2"
+      ],
+      "cases": [
+        "hl-neskantaga-water-equity"
+      ],
+      "activity": "At 135,000 m³/day and 2.5–6 kWh/m³, calculate daily MWh and a hypothetical emissions range at 0.4 kg CO₂e/kWh. State explicitly which assumptions are simulated.",
+      "question": "Using the IEA range and WSD design capacity estimate upper and lower daily electricity needs. Evaluate one limitation of using these results to estimate environmental impact.",
+      "limit": "Dated statement, not current advisory status or health outcome count.",
+      "checked": "2027-01-01"
     }
   ],
   "revisionJudgements": {
@@ -5344,6 +5534,115 @@
         "strand": "e-6-2",
         "level": "SL/HL",
         "application": "Compare annual mean temperatures to the 1991–2020 normal rather than interpreting two individual years as climate trends. Hong Kong is not the global mean."
+      }
+    ],
+    "hl-freshwater-boundary-2023": [
+      {
+        "id": "ess-4-2-9",
+        "code": "4.2.9",
+        "label": "Freshwater boundary",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Calculate the percentage-point and proportional exceedance for both indicators. Which is further beyond its boundary by each measure? Explain what a proportional overshoot does not show."
+      },
+      {
+        "id": "ess-4-2-10",
+        "code": "4.2.10",
+        "label": "Water governance",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Open NASA Landsat sequence. Compare 1973 and 2000 shoreline extent, identify the two rivers on the publisher material, annotate a sketch. Separate visible evidence from inferred process and identify a limitation of comparing images."
+      }
+    ],
+    "hl-cotton-footprints": [
+      {
+        "id": "ess-4-2-11",
+        "code": "4.2.11",
+        "label": "Virtual water footprint",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Estimate footprint of a 250 g shirt from India and China. Calculate difference and ratio; state why the larger number may not mean greater local ecological harm."
+      },
+      {
+        "id": "ess-4-2-12",
+        "code": "4.2.12",
+        "label": "Citizen monitoring",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Simulated farm discharges 20 kg nitrate-N/day; standard 10 mg/L nitrate-N, background 2 mg/L. Convert 8 mg/L to kg/m³ then compute theoretical grey footprint. Discuss one limitation."
+      }
+    ],
+    "hl-water-stress-wdi": [
+      {
+        "id": "ess-4-2-13",
+        "code": "4.2.13",
+        "label": "Stress versus scarcity",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Calculate Jordan's internal resource as a percentage of 1,700. How many times larger is Canada's value than India's? Classify four countries using the screening threshold, then qualify."
+      },
+      {
+        "id": "ess-4-2-14",
+        "code": "4.2.14",
+        "label": "Per capita indicator",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Use the World Bank indicator portal to obtain 2022 GDP per capita (NY.GDP.PCAP.CD) and total population (SP.POP.TOTL) for the four countries. Plot water per capita on log axis versus GDP per capita; label outliers and discuss why n=4 cannot establish causation."
+      },
+      {
+        "id": "ess-4-2-15",
+        "code": "4.2.15",
+        "label": "Socioeconomic drivers",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Explain how rising irrigation demand in a drought-prone Indian district and inadequate pipes in a growing low-income Ghanaian city could both cause stress. These are illustrative mechanisms, not claims about a specific unverified district. Identify evidence to test each."
+      }
+    ],
+    "hl-dongjiang-capacity": [
+      {
+        "id": "ess-4-2-16",
+        "code": "4.2.16",
+        "label": "Cross-border disputes",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Calculate the absolute and percentage increase in Hong Kong Dongjiang capacity and the multiple. Explain why a capacity ceiling does not equal delivery."
+      },
+      {
+        "id": "ess-4-2-17",
+        "code": "4.2.17",
+        "label": "Industrial responses",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Compare dams, transfers/tankers, barrages, cloud seeding, seawater RO, solar distillation, dew harvesting, treatment, ASR and managed recharge. Record mechanism, context, energy, ecosystem impact and limitation for each."
+      }
+    ],
+    "hl-neskantaga-water-equity": [
+      {
+        "id": "ess-4-2-18",
+        "code": "4.2.18",
+        "label": "Production impacts",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "At 135,000 m³/day and 2.5–6 kWh/m³, calculate daily MWh and a hypothetical emissions range at 0.4 kg CO₂e/kWh. State explicitly which assumptions are simulated."
+      },
+      {
+        "id": "ess-4-2-19",
+        "code": "4.2.19",
+        "label": "Water and health",
+        "topic": "e-4",
+        "strand": "e-4-2",
+        "level": "HL",
+        "application": "Simulated RO takes 100 m³ at 35 kg salt/m³; 45 m³ product with negligible salt. Find brine volume and concentration; explain ecological risk and one data requirement."
       }
     ]
   },

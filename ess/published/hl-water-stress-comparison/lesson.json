@@ -1,0 +1,357 @@
+{
+  "schema": 1,
+  "id": "hl-water-stress-comparison",
+  "subject": "ess",
+  "title": "4.2.13–4.2.15 — Why does water stress vary between societies?",
+  "level": "HL",
+  "syllabus": "Topic 4.2 – Water access, use and security | HL 4.2.13–4.2.15",
+  "sections": {
+    "background": "**Learning objective:** Analyse interacting hydrological and socioeconomic causes of water stress and evaluate contrasting indicators using quantitative evidence.\n\n**HL syllabus:** 4.2.13–4.2.15 (first assessment 2026).\n\n**Key concepts:** Systems, disparity, development, resilience; HL.b economics, HL.c ethics\n\n**Inquiry questions:**\n- Can abundant natural water coexist with severe water insecurity?\n- What does the 1,700 m³ threshold reveal and conceal?\n- How do different development pathways change withdrawals and access?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Water stress | Pressure on adequate water supply, including demand, quality, environmental flows and accessibility. |\n| Physical scarcity | Insufficient available water relative to needs. |\n| Economic scarcity | Water access constrained by infrastructure, finance or institutions. |\n| Renewable internal freshwater | River flow and groundwater recharge generated from precipitation within a country. |\n| Per-capita availability | Resource volume divided by population, typically m³/person/year. |\n| Water stress ratio | Withdrawal or demand divided by available supply under a specified indicator definition. |\n| Environmental flow | Water quantity, timing and quality required by freshwater ecosystems. |\n| Aggregate indicator | Summary statistic potentially obscuring spatial and temporal variation. |",
+    "starter": "## Engage — retrieve and predict\n\nSort annual rain, recharge, withdrawal, treatment, environmental flows and piped connection into resource, use or service indicators. Explain why one cannot substitute for another.\n\nWatch the introductory video. Identify one spatial scale at which water stress can differ. In the UNICEF case distinguish physical availability from reliable service.\n\n:::answer Check the retrieval\nRain/recharge resource; withdrawal use; treatment/connection service; environmental flow ecological constraint. Different denominators and management implications.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Indicators: definition before comparison\n\nThe ESS guide uses a conventional water-stress threshold below 1,700 m³ clean accessible water per person per year. The Falkenmark-style indicator divides annual renewable resources by population; it is a screening tool, not a direct measure of treatment, reliability or access. World Bank internal renewable freshwater excludes inflows generated outside national borders; do not treat it as identical to the syllabus definition. WRI Aqueduct baseline stress compares demand with available renewable surface and groundwater, while SDG 6.4.2 relates freshwater withdrawal to available resources after environmental-flow needs. Values differ by definition, year and model.\n\n### Physical triggers\n\nAridity limits precipitation and recharge; seasonal monsoons deliver water unevenly, and drought reduces surface inputs and aquifer replenishment. Higher temperatures can increase evapotranspiration and irrigation demand; glaciers, snowpack and changing rainfall patterns alter timing. Extreme rainfall may increase flooding without improving dependable supply if storage and soil infiltration are limited.\n\n### Socioeconomic pathways\n\nEmerging industrial economies require water for cooling, manufacturing and urban services; industrial pollution can reduce the usable fraction even in wet regions. In rapidly growing low-income communities, population and food demand can drive abstraction while treatment, pipes, electricity and maintenance lag. Water-intensive irrigated farming and subsidised pumping can create common-pool depletion. Informal settlements may pay more per litre than networked households. Avoid attributing outcomes to population alone; infrastructure, institutions and distribution matter.\n\n### Jordan and India\n\nJordan's national strategy documents extreme renewable water limitation; intermittent distribution, aquifer decline, refugee hosting, urban growth and aridity interact. UNICEF reports strong piped coverage but intermittent service, showing that connection is not the same as reliability. India has high seasonal monsoon variability and irrigation demand; groundwater pumping in some regions buffers dry periods but can deplete storage. Industrialising catchments also face effluent and competing urban demand. A national mean conceals contrasting states and seasons.\n\n### Canada and Hong Kong\n\nCanada's abundant internal renewable resources coexist with local drinking-water infrastructure inequalities in some First Nations communities. Hong Kong's compact urban geography and imported Dongjiang supplies mean local precipitation alone cannot describe supply security. Treatment, diversified infrastructure and negotiated transfers shape resilience. Compare natural resource potential, actual access and demand/supply pressure using separate indicators.\n\n### Assess evidence\n\nA scatter plot showing income and water availability cannot establish causal direction. Check common year, country definition and units; identify population denominator and outliers. Compare within-country spatial patterns using WRI Aqueduct and national evidence. A country above 1,700 m³ may still experience high stress in a sub-basin or dry month; below threshold does not prove every person lacks piped water.\n\n### Policy choices\n\nLaw and environmental flows can constrain abstraction; economics can support efficient irrigation and leakage reduction; ethics requires lifeline access and fair distribution. Compare the cost of expanding supply against conservation and pollution prevention, including rebound and distributional impacts.\n\n### Renewable internal freshwater resources per capita, 2022\n\nWorld Bank WDI ER.H2O.INTR.PC, source FAO AQUASTAT, rounded to whole m³/person/year for four countries. Internal renewable resources exclude external inflows and do not measure deliverable clean water, so applying the 1,700 screening threshold is only illustrative.\n\n| Country | Internal renewable water (m³/person/year) |\n| --- | --- |\n| Jordan | 61 |\n| India | 1014 |\n| Ghana | 914 |\n| Canada | 73170 |\n\n**Source:** World Bank WDI / FAO AQUASTAT — 2022, rounded: https://data.worldbank.org/indicator/ER.H2O.INTR.PC\n\n**Misconception:** National per-capita freshwater availability is not a measure of household tap water access, and does not prove water stress is absent or present everywhere.\n\n**Check:** What does 1,700 m³/person/year screen for?\n\n:::answer Reveal knowledge check response\nPotential water stress; it does not independently measure clean, accessible water.\n:::\n\n\n**Check:** Why can a humid region experience stress?\n\n:::answer Reveal knowledge check response\nPollution, seasonal shortage, high demand, inadequate treatment or unequal access.\n:::\n\n\n**Check:** Why is groundwater depletion distinct from annual renewable resources?\n\n:::answer Reveal knowledge check response\nIt is storage loss over time, which can occur when withdrawals exceed recharge.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Compare and quantify\n\nCalculate Jordan's internal resource as a percentage of 1,700. How many times larger is Canada's value than India's? Classify four countries using the screening threshold, then qualify.\n\n:::answer Check your reasoning\n61/1700=3.59%; 73170/1014≈72.2 times. Jordan, India, Ghana below; Canada above. Internal resource is not total clean accessible water; seasonal and local inequality matters.\n:::\n\n\n### Scatter-graph investigation\n\nUse the World Bank indicator portal to obtain 2022 GDP per capita (NY.GDP.PCAP.CD) and total population (SP.POP.TOTL) for the four countries. Plot water per capita on log axis versus GDP per capita; label outliers and discuss why n=4 cannot establish causation.\n\n:::answer Check your reasoning\nCheck year and units, label Canada high water and Jordan low water; geography, population and economics confound. Avoid interpreting correlation as causation; add countries and examine sub-basins.\n:::\n\n\n### Compare development pathways\n\nExplain how rising irrigation demand in a drought-prone Indian district and inadequate pipes in a growing low-income Ghanaian city could both cause stress. These are illustrative mechanisms, not claims about a specific unverified district. Identify evidence to test each.\n\n:::answer Check your reasoning\nIndia recharge and abstraction, crop water demand; Ghana network coverage, intermittency, treatment/water quality, costs. Collect seasonal flow, demand, service and inequality indicators; separate mechanism from observed facts.\n:::\n\n\n### Aqueduct map inquiry\n\nOpen WRI map. Compare baseline water stress with seasonal variability for Jordan, India and another basin. Record layer, year and legend. Why may national WDI values and local WRI categories differ?\n\n:::answer Check your reasoning\nWRI ratio/seasonal modelling vs annual internal resource/population; spatial units differ, national denominator masks heterogeneity. Explain an example using observed map rather than assuming a category.\n:::\n\n\n### Policy prioritisation\n\nFor Jordan, choose two policies: leakage reduction, desalination, groundwater controls, tariff reform or reuse. Explain effect on different indicators, unintended consequence and equity safeguard.\n\n:::answer Check your reasoning\nConditional e.g. leakage improves service/withdrawal efficiency; controls protect recharge but reduce farmer access unless alternatives; desalination supply and energy cost. Lifeline tariff, monitoring and phased support.\n:::\n\n\n**Support:** Use ratio = numerator/denominator and multiply by 100 for percentage; a logarithmic axis preserves ratios across large ranges.\n\n**Core:** Complete the source investigation and independent written response.\n\n**Challenge:** Compare a basin-level withdrawal ratio with national internal-resource values; specify local data and environmental-flow adjustments.\n\n### CER paragraph practice\n\nExplain why Canada can experience local water insecurity despite high renewable water per capita.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Canada has more water so everyone in Canada is water secure.\n\nIdentify two problems. Use distinct metrics, a named counterexample and precise mechanism.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: national abundance does not ensure equitable access. Evidence: 73,170 m³/person/year internally renewable water in 2022 versus Jordan's 61; Neskantaga's advisory had lasted 29 years by 2024. Reasoning: treatment, distribution, governance and maintenance determine safe reliable access at local scale. Link: use service and quality evidence alongside hydrological indicators.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nDistinguish per-capita resource availability from a demand/supply indicator and identify a local factor neither captures well.\n\n:::answer Check exit ticket\nResource/population vs withdrawal or demand/available supply; both can miss intermittent service or marginalised household access.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n### Paper 2 Section A practice (4 marks)\n\nWhat does 1,700 m³/person/year screen for? [2]\n\n:::answer Check response\nPotential water stress; it does not independently measure clean, accessible water.\n:::\n\n\nWhy can a humid region experience stress? [2]\n\n:::answer Check response\nPollution, seasonal shortage, high demand, inadequate treatment or unequal access.\n:::\n\n\n\n\n:::answer Reveal Paper 1 worked response\n686 m³/person/year (1); 40.4% (1); contrast 61 and 73,170 with units (2); internal resources exclude external flows and do not measure access/quality or timing (2).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nIndicative: Jordan aridity/groundwater and intermittent service; India uneven monsoon/irrigation/urban demand or Canada unequal infrastructure; compare processes and indicators; counterexample, equity and conditional judgement. Best fit.\n:::\n",
+    "further": "### TOK\n\nWhat assumptions are hidden in a national threshold used to categorise societies?\n\n### CAS\n\nCreate a source-based water-access indicator comparison for a school awareness display.\n\nContinue revision: use the publisher resources and comparative evidence."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "HL",
+      "command": "Calculate and compare",
+      "marks": 6,
+      "prompt": "Calculate the shortfall between India's internal renewable value and 1,700; express as percentage of threshold. Compare Jordan and Canada and explain a limitation of the data."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Discuss",
+      "marks": 9,
+      "prompt": "Discuss why different socioeconomic and physical contexts result in contrasting water stress, referring to two named societies and considering environmental justice."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/assets/ce513f4efb21fa0ae28dcd7e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/assets/c0f7debc94d727ce3c0f5d70.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/assets/96e7f43089e2382ecf4e9141.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/assets/5618f65ec0425211c7a2f16c.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/assets/97b540c127cfec91b18b9cf5.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/assets/6c58a60e88235f66eedd2213.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/assets/69887f2921908bf3738d06f2.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "aqueduct-map",
+      "title": "WRI Aqueduct Water Risk Atlas",
+      "type": "reading",
+      "url": "https://www.wri.org/data/aqueduct-water-risk-atlas",
+      "section": "acquire",
+      "source": "World Resources Institute",
+      "licence": "Publisher interactive map",
+      "approved": true
+    },
+    {
+      "id": "source-extra-0",
+      "title": "World Bank — indicator metadata",
+      "type": "reading",
+      "url": "https://databank.worldbank.org/metadataglossary/world-development-indicators/series/ER.H2O.INTR.PC",
+      "section": "further",
+      "source": "World Bank",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "UNICEF Jordan — water, sanitation and hygiene",
+      "type": "reading",
+      "url": "https://www.unicef.org/jordan/water-sanitation-and-hygiene",
+      "section": "further",
+      "source": "UNICEF Jordan",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "WRI — Aqueduct Water Risk Atlas",
+      "type": "reading",
+      "url": "https://www.wri.org/data/aqueduct-water-risk-atlas",
+      "section": "further",
+      "source": "WRI",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-3",
+      "title": "FAO — SDG 6.4.2 water stress",
+      "type": "reading",
+      "url": "https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/642-water-stress/2/en",
+      "section": "further",
+      "source": "FAO",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-4",
+      "title": "Canada — Neskantaga advisory, 2024 statement",
+      "type": "reading",
+      "url": "https://www.canada.ca/en/indigenous-services-canada/news/2024/02/neskantaga-first-nation-and-canada-continue-to-make-progress-resolving-canadas-longest-drinking-water-advisory.html",
+      "section": "further",
+      "source": "Canada",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "World Resources Institute: Mapping water risk with Aqueduct (historical introduction)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=I80-UpaCsT8",
+      "section": "starter",
+      "source": "World Resources Institute",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "UNICEF: Improving water access in southern Jordan",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=mSBfOUH4vmU",
+      "section": "further",
+      "source": "UNICEF",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Internal renewable water per capita (2022; log scale)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/chart.png",
+      "section": "acquire",
+      "source": "World Bank WDI / FAO AQUASTAT · 2022, rounded",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Internal renewable water per capita (2022; log scale); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Why does water stress vary between societies?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "World Bank WDI / FAO AQUASTAT — original data",
+      "type": "reading",
+      "url": "https://data.worldbank.org/indicator/ER.H2O.INTR.PC",
+      "section": "further",
+      "source": "World Bank WDI / FAO AQUASTAT",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=HL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "doc-case-study-data",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1kyaE42cbg9Voh2-Uuqna33yjwou-cT6HARlS6-dBxoU",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-cer-writing",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1BMgWfp2ApaBu5BY-x9QhpxoFBrzEMp28Xchf35gUypM",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-classroom-activities",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/16INQZg4PzDYhsICmqFqWpD7qU74u-cNqrfPqWbQhXEk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exam-practice",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1tPsCwcEfn4w4g-gdAgnIZBWYBJ67EU6op3PHToar0mE",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-exit-ticket",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Zgs6v_ZDPpx1KlDpU3ewcR11etxo1r0m0TbDp8GDU_k",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-revision-summary",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1fNzPr-mSpJeJDBOVGhQ4oTReHGPr1qq-wwlbOPTeSl8",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "doc-student-notes",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1FazOP5tlnBBE2fAJyjDeehShYMp513XF-JcVfnQAoFI",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "dataset-csv",
+      "title": "Download attributed source data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stress-comparison/data.csv",
+      "section": "further",
+      "source": "World Bank WDI / FAO AQUASTAT",
+      "licence": "Source data attributed",
+      "approved": true
+    }
+  ],
+  "approved": true
+}
