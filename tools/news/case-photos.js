@@ -3,6 +3,30 @@
 // Images are contextual unless their caption explicitly identifies the event.
 (function(root){
  const records={
+
+  "sl-northern-cod-landings": {
+    "caption": "Atlantic cod from the Belgian North Sea, showing the same species; not a Newfoundland stock observation.",
+    "source": "https://commons.wikimedia.org/wiki/File:Gadus_morhua_(head).jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Gadus_morhua_%28head%29.jpg/330px-Gadus_morhua_%28head%29.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Gadus_morhua_(head).jpg?width=480",
+    "credit": "Hans Hillewaert",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "© Hans Hillewaert",
+    "kind": "Photograph"
+  },
+  "sl-cabo-pulmo-biomass": {
+    "caption": "King angelfish photographed at Cabo Pulmo in December 2024; context, not a biomass measurement.",
+    "source": "https://commons.wikimedia.org/wiki/File:Pez_%C3%A1ngel_real_(Holacanthus_passer),_Cabo_Pulmo,_Baja_California,_M%C3%A9xico,_2024-12-19,_DD_25.jpg",
+    "thumbnail": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Pez_%C3%A1ngel_real_%28Holacanthus_passer%29%2C_Cabo_Pulmo%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-19%2C_DD_25.jpg/330px-Pez_%C3%A1ngel_real_%28Holacanthus_passer%29%2C_Cabo_Pulmo%2C_Baja_California%2C_M%C3%A9xico%2C_2024-12-19%2C_DD_25.jpg",
+    "fallback": "https://commons.wikimedia.org/wiki/Special:FilePath/Pez_%C3%A1ngel_real_(Holacanthus_passer),_Cabo_Pulmo,_Baja_California,_M%C3%A9xico,_2024-12-19,_DD_25.jpg?width=480",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "attribution": "Diego Delso, delso.photo, CC BY-SA",
+    "kind": "Photograph"
+  }
+,
 "sl-fao-aquatic-food-demand": {
   "caption": "Contextual fish farming cages, not worldwide production measurement.",
   "source": "https://commons.wikimedia.org/wiki/File%3AFish_farming_in_cage.jpg",
