@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T02:55:20.584577+00:00",
+  "updated": "2027-01-01T13:32:10.626111+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 19
+      "count": 18
     },
     {
       "name": "The Conversation",
@@ -18,7 +18,7 @@
       "name": "Carbon Brief",
       "feed": "https://www.carbonbrief.org/feed/",
       "ok": true,
-      "count": 6
+      "count": 7
     },
     {
       "name": "Grist",
@@ -36,7 +36,7 @@
       "name": "Al Jazeera",
       "feed": "https://www.aljazeera.com/xml/rss/all.xml",
       "ok": true,
-      "count": 2
+      "count": 1
     },
     {
       "name": "The New Humanitarian",
@@ -60,19 +60,19 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 10
+      "count": 9
     },
     {
       "name": "The Guardian",
       "feed": "https://www.theguardian.com/environment/rss",
       "ok": true,
-      "count": 11
+      "count": 12
     },
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": true,
-      "count": 6
+      "ok": false,
+      "count": 0
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,102 @@
     }
   ],
   "articles": [
+    {
+      "title": "At least 4 killed in flash flooding on Indonesia’s Sulawesi",
+      "url": "https://www.aljazeera.com/news/2027/1/1/at-least-4-killed-in-flash-flooding-on-indonesias-sulawesi?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2027-01-01T11:50:58+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Black Sea sturgeon win protection for spawning grounds in Georgia river",
+      "url": "https://news.mongabay.com/short-article/2027/01/black-sea-sturgeon-win-protection-for-spawning-grounds-in-georgia-river/",
+      "source": "Mongabay",
+      "date": "2027-01-01T11:36:03+00:00",
+      "topics": [
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "House Democrats Map Out Bipartisan Climate Agenda for 2027",
+      "url": "https://insideclimatenews.org/news/01012027/house-democrats-2027-bipartisan-climate-agenda/",
+      "source": "Inside Climate News",
+      "date": "2027-01-01T10:00:00+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "Week in wildlife: Rare white humpback whale, courting flamingos and a hungry fox",
+      "url": "https://www.theguardian.com/environment/gallery/2027/jan/01/week-in-wildlife-rare-white-humpback-whale-courting-flamingos-and-a-hungry-fox",
+      "source": "The Guardian",
+      "date": "2027-01-01T08:00:14+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Snapshots of hope: 5 wildlife sightings that researchers celebrated in 2026",
+      "url": "https://news.mongabay.com/short-article/2027/01/snapshots-of-hope-5-wildlife-sightings-that-researchers-celebrated-in-2026/",
+      "source": "Mongabay",
+      "date": "2027-01-01T07:50:59+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
+    {
+      "title": "Could we fix the climate crisis by 2050? This is what it would take",
+      "url": "https://www.theguardian.com/environment/2027/jan/01/could-we-fix-the-climate-crisis-by-2050-what-it-would-take",
+      "source": "The Guardian",
+      "date": "2027-01-01T07:00:13+00:00",
+      "topics": [
+        "g-climate",
+        "e-6"
+      ]
+    },
+    {
+      "title": "EVs cause electricity use in Great Britain to climb for third year in a row",
+      "url": "https://www.theguardian.com/business/2027/jan/01/evs-electricity-use-great-britain-ai-air-conditioning",
+      "source": "The Guardian",
+      "date": "2027-01-01T06:00:13+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "Analysis: EVs, data centres and summer heat lifts UK electricity use again in 2026",
+      "url": "https://www.carbonbrief.org/analysis-evs-data-centres-and-summer-heat-lifts-uk-electricity-use-again-in-2026",
+      "source": "Carbon Brief",
+      "date": "2027-01-01T06:00:00+00:00",
+      "topics": [
+        "g-res"
+      ]
+    },
+    {
+      "title": "‘What are we supposed to live on?’ Residents of Chilean town react to rare-earth mining plans",
+      "url": "https://news.mongabay.com/short-article/2027/01/what-are-we-supposed-to-live-on-residents-of-chilean-town-react-to-rare-earth-mining-plans/",
+      "source": "Mongabay",
+      "date": "2027-01-01T05:28:17+00:00",
+      "topics": [
+        "g-res",
+        "e-7"
+      ]
+    },
+    {
+      "title": "Study cites ‘deeply concerning’ shift from subsistence to commercial wildlife hunting in Laos",
+      "url": "https://news.mongabay.com/2027/01/study-cites-deeply-concerning-shift-from-subsistence-to-commercial-wildlife-hunting-in-laos/",
+      "source": "Mongabay",
+      "date": "2027-01-01T03:03:51+00:00",
+      "topics": [
+        "e-3"
+      ]
+    },
     {
       "title": "Indonesia’s new packaging waste rules could boost reuse, but recycling remains the priority",
       "url": "https://news.mongabay.com/2027/01/indonesias-new-packaging-waste-rules-could-boost-reuse-but-recycling-remains-the-priority/",
