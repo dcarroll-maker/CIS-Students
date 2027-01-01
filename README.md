@@ -165,3 +165,7 @@ Existing lesson and data assets are retained. The public case library includes o
 ## Exam Writing Centre V5.12.0 · 1 January 2027
 - [ESS Exam Writing Centre](tools/study/exam-writing.html?subject=ess) · [Geography Exam Writing Centre](tools/study/exam-writing.html?subject=geography)
 - [Changelog](EXAM_WRITING_V5120_CHANGELOG.md) · [Audit](EXAM_WRITING_V5120_AUDIT.md)
+
+## ESS SL water lessons V5.13.0 · 1 January 2027
+- Five new lessons cover 4.1.1–4.1.6 and 4.2.1–4.2.3. [SL lesson library](tools/lessons/?subject=ess&level=SL).
+- [Release notes and verification](ESS_SL_WATER_V5130_CHANGELOG.md).

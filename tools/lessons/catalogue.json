@@ -215,5 +215,40 @@
     "title": "Rewilding and returning biodiversity to a safe operating space",
     "level": "SL/HL",
     "syllabus": "Topic 3.3 – Conservation and regeneration | SL/HL 3.3.7–3.3.9"
+  },
+  {
+    "id": "water-stores-drivers",
+    "subject": "ess",
+    "title": "4.1.1–4.1.3 — Why is freshwater scarce on a water-rich planet?",
+    "level": "SL",
+    "syllabus": "Topic 4.1 – Water systems | SL 4.1.1–4.1.3"
+  },
+  {
+    "id": "water-flows-pathways",
+    "subject": "ess",
+    "title": "4.1.4 — Where does rainwater go? Transfers and transformations",
+    "level": "SL",
+    "syllabus": "Topic 4.1 – Water systems | SL 4.1.4"
+  },
+  {
+    "id": "human-water-cycle-impacts",
+    "subject": "ess",
+    "title": "4.1.5 — How do people alter water flows and flood risk?",
+    "level": "SL",
+    "syllabus": "Topic 4.1 – Water systems | SL 4.1.5"
+  },
+  {
+    "id": "water-budget-sustainable-yield",
+    "subject": "ess",
+    "title": "4.1.6 — How much water can a system sustainably supply?",
+    "level": "SL",
+    "syllabus": "Topic 4.1 – Water systems | SL 4.1.6"
+  },
+  {
+    "id": "water-security-equity-demand",
+    "subject": "ess",
+    "title": "4.2.1–4.2.3 — Why does access to safe water depend on more than supply?",
+    "level": "SL",
+    "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.1–4.2.3"
   }
 ]

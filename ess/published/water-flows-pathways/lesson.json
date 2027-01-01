@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "water-flows-pathways",
+  "subject": "ess",
+  "title": "4.1.4 — Where does rainwater go? Transfers and transformations",
+  "level": "SL",
+  "syllabus": "Topic 4.1 – Water systems | SL 4.1.4",
+  "sections": {
+    "background": "**Learning objective:** Construct and interpret a systems diagram of the hydrological cycle, accurately distinguishing all required transfers and transformations.\n\n**SL syllabus:** 4.1.4 (first assessment 2026).\n\n**Key concepts:** Systems, change, equilibrium\n\n**Inquiry questions:**\n- What is the difference between infiltration and percolation?\n- How do pathways connect terrestrial and atmospheric water stores?\n- What can a systems diagram tell us about the fate of a rainstorm?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Transpiration | Release of vapour from plants, mainly through stomata. |\n| Sublimation | Direct change from ice to water vapour. |\n| Advection | Horizontal transport of atmospheric moisture or cloud by wind. |\n| Infiltration | Entry of water into soil from the surface. |\n| Percolation | Downward movement of water through soil and permeable material. |\n| Surface runoff | Water flowing over the land surface. |\n| Streamflow | Flow within a river or stream channel. |\n| Groundwater flow | Movement of water through saturated pores or fractures. |",
+    "starter": "## Engage — retrieve and predict\n\nSort evaporation, condensation, advection, precipitation, freezing, melting, sublimation, infiltration, percolation, runoff, streamflow, groundwater flow and transpiration into categories. Explain why precipitation is principally transfer.\n\nWatch the introductory video. Track how rain becomes groundwater or streamflow; pause the longer video to label all 13 required flows.\n\n:::answer Check the retrieval\nTransformations: evaporation, condensation, freezing, melting, sublimation, transpiration (liquid to vapour). Transfers: advection, precipitation, infiltration, percolation, runoff, streamflow, groundwater flow.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Transfers and transformations\n\nTransfers move water without requiring a change of state: advection, infiltration, percolation, surface runoff, streamflow and groundwater flow. Transformations change phase: evaporation and transpiration transfer water to vapour; condensation creates liquid droplets; freezing forms ice, melting returns liquid, and sublimation changes ice directly to vapour. Precipitation is a transfer from atmosphere to surface, in liquid or solid form; phase changes can occur during its formation.\n\n### Land pathways\n\nRain first may be intercepted by vegetation. Some evaporates or is held temporarily. Water reaching the ground may infiltrate; percolation can recharge groundwater; surface runoff reaches channels if rainfall exceeds infiltration/storage or soil is already saturated. Groundwater can sustain river baseflow after rain. Surface runoff and streamflow are not interchangeable.\n\n### Building the required systems diagram\n\nDraw separate atmosphere, vegetation, snow/ice, soil, groundwater, stream/lake and ocean stores. Label arrows with process names and show direction. Draw freezing/melting or sublimation at the appropriate state transitions. Use distinct arrow styles for transfers and transformations, with a legend. The diagram need not be to scale, and arrow width is not quantitative unless a scale is specified.\n\n### Local evidence\n\nHong Kong's local catchments collect rainfall to supply reservoirs. WSD reports local yield and measured rainfall, but rainfall at one station is not water volume across all catchments. Infiltration, evaporation, storage, geometry and rain timing affect collection. Use the source below to distinguish observations from inferences.\n\n### Hong Kong rainfall versus collected water\n\nWSD annual resource data provide rainfall and local yield (water collected from local catchments). Rainfall increased between 2024 and 2025, yet local yield fell slightly. The difference shows why rainfall alone is not a direct measure of reservoir inflow. Catchment managers must consider storage, rainfall distribution and losses.\n\n| Calendar year | Rainfall (mm) | Local yield (million m³) |\n| --- | --- | --- |\n| 2022 | 2205.4 | 287.52 |\n| 2023 | 2774.5 | 261.37 |\n| 2024 | 2309.7 | 263.4 |\n| 2025 | 2558.7 | 253.62 |\n\n**Source:** Hong Kong Water Supplies Department — Calendar years 2022–2025: https://www.wsd.gov.hk/en/publications-and-statistics/statistics/key-facts/water-resource-data/index.html\n\n**Misconception:** Infiltration enters soil; percolation moves within it. Streamflow is not unchannelled surface runoff.\n\n**Check:** Name a transfer involving wind.\n\n:::answer Reveal knowledge check response\nAdvection.\n:::\n\n\n**Check:** What is ice directly becoming vapour?\n\n:::answer Reveal knowledge check response\nSublimation.\n:::\n\n\n**Check:** Can rainfall rise while local yield falls?\n\n:::answer Reveal knowledge check response\nYes; 2024–25 Hong Kong data illustrate this; distribution and losses can vary.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Build a system\n\nDraw seven store boxes and 13 labelled arrows. Add solar radiation and gravity. Use a legend to distinguish transfers and transformations. Exchange diagrams and check direction.\n\n:::answer Check your reasoning\nAccept valid alternate diagram. Infiltration surface→soil; percolation soil→groundwater; groundwater→stream/ocean; stream→ocean; advection atmosphere to atmosphere; freezing/melting along liquid–ice; sublimation ice→atmosphere; transpiration vegetation→atmosphere.\n:::\n\n\n### Investigate surface pathways\n\nUse two same-sized trays (permeable soil and impermeable surface), equal slopes and equal measured water. Collect runoff in cups; measure volume. Repeat three trials, compare means and note safety (water on trays, wipe spills).\n\n:::answer Check your reasoning\nKeep water applied, area, slope, starting condition and timing equal. Expect greater runoff from impermeable surface; actual data may differ. Measure collected runoff rather than assuming it. Remaining water may be retained or infiltrated; avoid causal claims beyond setup.\n:::\n\n\n### Interpret authentic data\n\nCompare 2024–2025 rainfall and yield. Propose two processes explaining why they can move differently and state one additional dataset needed.\n\n:::answer Check your reasoning\nRainfall +249.0 mm; yield −9.78 million m³. Rainfall location, evaporation, runoff bypassing catchments, antecedent soil wetness/storage and storm timing could matter; need spatial rainfall, reservoir levels, inflow or evaporation data.\n:::\n\n\n**Support:** Provide store boxes before arrows. Sentence frame: Water moves from ___ to ___ by ___; it does/does not change state.\n\n**Challenge:** Distinguish why identical total rainfall could produce different groundwater recharge and streamflow under different storm intensity and initial soil saturation.\n\n### CER paragraph practice\n\nExplain how rainfall may contribute to a river after a storm has ended.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: groundwater can sustain streamflow after rain. Evidence: a wet soil can transfer infiltrated water by percolation to groundwater. Reasoning: water slowly moves through saturated material to a river, so the input can persist after surface runoff declines. Link: different pathways have different travel times.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nDraw and label three arrows connecting surface water, soil, groundwater and river; identify one transfer.\n\n:::answer Check exit ticket\nSurface → soil infiltration; soil → groundwater percolation; groundwater → river groundwater flow. All three are transfers.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n\n\n:::answer Reveal Paper 1 worked response\nRainfall increased from 2309.7 to 2558.7 mm (+249.0) (1); local yield decreased from 263.40 to 253.62 million m³ (−9.78) (1); contrasting directions stated with correct units (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nInfiltration is entry into soil (1), percolation is movement through soil/permeable material (1); runoff is over land (1), streamflow follows a channel (1).\n:::\n",
+    "further": "### TOK\n\nWhat assumptions are made when arrows in a systems diagram are treated as causal relationships?\n\n### CAS\n\nMap permeable and impermeable ground near school; propose a rainwater collection improvement.\n\nContinue revision: use the detailed SL water video and original publisher source."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Compare",
+      "marks": 3,
+      "prompt": "Compare rainfall and local yield from 2024 to 2025, quoting data."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Distinguish",
+      "marks": 4,
+      "prompt": "Distinguish infiltration from percolation and surface runoff from streamflow."
+    }
+  ],
+  "resources": [
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-flows-pathways/assets/19d5639d6e1030dca4115007.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-flows-pathways/assets/66789a894e572eb027c191c5.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-flows-pathways/assets/3e32803a2ee84198565ccf6a.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-flows-pathways/assets/ff82b259ddb9133a62a69e4e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video0",
+      "title": "NASA Scientific Visualization Studio: Following the water",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=pN7xZnf66zA",
+      "section": "starter",
+      "source": "NASA Scientific Visualization Studio",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Mr Kremer Science: Water systems (SL, 12:27)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=LvA_GpH8UVQ",
+      "section": "further",
+      "source": "Mr Kremer Science",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Local yield (million m³)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-flows-pathways/chart.png",
+      "section": "acquire",
+      "source": "Hong Kong Water Supplies Department · Calendar years 2022–2025",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Local yield (million m³); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-flows-pathways/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Where does rainwater go? Transfers and transformations",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Hong Kong Water Supplies Department — original data",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/en/publications-and-statistics/statistics/key-facts/water-resource-data/index.html",
+      "section": "further",
+      "source": "Hong Kong Water Supplies Department",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1zjJL078D3dviV5c-0p0g5WvQavwHrgD-y4aILbx7t98",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1X3Kc_hySPSJth7BugxBqMRHcaQEsIqSHoktGpVg0Pfs",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1R4c8jKGlhIXzxj9Wc1Co6LUbSGauVo_EtJjtVo9z4NI",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1VJX5gqrddtMxyoTum-Sw05gG8_3LLi7dn-Pin4RMSmo",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

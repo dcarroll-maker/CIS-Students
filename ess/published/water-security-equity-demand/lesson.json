@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "water-security-equity-demand",
+  "subject": "ess",
+  "title": "4.2.1–4.2.3 — Why does access to safe water depend on more than supply?",
+  "level": "SL",
+  "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.1–4.2.3",
+  "sections": {
+    "background": "**Learning objective:** Explain water security and analyse how social, cultural, economic and political factors and changing demand influence equitable access.\n\n**SL syllabus:** 4.2.1–4.2.3 (first assessment 2026).\n\n**Key concepts:** Equity, perspectives, sustainability, systems\n\n**Inquiry questions:**\n- What makes drinking water access secure?\n- Why can people living in the same city experience different water access?\n- Should growing societies invest primarily in additional supply or efficiency?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Water security | Reliable access to enough safe drinking water to meet needs. |\n| Equitable access | Fair opportunity to obtain suitable water regardless of social or economic position. |\n| Demand | Water required by users over a defined period. |\n| Water-use efficiency | Useful output or service obtained per unit of water used. |\n| Domestic use | Household water for drinking, cooking, washing and sanitation. |\n| Agricultural use | Water for irrigation, livestock and related production. |\n| Industrial use | Water used in manufacturing, processing and cooling. |",
+    "starter": "## Engage — retrieve and predict\n\nRecall the difference between a store and a flow. Define water security in your own words and explain why a reservoir alone does not guarantee access.\n\nWatch the introductory video. Identify a political/infrastructure factor in the history of Hong Kong's supply. In the longer SL video, record a definition of security and a factor that affects equity.\n\n:::answer Check the retrieval\nA reservoir is a store, withdrawal a flow; security requires adequate safe water and reliable access. Treatment and distribution matter.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Water security\n\nWater security means access to sufficient safe drinking water, not merely the existence of freshwater. Quality, reliability, affordability, distance and infrastructure influence access. Polluted water or unpredictable interruptions can undermine well-being even where total local water is abundant.\n\n### Determinants of equity\n\nSocial factors include unequal infrastructure between neighbourhoods, disability access or time burden. Cultural practices and household roles can affect how, when and by whom water is collected. Economic factors include costs of treatment, transport, maintenance and tariffs. Political decisions govern investment, allocation and cross-border supply agreements. These determinants interact rather than operating alone.\n\n### Demand and development\n\nPopulation growth generally raises domestic demand if per-person consumption is constant. Economic development changes industrial and service activities; irrigation and livestock require water. Total demand equals population × per-person use for the specified domestic category, plus other sectors. Growth does not automatically mean proportional water use: efficiency, prices and technology matter.\n\n### Supply versus efficiency\n\nSocieties may expand supply or use existing water more efficiently. Compare costs, reliability, distribution and environmental trade-offs. Hong Kong has local catchment water, imported Dongjiang water, desalinated water and separate seawater for flushing. These demonstrate portfolio diversification and demand substitution. Detailed strategies follow in later syllabus lessons; here focus on access, sectors and growth.\n\n### Hong Kong water use and equity\n\nWSD's 2024/25 annual report gives calendar-year 2024 freshwater consumption about 1,060 million m³; the domestic sector used about 600 million m³ (56.6%). Separate seawater flushing reduces freshwater demand in many areas. Import agreements help maintain supply; infrastructure and affordability still determine whether households have reliable access. Sector totals do not show household-level inequities or water quality.\n\n| Sector (2024) | Freshwater use (million m³) | Share (%) |\n| --- | --- | --- |\n| Domestic | 600 | 56.6 |\n| Industrial | 58 | 5.5 |\n| Services | 272 | 25.6 |\n| Government | 51 | 4.8 |\n| Construction/shipping | 21 | 2.0 |\n| Temporary fresh flushing | 58 | 5.5 |\n\n**Source:** Hong Kong Water Supplies Department annual report — 2024 calendar-year consumption; report 2024/25: https://www.wsd.gov.hk/filemanager/common/annual_report/2024_25/assets/pdf/WSD_AR24-25.pdf#page=52\n\n**Misconception:** Water availability does not equal equitable access. Sector averages do not establish household outcomes.\n\n**Check:** What does water security require?\n\n:::answer Reveal knowledge check response\nSufficient safe drinking water that can be accessed reliably.\n:::\n\n\n**Check:** Name three main categories of water use.\n\n:::answer Reveal knowledge check response\nDomestic, agricultural, industrial (services also relevant).\n:::\n\n\n**Check:** Can population grow while domestic demand stays constant?\n\n:::answer Reveal knowledge check response\nYes, if per-person use falls enough; the model town demonstrates it.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Sector chart\n\nOn paper construct a bar chart for the six reported shares. Calculate combined services and industry consumption and compare with domestic.\n\n:::answer Check your reasoning\n272+58=330 million m³, vs 600 million m³; domestic is 270 million m³ higher. Shares are rounded.\n:::\n\n\n### Equity scenario\n\nFour hypothetical households: high-rise with piped supply; remote village with a long collection journey; low-income household with treatment costs; tenant with intermittent supply. Match each barrier to social/cultural/economic/political dimensions, then propose a response.\n\n:::answer Check your reasoning\nMultiple classifications possible: distance/infrastructure social and political; cost economic; collection roles may have cultural/social dimension; intermittent service infrastructure/management. Explain causal links, avoid assumptions about individuals.\n:::\n\n\n### Planning challenge\n\nA hypothetical town has 100,000 people using 150 L/person/day domestically. Population rises by 20%; efficiency lowers per-person use to 125 L/day. Calculate old/new demand and advise whether domestic supply must grow.\n\n:::answer Check your reasoning\nOld 15 million L/day; new 120,000×125=15 million L/day. Domestic use unchanged under assumptions; agriculture, industry and service reliability still matter.\n:::\n\n\n### Independent judgement\n\nIn a paragraph recommend supply diversification or efficiency for Hong Kong, with sector evidence, trade-off and a qualified judgement.\n\n:::answer Check your reasoning\nUse domestic 56.6% or imported resources context, explain how strategy changes use/reliability, consider equity/cost/constraints; defend a conditional decision.\n:::\n\n\n**Support:** Use factor cards: social, cultural, economic, political; sentence stem 'This affects access because…'. Write units on every calculation.\n\n**Challenge:** Explain why a rise in average supply per person does not establish improved water access for disadvantaged households; propose disaggregated indicators.\n\n### CER paragraph practice\n\nEvaluate whether higher water supply necessarily improves water security.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: increasing supply may improve reliability but does not guarantee equity. Evidence: Hong Kong's domestic users accounted for 56.6% of freshwater use in 2024; sector totals do not measure household access. Reasoning: new water may serve well-connected users while cost or infrastructure remains a barrier. Link: security requires safe, affordable, reliable distribution alongside sufficient supply.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nUsing one factor and one causal explanation, show why a water-rich region may still experience poor access.\n\n:::answer Check exit ticket\nExample: limited investment in treatment and pipes prevents water reaching some settlements safely, despite abundant freshwater.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n\n\n:::answer Reveal Paper 1 worked response\n25.6 + 5.5 = 31.1%. 1 method, 1 correct percentage.\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nEconomic: households may not afford tariffs/treatment (1), limiting safe and reliable water use (1). Political: allocation/investment shapes distribution networks (1), giving some places better access than others (1). Other developed factors accepted.\n:::\n",
+    "further": "### TOK\n\nWhich indicators would be needed to decide whether water access is fair?\n\n### CAS\n\nDesign a short school water-use survey without collecting sensitive personal information.\n\nContinue revision: use the detailed SL water video and original publisher source."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Using the table, calculate the combined percentage of freshwater used by services and industry."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two human factors affecting equitable access to safe water."
+    }
+  ],
+  "resources": [
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-security-equity-demand/assets/5b44fa911c519935883db23f.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-security-equity-demand/assets/2270c5e2d22f9d88b474de10.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-security-equity-demand/assets/d9f291ee1db90348857a813e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-security-equity-demand/assets/c4ea0cf07b25a67a80d03b8c.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video0",
+      "title": "Hong Kong Information Services Department: Dongjiang water supply anniversary",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=9h4Nam5cvhY",
+      "section": "starter",
+      "source": "Hong Kong Information Services Department",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Mr Kremer Science: Water access, use and security, part 1 (SL)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=9OsYXFmwc6E",
+      "section": "further",
+      "source": "Mr Kremer Science",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Freshwater consumption by sector (%), 2024",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-security-equity-demand/chart.png",
+      "section": "acquire",
+      "source": "Hong Kong Water Supplies Department annual report · 2024 calendar-year consumption; report 2024/25",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Freshwater consumption by sector (%), 2024; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-security-equity-demand/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Why does access to safe water depend on more than supply?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Hong Kong Water Supplies Department annual report — original data",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/filemanager/common/annual_report/2024_25/assets/pdf/WSD_AR24-25.pdf#page=52",
+      "section": "further",
+      "source": "Hong Kong Water Supplies Department annual report",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/147G3B0axhbuQUgoNAwcmTmWVy0bAztVYSW4-qSd5Scc",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1N8yxyelpYE4_qU_M9AF_xj0IL_OSDJJ2OzbOGsZYAew",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1SQRII5pR68BVYz2CSmxSKgCKliUybNxRZJPkaDX3Rao",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1imz3RhxRbJZt8kVqkJkQkAKX5OoPQBe-TF23C3IGGhs",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

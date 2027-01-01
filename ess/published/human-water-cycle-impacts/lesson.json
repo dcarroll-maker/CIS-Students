@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "human-water-cycle-impacts",
+  "subject": "ess",
+  "title": "4.1.5 — How do people alter water flows and flood risk?",
+  "level": "SL",
+  "syllabus": "Topic 4.1 – Water systems | SL 4.1.5",
+  "sections": {
+    "background": "**Learning objective:** Explain how urbanisation, deforestation and farming modify water stores and flows, and evaluate a Hong Kong flood-management response.\n\n**SL syllabus:** 4.1.5 (first assessment 2026).\n\n**Key concepts:** Systems, resilience, change, sustainability\n\n**Inquiry questions:**\n- Why does an impermeable surface change runoff?\n- How do different land uses modify catchment functioning?\n- Can engineered flood storage solve a catchment-scale problem?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Urbanisation | Growth of urban areas and associated built infrastructure. |\n| Impermeable surface | Surface that strongly restricts water entering the ground. |\n| Interception | Temporary holding of precipitation by vegetation or surfaces. |\n| Evapotranspiration | Combined evaporation and plant transpiration. |\n| Deforestation | Permanent or long-term removal of forest. |\n| Hydrograph | Graph of river discharge against time. |\n| Flood attenuation | Reduction or delay of peak flow by temporarily storing or slowing water. |",
+    "starter": "## Engage — retrieve and predict\n\nCreate three chains on paper for urbanisation, deforestation and irrigation. Include land change, altered flow/store, environmental consequence and one qualification.\n\nWatch the introductory video. Identify exactly where stormwater is stored and how the release is managed; connect each design choice to a hydrological flow.\n\n:::answer Check the retrieval\nUrban paving → reduced infiltration → faster runoff → higher flood risk; deforestation → less interception, disturbed soils → more runoff/erosion; abstraction → lower river/aquifer stock → reduced environmental flows. Qualify with rainfall, soil and withdrawal rate.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Urban land cover\n\nBuildings and paving reduce infiltration and soil storage; drainage systems may rapidly route runoff to channels. Less vegetation reduces interception and often evapotranspiration. In intense storms these changes can raise and advance peak discharge, increasing flood risk. Outcomes depend on drainage capacity, slope, soil and rainfall intensity, not just urban cover.\n\n### Deforestation\n\nRemoving canopy reduces interception and transpiration; disturbed or compacted soil can reduce infiltration and increase runoff and erosion. Some cleared sites may initially have greater groundwater recharge if evapotranspiration falls and infiltration remains high. Long-term effects depend on land management, soil and climate. Avoid claiming all forest removal causes identical effects.\n\n### Agriculture\n\nIrrigation withdrawals change river and groundwater stores. Compaction by machinery can reduce infiltration; tillage and bare soils can increase erosion and runoff. Cover crops, contour farming and irrigation efficiency can moderate effects, but each depends on climate, soil and operation. More efficient irrigation may not reduce total withdrawals if the farm expands.\n\n### Management\n\nPermeable surfaces, vegetation and temporary flood storage slow runoff or increase infiltration. Hong Kong's Happy Valley scheme stores excess stormwater at high flow, then releases it as downstream capacity returns. It reduces risk but cannot eliminate every extreme event; monitor flooding, downstream discharge, cost and maintenance.\n\n### Happy Valley Underground Stormwater Storage Scheme\n\nDSD constructed an underground tank with capacity 60,000 m³ and a pump house with peak discharge 1.5 m³/s. Fully commissioned in 2017, the facility stores stormwater during high-flow events and releases it after downstream flow decreases. The recreation ground above is retained; reclaimed water is used for non-potable needs. Residents benefit from reduced risk, while engineers must maintain controls and infrastructure. The rated capacity is not proof of actual damage avoided.\n\n| Time after rain begins (h) | Vegetated model discharge (m³/s) | Urban model discharge (m³/s) |\n| --- | --- | --- |\n| 0 | 2 | 2 |\n| 1 | 3 | 6 |\n| 2 | 5 | 15 |\n| 3 | 8 | 10 |\n| 4 | 6 | 5 |\n| 5 | 4 | 3 |\n\n**Source:** Hong Kong Drainage Services Department — Scheme commissioned 2017; hydrograph is original simulated data: https://www.dsd.gov.hk/EN/HTML/20515.html\n\n**Misconception:** Urbanisation does not inevitably cause a flood; risk depends on storm characteristics and catchment/drainage capacity.\n\n**Check:** Does a flood tank remove water permanently?\n\n:::answer Reveal knowledge check response\nNo; it temporarily holds water, then releases/reuses it.\n:::\n\n\n**Check:** Why can soil compaction increase runoff?\n\n:::answer Reveal knowledge check response\nFewer interconnected pores limit infiltration.\n:::\n\n\n**Check:** What does a shorter lag time imply?\n\n:::answer Reveal knowledge check response\nA faster response between rainfall and peak discharge; not necessarily greater total flow.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Hydrograph analysis\n\nPlot both simulated discharge series on one grid. Identify peaks and time to peak; calculate peak difference. State why these are not evidence of actual Happy Valley flood reductions.\n\n:::answer Check your reasoning\nVegetated peak 8 m³/s at 3 h; urban peak 15 m³/s at 2 h; difference 7 m³/s, earlier 1 h. Model data are invented for learning, not measured.\n:::\n\n\n### Design jury\n\nTeams compare a tank, permeable paving and tree planting. Rank under criteria: peak reduction, land use, maintenance, ecological benefits. Use the DSD tank and pump capacity; produce an individual justified choice.\n\n:::answer Check your reasoning\nTank can temporarily reduce peaks without taking surface land but has capacity/cost/maintenance limits; paving and trees slow distributed runoff but space and intense rainfall matter. Good judgement may combine measures.\n:::\n\n\n### Model improvement\n\nRedesign a hypothetical one-km² urban catchment: mark roofs, roads, gardens and drainage storage. Annotate three changed flows; suggest field evidence for testing.\n\n:::answer Check your reasoning\nExpected: surface runoff ↓ or delayed, infiltration ↑ in suitable ground, storage ↑; compare rainfall, peak discharge, infiltration or inundation before/after, accounting for event intensity.\n:::\n\n\n**Support:** Use the chain land-use change → infiltration/interception → runoff → peak discharge. Provide axis labels for the plot.\n\n**Challenge:** Explain why a tank may reduce local flood risk but displace impacts if release timing and downstream capacity are poorly managed.\n\n### CER paragraph practice\n\nEvaluate the usefulness of the Happy Valley storage scheme.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: temporary storage can reduce peak downstream discharge. Evidence: DSD reports a 60,000 m³ storage tank and controlled release. Reasoning: intercepting high flows lowers the immediate load on downstream drains. Qualification: storage is finite and rainfall may exceed design capacity; monitoring and distributed infiltration measures are still needed. Judgement: an important component, not a complete solution.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nGive a three-step mechanism linking urbanisation to flood risk, then state one management response.\n\n:::answer Check exit ticket\nPaving reduces infiltration, increases rapid runoff, raises peak flood risk; temporary storage or permeable surfaces can reduce/delay the peak.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n\n\n:::answer Reveal Paper 1 worked response\n(15−8)/8 ×100 =87.5%. 1 method, 1 answer with %.\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nImpermeable surfaces restrict infiltration (1), increasing surface runoff (1); removal of vegetation reduces interception (1), allowing more rapid delivery to channels (1). Other valid paired mechanisms accepted.\n:::\n",
+    "further": "### TOK\n\nHow would you distinguish evidence of flood prevention from the absence of an extreme storm?\n\n### CAS\n\nAudit campus surfaces and present a low-cost runoff reduction idea to a facilities representative.\n\nContinue revision: use the detailed SL water video and original publisher source."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Using the model hydrograph, calculate the percentage increase in peak discharge from vegetated to urban conditions."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two ways urbanisation may alter the flows in a catchment."
+    }
+  ],
+  "resources": [
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/human-water-cycle-impacts/assets/c95748284cd23900a716fcc0.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/human-water-cycle-impacts/assets/35fcb773c97771c77d077cfd.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/human-water-cycle-impacts/assets/c506b6acac7a94c0f2bc80f4.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/human-water-cycle-impacts/assets/03dd531af1a1d42fc5dc5327.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video0",
+      "title": "Institution of Civil Engineers: Happy Valley stormwater scheme",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=GsBDpp08kwE",
+      "section": "starter",
+      "source": "Institution of Civil Engineers",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Mr Kremer Science: Water systems (SL, 12:27)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=LvA_GpH8UVQ",
+      "section": "further",
+      "source": "Mr Kremer Science",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Illustrative hydrographs (simulated, NOT Happy Valley measurements)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/human-water-cycle-impacts/chart.png",
+      "section": "acquire",
+      "source": "Hong Kong Drainage Services Department · Scheme commissioned 2017; hydrograph is original simulated data",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Illustrative hydrographs (simulated, NOT Happy Valley measurements); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/human-water-cycle-impacts/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How do people alter water flows and flood risk?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Hong Kong Drainage Services Department — original data",
+      "type": "reading",
+      "url": "https://www.dsd.gov.hk/EN/HTML/20515.html",
+      "section": "further",
+      "source": "Hong Kong Drainage Services Department",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1cvz4CdE9EWV7prVHQ57R3s3f8_roaq4TpFx-V6QYM1M",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/19P4mnnHHbd0gfwbg1Nj_3QK0FnPtKk3H__PazTVJTOM",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1hiUn2HFo9Qi90wtSXlmvo7h8eb8YgxEiAhQbn-ZE30c",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1VW2PbNbwXob3_i7O1x0nrxvOnv4guGNgeCahc3Midu4",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

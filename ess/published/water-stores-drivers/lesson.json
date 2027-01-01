@@ -1,0 +1,221 @@
+{
+  "schema": 1,
+  "id": "water-stores-drivers",
+  "subject": "ess",
+  "title": "4.1.1–4.1.3 — Why is freshwater scarce on a water-rich planet?",
+  "level": "SL",
+  "syllabus": "Topic 4.1 – Water systems | SL 4.1.1–4.1.3",
+  "sections": {
+    "background": "**Learning objective:** Explain how solar energy and gravity drive the hydrological cycle and use evidence to distinguish major global water stores.\n\n**SL syllabus:** 4.1.1–4.1.3 (first assessment 2026).\n\n**Key concepts:** Systems, storage, flows, sustainability\n\n**Inquiry questions:**\n- What drives evaporation and the return of water to the ground?\n- Why is the global water cycle a system rather than a sequence?\n- Does a planet with abundant water necessarily provide adequate freshwater?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Hydrosphere | All Earth’s water, including ice, liquid water and atmospheric vapour. |\n| Store | A location where water is held for a time. |\n| Flow | Movement or transfer between stores. |\n| Evaporation | Liquid water becoming water vapour, requiring energy. |\n| Condensation | Water vapour becoming liquid, releasing heat. |\n| Gravity | Attraction that drives downward movement, including precipitation and drainage. |\n| Groundwater | Water stored in pores and fractures below the surface. |",
+    "starter": "## Engage — retrieve and predict\n\nSketch the path of a drop from the sea to a hillside. Add the source of energy and the force returning it to the sea.\n\nWatch the introductory video. Identify one change of state and one movement driven by gravity. In the longer explanation, identify the system boundary.\n\n:::answer Check the retrieval\nSolar energy drives evaporation; vapour condenses; precipitation and downhill flow are gravity driven.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Energy and gravity\n\nSolar radiation warms surfaces and provides energy for evaporation; water molecules leave the liquid surface as vapour. Air movement transports moisture. Cooling promotes condensation, releasing latent heat. Gravity pulls rain and snow downward; water then moves down slopes or through permeable material and rivers towards lower elevations. Neither driver alone explains the full cycle.\n\n### A systems model\n\nA box represents a store, an arrow a flow. On a global scale the water cycle is approximately closed to matter over classroom timescales, but energy enters and leaves. A catchment is open: precipitation and water from outside can enter; rivers and vapour export water. Stores change when inflows differ from outflows.\n\n### Where water is stored\n\nMost water is saline ocean water. Ice and groundwater contain most of the rest; much groundwater is saline or difficult to access. Rivers and lakes hold only a very small share of all water. The guide gives approximate shares: oceans 96.5%, ice and glaciers 1.7%, groundwater 1.7%, surface freshwater 0.02%, atmosphere 0.001%, organisms 0.0001%. These are rounded estimates, not an exact partition and not figures to memorise. USGS estimates about 2.5% of all water is fresh; the freshwater denominator differs from the total-water denominator.\n\n### Availability is not volume\n\nA large store is not necessarily usable: salinity, distance, depth, treatment costs and rates of replenishment determine access. Freshwater in ice is not conveniently available, while river flow can renew a small surface store rapidly. This distinction prepares us for water security.\n\n### Global freshwater distribution\n\nUSGS estimates that 2.5% of Earth's water is freshwater. Among freshwater, about 68.7% is ice and glaciers, 30.1% groundwater and 1.2% other freshwater. These rounded values have different denominators from the all-water figures. Water managers cannot allocate a stock simply because it exists; treatment, extraction and ecological needs matter.\n\n| Freshwater store | Share of freshwater (%) |\n| --- | --- |\n| Ice and glaciers | 68.7 |\n| Groundwater | 30.1 |\n| Other freshwater | 1.2 |\n\n**Source:** USGS Water Science School — Global estimates (rounded): https://water.usgs.gov/edu/gallery/watercyclekids/earth-water-distribution.html\n\n**Misconception:** Freshwater share is not the fraction immediately available to people. Condensation releases heat; evaporation requires it.\n\n**Check:** Is the water cycle globally open to energy?\n\n:::answer Reveal knowledge check response\nYes; solar energy enters and energy leaves.\n:::\n\n\n**Check:** Which is larger: all groundwater or surface freshwater?\n\n:::answer Reveal knowledge check response\nGroundwater; compare the same denominator.\n:::\n\n\n**Check:** Does condensation absorb latent heat?\n\n:::answer Reveal knowledge check response\nNo; it releases latent heat to surroundings.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### 100-square evidence\n\nDraw a 10 × 10 grid for all Earth’s water. Shade approximately 2.5 squares for freshwater; inside a separate enlarged grid show 68.7%, 30.1% and 1.2% of freshwater. Label the denominator for each.\n\n:::answer Check your reasoning\nFirst grid 2.5/100 fresh; second grid 68.7/100 ice, 30.1/100 groundwater, 1.2/100 other. Do not mix the denominators.\n:::\n\n\n### Systems diagram\n\nOn paper draw boxes for ocean, atmosphere, ice, groundwater and surface water. Use arrows to show evaporation, condensation/precipitation, runoff and groundwater flow; identify one energy input and boundary.\n\n:::answer Check your reasoning\nExample: ocean → atmosphere (evaporation); atmosphere → ice/surface (precipitation); surface → groundwater (infiltration/percolation); surface/groundwater → ocean. Solar energy enters; global mass nearly conserved.\n:::\n\n\n### Decision challenge\n\nA town is near a saline coast but has a small freshwater stream. Compare whether volume alone determines which source is usable; justify your recommendation and identify a missing measurement.\n\n:::answer Check your reasoning\nA stream may be inexpensive to treat but its renewable flow and ecological requirements constrain withdrawals. Seawater is abundant but desalination needs infrastructure and energy. Need dry-season discharge, quality, demand or treatment cost.\n:::\n\n\n**Support:** Use the word bank solar energy, evaporation, condensation, gravity, precipitation. Begin with two boxes; add labelled arrows.\n\n**Challenge:** Explain why a proportional diagram of stocks alone cannot predict water availability over time; consider renewal rates and water quality.\n\n### CER paragraph practice\n\nExplain why a large global water stock does not guarantee freshwater access.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: volume alone does not determine usable supply. Evidence: only about 2.5% of all water is fresh, and 68.7% of that is ice (USGS). Reasoning: ice is often inaccessible and saline water needs treatment, so physical volume overstates available drinking water. Link: access depends on quality, location and usable flow.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nIn two sentences distinguish a water store from a flow and describe one example of each.\n\n:::answer Check exit ticket\nA store holds water (e.g. groundwater); a flow transfers water between stores (e.g. runoff).\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n\n\n:::answer Reveal Paper 1 worked response\n0.025 × 0.301 × 100 = 0.7525%, approximately 0.75%. One mark for correct method; one for answer with %.\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nSolar energy supplies energy for evaporation (1), changing liquid to vapour and moving water into the atmosphere (1). Gravity pulls precipitation downward (1) and drives downhill runoff/stream or groundwater movement towards lower levels (1).\n:::\n",
+    "further": "### TOK\n\nHow do simplified stock diagrams make some aspects of reality visible while obscuring others?\n\n### CAS\n\nCreate a school poster using correctly labelled freshwater denominators.\n\nContinue revision: use the detailed SL water video and original publisher source."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Calculate the percentage of all Earth water that is freshwater groundwater using the source figures."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain the roles of solar radiation and gravity in the global hydrological cycle."
+    }
+  ],
+  "resources": [
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-stores-drivers/assets/2560cc31cf154260279eed9c.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-stores-drivers/assets/bae6e8214f60d29df2d63158.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-stores-drivers/assets/fb4e5fe07cf9ffa0d5a8a602.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-stores-drivers/assets/dde5fa9107d446a2b4f8a7a2.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video0",
+      "title": "NASA Goddard: A tour of the water cycle",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=FcqQrfelYpE",
+      "section": "starter",
+      "source": "NASA Goddard",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Mr Kremer Science: Water systems (SL, 12:27)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=LvA_GpH8UVQ",
+      "section": "further",
+      "source": "Mr Kremer Science",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Freshwater stores (% of freshwater, not all water)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-stores-drivers/chart.png",
+      "section": "acquire",
+      "source": "USGS Water Science School · Global estimates (rounded)",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Freshwater stores (% of freshwater, not all water); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-stores-drivers/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Why is freshwater scarce on a water-rich planet?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "USGS Water Science School — original data",
+      "type": "reading",
+      "url": "https://water.usgs.gov/edu/gallery/watercyclekids/earth-water-distribution.html",
+      "section": "further",
+      "source": "USGS Water Science School",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1_p8zZ4TWRogFuzifONjXspmMbbzQeWnjEdSU_j1V-YI",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1eWFAU9OiRg6O-dP73n_PBtQuSXFOQ1gpZG7xUsMvbzQ",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1NYv60C_4aUGi9Vz1csloyOUQKSuxZzZkITuIQKWK0x8",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/18ad-CLA2af9nGho10z1ac1puSKrbVhTmnYf6PoUqARQ",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS school-domain reader; editable copy for your own work",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}
