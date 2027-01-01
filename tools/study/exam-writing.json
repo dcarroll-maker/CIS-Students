@@ -1,0 +1,482 @@
+[
+  {
+    "id": "ess-1",
+    "title": "ESS Paper 1",
+    "levels": {
+      "SL": "60 min · 35 marks · 25%",
+      "HL": "120 min · 70 marks · 30%"
+    },
+    "format": "Unseen case study; every question compulsory. Source data can include maps, tables, graphs, diagrams and text.",
+    "approach": [
+      "Identify the resource and the command term; note units, dates and scale.",
+      "Use evidence from the correct resource; distinguish observation, inference and causation.",
+      "For evaluation, weigh data limitations and alternative explanations."
+    ],
+    "tasks": [
+      {
+        "id": "e1-read",
+        "style": "Identify and describe",
+        "marks": 2,
+        "question": "Describe the change in dissolved oxygen between the upstream and downstream sampling sites.",
+        "stimulus": "Simulated lake survey: upstream 8.0 mg/L; near discharge 4.5 mg/L; downstream 3.0 mg/L.",
+        "steps": [
+          "Identify the direction of change.",
+          "Quote starting and final values with units."
+        ],
+        "model": "Dissolved oxygen decreases from 8.0 mg/L upstream to 3.0 mg/L downstream.",
+        "check": [
+          "Direction is correct",
+          "Two values and units"
+        ],
+        "cer": null
+      },
+      {
+        "id": "e1-draw",
+        "style": "Construct a graph",
+        "marks": 3,
+        "question": "Plot nitrate concentration against distance downstream.",
+        "stimulus": "Synthetic readings: distance (km) 0, 1, 2; nitrate (mg/L) 2, 7, 12.",
+        "steps": [
+          "Draw axes with labels and units.",
+          "Use a suitable scale; plot all three points.",
+          "Join if a continuous trend is intended."
+        ],
+        "model": "A correct graph places distance (km) on the horizontal axis and nitrate (mg/L) on the vertical axis; the points are (0,2), (1,7) and (2,12). A line graph can show the change along the transect.",
+        "check": [
+          "Axes and units",
+          "Appropriate scale",
+          "All three points accurately plotted"
+        ],
+        "cer": null
+      },
+      {
+        "id": "e1-calc",
+        "style": "Calculate",
+        "marks": 2,
+        "question": "Calculate the percentage decrease in dissolved oxygen upstream to downstream.",
+        "stimulus": "Simulated values: 8.0 mg/L upstream; 3.0 mg/L downstream.",
+        "steps": [
+          "Subtract final from initial.",
+          "Divide by initial, then multiply by 100."
+        ],
+        "model": "((8.0 − 3.0) / 8.0) × 100 = 62.5% decrease.",
+        "check": [
+          "Correct working",
+          "Percentage and direction"
+        ],
+        "cer": null
+      },
+      {
+        "id": "e1-explain",
+        "style": "Explain using the resource",
+        "marks": 4,
+        "question": "Explain how increased nutrient input could account for the dissolved oxygen pattern.",
+        "stimulus": "Simulated survey: downstream nitrate 12 mg/L and oxygen 3 mg/L; upstream nitrate 2 mg/L and oxygen 8 mg/L.",
+        "steps": [
+          "Make a claim about nutrient enrichment.",
+          "Use paired readings as evidence.",
+          "Explain algal growth, decomposition and respiration; link to oxygen."
+        ],
+        "model": "Nutrient enrichment could reduce dissolved oxygen. Nitrate is higher downstream (12 rather than 2 mg/L), while oxygen is lower (3 rather than 8 mg/L). Nutrients stimulate algal growth; decomposers respire as dead organic material is broken down, consuming oxygen. This process could account for the downstream oxygen decline, although the survey alone does not establish cause.",
+        "check": [
+          "Relevant numerical evidence",
+          "Mechanism develops a causal chain",
+          "Appropriate caution"
+        ],
+        "cer": {
+          "claim": "Nutrient enrichment could reduce oxygen.",
+          "evidence": "12 vs 2 mg/L nitrate; 3 vs 8 mg/L oxygen.",
+          "reasoning": "Algal growth and decomposition raise respiration and oxygen demand.",
+          "link": "Explains the low downstream oxygen; correlation is not proof."
+        }
+      },
+      {
+        "id": "e1-evaluate",
+        "style": "Evaluate evidence",
+        "marks": 6,
+        "question": "Evaluate the usefulness of the survey for determining whether a discharge caused lower oxygen.",
+        "stimulus": "Simulated survey: three sites sampled once on the same day; flow and temperature not measured.",
+        "steps": [
+          "Explain why the spatial pattern supports the hypothesis.",
+          "Identify confounders and limitations.",
+          "Suggest a stronger sampling design; give a conclusion."
+        ],
+        "model": "The location pattern is consistent with the hypothesis, particularly if oxygen declines below the discharge. However, a single day cannot establish a typical temporal pattern, and temperature and flow influence oxygen independently. Sample replicated upstream and downstream sites repeatedly across seasons, measure temperature and flow, and compare with a control catchment. The evidence supports further investigation but does not demonstrate causation.",
+        "check": [
+          "Strength and limitations",
+          "Specific improvements",
+          "Qualified judgement"
+        ],
+        "cer": null
+      }
+    ]
+  },
+  {
+    "id": "ess-2",
+    "title": "ESS Paper 2",
+    "levels": {
+      "SL": "120 min · 60 marks · 50%",
+      "HL": "150 min · 80 marks · 50%"
+    },
+    "format": "Section A: 40 compulsory marks. Section B: SL one of two structured essays; HL two of three. Each essay has 4-, 7- and 9-mark parts.",
+    "approach": [
+      "Read each part separately and match depth to command term.",
+      "Develop mechanisms rather than lists in explanations; apply named examples where appropriate.",
+      "For a 9-mark evaluation, weigh criteria, perspectives and trade-offs, integrating relevant HL lenses at HL."
+    ],
+    "tasks": [
+      {
+        "id": "e2-short",
+        "style": "Section A · distinguish",
+        "marks": 2,
+        "question": "Distinguish between gross primary productivity and net primary productivity.",
+        "stimulus": "",
+        "steps": [
+          "Define both terms with the key distinction.",
+          "Check that the response answers the exact command and includes the requested distinction or mechanism."
+        ],
+        "model": "GPP is the rate of energy fixation by producers; NPP is the energy remaining for growth and consumers after producer respiration (NPP = GPP − R).",
+        "check": [
+          "Distinction is explicit",
+          "Respiration included"
+        ],
+        "cer": null
+      },
+      {
+        "id": "e2-data",
+        "style": "Section A · interpret data",
+        "marks": 3,
+        "question": "Explain why the two ecosystems can have similar NPP but different GPP.",
+        "stimulus": "Simulated productivity (g C m⁻² yr⁻¹): forest GPP 1800, respiration 1000; grassland GPP 1200, respiration 400.",
+        "steps": [
+          "Calculate each NPP.",
+          "Compare respiration and GPP."
+        ],
+        "model": "Both have an NPP of 800 g C m⁻² yr⁻¹. The forest fixes more carbon but loses more through producer respiration, so the additional GPP is offset by higher respiratory losses.",
+        "check": [
+          "Both NPP values",
+          "Correct mechanism"
+        ],
+        "cer": null
+      },
+      {
+        "id": "e2-four",
+        "style": "Section B(a) · description",
+        "marks": 4,
+        "question": "Describe how primary succession can change a recently exposed rock surface.",
+        "stimulus": "",
+        "steps": [
+          "Describe the initial substrate and pioneer organisms.",
+          "Develop changes in soil, vegetation and community structure."
+        ],
+        "model": "Pioneer lichens and microbes colonise bare rock. Weathering and accumulated dead organic material help form thin soil. Grasses and herbs establish where moisture and nutrients become available. As soil deepens, larger plants may establish and community structure changes, depending on local conditions.",
+        "check": [
+          "Sequence",
+          "Four distinct relevant developments"
+        ],
+        "cer": null
+      },
+      {
+        "id": "e2-seven",
+        "style": "Section B(b) · explanation",
+        "marks": 7,
+        "question": "Explain how succession may increase ecosystem biomass and alter productivity over time.",
+        "stimulus": "",
+        "steps": [
+          "Link pioneer colonisation to soil development.",
+          "Explain biomass accumulation and changes in GPP and respiration.",
+          "Qualify the relationship; include disturbance."
+        ],
+        "model": "Early colonisers produce organic material and contribute to soil formation, increasing water and nutrient retention. This allows more vegetation to establish and increases leaf area, potentially raising GPP. As biomass accumulates, respiration also rises because more living tissue requires maintenance. NPP may initially rise but later stabilise or decline if respiration approaches GPP. Disturbance or limited water may interrupt this trajectory, so succession is not a fixed progression.",
+        "check": [
+          "Mechanistic chain",
+          "GPP, respiration and NPP linked",
+          "Context or limitation"
+        ],
+        "cer": {
+          "claim": "Succession may increase biomass without indefinitely increasing NPP.",
+          "evidence": "NPP equals GPP minus producer respiration.",
+          "reasoning": "Growing leaf area raises GPP; increasing living biomass also raises respiration.",
+          "link": "The net productivity trajectory depends on both processes."
+        }
+      },
+      {
+        "id": "e2-nine",
+        "style": "Section B(c) · evaluation",
+        "marks": 9,
+        "question": "Evaluate whether active restoration is preferable to natural regeneration for recovering degraded ecosystems.",
+        "stimulus": "",
+        "steps": [
+          "Set criteria: ecological recovery, cost, time and resilience.",
+          "Develop arguments for both approaches using mechanisms or examples.",
+          "Reach a conditional judgement; HL: consider ethics, economics or law where relevant."
+        ],
+        "model": "Active restoration may accelerate recovery when seed sources or soils have been severely damaged. Planting native species and stabilising erosion can re-establish ecological functions and reduce the risk of further degradation. However, it is costly and poorly chosen species may reduce diversity or create dependence on ongoing management. Natural regeneration can preserve local adaptations and avoid unnecessary intervention when nearby forests supply seeds and disturbance has ceased. It may be too slow where invasive species or soil loss prevent recruitment. The most defensible approach combines protection and monitoring with targeted intervention where natural recovery is constrained; the decision should reflect local biodiversity, community needs, cost and recovery times.",
+        "check": [
+          "Both strategies weighed",
+          "Mechanisms and criteria",
+          "Conditional conclusion"
+        ],
+        "cer": {
+          "claim": "Active restoration is justified where natural recovery is constrained.",
+          "evidence": "For example, severe erosion or missing seed sources can prevent recruitment.",
+          "reasoning": "Soil stabilisation and native planting remove specific barriers; indiscriminate planting may waste resources.",
+          "link": "Use targeted restoration rather than assuming it is always preferable."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geo-1",
+    "title": "Geography Paper 1",
+    "levels": {
+      "SL": "90 min · 40 marks · 35%",
+      "HL": "135 min · 60 marks · 35%"
+    },
+    "format": "Two studied options at SL; three at HL. Each option contains 10 structured marks and one 10-mark extended response selected from two.",
+    "approach": [
+      "Answer only the options you have studied.",
+      "For map or graph questions, give located evidence or values.",
+      "For the essay, choose a defensible argument and develop located evidence; respond to the command term."
+    ],
+    "tasks": [
+      {
+        "id": "g1-data",
+        "style": "Structured · describe spatial patterns",
+        "marks": 2,
+        "question": "Describe the pattern of flood depth across the three zones.",
+        "stimulus": "Illustrative cross-section: riverside 1.8 m; middle terrace 0.6 m; upper slope 0.1 m.",
+        "steps": [
+          "Identify the overall pattern.",
+          "Use two values and locations."
+        ],
+        "model": "Flood depth declines away from the riverside: from 1.8 m beside the river to 0.1 m on the upper slope.",
+        "check": [
+          "Spatial pattern",
+          "Located quantitative evidence"
+        ],
+        "cer": null
+      },
+      {
+        "id": "g1-map",
+        "style": "Structured · annotate a sketch",
+        "marks": 3,
+        "question": "Draw and annotate a sketch of a drainage basin showing one natural control on runoff and one human influence.",
+        "stimulus": "Draw on paper; use a clear outline, river, slope and urban area.",
+        "steps": [
+          "Use clear labels and arrows.",
+          "Annotate the slope with a runoff mechanism.",
+          "Annotate impermeable urban surfaces with a runoff mechanism."
+        ],
+        "model": "A sketch shows the drainage divide and river, with an arrow downslope: steeper gradients accelerate overland flow; an urban area is annotated: impermeable surfaces reduce infiltration and increase rapid runoff.",
+        "check": [
+          "Relevant sketch",
+          "Two explanatory annotations",
+          "Clear spatial relationship"
+        ],
+        "cer": null
+      },
+      {
+        "id": "g1-explain",
+        "style": "Structured · explain",
+        "marks": 4,
+        "question": "Explain two ways urbanisation can increase flood risk.",
+        "stimulus": "Option G / A example.",
+        "steps": [
+          "Identify two different processes.",
+          "Develop each cause-to-effect link."
+        ],
+        "model": "Impermeable surfaces reduce infiltration and increase rapid surface runoff, raising peak discharge. Construction on floodplains increases the number and value of exposed buildings and may reduce flood storage, increasing both exposure and the potential damage.",
+        "check": [
+          "Two distinct processes",
+          "Each linked to risk"
+        ],
+        "cer": {
+          "claim": "Impermeable urban surfaces increase flood hazard.",
+          "evidence": "Roads and roofs replace permeable ground.",
+          "reasoning": "Less infiltration and quicker runoff increase peak discharge.",
+          "link": "A higher peak can overwhelm drainage capacity."
+        }
+      },
+      {
+        "id": "g1-essay",
+        "style": "10-mark option essay",
+        "marks": 10,
+        "question": "Evaluate the effectiveness of contrasting urban flood-management approaches.",
+        "stimulus": "Example context: Rotterdam water squares and Dutch flood defences; use evidence from your studied options.",
+        "steps": [
+          "Define effectiveness: risk reduction, cost, equity and sustainability.",
+          "Develop contrasting strategies and located examples.",
+          "Assess trade-offs and give a supported judgement."
+        ],
+        "model": "Hard defences can reduce the probability of inundation: Dutch flood barriers protect low-lying settlements from severe coastal flooding. However, design thresholds leave residual risk and maintaining these structures is expensive. Rotterdam’s water squares provide temporary storage during intense rainfall while functioning as public spaces when dry; they address local pluvial flooding but cannot replace coastal protection. Effectiveness therefore depends on the type and scale of flood hazard. Combining large-scale protection with distributed storage, warnings and land-use management is more resilient than relying on one intervention alone.",
+        "check": [
+          "Located contrasting examples",
+          "Trade-offs and scales",
+          "Supported judgement"
+        ],
+        "cer": {
+          "claim": "Distributed storage is effective against local surface-water flooding.",
+          "evidence": "Rotterdam water squares store runoff during intense rainfall.",
+          "reasoning": "Temporary storage delays runoff and reduces pressure on drains.",
+          "link": "Effective for pluvial flooding, but coastal surge requires different protection."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geo-2",
+    "title": "Geography Paper 2",
+    "levels": {
+      "SL": "75 min · 50 marks · 40%",
+      "HL": "75 min · 50 marks · 25%"
+    },
+    "format": "Section A: three compulsory core sets (30 marks); B: visual stimulus (10); C: one 10-mark extended response from two.",
+    "approach": [
+      "Use precise evidence in Sections A and B; answer the question before adding detail.",
+      "Compare like with like and refer to units and locations.",
+      "For Section C, draw on relevant core knowledge and evaluate when the command demands it."
+    ],
+    "tasks": [
+      {
+        "id": "g2-core",
+        "style": "Section A · explain",
+        "marks": 4,
+        "question": "Explain two reasons why ageing populations may increase pressure on public services.",
+        "stimulus": "Core: changing population.",
+        "steps": [
+          "Develop a distinct service mechanism for each reason.",
+          "Check that the response answers the exact command and includes the requested distinction or mechanism."
+        ],
+        "model": "Older populations often have greater demand for chronic healthcare and long-term care, increasing expenditure. A smaller proportion of working-age taxpayers may reduce the revenue available to finance pensions and services, unless productivity, employment or policy offsets the change.",
+        "check": [
+          "Two distinct explanations",
+          "Mechanisms and qualification"
+        ],
+        "cer": null
+      },
+      {
+        "id": "g2-calc",
+        "style": "Section B · calculate",
+        "marks": 2,
+        "question": "Calculate the percentage-point difference in the urban population share.",
+        "stimulus": "Synthetic values: Country X 72%; Country Y 45%.",
+        "steps": [
+          "Subtract the two percentages.",
+          "State the unit as percentage points, not percent."
+        ],
+        "model": "72 − 45 = 27 percentage points.",
+        "check": [
+          "Working",
+          "Correct unit"
+        ],
+        "cer": null
+      },
+      {
+        "id": "g2-visual",
+        "style": "Section B · compare a stimulus",
+        "marks": 3,
+        "question": "Compare the simulated water consumption of the two regions.",
+        "stimulus": "Illustrative data: Region A agriculture 70%, domestic 15%, industry 15%; Region B agriculture 30%, domestic 20%, industry 50%.",
+        "steps": [
+          "Identify a key contrast and a similarity or another contrast.",
+          "Use percentages with matched categories."
+        ],
+        "model": "Agriculture accounts for a much greater share in A (70%) than B (30%), whereas industry is more dominant in B (50% compared with 15%). Domestic use is relatively small in both (15% and 20%).",
+        "check": [
+          "Matched comparisons",
+          "Specific percentages",
+          "No inference of total volume"
+        ],
+        "cer": null
+      },
+      {
+        "id": "g2-essay",
+        "style": "Section C · 10-mark core essay",
+        "marks": 10,
+        "question": "To what extent is climate vulnerability determined by income?",
+        "stimulus": "Core: climate vulnerability and resilience; examples may include coastal Bangladesh and the Netherlands.",
+        "steps": [
+          "Define vulnerability and identify income-related mechanisms.",
+          "Compare with exposure, governance and adaptation capacity.",
+          "Weigh relative importance across scales; conclude."
+        ],
+        "model": "Income influences vulnerability through access to stronger housing, insurance, health services and adaptation investment. Coastal Bangladesh faces substantial cyclone and flood exposure, and households with limited resources may have fewer recovery options. Yet cyclone shelters and warning networks demonstrate that governance and collective adaptation can reduce vulnerability even where incomes are relatively low. The Netherlands has considerable resources for flood protection but its low-lying geography creates persistent exposure. Income is therefore important for adaptive capacity, but physical exposure, inequality and effective institutions jointly determine vulnerability. Its importance varies across households and places.",
+        "check": [
+          "Named examples and mechanisms",
+          "Alternative determinants",
+          "Explicit extent judgement"
+        ],
+        "cer": {
+          "claim": "Income influences adaptive capacity but does not determine vulnerability alone.",
+          "evidence": "Cyclone shelters and warning systems in Bangladesh.",
+          "reasoning": "Collective infrastructure reduces mortality risk even where household resources are limited.",
+          "link": "Governance can partly offset income-related vulnerability."
+        }
+      }
+    ]
+  },
+  {
+    "id": "geo-3",
+    "title": "Geography Paper 3",
+    "levels": {
+      "HL": "60 min · 28 marks · 20%"
+    },
+    "format": "HL only. Choose one paired question from three; answer both parts: (a) 12 marks and (b) 16 marks on global interactions.",
+    "approach": [
+      "Part (a): develop analysis and relationships; evaluation is not required by its markband.",
+      "Part (b): connect HL topics, scales and perspectives, then reach a justified judgement.",
+      "Use specific evidence, explain how it supports the argument, and link each paragraph to the question."
+    ],
+    "tasks": [
+      {
+        "id": "g3-twelve",
+        "style": "Part (a) · 12-mark analysis",
+        "marks": 12,
+        "question": "Analyse how transport and communication networks influence the distribution of global economic power.",
+        "stimulus": "HL: power, places and networks.",
+        "steps": [
+          "Define global economic power in spatial terms.",
+          "Develop distinct network mechanisms and located examples.",
+          "Connect the mechanisms and explain spatial consequences."
+        ],
+        "model": "Major transport hubs concentrate connectivity and reduce trade costs. Singapore’s port links regional manufacturing and international markets, attracting logistics activity and investment. Digital networks reinforce agglomeration by allowing financial and business services to coordinate across borders; global cities such as London benefit from specialised labour and institutional networks. However, connectivity is uneven: peripheral locations may face high transport costs and limited digital infrastructure. Networks therefore both connect places to global flows and concentrate decision-making in already connected nodes, creating a differentiated geography of power.",
+        "check": [
+          "Multiple developed mechanisms",
+          "Located examples",
+          "Connected spatial analysis"
+        ],
+        "cer": {
+          "claim": "High-connectivity nodes attract economic activity.",
+          "evidence": "Singapore is a major maritime logistics hub.",
+          "reasoning": "Connections reduce transport friction and enable firms to coordinate trade.",
+          "link": "This concentrates economic influence in strategic nodes."
+        }
+      },
+      {
+        "id": "g3-sixteen",
+        "style": "Part (b) · 16-mark synthesis and evaluation",
+        "marks": 16,
+        "question": "Evaluate the claim that globalisation makes societies less resilient to economic and environmental risks.",
+        "stimulus": "HL: networks, human development and diversity, global risks and resilience.",
+        "steps": [
+          "Define resilience and establish criteria (capacity to absorb, adapt and recover).",
+          "Build arguments connecting networks, development and risk across scales.",
+          "Test counterarguments and justify a conditional judgement."
+        ],
+        "model": "Globalisation can amplify risk transmission: tightly connected production networks allow a disruption at a specialised supplier to delay manufacturing elsewhere. Reliance on imported energy or food can expose households to international price shocks, especially where incomes are low. Yet connectivity also creates resilience. Diversified suppliers, international aid and knowledge-sharing can support recovery, while remittances can buffer some households after shocks. Environmental risks likewise cross borders, but scientific cooperation and shared monitoring can improve adaptation. Benefits are uneven: wealthier firms and states can diversify more readily, whereas marginalised workers may bear adjustment costs. Resilience therefore depends less on connectivity alone than on network diversity, institutions, social protection and access to resources. Globalisation increases vulnerability where dependence is concentrated but can strengthen recovery where networks are flexible and inclusive.",
+        "check": [
+          "Explicit cross-topic synthesis",
+          "Different scales and perspectives",
+          "Counterargument and qualified judgement"
+        ],
+        "cer": {
+          "claim": "Concentrated global supply chains may reduce resilience.",
+          "evidence": "Specialised suppliers serve many downstream manufacturers.",
+          "reasoning": "A disruption propagates through dependent firms with few substitutes.",
+          "link": "Network concentration, rather than globalisation itself, increases systemic risk."
+        }
+      }
+    ]
+  }
+]
