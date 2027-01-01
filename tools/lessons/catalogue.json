@@ -159,5 +159,40 @@
     "title": "HL 3.3.11–3.3.12 — Does rewilding create self-reinforcing recovery?",
     "level": "HL",
     "syllabus": "Topic 3.3 – Conservation and regeneration | HL 3.3.11–3.3.12"
+  },
+  {
+    "id": "hl-conservation-success-ecotourism",
+    "subject": "ess",
+    "title": "HL 3.3.13–3.3.14 — Does conservation and ecotourism really work?",
+    "level": "HL",
+    "syllabus": "Topic 3.3 – Conservation and regeneration | HL 3.3.13–3.3.14"
+  },
+  {
+    "id": "hl-water-properties",
+    "subject": "ess",
+    "title": "HL 4.1.7 — Why is water uniquely suited to life?",
+    "level": "HL",
+    "syllabus": "Topic 4.1 – Water systems | HL 4.1.7"
+  },
+  {
+    "id": "hl-ocean-carbon-pumps",
+    "subject": "ess",
+    "title": "HL 4.1.8–4.1.9 — How do oceans store carbon and why does pH change?",
+    "level": "HL",
+    "syllabus": "Topic 4.1 – Water systems | HL 4.1.8–4.1.9"
+  },
+  {
+    "id": "hl-water-stratification",
+    "subject": "ess",
+    "title": "HL 4.1.10–4.1.12 — Why do water bodies stratify and how does warming change them?",
+    "level": "HL",
+    "syllabus": "Topic 4.1 – Water systems | HL 4.1.10–4.1.12"
+  },
+  {
+    "id": "hl-ocean-circulation",
+    "subject": "ess",
+    "title": "HL 4.1.13–4.1.14 — How do upwelling and ocean circulation affect climate and fisheries?",
+    "level": "HL",
+    "syllabus": "Topic 4.1 – Water systems | HL 4.1.13–4.1.14"
   }
 ]

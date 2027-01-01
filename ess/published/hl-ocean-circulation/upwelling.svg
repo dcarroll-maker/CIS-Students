@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="600.999801pt" height="256.822125pt" viewBox="0 0 600.999801 256.822125" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2027-01-01T09:19:28.915721</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 256.822125 
+L 600.999801 256.822125 
+L 600.999801 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 249.622125 
+L 273.518182 249.622125 
+L 273.518182 67.778925 
+L 7.2 67.778925 
+z
+" clip-path="url(#pf3b6a7de1e)" style="fill: #b9daef"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 254.875909 249.622125 
+L 273.518182 249.622125 
+L 273.518182 67.778925 
+L 254.875909 67.778925 
+z
+" clip-path="url(#pf3b6a7de1e)" style="fill: #d5c6a9"/>
+   </g>
+   <g id="FillBetweenPolyCollection_1">
+    <defs>
+     <path id="mfb5f8778c2" d="M 7.2 -189.0432 
+L 7.2 -61.75296 
+L 33.831818 -70.390512 
+L 60.463636 -79.028064 
+L 87.095455 -87.665616 
+L 113.727273 -96.303168 
+L 140.359091 -104.94072 
+L 166.990909 -113.578272 
+L 193.622727 -122.215824 
+L 220.254545 -130.853376 
+L 246.886364 -139.490928 
+L 246.886364 -189.0432 
+L 246.886364 -189.0432 
+L 220.254545 -189.0432 
+L 193.622727 -189.0432 
+L 166.990909 -189.0432 
+L 140.359091 -189.0432 
+L 113.727273 -189.0432 
+L 87.095455 -189.0432 
+L 60.463636 -189.0432 
+L 33.831818 -189.0432 
+L 7.2 -189.0432 
+z
+" style="stroke: #edcaaa; stroke-opacity: 0.95"/>
+    </defs>
+    <g clip-path="url(#pf3b6a7de1e)">
+     <use xlink:href="#mfb5f8778c2" x="0" y="256.822125" style="fill: #edcaaa; fill-opacity: 0.95; stroke: #edcaaa; stroke-opacity: 0.95"/>
+    </g>
+   </g>
+   <g id="line2d_1">
+    <path d="M 7.2 195.069165 
+L 33.831818 186.431613 
+L 60.463636 177.794061 
+L 87.095455 169.156509 
+L 113.727273 160.518957 
+L 140.359091 151.881405 
+L 166.990909 143.243853 
+L 193.622727 134.606301 
+L 220.254545 125.968749 
+L 246.886364 117.331197 
+" clip-path="url(#pf3b6a7de1e)" style="fill: none; stroke: #315b75; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="264.197045" y="58.686765" transform="rotate(-0 264.197045 58.686765)">Peru</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #263d35" x="15.189545" y="58.686765" transform="rotate(-0 15.189545 58.686765)">West</text>
+   </g>
+   <g id="patch_4">
+    <path d="M 180.609302 39.734519 
+Q 110.883068 41.009426 43.392529 42.243454 
+" style="fill: none; stroke: #702438; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 48.235603 44.555302 
+L 43.392529 42.243454 
+L 48.147852 39.756105 
+" style="fill: none; stroke: #702438; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="220.254545" y="42.320877" transform="rotate(-0 220.254545 42.320877)">Trade winds</text>
+   </g>
+   <g id="patch_5">
+    <path d="M 219.165074 183.527358 
+Q 230.128459 137.990591 240.568447 94.627773 
+" style="fill: none; stroke: #3c7868; stroke-width: 2; stroke-linecap: round"/>
+    <path d="M 237.687725 98.048511 
+L 240.568447 94.627773 
+L 241.576603 98.984793 
+" style="fill: none; stroke: #3c7868; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #263d35" x="241.56" y="195.069165" transform="rotate(-0 241.56 195.069165)">Upwelling</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #263d35" x="20.515909" y="231.437805" transform="rotate(-0 20.515909 231.437805)">Cold deeper water</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="140.359091" y="16.318125" transform="rotate(-0 140.359091 16.318125)">Normal: strong easterlies</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_6">
+    <path d="M 326.781818 249.622125 
+L 593.1 249.622125 
+L 593.1 67.778925 
+L 326.781818 67.778925 
+z
+" clip-path="url(#pa6684961de)" style="fill: #b9daef"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 574.457727 249.622125 
+L 593.1 249.622125 
+L 593.1 67.778925 
+L 574.457727 67.778925 
+z
+" clip-path="url(#pa6684961de)" style="fill: #d5c6a9"/>
+   </g>
+   <g id="FillBetweenPolyCollection_2">
+    <defs>
+     <path id="md1bb2e75ea" d="M 326.781818 -189.0432 
+L 326.781818 -89.02944 
+L 353.413636 -89.938656 
+L 380.045455 -90.847872 
+L 406.677273 -91.757088 
+L 433.309091 -92.666304 
+L 459.940909 -93.57552 
+L 486.572727 -94.484736 
+L 513.204545 -95.393952 
+L 539.836364 -96.303168 
+L 566.468182 -97.212384 
+L 566.468182 -189.0432 
+L 566.468182 -189.0432 
+L 539.836364 -189.0432 
+L 513.204545 -189.0432 
+L 486.572727 -189.0432 
+L 459.940909 -189.0432 
+L 433.309091 -189.0432 
+L 406.677273 -189.0432 
+L 380.045455 -189.0432 
+L 353.413636 -189.0432 
+L 326.781818 -189.0432 
+z
+" style="stroke: #edcaaa; stroke-opacity: 0.95"/>
+    </defs>
+    <g clip-path="url(#pa6684961de)">
+     <use xlink:href="#md1bb2e75ea" x="0" y="256.822125" style="fill: #edcaaa; fill-opacity: 0.95; stroke: #edcaaa; stroke-opacity: 0.95"/>
+    </g>
+   </g>
+   <g id="line2d_2">
+    <path d="M 326.781818 167.792685 
+L 353.413636 166.883469 
+L 380.045455 165.974253 
+L 406.677273 165.065037 
+L 433.309091 164.155821 
+L 459.940909 163.246605 
+L 486.572727 162.337389 
+L 513.204545 161.428173 
+L 539.836364 160.518957 
+L 566.468182 159.609741 
+" clip-path="url(#pa6684961de)" style="fill: none; stroke: #315b75; stroke-width: 1.5; stroke-linecap: square"/>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="583.778864" y="58.686765" transform="rotate(-0 583.778864 58.686765)">Peru</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #263d35" x="334.771364" y="58.686765" transform="rotate(-0 334.771364 58.686765)">West</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 500.196485 40.241777 
+Q 467.750955 41.2503 436.422919 42.224088 
+" style="fill: none; stroke: #702438; stroke-linecap: round"/>
+    <path d="M 441.295167 44.4738 
+L 436.422919 42.224088 
+L 441.146037 39.676117 
+" style="fill: none; stroke: #702438; stroke-linecap: round"/>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="539.836364" y="42.320877" transform="rotate(-0 539.836364 42.320877)">Trade winds</text>
+   </g>
+   <g id="patch_9">
+    <path d="M 532.556707 172.730011 
+Q 546.211576 156.255932 559.295662 140.470481 
+" style="fill: none; stroke: #3c7868; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 555.203229 142.273808 
+L 559.295662 140.470481 
+L 558.282863 144.826424 
+" style="fill: none; stroke: #3c7868; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_10">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(480.794943 183.871353)">Weaker nutrient</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #263d35" transform="translate(528.201193 195.069165)">supply</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #263d35" x="340.097727" y="231.437805" transform="rotate(-0 340.097727 231.437805)">Cold deeper water</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 12px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #263d35" x="459.940909" y="16.318125" transform="rotate(-0 459.940909 16.318125)">El Niño: weaker easterlies</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf3b6a7de1e">
+   <rect x="7.2" y="22.318125" width="266.318182" height="227.304"/>
+  </clipPath>
+  <clipPath id="pa6684961de">
+   <rect x="326.781818" y="22.318125" width="266.318182" height="227.304"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "id": "hl-ocean-carbon-pumps",
+  "subject": "ess",
+  "title": "HL 4.1.8–4.1.9 — How do oceans store carbon and why does pH change?",
+  "level": "HL",
+  "syllabus": "Topic 4.1 – Water systems | HL 4.1.8–4.1.9",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to analyse short- and long-term ocean carbon sequestration and explain how uptake of atmospheric CO₂ changes seawater chemistry and ecosystems.\n\n**HL syllabus:** 4.1.8–4.1.9 (first assessment 2026).\n\n**Key concepts:** Systems, change, equilibrium, resilience and sustainability.\n\n**Inquiry questions:**\n- Distinguish physical and biological carbon pumps.\n- Explain why CO₂ uptake leads to ocean acidification.\n- Evaluate limits to the ocean carbon sink.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
+    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Carbon sink | A system that absorbs more carbon than it releases over a specified period. |\n| Sequestration | Transfer and storage of carbon away from the atmosphere. |\n| Acidification | A decrease in pH caused here by dissolved CO₂. |\n| Carbonate ion | CO₃²⁻, a building block of calcium carbonate shells and skeletons. |\n| Biological pump | Transfer of organic carbon from surface waters to depth by biological activity. |",
+    "starter": "## Engage — Carbon removal with a cost\n1. Retrieve one carbon store and one flux from Topic 2.3.\n2. Watch the NOAA acidification demonstration. Predict whether CO₂ removal from the atmosphere can harm marine organisms.\n3. Close devices. Use the printed carbon cards.\n**Support:** Sink means net uptake rather than permanent storage. **Challenge:** Can seawater acidify while staying alkaline?",
+    "acquire": "## Explore — Card sequence and pH\n1. In pairs, sort cards into the physical pathway (air-sea exchange, dissolved carbon, downward transport) and biological pathway (photosynthesis, food webs, sinking particles, decomposition/burial).\n2. Annotate stores and flows using boxes and arrows; add time labels: rapid surface exchange, centuries of ocean transport, very long sediment storage.\n3. NOAA reports ocean absorption of about 30% of emitted CO₂; surface ocean pH has fallen by roughly 0.1 unit since industrialisation. Using pH 8.2 and 8.1, calculate the relative H⁺ increase: 10^(8.2−8.1)−1. Convert to percentage.\n**Support:** use 10^0.1=1.259. **Challenge:** Separate storage at depth from geological sequestration.\n\n## Explain — Mechanisms and limits\nCO₂ exchanges with the atmosphere; dissolved CO₂ forms carbonic acid which partly dissociates, increasing H⁺ and bicarbonate. H⁺ combines with carbonate, reducing availability of carbonate for calcification. The pH falls but typical seawater remains above 7. Cold dense waters can transport dissolved inorganic carbon into the deep ocean. Photosynthesis incorporates carbon into biomass; some organic matter and calcium carbonate particles sink. Most organic matter is remineralised; a small fraction is buried in sediments, storing carbon over geological timescales; under suitable conditions organic deposits can become fossil fuels. Warming reduces physical solubility, stronger stratification can restrict transport, and carbonate buffering changes as dissolved carbon accumulates; the sink is not unlimited.",
+    "apply": "## Elaborate — Ocean carbon accounting\n1. Read the NOAA evidence card and build a consequence chain: fossil CO₂ → ocean uptake → pH/carbonate change → calcifier stress → food web and livelihood impacts.\n2. Pair discussion: Hong Kong oyster farming and coastal calcifiers could face changes in carbonate chemistry; local salinity and respiration also influence pH. Identify data required to assess the risk locally rather than assuming global pH applies at every site.\n3. Individually write CER evaluating “the ocean will solve the CO₂ problem”.\n**Support:** ocean uptake moderates atmospheric increase but… **Challenge:** explain why biological carbon is not automatically permanently removed.\n**TOK:** How can global mean data hide local variability?\n**CAS:** Create a shellfish-and-carbon-cycle awareness poster for the school.\n**International-mindedness:** Consider shellfish growers and coastal consumers in different regions.",
+    "plenary": "## Evaluate — Exit ticket\nSeparate short-term dissolved carbon from longer-term biomass/sediment sequestration, and explain one limitation and one ecological consequence.",
+    "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
+    "further": "Original learning resources. Scientific data and named cases are sourced below. Planning reference: Oxford ESS Course Companion, Rutherford and Williams (2024), pp. 350–359."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 6
+    },
+    {
+      "key": "acquire",
+      "minutes": 18
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 8
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Calculate the percentage increase in H⁺ from pH 8.2 to 8.1 (10^0.1 = 1.259)."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain the chemical mechanism linking atmospheric CO₂ to reduced carbonate and shell formation."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Distinguish",
+      "marks": 4,
+      "prompt": "Distinguish the physical and biological ocean carbon pumps and explain a limitation of long-term storage."
+    }
+  ],
+  "resources": [
+    {
+      "id": "worksheet",
+      "title": "Printable activities and assessment",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1EEOGCxYLIPcJWyZx2JBrgu5vswwFwK70/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Print-ready student notes",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1M0gBcHarOf7O7aeql5nYzKl9GApE6hiB/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-doc",
+      "title": "Editable student notes",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1V2P_BIjG1YEaa6Xw5nHcSmw2hulH2ClMH-A3ofUcm9c/edit?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "video",
+      "title": "NOAA — Ocean acidification demonstration",
+      "url": "https://www.youtube.com/watch?v=xuttOKcTPQs",
+      "section": "starter",
+      "type": "video",
+      "source": "NOAA — Ocean acidification demonstration",
+      "licence": "Official YouTube player",
+      "approved": true
+    },
+    {
+      "id": "pumps",
+      "title": "Physical and biological ocean carbon pumps",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-ocean-carbon-pumps/pumps.svg",
+      "section": "acquire",
+      "type": "image",
+      "source": "Physical and biological ocean carbon pumps",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Physical and biological ocean carbon pumps",
+      "displayWidth": 50
+    },
+    {
+      "id": "ph",
+      "title": "Hydrogen ion concentration change from pH 8.2 to 8.1",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-ocean-carbon-pumps/ph.svg",
+      "section": "apply",
+      "type": "image",
+      "source": "Hydrogen ion concentration change from pH 8.2 to 8.1",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Hydrogen ion concentration change from pH 8.2 to 8.1",
+      "displayWidth": 50
+    },
+    {
+      "id": "noaa",
+      "title": "NOAA — Ocean acidification",
+      "url": "https://www.noaa.gov/education/resource-collections/ocean-coasts/ocean-acidification",
+      "section": "further",
+      "type": "reading",
+      "source": "NOAA — Ocean acidification",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "chem",
+      "title": "NOAA — What is ocean acidification?",
+      "url": "https://oceanservice.noaa.gov/facts/acidification.html",
+      "section": "further",
+      "type": "reading",
+      "source": "NOAA — What is ocean acidification?",
+      "licence": "Source link",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

@@ -1,0 +1,150 @@
+{
+  "schema": 1,
+  "id": "hl-water-stratification",
+  "subject": "ess",
+  "title": "HL 4.1.10–4.1.12 — Why do water bodies stratify and how does warming change them?",
+  "level": "HL",
+  "syllabus": "Topic 4.1 – Water systems | HL 4.1.10–4.1.12",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to analyse temperature, density, oxygen and nutrients across stratified waters, and explain how warming and salinity alter mixing.\n\n**HL syllabus:** 4.1.10–4.1.12 (first assessment 2026).\n\n**Key concepts:** Systems, change, equilibrium, resilience and sustainability.\n\n**Inquiry questions:**\n- Explain freshwater’s 4°C density maximum and winter survival.\n- Analyse thermocline, oxygen and nutrient profiles.\n- Evaluate evidence of increasing ocean stratification and consequences for Hong Kong.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
+    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Stratification | Formation of persistent layers of differing density. |\n| Thermocline | Zone of rapid temperature change with depth. |\n| Mixed layer | Surface layer mixed by wind and other processes. |\n| Hypoxia | Low dissolved oxygen that can stress aquatic organisms. |\n| Salinity | Concentration of dissolved salts in water. |",
+    "starter": "## Engage — The layer puzzle\n1. Show two water columns: warm fresh water above colder/saltier water. Predict which is denser.\n2. Watch the opening excerpt of Jon Bergmann’s thermocline explanation. Identify the layers and predict mixing.\n3. Close devices. Work on the printed profiles.\n**Support:** density increases with salinity and usually decreases with warming. **Challenge:** Recall the freshwater exception below 4°C.",
+    "acquire": "## Explore — Interpret vertical profiles\n1. Using Activity A, annotate the provided hypothetical lake profiles: summer 0, 5, 10, 15, 20 m: temperature 24, 23, 15, 8, 7°C; DO 9, 8, 6, 3, 2 mg/L; nutrient index 1, 2, 4, 8, 10. Identify the thermocline and calculate temperature gradient between 5 and 15 m.\n2. Draw a winter freshwater lake with surface ice and liquid near 4°C at depth. Explain how density preserves a refuge.\n3. Each student compares the summer profiles; pairs explain why deeper cold water can be oxygen-poor despite high gas solubility.\n**Support:** plot depth downwards. **Challenge:** distinguish actual concentrations from saturation and explain possible deep nutrient accumulation.\n\n## Explain — Layering and changes\nWarm surface water is generally less dense; cold deep water is denser. Wind mixes the upper mixed layer, but density gradients inhibit vertical exchange. In freshwater, density peaks at approximately 4°C; colder water floats, surface ice insulates. Thermoclines occur in deep lakes and oceans; coastal salt gradients can reinforce stratification. Surface photosynthesis and atmospheric exchange may raise O₂, while respiration and restricted replenishment can reduce deep O₂; sinking matter and remineralisation can enrich deep nutrients. These profiles vary and are not universal. Li et al. (2020) found global ocean stratification increased 5.3% over 1960–2018 (0–2000 m), about 71% of the increase in the upper 200 m. Warming strengthens density contrasts; freshening, including Antarctic meltwater, can strengthen layering locally.",
+    "apply": "## Elaborate — Hong Kong water-quality briefing\n1. Read the 2000–2017 Pearl River estuary monitoring study summary: DO stratification was pronounced in summer and less distinct in winter. Identify temperature, salinity, nutrient input and respiration mechanisms.\n2. Each pair builds a causal model: warming/freshening → stronger density gradient → less mixing → possible deep hypoxia and less surface nutrient supply. Add one competing factor.\n3. Design a sampling protocol on paper: replicate profiles across seasons, sites and depths; record temperature, salinity and DO using consistent methods. Choose Spearman rank for a monotonic relationship if suitable and discuss confounding.\n**Support:** independent variable depth; response variables T, DO, salinity. **Challenge:** why do correlations not demonstrate causation?\n**TOK:** How do models simplify ocean variability?\n**CAS:** With school approval, communicate local wetland/water-quality monitoring evidence.\n**International-mindedness:** Compare subtropical estuaries and Antarctic freshening.",
+    "plenary": "## Evaluate — Exit ticket\nExplain why the thermocline restricts mixing, why deep O₂ may decline, and how warming or freshening changes density structure.",
+    "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
+    "further": "Original learning resources. Scientific data and named cases are sourced below. Planning reference: Oxford ESS Course Companion, Rutherford and Williams (2024), pp. 350–359."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 6
+    },
+    {
+      "key": "acquire",
+      "minutes": 18
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 8
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Calculate the average temperature decrease per metre from 23°C at 5 m to 8°C at 15 m."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain why deep water can have low DO despite being colder and why deep nutrients may accumulate."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how warming and freshening may increase stratification and one ecological consequence."
+    }
+  ],
+  "resources": [
+    {
+      "id": "worksheet",
+      "title": "Printable activities and assessment",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/16qeRf2QkdZGSNkvWzC47wq1Wl3pXyLjF/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Print-ready student notes",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1dDb1RtFpP8BsDw2By4XmUVi5bUGFUgmP/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-doc",
+      "title": "Editable student notes",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/11vW8fDA85j51PePjTKV-76DpYGhjg_qK5q-vUgf08cY/edit?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "video",
+      "title": "Jon Bergmann — Ocean thermocline and pycnocline (opening excerpt)",
+      "url": "https://www.youtube.com/watch?v=YSuG06FUfjE",
+      "section": "starter",
+      "type": "video",
+      "source": "NASA Scientific Visualization Studio — Thermohaline circulation (opening visualisation)",
+      "licence": "Official YouTube player",
+      "approved": true
+    },
+    {
+      "id": "profiles",
+      "title": "Hypothetical stratified lake depth profiles",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stratification/profiles.svg",
+      "section": "acquire",
+      "type": "image",
+      "source": "Hypothetical stratified lake depth profiles",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Hypothetical stratified lake depth profiles",
+      "displayWidth": 50
+    },
+    {
+      "id": "trend",
+      "title": "Observed global stratification increase distribution",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stratification/trend.svg",
+      "section": "apply",
+      "type": "image",
+      "source": "Observed global stratification increase distribution",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Observed global stratification increase distribution",
+      "displayWidth": 50
+    },
+    {
+      "id": "li",
+      "title": "Li et al. 2020 Nature Climate Change",
+      "url": "https://www.nature.com/articles/s41558-020-00918-2",
+      "section": "further",
+      "type": "reading",
+      "source": "Li et al. 2020 Nature Climate Change",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "hk",
+      "title": "Pearl River estuary dissolved oxygen study",
+      "url": "https://www.mdpi.com/2073-4441/12/9/2475",
+      "section": "further",
+      "type": "reading",
+      "source": "Pearl River estuary dissolved oxygen study",
+      "licence": "Source link",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

@@ -1,0 +1,170 @@
+{
+  "schema": 1,
+  "id": "hl-ocean-circulation",
+  "subject": "ess",
+  "title": "HL 4.1.13–4.1.14 — How do upwelling and ocean circulation affect climate and fisheries?",
+  "level": "HL",
+  "syllabus": "Topic 4.1 – Water systems | HL 4.1.13–4.1.14",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to explain how wind-driven upwelling and density-driven circulation redistribute nutrients and heat and evaluate consequences of changes.\n\n**HL syllabus:** 4.1.13–4.1.14 (first assessment 2026).\n\n**Key concepts:** Systems, change, equilibrium, resilience and sustainability.\n\n**Inquiry questions:**\n- Explain how coastal upwelling supports productivity.\n- Explain thermohaline circulation using temperature, salinity and density.\n- Analyse consequences of ENSO and freshwater inputs.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
+    "notes": "## Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Upwelling | Vertical movement of deeper water toward the surface. |\n| Thermohaline circulation | Large-scale circulation associated with density differences caused by temperature and salinity. |\n| Ekman transport | Net wind-driven surface-layer transport affected by Earth’s rotation. |\n| ENSO | El Niño–Southern Oscillation, coupled tropical Pacific ocean–atmosphere variability. |\n| AMOC | Atlantic Meridional Overturning Circulation, a major Atlantic heat transport system. |",
+    "starter": "## Engage — Where do fish congregate?\n1. Retrieve the effects of stratification on nutrient movement.\n2. Watch NASA/NOAA’s global ocean circulation overview. Distinguish horizontal transport from vertical movement.\n3. Close devices. Prepare blue/red arrows and paper maps.\n**Support:** cold nutrient-rich water rises at upwelling zones. **Challenge:** why are not all cold waters productive?",
+    "acquire": "## Explore — Physical models and map\n1. Use a shallow transparent tray, room-temperature water and coloured cooler saline water supplied by the teacher. Predict movement before gently adding each at one end; record observations and explain density. Do not drink or spill water.\n2. Annotate the coastal upwelling diagram: wind, offshore net surface transport, deep replacement water, nutrients, phytoplankton, fish. Use the normal eastern tropical Pacific model, then weaken trade winds for El Niño.\n3. Individual sketch: surface warm water moves north in Atlantic, heat loss and salinity increase density, sinking forms deep southward return, upwelling/mixing elsewhere.\n**Support:** labelled arrows and “because density…”. **Challenge:** explain why the tray model cannot reproduce rotation, winds or complex ocean geometry.\n\n## Explain — Mechanisms and effects\nWind stress and Coriolis effects can move surface water offshore, allowing deeper, colder nutrient-rich water to replace it. Nutrients support phytoplankton growth if light is available, then food webs and fisheries. Upwelling also occurs in lakes through seasonal wind and mixing; El Niño often weakens eastern equatorial Pacific upwelling as trade winds and thermocline slope change, reducing supply of nutrients to sunlit surface water. Thermohaline circulation reflects temperature and salinity density differences: warm Atlantic currents transport heat north, cooling and salinity effects promote sinking in high latitudes, deep water moves south and mixes/upwells elsewhere. More freshwater from melting ice or precipitation can lower surface density and inhibit sinking; wind, tides, mixing and geography are also important. The conveyor belt is a simplified model, not a single pipe.\n\n**Observed comparison:** NOAA reports that in normal tropical Pacific conditions, western surface water is about 8°C warmer than near South America, sea level near Indonesia is about 46 cm higher than near Peru, and the western warm layer is about 150 m deep. Annotate the comparison on your diagram. These are typical differences, not fixed annual values.",
+    "apply": "## Elaborate — Fisheries and climate decisions\n1. Examine the Peru/Humboldt upwelling case: normal upwelling supports a productive anchoveta ecosystem, while El Niño can reduce nutrient delivery and alter fish distribution. Contrast with Hong Kong coastal fisheries, where monsoons, freshwater inputs and regional mixing also affect productivity.\n2. Groups compare the consequences of weaker upwelling and weaker North Atlantic overturning using a two-column causal chain; each member writes an independent conclusion.\n3. Evaluate why a weakening circulation does not imply immediate universal cooling. Consider redistribution of heat, greenhouse warming, regional differences and uncertainty.\n**Support:** surface transport → replacement → nutrients → productivity. **Challenge:** explain why global circulation models require observations and include wind forcing.\n**TOK:** What can a simplified conveyor diagram explain, and what does it omit?\n**CAS:** Create a school seafood-sustainability information poster using evidence.\n**International-mindedness:** Compare fishers in Peru and Hong Kong and climate impacts across Atlantic regions.",
+    "plenary": "## Evaluate — Exit ticket\nDraw two distinct causal chains: wind-driven upwelling and density-driven sinking. Explain one potential consequence of weakened circulation in each.",
+    "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
+    "further": "Original learning resources. Scientific data and named cases are sourced below. Planning reference: Oxford ESS Course Companion, Rutherford and Williams (2024), pp. 350–359."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 6
+    },
+    {
+      "key": "acquire",
+      "minutes": 18
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 8
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how wind-driven coastal upwelling promotes marine productivity."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how temperature and salinity drive North Atlantic deep-water formation and heat redistribution."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "HL",
+      "command": "Evaluate",
+      "marks": 6,
+      "prompt": "Evaluate the claim that weakening the ocean conveyor belt would lead to immediate global cooling, referring to freshwater input and the limitations of simplified models."
+    }
+  ],
+  "resources": [
+    {
+      "id": "worksheet",
+      "title": "Printable activities and assessment",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1g-lw3S7eje-fSC4jUljaU39f-SNTFksI/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Print-ready student notes",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1cuPV0MIFouPfOMDjXNi4GjMxtsgzI348/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-doc",
+      "title": "Editable student notes",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1riW4gRVMta27Pn38aBNff9K-_pBJO-rJDsQLEY6tbbI/edit?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS resource",
+      "licence": "CIS student-domain reader",
+      "approved": true
+    },
+    {
+      "id": "video",
+      "title": "NOAA Science On a Sphere — Ocean circulation",
+      "url": "https://www.youtube.com/watch?v=nynY62-ziSY",
+      "section": "starter",
+      "type": "video",
+      "source": "NOAA Science On a Sphere — Ocean circulation",
+      "licence": "Official YouTube player",
+      "approved": true
+    },
+    {
+      "id": "upwelling",
+      "title": "Coastal upwelling: normal conditions and El Niño",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-ocean-circulation/upwelling.svg",
+      "section": "acquire",
+      "type": "image",
+      "source": "Coastal upwelling: normal conditions and El Niño",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Coastal upwelling: normal conditions and El Niño",
+      "displayWidth": 50
+    },
+    {
+      "id": "conveyor",
+      "title": "Simplified Atlantic overturning and heat transport",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-ocean-circulation/conveyor.svg",
+      "section": "apply",
+      "type": "image",
+      "source": "Simplified Atlantic overturning and heat transport",
+      "licence": "Original CIS learning resource",
+      "approved": true,
+      "alt": "Simplified Atlantic overturning and heat transport",
+      "displayWidth": 50
+    },
+    {
+      "id": "nasa",
+      "title": "NASA visualisation — Thermohaline circulation",
+      "url": "https://www.youtube.com/watch?v=jOVvXDI0KbY",
+      "section": "further",
+      "type": "reading",
+      "source": "NASA visualisation — Thermohaline circulation",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "noaa",
+      "title": "NOAA — What is upwelling?",
+      "url": "https://oceanexplorer.noaa.gov/ocean-fact/upwelling/",
+      "section": "further",
+      "type": "reading",
+      "source": "NOAA — What is upwelling?",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "enso",
+      "title": "NOAA — El Niño and La Niña",
+      "url": "https://www.noaa.gov/education/resource-collections/weather-atmosphere/el-nino",
+      "section": "further",
+      "type": "reading",
+      "source": "NOAA — El Niño and La Niña",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "enso-compare",
+      "title": "NOAA – normal Pacific and ENSO patterns",
+      "type": "reading",
+      "url": "https://www.noaa.gov/jetstream/tropical/enso/enso-patterns",
+      "section": "further",
+      "source": "NOAA",
+      "licence": "Source link",
+      "approved": true
+    }
+  ],
+  "approved": true
+}
