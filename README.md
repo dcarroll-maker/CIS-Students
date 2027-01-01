@@ -161,3 +161,7 @@ Existing lesson and data assets are retained. The public case library includes o
 - [Syllabus Overview Videos](tools/lessons/ess-overview-videos.html?subject=ess) — exclusively Mr Kremer, current syllabus, thumbnail cards and HL chapters.
 - [Release notes and verification](ESS_OVERVIEW_VIDEOS_CHANGELOG.md).
 
+
+## Exam Writing Centre V5.12.0 · 1 January 2027
+- [ESS Exam Writing Centre](tools/study/exam-writing.html?subject=ess) · [Geography Exam Writing Centre](tools/study/exam-writing.html?subject=geography)
+- [Changelog](EXAM_WRITING_V5120_CHANGELOG.md) · [Audit](EXAM_WRITING_V5120_AUDIT.md)
