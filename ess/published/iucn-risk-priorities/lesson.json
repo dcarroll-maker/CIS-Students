@@ -8,7 +8,7 @@
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to interpret extinction-risk evidence and justify conservation priorities for different stakeholders.\n\n**SL syllabus (also shared with HL):** 3.2.4–3.2.5 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, change, resilience and sustainability.\n\n**Inquiry questions:**\n- Outline how the IUCN evaluates extinction risk.\n- Distinguish risk from conservation priority.\n- Justify actions by governments, NGOs and individuals.\n\n**ATL:** Thinking — analyse evidence, construct causal models and evaluate uncertainty; Social — compare explanations and defend an individual conclusion.\n\n**Materials:** Print the activity pack; pens, mini-whiteboards and calculator. Project video, then close student devices.",
     "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Red List | IUCN classification of species by global extinction risk. |\n| Threatened | Vulnerable, Endangered or Critically Endangered. |\n| Data Deficient | Available evidence is insufficient to assess risk. |\n| Endemism | Restriction to a geographical area. |\n| Population fragmentation | Separation into smaller, isolated groups. |\n| Extinction risk | Likelihood of extinction over a specified period. |\n| Population trend | Direction and rate of change in population size over time. |\n\n",
-    "starter": "## Engage — Which species is most at risk?\n1. Retrieve two drivers of biodiversity loss.\n2. Watch the Red List introduction; write one purpose of the list.\n3. Devices closed: rank LC, VU and CR on mini-whiteboards. Is a locally common endemic automatically safe?\n**Support:** CR means critically endangered. **Challenge:** What information is missing from a local count?",
+    "starter": "## Engage — Which species is most at risk?\n1. Retrieve two drivers of biodiversity loss.\n2. Watch IUCN’s own Red List introduction. Identify evidence behind the assessment and a use for conservation; figures are historical (2014).\n3. Devices closed: rank LC, VU and CR on mini-whiteboards. Is a locally common endemic automatically safe?\n**Support:** CR means critically endangered. **Challenge:** What information is missing from a local count?",
     "acquire": "## Explore — Evidence detective\nUse Activity A. The five evidence dimensions are population reduction, geographic range, small population and decline, very small/restricted population, and quantitative analysis of extinction probability.\n1. In pairs match each fictional case to the most relevant dimension: A: 70% decline over a defined period; B: tiny fragmented range; C: few mature adults and declining; D: tiny stable population; E: modelled extinction probability.\n2. Explain why no precise category can be assigned from these short statements alone.\n3. Each student writes one additional measurement needed.\n**Support:** Underline reduction, range, size or probability. **Challenge:** Explain why uncertainty is not evidence of low risk.\n\n## Explain — Reading the Red List\nRisk categories from lower to greater assessed risk: LC, NT, VU, EN, CR, EW, EX. VU/EN/CR are formally threatened. DD and NE are not risk ranks. Assessment uses standard quantitative criteria with specified time periods and thresholds; meeting any eligible criterion can determine a classification. A category describes extinction risk, not the only determinant of conservation priority. Government laws and funding, NGO research and habitat work, and individual consumer or citizen actions can respond to evidence.",
     "apply": "## Elaborate — Romer's tree frog: from evidence to action\nThis endemic Hong Kong frog was assessed as Endangered in 2020; AFCD's 2022–2027 action plan describes monitoring and habitat measures. Global risk and local trends must be distinguished.\n1. Groups of three represent government, NGO, resident. Read the case and allocate three hypothetical action tokens: protect breeding sites, survey populations, restore habitat, public outreach.\n2. Agree a priority and defend it with ecological evidence, feasibility and one trade-off.\n3. Independently record your own ranking and explain one change you made after hearing another stakeholder.\n**Support:** Protect ___ because ___. **Challenge:** Explain why an expensive flagship project is not always the best relative priority.\n**TOK:** How should uncertainty influence classification and action?\n**CAS:** Participate in an authorised citizen-science biodiversity survey.\n**International-mindedness:** Compare resources available to conservation agencies in richer and poorer regions.",
     "plenary": "## Evaluate — Exit ticket\nName two IUCN evidence dimensions; explain why DD is not LC; recommend one conservation action for the frog and justify it using evidence.",
@@ -58,6 +58,20 @@
       "command": "Justify",
       "marks": 3,
       "prompt": "Justify a government or NGO conservation priority for an endemic species whose habitat is fragmented."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Identify",
+      "marks": 2,
+      "prompt": "Resource A — Limited conservation budget. Hypothetical assessments: species A has 80 mature individuals, restricted range and declining recruitment; B has 1,200 mature individuals, stable trend and broad range; C has unknown abundance and little survey effort. (Original classroom model; not observations.) Identify two pieces of evidence suggesting A is vulnerable.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Justify",
+      "marks": 4,
+      "prompt": "Using Resource A (Limited conservation budget), justify how a conservation authority might allocate funds to A and C without assigning either an IUCN category from these data alone.",
+      "level": "SL/HL"
     }
   ],
   "resources": [
@@ -89,16 +103,6 @@
       "section": "background",
       "source": "Original CIS resource",
       "licence": "CIS student-domain reader",
-      "approved": true
-    },
-    {
-      "id": "video",
-      "title": "The IUCN Red List — Mongabay",
-      "url": "https://www.youtube.com/watch?v=mow8iVT27Sw",
-      "section": "starter",
-      "type": "video",
-      "source": "The IUCN Red List — Mongabay",
-      "licence": "Official YouTube player",
       "approved": true
     },
     {
@@ -155,6 +159,37 @@
       "licence": "Thomas Brown · CC BY 2.0",
       "alt": "Romer’s tree frog",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-video-1",
+      "title": "IUCN — The Red List: A Barometer of Life",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=VukyqMajAOU",
+      "section": "starter",
+      "source": "International Union for Conservation of Nature",
+      "licence": "Link to publisher; independent viewing",
+      "alt": "",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/iucn-risk-priorities/assets/7d9c02c0e5d2a6c74d74c70d.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1IjLSCjLDbRwHaX8Og_PsVxQuo86fhzxJEFPzYzeDyaM",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

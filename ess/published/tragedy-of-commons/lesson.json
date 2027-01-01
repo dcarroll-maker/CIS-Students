@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 4,
       "prompt": "Evaluate one collective response to ocean plastic pollution."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Commons rules trial. In a classroom fishery model, stock starts at 40 game tokens. In one round, harvest is 24; survivors regenerate by 50%, rounded down. In an alternative round, harvest is 12 under an agreed limit. Assume carrying capacity is 40 tokens. (Original classroom model; not observations.) Calculate resulting stock for both rounds after regeneration.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Commons rules trial), evaluate a group harvest limit as a solution to tragedy of the commons.",
+      "level": "SL/HL"
     }
   ],
   "resources": [
@@ -165,6 +179,26 @@
       "licence": "NOAA · public domain",
       "alt": "Marine debris at Kure Atoll",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/tragedy-of-commons/assets/74e719067292aa3dfe3dae6d.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1KrfeC281bvhbzB5TYATucsLBYSg9XfGfAahit7u1qAY",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

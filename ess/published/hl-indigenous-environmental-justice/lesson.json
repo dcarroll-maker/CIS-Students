@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 6,
       "prompt": "Evaluate a conservation strategy involving restrictions on traditional resource use, using distributional, procedural and recognition justice."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Identify",
+      "marks": 2,
+      "prompt": "Resource A — Assess a management proposal. A fictional reserve plan restricts seasonal access, excludes Indigenous rights holders from decision-making and allocates tourism income to an external operator. A revised plan proposes community-led management and transparent ecological monitoring. (Original classroom model; not observations.) Identify two justice concerns in the original proposal.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Assess a management proposal), evaluate the revised proposal using ecological outcomes and at least two justice dimensions.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -155,6 +169,26 @@
       "licence": "Nrg800 · CC BY-SA 3.0",
       "alt": "Arnhem Land tropical savanna ecoregion map",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-indigenous-environmental-justice/assets/f05a3a9bb1424e0cb140db47.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1gy0Chu8H1gJb1mM_Nfj_6qKPhgysgUGT8eizPIMwIy8",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

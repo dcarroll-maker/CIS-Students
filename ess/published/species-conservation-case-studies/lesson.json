@@ -58,6 +58,20 @@
       "command": "Explain",
       "marks": 3,
       "prompt": "Explain one ecological and one social consequence of species decline using a named example."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Evaluate recovery evidence. The lesson’s Iberian lynx example reports 62 mature individuals (2001) and 648 (2022), using IUCN assessment figures. Habitat protection, prey recovery and reintroduction were implemented. Source: IUCN Red List press release, 20 June 2024. Calculate the percentage increase in mature individuals.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Using Resource A (Evaluate recovery evidence), explain why a population increase supports conservation success but does not identify which intervention caused it.",
+      "level": "SL/HL"
     }
   ],
   "resources": [
@@ -165,6 +179,26 @@
       "licence": "Public domain",
       "alt": "Martha, last passenger pigeon (mounted specimen)",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/species-conservation-case-studies/assets/e13e3d6c2e9baf077850d810.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1ZWOWlKJ-nrUDeyYp-kNysNr4vF2TNkaGLJGeNTskzt0",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

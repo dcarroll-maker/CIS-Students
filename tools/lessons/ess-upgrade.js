@@ -9,6 +9,9 @@ CISLesson.render=function(root,lesson,opts){
  const image=(src,alt)=>{const i=el('img');i.src=src;i.alt=alt;i.loading='lazy';return i};
  const card=(title,desc,href,src,alt)=>{const a=link(undefined,href,'ess-opening-card');a.append(image(src,alt));const c=el('div');c.append(el('h3',title),el('p',desc));a.append(c);return a};
  const resources=el('div',undefined,'ess-opening-grid');
+ const primaryVideo=lesson.resources.find(r=>r.type==='video'&&r.approved===true&&CISLesson.embedUrl(r.url,'video'));
+ const primaryUrl=primaryVideo?.url||('https://www.youtube.com/watch?v='+m.video+'&t='+m.videoStart+'s');
+ const primaryTitle=primaryVideo?.title||'Mr Kremer · topic review';
  resources.append(card('Textbook reading','Oxford 2024 • '+m.chapter+' • Topic '+m.topic+' • printed pp. '+m.pages,'https://drive.google.com/file/d/19UE0nJOYc6pIFy4yLeiBCn3Ns8Y0hVT0/view','https://cdn11.bigcommerce.com/s-zkx5lhzlf8/images/stencil/1500x1500/products/2222048/8639216/9781382044011__55828.1743229175.jpg?c=1','Oxford Environmental Systems and Societies Course Companion cover'));
  resources.append(card('Mr Kremer · video review','Topic '+m.topic+' • opens at the relevant chapter','https://www.youtube.com/watch?v='+m.video+'&t='+m.videoStart+'s','https://i.ytimg.com/vi/'+m.video+'/hqdefault.jpg','Mr Kremer ESS video thumbnail'));
  const background=root.querySelector('#background'), existing=root.querySelector('.resource-card');
@@ -28,12 +31,11 @@ CISLesson.render=function(root,lesson,opts){
  if(notes){const n=card('Student notes','CIS lesson notes · print-ready PDF',notes,m.notesPreview,'Actual first page of student notes');resources.append(n)}
  const list=el('div',undefined,'ess-activity-actions');if(m.notesDoc)list.append(link('Editable student notes',m.notesDoc));if(m.word)list.append(link('Download editable Word activities',m.word));if(list.children.length){list.classList.add('ess-opening-extra');resources.after(list);}
  }
- if(m.teacher){const mark=root.querySelector('#markscheme');if(mark)mark.append(link('Private teacher guide and markscheme',m.teacher));}
  const txt=el('div',undefined,'ess-reading-help');
  const chapters={'2':'1aDM7faOVyAEUq0uW1x6Iv6HmDo-wDw3G','3':'1_mjjoBz_n2NXMCb7Mqy00tfIvSRoW0l4','4':'1uxSE8jP-4t_iE1yfYazyF2VmYBf8i6NE'};
  txt.append(link('Read Oxford chapter (school access may be required)','https://drive.google.com/file/d/'+chapters[m.topic[0]]+'/view'),el('span',' · '),link('Licensed textbook access (Kerboodle)','https://www.kerboodle.com/users/login'));resources.after(txt);
- const player=el('iframe');player.title='Mr Kremer ESS video — Topic '+m.topic;player.src='https://www.youtube-nocookie.com/embed/'+m.video+'?start='+m.videoStart;player.loading='lazy';player.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';player.allowFullscreen=true;player.referrerPolicy='strict-origin-when-cross-origin';player.className='ess-video-frame';
- const vid=el('div',undefined,'ess-video-panel');vid.append(el('h3','Mr Kremer · topic review'),player,link('Open video on YouTube','https://www.youtube.com/watch?v='+m.video+'&t='+m.videoStart+'s'));txt.after(vid);
+ const player=el('iframe');player.title=primaryTitle;player.src=primaryVideo?CISLesson.embedUrl(primaryVideo.url,'video'):('https://www.youtube-nocookie.com/embed/'+m.video+'?start='+m.videoStart);player.loading='lazy';player.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';player.allowFullscreen=true;player.referrerPolicy='strict-origin-when-cross-origin';player.className='ess-video-frame';
+ const vid=el('div',undefined,'ess-video-panel');vid.append(el('h3',primaryTitle),player,link('Open video on YouTube',primaryUrl));txt.after(vid);
  const docs=el('div',undefined,'ess-document-panel');docs.append(el('h3','Student notes'));
  const df=el('iframe');df.src='https://docs.google.com/document/d/'+m.notesDocId+'/preview';df.title='Full editable student notes preview';df.loading='lazy';df.className='ess-doc-frame';docs.append(df);
  const dl=el('div',undefined,'ess-activity-actions');dl.append(link('Open Google Docs',m.notesDoc),link('Full print-ready PDF',m.notesPdf));docs.append(dl);
@@ -50,7 +52,7 @@ CISLesson.render=function(root,lesson,opts){
    for(let i=0;i<figures.length-1;i++){const a=figures[i],b=figures[i+1];if(a.nextElementSibling!==b)continue;const group=el('div',undefined,'ess-visual-pair');a.before(group);group.append(a,b);i++}
  }
 
- for(const r of lesson.resources.filter(x=>x.type==='video')){const a=root.querySelector('[data-cis-resource-id="'+r.id+'"]');a?.querySelector('button[aria-expanded="false"]')?.click();}
+ // Video cards retain optional previews; avoid loading duplicate or secondary players automatically.
  
  for(const id of ['notes-doc','notes-pdf','worksheet','cards'])if(existing||notes)root.querySelector('[data-cis-resource-id="'+id+'"]')?.remove();
  for(const [stage,pages] of Object.entries(m.activityPages)){

@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 6,
       "prompt": "Evaluate conservation success in the Green Belt Movement and explain how Mai Po ecotourism could be assessed."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Tourism outcome audit. Hypothetical reserve: visitor fees rise from $20,000 to $35,000; local share falls from 50% to 30%; nesting success rises from 40% to 55%. Monitoring methods unchanged. (Original classroom model; not observations.) Calculate local revenue before and after the change.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Tourism outcome audit), evaluate whether the ecotourism programme is successful.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -165,6 +179,26 @@
       "licence": "CC BY-SA 2.0",
       "alt": "Black-faced spoonbill in Hong Kong",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-conservation-success-ecotourism/assets/a469fd4bea7f449e8bf917b7.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1K5V5fZI6BGG2YWTIW7wfxVLUdv36eQOiUGfV_acnTI8",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

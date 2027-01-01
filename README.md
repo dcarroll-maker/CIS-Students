@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.19.0 — ESS lesson quality audit and priority upgrades
+
+60 published lesson records reviewed at source level, 20 new Paper 1 evidence investigations and printable/editable tasks, shared curriculum labels clarified, private teacher links removed, and focused video improvements. [Audit and release notes](ESS_V5190_QUALITY_AUDIT.md) · [Coverage matrix](ESS_V5190_COVERAGE_MATRIX.csv) · [Lesson tracker](ESS_V5190_LESSON_AUDIT.csv).
+
 ## V5.15.0 — ESS HL water access and security
 
 Five published HL lessons covering 4.2.9–4.2.19, illustrated data investigations, CER and Paper 1/2 practice, cumulative formative assessment and expanded glossary, case and video indexes. [Release notes](ESS_HL_WATER_SECURITY_V5150_CHANGELOG.md).

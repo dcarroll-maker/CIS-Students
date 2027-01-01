@@ -10,7 +10,7 @@
     "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Polarity | Uneven distribution of electrical charge in a molecule. |\n| Cohesion | Attraction between water molecules. |\n| Adhesion | Attraction between water and other substances. |\n| Specific heat capacity | Energy required to increase temperature of a unit mass by 1°C. |\n| Solubility | Amount of a substance that can dissolve under specified conditions. |\n| Transparency | Ability of water to transmit light for photosynthesis. |\n| Density anomaly | Freshwater has maximum density near 4°C and ice is less dense than liquid water. |\n\n",
     "starter": "## Engage — The floating ice puzzle\n1. Predict whether ice floats and why. Use mini-whiteboards.\n2. Watch Amoeba Sisters’ water properties video; identify a property and its ecological importance.\n3. Close devices. In pairs, use the practical station sheet.\n**Support:** Density = mass/volume. **Challenge:** Why is a frozen lake not necessarily lifeless?",
     "acquire": "## Explore — Paper practical and data\n1. With teacher-prepared water, plastic pipettes, coins, tissues and transparent cups, place droplets on a coin until they spill. Compare water wicked up tissue; identify cohesion and adhesion separately.\n2. Observe ice floating; compare equal volumes of clear and sediment-clouded water against printed text. Record observations, not guessed measurements.\n3. Analyse the EPA freshwater oxygen saturation graph: approximate concentrations at 0, 10, 20, 30 and 40°C are 14.6, 11.3, 9.0, 7.6, 6.4 mg/L (sea level, zero salinity). Calculate relative change from 10 to 30°C. Work individually before comparing.\n**Support:** (final−initial)/initial×100. **Challenge:** Explain why actual measured oxygen can differ from saturation.\n\n## Explain — Molecular properties and aquatic life\nThe bent H₂O molecule has partially negative oxygen and partially positive hydrogens, creating hydrogen bonds between molecules. Cohesion produces surface tension and helps maintain a continuous xylem water column; adhesion to vessel walls supports capillary movement. Water dissolves ions and many polar solutes, carrying nutrients and wastes. High specific heat capacity buffers water and coastal climate against rapid temperature changes. Transparency allows light for photosynthesis; turbidity reduces the euphotic depth. Freshwater is densest near 4°C; ice is less dense, floats and insulates. O₂ and CO₂ generally dissolve more readily at lower temperature and higher gas partial pressure; CO₂ also reacts chemically in water. Actual dissolved oxygen reflects photosynthesis, respiration, mixing and salinity as well as equilibrium solubility.",
-    "apply": "## Elaborate — Match property to ecological consequence\n1. In pairs, complete Activity B’s property–mechanism–benefit matrix for all eight properties (polarity, cohesion, adhesion, solvent action, heat capacity, density, transparency, gas solubility).\n2. Individually apply two mechanisms to Hong Kong’s summer coastal waters: warming lowers oxygen saturation, and suspended sediment reduces light for photosynthesis. Other controls also matter.\n3. Explain one limitation of each classroom model; do not treat coin drops as measured xylem transport.\n**Support:** Use “because… therefore…” to connect property and process. **Challenge:** Explain why high pressure alone does not determine deep-water oxygen.\n**TOK:** What is lost when a controlled model simplifies an ecosystem?\n**CAS:** With school approval, design a simple water clarity awareness demonstration.\n**International-mindedness:** Compare cold freshwater ecosystems with subtropical coastal systems.",
+    "apply": "## Elaborate — Match property to ecological consequence\n1. In pairs, complete Activity B’s property–mechanism–benefit matrix for all eight properties (polarity, cohesion, adhesion, solvent action, heat capacity, density, transparency, gas solubility).\n2. Individually apply two mechanisms to Hong Kong’s summer coastal waters: warming lowers oxygen saturation, and suspended sediment reduces light for photosynthesis. Other controls also matter.\n3. Explain one limitation of each classroom model; do not treat coin drops as measured xylem transport.\n**Support:** Use “because… therefore…” to connect property and process. **Challenge:** Explain why high pressure alone does not determine deep-water oxygen.\n**TOK:** What is lost when a controlled model simplifies an ecosystem?\n**CAS:** With school approval, design a simple water clarity awareness demonstration.\n**International-mindedness:** Compare cold freshwater ecosystems with subtropical coastal systems.\n\n**Independent CER:** Which property contributes most to thermal stability in a freshwater lake? Make a claim, use observations or lesson data, explain the physical mechanism, and qualify the claim for seasonal conditions.",
     "plenary": "## Evaluate — Exit ticket\nSelect three properties (including one gas-related property), explain the mechanism linking each to survival and identify one relevant environmental change.",
     "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
     "further": "Original learning resources. Scientific data and named cases are sourced below. Planning reference: Oxford ESS Course Companion, Rutherford and Williams (2024), pp. 350–359."
@@ -58,6 +58,20 @@
       "command": "Explain",
       "marks": 4,
       "prompt": "Explain how high heat capacity and the density anomaly of freshwater support aquatic organisms."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Identify",
+      "marks": 2,
+      "prompt": "Resource A — Why does ice matter?. A model lake has winter surface water at 0°C with floating ice and deeper freshwater near 4°C. Two model plots warmed by identical energy show water increasing 2°C and dry soil 8°C. (Original classroom model; not observations.) Identify two properties of water illustrated by the evidence.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Using Resource A (Why does ice matter?), explain the ecological significance of both properties and one limitation of the model.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -143,6 +157,26 @@
       "type": "reading",
       "source": "Pearl River estuary dissolved oxygen study",
       "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-properties/assets/abaec441364999154f857e5e.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1HRtYnYAhqIbd4FAKiQvoEt13jAifC-aL3HKV8SNTYnE",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

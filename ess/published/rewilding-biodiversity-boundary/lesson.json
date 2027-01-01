@@ -8,12 +8,12 @@
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to explain how rewilding restores ecological processes and evaluate biodiversity recovery strategies using evidence, environmental values and justice.\n\n**Shared SL/HL syllabus:** 3.3.7–3.3.9 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, resilience, sustainability.\n\n**Inquiry questions:**\n- Explain how rewilding restores natural ecological processes.\n- Distinguish biodiversity recovery actions at different scales.\n- Evaluate how environmental perspectives and justice shape conservation decisions.\n\n**ATL:** Thinking — evaluate evidence and uncertainty; Social — negotiate differing perspectives and defend a personal conclusion.\n\n**Materials:** Printed activity pack and case study sections of the student notes, mini-whiteboards, pencils and calculators.",
     "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Rewilding | Restoration of natural processes and ecological interactions, often with decreasing human intervention over time. |\n| Ecological succession | Change in community composition and ecosystem structure over time. |\n| Keystone species | Species with a disproportionately large ecological influence relative to its abundance. |\n| Biosphere integrity | Diversity and functioning of life that underpin Earth-system stability. |\n| Planetary boundary | Proposed Earth-system limit within which humanity can operate with lower risk of major destabilisation. |\n| Environmental value system (EVS) | A worldview shaping how people perceive and respond to environmental issues. |\n| Environmental justice | Fair distribution of environmental benefits and burdens, recognition of rights and participation in decisions. |",
-    "starter": "## Engage — Retrieve and predict\nPredict whether removing all gorse immediately would always assist forest regeneration. View the Hinewai photograph and project Mr Kremer’s 3.3 case-study review. Explain your prediction on a mini-whiteboard before looking at evidence.\n\n**Viewing focus:** Identify an ecological process and a human decision that affects it.",
+    "starter": "## Engage — Retrieve and predict\nPredict whether removing all gorse immediately would always assist forest regeneration. View the Hinewai photograph and watch the Natural History Museum’s Knepp case; identify an animal-mediated mechanism and compare it with Hinewai. Explain your prediction on a mini-whiteboard before looking at evidence.\n\n**Viewing focus:** Identify an ecological process and a human decision that affects it.",
     "acquire": "## Explore — Investigate on paper\nClose devices. Use the printed activity and corresponding case-study evidence in the student notes.\n\n1. Read the Hinewai evidence card and plot 109 and 1,250 ha on the printed chart.\n2. Calculate absolute and percentage increase in reserve area; discuss why this is not a measure of native species recovery.\n3. Draw a causal chain: nurse shrub cover → native seedling establishment → forest development and shade.\nSupport: use the partially completed chain and formula. Challenge: identify when gorse might instead suppress regeneration.\n\n## Explain — Scientific understanding\n### Rewilding: restoring processes\nRewilding seeks to restore ecological processes, including succession, species interactions, dispersal and connectivity. Methods can include reintroducing keystone species or apex predators, reconnecting habitat, reducing harvesting or agriculture, and allowing natural regeneration with minimal intervention. Management can remain necessary, especially early on or where threats recur. Recovery is not a guaranteed return to a single historic state.\n\n### Hinewai Reserve, Banks Peninsula\nHinewai began with 109 ha purchased in 1987; the trust reports the reserve now occupies 1,250 ha, plus management of an adjacent 192 ha reserve since 2016. Former pasture is regenerating through minimal interference. Gorse, an introduced shrub, is tolerated as temporary cover under which native forest seedlings can grow. Tall native vegetation can shade gorse; this does not imply all invasive species should be tolerated. Measure native recruitment, composition and habitat function, not area alone.\n\n### Planetary boundary and recovery\nBiosphere integrity is an Earth-system boundary: losing diversity and ecological function reduces resilience and raises the risk of wider changes. Global targets such as CBD Target 2 (effective restoration of at least 30% of degraded ecosystems by 2030) and Target 3 (effective conservation of 30% of areas by 2030) support recovery; they are not themselves a measured planetary boundary. Individual consumption choices, collective stewardship, national restoration and legislation, and international cooperation act at different scales.\n\n### Values, outcomes and justice\nEcocentric perspectives may emphasise intrinsic value and low intervention; anthropocentric approaches may emphasise ecosystem services and livelihoods, and technocentric approaches may use science, monitoring, gene banks or assisted restoration. These are tendencies, not rigid labels. Success depends on funding, research, laws, education, community support and recognition of rights. Assess ecological results together with costs, participation and distribution of benefits.\n\n**Misconceptions to avoid:** Rewilding does not mean abandoning management. Hinewai’s gorse example is context-specific. A numerical restoration target is not the biosphere integrity planetary boundary.",
     "apply": "## Elaborate — Apply and justify\nDevices closed.\n\n1. In groups, decide how a hypothetical degraded Hong Kong hillside should recover: natural regeneration, active native planting, or a mixed strategy. Assign roles: nearby resident, ecologist, land manager, local business. Debate potential benefits and costs.\n2. Identify an action at individual, collective, national and international scales.\n3. Independently write a CER response justifying a strategy using ecological indicators and environmental justice.\nSupport: use the comparison matrix. Challenge: distinguish ecological restoration targets from Earth-system risk and evaluate uncertainty.\n\n**TOK:** Can a restoration project be successful if ecological indicators improve but local communities are excluded from decisions?\n\n**CAS:** With school approval, support native habitat restoration or produce a photo-based biodiversity monitoring record.\n\n**International-mindedness:** Compare Hinewai’s low-intervention approach with Hong Kong’s managed urban and rural habitats, recognising local knowledge and land-use rights.",
     "plenary": "## Evaluate — Individual exit ticket\nExplain one rewilding mechanism and one environmental justice criterion; identify how each could be monitored.",
     "homework": "Write a CER response using evidence from the named case study. State a limitation and link your reasoning back to the question.",
-    "further": "Oxford ESS Course Companion (2024), Topic 3.3, printed pp. 322–325; see 1.3, p. 32 onward. Review the case-study sources and compare the conservation strategies."
+    "further": "Oxford ESS Course Companion (2024), Topic 3.3, printed pp. 322–325; see 1.3, p. 32 onward. Review the case-study sources and compare the conservation strategies.\n\n**Optional documentary:** Optional independent viewing: identify how gorse helps native seedlings and what evidence would establish recovery. Public screenings require a licence from the publisher."
   },
   "sequence": [
     {
@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 5,
       "prompt": "Evaluate a rewilding strategy using Hinewai, considering environmental perspectives and justice."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Restoration is not just area. A model hillside project reports native seedling density rising from 4 to 12 plants/m² beneath nurse shrubs; open plots change from 5 to 6. Restoration programme reports area enrolled from 100 to 180 ha. (Original classroom model; not observations.) Calculate percentage increase in seedling density under shrubs.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Restoration is not just area), evaluate the evidence for ecological recovery and distinguish restoration area from biosphere-integrity outcomes.",
+      "level": "SL/HL"
     }
   ],
   "resources": [
@@ -165,6 +179,48 @@
       "section": "further",
       "source": "Planetary boundaries – Stockholm Resilience Centre",
       "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "quality-video-1",
+      "title": "Natural History Museum — The Animals That Saved Their Own Land",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=0JpilefdeBc",
+      "section": "starter",
+      "source": "Natural History Museum",
+      "licence": "Link to publisher; independent viewing",
+      "alt": "",
+      "approved": true
+    },
+    {
+      "id": "quality-video-2",
+      "title": "Happen Films — Fools & Dreamers: Regenerating a Native Forest",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=3VZSJKbzyMc",
+      "section": "further",
+      "source": "Happen Films (2019)",
+      "licence": "Link to publisher; independent viewing",
+      "alt": "",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/rewilding-biodiversity-boundary/assets/ba690b3ae074f1c537121cbb.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1p2eNgUkZqaPi4p3DzT0Tavx9tK6nc2Ld2HApe_5PfxI",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

@@ -8,7 +8,7 @@
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to evaluate the design of a protected area using habitat size, shape, connectivity and the biological needs of target species.\n\n**Shared SL/HL syllabus:** 3.3.6 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, resilience, sustainability.\n\n**Inquiry questions:**\n- Explain how edge effects alter habitat quality.\n- Calculate and compare core habitat in alternative reserve designs.\n- Evaluate a zoned reserve for a named species.\n\n**ATL:** Thinking — apply quantitative spatial evidence; Communication — justify a design with annotated maps.\n\n**Materials:** Printed activity pack and case study sections of the student notes, mini-whiteboards, pencils and calculators.",
     "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Habitat fragmentation | Division of continuous habitat into smaller, separated patches. |\n| Edge effect | Change in environmental conditions or species interactions near a habitat boundary. |\n| Core habitat | Interior habitat away from specified edge influence. |\n| Wildlife corridor | Connected habitat that enables movement between patches. |\n| Buffer zone | Area surrounding core protection in which compatible activities reduce disturbance. |\n| Transition zone | Area where communities pursue sustainable activities alongside conservation. |\n| Biosphere reserve | UNESCO-recognised area integrating biodiversity protection, sustainable development and learning. |",
-    "starter": "## Engage — Retrieve and predict\nSketch two reserve shapes with equal area, one square and one narrow. Which might expose more habitat to edges? Predict before calculating. Watch the projected topic video on reserve design; devices closed for the map task.\n\n**Viewing focus:** Identify an ecological process and a human decision that affects it.",
+    "starter": "## Engage — Retrieve and predict\nSketch two reserve shapes with equal area, one square and one narrow. Which might expose more habitat to edges? Predict before calculating. Watch Parks Canada’s habitat-connectivity video; sketch a barrier, crossing and connected habitat; devices closed for the map task.\n\n**Viewing focus:** Identify an ecological process and a human decision that affects it.",
     "acquire": "## Explore — Investigate on paper\nClose devices. Use the printed activity and corresponding case-study evidence in the student notes.\n\n1. Use the printed schematic: A is 10 × 10 km; B is 5 × 20 km. Both have 100 km² area. Assume an edge zone of 1 km from each boundary.\n2. Individually calculate perimeter and interior core area; compare in pairs.\n3. Annotate where interior specialists and edge-tolerant species might occur.\nSupport: subtract 2 km from each dimension to obtain interior dimensions. Challenge: explain why the same edge distance cannot be assumed for all species.\n\n## Explain — Scientific understanding\n### Reserve geometry and target species\nLarge reserves may support larger populations, habitat diversity and lower relative edge exposure. Compact shapes often have lower perimeter-to-area ratios than elongated or fragmented patches of equal area. Edge conditions can differ through wind, light, temperature, invasive species and human disturbance. Some species use edges, so a reserve’s design must match the target species’ movement, breeding, feeding, dispersal and home-range needs.\n\n### Connectivity and its limitations\nCorridors and stepping stones can increase movement, gene flow and access to resources, reducing isolation. They may also transmit disease, fire or invasive organisms, and poorly placed corridors may be unused. Surrounding land use, roads and proximity to urban centres affect risk. Compare options with population monitoring, field surveys or camera traps rather than area alone.\n\n### UNESCO Galápagos Biosphere Reserve\nGalápagos, Ecuador, was designated in 1984. UNESCO lists 10,611,743 ha total, of which about 9.84 million ha is marine; endemic giant tortoises and numerous island species illustrate why biology matters. In a biosphere reserve, core areas prioritise conservation, buffer areas support compatible activities, and transition areas integrate sustainable livelihoods. Tourism, introduced species, fishing and settlement require management. The model diagram is conceptual, not a map of actual Galápagos zones.\n\n**Misconceptions to avoid:** A bigger reserve is not always better; area alone ignores species needs, connectivity and habitat quality. Corridors are not universally beneficial.",
     "apply": "## Elaborate — Apply and justify\nDevices closed.\n\n1. Groups receive the hypothetical reserve planning map. Place a core, buffer and transition zone, and connect two forest patches without routing the corridor through a major road if possible.\n2. Explain how your design serves an interior-sensitive bird or endemic reptile. Use Galápagos as the international lens; in Hong Kong consider habitat connectivity near roads and development.\n3. Each student writes a CER recommendation and an indicator to test its success.\nSupport: claim → spatial evidence → biological mechanism → link to question. Challenge: evaluate corridor risks and implications for nearby communities.\n\n**TOK:** To what extent can a map or simplified spatial model represent the needs of a living species?\n\n**CAS:** With school permission, map a safe route between school green spaces and propose a biodiversity-friendly improvement.\n\n**International-mindedness:** Compare challenges of island endemism in Ecuador with dense urban edges and connectivity in Hong Kong.",
     "plenary": "## Evaluate — Individual exit ticket\nCompare one compact and one fragmented reserve; explain one benefit and one possible risk of a wildlife corridor.",
@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 4,
       "prompt": "Evaluate a zoned conservation area for protecting biodiversity while meeting human needs, using Galápagos or another named biosphere reserve."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Reserve design under constraints. Two theoretical reserves each cover 100 km²: square 10×10 km and rectangle 4×25 km. An interior-sensitive species avoids the outermost 1 km from each boundary. (Original classroom model; not observations.) Calculate effective interior area in both reserves.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Reserve design under constraints), evaluate which layout is preferable for the target species, including one reason the alternative could still be useful.",
+      "level": "SL/HL"
     }
   ],
   "resources": [
@@ -155,6 +169,37 @@
       "section": "further",
       "source": "World Heritage Galápagos",
       "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "quality-video-1",
+      "title": "Parks Canada — Connecting habitats for a healthy planet",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=NyX4BgiYevk",
+      "section": "starter",
+      "source": "Parks Canada",
+      "licence": "Link to publisher; independent viewing",
+      "alt": "",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/reserve-design-connectivity/assets/3ae79277bc9746e40de57020.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1EV0lH56e1atFZyuSSjGOX9bo754KEnuMIL4tCTJd0xg",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 6,
       "prompt": "Evaluate the claim that weakening the ocean conveyor belt would lead to immediate global cooling, referring to freshwater input and the limitations of simplified models."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Compare ocean states. A model coastal upwelling zone: normal surface nutrient 8 µmol/L and chlorophyll 4 µg/L; weak upwelling nutrient 3 µmol/L and chlorophyll 1.5 µg/L. Wind and currents change between periods. (Original classroom model; not observations.) Calculate percentage decline in nutrient concentration.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Using Resource A (Compare ocean states), explain the proposed mechanism linking winds to food-web productivity, and evaluate whether chlorophyll is sufficient evidence of fish-stock change.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -163,6 +177,26 @@
       "section": "further",
       "source": "NOAA",
       "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-ocean-circulation/assets/2e5207765fe9417f01a46d7e.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1dUEN4-pNAq9auletTN0bULLpkCSoar18gTpA6pZFurk",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

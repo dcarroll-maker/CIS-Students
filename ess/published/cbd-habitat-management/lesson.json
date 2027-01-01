@@ -8,7 +8,7 @@
   "sections": {
     "background": "**Learning objective:** By the end of this lesson, you will be able to explain how the Convention on Biological Diversity translates into habitat management, and evaluate two contrasting conservation interventions using evidence.\n\n**Shared SL/HL syllabus:** 3.3.4–3.3.5 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, resilience, sustainability.\n\n**Inquiry questions:**\n- Outline the three objectives of the CBD.\n- Explain how active habitat management can maintain biodiversity.\n- Evaluate the role of pest-exclusion fencing in an ecosanctuary.\n\n**ATL:** Thinking — link intervention to ecological mechanism; Social — compare evidence and justify an individual decision.\n\n**Materials:** Printed activity pack and case study sections of the student notes, mini-whiteboards, pencils and calculators.",
     "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Convention on Biological Diversity (CBD) | International treaty for conserving biodiversity, sustainable use and equitable benefit sharing. |\n| Nagoya Protocol | Agreement under the CBD on access to genetic resources and fair sharing of benefits from their use. |\n| In situ conservation | Protection of biodiversity in its natural environment. |\n| Active management | Deliberate interventions to maintain or improve ecological conditions. |\n| Ecosanctuary | Protected habitat managed to restore native ecosystems, sometimes using predator-exclusion fencing. |\n| Biosecurity | Measures to prevent entry or spread of harmful organisms. |\n| Adaptive management | Changing actions in response to monitoring evidence. |",
-    "starter": "## Engage — Retrieve and predict\nOn mini-whiteboards: name one in situ and one ex situ intervention. Watch the projected Mr Kremer clip on protected areas; identify one way conservation targets become local actions. Close devices for the evidence investigation.\n\n**Viewing focus:** Identify an ecological process and a human decision that affects it.",
+    "starter": "## Engage — Retrieve and predict\nOn mini-whiteboards: name one in situ and one ex situ intervention. Watch Parks Canada’s habitat-connectivity video; identify one intervention that converts conservation goals into actions. Connect it to a CBD objective using the reading. Close devices for the evidence investigation.\n\n**Viewing focus:** Identify an ecological process and a human decision that affects it.",
     "acquire": "## Explore — Investigate on paper\nClose devices. Use the printed activity and corresponding case-study evidence in the student notes.\n\n1. Read the printed Mai Po and Zealandia evidence cards.\n2. In pairs, draw action → pressure reduced → ecological response → monitoring for each example.\n3. Individually calculate fence length per hectare (8.6 ÷ 225) and explain why that ratio alone cannot show effectiveness.\nSupport: use the partially completed causal chain. Challenge: identify a confounding factor and propose a comparative monitoring approach.\n\n## Explain — Scientific understanding\n### From global agreements to local action\nThe CBD has three aims: conserve biodiversity, use its components sustainably, and share benefits from genetic resources fairly. Parties formulate national biodiversity plans, implement measures and report progress. The Nagoya Protocol concerns access and equitable benefit sharing, including agreed terms. The CBD also promotes science-based identification of ecologically important marine areas, including beyond national jurisdiction; identifying an area does not itself make it a protected area. The Kunming–Montreal framework Target 3 calls for effective and equitable conservation of at least 30% of land, inland waters and marine/coastal areas by 2030. A target is not an achieved outcome.\n\n### Active management at Mai Po\nWWF Hong Kong manages Mai Po Nature Reserve and its wetland habitats, including gei wai, ponds, mudflats, mangroves and reedbeds. Where water depth or vegetation structure limits bird feeding habitat, managers can adjust pond levels and vegetation. Seasonal counts and habitat-condition monitoring help decide whether to modify actions. Management must account for water quality, disturbance and the surrounding Deep Bay catchment.\n\n### Zealandia, Wellington, New Zealand\nZealandia protects 225 ha with an 8.6 km predator-exclusion fence; the sanctuary reports 18 native wildlife species reintroduced. Fencing is combined with removal of introduced mammalian predators, biosecurity and monitoring. A fence alone does not ensure recovery: incursions, genetic isolation, habitat quality and costs matter. A species-specific and habitat-based approach can be complementary.\n\n**Misconceptions to avoid:** The CBD does not automatically make every identified marine area a protected reserve. A fence is not a guarantee of predator-free conditions or wildlife recovery.",
     "apply": "## Elaborate — Apply and justify\nDevices closed.\n\n1. Groups receive three hypothetical management options for a wetland: modify pond levels, install pest fencing, fund visitor education. Select a combination, considering target species and stakeholder rights.\n2. Each student makes a separate recommendation using two CBD objectives and a measurable outcome.\n3. Exchange recommendations; identify one trade-off and revise.\nSupport: “This action reduces … so …; measure …”. Challenge: explain why national targets require both ecological outcomes and equitable governance.\n\n**TOK:** How should scientific evidence and local knowledge inform decisions about habitat intervention?\n\n**CAS:** With school approval, investigate bird-friendly habitat stewardship or a wetland awareness activity in Hong Kong.\n\n**International-mindedness:** Compare how Hong Kong and Aotearoa New Zealand balance biodiversity, management costs, community participation and rights.",
     "plenary": "## Evaluate — Individual exit ticket\nExplain one difference between a CBD commitment and an effective local management outcome. Name one indicator and one limitation.",
@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 4,
       "prompt": "Evaluate the effectiveness of pest-exclusion fencing as a conservation strategy."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Monitor a wetland intervention. Hypothetical matched ponds: before adjusted water levels, feeding-bird count 18 (managed) and 20 (comparison); after 31 and 22. Same observation effort. (Original classroom model; not observations.) Calculate the change at each pond.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Monitor a wetland intervention), evaluate whether this intervention supports the CBD conservation objective and suggest how to test sustained outcomes.",
+      "level": "SL/HL"
     }
   ],
   "resources": [
@@ -165,6 +179,37 @@
       "section": "further",
       "source": "Zealandia – sanctuary facts",
       "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "quality-video-1",
+      "title": "Parks Canada — Connecting habitats for a healthy planet",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=NyX4BgiYevk",
+      "section": "starter",
+      "source": "Parks Canada",
+      "licence": "Link to publisher; independent viewing",
+      "alt": "",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/cbd-habitat-management/assets/34f35a9fb058739df37a6cdd.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Q8xICjS6-3f26EkFv8SDvC6Xetp2ON58z-CiekphgPg",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 6,
       "prompt": "Evaluate a blanket boycott compared with a combination of habitat protection, responsible sourcing and improved production on existing agricultural land."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Land and livelihood trade-off. Hypothetical annual oil yields: palm 4 t/ha; alternative crop 0.8 t/ha. Demand is 400 t. Existing cultivated land is 100 ha; expansion would risk nearby forest. (Original classroom model; not observations.) Calculate the area required for each crop.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Land and livelihood trade-off), evaluate a no-deforestation procurement rule, using the figures but considering smallholders and leakage.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -155,6 +169,26 @@
       "licence": "T. R. Shankar Raman · CC BY-SA 4.0",
       "alt": "Oil palm monoculture in Sabah",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-palm-oil-conflict/assets/6f3b1320ab0967e4916c5c92.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1SwtS1cijCwXBDP2A6YLWOLkmPcql63sJgZNa1go3pAI",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

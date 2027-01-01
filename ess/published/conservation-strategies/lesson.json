@@ -10,7 +10,7 @@
     "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| In situ | Conservation within natural habitats. |\n| Ex situ | Conservation outside natural habitats. |\n| Flagship species | A species used to mobilise public support. |\n| Keystone species | A species with a disproportionately large ecological influence. |\n| Endangered species | Species in the IUCN EN category facing very high extinction risk. |\n| Intrinsic value | Value of nature independent of its usefulness to humans. |\n| Ecosystem service | Benefit people obtain from ecosystems. |\n\n",
     "starter": "## Engage — Where should conservation happen?\n1. Watch the Svalbard seed vault video; identify what is being conserved and where.\n2. Retrieve one reason biodiversity supports resilience.\n3. Close devices. On mini-whiteboards classify habitat protection and seed storage.\n**Challenge:** Can either be sufficient alone?",
     "acquire": "## Explore — Strategy sort on paper\n1. In pairs, sort case cards: Svalbard seed storage, Chengdu panda breeding, Mai Po habitat management, Sichuan panda reserves, CITES trade restrictions, Romer's frog mixed approach.\n2. Label in situ, ex situ, regulatory or mixed. Explain each placement.\n3. Each student selects two clear in situ and two ex situ examples and writes a reason.\n**Support:** In situ = on-site in natural habitat. **Challenge:** Explain why CITES is species-focused regulation, not captive breeding.\n\n## Explain — Values and methods\nConservation can be justified aesthetically (beauty), ecologically (ecosystem function/resilience), economically (services/livelihoods), ethically (intrinsic value or responsibility), and socially (culture, identity, recreation). In situ protection sustains ecological interactions; ex situ preserves genetic material or populations outside habitat but cannot alone maintain ecosystems. Species-based measures target particular species; habitat-based approaches address assemblages and processes. Flagships attract support, whereas keystones have disproportionate functional effects; one species can be both but this is not automatic.",
-    "apply": "## Elaborate — A realistic conservation portfolio\nSvalbard holds duplicate crop seed samples; these insure collections against loss but do not protect wild habitat. Chengdu breeds pandas ex situ; Sichuan Giant Panda Sanctuaries protect 924,500 ha (UNESCO listed area). Mai Po conserves wetland habitat in Hong Kong; Romer's tree frog conservation combines captive breeding/translocation and habitat protection.\n1. Groups choose a portfolio for a threatened endemic frog with three action tokens. Use the strategy cards and five value lenses.\n2. Explain how each action addresses a different threat. State a trade-off and indicator of success.\n3. Each student records a separate justification and evaluates a flagship campaign compared with targeted habitat protection.\n**Support:** Action → threat reduced → expected outcome. **Challenge:** Discuss representation of non-charismatic species.\n**TOK:** Is intrinsic value measurable, and should it have to be?\n**CAS:** With school approval, support awareness or a habitat stewardship activity linked to Mai Po or another local habitat.\n**International-mindedness:** Compare cultural, economic and ecological priorities for conservation across communities.",
+    "apply": "## Elaborate — A realistic conservation portfolio\nSvalbard holds duplicate crop seed samples; these insure collections against loss but do not protect wild habitat. Chengdu breeds pandas ex situ; Sichuan Giant Panda Sanctuaries protect 924,500 ha (UNESCO listed area). Mai Po conserves wetland habitat in Hong Kong; Romer's tree frog conservation combines captive breeding/translocation and habitat protection.\n1. Groups choose a portfolio for a threatened endemic frog with three action tokens. Use the strategy cards and five value lenses.\n2. Explain how each action addresses a different threat. State a trade-off and indicator of success.\n3. Each student records a separate justification and evaluates a flagship campaign compared with targeted habitat protection.\n**Support:** Action → threat reduced → expected outcome. **Challenge:** Discuss representation of non-charismatic species.\n**TOK:** Is intrinsic value measurable, and should it have to be?\n**CAS:** With school approval, support awareness or a habitat stewardship activity linked to Mai Po or another local habitat.\n**International-mindedness:** Compare cultural, economic and ecological priorities for conservation across communities.\n\n**Individual decision:** Write a CER judgement comparing one in situ and one ex situ intervention; use evidence from the named cases and explain one limitation of each.",
     "plenary": "## Evaluate — Exit ticket\nGive two conservation justifications, distinguish in situ and ex situ with a named example each, then explain why a mixed strategy may be stronger.",
     "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
     "further": "Sources and further reading below. Original practice datasets are labelled hypothetical. Textbook planning: Oxford ESS Course Companion, Rutherford and Williams (2024), Topic 3.2, pp. 277–306; Topic 3.3, pp. 307–339."
@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 4,
       "prompt": "Evaluate a mixed conservation strategy for a threatened species with a named example."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Identify",
+      "marks": 2,
+      "prompt": "Resource A — Design a conservation portfolio. Hypothetical endemic bird project: 60 breeding pairs in the wild; 20 individuals in captivity; two isolated forest fragments; principal threat is loss of nesting habitat. (Original classroom model; not observations.) Identify an in situ and an ex situ action suited to the evidence.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Design a conservation portfolio), evaluate why combining those actions may outperform captive breeding alone.",
+      "level": "SL/HL"
     }
   ],
   "resources": [
@@ -185,6 +199,26 @@
       "licence": "Nitin Ticku · CC BY-SA 3.0",
       "alt": "Giant panda at Chengdu",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/conservation-strategies/assets/fe1a7f3141aeb633916d9956.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1ZottmQ1EWPOSX4Y190-x8tfI9cYLEomeIHiqPhB-oz4",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 6,
       "prompt": "Evaluate the benefits and limitations of converting farmland to rewilding, using Knepp as a named example."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Feedback or correlation?. Hypothetical sites: rewilded land has 15 bird territories before and 27 after restoration; comparison site 18 before and 21 after. Both surveyed in the same season. (Original classroom model; not observations.) Calculate the change in each site.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Using Resource A (Feedback or correlation?), explain a plausible reinforcing feedback involving habitat recovery and biodiversity, then evaluate what the comparison can establish.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -155,6 +169,26 @@
       "licence": "tomline43 · CC BY 2.0",
       "alt": "Longhorn cattle at Knepp Wildland",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-rewilding-feedbacks/assets/f3f9dc78355ee6cff4b8f02d.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1CEcZKkD6OJd7iuhreF1mUNhhbKZmRWIgwyQckfTTKlw",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

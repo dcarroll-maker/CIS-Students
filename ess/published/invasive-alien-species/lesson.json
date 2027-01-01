@@ -58,6 +58,20 @@
       "command": "Suggest",
       "marks": 2,
       "prompt": "Suggest a management action for Mikania and explain why it may need repeating."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Resource A — Test a restoration claim. Hypothetical paired quadrats: before vine removal native seedling count 12 (removal) and 14 (control); after one growing season 28 and 16. Identical quadrat area; one quadrat per treatment. (Original classroom model; not observations.) Calculate the increase in seedling count in each quadrat.",
+      "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Test a restoration claim), evaluate whether the evidence is sufficient to conclude that vine removal restores native biodiversity.",
+      "level": "SL/HL"
     }
   ],
   "resources": [
@@ -155,6 +169,26 @@
       "licence": "Monalperoth · CC BY-SA 4.0",
       "alt": "Mikania micrantha",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/invasive-alien-species/assets/b6cca010e294a7abf2d68185.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1APOQqtefHO0mTEMqdBsGr7kqsF7xtC8S8GGlwHSbZ_k",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

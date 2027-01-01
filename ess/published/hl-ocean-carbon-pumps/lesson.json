@@ -58,6 +58,20 @@
       "command": "Distinguish",
       "marks": 4,
       "prompt": "Distinguish the physical and biological ocean carbon pumps and explain a limitation of long-term storage."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 1,
+      "prompt": "Resource A — Carbon accounting. A simplified ocean carbon budget has 10 units entering from atmosphere and 7 returning per year. Of annual uptake, 2 units are transferred from surface waters to depth by sinking organic particles. Rates are illustrative. (Original classroom model; not observations.) Calculate net atmospheric carbon uptake.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Distinguish",
+      "marks": 4,
+      "prompt": "Using Resource A (Carbon accounting), distinguish the physical and biological pumps and explain why ocean uptake can raise risks to marine calcifiers.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -143,6 +157,26 @@
       "type": "reading",
       "source": "NOAA — What is ocean acidification?",
       "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-ocean-carbon-pumps/assets/51c5b2354db4fd626f18a503.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/10u9FvfOf7uFhxenIKzjHbB2KKqiPW2Y_Ct2CjXBb66E",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

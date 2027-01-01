@@ -58,6 +58,20 @@
       "command": "Evaluate",
       "marks": 6,
       "prompt": "Evaluate a coordinated response by the three organisations to a threat to migratory waterbird habitat in Deep Bay."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "State",
+      "marks": 2,
+      "prompt": "Resource A — Coordinate a wetland response. A fictional wetland experiences an upstream pollution incident and bird decline. A public agency can enforce local rules; an NGO has volunteers and monitoring expertise; an intergovernmental treaty network enables cross-border coordination. (Original classroom model; not observations.) State one appropriate action for each of two organisations.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Coordinate a wetland response), evaluate the advantages and limitations of a joint response compared with one organisation acting alone.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -165,6 +179,26 @@
       "licence": "Kristinvafranzi · CC BY-SA 3.0",
       "alt": "Black-faced spoonbills in Vietnam",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-conservation-organisations/assets/f350c926715a2b350b141c93.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1mYeKMt1sXeeeK7eG2wXuCxR4ZXL2bwO-d1XHK4L6HnM",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

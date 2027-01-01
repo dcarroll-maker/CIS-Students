@@ -58,6 +58,20 @@
       "command": "Justify",
       "marks": 4,
       "prompt": "Using Inner Deep Bay and Danum Valley, justify why both are global conservation priorities."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Identify",
+      "marks": 2,
+      "prompt": "Resource A — Which site is irreplaceable?. Hypothetical sites: A supports the entire known population of one endangered endemic amphibian (120 individuals); B supports 45 observed bird species, all widespread; C is a corridor linking two forest patches. Survey methods differ. (Original classroom model; not observations.) Identify a reason A may warrant immediate priority and why richness alone cannot establish priority.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Using Resource A (Which site is irreplaceable?), evaluate the allocation of funds between A, B and C, using evidence and recognising uncertainty.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -175,6 +189,26 @@
       "licence": "Charles Lam · CC BY-SA 2.0",
       "alt": "Black-faced spoonbill wintering in Hong Kong",
       "displayWidth": 50,
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-hotspots-kba-priority/assets/e48719ef957326889f15841b.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1EdTHIkQqqzyz0anmsTuhELMf40BJ7QR0IzIY-PShjrk",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],

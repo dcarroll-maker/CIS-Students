@@ -10,7 +10,7 @@
     "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Stratification | Formation of persistent layers of differing density. |\n| Thermocline | Zone of rapid temperature change with depth. |\n| Mixed layer | Surface layer mixed by wind and other processes. |\n| Hypoxia | Low dissolved oxygen that can stress aquatic organisms. |\n| Salinity | Concentration of dissolved salts in water. |\n| Pycnocline | Zone of rapid density change with depth. |\n| Turnover | Seasonal mixing of water layers when their densities become similar. |\n\n",
     "starter": "## Engage — The layer puzzle\n1. Show two water columns: warm fresh water above colder/saltier water. Predict which is denser.\n2. Watch the opening excerpt of Jon Bergmann’s thermocline explanation. Identify the layers and predict mixing.\n3. Close devices. Work on the printed profiles.\n**Support:** density increases with salinity and usually decreases with warming. **Challenge:** Recall the freshwater exception below 4°C.",
     "acquire": "## Explore — Interpret vertical profiles\n1. Using Activity A, annotate the provided hypothetical lake profiles: summer 0, 5, 10, 15, 20 m: temperature 24, 23, 15, 8, 7°C; DO 9, 8, 6, 3, 2 mg/L; nutrient index 1, 2, 4, 8, 10. Identify the thermocline and calculate temperature gradient between 5 and 15 m.\n2. Draw a winter freshwater lake with surface ice and liquid near 4°C at depth. Explain how density preserves a refuge.\n3. Each student compares the summer profiles; pairs explain why deeper cold water can be oxygen-poor despite high gas solubility.\n**Support:** plot depth downwards. **Challenge:** distinguish actual concentrations from saturation and explain possible deep nutrient accumulation.\n\n## Explain — Layering and changes\nWarm surface water is generally less dense; cold deep water is denser. Wind mixes the upper mixed layer, but density gradients inhibit vertical exchange. In freshwater, density peaks at approximately 4°C; colder water floats, surface ice insulates. Thermoclines occur in deep lakes and oceans; coastal salt gradients can reinforce stratification. Surface photosynthesis and atmospheric exchange may raise O₂, while respiration and restricted replenishment can reduce deep O₂; sinking matter and remineralisation can enrich deep nutrients. These profiles vary and are not universal. Li et al. (2020) found global ocean stratification increased 5.3% over 1960–2018 (0–2000 m), about 71% of the increase in the upper 200 m. Warming strengthens density contrasts; freshening, including Antarctic meltwater, can strengthen layering locally.",
-    "apply": "## Elaborate — Hong Kong water-quality briefing\n1. Read the 2000–2017 Pearl River estuary monitoring study summary: DO stratification was pronounced in summer and less distinct in winter. Identify temperature, salinity, nutrient input and respiration mechanisms.\n2. Each pair builds a causal model: warming/freshening → stronger density gradient → less mixing → possible deep hypoxia and less surface nutrient supply. Add one competing factor.\n3. Design a sampling protocol on paper: replicate profiles across seasons, sites and depths; record temperature, salinity and DO using consistent methods. Choose Spearman rank for a monotonic relationship if suitable and discuss confounding.\n**Support:** independent variable depth; response variables T, DO, salinity. **Challenge:** why do correlations not demonstrate causation?\n**TOK:** How do models simplify ocean variability?\n**CAS:** With school approval, communicate local wetland/water-quality monitoring evidence.\n**International-mindedness:** Compare subtropical estuaries and Antarctic freshening.",
+    "apply": "## Elaborate — Hong Kong water-quality briefing\n1. Read the 2000–2017 Pearl River estuary monitoring study summary: DO stratification was pronounced in summer and less distinct in winter. Identify temperature, salinity, nutrient input and respiration mechanisms.\n2. Each pair builds a causal model: warming/freshening → stronger density gradient → less mixing → possible deep hypoxia and less surface nutrient supply. Add one competing factor.\n3. Design a sampling protocol on paper: replicate profiles across seasons, sites and depths; record temperature, salinity and DO using consistent methods. Choose Spearman rank for a monotonic relationship if suitable and discuss confounding.\n**Support:** independent variable depth; response variables T, DO, salinity. **Challenge:** why do correlations not demonstrate causation?\n**TOK:** How do models simplify ocean variability?\n**CAS:** With school approval, communicate local wetland/water-quality monitoring evidence.\n**International-mindedness:** Compare subtropical estuaries and Antarctic freshening.\n\n**Independent CER:** Judge whether stronger stratification alone explains lower bottom-water dissolved oxygen. Use the profile evidence, explain the mechanism and identify a rival explanation.",
     "plenary": "## Evaluate — Exit ticket\nExplain why the thermocline restricts mixing, why deep O₂ may decline, and how warming or freshening changes density structure.",
     "homework": "Write a concise CER response connecting the case study to the syllabus. Identify one limitation of the evidence.",
     "further": "Original learning resources. Scientific data and named cases are sourced below. Planning reference: Oxford ESS Course Companion, Rutherford and Williams (2024), pp. 350–359."
@@ -58,6 +58,20 @@
       "command": "Explain",
       "marks": 4,
       "prompt": "Explain how warming and freshening may increase stratification and one ecological consequence."
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Calculate",
+      "marks": 1,
+      "prompt": "Resource A — Investigate layered water. Model summer estuary profile: surface 28°C, salinity 15, DO 7 mg/L; bottom 23°C, salinity 30, DO 2 mg/L. Winter profile has surface and bottom 17°C, salinity 28, DO 7 mg/L. (Original classroom model; not observations.) Calculate the summer surface-bottom DO difference.",
+      "level": "HL"
+    },
+    {
+      "paper": "Paper 1",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Using Resource A (Investigate layered water), explain the seasonal contrast in vertical mixing and evaluate whether the DO evidence proves stratification caused oxygen depletion.",
+      "level": "HL"
     }
   ],
   "resources": [
@@ -143,6 +157,26 @@
       "type": "reading",
       "source": "Pearl River estuary dissolved oxygen study",
       "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-pdf",
+      "title": "Paper 1 evidence investigation · print worksheet",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/hl-water-stratification/assets/dda005d4b4fd0a7788643439.pdf",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "Original classroom material",
+      "approved": true
+    },
+    {
+      "id": "quality-paper1-doc",
+      "title": "Paper 1 evidence investigation · editable Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1ztRtTmW7JVNPoV6tkLetpRkCDZPaSxQX-Tx1fLhfaW8",
+      "section": "exam",
+      "source": "CIS original",
+      "licence": "CIS school read-only original; make a copy for editing",
       "approved": true
     }
   ],
