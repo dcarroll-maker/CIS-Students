@@ -7,7 +7,7 @@
   },
   "essGuide": "https://ibo.org/globalassets/new-structure/university-admission/pdfs/subject-guides/environmental-systems-societies-guide.pdf",
   "geographyMap": "geo-syllabus-map.json",
-  "scope": "Geography: all 174 statements in the CIS syllabus map, which uses school identifiers. ESS: all 481 numbered understandings from the public 2026 assessment guide, including HL lenses. ESS labels are original short learning cues, not reproduced syllabus text. Short explainers are point-linked; extended videos may be reused across a related concept group and provide context rather than exhaustive coverage. Runtimes appear only when supplied in retrieved metadata. Links are actual indexed video watch URLs; playback, regional availability and every transcript are not independently certified. Source-quality audit: source categories identify publisher type, not IB endorsement. New selections are researched through published titles, publisher names and descriptions; some cover only a component of a multi-part understanding. Prior clips remain available as additional viewing. Second catalogue review: title, publisher and syllabus mapping; not full playback. Longer contextual videos may be related rather than exhaustive. Third review: rechecked remaining unconfirmed primary publisher names by exact watch ID and prioritized point-specific technical lessons and factual documentaries. Metadata screening only; not a transcript/playback audit. Fourth review: primary-pair metadata audit, targeted replacements, supplemental case evidence and viewing focus; no claim of full playback or transcript verification. Fifth review: targeted ecology, evolution, climate and ENSO metadata corrections; past choices retained as supplementary viewing. V5.9.0: 11 previously indexed supplementary choices promoted after targeted publisher/title relevance review; no new runtime verification. V5.15.0: 11 HL water points updated with verified publisher/title metadata; existing videos retained as supplementary.",
+  "scope": "Geography: all 174 statements in the CIS syllabus map, which uses school identifiers. ESS: all 481 numbered understandings from the public 2026 assessment guide, including HL lenses. ESS labels are original short learning cues, not reproduced syllabus text. Short explainers are point-linked; extended videos may be reused across a related concept group and provide context rather than exhaustive coverage. Runtimes appear only when supplied in retrieved metadata. Links are actual indexed video watch URLs; playback, regional availability and every transcript are not independently certified. Source-quality audit: source categories identify publisher type, not IB endorsement. New selections are researched through published titles, publisher names and descriptions; some cover only a component of a multi-part understanding. Prior clips remain available as additional viewing. Second catalogue review: title, publisher and syllabus mapping; not full playback. Longer contextual videos may be related rather than exhaustive. Third review: rechecked remaining unconfirmed primary publisher names by exact watch ID and prioritized point-specific technical lessons and factual documentaries. Metadata screening only; not a transcript/playback audit. Fourth review: primary-pair metadata audit, targeted replacements, supplemental case evidence and viewing focus; no claim of full playback or transcript verification. Fifth review: targeted ecology, evolution, climate and ENSO metadata corrections; past choices retained as supplementary viewing. V5.9.0: 11 previously indexed supplementary choices promoted after targeted publisher/title relevance review; no new runtime verification. V5.15.0: 11 HL water points updated with verified publisher/title metadata; existing videos retained as supplementary. V5.17.1: SL water pollution metadata for three newly indexed institutional clips includes canonical internal IDs; publisher screening does not imply full playback review.",
   "videos": {
     "EHU6siauFPU": {
       "id": "EHU6siauFPU",
@@ -8627,7 +8627,8 @@
       "watchUrl": "https://www.youtube.com/watch?v=7dHIjuWVUvo",
       "thumbnailUrl": "https://i.ytimg.com/vi/7dHIjuWVUvo/mqdefault.jpg",
       "sourceType": "Institutional",
-      "verification": "Web-indexed title, publisher and description screened 2027-01-02; playback and runtime not verified"
+      "verification": "Web-indexed title, publisher and description screened 2027-01-02; playback and runtime not verified",
+      "id": "7dHIjuWVUvo"
     },
     "-SFh9yf7fJ4": {
       "title": "Standard Core Water Quality Dissolved Oxygen Monitoring",
@@ -8635,7 +8636,8 @@
       "watchUrl": "https://www.youtube.com/watch?v=-SFh9yf7fJ4",
       "thumbnailUrl": "https://i.ytimg.com/vi/-SFh9yf7fJ4/mqdefault.jpg",
       "sourceType": "Institutional",
-      "verification": "Web-indexed title, publisher and description screened 2027-01-02; playback and runtime not verified"
+      "verification": "Web-indexed title, publisher and description screened 2027-01-02; playback and runtime not verified",
+      "id": "-SFh9yf7fJ4"
     },
     "WCBOSYPSEwA": {
       "title": "Measuring Biochemical Oxygen Demand (BOD) in Water Samples",
@@ -8643,7 +8645,8 @@
       "watchUrl": "https://www.youtube.com/watch?v=WCBOSYPSEwA",
       "thumbnailUrl": "https://i.ytimg.com/vi/WCBOSYPSEwA/mqdefault.jpg",
       "sourceType": "Institutional",
-      "verification": "Web-indexed title, publisher and description screened 2027-01-02; playback and runtime not verified"
+      "verification": "Web-indexed title, publisher and description screened 2027-01-02; playback and runtime not verified",
+      "id": "WCBOSYPSEwA"
     }
   },
   "entries": [
