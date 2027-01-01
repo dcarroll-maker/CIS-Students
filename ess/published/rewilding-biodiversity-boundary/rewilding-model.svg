@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="466.215469pt" height="147.456pt" viewBox="0 0 466.215469 147.456" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2027-01-01T10:20:24.801324</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 147.456 
+L 466.215469 147.456 
+L 466.215469 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 15.487734 108.1008 
+L 110.347734 108.1008 
+Q 114.253734 108.1008 114.253734 104.22 
+L 114.253734 52.6608 
+Q 114.253734 48.78 110.347734 48.78 
+L 15.487734 48.78 
+Q 11.581734 48.78 11.581734 52.6608 
+L 11.581734 104.22 
+Q 11.581734 108.1008 15.487734 108.1008 
+z
+" clip-path="url(#p1f3e109439)" style="fill: #e8f2e7; stroke: #47795f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 127.087734 108.1008 
+L 221.947734 108.1008 
+Q 225.853734 108.1008 225.853734 104.22 
+L 225.853734 52.6608 
+Q 225.853734 48.78 221.947734 48.78 
+L 127.087734 48.78 
+Q 123.181734 48.78 123.181734 52.6608 
+L 123.181734 104.22 
+Q 123.181734 108.1008 127.087734 108.1008 
+z
+" clip-path="url(#p1f3e109439)" style="fill: #cbe5ee; stroke: #47795f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 238.687734 108.1008 
+L 333.547734 108.1008 
+Q 337.453734 108.1008 337.453734 104.22 
+L 337.453734 52.6608 
+Q 337.453734 48.78 333.547734 48.78 
+L 238.687734 48.78 
+Q 234.781734 48.78 234.781734 52.6608 
+L 234.781734 104.22 
+Q 234.781734 108.1008 238.687734 108.1008 
+z
+" clip-path="url(#p1f3e109439)" style="fill: #e8f2e7; stroke: #47795f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 350.287734 108.1008 
+L 445.147734 108.1008 
+Q 449.053734 108.1008 449.053734 104.22 
+L 449.053734 52.6608 
+Q 449.053734 48.78 445.147734 48.78 
+L 350.287734 48.78 
+Q 346.381734 48.78 346.381734 52.6608 
+L 346.381734 104.22 
+Q 346.381734 108.1008 350.287734 108.1008 
+z
+" clip-path="url(#p1f3e109439)" style="fill: #cbe5ee; stroke: #47795f; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #702438" x="233.107734" y="22.1688" transform="rotate(-0 233.107734 22.1688)">Hinewai regeneration: a context-specific pathway</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #273832" x="62.917734" y="80.922575" transform="rotate(-0 62.917734 80.922575)">Former pasture</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 117.369461 85.9248 
+Q 121.229723 85.9248 123.189326 85.9248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 118.789326 83.7248 
+L 123.189326 85.9248 
+L 118.789326 88.1248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(144.184141 75.323669)">Gorse nurse</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(156.342734 86.521481)">canopy</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 228.969461 85.9248 
+Q 232.829723 85.9248 234.789326 85.9248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 230.389326 83.7248 
+L 234.789326 85.9248 
+L 230.389326 88.1248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(244.681016 75.323669)">Native seedlings</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(263.234922 86.521481)">&amp; growth</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 340.569461 85.9248 
+Q 344.429723 85.9248 346.389326 85.9248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 341.989326 83.7248 
+L 346.389326 85.9248 
+L 341.989326 88.1248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(365.534922 75.323669)">Native forest</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(364.465391 86.521481)">shades gorse</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #273832" x="233.107734" y="123.624" transform="rotate(-0 233.107734 123.624)">Adapted from Hinewai Reserve management description; not a universal invasive-species response.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1f3e109439">
+   <rect x="9.907734" y="7.2" width="446.4" height="133.056"/>
+  </clipPath>
+ </defs>
+</svg>

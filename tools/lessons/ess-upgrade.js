@@ -26,7 +26,7 @@ CISLesson.render=function(root,lesson,opts){
  }else{
  background?.querySelector('h2')?.after(resources);
  if(notes){const n=card('Student notes','CIS lesson notes · print-ready PDF',notes,m.notesPreview,'Actual first page of student notes');resources.append(n)}
- const list=el('div',undefined,'ess-activity-actions');if(m.notesDoc)list.append(link('Editable student notes',m.notesDoc));if(m.word)list.append(link('Download editable Word activities',m.word));if(list.children.length)resources.after(list);
+ const list=el('div',undefined,'ess-activity-actions');if(m.notesDoc)list.append(link('Editable student notes',m.notesDoc));if(m.word)list.append(link('Download editable Word activities',m.word));if(list.children.length){list.classList.add('ess-opening-extra');resources.after(list);}
  }
  if(m.teacher){const mark=root.querySelector('#markscheme');if(mark)mark.append(link('Private teacher guide and markscheme',m.teacher));}
  const txt=el('div',undefined,'ess-reading-help');
@@ -38,6 +38,18 @@ CISLesson.render=function(root,lesson,opts){
  const df=el('iframe');df.src='https://docs.google.com/document/d/'+m.notesDocId+'/preview';df.title='Full editable student notes preview';df.loading='lazy';df.className='ess-doc-frame';docs.append(df);
  const dl=el('div',undefined,'ess-activity-actions');dl.append(link('Open Google Docs',m.notesDoc),link('Full print-ready PDF',m.notesPdf));docs.append(dl);
  const fallback=el('details');fallback.append(el('summary','Read all notes pages here (no sign-in required)'));const pages=el('div',undefined,'ess-note-pages');for(const [i,p] of m.notesPages.entries()){const a=link(undefined,p);a.append(image(p,'Student notes page '+(i+1)));pages.append(a)}fallback.append(pages);docs.append(fallback);vid.after(docs);
+ // Keep the textbook, notes and video in a compact opening, without duplicate video thumbnails.
+ const duplicate=resources.querySelectorAll('.ess-opening-card')[1];duplicate?.remove();
+ const top=el('div',undefined,'ess-opening-media'),left=el('div',undefined,'ess-opening-left');
+ resources.before(top);top.append(left,vid);left.append(resources,txt);
+ if(existing)left.append(existing);else{const extra=root.querySelector('.ess-opening-extra');if(extra)left.append(extra);}
+ top.after(docs);
+ // Pair neighbouring visuals without shrinking diagrams to unreadable widths; retain full-size access.
+ for(const section of root.querySelectorAll('.lesson-section')){
+   const figures=[...section.children].filter(n=>n.matches('.resource')&&n.querySelector('img'));
+   for(let i=0;i<figures.length-1;i++){const a=figures[i],b=figures[i+1];if(a.nextElementSibling!==b)continue;const group=el('div',undefined,'ess-visual-pair');a.before(group);group.append(a,b);i++}
+ }
+
  for(const r of lesson.resources.filter(x=>x.type==='video')){const a=root.querySelector('[data-cis-resource-id="'+r.id+'"]');a?.querySelector('button[aria-expanded="false"]')?.click();}
  
  for(const id of ['notes-doc','notes-pdf','worksheet','cards'])if(existing||notes)root.querySelector('[data-cis-resource-id="'+id+'"]')?.remove();

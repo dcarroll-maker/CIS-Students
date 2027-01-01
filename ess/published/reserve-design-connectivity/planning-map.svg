@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="237.581531pt" viewBox="0 0 460.8 237.581531" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2027-01-01T10:20:24.533909</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 237.581531 
+L 460.8 237.581531 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 7.2 226.661812 
+L 453.6 226.661812 
+L 453.6 32.621812 
+L 7.2 32.621812 
+z
+" clip-path="url(#pa48c6c7d29)" style="fill: #f2e7cc; stroke: #897b5e; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 7.2 137.957812 
+L 453.6 137.957812 
+L 453.6 125.021812 
+L 7.2 125.021812 
+z
+" clip-path="url(#pa48c6c7d29)" style="fill: #737d84"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 81.6 129.457012 
+C 92.649422 129.457012 103.247776 125.095353 111.060897 117.332639 
+C 118.874018 109.569925 123.264 99.039948 123.264 88.061812 
+C 123.264 77.083677 118.874018 66.5537 111.060897 58.790986 
+C 103.247776 51.028272 92.649422 46.666612 81.6 46.666612 
+C 70.550578 46.666612 59.952224 51.028272 52.139103 58.790986 
+C 44.325982 66.5537 39.936 77.083677 39.936 88.061812 
+C 39.936 99.039948 44.325982 109.569925 52.139103 117.332639 
+C 59.952224 125.095353 70.550578 129.457012 81.6 129.457012 
+z
+" clip-path="url(#pa48c6c7d29)" style="fill: #47795f; stroke: #2c503b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 342 123.913012 
+C 353.049422 123.913012 363.647776 119.551353 371.460897 111.788639 
+C 379.274018 104.025925 383.664 93.495948 383.664 82.517812 
+C 383.664 71.539677 379.274018 61.0097 371.460897 53.246986 
+C 363.647776 45.484272 353.049422 41.122612 342 41.122612 
+C 330.950578 41.122612 320.352224 45.484272 312.539103 53.246986 
+C 304.725982 61.0097 300.336 71.539677 300.336 82.517812 
+C 300.336 93.495948 304.725982 104.025925 312.539103 111.788639 
+C 320.352224 119.551353 330.950578 123.913012 342 123.913012 
+z
+" clip-path="url(#pa48c6c7d29)" style="fill: #47795f; stroke: #2c503b; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 159.72 210.029812 
+L 260.16 210.029812 
+L 260.16 165.677812 
+L 159.72 165.677812 
+z
+" clip-path="url(#pa48c6c7d29)" style="fill: #cbe5ee; stroke: #577783; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #702438" x="230.4" y="17.837812" transform="rotate(-0 230.4 17.837812)">Conceptual reserve planning map</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="230.4" y="131.674612" transform="rotate(-0 230.4 131.674612)">Road</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(64.727891 84.938328)">Forest</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(66.071953 97.255922)">patch</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(325.127891 79.394328)">Forest</text>
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; fill: #ffffff" transform="translate(326.471953 91.711922)">patch</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #273832" x="209.94" y="190.519525" transform="rotate(-0 209.94 190.519525)">Wetland</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #273832" x="368.04" y="200.789812" transform="rotate(-0 368.04 200.789812)">Village / farms</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #702438" x="230.4" y="110.237812" transform="rotate(-0 230.4 110.237812)">Potential corridor route?</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #273832" x="230.4" y="228.509812" transform="rotate(-0 230.4 228.509812)">Hypothetical schematic: annotate core, buffer, transition and corridor.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pa48c6c7d29">
+   <rect x="7.2" y="8.597812" width="446.4" height="221.76"/>
+  </clipPath>
+ </defs>
+</svg>

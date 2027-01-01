@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="194.669813pt" viewBox="0 0 460.8 194.669813" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2027-01-01T10:20:24.451549</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 194.669813 
+L 460.8 194.669813 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 19.954286 161.961241 
+L 147.497143 161.961241 
+L 147.497143 34.418384 
+L 19.954286 34.418384 
+z
+" clip-path="url(#pe687c0929b)" style="fill: #e9cfad; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 32.708571 149.206955 
+L 134.742857 149.206955 
+L 134.742857 47.17267 
+L 32.708571 47.17267 
+z
+" clip-path="url(#pe687c0929b)" style="fill: #47795f; stroke: #254f38; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 185.76 130.075527 
+L 440.845714 130.075527 
+L 440.845714 66.304098 
+L 185.76 66.304098 
+z
+" clip-path="url(#pe687c0929b)" style="fill: #e9cfad; stroke: #702438; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 198.514286 117.321241 
+L 428.091429 117.321241 
+L 428.091429 79.058384 
+L 198.514286 79.058384 
+z
+" clip-path="url(#pe687c0929b)" style="fill: #47795f; stroke: #254f38; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #702438" x="198.514286" y="17.837812" transform="rotate(-0 198.514286 17.837812)">Equal area, different core habitat (illustrative)</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="83.725714" y="101.225125" transform="rotate(-0 83.725714 101.225125)">Core</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #273832" x="83.725714" y="172.16467" transform="rotate(-0 83.725714 172.16467)">A: 10 × 10 km</text>
+   </g>
+   <g id="text_4">
+    <text style="font-weight: 700; font-size: 11px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #ffffff" x="313.302857" y="101.225125" transform="rotate(-0 313.302857 101.225125)">Core</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #273832" x="313.302857" y="140.278955" transform="rotate(-0 313.302857 140.278955)">B: 20 × 5 km</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #273832" x="224.022857" y="183.643527" transform="rotate(-0 224.022857 183.643527)">Tan = modelled 1 km edge zone; green = interior. Not a real location.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pe687c0929b">
+   <rect x="7.2" y="8.909812" width="446.4" height="178.56"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,162 @@
+{
+  "schema": 1,
+  "id": "reserve-design-connectivity",
+  "subject": "ess",
+  "title": "Designing reserves: area, edges and connectivity",
+  "level": "SL/HL",
+  "syllabus": "Topic 3.3 – Conservation and regeneration | SL/HL 3.3.6",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to evaluate the design of a protected area using habitat size, shape, connectivity and the biological needs of target species.\n\n**Shared SL/HL syllabus:** 3.3.6 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, resilience, sustainability.\n\n**Inquiry questions:**\n- Explain how edge effects alter habitat quality.\n- Calculate and compare core habitat in alternative reserve designs.\n- Evaluate a zoned reserve for a named species.\n\n**ATL:** Thinking — apply quantitative spatial evidence; Communication — justify a design with annotated maps.\n\n**Materials:** Printed activity pack and case study sections of the student notes, mini-whiteboards, pencils and calculators.",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Habitat fragmentation | Division of continuous habitat into smaller, separated patches. |\n| Edge effect | Change in environmental conditions or species interactions near a habitat boundary. |\n| Core habitat | Interior habitat away from specified edge influence. |\n| Wildlife corridor | Connected habitat that enables movement between patches. |\n| Buffer zone | Area surrounding core protection in which compatible activities reduce disturbance. |\n| Transition zone | Area where communities pursue sustainable activities alongside conservation. |\n| Biosphere reserve | UNESCO-recognised area integrating biodiversity protection, sustainable development and learning. |",
+    "starter": "## Engage — Retrieve and predict\nSketch two reserve shapes with equal area, one square and one narrow. Which might expose more habitat to edges? Predict before calculating. Watch the projected topic video on reserve design; devices closed for the map task.\n\n**Viewing focus:** Identify an ecological process and a human decision that affects it.",
+    "acquire": "## Explore — Investigate on paper\nClose devices. Use the printed activity and corresponding case-study evidence in the student notes.\n\n1. Use the printed schematic: A is 10 × 10 km; B is 5 × 20 km. Both have 100 km² area. Assume an edge zone of 1 km from each boundary.\n2. Individually calculate perimeter and interior core area; compare in pairs.\n3. Annotate where interior specialists and edge-tolerant species might occur.\nSupport: subtract 2 km from each dimension to obtain interior dimensions. Challenge: explain why the same edge distance cannot be assumed for all species.\n\n## Explain — Scientific understanding\n### Reserve geometry and target species\nLarge reserves may support larger populations, habitat diversity and lower relative edge exposure. Compact shapes often have lower perimeter-to-area ratios than elongated or fragmented patches of equal area. Edge conditions can differ through wind, light, temperature, invasive species and human disturbance. Some species use edges, so a reserve’s design must match the target species’ movement, breeding, feeding, dispersal and home-range needs.\n\n### Connectivity and its limitations\nCorridors and stepping stones can increase movement, gene flow and access to resources, reducing isolation. They may also transmit disease, fire or invasive organisms, and poorly placed corridors may be unused. Surrounding land use, roads and proximity to urban centres affect risk. Compare options with population monitoring, field surveys or camera traps rather than area alone.\n\n### UNESCO Galápagos Biosphere Reserve\nGalápagos, Ecuador, was designated in 1984. UNESCO lists 10,611,743 ha total, of which about 9.84 million ha is marine; endemic giant tortoises and numerous island species illustrate why biology matters. In a biosphere reserve, core areas prioritise conservation, buffer areas support compatible activities, and transition areas integrate sustainable livelihoods. Tourism, introduced species, fishing and settlement require management. The model diagram is conceptual, not a map of actual Galápagos zones.\n\n**Misconceptions to avoid:** A bigger reserve is not always better; area alone ignores species needs, connectivity and habitat quality. Corridors are not universally beneficial.",
+    "apply": "## Elaborate — Apply and justify\nDevices closed.\n\n1. Groups receive the hypothetical reserve planning map. Place a core, buffer and transition zone, and connect two forest patches without routing the corridor through a major road if possible.\n2. Explain how your design serves an interior-sensitive bird or endemic reptile. Use Galápagos as the international lens; in Hong Kong consider habitat connectivity near roads and development.\n3. Each student writes a CER recommendation and an indicator to test its success.\nSupport: claim → spatial evidence → biological mechanism → link to question. Challenge: evaluate corridor risks and implications for nearby communities.\n\n**TOK:** To what extent can a map or simplified spatial model represent the needs of a living species?\n\n**CAS:** With school permission, map a safe route between school green spaces and propose a biodiversity-friendly improvement.\n\n**International-mindedness:** Compare challenges of island endemism in Ecuador with dense urban edges and connectivity in Hong Kong.",
+    "plenary": "## Evaluate — Individual exit ticket\nCompare one compact and one fragmented reserve; explain one benefit and one possible risk of a wildlife corridor.",
+    "homework": "Write a CER response using evidence from the named case study. State a limitation and link your reasoning back to the question.",
+    "further": "Oxford ESS Course Companion (2024), Topic 3.3, printed pp. 319–321. Review the case-study sources and compare the conservation strategies."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 19
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Calculate",
+      "marks": 3,
+      "prompt": "Calculate the perimeter and core area of a 10 × 10 km square reserve with a 1 km edge zone. Give units."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two ways wildlife corridors can reduce the consequences of habitat fragmentation."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 4,
+      "prompt": "Evaluate a zoned conservation area for protecting biodiversity while meeting human needs, using Galápagos or another named biosphere reserve."
+    }
+  ],
+  "resources": [
+    {
+      "id": "notes-doc",
+      "title": "Student notes · Google Docs",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Fh4ApQLHwYGNhodLqMGZ9T1lCII_B8O2nkSNTHM36nU/edit?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Student notes · PDF",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1v5TMw-HzS2bACn3HTw1v3ANLDxXf2HMB/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS domain reader",
+      "approved": true
+    },
+    {
+      "id": "worksheet",
+      "title": "Classroom activities · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1vGzsgYaupl3hfcR2ZUQbw9vct_JkSbC2/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS domain reader",
+      "approved": true
+    },
+    {
+      "id": "reserve-geometry",
+      "title": "Equal area, different core habitat",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/reserve-design-connectivity/reserve-geometry.svg",
+      "section": "acquire",
+      "source": "Original CIS learning resource",
+      "licence": "Original diagram",
+      "approved": true,
+      "alt": "Equal area, different core habitat",
+      "displayWidth": 100
+    },
+    {
+      "id": "planning-map",
+      "title": "Conceptual reserve planning map",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/reserve-design-connectivity/planning-map.svg",
+      "section": "apply",
+      "source": "Original CIS learning resource",
+      "licence": "Original diagram",
+      "approved": true,
+      "alt": "Conceptual reserve planning map",
+      "displayWidth": 100
+    },
+    {
+      "id": "case-photo",
+      "title": "Galápagos giant tortoise",
+      "type": "image",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Giant_Tortoise_In_Galapagos_Islands.jpg/960px-Giant_Tortoise_In_Galapagos_Islands.jpg",
+      "section": "acquire",
+      "source": "https://commons.wikimedia.org/wiki/File:Giant_Tortoise_In_Galapagos_Islands.jpg",
+      "licence": "NOAA / Elizabeth Crapo, public domain",
+      "approved": true,
+      "alt": "Galápagos giant tortoise",
+      "displayWidth": 75
+    },
+    {
+      "id": "source-0",
+      "title": "UNESCO Galápagos",
+      "type": "reading",
+      "url": "https://www.unesco.org/en/mab/galapagos",
+      "section": "further",
+      "source": "UNESCO Galápagos",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "source-1",
+      "title": "UNESCO biosphere reserve zonation",
+      "type": "reading",
+      "url": "https://www.unesco.org/en/mab/wnbr/about?hub=66788",
+      "section": "further",
+      "source": "UNESCO biosphere reserve zonation",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "source-2",
+      "title": "World Heritage Galápagos",
+      "type": "reading",
+      "url": "https://whc.unesco.org/en/list/1/",
+      "section": "further",
+      "source": "World Heritage Galápagos",
+      "licence": "Source link",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

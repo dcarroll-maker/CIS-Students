@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "id": "rewilding-biodiversity-boundary",
+  "subject": "ess",
+  "title": "Rewilding and returning biodiversity to a safe operating space",
+  "level": "SL/HL",
+  "syllabus": "Topic 3.3 – Conservation and regeneration | SL/HL 3.3.7–3.3.9",
+  "sections": {
+    "background": "**Learning objective:** By the end of this lesson, you will be able to explain how rewilding restores ecological processes and evaluate biodiversity recovery strategies using evidence, environmental values and justice.\n\n**Shared SL/HL syllabus:** 3.3.7–3.3.9 (first assessment 2026).\n\n**Key concepts:** Systems, biodiversity, resilience, sustainability.\n\n**Inquiry questions:**\n- Explain how rewilding restores natural ecological processes.\n- Distinguish biodiversity recovery actions at different scales.\n- Evaluate how environmental perspectives and justice shape conservation decisions.\n\n**ATL:** Thinking — evaluate evidence and uncertainty; Social — negotiate differing perspectives and defend a personal conclusion.\n\n**Materials:** Printed activity pack and case study sections of the student notes, mini-whiteboards, pencils and calculators.",
+    "notes": "### Seven key terms\n\n| Term | Meaning |\n| --- | --- |\n| Rewilding | Restoration of natural processes and ecological interactions, often with decreasing human intervention over time. |\n| Ecological succession | Change in community composition and ecosystem structure over time. |\n| Keystone species | Species with a disproportionately large ecological influence relative to its abundance. |\n| Biosphere integrity | Diversity and functioning of life that underpin Earth-system stability. |\n| Planetary boundary | Proposed Earth-system limit within which humanity can operate with lower risk of major destabilisation. |\n| Environmental value system (EVS) | A worldview shaping how people perceive and respond to environmental issues. |\n| Environmental justice | Fair distribution of environmental benefits and burdens, recognition of rights and participation in decisions. |",
+    "starter": "## Engage — Retrieve and predict\nPredict whether removing all gorse immediately would always assist forest regeneration. View the Hinewai photograph and project Mr Kremer’s 3.3 case-study review. Explain your prediction on a mini-whiteboard before looking at evidence.\n\n**Viewing focus:** Identify an ecological process and a human decision that affects it.",
+    "acquire": "## Explore — Investigate on paper\nClose devices. Use the printed activity and corresponding case-study evidence in the student notes.\n\n1. Read the Hinewai evidence card and plot 109 and 1,250 ha on the printed chart.\n2. Calculate absolute and percentage increase in reserve area; discuss why this is not a measure of native species recovery.\n3. Draw a causal chain: nurse shrub cover → native seedling establishment → forest development and shade.\nSupport: use the partially completed chain and formula. Challenge: identify when gorse might instead suppress regeneration.\n\n## Explain — Scientific understanding\n### Rewilding: restoring processes\nRewilding seeks to restore ecological processes, including succession, species interactions, dispersal and connectivity. Methods can include reintroducing keystone species or apex predators, reconnecting habitat, reducing harvesting or agriculture, and allowing natural regeneration with minimal intervention. Management can remain necessary, especially early on or where threats recur. Recovery is not a guaranteed return to a single historic state.\n\n### Hinewai Reserve, Banks Peninsula\nHinewai began with 109 ha purchased in 1987; the trust reports the reserve now occupies 1,250 ha, plus management of an adjacent 192 ha reserve since 2016. Former pasture is regenerating through minimal interference. Gorse, an introduced shrub, is tolerated as temporary cover under which native forest seedlings can grow. Tall native vegetation can shade gorse; this does not imply all invasive species should be tolerated. Measure native recruitment, composition and habitat function, not area alone.\n\n### Planetary boundary and recovery\nBiosphere integrity is an Earth-system boundary: losing diversity and ecological function reduces resilience and raises the risk of wider changes. Global targets such as CBD Target 2 (effective restoration of at least 30% of degraded ecosystems by 2030) and Target 3 (effective conservation of 30% of areas by 2030) support recovery; they are not themselves a measured planetary boundary. Individual consumption choices, collective stewardship, national restoration and legislation, and international cooperation act at different scales.\n\n### Values, outcomes and justice\nEcocentric perspectives may emphasise intrinsic value and low intervention; anthropocentric approaches may emphasise ecosystem services and livelihoods, and technocentric approaches may use science, monitoring, gene banks or assisted restoration. These are tendencies, not rigid labels. Success depends on funding, research, laws, education, community support and recognition of rights. Assess ecological results together with costs, participation and distribution of benefits.\n\n**Misconceptions to avoid:** Rewilding does not mean abandoning management. Hinewai’s gorse example is context-specific. A numerical restoration target is not the biosphere integrity planetary boundary.",
+    "apply": "## Elaborate — Apply and justify\nDevices closed.\n\n1. In groups, decide how a hypothetical degraded Hong Kong hillside should recover: natural regeneration, active native planting, or a mixed strategy. Assign roles: nearby resident, ecologist, land manager, local business. Debate potential benefits and costs.\n2. Identify an action at individual, collective, national and international scales.\n3. Independently write a CER response justifying a strategy using ecological indicators and environmental justice.\nSupport: use the comparison matrix. Challenge: distinguish ecological restoration targets from Earth-system risk and evaluate uncertainty.\n\n**TOK:** Can a restoration project be successful if ecological indicators improve but local communities are excluded from decisions?\n\n**CAS:** With school approval, support native habitat restoration or produce a photo-based biodiversity monitoring record.\n\n**International-mindedness:** Compare Hinewai’s low-intervention approach with Hong Kong’s managed urban and rural habitats, recognising local knowledge and land-use rights.",
+    "plenary": "## Evaluate — Individual exit ticket\nExplain one rewilding mechanism and one environmental justice criterion; identify how each could be monitored.",
+    "homework": "Write a CER response using evidence from the named case study. State a limitation and link your reasoning back to the question.",
+    "further": "Oxford ESS Course Companion (2024), Topic 3.3, printed pp. 322–325; see 1.3, p. 32 onward. Review the case-study sources and compare the conservation strategies."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 19
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two mechanisms through which rewilding may restore biodiversity."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Distinguish",
+      "marks": 3,
+      "prompt": "Distinguish an international biodiversity restoration target from the biodiversity planetary boundary."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 5,
+      "prompt": "Evaluate a rewilding strategy using Hinewai, considering environmental perspectives and justice."
+    }
+  ],
+  "resources": [
+    {
+      "id": "notes-doc",
+      "title": "Student notes · Google Docs",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1zVm4fM1WOnQuftGNCS09bEFaLkR7pso6hZzHCJaCBA8/edit?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS domain reader",
+      "approved": true
+    },
+    {
+      "id": "notes-pdf",
+      "title": "Student notes · PDF",
+      "type": "pdf",
+      "url": "https://drive.google.com/file/d/1K8tFsmcybjSS5TDpKVDnRikSnMzhGAm5/view?usp=drivesdk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS domain reader",
+      "approved": true
+    },
+    {
+      "id": "worksheet",
+      "title": "Classroom activities · Word",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/15Nb8gBgoKPmqrgt_sPm6Sj2caTH5q5y-/edit?usp=drivesdk&ouid=115336030660681862584&rtpof=true&sd=true",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS domain reader",
+      "approved": true
+    },
+    {
+      "id": "hinewai-area",
+      "title": "Hinewai reserve area: reported hectares",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/rewilding-biodiversity-boundary/hinewai-area.svg",
+      "section": "acquire",
+      "source": "Original CIS learning resource",
+      "licence": "Original diagram",
+      "approved": true,
+      "alt": "Hinewai reserve area: reported hectares",
+      "displayWidth": 100
+    },
+    {
+      "id": "rewilding-model",
+      "title": "Natural regeneration: a context-specific pathway",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/rewilding-biodiversity-boundary/rewilding-model.svg",
+      "section": "apply",
+      "source": "Original CIS learning resource",
+      "licence": "Original diagram",
+      "approved": true,
+      "alt": "Natural regeneration: a context-specific pathway",
+      "displayWidth": 100
+    },
+    {
+      "id": "case-photo",
+      "title": "Gorse being overtaken by native bush at Hinewai",
+      "type": "image",
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Hinewai_Reserve_-_gorse%2C_Banks_Peninsula%2C_New_Zealand.jpg/960px-Hinewai_Reserve_-_gorse%2C_Banks_Peninsula%2C_New_Zealand.jpg",
+      "section": "acquire",
+      "source": "https://commons.wikimedia.org/wiki/File:Hinewai_Reserve_-_gorse,_Banks_Peninsula,_New_Zealand.jpg",
+      "licence": "Michal Klajban, CC BY-SA 4.0",
+      "approved": true,
+      "alt": "Gorse being overtaken by native bush at Hinewai",
+      "displayWidth": 75
+    },
+    {
+      "id": "source-0",
+      "title": "Hinewai Reserve – history and management",
+      "type": "reading",
+      "url": "https://www.hinewai.org.nz/about/",
+      "section": "further",
+      "source": "Hinewai Reserve – history and management",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "source-1",
+      "title": "CBD Target 2",
+      "type": "reading",
+      "url": "https://www.cbd.int/gbf/targets/2",
+      "section": "further",
+      "source": "CBD Target 2",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "source-2",
+      "title": "CBD Target 3",
+      "type": "reading",
+      "url": "https://www.cbd.int/gbf/targets/3",
+      "section": "further",
+      "source": "CBD Target 3",
+      "licence": "Source link",
+      "approved": true
+    },
+    {
+      "id": "source-3",
+      "title": "Planetary boundaries – Stockholm Resilience Centre",
+      "type": "reading",
+      "url": "https://www.stockholmresilience.org/research/planetary-boundaries.html",
+      "section": "further",
+      "source": "Planetary boundaries – Stockholm Resilience Centre",
+      "licence": "Source link",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

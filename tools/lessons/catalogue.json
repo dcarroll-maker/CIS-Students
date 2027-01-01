@@ -194,5 +194,26 @@
     "title": "HL 4.1.13–4.1.14 — How do upwelling and ocean circulation affect climate and fisheries?",
     "level": "HL",
     "syllabus": "Topic 4.1 – Water systems | HL 4.1.13–4.1.14"
+  },
+  {
+    "id": "cbd-habitat-management",
+    "subject": "ess",
+    "title": "Global agreements and active habitat management",
+    "level": "SL/HL",
+    "syllabus": "Topic 3.3 – Conservation and regeneration | SL/HL 3.3.4–3.3.5"
+  },
+  {
+    "id": "reserve-design-connectivity",
+    "subject": "ess",
+    "title": "Designing reserves: area, edges and connectivity",
+    "level": "SL/HL",
+    "syllabus": "Topic 3.3 – Conservation and regeneration | SL/HL 3.3.6"
+  },
+  {
+    "id": "rewilding-biodiversity-boundary",
+    "subject": "ess",
+    "title": "Rewilding and returning biodiversity to a safe operating space",
+    "level": "SL/HL",
+    "syllabus": "Topic 3.3 – Conservation and regeneration | SL/HL 3.3.7–3.3.9"
   }
 ]

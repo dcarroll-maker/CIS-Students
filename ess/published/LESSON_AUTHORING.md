@@ -1,6 +1,6 @@
 # ESS lesson authoring workflow
 
-This records the teacher's December 2026 standing requirements for new DP ESS lessons. Existing lessons are not retroactively altered.
+This records the teacher's December 2026 standing requirements for new DP ESS lessons. These standards apply to all updated and newly authored ESS lessons.
 
 - Check the current IB ESS guide (first assessment 2026), master planning resource index and teaching sequence before choosing syllabus understandings. Separate SL/HL common content from HL-only content. Never infer attendance or lesson completion from publication alone.
 - Build a roughly 50-minute 5E lesson, with the pacing available to the teacher only. Do not display activity timings, countdown controls or stage-duration labels on the lesson website. Keep the existing classroom mode's navigation, presentation, zoom and answer reveals.
@@ -17,3 +17,6 @@ Every new or revised published ESS lesson must use the current IB first-assessme
 
 ## Whole-platform excellence standard
 Published menu rows have a title, accurate syllabus references and a single Open lesson action. Include direct authorized Oxford access and embedded relevant Mr Kremer video. Embed the full notes Google Docs preview with an all-page local fallback and PDF link. Embed actual Word pages next to their instructions and include direct editable download and printing. Use differentiated optional transfer tasks to deepen rather than overload the lesson. End with Further Reading and Study: consolidate, explore and prepare for examinations. Verify student access without widening textbook or teacher permissions.
+
+## Compact teaching display
+Keep desktop video players at 520 px maximum width, 16:9, with responsive stacking and full-screen controls. Place reading and note cards alongside the topic video. Limit embedded document preview height; retain full document, image, print and download access. Use stage-specific activity previews, no visible timings, and retain source attribution only where required.

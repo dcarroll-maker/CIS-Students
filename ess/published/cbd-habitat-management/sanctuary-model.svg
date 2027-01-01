@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="460.8pt" height="147.456pt" viewBox="0 0 460.8 147.456" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2027-01-01T10:20:24.358010</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 147.456 
+L 460.8 147.456 
+L 460.8 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.78 108.1008 
+L 107.64 108.1008 
+Q 111.546 108.1008 111.546 104.22 
+L 111.546 52.6608 
+Q 111.546 48.78 107.64 48.78 
+L 12.78 48.78 
+Q 8.874 48.78 8.874 52.6608 
+L 8.874 104.22 
+Q 8.874 108.1008 12.78 108.1008 
+z
+" clip-path="url(#p1e8a51bda0)" style="fill: #e8f2e7; stroke: #47795f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 124.38 108.1008 
+L 219.24 108.1008 
+Q 223.146 108.1008 223.146 104.22 
+L 223.146 52.6608 
+Q 223.146 48.78 219.24 48.78 
+L 124.38 48.78 
+Q 120.474 48.78 120.474 52.6608 
+L 120.474 104.22 
+Q 120.474 108.1008 124.38 108.1008 
+z
+" clip-path="url(#p1e8a51bda0)" style="fill: #cbe5ee; stroke: #47795f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 235.98 108.1008 
+L 330.84 108.1008 
+Q 334.746 108.1008 334.746 104.22 
+L 334.746 52.6608 
+Q 334.746 48.78 330.84 48.78 
+L 235.98 48.78 
+Q 232.074 48.78 232.074 52.6608 
+L 232.074 104.22 
+Q 232.074 108.1008 235.98 108.1008 
+z
+" clip-path="url(#p1e8a51bda0)" style="fill: #e8f2e7; stroke: #47795f; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 347.58 108.1008 
+L 442.44 108.1008 
+Q 446.346 108.1008 446.346 104.22 
+L 446.346 52.6608 
+Q 446.346 48.78 442.44 48.78 
+L 347.58 48.78 
+Q 343.674 48.78 343.674 52.6608 
+L 343.674 104.22 
+Q 343.674 108.1008 347.58 108.1008 
+z
+" clip-path="url(#p1e8a51bda0)" style="fill: #cbe5ee; stroke: #47795f; stroke-linejoin: miter"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #702438" x="230.4" y="22.1688" transform="rotate(-0 230.4 22.1688)">Predator-exclusion ecosanctuary</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(40.049844 75.323669)">Fence &amp;</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(32.624063 86.521481)">biosecurity</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 114.661727 85.9248 
+Q 118.521988 85.9248 120.481592 85.9248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 116.081592 83.7248 
+L 120.481592 85.9248 
+L 116.081592 88.1248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(144.860781 75.323669)">Introduced</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(125.746719 86.521481)">predators reduced</text>
+   </g>
+   <g id="patch_7">
+    <path d="M 226.261727 85.9248 
+Q 230.121988 85.9248 232.081592 85.9248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 227.681592 83.7248 
+L 232.081592 85.9248 
+L 227.681592 88.1248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(246.04125 75.323669)">Native survival</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(255.745156 86.521481)">&amp; breeding</text>
+   </g>
+   <g id="patch_8">
+    <path d="M 337.861727 85.9248 
+Q 341.721988 85.9248 343.681592 85.9248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+    <path d="M 339.281592 83.7248 
+L 343.681592 85.9248 
+L 339.281592 88.1248 
+" style="fill: none; stroke: #702438; stroke-width: 1.7; stroke-linecap: round"/>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(370.515469 75.323669)">Monitor &amp;</text>
+    <text style="font-size: 10px; font-family: 'DejaVu Sans'; fill: #273832" transform="translate(374.809219 86.521481)">respond</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #273832" x="230.4" y="123.624" transform="rotate(-0 230.4 123.624)">Zealandia, Wellington: 225 ha, 8.6 km fence (official sanctuary facts).</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p1e8a51bda0">
+   <rect x="7.2" y="7.2" width="446.4" height="133.056"/>
+  </clipPath>
+ </defs>
+</svg>
