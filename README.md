@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.10.1 — exam guide navigation
+
+Prominent exam writing links in both course menus and assessment hubs, with cache-busted navigation assets. [Release notes](EXAM_WRITING_V5100_CHANGELOG.md).
+
 ## V5.10.0 — paper-by-paper exam writing guides
 
 Five subject-specific paper guides, 20 original guided questions and eight annotated CER examples, with separate SL/HL routes and downloadable practice. Existing assessment resources remain available. [Release notes](EXAM_WRITING_V5100_CHANGELOG.md).

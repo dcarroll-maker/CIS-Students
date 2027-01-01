@@ -8,3 +8,6 @@
 
 ## Checks
 Node syntax checks and the writing-pack data/DOM logic test cover all nine valid SL/HL routes and CER composition. Full browser layout and download verification require a working browser; the local Chromium executable is unavailable.
+
+## V5.10.1
+Course-menu and quick-link integration; cache-busted shared scripts. V5.10.0 was deployed successfully and all nine valid routes were verified in the live browser, including CER paragraph composition and the text download action.
