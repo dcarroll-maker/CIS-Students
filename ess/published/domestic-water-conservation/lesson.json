@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "id": "domestic-water-conservation",
+  "subject": "ess",
+  "title": "4.2.6 — How effectively can households reduce freshwater consumption?",
+  "level": "SL",
+  "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.6",
+  "sections": {
+    "background": "**Learning objective:** Explain and evaluate domestic conservation measures and calculate realistic water savings.\n\n**SL syllabus:** 4.2.6 (first assessment 2026).\n\n**Key concepts:** Sustainability, demand, feedback, resource efficiency\n\n**Inquiry questions:**\n- Which household activities offer the greatest savings?\n- How can metering change behaviour?\n- Is seawater flushing the same as using less water?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Water metering | Measurement of water volume used. |\n| Rationing | Limiting use or availability by rule or allocation. |\n| Greywater | Relatively lightly contaminated wastewater from suitable household sources such as showers; not toilet sewage. |\n| Low-flush toilet | Toilet using less water per flush than an older conventional model. |\n| Rainwater harvesting | Collection and storage of rainfall for suitable uses. |\n| Demand management | Measures that reduce or reshape water use. |\n| Rebound effect | Efficiency gains partly offset when users increase consumption. |",
+    "starter": "## Engage — retrieve and predict\n\nList two uses that require drinking-quality water and two that may not require it. Explain why quality standards differ.\n\nWatch the introductory video. Record two behaviours in the Hong Kong campaign and describe the flow-duration mechanism. In PUB's video identify one device and one way to detect a leak; distinguish advice from measured savings.\n\n:::answer Check the retrieval\nDrinking and cooking require potable water; suitable toilet flushing and irrigation may use treated nonpotable water. Avoid cross-contamination.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Metering and pricing\n\nA meter records volume. Feedback enables leaks to be detected and households to compare consumption. Volumetric charging may incentivise reduction, but affordability and fair access to essential water matter. Metering alone does not save water unless bills, leak repair or behaviour change follows.\n\n### Rationing and behaviour\n\nRestrictions can rapidly reduce nonessential demand during drought, but can burden households with limited storage and require enforcement. Shorter showers and full laundry loads reduce flow duration or number of cycles. Savings equal flow rate × duration avoided, not an arbitrary number.\n\n### Efficient fixtures\n\nLow-flush toilets and efficient showerheads reduce water per use. Greywater from suitable sources can be treated and reused for nonpotable functions; it must never be treated as automatically safe drinking water. Plumbing separation, maintenance and local rules matter.\n\n### Rainwater and seawater\n\nStored rainwater can replace mains water for irrigation where appropriate; storage is seasonal and roof runoff may need treatment. Hong Kong distributes seawater for toilet flushing through a separate network, substituting for freshwater rather than necessarily reducing total water flushed. Pumping, corrosion and network maintenance still have environmental and financial costs.\n\n### Evaluate outcomes\n\nCompare litres of freshwater saved, total water use, cost, equity, energy, maintenance and adoption. Efficient appliances may increase convenience and cause rebound. A fall in citywide per-person consumption is an observed trend; it does not by itself prove a campaign caused the entire fall.\n\n### Hong Kong domestic freshwater consumption\n\nWSD Annual Report 2024/25 gives per-capita domestic freshwater consumption from 2020/21 to 2024/25. These are reported averages, not an individual household water bill or total water use. Flushing water includes fresh and salt water and is separately reported; do not add datasets without checking definitions.\n\n| Financial year | Domestic freshwater (L/person/day) |\n| --- | --- |\n| 2020/21 | 152.6 |\n| 2021/22 | 148.1 |\n| 2022/23 | 141.7 |\n| 2023/24 | 133.2 |\n| 2024/25 | 133.8 |\n\n**Source:** Hong Kong Water Supplies Department — Annual Report 2024/25, p.154: https://www.wsd.gov.hk/filemanager/common/annual_report/2024_25/assets/pdf/WSD_AR24-25.pdf#page=154\n\n**Misconception:** Seawater flushing can conserve freshwater without reducing all water use. A falling trend does not prove a single policy caused it.\n\n**Check:** How can metering save water?\n\n:::answer Reveal knowledge check response\nFeedback/charging can change behaviour or expose leaks, not automatic savings.\n:::\n\n\n**Check:** Why treat greywater?\n\n:::answer Reveal knowledge check response\nIt can contain microbes, detergents and organic matter; safe nonpotable reuse needs treatment and separation.\n:::\n\n\n**Check:** If flow is 8 L/min and 2 minutes are saved?\n\n:::answer Reveal knowledge check response\n16 L per event.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Read the trend\n\nCalculate the change and percentage change in domestic freshwater per person from 2020/21 to 2024/25. Describe the final-year change.\n\n:::answer Check your reasoning\nDecrease 18.8 L/person/day; 18.8/152.6 ×100 ≈12.3% decline. Final year increases 0.6 L/person/day.\n:::\n\n\n### Model a household budget\n\nSimulated four-person household: 4 showers/day at 9 L/min × 8 min; 12 toilet flushes at 6 L; 1 laundry load at 60 L; other 100 L. Calculate total and savings if showers shorten to 6 min and flush volume falls to 4 L.\n\n:::answer Check your reasoning\nBaseline 288+72+60+100=520 L/day. Shower savings 4×9×2=72 L; flush savings 12×2=24 L; total 96 L/day, new total 424 L/day; 18.5% modeled saving.\n:::\n\n\n### Design a plan\n\nA rented apartment has a HK$ budget of 250 (hypothetical); permanent changes not permitted. Compare repair/report leak, shorter showers, meter feedback, full laundry and greywater treatment. Prioritise feasible safe changes.\n\n:::answer Check your reasoning\nShorter showers, full loads, checking/reporting leaks and feedback are reversible. Greywater treatment requires separate plumbing, standards and landlord permission; don't assume feasible in rental.\n:::\n\n\n### Audit or scenario\n\nOptional: record three anonymous/hypothetical water activities using duration/volume estimates; calculate one saving. Identify measurement uncertainty and avoid sharing personal bills or addresses.\n\n:::answer Check your reasoning\nUse measured flow or published fixture specification, frequency and duration. State uncertainty, e.g. variable flow. Sample calculation 8 L/min × 2 min = 16 L per shower.\n:::\n\n\n**Support:** Use volume = rate × time; write units at each step. For percentage change divide by starting value.\n\n**Challenge:** Discuss how rebound, housing tenure and income influence actual savings. Compare freshwater substitutions with total-use reductions.\n\n### CER paragraph practice\n\nEvaluate whether metering alone can solve high household demand.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Meters save lots of water because people have them.\n\nIdentify two problems. Explain feedback mechanism, identify a limitation and distinguish observed data from causal evidence.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Metering is helpful but not sufficient. Evidence: Hong Kong domestic freshwater use declined from 152.6 to 133.8 L/person/day across the WSD series; this trend does not identify a single cause. Reasoning: meters reveal use and leakage, yet actual savings depend on behaviour and repair; efficient fixtures deliver direct per-use savings. Link: combine feedback with affordable and feasible measures.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain one way of reducing total household water use and one way of substituting for freshwater.\n\n:::answer Check exit ticket\nShorter shower reduces total volume; seawater flushing substitutes nonpotable water for freshwater but may leave total flushing volume unchanged.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n\n\n:::answer Reveal Paper 1 worked response\n152.6−133.8=18.8 (1); 18.8/152.6×100=12.3% (1); general fall (1); final slight increase from 133.2 to 133.8 (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nMetering detects leaks/feedback (1), behaviour and fair pricing limitation (1); other strategy mechanism (1), limitation (1); comparative judgment with context and evidence (2).\n:::\n",
+    "further": "### TOK\n\nHow reliable are self-reported water habits compared with metered consumption?\n\n### CAS\n\nCreate a practical water-saving checklist for a school community without recording private data.\n\nContinue revision: use the detailed SL water video and original publisher source."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and describe",
+      "marks": 4,
+      "prompt": "Calculate the percentage reduction in domestic freshwater use from 2020/21 to 2024/25 and describe the trend, including the final year."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 6,
+      "prompt": "Evaluate the effectiveness of water metering and one other domestic conservation strategy in reducing freshwater demand."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/domestic-water-conservation/assets/1f3b6cce85cc38dd822c3921.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/domestic-water-conservation/assets/fd66390d4ecb66b297d58ab8.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/domestic-water-conservation/assets/c55ad67e86830f0b28be7327.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/domestic-water-conservation/assets/a7463f4ab3a8a394067c3f4f.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/domestic-water-conservation/assets/8fc36d69303d84c1a5cfc8d5.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/domestic-water-conservation/assets/45d7d2a0b12f6761ee4809a4.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/domestic-water-conservation/assets/0578bdd1f33bf31cd702c39e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "PUB — domestic conservation and efficiency",
+      "type": "reading",
+      "url": "https://www.pub.gov.sg/public/waterloop/water-conservation",
+      "section": "further",
+      "source": "PUB",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "WSD — separate seawater flushing supply",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/filemanager/common/annual_report/2014_15/en/securing_longer_term_water_supply.html",
+      "section": "further",
+      "source": "WSD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Hong Kong ISD: Save Water, Save the World",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=a9a_RG3JLIk",
+      "section": "starter",
+      "source": "Hong Kong ISD",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Singapore PUB: Water Saver Pack",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=HkswH1zt-ZQ",
+      "section": "further",
+      "source": "Singapore PUB",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Hong Kong domestic freshwater use (L/person/day)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/domestic-water-conservation/chart.png",
+      "section": "acquire",
+      "source": "Hong Kong Water Supplies Department · Annual Report 2024/25, p.154",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Hong Kong domestic freshwater use (L/person/day); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/domestic-water-conservation/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How effectively can households reduce freshwater consumption?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Hong Kong Water Supplies Department — original data",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/filemanager/common/annual_report/2024_25/assets/pdf/WSD_AR24-25.pdf#page=154",
+      "section": "further",
+      "source": "Hong Kong Water Supplies Department",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1TdgX3aCYZ_NPxxJ-gPFSopNn4P0HVr5Xaquld3J21L8",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1P9RzkWl6Ju_wtcBR3I7B0USu06wpz18FeZx2G7oeTa4",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1itgijrM3ty9dONIDASjTdtZsuTmre6-YurN2sNzDSQA",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1pLPCAj-_Tfd8IGJVUUN7U5kcfb5qDEhjEv1_MwAetUA",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1LAOd8RhsPit_c5nYoWHAIFWUfuVIJdFJ48AK48KUYis",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1bgN2ilvsqDlc15ed44iivbMzHFmpevK8PLeWOBN4DdI",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/11sYvZhScvrwQyBI6ZJefu6sPqhhzLPieH6whfqzgB-A",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

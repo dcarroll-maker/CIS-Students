@@ -1,0 +1,339 @@
+{
+  "schema": 1,
+  "id": "national-water-management-singapore",
+  "subject": "ess",
+  "title": "4.2.8 — What makes national water management effective? Singapore and Jordan",
+  "level": "SL",
+  "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.8",
+  "sections": {
+    "background": "**Learning objective:** Evaluate integrated national water management using evidence and trade-offs from named countries.\n\n**SL syllabus:** 4.2.8 (first assessment 2026).\n\n**Key concepts:** Sustainability, resilience, systems, perspectives\n\n**Inquiry questions:**\n- How does supply diversification reduce exposure to drought?\n- Why is closing the water loop resource-intensive?\n- How transferable is Singapore's approach to Jordan or Hong Kong?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Integrated management | Coordinating supply, demand, quality, ecosystems and institutions. |\n| NEWater | Singapore's highly treated reclaimed water. |\n| Reuse | Treating and using water again for an appropriate purpose. |\n| Resilience | Capacity to withstand disruption and maintain or recover function. |\n| Portfolio | Combination of sources and conservation strategies. |\n| Stakeholder | Person or group affected by or involved in a decision. |",
+    "starter": "## Engage — retrieve and predict\n\nList the four taps and classify each as local natural collection, external supply, reuse or seawater conversion.\n\nWatch the introductory video. Identify all four sources and one vulnerability each. In the NEWater story trace how used water becomes a resource and critically distinguish agency narrative from outcome indicators.\n\n:::answer Check the retrieval\nLocal catchment, imported Johor water, NEWater, desalination respectively.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Singapore's four sources\n\nLocal catchment collects rainfall in reservoirs and treats it; supply varies with rainfall and land area. Imported water from Johor, Malaysia, adds an external source but carries dependence on agreement and river conditions. NEWater treats used water through multiple barriers including membrane filtration, reverse osmosis and UV disinfection; it is used mainly for non-domestic needs, with indirect potable use as appropriate. Desalination transforms seawater using treatment and membranes, reducing direct dependence on rainfall but requiring energy and brine management.\n\n### Demand and institutions\n\nPUB coordinates water supply, reclamation and demand management. Household efficiency labels, conservation education, smart metering and industrial water efficiency reduce avoidable consumption. Demand projections make this important: expanding supply alone may not keep pace with growth. Financing, maintenance, trained staff and monitoring underpin reliable systems.\n\n### Compare Jordan\n\nJordan's national strategy 2023–2040 records around 61 m³ renewable freshwater per capita in 2021. Severe aridity, population and groundwater pressure mean demand management, reducing network losses, reuse and supply diversification are important. Proposed desalination involves transport and energy. Strategy targets are not proof of outcomes; evaluate by measuring service reliability, withdrawals, costs and equity.\n\n### Hong Kong comparison\n\nHong Kong combines local catchment, Dongjiang imports, desalination and seawater flushing. Seawater flushing reduces freshwater demand rather than directly producing potable water. Comparing different sources requires clear boundaries, consistent units and careful distinction between designed output and measured production.\n\n### Evaluate transferability\n\nSingapore's high-density urban setting, technological capacity and integrated governance support reuse and desalination, but these have energy, costs and infrastructure requirements. Jordan has different climate, geography, population distribution and financing constraints. A good national strategy fits local needs, protects vulnerable households and ecosystems, monitors service quality, and adapts to evidence rather than copying a single technology.\n\n### Singapore water demand: evidence and projection\n\nPUB's water conservation page reports current demand around 440 million gallons per day and that demand may almost double by 2065, with non-domestic demand about two-thirds. For transparent classroom calculation, 880 million gallons/day is an approximate illustrative doubling benchmark, not PUB's exact forecast. Do not treat demand as source production or infer current source shares. Singapore uses four diversified taps rather than a single supply.\n\n| Scenario | Million gallons/day |\n| --- | --- |\n| PUB reported current | 440 |\n| Illustrative doubling by 2065 | 880 |\n\n**Source:** Singapore PUB — Water conservation page, demand estimate and 2065 projection: https://www.pub.gov.sg/public/waterloop/water-conservation\n\n**Misconception:** Four sources do not eliminate risk or imply equal source contributions. Projected demand is not observed output; do not portray a strategy target as achieved.\n\n**Check:** What is NEWater?\n\n:::answer Reveal knowledge check response\nHighly treated reclaimed used water from Singapore's integrated system.\n:::\n\n\n**Check:** Why is diversity not risk-free?\n\n:::answer Reveal knowledge check response\nMultiple sources can depend on the same electricity, treatment or infrastructure.\n:::\n\n\n**Check:** What makes transferability context-dependent?\n\n:::answer Reveal knowledge check response\nClimate, finance, geography, institutions, demand and energy differ.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Demand scenario\n\nUsing the approximate doubling benchmark calculate the increase and non-domestic share if two-thirds of 880 million gallons/day is used by businesses/industry. Why is this not an exact forecast?\n\n:::answer Check your reasoning\nIncrease about 440 million gallons/day; non-domestic 880×2/3≈587 million gallons/day. PUB says almost double; benchmark rounded, future conditions uncertain.\n:::\n\n\n### Systems planning\n\nDraw a city water loop with rainfall, imports and desalination entering; homes and industry; used-water collection, NEWater treatment and reuse. Mark energy, waste, losses and water demand feedback.\n\n:::answer Check your reasoning\nAccurate loop has treatment before supplies, used water back to reclamation, reject/waste and losses, energy input. Conservation reduces throughput; reuse depends on quality and treatment.\n:::\n\n\n### Stakeholder simulation\n\nGroups represent households, industry, water agency and ecosystem managers. Allocate 10 fictional investment points across conservation, reuse, new supply and ecosystem protection. Provide evidence and a negotiated priority.\n\n:::answer Check your reasoning\nNo single score. Balance affordability and reliability, industrial needs, energy/cost, environment. Explain priorities, conflicts and monitoring indicators.\n:::\n\n\n### Transfer and compare\n\nCompare Singapore and Jordan and recommend two adaptable elements. Explain why direct copying could fail.\n\n:::answer Check your reasoning\nLeak reduction/conservation and appropriate reuse transfer in principle; geographic, financial, network and energy conditions determine scale. Jordan's strategy reports limited renewable water; transport inland raises cost. Use local feasibility evidence.\n:::\n\n\n### Cumulative synthesis\n\nChoose one supply and one demand strategy and evaluate how they could address physical and economic scarcity in an unfamiliar coastal region. Use one Singapore and one Hong Kong or Jordan example.\n\n:::answer Check your reasoning\nIdentify natural vs infrastructure barriers; compare RO/catchments with conservation/reuse; use evidence and trade-offs; qualified combined recommendation with feasibility and equity.\n:::\n\n\n**Support:** Use a four-source table with reliability, energy, cost and limitation columns. Begin each paragraph with a direct judgment.\n\n**Challenge:** Identify correlated failure modes, e.g. electricity disruption affecting NEWater and desalination simultaneously. Propose a monitoring indicator and alternative.\n\n### CER paragraph practice\n\nEvaluate the effectiveness of Singapore's integrated strategy.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Singapore solved water scarcity with technology so every country should copy it.\n\nIdentify two problems. State a qualified judgment; compare a source and demand strategy, evidence and contextual constraints.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Singapore's linked supply and demand strategy improves resilience but does not remove all risks. Evidence: PUB reports around 440 million gallons/day demand and expects near doubling by 2065. Reasoning: catchment/imports diversify supply while NEWater and desalination reduce direct rainfall dependency; conservation slows throughput, but membranes and pumps depend on energy and maintenance. Link: effectiveness depends on affordability, quality and environmental performance; monitor service reliability and total resource use.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain two reasons Singapore's strategy cannot simply be copied everywhere.\n\n:::answer Check exit ticket\nGeography, electricity and capital affect technical options; local institutions, demand, water quality and affordable infrastructure determine feasibility.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n\n\n:::answer Reveal Paper 1 worked response\n880 ×2/3 (1)=586.7 or about 587 million gallons/day (1); 440 is PUB reported demand (1); 880 is rounded scenario, not exact forecast or output (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nIndicative: accurate named strategy and mechanisms (3); evidence and applied trade-offs (3); balanced evaluation and justified context-specific conclusion (3). Singapore: catchment/imports/reuse/RO, demand measures, 440 million gallons/day reported and projected growth; energy, cost and equity; no unsupported source percentages.\n:::\n",
+    "further": "### TOK\n\nWhat indicators distinguish a successful strategy from a confident agency narrative?\n\n### CAS\n\nBuild a water management presentation comparing two named regions with clearly attributed evidence.\n\nContinue revision: use the detailed SL water video and original publisher source.\n\n### Cumulative Topic 4.2 formative assessment\n\nUse the printable assessment in the resource panel. Complete independently, then check using the teacher-led review.\n\n1. State the two main drivers of the hydrological cycle. [2]\n\n2. Distinguish a store and a flow using one example of each. [2]\n\n3. A hypothetical catchment receives 80 million m³/year, obligatory outflow and evapotranspiration sum to 60, and abstractions are 28. Calculate storage change and explain why it matters. [3]\n\n4. Explain two non-physical barriers to reliable safe water access. [4]\n\n5. WSD reports TKO first-stage desalination design capacity of 135,000 m³/day, possible expansion 270,000. Calculate percentage increase and state one reason this does not equal measured annual production. [3]\n\n6. JMP estimates Uganda safely managed rural access 9%, urban 45% in 2022. Calculate gap and explain one limitation in interpreting it. [3]\n\n7. Explain how greywater reuse and drip irrigation can conserve freshwater. [4]\n\n8. CER practice: Explain why increasing supply alone is insufficient for water security. [Formative, not scored]\n\n9. Evaluate an integrated management strategy in a named country. Refer to environmental, social and economic trade-offs. [9]"
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and distinguish",
+      "marks": 4,
+      "prompt": "Using the illustrative doubling benchmark, calculate non-domestic demand if it makes up two-thirds of 880 million gallons/day. Distinguish forecast from observed data."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 9,
+      "prompt": "Evaluate the effectiveness of a named country's integrated strategy for addressing water scarcity. Refer to environmental, social and economic trade-offs."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/assets/985ffd199ee88b8d829cb215.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/assets/f086f5717d0ec62b00dde10d.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/assets/c25620b408aa3d554a35a366.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cumulative-assessment",
+      "title": "Cumulative Assessment · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/assets/57b90ab0f8084e189cb4ff69.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/assets/e3057cb6038516c92ba97c06.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/assets/10a2440b59c6a3610268765e.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/assets/87851193467ab903ef9f4b71.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/assets/88d812a48345e54946b44ae1.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "PUB — Four National Taps",
+      "type": "reading",
+      "url": "https://www.pub.gov.sg/public/waterloop/ourwaterstory",
+      "section": "further",
+      "source": "PUB",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Jordan National Water Strategy 2023–2040",
+      "type": "reading",
+      "url": "https://www.mwi.gov.jo/EBV4.0/Root_Storage/AR/EB_Ticker/National_Water_Strategy_2023-2040_Summary-English_-ver2.pdf#page=7",
+      "section": "further",
+      "source": "Jordan National Water Strategy 2023–2040",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-2",
+      "title": "WSD water resources and consumption",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/filemanager/common/annual_report/2024_25/assets/pdf/WSD_AR24-25.pdf#page=52",
+      "section": "further",
+      "source": "WSD water resources and consumption",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "Singapore PUB: The Singapore Water Story",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=5BGUT7BjPl0",
+      "section": "starter",
+      "source": "Singapore PUB",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Singapore PUB: The Story of NEWater",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=9h4sYzd4OVk",
+      "section": "further",
+      "source": "Singapore PUB",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Singapore demand and illustrative doubling benchmark",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/chart.png",
+      "section": "acquire",
+      "source": "Singapore PUB · Water conservation page, demand estimate and 2065 projection",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Singapore demand and illustrative doubling benchmark; exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/national-water-management-singapore/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: What makes national water management effective? Singapore and Jordan",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Singapore PUB — original data",
+      "type": "reading",
+      "url": "https://www.pub.gov.sg/public/waterloop/water-conservation",
+      "section": "further",
+      "source": "Singapore PUB",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1IwOfg6rM1Z8qF62Pzb7HZO9it4BaeINGEm89bBsmvAQ",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1EA8TiRJ3ED-BNKCRSQR8QNHxA_k2jJMD45QGswAX5jw",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1SSqGdfcXa2NFH50L07BV8ck-erGzRBSlDNB19gw9Cno",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cumulative-assessment-doc",
+      "title": "Cumulative Assessment · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1E8l-jvO1wprMzJQbEcwOHfyEga6cZutsQX-eIV49zDg",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1XYRM7HFYnST_uffhAyB4lONROGc-so3q6GfYKm3nbH4",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1OFRg61jcQtanl8cqCwHZsZIz0pVBJfk1-4ng1Delkjk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1lkeoSuhszI0IOtrgPMXe2svRPj236ylZWRUfw5ypJ3s",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/10ND_uwNNKIEcyzus5znwJn_P7D64ntHiDEb5Cf5mNdk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

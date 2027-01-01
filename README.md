@@ -169,3 +169,7 @@ Existing lesson and data assets are retained. The public case library includes o
 ## ESS SL water lessons V5.13.0 · 1 January 2027
 - Five new lessons cover 4.1.1–4.1.6 and 4.2.1–4.2.3. [SL lesson library](tools/lessons/?subject=ess&level=SL).
 - [Release notes and verification](ESS_SL_WATER_V5130_CHANGELOG.md).
+
+## ESS SL water security V5.14.0 · 1 January 2027
+- Five additional lessons complete SL Topic 4.2 (4.2.4–4.2.8). [SL lesson library](tools/lessons/?subject=ess&level=SL).
+- [Release notes and verification](ESS_SL_WATER_SECURITY_V5140_CHANGELOG.md).

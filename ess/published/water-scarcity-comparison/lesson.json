@@ -1,0 +1,317 @@
+{
+  "schema": 1,
+  "id": "water-scarcity-comparison",
+  "subject": "ess",
+  "title": "4.2.5 — Why do societies experience water scarcity?",
+  "level": "SL",
+  "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.5",
+  "sections": {
+    "background": "**Learning objective:** Distinguish physical and economic scarcity and explain inequalities in access using contrasting evidence.\n\n**SL syllabus:** 4.2.5 (first assessment 2026).\n\n**Key concepts:** Systems, equity, sustainability, scale\n\n**Inquiry questions:**\n- Can abundant rainfall coexist with poor access?\n- What does safely managed drinking water measure?\n- How can the same country have very different local experiences?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Physical scarcity | Water resources are insufficient relative to needs at a given place and time. |\n| Economic scarcity | Limited water access caused by insufficient infrastructure, investment or management despite potential resources. |\n| Safely managed drinking water | Improved source on premises, available when needed and free from specified contamination. |\n| Drought | Unusually prolonged deficiency of precipitation relative to local conditions. |\n| Access | Ability to obtain sufficient appropriate water reliably and affordably. |\n| Percentage point | Difference between two percentages. |",
+    "starter": "## Engage — retrieve and predict\n\nClassify three hypothetical settlements: A receives little rain and has depleted wells; B has a flowing river but no safe treatment or pipes; C has seasonal drought and leaking pipes.\n\nWatch the introductory video. Identify one natural limitation and one management response in Jordan. Explain how pumping, treatment or distribution can improve access in the Uganda example; separate the publisher's account from independent outcome evidence.\n\n:::answer Check the retrieval\nA primarily physical; B economic/infrastructure and quality; C both. Additional evidence may change classification.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Physical constraints\n\nLow rainfall, high evaporation, seasonal variability, drought, salinization or excessive withdrawal can limit water available relative to demand. Population growth can increase demand even with unchanged natural supply. A dry climate is not itself proof of scarcity if demand is low or alternatives are reliable.\n\n### Economic and institutional constraints\n\nWater may be physically available but inaccessible if pipes, storage, treatment, maintenance or financing are inadequate. Distance and collection time affect household welfare; uneven distribution and affordability affect who benefits. Economic scarcity can coexist with physical scarcity. Do not assume one type describes all residents of a country.\n\n### Measuring water access\n\nSafely managed drinking water requires an improved source that is on premises, available when needed and free of contamination from faeces and priority chemicals. It measures service outcomes, not hydrological scarcity. Rural and urban categories are broad averages; they do not prove why the gap exists.\n\n### Contrasting mechanisms\n\nJordan's national water strategy reports about 61 m³ per person of renewable freshwater in 2021: small natural supply and rising needs combine with network losses. Uganda's rural–urban access gap demonstrates unequal service outcomes; local investigations must establish infrastructure, water quality and seasonality rather than infer an entire country is water-rich. UNICEF describes a solar-powered hybrid supply improvement at Kiryandongo refugee settlement. Cape Town's drought response combined demand reduction with supply planning. Hong Kong combines local catchment with imports from Dongjiang, illustrating reliance beyond local rainfall.\n\n### Causal chains and feedback\n\nDrought lowers reservoir inflow; less storage may lead to restrictions, lost harvests and pressure to pump groundwater. Inadequate treatment increases illness risk and collection time may reduce education and income opportunities; underinvestment can reinforce inequitable access. Improved infrastructure, treatment and maintenance may break that cycle.\n\n### Safely managed drinking water, selected countries (2022)\n\nWHO/UNICEF JMP 2023 report Figure 30 gives rural and urban coverage estimates for 2022. These four countries are deliberately selected to examine contrasts. The indicator describes service quality; it does not quantify physical water availability. Jordan is a separate physical-scarcity comparison using its national strategy. The selected-country chart is not globally representative.\n\n| Country | Rural (%) | Urban (%) |\n| --- | --- | --- |\n| Uganda | 9 | 45 |\n| Tanzania | 3 | 25 |\n| Ghana | 19 | 63 |\n| Nigeria | 21 | 36 |\n\n**Source:** WHO/UNICEF Joint Monitoring Programme — 2023 report, Figure 30; 2022 estimates: https://data.unicef.org/wp-content/uploads/2023/07/jmp-2023-wash-households-launch-version.pdf#page=40\n\n**Misconception:** The JMP coverage figure is not a measure of natural scarcity. A rural–urban gap does not prove a specific cause; verify local evidence.\n\n### Map investigation\n\nOpen the JMP data portal and switch to Map, Drinking Water, safely managed service. Compare the selected countries with Jordan and another region. Note year, legend and missing estimates; explain why an access map is not a map of hydrological scarcity.\n\n**Check:** Is abundant rainfall sufficient for water security?\n\n:::answer Reveal knowledge check response\nNo; storage, treatment, affordability and reliability also matter.\n:::\n\n\n**Check:** What does 45% − 9% measure?\n\n:::answer Reveal knowledge check response\n36 percentage points, an urban–rural coverage difference in Uganda.\n:::\n\n\n**Check:** Can both types coexist?\n\n:::answer Reveal knowledge check response\nYes; scarce supply and weak infrastructure can reinforce each other.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Data comparison\n\nCalculate rural–urban percentage-point gaps for all four countries; rank these gaps. What does the ranking NOT tell us?\n\n:::answer Check your reasoning\nUganda 36, Tanzania 22, Ghana 44, Nigeria 15 percentage points; Ghana > Uganda > Tanzania > Nigeria. Not the number of people or proof of physical scarcity or specific cause.\n:::\n\n\n### Causal investigation\n\nDraw two chains: prolonged drought to household access; underinvestment to household access. Add one confounding factor for each.\n\n:::answer Check your reasoning\nDrought → reduced recharge/inflow → lower dependable yield → rationing; underinvestment → limited pipes/treatment → unsafe or distant sources → time and health risks. Population, pricing, water quality and policy may modify both.\n:::\n\n\n### Compare named examples\n\nCompare Jordan with the Kiryandongo settlement example. What evidence would you collect to distinguish limited supply from inadequate delivery?\n\n:::answer Check your reasoning\nJordan: renewable supply per person and losses; Kiryandongo: reliable pump capacity, source quality, distance, delivery and affordability. A project can improve access without proving national water abundance.\n:::\n\n\n### Unfamiliar scenario\n\nA wet tropical island has unsafe wells after storms; wealthy districts are piped but informal districts buy water. Design a three-part response and justify sequence.\n\n:::answer Check your reasoning\nTest water quality and repair safe distribution; extend affordable reliable service; improve source protection/storage. Consider funding and community consultation; physical quality constraints and economic distribution interact.\n:::\n\n\n**Support:** Use two columns resource availability versus ability to access. For 45% − 9% report percentage points, not percent.\n\n**Challenge:** Critique the use of national averages for local decisions; propose additional seasonal, socioeconomic and water-quality disaggregation.\n\n### CER paragraph practice\n\nExplain why abundant rainfall does not guarantee safe drinking water.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Uganda has water scarcity because it is poor.\n\nIdentify two problems. Replace the stereotype with a precise indicator and causal hypothesis; identify what extra evidence would test it.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Access depends on delivery and quality, not just rainfall. Evidence: JMP 2022 estimates Uganda rural coverage at 9%, urban at 45%. Reasoning: treatment, distribution and maintenance are necessary to turn available sources into reliably safe water; unequal investment can constrain access. Link: investigate local rainfall and infrastructure before classifying scarcity.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nGive a physical and an economic cause of scarcity and explain how they can coexist.\n\n:::answer Check exit ticket\nDrought reduces natural supply; inadequate pipes or treatment reduce usable access; both limit reliable household service.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n\n\n:::answer Reveal Paper 1 worked response\n45 − 9 = 36 percentage points (2); plausible infrastructure/distance/maintenance explanation (1); table shows coverage, not causal evidence (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nUp to 6: explain physical vs economic distinction (2); two linked mechanisms e.g. untreated contaminated source, lack of pipes or unaffordable service (2); named Uganda service evidence used cautiously (1); rainfall timing or quality qualification (1).\n:::\n",
+    "further": "### TOK\n\nDoes choosing a service indicator rather than a hydrological indicator change what policy problems become visible?\n\n### CAS\n\nDesign an awareness poster explaining service access without stereotyping countries.\n\nContinue revision: use the detailed SL water video and original publisher source."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and suggest",
+      "marks": 4,
+      "prompt": "Calculate Uganda's rural–urban coverage gap and suggest one reason the gap might occur, explaining why the table alone is insufficient to confirm it."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain why a society with relatively high rainfall may still experience water scarcity, using a contrasting named example."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-scarcity-comparison/assets/acb64095ec028ba0362c3326.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-scarcity-comparison/assets/75a35e5436e1db9a12507e21.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-scarcity-comparison/assets/4461ab2f2c2d57246b9d27ad.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-scarcity-comparison/assets/5ed0b2db2ca1398b6473b5f6.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-scarcity-comparison/assets/5d95859c2cc29d3c9f3105b2.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-scarcity-comparison/assets/225a9f65cfa32613fe5a09af.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-scarcity-comparison/assets/d812bc18156fbcbaa12c6f93.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "jmp-world-map",
+      "title": "WHO/UNICEF JMP — global drinking-water service maps",
+      "type": "reading",
+      "url": "https://washdata.org/data/household?geoRegionCode=MEA",
+      "section": "acquire",
+      "source": "WHO/UNICEF JMP",
+      "licence": "Publisher interactive map",
+      "approved": true
+    },
+    {
+      "id": "source-extra-0",
+      "title": "Jordan National Water Strategy 2023–2040",
+      "type": "reading",
+      "url": "https://www.mwi.gov.jo/EBV4.0/Root_Storage/AR/EB_Ticker/National_Water_Strategy_2023-2040_Summary-English_-ver2.pdf#page=7",
+      "section": "further",
+      "source": "Jordan National Water Strategy 2023–2040",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "UNICEF Uganda — Kiryandongo project video source",
+      "type": "reading",
+      "url": "https://www.youtube.com/watch?v=ZVF33b9pZ9o",
+      "section": "further",
+      "source": "UNICEF Uganda",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "World Bank Group: Jordan water-sector efficiency",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=oKQBwCPnzr4",
+      "section": "starter",
+      "source": "World Bank Group",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "UNICEF Uganda: Kiryandongo water system",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=ZVF33b9pZ9o",
+      "section": "further",
+      "source": "UNICEF Uganda",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Safely managed drinking water coverage, 2022 (%)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-scarcity-comparison/chart.png",
+      "section": "acquire",
+      "source": "WHO/UNICEF Joint Monitoring Programme · 2023 report, Figure 30; 2022 estimates",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Safely managed drinking water coverage, 2022 (%); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-scarcity-comparison/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: Why do societies experience water scarcity?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "WHO/UNICEF Joint Monitoring Programme — original data",
+      "type": "reading",
+      "url": "https://data.unicef.org/wp-content/uploads/2023/07/jmp-2023-wash-households-launch-version.pdf#page=40",
+      "section": "further",
+      "source": "WHO/UNICEF Joint Monitoring Programme",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1oaOK5aZ4S65TtZ3cIz8Ul6NqiitVuulkbTjePIbgGJk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1XaBfh5dpzYe_RKPdcDaNMjRVcvE4I39qaOihN2DuaOc",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/12A7OQ457tB9VfIJ8DR5w9PyV0zq2bHRQXNo1Se40cbE",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1ZoBQMFOnvleNEKX5rNtfG-usVDTRG-vApKD4mGtXJq4",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/16PsdpDhS04rJpS9MYZSuk_e712y5ux7ELinl7zF07Ss",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1NFcgql3OojFAWFNSVotcXqJOsQx_7ff8-o3A9QAM7N0",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1P_SbfmfJC9j1sDjK6pJTiCcx90BHj9ATk_nVnY1A06w",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

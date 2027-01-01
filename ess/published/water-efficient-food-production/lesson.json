@@ -1,0 +1,297 @@
+{
+  "schema": 1,
+  "id": "water-efficient-food-production",
+  "subject": "ess",
+  "title": "4.2.7 — How can food production become more water-efficient?",
+  "level": "SL",
+  "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.7",
+  "sections": {
+    "background": "**Learning objective:** Explain five agricultural water conservation strategies and evaluate their context-dependent effectiveness.\n\n**SL syllabus:** 4.2.7 (first assessment 2026).\n\n**Key concepts:** Systems, efficiency, sustainability, food security\n\n**Inquiry questions:**\n- Why does agriculture withdraw so much freshwater?\n- How does aquaponics recycle water and nutrients?\n- Can efficiency per kilogram increase while total withdrawals rise?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Drip irrigation | Delivery of small controlled flows close to plant roots. |\n| Aquaponics | Recirculating system linking aquaculture and plant production. |\n| Nitrification | Microbial conversion of ammonia to nitrite and nitrate. |\n| Greenhouse | Protected growing structure that can control conditions and collect rainwater. |\n| Drought-resistant crop | Crop variety with traits that maintain production under limited water. |\n| Water-use efficiency | Output per unit water used, defined for a specific boundary. |\n| Withdrawal | Water taken from a source; some may return to the system. |",
+    "starter": "## Engage — retrieve and predict\n\nCalculate agriculture's withdrawal share relative to industry plus services. Why is agriculture's share not a direct measure of inefficiency?\n\nWatch the introductory video. Trace one water loop and one nutrient transformation in the aquaponics demonstration. In the drip lecture identify equipment, maintenance and one limitation. Use the chapters or teacher-selected excerpt for class.\n\n:::answer Check the retrieval\n72/(15+13)≈2.57 times; agriculture supports food production and withdrawal is not same as water consumed or output per water.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Agriculture and water balance\n\nIrrigation replaces water lost through evapotranspiration and drainage when rainfall is insufficient. Withdrawals differ from consumptive use: return flows may be reused downstream, while evaporated water leaves the local available store. Evaluate basin-scale effects, not only plot-level efficiency.\n\n### Drip systems\n\nEmitters deliver controlled water near roots, reducing water on bare soil and runoff relative to poorly managed flood irrigation. Correct scheduling, filtration and pressure control are essential. Clogged emitters, plastic waste and pumping costs are constraints; in some locations salts accumulate if leaching is insufficient. Reduced water per hectare may encourage expanded production, offsetting savings.\n\n### Greenhouses and harvesting\n\nRoof runoff can be collected in tanks. Protected cropping can reduce wind exposure and improve irrigation control; nutrient solution may be captured, filtered and reused. Evapotranspiration and leaks still require make-up water. Heating, cooling and lighting can increase energy requirements.\n\n### Aquaponics\n\nFish excrete nitrogenous wastes; microbes in biofilters convert ammonia through nitrite to nitrate. Plants take up water and nutrients, and treated water returns to fish. Fish feed, oxygen, electricity and make-up water enter; fish and crops leave. Pump failure, pH or oxygen imbalance harms both systems. Recirculation reduces discharge and freshwater replacement but cannot eliminate inputs.\n\n### Drought resistance and dietary production\n\nSelecting crops adapted to low soil moisture or shorter growing seasons may maintain yields with less supplementary irrigation. Yield, market suitability, seed access and biodiversity matter. Shifting production toward appropriate plant foods can reduce water demand where livestock feed and watering require more water, but climate, crop type and irrigation method determine differences. Avoid universal per-kilogram claims.\n\n### Evaluate trade-offs\n\nCompare freshwater per kilogram and total basin withdrawal; include energy, investment, maintenance, resilience, yield and affordability. Norway's NIBIO research facility illustrates recirculating fish–plant systems; university extension guidance illustrates drip design. Do not infer measured national savings from demonstrations.\n\n### Global freshwater withdrawals by sector, 2023\n\nFAO SDG data portal reports agriculture 72%, industry 15%, services 13% of global freshwater withdrawals in 2023. These figures are withdrawal shares, not consumptive-use shares or irrigation efficiency. An additional explicitly simulated farm model tests how different irrigation approaches could affect water per kilogram.\n\n| Sector | Share of global withdrawals (%) |\n| --- | --- |\n| Agriculture | 72 |\n| Industry | 15 |\n| Services | 13 |\n\n**Source:** FAO SDG Indicators Data Portal — 2023 sector shares: https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/642-water-stress/2/en\n\n**Misconception:** Aquaponics is not a closed system in an absolute sense. Efficient irrigation can reduce withdrawals per hectare but basin-wide net savings may differ.\n\n**Check:** What converts ammonia to nitrate?\n\n:::answer Reveal knowledge check response\nNitrifying microbes via nitrite.\n:::\n\n\n**Check:** Why use drip near roots?\n\n:::answer Reveal knowledge check response\nReduces unnecessary wetting and runoff if well-designed.\n:::\n\n\n**Check:** How can rebound offset efficiency?\n\n:::answer Reveal knowledge check response\nMore land or output may increase total water consumption.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Compare simulated irrigation\n\nModel farm A withdraws 6,000 m³/ha and yields 8,000 kg/ha; farm B drip withdraws 4,200 m³/ha and yields 8,400 kg/ha. Calculate percentage withdrawal reduction and litres/kg for each. These are illustrative numbers only.\n\n:::answer Check your reasoning\n30% reduction. A=6,000,000/8,000=750 L/kg; B=4,200,000/8,400=500 L/kg. Does not account for return flows, energy or area expansion.\n:::\n\n\n### Build aquaponics model\n\nDraw fish tank, biofilter, plants, pump and water return. Add feed, oxygen, electricity, make-up water, harvest and unavoidable losses. Label nitrification.\n\n:::answer Check your reasoning\nFish excretions → biofilter ammonia→nitrite→nitrate → plant nutrient uptake → water returns; feed/oxygen/power/make-up enter, harvest and evapotranspiration leave.\n:::\n\n\n### Greenhouse water budget\n\nSimulated roof 500 m², annual rain 1,000 mm, collection efficiency 80%. Estimate annual capture. Compare with 500 m³/year net make-up requirement. Why not assume supply every month?\n\n:::answer Check your reasoning\n1.0 m ×500×0.8=400 m³/year; 80% of 500; rainfall timing, tank size, storms and evaporation matter.\n:::\n\n\n### Farm design challenge\n\nFor a fictional semi-arid farm compare drip, drought-resistant crops, greenhouse recycling, aquaponics and a shift in food production. Choose two under limited electricity/capital, defend and state missing data.\n\n:::answer Check your reasoning\nDrip and locally adapted crops may avoid high pumping/greenhouse capital, but emitter maintenance, water quality, crop market and energy matter. Other choices valid with evidence; evaluate kg per m³ plus absolute use.\n:::\n\n\n**Support:** Convert m³ to litres by multiplying by 1,000. Label all flow arrows with material or energy.\n\n**Challenge:** Explain how return flows and rebound could mean a 30% farm withdrawal reduction is not a 30% basin-wide water saving.\n\n### CER paragraph practice\n\nEvaluate drip irrigation as a sustainable response to agricultural water demand.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Drip irrigation is always the most sustainable irrigation.\n\nIdentify two problems. Qualify the claim, distinguish observed FAO data from model outputs and name a limitation.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: Drip can improve field-level efficiency but is not universally sustainable. Evidence: illustrative farms use 750 versus 500 L/kg; FAO reports agriculture accounts for 72% of withdrawals. Reasoning: targeted delivery can reduce unnecessary soil evaporation and runoff, but clogging, energy and expanded acreage can offset savings. Link: assess basin-scale use, crop yield and costs before implementation.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain why aquaponics needs make-up water and electricity even when water recirculates.\n\n:::answer Check exit ticket\nEvapotranspiration and loss remove water, and pumps/aeration need energy; recirculation reduces replacement but does not eliminate inputs.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n\n\n:::answer Reveal Paper 1 worked response\n28% (1); withdrawal records water taken not wastage (1); agricultural water supports crops/livestock (1); some may return or be consumed by evapotranspiration (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nTwo mechanisms (2); two context-specific limitations (2); use relevant evidence/model clearly labelled (1); comparative judgment and condition (2).\n:::\n",
+    "further": "### TOK\n\nDo litres per kilogram capture all environmental impacts of food production?\n\n### CAS\n\nDesign a labelled water-efficient growing system for a school garden.\n\nContinue revision: use the detailed SL water video and original publisher source."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate and explain",
+      "marks": 4,
+      "prompt": "Calculate the proportion of global freshwater withdrawals outside agriculture and explain why it would be misleading to conclude agriculture wastes 72% of freshwater."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 7,
+      "prompt": "Evaluate two methods for conserving water in food production, using systems reasoning and evidence."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-efficient-food-production/assets/23daf3351f54c1416727da83.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-efficient-food-production/assets/e096f0245194858a5afaa577.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-efficient-food-production/assets/b69c7c55fe4a98ca34a76ec0.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-efficient-food-production/assets/ba2f791cd5a0375e73f0277f.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-efficient-food-production/assets/79cf474ace69a0784f4c2181.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-efficient-food-production/assets/37277b17d6c5afe0e957ab6c.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-efficient-food-production/assets/9fe71d2bd46b29790980b2b1.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "FAO agricultural water management",
+      "type": "reading",
+      "url": "https://www.fao.org/land-water/water/agricultural-water-management/water-accounting/en",
+      "section": "further",
+      "source": "FAO agricultural water management",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "NIBIO: Aquaponics, fish and plants in one system",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=l7qVhpUD44U",
+      "section": "starter",
+      "source": "NIBIO",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "University of Wisconsin–Madison Extension: Basics of drip and micro irrigation",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=x7mbBpwVkwE",
+      "section": "further",
+      "source": "University of Wisconsin–Madison Extension",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — Global freshwater withdrawal shares, 2023 (%)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-efficient-food-production/chart.png",
+      "section": "acquire",
+      "source": "FAO SDG Indicators Data Portal · 2023 sector shares",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "Global freshwater withdrawal shares, 2023 (%); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/water-efficient-food-production/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How can food production become more water-efficient?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "FAO SDG Indicators Data Portal — original data",
+      "type": "reading",
+      "url": "https://www.fao.org/sustainable-development-goals-data-portal/data/indicators/642-water-stress/2/en",
+      "section": "further",
+      "source": "FAO SDG Indicators Data Portal",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1eKxhCYlXwV3ZQG5rzYxlHCpVLVTFLC1ijtXZBVP7ngk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1lP5aQiPvzKeSiyiRYLWpHE08ZfSsp2goeykuBl6oPYc",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1hs7SWHpziehJ4zga9KmF6bCF7GEbFaRgRAByLijxl-Q",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1lfMmFWIAVb2yoZh1Mw-yZ9LAW1yqC807FfhDxedsFXc",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1xAhNfMaH53ESWfQ14G4EhNO4olzi_RXe4ah3Db9Jygk",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1y9Y-l-VbVsGo_Nmpda37hMlSawjM-XR6WE7-L7Cv720",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1BqZyPWO9LGKwYfgEBH0l87RVRNKjv1nFeNBCj_ojVhU",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}

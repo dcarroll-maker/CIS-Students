@@ -250,5 +250,40 @@
     "title": "4.2.1–4.2.3 — Why does access to safe water depend on more than supply?",
     "level": "SL",
     "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.1–4.2.3"
+  },
+  {
+    "id": "freshwater-supply-strategies",
+    "subject": "ess",
+    "title": "4.2.4 — How can societies increase freshwater supplies sustainably?",
+    "level": "SL",
+    "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.4"
+  },
+  {
+    "id": "water-scarcity-comparison",
+    "subject": "ess",
+    "title": "4.2.5 — Why do societies experience water scarcity?",
+    "level": "SL",
+    "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.5"
+  },
+  {
+    "id": "domestic-water-conservation",
+    "subject": "ess",
+    "title": "4.2.6 — How effectively can households reduce freshwater consumption?",
+    "level": "SL",
+    "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.6"
+  },
+  {
+    "id": "water-efficient-food-production",
+    "subject": "ess",
+    "title": "4.2.7 — How can food production become more water-efficient?",
+    "level": "SL",
+    "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.7"
+  },
+  {
+    "id": "national-water-management-singapore",
+    "subject": "ess",
+    "title": "4.2.8 — What makes national water management effective? Singapore and Jordan",
+    "level": "SL",
+    "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.8"
   }
 ]

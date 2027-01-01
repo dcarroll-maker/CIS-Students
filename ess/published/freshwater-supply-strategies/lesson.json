@@ -1,0 +1,307 @@
+{
+  "schema": 1,
+  "id": "freshwater-supply-strategies",
+  "subject": "ess",
+  "title": "4.2.4 — How can societies increase freshwater supplies sustainably?",
+  "level": "SL",
+  "syllabus": "Topic 4.2 – Water access, use and security | SL 4.2.4",
+  "sections": {
+    "background": "**Learning objective:** Explain how five supply strategies increase usable freshwater and evaluate their suitability using evidence.\n\n**SL syllabus:** 4.2.4 (first assessment 2026).\n\n**Key concepts:** Systems, sustainability, resilience, trade-offs\n\n**Inquiry questions:**\n- Why can a city beside the sea experience freshwater shortages?\n- How does reverse osmosis differ from natural osmosis?\n- Is a reliable source always environmentally sustainable?\n\n**ATL:** Thinking — construct causal explanations and evaluate evidence; communication — justify a response with precise evidence.\n\n**Materials:** Printed activity pack, notes, calculator and writing materials.",
+    "notes": "### Key vocabulary\n\n| Term | Definition |\n| --- | --- |\n| Desalination | Removal of dissolved salts from water to produce freshwater. |\n| Reverse osmosis | Pressure-driven separation through a selectively permeable membrane. |\n| Brine | Concentrated saline reject water from desalination. |\n| Reservoir | Artificial or natural store used to retain water. |\n| Catchment | Area draining to a common outlet. |\n| Wetland | Land saturated with water permanently or seasonally. |\n| Supply diversification | Using different sources so that failures of one source do not necessarily interrupt total supply. |",
+    "starter": "## Engage — retrieve and predict\n\nDraw two sides of a membrane separating saltwater and freshwater. Which way does water move naturally? What changes if pressure is applied to the saltwater side?\n\nWatch the introductory video. For the introductory animation, identify one benefit and one limitation. In the walkthrough, list pretreatment, pump, membrane, product water and reject flow; distinguish brackish from seawater.\n\n:::answer Check the retrieval\nNaturally water moves toward the more concentrated solution; sufficiently high pressure on the salty side reverses net water movement.\n:::\n",
+    "acquire": "## Explore and explain\n\n### Store seasonal water\n\nDams retain river water in reservoirs during wet periods, enabling controlled releases in dry periods. Storage is not new water: evaporation, sedimentation, drought and upstream inflows determine yield. Reservoirs can inundate habitats and settlements, interrupt sediment transport and fish migration, and alter downstream flows. A small off-stream reservoir may have different impacts from a large river dam.\n\n### Harvest rainfall\n\nRoof runoff is intercepted, screened and stored in tanks, then treated as appropriate. Rainwater harvesting can reduce mains demand and storm runoff. Storage and rainfall seasonality matter; water quality depends on roof contamination and treatment. In dense housing, roof area per person may constrain yield.\n\n### Desalination and reverse osmosis\n\nNatural osmosis moves water across a selectively permeable membrane towards the more concentrated solution. A high-pressure pump applies pressure exceeding the osmotic pressure on the saline side so that water crosses in the opposite direction. Dissolved salts are largely retained, yielding permeate and concentrated brine. Pretreatment removes particles and reduces membrane fouling; post-treatment adjusts chemistry and disinfects as required for drinking water. Pumps need electricity; energy recovery can recover pressure energy. Brine discharge can alter salinity locally unless carefully diluted and managed.\n\n### Enhance natural wetlands\n\nRestoring vegetation and hydrological connections slows runoff, stores water temporarily, filters sediment and can support recharge where geology permits. Restored wetlands may improve water quality and drought resilience, but they also lose water by evapotranspiration and require land. Do not equate wetland restoration with unlimited new potable water.\n\n### Choose by context\n\nCompare dependable dry-season yield, time to construct, capital and operating costs, energy source, habitat effects, displacement, equity and water quality. Singapore uses desalination alongside catchment, imported and recycled water. Hong Kong's reservoirs and Dongjiang imports complement desalination. In water-scarce coastal Jordan, seawater desalination is a proposed supply strategy; piping inland adds energy and cost. No technology is universally best.\n\n### Hong Kong: Tseung Kwan O desalination plant\n\nWSD reports the first stage started supplying potable water on 22 December 2023. It was designed for 135,000 m³/day with provision for future expansion to 270,000 m³/day. These are design capacities, not measured output; WSD estimates they correspond to roughly 5–10% of freshwater demand when operating at the relevant capacity. Assess the plant as a resilience source rather than a replacement for all other supplies.\n\n| Stage | Design capacity (m³/day) |\n| --- | --- |\n| First stage | 135000 |\n| Possible expansion | 270000 |\n\n**Source:** Hong Kong Water Supplies Department — Project scope; first supply December 2023: https://www.wsd.gov.hk/en/core-businesses/major-infrastructure-projects/tko-desalination-plant/index.html\n\n**Misconception:** The membrane does not simply sieve water; pressure drives net flow. Design capacity is not actual water produced. Wetlands regulate and store water, not create it.\n\n**Check:** What does 270,000 m³/day represent?\n\n:::answer Reveal knowledge check response\nPossible expanded design capacity, not current measured output.\n:::\n\n\n**Check:** Why is reverse osmosis energy-intensive?\n\n:::answer Reveal knowledge check response\nPressure must overcome natural osmotic pressure and hydraulic losses; pumping consumes electricity.\n:::\n\n\n**Check:** How can restoring wetlands support supply?\n\n:::answer Reveal knowledge check response\nRetains and filters water and can enhance recharge, depending on local conditions.\n:::\n",
+    "apply": "## Elaborate — write, investigate and apply\n\n### Capacity versus actual yield\n\nUsing the WSD source, calculate the additional design capacity and percentage increase. Estimate maximum annual output at first-stage capacity for 365 days. Why may actual yield be lower?\n\n:::answer Check your reasoning\n135,000 m³/day additional; 100% increase; 49,275,000 m³/year if continuous full output. Maintenance, demand, energy supply and downtime affect actual production.\n:::\n\n\n### Compare supply strategies\n\nComplete a five-row decision matrix: dam/reservoir, harvesting, reverse osmosis, wetlands and imported supply as comparison. For each, score drought reliability, energy, habitat impact and affordability from 1–3; justify every score in a specific coastal city context.\n\n:::answer Check your reasoning\nNo universal score. Dams and harvesting depend on rainfall; RO is less directly rainfall-dependent but electricity-dependent; wetlands support hydrology but cannot substitute for treatment; imports can diversify yet expose the city to external risks.\n:::\n\n\n### Coastal city policy\n\nA fictional city needs 100,000 m³/day of reliable additional supply. Options: RO rated 70,000, rainwater 40,000 during rainy months, reservoir 60,000 annual average. Recommend a portfolio and identify evidence needed before deciding. Model values, not measurements.\n\n:::answer Check your reasoning\nRO plus reservoir might meet 100,000 nominally but dry-season reservoir yield and RO reliability must be tested. Rainwater offsets demand in wet months. Request cost, seasonal yield, grid and ecosystem data; avoid treating annual means as firm supply.\n:::\n\n\n### Systems thinking\n\nSketch causal links from desalination through electricity demand and brine discharge to potential ecosystem impacts. Add two mitigation interventions.\n\n:::answer Check your reasoning\nPower demand may increase emissions if fossil-based; concentrated brine may alter local salinity. Energy recovery and low-carbon electricity, diffuser and monitoring mitigate impacts; not eliminate them.\n:::\n\n\n**Support:** Use the membrane diagram and words pressure, permeate, brine, energy, drought, habitat. Begin with two options, then extend the matrix.\n\n**Challenge:** Evaluate whether a diversified portfolio can be more resilient than the cheapest source; identify correlated failures during heatwaves and droughts.\n\n### CER paragraph practice\n\nEvaluate the claim that desalination makes Hong Kong water-secure.\n\n- Claim: answer the question directly.\n- Evidence: select a precise example or source value.\n- Reasoning: explain how it supports the claim.\n- Link: return to the question and qualify where appropriate.\n\nWeak response to improve: Desalination is good because it makes water; dams are bad.\n\nIdentify two problems. Compare reliability, energy and habitat; cite one WSD design value and give a conditional judgment.\n\nWrite an independent paragraph before revealing the example.\n\n:::answer Reveal annotated CER exemplar\nClaim: RO strengthens resilience but cannot guarantee security alone. Evidence: first-stage design capacity is 135,000 m³/day, with scope to double. Reasoning: seawater supply is less directly dependent on rainfall, but high-pressure pumps require energy and brine management affects ecosystems. Link: use alongside catchment storage and conservation rather than treat capacity as guaranteed supply.\n:::\n\n\n**Self-check:** Did I answer the command, use relevant accurate evidence and explain a mechanism? Did I qualify my conclusion where necessary?",
+    "plenary": "## Evaluate — exit ticket\n\nExplain the role of pressure in reverse osmosis and give one environmental trade-off.\n\n:::answer Check exit ticket\nPressure exceeding osmotic pressure drives water through the membrane away from saline feed; pumping energy or brine discharge has an environmental cost.\n:::\n",
+    "homework": "Complete the two examination questions independently. Compare with the worked guidance after your attempt, then revise one paragraph.\n\n\n\n:::answer Reveal Paper 1 worked response\n270,000 − 135,000 = 135,000 m³/day (1). 135,000 × 365 (1) = 49,275,000 m³/year (1).\n:::\n\n\n\n:::answer Reveal Paper 2 worked response\nIndicative: 2 marks accurate benefits (RO is independent of rainfall; reservoirs store wet-season flows); 2 marks limitations with mechanisms (electricity/brine; flooding/sediment/drought); 2 marks supported comparative judgment with contextual condition. A diversified approach may be preferable where energy is low-carbon and reservoirs are rainfall-limited.\n:::\n",
+    "further": "### TOK\n\nHow do engineering design capacities shape public perceptions of water security?\n\n### CAS\n\nCreate a source-based infographic comparing locally relevant supply strategies.\n\nContinue revision: use the detailed SL water video and original publisher source."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 22
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 7
+    },
+    {
+      "key": "plenary",
+      "minutes": 3
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 1",
+      "level": "SL",
+      "command": "Calculate",
+      "marks": 3,
+      "prompt": "Calculate the extra daily production capacity from expansion and the maximum annual first-stage production, assuming operation at design capacity for 365 days."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL",
+      "command": "Evaluate",
+      "marks": 6,
+      "prompt": "Evaluate the use of desalination compared with reservoirs for increasing freshwater supply in a coastal city."
+    }
+  ],
+  "resources": [
+    {
+      "id": "case-study-data",
+      "title": "Case Study Data · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/freshwater-supply-strategies/assets/fa9daf29bc57ac8efa39bf26.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing",
+      "title": "Cer Writing · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/freshwater-supply-strategies/assets/70a064b5127ba3560d6ce716.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/freshwater-supply-strategies/assets/d3e35be34ba72380941a2d03.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/freshwater-supply-strategies/assets/b0520e387afb568196893208.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket",
+      "title": "Exit Ticket · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/freshwater-supply-strategies/assets/cefb0de69e8f4d8e28ebfef0.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary",
+      "title": "Revision Summary · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/freshwater-supply-strategies/assets/e8266578223d24798578e5a7.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/freshwater-supply-strategies/assets/183f52475bc3cfbb808c317f.pdf",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "source-extra-0",
+      "title": "WSD — reverse osmosis and cost context",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/en/core-businesses/water-resources/desalination/",
+      "section": "further",
+      "source": "WSD",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "source-extra-1",
+      "title": "Singapore PUB — four water sources",
+      "type": "reading",
+      "url": "https://www.pub.gov.sg/public/waterloop/ourwaterstory",
+      "section": "further",
+      "source": "Singapore PUB",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "video0",
+      "title": "National Library of Medicine: Desalination and trade-offs",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=ETPJ8B1gpO0",
+      "section": "starter",
+      "source": "National Library of Medicine",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "video1",
+      "title": "Anera: Engineer walkthrough of brackish-water reverse osmosis",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=jJ7rkM0fzTc",
+      "section": "further",
+      "source": "Anera",
+      "licence": "External publisher video",
+      "approved": true
+    },
+    {
+      "id": "chart",
+      "title": "Source chart — TKO plant design capacity (m³/day)",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/freshwater-supply-strategies/chart.png",
+      "section": "acquire",
+      "source": "Hong Kong Water Supplies Department · Project scope; first supply December 2023",
+      "licence": "Original chart; source data credited",
+      "approved": true,
+      "alt": "TKO plant design capacity (m³/day); exact values in the source table.",
+      "displayWidth": 100
+    },
+    {
+      "id": "system",
+      "title": "Systems model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/ess/published/freshwater-supply-strategies/systems.png",
+      "section": "acquire",
+      "source": "Original CIS conceptual diagram",
+      "licence": "Original teaching model",
+      "approved": true,
+      "alt": "Systems model: How can societies increase freshwater supplies sustainably?",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "Hong Kong Water Supplies Department — original data",
+      "type": "reading",
+      "url": "https://www.wsd.gov.hk/en/core-businesses/major-infrastructure-projects/tko-desalination-plant/index.html",
+      "section": "further",
+      "source": "Hong Kong Water Supplies Department",
+      "licence": "Publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam1",
+      "title": "ESS Paper 1 · data and evidence practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-1&view=data",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "exam2",
+      "title": "ESS Paper 2 · CER writing workshop",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=ess&level=SL&paper=ess-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre V5.12.0",
+      "licence": "Original CIS resource",
+      "approved": true
+    },
+    {
+      "id": "case-study-data-doc",
+      "title": "Case Study Data · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Re6u8y6lub9dMYYNYeBKl6amB9ujrwFswzdD5YlbweY",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "cer-writing-doc",
+      "title": "Cer Writing · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1EYLWKZgsY2DGVgx9YkbvEUOVXaq0Bh4NJ3IuUV0K2t8",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities-doc",
+      "title": "Classroom Activities · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1_k4VGIVwHjB9XNzVxAQvAR-Xw5rCLNC7S3z8L1EUxzI",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice-doc",
+      "title": "Exam Practice · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1m9l-D9d24R9q_hJfRkIN1eAoyV9iEZDpizAr0PVIBGY",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exit-ticket-doc",
+      "title": "Exit Ticket · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/13LoyZtY2Uz5ITwgWzIJDnfehx9FGpga2bbZnSHeS7tE",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "revision-summary-doc",
+      "title": "Revision Summary · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1EnxGI6P0n-ptWkbsP2vNHUBfKPgjVUyUmpQ7jiyC9vU",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student Notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/13aDTwCWJhToajEntYAek4AQmeUB8Eo27RsJGpGMPC1k",
+      "section": "background",
+      "source": "Original CIS learning resource",
+      "licence": "CIS student-domain reader; make a copy for own work",
+      "approved": true,
+      "afterBlock": 0
+    }
+  ],
+  "approved": true
+}
