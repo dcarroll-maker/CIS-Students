@@ -14,3 +14,13 @@
 @media(max-width:640px){#lesson .ess-opening-grid,#lesson .ess-preview-grid{grid-template-columns:1fr}#lesson .ess-opening-card img{max-height:110px}}
 @media print{#lesson .ess-opening-grid,#lesson .ess-activity-actions,#lesson .ess-reading-help{display:none!important}}
 [data-classroom-toolbar] .cis-classroom-controls input[aria-label="Activity timer minutes"],[data-classroom-toolbar] .cis-classroom-controls output,[data-classroom-toolbar] .cis-classroom-controls button:nth-of-type(3),[data-classroom-toolbar] .cis-classroom-controls button:nth-of-type(4),[data-classroom-toolbar] .cis-classroom-controls button:nth-of-type(5){display:none!important}
+#lesson .ess-video-panel,#lesson .ess-document-panel,#lesson .ess-study{border:1px solid #dbc3cc;border-radius:10px;padding:14px;margin:16px 0;background:#fff}
+#lesson .ess-video-panel h3,#lesson .ess-document-panel h3{margin:0 0 10px;color:#67273c}
+#lesson .ess-video-frame{display:block;width:100%;max-width:680px;aspect-ratio:16/9;border:0;border-radius:8px;margin:0 auto 10px}
+#lesson .ess-doc-frame{display:block;width:100%;height:clamp(360px,65vh,700px);border:1px solid #d6c6cc;border-radius:6px}
+#lesson .ess-note-pages{max-height:680px;overflow:auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px;background:#f2eff0}
+#lesson .ess-note-pages img{display:block;width:100%;height:auto;margin:0;border:1px solid #ddd}
+#lesson .ess-document-panel summary{cursor:pointer;font-weight:650;color:#67273c}
+#lesson .ess-study h3{color:#67273c;margin:18px 0 6px}
+@media(max-width:640px){#lesson .ess-note-pages{grid-template-columns:1fr}}
+@media print{#lesson .ess-video-panel,#lesson .ess-doc-frame{display:none!important}}
