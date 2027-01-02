@@ -1,0 +1,70 @@
+/* V5.20.0 – shared student lesson presentation. Loaded after legacy styles. */
+body.cis-ess-lesson-layout{--lesson-ink:#283234;--lesson-accent:#702438;--lesson-line:#ddd9d8;--lesson-muted:#52605e;--lesson-surface:#fff;--lesson-tint:#f7f5f4;background:#f4f6f5;color:var(--lesson-ink)}
+body.cis-ess-lesson-layout main{width:100%;max-width:1120px;padding:24px clamp(14px,3vw,32px) 48px;margin:0 auto}
+body.cis-ess-lesson-layout main>nav:first-child{gap:7px;margin:0 0 15px;align-items:center}
+body.cis-ess-lesson-layout main>nav:first-child a{display:inline-flex;align-items:center;min-height:40px;padding:6px 10px;border:1px solid var(--lesson-line);border-radius:5px;background:white;color:#315b54;text-decoration:none;font-size:14px;line-height:1.35}
+body.cis-ess-lesson-layout #lesson{font-size:16px;line-height:1.65;color:var(--lesson-ink)}
+body.cis-ess-lesson-layout #lesson>h1{font-size:clamp(27px,3.2vw,38px);line-height:1.2;letter-spacing:-.02em;margin:8px 0 16px;max-width:48ch;overflow-wrap:break-word}
+body.cis-ess-lesson-layout #lesson>.eyebrow{font-size:12px;line-height:1.45;letter-spacing:.045em;margin:0 0 6px;color:#625b60}
+body.cis-ess-lesson-layout #lesson .lesson-section{padding:clamp(15px,2.4vw,25px);margin:14px 0;border:1px solid var(--lesson-line);border-radius:7px;background:white;min-width:0;scroll-margin-top:85px;box-shadow:none}
+body.cis-ess-lesson-layout #lesson .lesson-section>h2{font-size:22px;line-height:1.28;margin:0 0 16px;padding:0 0 9px;border-bottom:1px solid #e6dce0;color:var(--lesson-accent)}
+body.cis-ess-lesson-layout #lesson .lesson-section h3{font-size:18px;line-height:1.35;margin:18px 0 7px;color:var(--lesson-accent)}
+body.cis-ess-lesson-layout #lesson .lesson-section p{margin:0 0 10px;line-height:1.65;overflow-wrap:break-word}
+body.cis-ess-lesson-layout #lesson .lesson-section>:is(p,ul,ol){max-width:86ch}
+body.cis-ess-lesson-layout #lesson .lesson-section :is(ul,ol){padding-inline-start:1.5em;margin-block:8px 15px}body.cis-ess-lesson-layout #lesson li{margin-block:4px}
+body.cis-ess-lesson-layout #lesson .cis-lesson-focus{margin:0 0 18px;padding:14px 17px;border-left:3px solid var(--lesson-accent);background:#faf6f7;border-radius:4px;max-width:none}
+body.cis-ess-lesson-layout #lesson .cis-lesson-focus>p{max-width:85ch}body.cis-ess-lesson-layout #lesson .cis-learning-objective{font-size:17px;font-weight:600;color:#3e2831}body.cis-ess-lesson-layout #lesson .cis-lesson-focus>:last-child{margin-bottom:0}
+body.cis-ess-lesson-layout #lesson .cis-lesson-section-nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+body.cis-ess-lesson-layout #lesson .cis-lesson-section-nav a{min-height:40px;display:inline-flex;align-items:center;font-size:14px;line-height:1.3;padding:6px 10px;border:1px solid var(--lesson-line);border-radius:5px;color:var(--lesson-accent);background:white;text-decoration:none}
+body.cis-ess-lesson-layout #lesson .cis-lesson-section-nav a:hover,body.cis-ess-lesson-layout main>nav:first-child a:hover{background:#eee5e8;text-decoration:underline}
+body.cis-ess-lesson-layout #lesson :is(.resource,.question,.lesson-answer,.knowledge-check,.ess-skill-check,.ess-activity-preview,.ess-study){border:1px solid var(--lesson-line);border-left:3px solid #a47787;border-radius:5px;background:var(--lesson-tint);padding:12px 14px;margin:12px 0;min-width:0;box-shadow:none}
+body.cis-ess-lesson-layout #lesson .question{background:#fff;border-left-color:var(--lesson-accent);padding:14px 16px}
+body.cis-ess-lesson-layout #lesson .question>p:first-child{font-size:14px;color:var(--lesson-accent);font-weight:650;margin-bottom:7px}
+body.cis-ess-lesson-layout #lesson .resource small{font-size:13px;line-height:1.45;color:var(--lesson-muted);display:block;margin:4px 0;overflow-wrap:anywhere}
+body.cis-ess-lesson-layout #lesson .resource>.resource-link{font-weight:600;text-underline-offset:3px;line-height:1.4;overflow-wrap:anywhere}
+body.cis-ess-lesson-layout #lesson .resource button{margin:8px 0 0;min-height:40px}
+body.cis-ess-lesson-layout #lesson .resource img{display:block;width:auto;max-width:100%;height:auto;max-height:520px;object-fit:contain;margin:0 auto 10px}
+body.cis-ess-lesson-layout #lesson .ess-visual-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+body.cis-ess-lesson-layout #lesson .ess-visual-pair .resource img{max-height:420px;max-width:100%;width:100%!important}
+body.cis-ess-lesson-layout #lesson .resource-frame{display:block;width:100%;min-height:0;height:clamp(310px,55vh,580px);border:1px solid var(--lesson-line);border-radius:5px;margin:10px 0;background:#fff}
+body.cis-ess-lesson-layout #lesson .resource-frame[src*="youtube"]{width:100%;max-width:720px;height:auto!important;min-height:0!important;aspect-ratio:16/9;margin-inline:auto}
+body.cis-ess-lesson-layout #lesson .water-resources{background:#fff;border:1px solid var(--lesson-line);border-radius:6px;padding:13px;margin:15px 0}
+body.cis-ess-lesson-layout #lesson .water-resources>h3{margin:0 0 10px}
+body.cis-ess-lesson-layout #lesson :is(.cis-essential-resources,.water-resource-grid){display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;align-items:start}
+body.cis-ess-lesson-layout #lesson .cis-essential-resources{grid-template-columns:repeat(3,minmax(0,1fr))}
+body.cis-ess-lesson-layout #lesson :is(.cis-essential-resources,.water-resource-grid)>.resource{margin:0;padding:10px 12px;min-width:0;border-left-width:2px}
+body.cis-ess-lesson-layout #lesson .cis-resource-help{font-size:13px;color:var(--lesson-muted);margin:9px 0 0;line-height:1.45}
+body.cis-ess-lesson-layout #lesson .cis-repeated-preview-hint{display:none}
+body.cis-ess-lesson-layout #lesson :is(.cis-resource-disclosure,.cis-doc-disclosure,.cis-worksheet-disclosure){margin:10px 0 0;border:1px solid var(--lesson-line);border-radius:5px;padding:0 11px;background:white;min-width:0}
+body.cis-ess-lesson-layout #lesson :is(.cis-resource-disclosure,.cis-doc-disclosure,.cis-worksheet-disclosure)>summary{min-height:42px;padding:10px 0;color:var(--lesson-accent);font-size:15px;font-weight:650;cursor:pointer;line-height:1.4}
+body.cis-ess-lesson-layout #lesson :is(.cis-resource-disclosure,.cis-doc-disclosure,.cis-worksheet-disclosure)[open]{padding-bottom:10px}
+body.cis-ess-lesson-layout #lesson .ess-opening-media{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start;margin:14px 0}
+body.cis-ess-lesson-layout #lesson .ess-opening-card{border-radius:5px;padding:10px;border-color:var(--lesson-line)}
+body.cis-ess-lesson-layout #lesson .ess-opening-card h3,body.cis-ess-lesson-layout #lesson .resource-card h3{font-size:17px;margin:0 0 5px}
+body.cis-ess-lesson-layout #lesson .ess-opening-card p,body.cis-ess-lesson-layout #lesson .resource-card p{font-size:14px;line-height:1.45;margin:0 0 5px}
+body.cis-ess-lesson-layout #lesson .resource-card{display:grid;grid-template-columns:70px minmax(0,1fr);gap:13px;align-items:start;padding:12px;margin:12px 0;background:#fff;border:1px solid var(--lesson-line);border-radius:5px}
+body.cis-ess-lesson-layout #lesson .notes-thumbnail{max-width:70px}body.cis-ess-lesson-layout #lesson .notes-thumbnail img{width:100%;height:auto;box-shadow:none}
+body.cis-ess-lesson-layout #lesson .resource-links{display:flex;flex-wrap:wrap;gap:6px}
+body.cis-ess-lesson-layout #lesson .resource-links a{min-height:40px;display:inline-flex;align-items:center;padding:7px 9px;font-size:13px;font-weight:600;line-height:1.35;border:1px solid var(--lesson-line);border-radius:5px;background:white;color:var(--lesson-accent);overflow-wrap:anywhere}
+body.cis-ess-lesson-layout #lesson :is(.ess-video-panel,.ess-document-panel){padding:12px;margin:12px 0;border:1px solid var(--lesson-line);border-radius:5px;background:white}
+body.cis-ess-lesson-layout #lesson .ess-opening-media .ess-video-panel{margin:0}
+body.cis-ess-lesson-layout #lesson :is(.ess-video-panel,.ess-document-panel)>h3{margin:0 0 8px;font-size:17px}
+body.cis-ess-lesson-layout #lesson .ess-video-frame{width:100%!important;max-width:520px;min-height:0!important;height:auto!important;aspect-ratio:16/9!important;border-radius:3px}
+body.cis-ess-lesson-layout #lesson .ess-doc-frame{height:clamp(280px,48vh,460px);min-height:0;border:1px solid var(--lesson-line)}
+body.cis-ess-lesson-layout #lesson :is(.ess-note-pages,.ess-preview-grid){max-height:none;overflow:visible;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(150px,100%),1fr));gap:10px;padding:8px;background:#f5f3f3;border:0;border-radius:4px;align-items:start}
+body.cis-ess-lesson-layout #lesson :is(.ess-note-pages,.ess-preview-grid) a{min-width:0;display:block}
+body.cis-ess-lesson-layout #lesson :is(.ess-note-pages,.ess-preview-grid) img{width:100%;height:auto;max-height:230px;object-fit:contain;box-shadow:none;background:white}
+body.cis-ess-lesson-layout #lesson .ess-preview-grid a:only-child{max-width:230px;justify-self:start}
+body.cis-ess-lesson-layout #lesson .ess-activity-actions{gap:6px;margin:8px 0}
+body.cis-ess-lesson-layout #lesson .ess-activity-actions :is(a,button){min-height:40px;padding:7px 10px;display:inline-flex;align-items:center;line-height:1.35;font-size:14px;border-radius:5px}
+body.cis-ess-lesson-layout #lesson :is(.knowledge-check,.lesson-answer,.ess-skill-check)>:first-child{margin-top:0}
+body.cis-ess-lesson-layout #lesson .knowledge-check fieldset{border:0;padding:0;margin:0;min-width:0}body.cis-ess-lesson-layout #lesson .knowledge-check label{padding:6px 0;min-height:40px;display:flex;gap:9px;align-items:flex-start;font-weight:500;line-height:1.45}
+body.cis-ess-lesson-layout #lesson .knowledge-check input[type=radio]{flex:none;width:18px;height:18px;margin:4px 0 0;accent-color:var(--lesson-accent)}
+body.cis-ess-lesson-layout #lesson :is(textarea,input,select){max-width:100%;font:inherit}body.cis-ess-lesson-layout #lesson textarea{width:100%;min-height:105px;border:1px solid #a4afaa;resize:vertical;background:white}
+body.cis-ess-lesson-layout #lesson :is(button,a,summary,input,textarea,select):focus-visible{outline:3px solid #702438;outline-offset:3px}
+body.cis-ess-lesson-layout #lesson .lesson-table-wrap{max-width:100%;overflow:auto}body.cis-ess-lesson-layout #lesson :is(.lesson-table,table){max-width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}body.cis-ess-lesson-layout #lesson :is(th,td){padding:8px 10px;overflow-wrap:anywhere}body.cis-ess-lesson-layout #lesson th{background:#f4e9ed;color:#702438}
+body.cis-ess-lesson-layout .cis-lesson-journey,body.cis-ess-lesson-layout .cis-lesson-sequence{gap:6px;margin:8px 0;font-size:13px}body.cis-ess-lesson-layout .cis-lesson-journey a,body.cis-ess-lesson-layout .cis-lesson-sequence a{border-radius:5px;padding:7px 10px;min-height:40px;display:inline-flex;align-items:center}
+body.cis-ess-lesson-layout [data-classroom-toolbar]{background:#faf5f7;border-color:var(--lesson-line);border-radius:6px;color:var(--lesson-ink)}body.cis-ess-lesson-layout [data-classroom-toolbar] button{background:var(--lesson-accent);min-height:40px}
+body.cis-ess-lesson-layout.cis-classroom-active main{max-width:1550px;padding:15px 24px}body.cis-ess-lesson-layout.cis-classroom-active #lesson{font-size:clamp(18px,calc(2vw * var(--cis-classroom-scale,1)),47px)}body.cis-ess-lesson-layout.cis-classroom-active #lesson .lesson-section>h2{font-size:clamp(26px,calc(3vw * var(--cis-classroom-scale,1)),70px)}body.cis-ess-lesson-layout.cis-classroom-active #lesson .lesson-section h3{font-size:1.15em}body.cis-ess-lesson-layout.cis-classroom-active #lesson .lesson-section :is(p,li){max-width:90ch}body.cis-ess-lesson-layout.cis-classroom-active #lesson .resource img{max-height:65vh}
+@media(max-width:720px){body.cis-ess-lesson-layout main{padding:12px 12px 34px}body.cis-ess-lesson-layout #lesson .lesson-section{padding:15px}body.cis-ess-lesson-layout #lesson .lesson-section>h2{font-size:20px}body.cis-ess-lesson-layout #lesson :is(.ess-opening-media,.ess-visual-pair,.water-resource-grid,.cis-essential-resources){grid-template-columns:1fr}body.cis-ess-lesson-layout #lesson .cis-lesson-focus{padding:12px}body.cis-ess-lesson-layout #lesson .resource-card{grid-template-columns:60px minmax(0,1fr)}body.cis-ess-lesson-layout #lesson :is(.cis-lesson-section-nav a,.resource-links a,.ess-activity-actions a,.ess-activity-actions button){min-height:44px}body.cis-ess-lesson-layout #lesson .ess-doc-frame{height:320px}body.cis-ess-lesson-layout #lesson .lesson-table{font-size:14px}body.cis-ess-lesson-layout #lesson .cis-lesson-section-nav{gap:5px}}
+@media print{body.cis-ess-lesson-layout main{max-width:none;padding:0}body.cis-ess-lesson-layout #lesson .lesson-section{border:0;padding:4px;margin:5px 0}body.cis-ess-lesson-layout #lesson .cis-lesson-focus{background:white}body.cis-ess-lesson-layout #lesson .cis-lesson-section-nav{display:none}body.cis-ess-lesson-layout #lesson :is(.ess-preview-grid,.ess-note-pages){display:block}body.cis-ess-lesson-layout #lesson :is(.ess-preview-grid,.ess-note-pages) img{max-height:none;max-width:100%;width:auto;break-inside:avoid}}

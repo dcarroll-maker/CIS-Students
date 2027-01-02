@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.20.0 — ESS lesson visual quality and layout standardisation
+
+Shared, student-only presentation across all 60 published ESS lessons: learning focus first, compact resource packs, optional previews, consistent typography, responsive scientific visuals and classroom presentation. [Layout changelog and design system](ESS_V5200_LAYOUT_CHANGELOG.md).
+
 ## V5.19.2 — browser regression expectations
 
 Updated the browser tests to verify that private markscheme links are absent, video previews open only on request, and the added Paper 1 questions remain present.

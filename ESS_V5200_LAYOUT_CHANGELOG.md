@@ -1,0 +1,26 @@
+# V5.20.0 — ESS lesson presentation and design system
+
+## Scope and baseline (2 January 2027)
+
+Current source V5.19.2 (12d308499cf15aec56a0b0db61f949e84d5cf092); 60 published SL/shared/HL lessons. All 60 were opened in the live browser at a 1363×936 viewport and measured. Learning objectives were located at approximately 1,294–2,813 CSS pixels from the top of the document. No horizontal overflow was detected at that viewport. Representative visual inspections of legacy IUCN and resource-heavy soil lessons showed that the objectives were buried underneath large resource collections, repeated preview instructions and/or document frames. These are layout observations, not an educational achievement rating.
+
+## Design changes
+
+- Place the original learning objective, success criteria and inquiry question where present in a compact reading-focus panel immediately under the overview heading. The original syllabus, instructions, links, questions and resources are not edited.
+- Promote notes and activity packs in the resource-heavy water, fisheries and soil lessons. Additional resources remain individually accessible under a labelled disclosure. Identical preview advice is displayed once.
+- Document previews and printable-page thumbnail galleries open on request. Direct links and existing print/download buttons remain available. Print mode preserves the previously available worksheet pages.
+- Make section spacing, typography, content width, resource cards, diagrams, tables, exam questions, knowledge checks, controls and navigation consistent. Retain the CIS burgundy accent, scientific image proportions, original diagram enlargement, and the original stage sequence.
+- Apply responsive layout at desktop, tablet and mobile widths; maintain classroom enlargement, previous/next stages and teacher-only markscheme privacy.
+- Shared design tokens and scoped assets: tools/lessons/ess-layout.css and ess-layout.js. Student renderer view.js loads these for future ESS pages as well. Existing Geography rendering and private teacher editor are not restyled.
+
+## Verification method
+
+The dedicated layout-browser suite compares the previous and updated DOM on every published page, including resource and exam counts, all rendered link destinations and original section order. It measures the position of the learning objective, checks horizontal overflow at 375, 390, 768, 1280, 1440 and 1920 pixels, tests disclosures and classroom navigation. Representative screenshots compare desktop/mobile before and after plus classroom mode, with a CSV of measurements in the workflow artifact. Real external sites are blocked during automated layout testing to avoid third-party unpredictability; link destinations are compared, not external content availability. Actual deployment is checked independently.
+
+## Limitations
+
+This is a presentation-only release. It does not certify external video playback, Google Drive access using a separate student account, full WCAG 2.2 AA compliance, or subjective quality on the entire 15-category rubric. Full visual judgments cannot be replaced by numeric automated checks. No unsupported 70/75 scores are assigned. Screenshots are representative, not a full-page screenshot of every lesson at every width.
+
+## Deployment
+
+The existing GitHub Pages site remains the release target. Open https://dcarroll-maker.github.io/CIS-Students/ess/ or serve the complete repository from its current root. No authentication or extra service is required for the new layout itself.
