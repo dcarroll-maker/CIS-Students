@@ -22,6 +22,10 @@
    const hints=[...pack.querySelectorAll('.resource small')].filter(n=>n.textContent.startsWith('Preview is optional.'));
    if(hints.length){const help=make('p','cis-resource-help',hints[0].textContent);pack.append(help);for(const h of hints)h.classList.add('cis-repeated-preview-hint')}
   }
+  // Keep failed decorative cover thumbnails from displaying long broken-image labels.
+  for(const img of bg.querySelectorAll('.ess-opening-card img,.notes-thumbnail img')){const fallback=()=>img.classList.add('cis-unavailable-thumb');img.addEventListener('error',fallback,{once:true});if(img.complete&&!img.naturalWidth)fallback()}
+  // Keep the introductory player accessible on demand, with an always-visible original source link.
+  for(const panel of bg.querySelectorAll('.ess-video-panel')){const player=panel.querySelector('.ess-video-frame');if(player){const details=make('details','cis-video-disclosure');details.append(make('summary','','Play introductory video'));player.before(details);details.append(player)}}
   // Document preview is useful on demand, not a mandatory 340px blank frame in the opening.
   for(const panel of bg.querySelectorAll('.ess-document-panel')){const iframe=panel.querySelector('.ess-doc-frame');if(iframe){const details=make('details','cis-doc-disclosure');details.append(make('summary','','Read editable notes in the page'));iframe.before(details);details.append(iframe);const actions=panel.querySelector('.ess-activity-actions');if(actions)details.before(actions)}}
   // Worksheet previews are still individual full-size links; no nested scrollbox on mobile.
@@ -31,6 +35,6 @@
   // Remove duplicate file-type suffix from displayed labels only (href and source unchanged).
   for(const a of root.querySelectorAll('.resource > a.resource-link'))a.textContent=a.textContent.replace(/(· (?:A4 PDF|Google Doc)) · (?:pdf|document)$/i,'$1');
   // Ensure a predictable visual navigation class without altering destination or original links.
-  for(const nav of root.querySelectorAll('nav.jump,nav.water-jump'))nav.classList.add('cis-lesson-section-nav');
+  for(const nav of root.querySelectorAll('.jump,.water-jump'))nav.classList.add('cis-lesson-section-nav');
  };
 })();

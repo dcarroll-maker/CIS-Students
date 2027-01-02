@@ -85,3 +85,15 @@ body.cis-ess-lesson-layout.cis-classroom-active :is(main>nav,.cis-lesson-tools,.
 body.cis-ess-lesson-layout.cis-classroom-active #lesson .cis-learning-objective{font-size:1.04em}
 body.cis-ess-lesson-layout.cis-classroom-active #lesson .question>p:first-child{font-size:.82em}
 @media(max-width:720px){body.cis-ess-lesson-layout main>nav:first-child{margin-bottom:5px;gap:5px}body.cis-ess-lesson-layout main>nav:first-child a{font-size:12px;min-height:36px;padding:5px 7px}body.cis-ess-lesson-layout .cis-lesson-tools{margin:5px 0}body.cis-ess-lesson-layout [data-classroom-toolbar] button{font-size:12px;padding:6px 8px;min-height:40px}body.cis-ess-lesson-layout #lesson>.eyebrow{font-size:11px}body.cis-ess-lesson-layout #lesson>h1{font-size:clamp(25px,6.6vw,32px);margin:7px 0 12px}body.cis-ess-lesson-layout #lesson .cis-lesson-section-nav a{min-height:40px;font-size:12px;padding:5px 8px}}
+
+/* Legacy succession heading backgrounds and image fallback. */
+body.cis-ess-lesson-layout #lesson>.lesson-section>h2{background:transparent;border-radius:0;color:var(--lesson-accent);padding:0 0 9px;border-bottom:1px solid #e6dce0}
+body.cis-ess-lesson-layout #lesson>.lesson-section>h3{background:transparent;border:0;border-radius:0;padding:0;color:var(--lesson-accent)}
+body.cis-ess-lesson-layout #lesson .cis-unavailable-thumb{display:none!important}
+body.cis-ess-lesson-layout #lesson .resource-card:has(.notes-thumbnail img.cis-unavailable-thumb){grid-template-columns:1fr}
+body.cis-ess-lesson-layout #lesson .resource-card:has(.notes-thumbnail img.cis-unavailable-thumb) .notes-thumbnail{display:none}
+body.cis-ess-lesson-layout #lesson .cis-video-disclosure{margin:8px 0;border:1px solid var(--lesson-line);border-radius:5px;padding:0 10px;background:white}
+body.cis-ess-lesson-layout #lesson .cis-video-disclosure>summary{min-height:42px;padding:10px 0;color:var(--lesson-accent);font-weight:650;font-size:15px;cursor:pointer;line-height:1.4}
+body.cis-ess-lesson-layout #lesson .cis-video-disclosure[open]{padding-bottom:8px}
+body.cis-ess-lesson-layout.cis-classroom-active #lesson{font-size:clamp(18px,calc(1.65vw * var(--cis-classroom-scale,1)),47px)}
+body.cis-ess-lesson-layout.cis-classroom-active #lesson>.lesson-section>h2{font-size:clamp(25px,calc(2.3vw * var(--cis-classroom-scale,1)),70px)}
