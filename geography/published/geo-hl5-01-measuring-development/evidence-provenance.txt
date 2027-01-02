@@ -1,0 +1,6 @@
+UNDP 2023 development indices (unitless, 0–1 scale)
+UNDP HDR 2025 statistical tables, observations for 2023. HDI and IHDI use comparable scales but different concepts; not a time series.
+UNDP HDI definition and methods — https://hdr.undp.org/data-center/human-development-index
+UNDP HDR 2025 summary tables — https://www.undp.org/sites/g/files/zskgke326/files/2025-06/human_development_report_2025_overview_en.pdf#page=30
+UNDP HDR 2025 Table 1 — https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf#page=288
+UN Sustainable Development Goals — https://sdgs.un.org/goals

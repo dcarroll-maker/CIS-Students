@@ -1,0 +1,5 @@
+Annual global mean sea-level rise in 2024 (cm)
+NASA SVS 2024 sea level rise caption, published 2025. Estimated and expected are not two years; values refer to the 2024 annual change.
+NASA 2022 satellite record and animation — https://sealevel.nasa.gov/resources/126/video-tracking-30-years-of-sea-level-rise/
+NASA 2024 estimates and explanation — https://svs.gsfc.nasa.gov/hyperwall/index/data/a000000/a005500/a005516/seaLevelRise_2024_English-caption.txt.html
+IPCC AR6 impacts synthesis — https://www.ipcc.ch/report/ar6/wg2/resources/spm-headline-statements/

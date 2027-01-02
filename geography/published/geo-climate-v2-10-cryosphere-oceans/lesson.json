@@ -1,0 +1,247 @@
+{
+  "schema": 1,
+  "id": "geo-climate-v2-10-cryosphere-oceans",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "10 — Melting ice, rising seas and changing carbon stores",
+  "syllabus": "Paper 2 • Core Unit 2: Consequences — water in ice and oceans, sea levels, carbon in ice, oceans and biosphere",
+  "approved": true,
+  "sections": {
+    "background": "**Learning objective:** Explain why warming changes water and carbon stores and compare the consequences of relative sea-level rise in contrasting coastal places.\n\n**Success criteria:** Accurate distinction between land and floating ice; numerical comparison with units; two named places and a qualified judgement.\n\n**Inquiry question:** Why does the same rise in global mean sea level create different consequences across coastlines?\n\n**Geographical concepts:** Process: changes in heat and water storage; place: local subsidence and coastal exposure; scale: global mean versus local relative sea level.\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical argument), research (source literacy).\n\n**Prepare:** printed activities, evidence lab and exam practice; atlas, pens and a shared display or device.",
+    "notes": "### Key terminology\n\n| Term | Meaning |\n| --- | --- |\n| Thermal expansion | Increase in water volume as it warms |\n| Relative sea level | Sea height relative to the local land surface |\n| Land ice | Ice stored on land, including glaciers and ice sheets |\n| Permafrost | Ground remaining at or below 0°C for at least two consecutive years |\n| Carbon sink | A reservoir taking up more carbon than it releases |\n| Salinisation | Increase in salt content of water or soil |\n\n### Geographical lens\n\nProcess: changes in heat and water storage; place: local subsidence and coastal exposure; scale: global mean versus local relative sea level.\n\n### Water in a changing climate\n\nOcean water expands as it warms. Melting glaciers and ice sheets on land transfer water formerly stored on land into the oceans. Melting floating sea ice has little direct effect on sea level because it already displaces water, but its loss alters albedo and weather exposure. Snow and glacier loss also change seasonal river discharge. A glacier-fed river may initially receive more meltwater, then less as its ice reservoir shrinks.\n\n### Relative sea level and unequal risk\n\nA global mean is a useful indicator but local sea level is influenced by ocean circulation, tides, storm surge, gravitational changes and vertical movement of land. Deltas may subside because of compaction and groundwater extraction; a rise measured against sinking land can exceed the global mean. Low-lying Bangladesh faces coastal flooding, saltwater contamination and livelihood impacts; Hong Kong faces exposure of waterfront transport and reclaimed land, although protection and capacity differ.\n\n### Carbon storage and feedback\n\nPermafrost holds large quantities of organic carbon. Thaw allows microbes to decompose more organic matter, releasing carbon dioxide or methane depending on oxygen conditions. Warming oceans change carbon solubility and circulation; marine uptake moderates atmospheric accumulation, but regional exchange varies. Drought and wildfire can reduce terrestrial carbon stocks. These pathways can reinforce warming, not necessarily make every sink become a source.\n\n### Evidence and uncertainty\n\nNASA satellite altimetry measures sea-surface height repeatedly; tide gauges measure relative sea level at particular coasts. NASA reports 10.1 cm global mean rise since 1993 in its 2022 animation. The 2024 annual rise of 0.59 cm was greater than the expected 0.43 cm in NASA’s 2025 release. These are different intervals, so do not simply add them. Individual years contain variability; long-term trends and local records are essential to planning.\n\n### Evidence interpretation\n\nNASA SVS 2024 sea level rise caption, published 2025. Estimated and expected are not two years; values refer to the 2024 annual change.\n\n0.59 − 0.43 = 0.16 cm; 0.16 ÷ 0.43 × 100 ≈ 37.2% greater than expected. This is a one-year comparison, not the long-term rate.",
+    "starter": "### Predict and discuss\n\nSketch a glass of water containing floating ice versus land ice above the waterline. Predict which raises the water level more and why.\n\n### Watch with purpose\n\nSketch the satellite measurement and identify two mechanisms that change global ocean height.\n\nIf video unavailable, use the diagram, evidence and source lab.",
+    "acquire": "## Explore — evidence investigation\n\nRead Source C. Calculate the absolute and percentage difference between estimated and expected 2024 rise (use expected as denominator). Label units and identify the interval.\n\n### Source evidence\n\n| Category | Value |\n| --- | --- |\n| Expected | 0.43 |\n| Estimated | 0.59 |\n\n**Source and limitations:** NASA SVS 2024 sea level rise caption, published 2025. Estimated and expected are not two years; values refer to the 2024 annual change.\n\n## Explain — geographical knowledge\n\n### Water in a changing climate\n\nOcean water expands as it warms. Melting glaciers and ice sheets on land transfer water formerly stored on land into the oceans. Melting floating sea ice has little direct effect on sea level because it already displaces water, but its loss alters albedo and weather exposure. Snow and glacier loss also change seasonal river discharge. A glacier-fed river may initially receive more meltwater, then less as its ice reservoir shrinks.\n\n### Relative sea level and unequal risk\n\nA global mean is a useful indicator but local sea level is influenced by ocean circulation, tides, storm surge, gravitational changes and vertical movement of land. Deltas may subside because of compaction and groundwater extraction; a rise measured against sinking land can exceed the global mean. Low-lying Bangladesh faces coastal flooding, saltwater contamination and livelihood impacts; Hong Kong faces exposure of waterfront transport and reclaimed land, although protection and capacity differ.\n\n### Carbon storage and feedback\n\nPermafrost holds large quantities of organic carbon. Thaw allows microbes to decompose more organic matter, releasing carbon dioxide or methane depending on oxygen conditions. Warming oceans change carbon solubility and circulation; marine uptake moderates atmospheric accumulation, but regional exchange varies. Drought and wildfire can reduce terrestrial carbon stocks. These pathways can reinforce warming, not necessarily make every sink become a source.\n\n### Evidence and uncertainty\n\nNASA satellite altimetry measures sea-surface height repeatedly; tide gauges measure relative sea level at particular coasts. NASA reports 10.1 cm global mean rise since 1993 in its 2022 animation. The 2024 annual rise of 0.59 cm was greater than the expected 0.43 cm in NASA’s 2025 release. These are different intervals, so do not simply add them. Individual years contain variability; long-term trends and local records are essential to planning.\n\n### Geographical evidence skill\n\nCalculate absolute and relative change; distinguish measurement scales and uncertainties.\n\n:::answer Reveal calculation and interpretation\n0.59 − 0.43 = 0.16 cm; 0.16 ÷ 0.43 × 100 ≈ 37.2% greater than expected. This is a one-year comparison, not the long-term rate.\n:::\n\n### Knowledge checks\n\n**What is relative sea level?**\n\n:::answer Reveal formative response\nSea height relative to the land surface.\n:::\n\n**Why can land ice melt alter sea level?**\n\n:::answer Reveal formative response\nIt adds previously land-stored water to the ocean.\n:::\n\n**What is thermal expansion?**\n\n:::answer Reveal formative response\nWarming increases water volume.\n:::\n\n**Why might a delta rise faster relative to land?**\n\n:::answer Reveal formative response\nSubsidence raises relative sea level.\n:::\n\n**How can thaw affect carbon stores?**\n\n:::answer Reveal formative response\nMicrobial decomposition can release CO₂ or methane.\n:::\n\n**Why is one unusual year insufficient to establish a trend?**\n\n:::answer Reveal formative response\nInterannual variability can influence an annual value.\n:::\n\n**Floating sea ice melt must be the main direct source of sea-level rise.**\n\n:::answer Reveal formative response\nFloating ice already displaces water; land ice melt and thermal expansion are the main direct mechanisms.\n:::",
+    "apply": "## Elaborate — work away from the screen\n\n### Coastal vulnerability planning enquiry\n\n1. Read Source C. Calculate the absolute and percentage difference between estimated and expected 2024 rise (use expected as denominator). Label units and identify the interval.\n2. On paper sketch two coast profiles: subsiding delta and stable rocky coast. Add arrows and labels for global sea-level change, local land movement, surge and salinity. Compare which processes can combine.\n3. In pairs create a Bangladesh–Hong Kong impact matrix: home, freshwater, transport, livelihoods, and capacity. For each, connect exposure to a mechanism, then propose one observation to test the claim.\n4. Individually write a qualified comparative paragraph. Distinguish observed global change, local mechanism, and a plausible impact rather than inventing local measurements.\n\n| Factor | Bangladesh delta | Hong Kong coastal areas | Evidence needed |\n| --- | --- | --- | --- |\n| Exposure |  |  |  |\n| Land movement/protection |  |  |  |\n| Freshwater and transport |  |  |  |\n| Capacity and trade-off |  |  |  |\n\n**Support:** Use arrows: warming → expansion/melt → higher baseline → increased inundation likelihood. Read the source label before calculating.\n\n**Core:** complete the enquiry and write independently.\n\n**Challenge (optional):** Explain why even an identical relative rise can produce different economic and social losses; name two possible confounders in tide-gauge comparisons.\n\n### CER paragraph practice\n\nDiscuss why the consequences of sea-level rise vary between places.\n\n**Improve the weak response:** Sea levels are rising, so every city experiences the same flooding.\n\n**Success criteria:** Accurate distinction between land and floating ice; numerical comparison with units; two named places and a qualified judgement.",
+    "exam": "### Paper 2 writing practice\n\nWork independently using the evidence bank. Plan argument, evidence and reasoning. For extended responses consider counterarguments, geographical scale and a justified conclusion. Formal marking guidance is kept private.",
+    "plenary": "### Exit ticket\n\nIn three sentences explain how the same global change could produce distinct relative sea-level outcomes at two coasts.\n\n**Check your work:** Accurate distinction between land and floating ice; numerical comparison with units; two named places and a qualified judgement.",
+    "further": "### Source trail\n\n- [NASA 2022 satellite record and animation](https://sealevel.nasa.gov/resources/126/video-tracking-30-years-of-sea-level-rise/)\n- [NASA 2024 estimates and explanation](https://svs.gsfc.nasa.gov/hyperwall/index/data/a000000/a005500/a005516/seaLevelRise_2024_English-caption.txt.html)\n- [IPCC AR6 impacts synthesis](https://www.ipcc.ch/report/ar6/wg2/resources/spm-headline-statements/)"
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 17
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Calculate",
+      "marks": 2,
+      "prompt": "Calculate the difference between estimated and expected 2024 annual sea-level rise."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two processes through which warming raises global mean sea level."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two reasons relative sea-level change varies between coastlines."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Discuss",
+      "marks": 10,
+      "prompt": "Discuss why the consequences of sea-level rise vary between places."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/assets/ebe28657e297362afadd0902.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution",
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/assets/5951aa165b859c9243bb6652.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution",
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1JBAtZPnFDTKtp5t-M0Li2VAAKVj_34rF1_wLy6MVyg4/edit?usp=drivesdk",
+      "section": "background",
+      "source": "CIS original editable notes (student domain reader)",
+      "licence": "CIS student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "evidence-laboratory",
+      "title": "Evidence Laboratory · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/assets/019a78ff93a148b78a503e07.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution",
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/assets/aadbcafa6ccc24a620186a91.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution",
+      "afterBlock": 0
+    },
+    {
+      "id": "opening-visual",
+      "title": "Geographical locator map · large labels",
+      "type": "map",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/locator-large.png",
+      "section": "starter",
+      "source": "CIS map using existing course outlines",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution",
+      "alt": "Numbered locations: Greenland, Bangladesh delta, Hong Kong, West Antarctica",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "intro-video",
+      "title": "NASA: Tracking 30 years of sea level rise",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=5FU2DAREWbw",
+      "section": "starter",
+      "source": "Publisher metadata and educational relevance checked; playback not verified",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "mechanism",
+      "title": "Mechanism explained",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/mechanism.png",
+      "section": "acquire",
+      "source": "CIS original directional model",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution",
+      "alt": "Additional heat → Ocean expansion + land ice melt → Higher global sea level → Local flood and salinity impacts",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence visualisation",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/evidence.png",
+      "section": "acquire",
+      "source": "NASA SVS 2024 sea level rise caption, published 2025. Estimated and expected are not two years; values refer to the 2024 annual change.",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution",
+      "alt": "Annual global mean sea-level rise in 2024 (cm): Expected 0.43, Estimated 0.59",
+      "displayWidth": 100,
+      "afterBlock": 4
+    },
+    {
+      "id": "evidence-csv",
+      "title": "Download evidence data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/evidence.csv",
+      "section": "acquire",
+      "source": "NASA SVS 2024 sea level rise caption, published 2025. Estimated and expected are not two years; values refer to the 2024 annual change.",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "data-provenance",
+      "title": "Evidence provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/evidence-provenance.txt",
+      "section": "further",
+      "source": "CIS source record",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "exam-centre",
+      "title": "Paper 2 writing guide and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS exam centre",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "classroom-presentation",
+      "title": "Classroom presentation · seven stages",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-10-cryosphere-oceans/classroom.html",
+      "section": "background",
+      "source": "CIS classroom presentation",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "source-0",
+      "title": "NASA 2022 satellite record and animation",
+      "type": "reading",
+      "url": "https://sealevel.nasa.gov/resources/126/video-tracking-30-years-of-sea-level-rise/",
+      "section": "further",
+      "source": "Institutional publisher source",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "source-1",
+      "title": "NASA 2024 estimates and explanation",
+      "type": "reading",
+      "url": "https://svs.gsfc.nasa.gov/hyperwall/index/data/a000000/a005500/a005516/seaLevelRise_2024_English-caption.txt.html",
+      "section": "further",
+      "source": "Institutional publisher source",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "source-2",
+      "title": "IPCC AR6 impacts synthesis",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/resources/spm-headline-statements/",
+      "section": "further",
+      "source": "Institutional publisher source",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    }
+  ]
+}

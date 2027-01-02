@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.24.0 — Geography shared climate continuation and HL development opportunities
+
+Eight independently planned lessons with 32 printable packs, 24 original visuals, evidence CSVs and seven-stage classroom presentations. [Climate lessons](https://dcarroll-maker.github.io/CIS-Students/geography/climate-lessons/) · [HL development lessons](https://dcarroll-maker.github.io/CIS-Students/geography/hl-development/) · [Changelog](GEOGRAPHY_V5240_CHANGELOG.md).
+
 ## V5.23.0 — Geography climate pedagogical enhancement
 
 Nine improved lessons, enlarged locator maps, structured off-screen investigations and seven-stage classroom presentations. [Lesson hub](https://dcarroll-maker.github.io/CIS-Students/geography/climate-lessons/) · [Changelog](GEOGRAPHY_V5230_CHANGELOG.md).

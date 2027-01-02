@@ -488,5 +488,61 @@
     "title": "09 — Climate processes and vulnerability: synoptic geographical enquiry",
     "level": "SL/HL",
     "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes and disparities in exposure: consolidation of supplied strands"
+  },
+  {
+    "id": "geo-climate-v2-10-cryosphere-oceans",
+    "title": "10 — Melting ice, rising seas and changing carbon stores",
+    "subject": "geography",
+    "level": "SL/HL",
+    "syllabus": "Paper 2 • Core Unit 2: Consequences — water in ice and oceans, sea levels, carbon in ice, oceans and biosphere"
+  },
+  {
+    "id": "geo-climate-v2-11-extreme-weather-drought",
+    "title": "11 — Extreme weather, drought and cascading impacts",
+    "subject": "geography",
+    "level": "SL/HL",
+    "syllabus": "Paper 2 • Core Unit 2: Consequences — incidence and severity of extreme weather events including drought"
+  },
+  {
+    "id": "geo-climate-v2-12-biomes-agriculture",
+    "title": "12 — Shifting biomes, habitats and agricultural frontiers",
+    "subject": "geography",
+    "level": "SL/HL",
+    "syllabus": "Paper 2 • Core Unit 2: Consequences — biomes, habitats, migration patterns, agriculture, yields, limits of cultivation and soil erosion"
+  },
+  {
+    "id": "geo-climate-v2-13-people-migration-shipping",
+    "title": "13 — Health, migration and changing ocean transport routes",
+    "subject": "geography",
+    "level": "SL/HL",
+    "syllabus": "Paper 2 • Core Unit 2: Consequences — health hazards, migration, ocean transport routes"
+  },
+  {
+    "id": "geo-climate-v2-14-government-responses",
+    "title": "14 — Government responses: mitigation, adaptation and climate cooperation",
+    "subject": "geography",
+    "level": "SL/HL",
+    "syllabus": "Paper 2 • Core Unit 2: Responding — government-led mitigation and adaptation, global geopolitical efforts, carbon offsetting/trading and technology including geo-engineering"
+  },
+  {
+    "id": "geo-hl5-01-measuring-development",
+    "title": "HL 5.1 — Human development: measures, SDGs and inequality",
+    "subject": "geography",
+    "level": "HL",
+    "syllabus": "Paper 3 • HL Unit 5: Development opportunities — multidimensional human development, SDGs, validity and reliability of HDI and GII"
+  },
+  {
+    "id": "geo-hl5-02-empowerment-affirmative-action",
+    "title": "HL 5.2 — Empowerment, representation and affirmative action",
+    "subject": "geography",
+    "level": "HL",
+    "syllabus": "Paper 3 • HL Unit 5: Development opportunities — empowering women and indigenous/minority groups; affirmative action to close development gaps"
+  },
+  {
+    "id": "geo-hl5-03-social-enterprise-networks",
+    "title": "HL 5.3 — Microfinance, Fairtrade and corporate responsibility",
+    "subject": "geography",
+    "level": "HL",
+    "syllabus": "Paper 3 • HL Unit 5: Development opportunities — social entrepreneurship, microfinance networks, alternative trading networks and TNC CSR frameworks/global agreements"
   }
 ]
