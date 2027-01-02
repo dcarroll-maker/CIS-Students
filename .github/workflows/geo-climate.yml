@@ -3,6 +3,8 @@ on:
   push:
     paths:
       - 'geography/published/geo-climate-**/index.html'
+      - 'geography/published/geo-climate-**/lesson.json'
+      - 'tools/lessons/view.js'
       - 'tools/lessons/geo-climate-layout.*'
       - 'tests/geo-climate-browser.cjs'
       - '.github/workflows/geo-climate.yml'
