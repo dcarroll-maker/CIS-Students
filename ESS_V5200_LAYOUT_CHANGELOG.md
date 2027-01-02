@@ -25,3 +25,19 @@ This is a presentation-only release. It does not certify external video playback
 ## Deployment
 
 The existing GitHub Pages site remains the release target. Open https://dcarroll-maker.github.io/CIS-Students/ess/ or serve the complete repository from its current root. No authentication or extra service is required for the new layout itself.
+
+## Verified staging results
+
+Tested release commit: `23f09e2a9e24c48fd78ebfe4b9289cd192478460`. The [existing Notes and navigation tests](https://github.com/dcarroll-maker/CIS-Students/actions/runs/53238044721) and [dedicated ESS layout suite](https://github.com/dcarroll-maker/CIS-Students/actions/runs/53238044811) both passed.
+
+| Measure (desktop 1440 × 960) | Before | After |
+|---|---:|---:|
+| Average objective y-position | 1,890 px | 507 px |
+| Objective y-position range | 1,483–2,956 px | 409–556 px |
+| Average overview height | 1,666 px | 1,049 px |
+
+- 60/60 lessons passed all six viewport checks (360 checks), with no measured document overflow.
+- 201 exam question elements and 1,108 rendered resource elements remained unchanged; all rendered link destinations and original lesson-section order matched the baseline. This is a DOM inventory, not the count of resource manifest records.
+- Complete per-lesson measurement: [ESS_V5200_LAYOUT_AUDIT.csv](ESS_V5200_LAYOUT_AUDIT.csv).
+- Representative before/after desktop and mobile images and classroom-mode screenshots of three contrasting lessons: [layout QA artifact](https://github.com/dcarroll-maker/CIS-Students/actions/runs/53238044811/artifacts/18441581653). GitHub artifact availability is subject to its retention policy.
+- Screenshot review informed two additional changes: consolidating duplicate navigation and revision controls on mobile, and correcting an inherited dark HL heading background that produced a contrast problem. The final screenshots confirm those corrections. External embeds were intentionally disabled in automated screenshots; this is not a playback or accessibility certification.
