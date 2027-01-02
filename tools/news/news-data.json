@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "updated": "2027-01-01T14:02:15.130637+00:00",
+  "updated": "2027-01-02T02:45:58.183242+00:00",
   "sources": [
     {
       "name": "Mongabay",
       "feed": "https://news.mongabay.com/feed/",
       "ok": true,
-      "count": 18
+      "count": 19
     },
     {
       "name": "The Conversation",
@@ -60,7 +60,7 @@
       "name": "BBC News",
       "feed": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml",
       "ok": true,
-      "count": 9
+      "count": 8
     },
     {
       "name": "The Guardian",
@@ -71,8 +71,8 @@
     {
       "name": "UN News",
       "feed": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
-      "ok": false,
-      "count": 0
+      "ok": true,
+      "count": 6
     },
     {
       "name": "NASA Earth Observatory",
@@ -82,6 +82,44 @@
     }
   ],
   "articles": [
+    {
+      "title": "California hit by flash floods on New Year’s Day",
+      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2027-01-02T01:07:09+00:00",
+      "topics": [
+        "g-climate",
+        "g-a",
+        "e-4"
+      ]
+    },
+    {
+      "title": "Avalanches kill dozens in the Indian Himalayas",
+      "url": "https://www.npr.org/2027/01/01/nx-s1-6097335/avalanches-kill-dozens-in-the-indian-himalayas",
+      "source": "NPR",
+      "date": "2027-01-01T23:13:48+00:00",
+      "topics": [
+        "g-c"
+      ]
+    },
+    {
+      "title": "UK migrant crossings fall to lowest level in six years in 2026",
+      "url": "https://www.aljazeera.com/news/2027/1/1/uk-migrant-crossings-fall-to-lowest-level-in-six-years-in-2026?traffic_source=rss",
+      "source": "Al Jazeera",
+      "date": "2027-01-01T22:52:42+00:00",
+      "topics": [
+        "g-pop"
+      ]
+    },
+    {
+      "title": "Kashmir's locals become lifeline for tourists stranded in snowfall",
+      "url": "https://www.bbc.co.uk/news/articles/c5x220xz21k4o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "date": "2027-01-01T22:23:24+00:00",
+      "topics": [
+        "g-e"
+      ]
+    },
     {
       "title": "The new year brings new wages, healthcare cuts and tariffs to the US",
       "url": "https://www.aljazeera.com/economy/2027/1/1/new-year-new-wages-healthcare-cuts-and-tariffs-in-the-us?traffic_source=rss",
