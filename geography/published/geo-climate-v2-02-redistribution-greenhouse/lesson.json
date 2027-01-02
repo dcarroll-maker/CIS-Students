@@ -131,11 +131,11 @@
     },
     {
       "id": "intro-video",
-      "title": "NASA: What is the greenhouse effect?",
+      "title": "NASA Scientific Visualization Studio: Radiative forcing",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=SN5-DnOHQmE",
+      "url": "https://science.nasa.gov/svs/radiative-forcing/",
       "section": "starter",
-      "source": "Publisher video; content and publisher checked; regional playback not confirmed; official publisher video channel and title checked",
+      "source": "NASA official visualization, publisher content and topical relevance rechecked; playback not retested",
       "licence": "CIS original or publisher link with attribution",
       "approved": true
     },
@@ -274,6 +274,16 @@
       "source": "CIS original learning resource",
       "approved": true,
       "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "intro-foundation-recap",
+      "title": "Optional foundation recap — NASA: What is the greenhouse effect?",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=SN5-DnOHQmE",
+      "section": "further",
+      "source": "Publisher video; content and publisher checked; regional playback not confirmed; official publisher video channel and title checked",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
     }
   ],
   "approved": true

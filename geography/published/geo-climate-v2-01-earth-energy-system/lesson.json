@@ -131,11 +131,11 @@
     },
     {
       "id": "intro-video",
-      "title": "NASA eClips: Earth’s Energy Budget",
+      "title": "NASA Scientific Visualization Studio: Earth energy budget animations",
       "type": "video",
-      "url": "https://www.youtube.com/watch?v=zE3x2wjslt0",
+      "url": "https://science.nasa.gov/svs/earths-energy-budget-animations-global-view-and-budget-breakout/",
       "section": "starter",
-      "source": "Publisher video; content and publisher checked; regional playback not confirmed; official publisher video channel and title checked",
+      "source": "NASA official visualization, publisher content and topical relevance rechecked; playback not retested",
       "licence": "CIS original or publisher link with attribution",
       "approved": true
     },
@@ -275,6 +275,16 @@
       "source": "CIS original learning resource",
       "approved": true,
       "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "intro-foundation-recap",
+      "title": "Optional foundation recap — NASA eClips: Earth’s Energy Budget",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=zE3x2wjslt0",
+      "section": "further",
+      "source": "Publisher video; content and publisher checked; regional playback not confirmed; official publisher video channel and title checked",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
     }
   ],
   "approved": true
