@@ -9,9 +9,9 @@
   {
     "id": "albedo-climate-feedbacks",
     "subject": "geography",
-    "title": "Albedo and climate feedbacks",
+    "title": "2.1.6 — Albedo and climate feedbacks",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – causes of global climate change"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.1 — Causes of global climate change | causes of global climate change"
   },
   {
     "id": "hl-succession-pathways-productivity",
@@ -429,120 +429,120 @@
   {
     "id": "geo-climate-v2-01-earth-energy-system",
     "subject": "geography",
-    "title": "01 — Earth’s climate system and energy budget",
+    "title": "2.1.1 — Earth’s climate system and energy budget",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance; Causes and consequences: climate system components (foundation)"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.1 — Causes of global climate change | Causes: atmospheric system and energy balance; Causes and consequences: climate system components (foundation)"
   },
   {
     "id": "geo-climate-v2-02-redistribution-greenhouse",
     "subject": "geography",
-    "title": "02 — Heat redistribution, greenhouse effect and radiative forcing",
+    "title": "2.1.2 — Heat redistribution, greenhouse effect and radiative forcing",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance; Causes: natural greenhouse effect, enhanced greenhouse effect"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.1 — Causes of global climate change | Causes: atmospheric system and energy balance; Causes: natural greenhouse effect, enhanced greenhouse effect"
   },
   {
     "id": "geo-climate-v2-03-emissions-geography",
     "subject": "geography",
-    "title": "03 — Global greenhouse gas emissions: patterns and responsibility",
+    "title": "2.1.3 — Global greenhouse gas emissions: patterns and responsibility",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: international variations in greenhouse gas sources and emissions"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.1 — Causes of global climate change | Causes: international variations in greenhouse gas sources and emissions"
   },
   {
     "id": "geo-climate-v2-04-feedbacks-tipping",
     "subject": "geography",
-    "title": "04 — Albedo, methane, feedbacks and climate tipping points",
+    "title": "2.1.4 — Albedo, methane, feedbacks and climate tipping points",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: terrestrial albedo changes and feedback loops; Causes: methane release and feedback loops; Causes: feedback loops; interconnected systems"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.1 — Causes of global climate change | Causes: terrestrial albedo changes and feedback loops; Causes: methane release and feedback loops; Causes: feedback loops; interconnected systems"
   },
   {
     "id": "geo-climate-v2-05-natural-drivers",
     "subject": "geography",
-    "title": "05 — Solar variability, volcanic aerosols and global dimming",
+    "title": "2.1.5 — Solar variability, volcanic aerosols and global dimming",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: solar radiation variations; Causes: solar radiation variations including volcanic dimming"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.1 — Causes of global climate change | Causes: solar radiation variations; Causes: solar radiation variations including volcanic dimming"
   },
   {
     "id": "geo-climate-v2-06-risk-resilience",
     "subject": "geography",
-    "title": "06 — Climate risk, vulnerability and resilience",
+    "title": "2.3.1 — Climate risk, vulnerability and resilience",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities in exposure to risk and vulnerability"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.3 — Responding to global climate change | Responding: disparities in exposure to risk and vulnerability"
   },
   {
     "id": "geo-climate-v2-07-place-wealth",
     "subject": "geography",
-    "title": "07 — Geographical and economic disparities in climate vulnerability",
+    "title": "2.3.2 — Geographical and economic disparities in climate vulnerability",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities by location and wealth"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.3 — Responding to global climate change | Responding: disparities by location and wealth"
   },
   {
     "id": "geo-climate-v2-08-social-risk-perceptions",
     "subject": "geography",
-    "title": "08 — Social inequalities, climate risk perception and response",
+    "title": "2.3.3 — Social inequalities, climate risk perception and response",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities in exposure and social differences; Responding: variations in risk perception"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.3 — Responding to global climate change | Responding: disparities in exposure and social differences; Responding: variations in risk perception"
   },
   {
     "id": "geo-climate-v2-09-synoptic-exam",
     "subject": "geography",
-    "title": "09 — Climate processes and vulnerability: synoptic geographical enquiry",
+    "title": "2.1 / 2.3 · Synoptic — Climate processes and vulnerability: synoptic geographical enquiry",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes and disparities in exposure: consolidation of supplied strands"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.1+2.3 — Synoptic review: causes and responses | Causes and disparities in exposure: consolidation of supplied strands"
   },
   {
     "id": "geo-climate-v2-10-cryosphere-oceans",
-    "title": "10 — Melting ice, rising seas and changing carbon stores",
     "subject": "geography",
+    "title": "2.2.1 — Melting ice, rising seas and changing carbon stores",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Consequences — water in ice and oceans, sea levels, carbon in ice, oceans and biosphere"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.2 — Consequences of global climate change | water in ice and oceans, sea levels, carbon in ice, oceans and biosphere"
   },
   {
     "id": "geo-climate-v2-11-extreme-weather-drought",
-    "title": "11 — Extreme weather, drought and cascading impacts",
     "subject": "geography",
+    "title": "2.2.2 — Extreme weather, drought and cascading impacts",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Consequences — incidence and severity of extreme weather events including drought"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.2 — Consequences of global climate change | incidence and severity of extreme weather events including drought"
   },
   {
     "id": "geo-climate-v2-12-biomes-agriculture",
-    "title": "12 — Shifting biomes, habitats and agricultural frontiers",
     "subject": "geography",
+    "title": "2.2.3 — Shifting biomes, habitats and agricultural frontiers",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Consequences — biomes, habitats, migration patterns, agriculture, yields, limits of cultivation and soil erosion"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.2 — Consequences of global climate change | biomes, habitats, migration patterns, agriculture, yields, limits of cultivation and soil erosion"
   },
   {
     "id": "geo-climate-v2-13-people-migration-shipping",
-    "title": "13 — Health, migration and changing ocean transport routes",
     "subject": "geography",
+    "title": "2.2.4 — Health, migration and changing ocean transport routes",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Consequences — health hazards, migration, ocean transport routes"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.2 — Consequences of global climate change | health hazards, migration, ocean transport routes"
   },
   {
     "id": "geo-climate-v2-14-government-responses",
-    "title": "14 — Government responses: mitigation, adaptation and climate cooperation",
     "subject": "geography",
+    "title": "2.3.4 — Government responses: mitigation, adaptation and climate cooperation",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Responding — government-led mitigation and adaptation, global geopolitical efforts, carbon offsetting/trading and technology including geo-engineering"
+    "syllabus": "Paper 2 • Core Unit 2 • 2.3 — Responding to global climate change | government-led mitigation and adaptation, global geopolitical efforts, carbon offsetting/trading and technology including geo-engineering"
   },
   {
     "id": "geo-hl5-01-measuring-development",
-    "title": "HL 5.1 — Human development: measures, SDGs and inequality",
     "subject": "geography",
+    "title": "5.1.1 — Human development: measures, SDGs and inequality",
     "level": "HL",
-    "syllabus": "Paper 3 • HL Unit 5: Development opportunities — multidimensional human development, SDGs, validity and reliability of HDI and GII"
+    "syllabus": "Paper 3 • HL Unit 5 • 5.1 — Development opportunities | multidimensional human development, SDGs, validity and reliability of HDI and GII"
   },
   {
     "id": "geo-hl5-02-empowerment-affirmative-action",
-    "title": "HL 5.2 — Empowerment, representation and affirmative action",
     "subject": "geography",
+    "title": "5.1.2 — Empowerment, representation and affirmative action",
     "level": "HL",
-    "syllabus": "Paper 3 • HL Unit 5: Development opportunities — empowering women and indigenous/minority groups; affirmative action to close development gaps"
+    "syllabus": "Paper 3 • HL Unit 5 • 5.1 — Development opportunities | empowering women and indigenous/minority groups; affirmative action to close development gaps"
   },
   {
     "id": "geo-hl5-03-social-enterprise-networks",
-    "title": "HL 5.3 — Microfinance, Fairtrade and corporate responsibility",
     "subject": "geography",
+    "title": "5.1.3 — Microfinance, Fairtrade and corporate responsibility",
     "level": "HL",
-    "syllabus": "Paper 3 • HL Unit 5: Development opportunities — social entrepreneurship, microfinance networks, alternative trading networks and TNC CSR frameworks/global agreements"
+    "syllabus": "Paper 3 • HL Unit 5 • 5.1 — Development opportunities | social entrepreneurship, microfinance networks, alternative trading networks and TNC CSR frameworks/global agreements"
   }
 ]

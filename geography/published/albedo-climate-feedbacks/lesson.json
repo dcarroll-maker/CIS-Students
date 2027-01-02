@@ -2,18 +2,18 @@
   "schema": 1,
   "id": "albedo-climate-feedbacks",
   "subject": "geography",
-  "title": "Albedo and climate feedbacks",
+  "title": "2.1.6 — Albedo and climate feedbacks",
   "level": "SL/HL",
-  "syllabus": "Paper 2 • Core Unit 2: Global climate – causes of global climate change",
+  "syllabus": "Paper 2 • Core Unit 2 • 2.1 — Causes of global climate change | causes of global climate change",
   "sections": {
-    "background": "Learning objective: By the end of this lesson, you will be able to explain how changes in albedo affect the global energy balance and evaluate an amplifying feedback.\n\nInquiry questions: Why does melting ice change the energy balance? How can a local surface change amplify a global process? What evidence would distinguish feedback from cause?\n\nKey terms: albedo – proportion of incoming shortwave radiation reflected; insolation – incoming solar radiation; feedback – a process through which a change alters its original driver; radiative forcing – change in the net radiative energy balance associated with a perturbation; aerosol – fine solid or liquid particles suspended in air.\n\nConcepts: processes, places, spatial interactions. ATL: critical thinking and data interpretation. SDG 13: understanding feedbacks helps assess climate risk. CAS: consider an evidence-based school climate-awareness campaign. TOK: how do model assumptions shape what counts as reliable climate evidence?",
-    "notes": "1. Earth's energy balance\n\nIncoming solar radiation is predominantly shortwave. Some is reflected by clouds, aerosols and the surface; the remainder is absorbed by the atmosphere and surface. Earth emits longwave infrared radiation. Greenhouse gases absorb and re-emit some of this radiation. A sustained positive imbalance between absorbed solar energy and outgoing energy causes warming.\n\n2. Surface albedo\n\nAlbedo is the fraction of incoming shortwave radiation reflected by a surface. Fresh snow and ice generally reflect more than dark open water. A surface receiving 200 W m⁻² with an albedo of 0.70 reflects 140 W m⁻² and absorbs 60 W m⁻² in a simplified opaque-surface model. With albedo 0.10, absorption rises to 180 W m⁻². This comparison holds incident radiation constant and excludes atmospheric changes.\n\n3. Feedback mechanisms\n\nAn initial warming can melt snow and sea ice, exposing darker surfaces. Lower albedo increases absorbed shortwave radiation and reinforces warming. This is a positive (amplifying) feedback, not necessarily a beneficial outcome. Negative feedback counteracts an initial change; a warmer Earth also tends to emit more longwave radiation. Feedback strength varies by season, location and cloud cover.\n\n4. Other influences on the energy balance\n\nLarge explosive volcanic eruptions can inject sulphur dioxide into the stratosphere, forming reflective sulphate aerosols that temporarily reduce incoming solar energy. Methane released from thawing permafrost in oxygen-poor conditions can amplify warming; carbon dioxide may also be released. These processes operate on different time scales. The 1991 Mount Pinatubo eruption illustrates volcanic aerosol cooling; the Arctic illustrates ice–albedo feedback.\n\n5. Geographical implications and evidence\n\nChanges are spatially uneven. Arctic amplification is influenced by several processes, not albedo alone. Seasonal sunlight, ice extent, ocean heat transport and atmospheric conditions affect the feedback. A map can show where sea ice occurs; a time series can show change; neither alone proves causation. Avoid treating illustrative classroom data as measurements.\n\n6. Review\n\nDistinguish reflected shortwave radiation from outgoing longwave radiation. Explain an amplifying feedback as a complete causal loop. Evaluate a model by checking its assumptions and spatial and temporal scale.\n\nFurther reading\n\nNASA Earth Observatory — Climate and Earth's Energy Budget: https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/\n\nNASA — Clouds and Radiation: https://science.nasa.gov/earth/earth-observatory/clouds-and-radiation/",
-    "starter": "5 minutes | Two equal areas receive 200 W m⁻² of sunlight. One is snow-covered, one is dark water. Sketch which reflects more radiation and predict which absorbs more. Discuss whether this difference could cause a further change to the surfaces.",
-    "acquire": "15 minutes | Work in pairs. Read the notes and download the illustrative albedo dataset. Use absorbed radiation = incoming radiation × (1 − albedo). Snow: 0.70; melting ice: 0.40; open water: 0.10. Incoming radiation is 200 W m⁻² in each case. Calculate reflected and absorbed radiation for each surface, draw a bar chart and compare the extremes. Explain why constant sunlight is a simplifying assumption. Interpret the feedback diagram: annotate each arrow with the change and its physical cause.",
-    "apply": "20 minutes | Open the NSIDC Sea Ice Today resource and compare current Arctic extent with its reference climatology for the same date. Record date, units, values and one spatial observation. Open CIS-GIS and use an appropriate world basemap to locate the Arctic Ocean, Greenland and two surrounding land masses. Sketch or export a map identifying where changing snow/ice cover may alter albedo. If the external viewer is unavailable, use the illustrative data to explain the mechanism, and state that it is not observed Arctic change. Compare the ice–albedo feedback with volcanic aerosol cooling and methane release from thawing permafrost.\n\nSuccess criteria: accurate calculations with units; a complete causal loop; evidence clearly distinguished from modelled values; one reason the process varies spatially; one limitation of the evidence.",
-    "plenary": "5 minutes | In three sentences, explain a positive feedback, identify one reason it varies geographically and name evidence that would help test it. Swap with a partner and check that the loop closes. Reserve the remaining five minutes for one examination question.",
-    "homework": "20–30 minutes | Choose a dated NSIDC sea-ice analysis. Record its title, date, two observations and data limitations. Write 180–220 words explaining how albedo could reinforce warming and why the evidence does not establish albedo as the only cause. Include one annotated map or graph with source and date.",
-    "further": "Read NASA's energy budget explanation, watch the NASA albedo animation and explore the NSIDC analysis archive. For each, identify one piece of evidence and one question the source does not answer. Use the same season when comparing sea-ice observations."
+    "background": "Learning objective: By the end of this lesson, you will be able to explain how changes in albedo affect the global energy balance and evaluate an amplifying feedback.\n\nInquiry questions: Why does melting ice change the energy balance? How can a local surface change amplify a global process? What evidence would distinguish feedback from cause?\n\nKey terms: albedo – proportion of incoming shortwave radiation reflected; insolation – incoming solar radiation; feedback – a process through which a change alters its original driver; radiative forcing – change in the net radiative energy balance associated with a perturbation; aerosol – fine solid or liquid particles suspended in air.\n\nConcepts: processes, places, spatial interactions. ATL: critical thinking and data interpretation. SDG 13: understanding feedbacks helps assess climate risk. CAS: consider an evidence-based school climate-awareness campaign. TOK: how do model assumptions shape what counts as reliable climate evidence?\n\n**Curriculum strand:** 2.1 — Causes of global climate change. Three-part lesson numbers are CIS navigation labels within the IB strand, not official numbered understandings.\n\n**Success criteria:** calculate reflected and absorbed radiation with correct units; draw a complete causal loop; evaluate seasonal and spatial limitations.",
+    "notes": "1. Earth's energy balance\n\nIncoming solar radiation is predominantly shortwave. Some is reflected by clouds, aerosols and the surface; the remainder is absorbed by the atmosphere and surface. Earth emits longwave infrared radiation. Greenhouse gases absorb and re-emit some of this radiation. A sustained positive imbalance between absorbed solar energy and outgoing energy causes warming.\n\n2. Surface albedo\n\nAlbedo is the fraction of incoming shortwave radiation reflected by a surface. Fresh snow and ice generally reflect more than dark open water. A surface receiving 200 W m⁻² with an albedo of 0.70 reflects 140 W m⁻² and absorbs 60 W m⁻² in a simplified opaque-surface model. With albedo 0.10, absorption rises to 180 W m⁻². This comparison holds incident radiation constant and excludes atmospheric changes.\n\n3. Feedback mechanisms\n\nAn initial warming can melt snow and sea ice, exposing darker surfaces. Lower albedo increases absorbed shortwave radiation and reinforces warming. This is a positive (amplifying) feedback, not necessarily a beneficial outcome. Negative feedback counteracts an initial change; a warmer Earth also tends to emit more longwave radiation. Feedback strength varies by season, location and cloud cover.\n\n4. Other influences on the energy balance\n\nLarge explosive volcanic eruptions can inject sulphur dioxide into the stratosphere, forming reflective sulphate aerosols that temporarily reduce incoming solar energy. Methane released from thawing permafrost in oxygen-poor conditions can amplify warming; carbon dioxide may also be released. These processes operate on different time scales. The 1991 Mount Pinatubo eruption illustrates volcanic aerosol cooling; the Arctic illustrates ice–albedo feedback.\n\n5. Geographical implications and evidence\n\nChanges are spatially uneven. Arctic amplification is influenced by several processes, not albedo alone. Seasonal sunlight, ice extent, ocean heat transport and atmospheric conditions affect the feedback. A map can show where sea ice occurs; a time series can show change; neither alone proves causation. Avoid treating illustrative classroom data as measurements.\n\n6. Review\n\nDistinguish reflected shortwave radiation from outgoing longwave radiation. Explain an amplifying feedback as a complete causal loop. Evaluate a model by checking its assumptions and spatial and temporal scale.\n\nFurther reading\n\nNASA Earth Observatory — Climate and Earth's Energy Budget: https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/\n\nNASA — Clouds and Radiation: https://science.nasa.gov/earth/earth-observatory/clouds-and-radiation/\n\n### Core reading — active annotation\n\nUse NASA's energy-budget explanation to distinguish reflected shortwave and emitted longwave; then identify what the NSIDC extent map measures.\n\nRecord the source title, date or period, one geographical mechanism and one limitation. The lesson notes and source evidence provide a complete written alternative if the external source is unavailable.",
+    "starter": "Two equal areas receive 200 W m⁻² of sunlight. One is snow-covered, one is dark water. Sketch which reflects more radiation and predict which absorbs more. Discuss whether this difference could cause a further change to the surfaces.",
+    "acquire": "Work in pairs. Read the notes and download the illustrative albedo dataset. Use absorbed radiation = incoming radiation × (1 − albedo). Snow: 0.70; melting ice: 0.40; open water: 0.10. Incoming radiation is 200 W m⁻² in each case. Calculate reflected and absorbed radiation for each surface, draw a bar chart and compare the extremes. Explain why constant sunlight is a simplifying assumption. Interpret the feedback diagram: annotate each arrow with the change and its physical cause.\n\n### Source evidence\n\n| Surface | Albedo | Incoming W/m² |\n| --- | --- | --- |\n| Snow | 0.70 | 200 |\n| Melting ice | 0.40 | 200 |\n| Open water | 0.10 | 200 |\n\nIllustrative classroom model, not an observed dataset.\n\n### Knowledge checks\n\n**Define albedo.**\n\n:::answer Reveal formative response\nThe fraction of incoming shortwave radiation reflected.\n:::\n\n**Why is snow generally cooler than dark water under equal sunlight?**\n\n:::answer Reveal formative response\nSnow reflects a larger proportion, all else equal.\n:::\n\n**What makes the loop amplifying?**\n\n:::answer Reveal formative response\nThe initial warming causes ice loss that increases absorption, reinforcing warming.\n:::\n\n**What is a forcing?**\n\n:::answer Reveal formative response\nA perturbation changing the net energy balance.\n:::\n\n**When is the ice–albedo pathway weakest?**\n\n:::answer Reveal formative response\nWhen incoming sunlight is small, including polar winter.\n:::\n\n**Why is the model not evidence of Arctic temperature change?**\n\n:::answer Reveal formative response\nIt holds incident energy fixed and is illustrative, excluding atmospheric/ocean effects.\n:::\n\n### Geographical skills checks — apply the evidence\n\n**Skill 1 — Calculate absorbed radiation for melting ice (albedo 0.40).**\n\n:::answer Check working / interpretation\n200 × 0.60 = 120 W/m²; reflected = 80 W/m².\n:::\n\n**Skill 2 — How would a comparison between December and June Arctic ice extent mislead?**\n\n:::answer Check reasoning\nSeasonal sunlight and freeze/melt cycles differ; compare the same date across years and identify the reference baseline.\n:::",
+    "apply": "Open the NSIDC Sea Ice Today resource and compare current Arctic extent with its reference climatology for the same date. Record date, units, values and one spatial observation. Open CIS-GIS and use an appropriate world basemap to locate the Arctic Ocean, Greenland and two surrounding land masses. Sketch or export a map identifying where changing snow/ice cover may alter albedo. If the external viewer is unavailable, use the illustrative data to explain the mechanism, and state that it is not observed Arctic change. Compare the ice–albedo feedback with volcanic aerosol cooling and methane release from thawing permafrost.\n\nSuccess criteria: accurate calculations with units; a complete causal loop; evidence clearly distinguished from modelled values; one reason the process varies spatially; one limitation of the evidence.\n\n**Support:** Use incoming × albedo for reflected energy and subtract from incoming to find absorption.\n\n**Core:** Calculate all three values, construct a labelled bar chart and a loop.\n\n**Challenge:** Evaluate seasonal sunlight and ocean transport; identify independent measurements.\n\n**No printing required:** the Complete classroom workbook below provides the same instructions, source tables and visual evidence as the A4 workbook, with response fields and text export. You can also work in your notebook.",
+    "plenary": "In three sentences, explain a positive feedback, identify one reason it varies geographically and name evidence that would help test it. Swap with a partner and check that the loop closes.",
+    "homework": "Draw the snow/water comparison with 200 W/m² input; write 150 words explaining why a feedback is not an initial forcing, using a labelled loop and one seasonal limitation.\n\nSubmit the specified map, diagram, table or written response with evidence and source attribution. Check the two geographical skills questions without notes and correct one error.",
+    "further": "### Optional extension\n\nTest an equal-light model for two different albedos, then explain why real Arctic clouds and ocean heat make the model incomplete.\n\nRead NASA's energy budget explanation, watch the NASA albedo animation and explore the NSIDC analysis archive. For each, identify one piece of evidence and one question the source does not answer. Use the same season when comparing sea-ice observations."
   },
   "questions": [
     {
@@ -43,9 +43,37 @@
       "marks": 2,
       "prompt": "Suggest one limitation of the simplified model in question 2 when applied to the real Arctic.",
       "level": "SL/HL"
+    },
+    {
+      "paper": "Paper 2",
+      "command": "Discuss",
+      "marks": 10,
+      "prompt": "Discuss the role of feedback mechanisms in amplifying global climate change.",
+      "level": "SL/HL"
     }
   ],
   "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/albedo-climate-feedbacks/assets/e8118846ab3be380796a19ea.pdf",
+      "section": "background",
+      "source": "CIS original learning resource",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/19ISxrYKJ_6-0f_9jDtvAJErPladu-OQVZUX40A7d9A8/edit?usp=drivesdk",
+      "section": "background",
+      "source": "CIS student notes, domain reader",
+      "licence": "CIS original",
+      "approved": true,
+      "afterBlock": 0
+    },
     {
       "id": "g-diagram",
       "title": "Ice–albedo feedback diagram",
@@ -55,7 +83,8 @@
       "source": "Original teaching diagram",
       "licence": "Original classroom material",
       "alt": "Warming leads to ice loss, lower albedo, higher absorption and further warming.",
-      "approved": true
+      "approved": true,
+      "displayWidth": 100
     },
     {
       "id": "g-csv",
@@ -92,10 +121,10 @@
     },
     {
       "id": "g-nasa",
-      "title": "Climate and Earth's Energy Budget",
+      "title": "Core reading — Climate and Earth's Energy Budget",
       "type": "reading",
       "url": "https://science.nasa.gov/earth/earth-observatory/climate-and-earths-energy-budget/",
-      "section": "further",
+      "section": "notes",
       "source": "NASA Earth Observatory",
       "licence": "Link to provider",
       "alt": "",
@@ -122,7 +151,70 @@
       "licence": "Link to provider",
       "alt": "",
       "approved": true
+    },
+    {
+      "id": "print-feedback",
+      "title": "Ice–albedo diagram — printable visual",
+      "type": "image",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/albedo-climate-feedbacks/feedback-print.png",
+      "section": "acquire",
+      "source": "CIS original learning resource",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution",
+      "alt": "Four-step ice-albedo amplifying feedback loop."
+    },
+    {
+      "id": "complete-workbook-pdf",
+      "title": "Complete classroom workbook · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/albedo-climate-feedbacks/assets/63715fd8fdfab83d62f3b260.pdf",
+      "section": "apply",
+      "source": "CIS original learning resource",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "complete-workbook-web",
+      "title": "Complete classroom workbook · write online",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/albedo-climate-feedbacks/workbook.html",
+      "section": "apply",
+      "source": "CIS original learning resource",
+      "approved": true,
+      "licence": "CIS original or publisher link with attribution"
+    },
+    {
+      "id": "classroom-presentation",
+      "title": "Classroom presentation · seven stages",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/albedo-climate-feedbacks/classroom.html",
+      "section": "background",
+      "source": "CIS original",
+      "licence": "CIS original",
+      "approved": true
     }
   ],
-  "approved": true
+  "approved": true,
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 17
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ]
 }

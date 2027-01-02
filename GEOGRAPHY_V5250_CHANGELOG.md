@@ -1,0 +1,3 @@
+# V5.25.0
+
+18 published Geography lessons, including the original supplementary albedo lesson, relabelled by IB syllabus strand. Stable lesson addresses, existing original resources, questions and notes retained. Added two geographical skills checks per lesson, assigned reading, specific homework, optional extension, A4 workbook and matching digital response page without login. Official strand mappings checked; CIS suffixes are local lesson numbering. Original pacing maintained; civil society/corporate climate responses and remaining Unit 5 strands are still to be taught. Video playback and formal accessibility evaluation not retested.

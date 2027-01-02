@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.25.0 — Geography syllabus strands and dual-format workbooks
+
+All 18 published Geography lessons reviewed and labelled, with specific reading, homework, optional extension, geographical skills checks and matched printable/digital classroom workbooks. [Climate hub](https://dcarroll-maker.github.io/CIS-Students/geography/climate-lessons/) · [HL hub](https://dcarroll-maker.github.io/CIS-Students/geography/hl-development/) · [Changelog](GEOGRAPHY_V5250_CHANGELOG.md).
+
 ## V5.24.0 — Geography shared climate continuation and HL development opportunities
 
 Eight independently planned lessons with 32 printable packs, 24 original visuals, evidence CSVs and seven-stage classroom presentations. [Climate lessons](https://dcarroll-maker.github.io/CIS-Students/geography/climate-lessons/) · [HL development lessons](https://dcarroll-maker.github.io/CIS-Students/geography/hl-development/) · [Changelog](GEOGRAPHY_V5240_CHANGELOG.md).
@@ -225,5 +229,3 @@ V5.17.2: release-versioned catalogue data and explicit existing Lake Erie visual
 
 ## V5.18.0 — SL Topic 5.1 Soil
 Five SL published lessons covering 5.1.1–5.1.14, with printable and editable resources, diagrams, provenance, source investigations, original examination practice and an interactive carbon stock model. [Release notes](ESS_SL_SOIL_V5180_CHANGELOG.md). [SL library](tools/lessons/?subject=ess&level=SL&q=soil).
-
-
