@@ -1,0 +1,156 @@
+{
+  "schema": 1,
+  "id": "geo-climate-01-energy-balance",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "01 — The atmosphere and global energy balance",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance",
+  "sections": {
+    "background": "**Learning objective:** Explain the natural energy budget using an annotated radiation diagram.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** Why is the Earth warm enough to support life, and why is its temperature changing?\n\n**Geographical concepts:** Process; scale\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.1 tasks 1, 4–5\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Insolation | incoming solar radiation |\n| Shortwave | predominantly solar electromagnetic radiation |\n| Longwave | infrared energy emitted by Earth and atmosphere |\n| Energy balance | incoming minus outgoing energy |\n| Albedo | fraction of incoming radiation reflected |",
+    "starter": "## Engage — retrieve and predict\n\nIn pairs, quiz the definitions. Predict what happens if incoming radiation exceeds outgoing radiation.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nRead the CERES diagram. Identify the system boundary, then calculate the approximate proportion reflected. Explain what happens to energy absorbed within the boundary.\n\n### Source evidence\n\nNASA CERES global mean energy budget: rounded flows at the top of the atmosphere. The balance is close, not exact in the current warming climate.\n\n| Flow | W/m² |\n| --- | --- |\n| Incoming solar | 340 |\n| Reflected solar | 100 |\n| Outgoing thermal infrared | 240 |\n\n**Source:** NASA CERES energy budget diagram: https://ceres.larc.nasa.gov/images/Earth_Energy_Budget_Diagram_Litho_Handout.pdf\n\n## Explain — geographical understanding\n\n### Incoming and outgoing energy\n\nSolar energy enters mainly as shortwave radiation. Clouds, aerosols and surfaces reflect some; atmosphere and ground absorb the rest. The warmed surface emits infrared radiation. Energy also moves internally through sensible heat and latent heat. These internal flows must not be added as extra energy entering the system.\n\n### Natural greenhouse effect\n\nGreenhouse gases absorb and emit infrared radiation in all directions. The atmosphere and surface exchange energy; some infrared escapes to space. It is not a permanent trapping of heat. When incoming energy exceeds outgoing energy, the Earth system gains energy.\n\n**Common misconception:** Greenhouse gases do not reflect all infrared radiation back to Earth; they absorb and re-emit it.\n\n\n\n**What fraction of 340 is reflected?**\n\n:::answer Reveal formative response\n100/340 ≈ 29%.\n:::\n\n\n**What kind of radiation is emitted by Earth?**\n\n:::answer Reveal formative response\nThermal infrared (longwave).\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nHand-draw the energy budget with three arrows, units and a title. Annotate reflection, absorption, emission and internal transfer; label the top-of-atmosphere boundary.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Explain why rounded numbers cannot quantify the small present-day imbalance; identify a measurement that would help.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nSketch the budget from memory and identify one cause of a positive imbalance.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nExplain why rounded numbers cannot quantify the small present-day imbalance; identify a measurement that would help.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Describe",
+      "marks": 2,
+      "prompt": "Describe the difference between incoming shortwave and outgoing longwave radiation."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two processes that affect the amount of solar radiation absorbed by Earth."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-01-energy-balance/assets/2df5eb3dc750c0c9ba770a52.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-01-energy-balance/assets/64c5c55f148131a7d5cb5112.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1_3S6RMCKH2icj6zBhIxn6wzotBsAxLu7SSJFM200vk8",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "NASA CERES: monitoring Earth’s energy budget",
+      "type": "video",
+      "url": "https://gpm.nasa.gov/education/videos/real-world-monitoring-earths-energy-budget-ceres",
+      "section": "starter",
+      "source": "NASA Precipitation Education (official NASA resource)",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-01-energy-balance/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Sun → shortwave; Earth system → reflected shortwave; Earth system → outgoing infrared",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "NASA CERES energy budget diagram",
+      "type": "reading",
+      "url": "https://ceres.larc.nasa.gov/images/Earth_Energy_Budget_Diagram_Litho_Handout.pdf",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    },
+    {
+      "id": "budget-chart-png",
+      "title": "Global mean energy flows",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-01-energy-balance/budget-chart.png",
+      "section": "acquire",
+      "source": "NASA CERES, rounded teaching values",
+      "licence": "CIS chart; publisher data credited",
+      "approved": true,
+      "alt": "Global mean energy flows: Incoming solar: 340 W/m², Reflected solar: 100 W/m², Outgoing infrared: 240 W/m²",
+      "displayWidth": 100
+    },
+    {
+      "id": "budget-chart-csv",
+      "title": "Download chart data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-01-energy-balance/budget-chart.csv",
+      "section": "acquire",
+      "source": "NASA CERES, rounded teaching values",
+      "licence": "CIS chart; publisher data credited",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

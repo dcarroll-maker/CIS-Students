@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "geo-climate-03-greenhouse-effect",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "03 — The natural and enhanced greenhouse effect",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: natural greenhouse effect, enhanced greenhouse effect",
+  "sections": {
+    "background": "**Learning objective:** Distinguish the natural greenhouse effect from anthropogenic enhancement and explain radiative forcing.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** How can changing a small atmospheric constituent affect global temperature?\n\n**Geographical concepts:** Process; power\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.1 tasks 1, 3, 6\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Greenhouse gas | gas that absorbs/emits infrared radiation |\n| Radiative forcing | change in Earth’s energy balance due to a driver |\n| Carbon dioxide | long-lived greenhouse gas |\n| Methane | greenhouse gas with shorter lifetime than CO₂ |\n| Aerosol | suspended particle or droplet |",
+    "starter": "## Engage — retrieve and predict\n\nPartner definitions: natural or enhanced? Classify each example and justify.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nCompare natural and enhanced greenhouse diagrams. Use the IPCC source to identify warming and cooling influences; explain why net human influence is warming.\n\n### Source evidence\n\nInterpret the sign of climate forcing. Qualitative synthesis based on IPCC AR6, not a measured per-gas table.\n\n| Driver | Typical direction of forcing |\n| --- | --- |\n| Increased CO₂ | Warming |\n| Increased methane | Warming |\n| Reflecting sulfate aerosols | Cooling |\n| Absorbing black carbon | Warming |\n\n**Source:** IPCC AR6 WG1 chapter 2: https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/\n\n## Explain — geographical understanding\n\n### Natural versus enhanced\n\nWater vapour, CO₂, methane and other gases absorb and emit infrared radiation. The natural effect raises surface temperature; extra greenhouse gas from human activity alters outgoing energy and leads to warming until energy loss increases. Water vapour responds to warming and is a major feedback.\n\n### Evidence and forcing\n\nIPCC reports drivers in W/m². Positive forcing tends to warm and negative forcing tends to cool. Concentration, radiative efficiency and atmospheric lifetime all matter; do not compare gases by concentration alone. Aerosols can cool or warm depending on composition and interactions with clouds.\n\n**Common misconception:** The greenhouse effect is not the same mechanism as a glass greenhouse; it is radiative absorption and emission.\n\n\n\n**Is CO₂ only human-produced?**\n\n:::answer Reveal formative response\nNo; natural sources exist and extra human emissions upset the balance.\n:::\n\n\n**Is negative forcing the same as negative feedback?**\n\n:::answer Reveal formative response\nNo; a forcing initiates an energy perturbation, a feedback responds.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nWrite an essay opening distinguishing shortwave, longwave and greenhouse gases. Sketch a natural and enhanced model side by side, then write a four-mark explanation from memory.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Distinguish a forcing from a feedback and explain why water vapour and anthropogenic CO₂ play different roles.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nExplain enhancement in three linked steps without using the phrase heat is trapped.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nDistinguish a forcing from a feedback and explain why water vapour and anthropogenic CO₂ play different roles.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Distinguish",
+      "marks": 2,
+      "prompt": "Distinguish natural from enhanced greenhouse effect."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how additional atmospheric CO₂ can lead to higher global mean surface temperatures."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-03-greenhouse-effect/assets/589ec322c22359d22e98a996.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-03-greenhouse-effect/assets/200146e4eb855e22777c070e.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1nPwHY-Qvfnt1jG5Gkw2nGA1134kHnqzm3wmkLjxhmcA",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "NASA Space Place: What Is the Greenhouse Effect?",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=SN5-DnOHQmE",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-03-greenhouse-effect/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Solar shortwave → surface; Surface emits infrared; GHG absorption and emission → altered outgoing energy",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "IPCC AR6 WG1 chapter 2",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

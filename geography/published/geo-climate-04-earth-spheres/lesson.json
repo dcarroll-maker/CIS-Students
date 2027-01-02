@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "geo-climate-04-earth-spheres",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "04 — Earth’s spheres as an interconnected system",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes and consequences: climate system components (foundation)",
+  "sections": {
+    "background": "**Learning objective:** Construct an annotated geographical systems diagram showing interactions between Earth’s spheres.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** How can a change in one sphere create consequences in another?\n\n**Geographical concepts:** Process; place\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.2a poster task; 2.3 introduction\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Atmosphere | envelope of gases |\n| Hydrosphere | liquid water system |\n| Cryosphere | frozen water, snow and permafrost |\n| Geosphere | solid Earth |\n| Biosphere | living organisms and ecosystems |",
+    "starter": "## Engage — retrieve and predict\n\nList five spheres without looking, then place an example in each.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nWatch the Earth system overview. Assigned groups summarise one sphere, identify two links with other spheres and check with a neighbouring group.\n\n### Source evidence\n\nArctic coast example: a warming atmosphere can promote ice melt, changing ocean surface reflectivity, freshwater input and habitats. These links vary by location and season.\n\n| Sphere | Example | Transfer |\n| --- | --- | --- |\n| Atmosphere | Air | Heat |\n| Hydrosphere | Ocean | Water/heat |\n| Cryosphere | Sea ice | Meltwater |\n| Geosphere | Permafrost soil | Carbon |\n| Biosphere | Vegetation | Water/carbon |\n\n**Source:** IPCC physical climate system: https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/\n\n## Explain — geographical understanding\n\n### The spheres\n\nClimate emerges from interacting components, not the atmosphere in isolation. Transfers of energy, water and carbon connect the spheres. The lithosphere is the rigid outer part of the geosphere.\n\n### Cross-sphere processes\n\nEvaporation links hydrosphere and atmosphere; precipitation transfers water back; glacial melt affects water storage and rivers; vegetation exchanges water and carbon with air; weathering links water and rock. The direction, rate and scale of transfers matter.\n\n**Common misconception:** Spheres are analytical categories with overlapping boundaries; water in living organisms is not excluded from water cycling.\n\n\n\n**Which sphere includes frozen ground?**\n\n:::answer Reveal formative response\nCryosphere (and interactions with geosphere).\n:::\n\n\n**Which transfer links sea to air?**\n\n:::answer Reveal formative response\nEvaporation.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nRecreate the colleague’s poster task: central illustrated sphere, full figure title (what, where, when if relevant), annotations defining/describing it, two labelled cross-sphere arrows. Gallery walk: add one feedback comment.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Develop a causal chain from an Arctic process to people or ecosystems and distinguish hypothesis from evidence.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nDraw two spheres and label a transfer in each direction.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nDevelop a causal chain from an Arctic process to people or ecosystems and distinguish hypothesis from evidence.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Outline",
+      "marks": 2,
+      "prompt": "Outline one interaction between atmosphere and hydrosphere."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how a change in the cryosphere can affect two other spheres."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-04-earth-spheres/assets/ceee6cfb0d63c643f12453e9.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-04-earth-spheres/assets/db2425f31933f349338622e8.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1xyxblMa2tanF1M-ox_Nc2PvFPCiuyeJKrb25dO9c52I",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "NASA: Earth, A System of Systems",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=7EUDYEFuB_k",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-04-earth-spheres/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Atmosphere ↔ hydrosphere; Cryosphere ↔ geosphere; Biosphere ↔ all spheres",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "IPCC physical climate system",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

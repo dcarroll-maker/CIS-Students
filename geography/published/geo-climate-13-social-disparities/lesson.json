@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "geo-climate-13-social-disparities",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "13 — Social disparities: age, gender and education",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities in exposure and social differences",
+  "sections": {
+    "background": "**Learning objective:** Explain how social differences and intersecting inequalities influence climate vulnerability.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** Why are people living in the same neighbourhood not equally vulnerable?\n\n**Geographical concepts:** Place; power; possibilities\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.4 age, gender, education learning activities\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Sensitivity | degree of impact from hazard |\n| Intersectionality | overlapping social disadvantages |\n| Risk communication | sharing useful hazard information |\n| Coping capacity | available resources to manage adverse events |\n| Equity | fairness in access and outcomes |",
+    "starter": "## Engage — retrieve and predict\n\nTwo neighbours face equal heat exposure. List two differences in sensitivity or capacity. Avoid stereotypes.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nRead WHO/UNICEF and use the case examples. In groups compare age, gender and education; identify mechanisms and counterexamples.\n\n### Source evidence\n\nWHO reports heat-related mortality among people over 65 increased approximately 85% between 2000–04 and 2017–21. This is a global estimate, not the risk increase for each person. The colleague’s Haiyan and European heatwave examples can illustrate evacuation and social support.\n\n| Group or factor | Possible constraint | Possible response |\n| --- | --- | --- |\n| Older people | Reduced mobility/isolation | Accessible transport, check-ins |\n| Children | Dependence on caregivers | School preparedness |\n| Gender inequality | Unequal resources or voice | Inclusive planning |\n| Education access | Warnings less accessible | Multilingual clear alerts |\n\n**Source:** WHO Heat and health: https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health\n\n## Explain — geographical understanding\n\n### Age and health\n\nOlder people may face frailty, isolation and reduced mobility; children may depend on caregivers, face heat and disease risks and lose education during disruptions. These are tendencies, not identities that determine outcomes.\n\n### Gender and education\n\nUnequal income, care responsibilities, political representation and access to resources can constrain response; effects vary by place and intersect with other identities. Education can improve risk understanding, access to warnings, employment and response capacity, but is no guarantee of safety.\n\n**Common misconception:** Gender, age or education do not determine individual outcomes; relationships depend on context and access.\n\n\n\n**How can education reduce risk?**\n\n:::answer Reveal formative response\nImproved comprehension and access to warnings/resources.\n:::\n\n\n**Why might older adults be sensitive?**\n\n:::answer Reveal formative response\nHealth, mobility and social isolation can increase impacts.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nCreate an inclusive evacuation/heat response plan as a paper stakeholder activity. Use the group matrix, justify two actions and write a four-mark explanation of unequal impacts.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Evaluate why overlapping disadvantage is more explanatory than any one demographic category; discuss data disaggregation and ethics.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nChoose a group and propose one action addressing a specific vulnerability mechanism.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nEvaluate why overlapping disadvantage is more explanatory than any one demographic category; discuss data disaggregation and ethics.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two factors that may make some older people more vulnerable to extreme heat."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Suggest",
+      "marks": 4,
+      "prompt": "Suggest how education and gender equity may reduce climate vulnerability."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-13-social-disparities/assets/04c28cfd416d4c1ea644f23a.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-13-social-disparities/assets/8c3c85aa4a310b8e29d31b5e.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1zwShOSlNFNFejz3ks9VKv3GP3DLRUkQUSttwwy2spuM",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "UNICEF: How climate change is changing children",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=EZuMp9bi-G8",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-13-social-disparities/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Social conditions → sensitivity; Access and voice → adaptive capacity; Targeted action → reduced risk",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "WHO Heat and health",
+      "type": "reading",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/climate-change-heat-and-health",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

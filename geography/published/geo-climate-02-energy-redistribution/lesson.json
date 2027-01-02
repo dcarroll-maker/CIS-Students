@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "geo-climate-02-energy-redistribution",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "02 — Global energy redistribution and climate controls",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance",
+  "sections": {
+    "background": "**Learning objective:** Explain spatial differences in heating and how energy is redistributed.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** Why are temperatures not simply a function of latitude?\n\n**Geographical concepts:** Place; process; scale\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.1 tasks 2–3\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Insolation | solar energy received |\n| Convection | transfer by movement of fluid |\n| Advection | horizontal transport by air or water |\n| Latitude | angular distance from equator |\n| Heat capacity | energy needed to raise temperature |",
+    "starter": "## Engage — retrieve and predict\n\nExplain why Hong Kong and locations farther north have different average solar heating. Identify a reason actual climates may differ from this prediction.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nGroup jigsaw: atmosphere structure, insolation, heat budget, albedo, aspect, atmospheric circulation, ocean circulation, land–sea interaction and altitude. Each group develops three brief slides including a labelled diagram; teach peers.\n\n### Source evidence\n\nIdealised comparison of sunlight striking an identical beam on a surface; these are teaching-model areas, not measurements.\n\n| Solar angle | Relative area illuminated |\n| --- | --- |\n| 90° | 1.00 |\n| 60° | 1.15 |\n| 30° | 2.00 |\n| 15° | 3.86 |\n\n**Source:** NASA CERES energy budget: https://ceres.larc.nasa.gov/images/Earth_Energy_Budget_Diagram_Litho_Handout.pdf\n\n## Explain — geographical understanding\n\n### Unequal heating\n\nLow latitudes receive solar energy at a higher average angle than high latitudes. At higher latitudes sunlight spreads over a larger surface and traverses more atmosphere; seasonal day length alters the pattern.\n\n### Redistribution and controls\n\nAtmospheric and ocean circulation transport energy poleward. Land and sea warm at different rates; altitude, slope aspect, currents and cloud cover alter local temperature. Coriolis effects and pressure gradients influence circulation. Regional climate is a combined outcome rather than a single latitude effect.\n\n**Common misconception:** Heat redistribution does not create energy; it moves it within the climate system.\n\n\n\n**What happens to beam area as angle decreases?**\n\n:::answer Reveal formative response\nIt increases; energy per unit surface declines.\n:::\n\n\n**How does wind redistribute heat?**\n\n:::answer Reveal formative response\nAir transports sensible and latent energy.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nOn paper draw a world schematic with equator, 30°, 60° and poles; add heat transport arrows and annotate two climate controls. Use the model table to explain the angle effect.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Compare two coastal/inland places at similar latitude using verified climate normals; explain the limitation of a latitude-only model.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nName two climate controls and write a causal chain for each.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nCompare two coastal/inland places at similar latitude using verified climate normals; explain the limitation of a latitude-only model.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain why solar energy receipt varies with latitude."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Suggest",
+      "marks": 4,
+      "prompt": "Suggest two reasons places at the same latitude may have different temperatures."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-02-energy-redistribution/assets/d6a74d487842ee3bacd4955d.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-02-energy-redistribution/assets/3c6bd8fa285469af98629a4e.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1O3uFsOpP4-TFx0ai-mVUv-U-74GodtPJ6if75BACXXw",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "Ocean currents and climate: Flow",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=HgoANl_97kM",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-02-energy-redistribution/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Equator: energy surplus; Air and ocean heat transport; High latitudes: energy deficit",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "NASA CERES energy budget",
+      "type": "reading",
+      "url": "https://ceres.larc.nasa.gov/images/Earth_Energy_Budget_Diagram_Litho_Handout.pdf",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

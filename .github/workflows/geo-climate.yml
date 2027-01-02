@@ -1,0 +1,33 @@
+name: Geography climate lesson checks
+on:
+  push:
+    paths:
+      - 'geography/published/geo-climate-**/index.html'
+      - 'tools/lessons/geo-climate-layout.*'
+      - 'tests/geo-climate-browser.cjs'
+      - '.github/workflows/geo-climate.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  layout:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --prefix "$RUNNER_TEMP/cis-layout" --no-save --ignore-scripts playwright@1.51.1
+      - run: |
+          export CIS_CHROME="$(command -v google-chrome || command -v chromium || true)"
+          if [ -z "$CIS_CHROME" ]; then "$RUNNER_TEMP/cis-layout/node_modules/.bin/playwright" install chromium; fi
+          node tests/geo-climate-browser.cjs
+        env:
+          NODE_PATH: ${{ runner.temp }}/cis-layout/node_modules
+          CIS_LAYOUT_ARTIFACTS: ${{ runner.temp }}/cis-layout-artifacts
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: geo-climate-layout-evidence
+          path: ${{ runner.temp }}/cis-layout-artifacts

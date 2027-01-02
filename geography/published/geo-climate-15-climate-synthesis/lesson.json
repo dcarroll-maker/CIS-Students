@@ -1,0 +1,181 @@
+{
+  "schema": 1,
+  "id": "geo-climate-15-climate-synthesis",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "15 — Climate processes and vulnerability: synoptic exam practice",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes and disparities in exposure: consolidation of supplied strands",
+  "sections": {
+    "background": "**Learning objective:** Synthesise climate mechanisms and disparities using source evidence and original Paper 2 writing practice.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** How do physical climate processes combine with human inequalities to create risk?\n\n**Geographical concepts:** Place; process; power; possibilities\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.1–2.4 shared mind map, revision questions and DP Revision Overview\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Forcing | external driver of energy balance |\n| Feedback | response modifying change |\n| Exposure | people/assets in hazard area |\n| Vulnerability | susceptibility and limited coping |\n| Resilience | capacity to cope and adapt |",
+    "starter": "## Engage — retrieve and predict\n\nClosed-book retrieval: draw a feedback loop, define vulnerability and give an emissions metric. Swap and improve.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nUse evidence stations: CERES, NOAA Arctic, OWID emissions, USGS Pinatubo and IPCC vulnerability. Record one evidence point, place, process and limitation per station.\n\n### Source evidence\n\nCompare NASA energy budget and IPCC risk evidence. Use the figures as dated evidence, not as individual predictions.\n\n| Evidence | Value |\n| --- | --- |\n| Incoming solar global mean | ~340 W/m² |\n| Reflected solar | ~100 W/m² |\n| People in highly vulnerable contexts (IPCC 2022) | 3.3–3.6 billion |\n| Mortality ratio, high vs very low vulnerability regions 2010–2020 | 15× |\n\n**Source:** IPCC and NASA synthesis: https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/\n\n## Explain — geographical understanding\n\n### Synoptic connections\n\nSolar radiation, greenhouse forcing and feedbacks affect climate hazards. Place, exposure and social inequality shape risk. Emissions sources show geographical inequalities in responsibility; vulnerability shows unequal consequences. Distinguish observed patterns, processes and uncertainty.\n\n### Exam reasoning\n\nDescribe patterns using PEA: pattern, evidence, anomaly. Explain with linked causes and effects. Extended argument should establish claim, evidence and reasoning, compare places or perspectives, consider limitations and conclude. Match depth to marks and command.\n\n**Common misconception:** Physical hazards and social vulnerability cannot be treated as independent in every case; interactions and changing capacity matter.\n\n\n\n**What is a strong PEA description?**\n\n:::answer Reveal formative response\nPattern with specific evidence and another point/anomaly.\n:::\n\n\n**What makes a strong explanation?**\n\n:::answer Reveal formative response\nA causal sequence that links evidence to outcomes.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nCreate a handwritten mind map of the atmospheric systems and risk strands. Plan one CER paragraph and a counterpoint, then complete the assessment independently. Use a peer checklist after writing.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Develop an argument comparing responsibility for emissions and vulnerability to climate risk with a nuanced judgement.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nIdentify one strength and one revision target from your written response.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nDevelop an argument comparing responsibility for emissions and vulnerability to climate risk with a nuanced judgement.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Calculate",
+      "marks": 1,
+      "prompt": "Estimate percentage of incoming solar radiation reflected using the data table."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain one climate feedback and one factor influencing vulnerability to a climate hazard."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Discuss",
+      "marks": 10,
+      "prompt": "Discuss the relative importance of physical location and social differences in shaping vulnerability to climate change."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-15-climate-synthesis/assets/280f2b4b40a04b21da44ac64.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-15-climate-synthesis/assets/599446a83315ea8ff6a18c48.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1Ksqd6SGU2VPHyx9knODhpnuJkLwiWoNcuKaetueS8t0",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "IPCC Climate Change 2022 impacts and vulnerability (selected excerpt)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=SDRxfuEvqGg",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-15-climate-synthesis/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Climate forcing → hazard; Place and social inequality → risk; Power and possibilities → response",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "IPCC and NASA synthesis",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    },
+    {
+      "id": "extra-0",
+      "title": "NASA CERES energy budget",
+      "type": "reading",
+      "url": "https://ceres.larc.nasa.gov/images/Earth_Energy_Budget_Diagram_Litho_Handout.pdf",
+      "section": "further",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "extra-1",
+      "title": "NOAA Arctic amplification",
+      "type": "reading",
+      "url": "https://arctic.noaa.gov/essays/why-is-the-arctic-so-sensitive-to-climate-change-and-why-do-we-care/",
+      "section": "further",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "extra-2",
+      "title": "USGS volcanic climate effects",
+      "type": "reading",
+      "url": "https://www.usgs.gov/programs/vhp/volcanoes-can-affect-climate",
+      "section": "further",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "extra-3",
+      "title": "OWID emissions",
+      "type": "reading",
+      "url": "https://ourworldindata.org/grapher/co2",
+      "section": "further",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

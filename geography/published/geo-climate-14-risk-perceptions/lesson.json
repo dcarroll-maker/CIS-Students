@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "geo-climate-14-risk-perceptions",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "14 — Climate risk perception and response",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: variations in risk perception",
+  "sections": {
+    "background": "**Learning objective:** Explain differences in climate risk perception and evaluate their implications for response.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** Why do people exposed to similar climate evidence respond differently?\n\n**Geographical concepts:** Power; place; possibilities\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.4 risk perception task and Kates framework\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Risk perception | judgement of likelihood and seriousness of harm |\n| Experience | prior encounters affecting judgement |\n| Trust | confidence in information/institutions |\n| Threshold of awareness | level at which a threat becomes salient |\n| Collective action | coordinated response |",
+    "starter": "## Engage — retrieve and predict\n\nWrite privately: which climate hazard concerns you locally and why? Sharing is optional.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nRead the fictional vignettes and compare factors shaping perception. Discuss Kates-style sequence from awareness to appraisal to action; distinguish inability to act from low awareness.\n\n### Source evidence\n\nIllustrative interview vignettes, not actual survey responses: use them to explore mechanisms without drawing population-wide conclusions.\n\n| Persona (fictional) | Context | Possible response |\n| --- | --- | --- |\n| Local shop worker | Recent flooding, limited savings | Concerned; cannot relocate |\n| Resident on high floor | No recent flood damage | Lower personal concern |\n| Caregiver | Vulnerable family member | Prioritises warnings |\n| Local official | Competing budget needs | Weighs projects |\n\n**Source:** IPCC vulnerability and adaptation: https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/\n\n## Explain — geographical understanding\n\n### Perception versus risk\n\nRisk assessments use evidence about hazards, exposure and vulnerability. Perception depends on direct experience, values, trust, social networks, media and economic priorities. Risk can be underestimated or overestimated; neither income nor political identity is a deterministic predictor.\n\n### Responses\n\nPerception interacts with actual capacity and available options. High concern does not automatically produce action if resources or agency are limited. Governments and communities can support meaningful action through accessible warnings, trusted messengers and affordable adaptation.\n\n**Common misconception:** Perception does not directly measure actual risk; awareness alone is insufficient for behaviour change.\n\n\n\n**Why might concern not lead to action?**\n\n:::answer Reveal formative response\nFinancial, practical or institutional constraints.\n:::\n\n\n**How might experience change perception?**\n\n:::answer Reveal formative response\nRecent hazard can increase salience, but responses differ.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nRole-play a council deciding how to communicate flood/heat risks. Design a paper warning/message for two audiences; write a paragraph explaining differences in risk perception and limitations of ideological generalisations.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Design an anonymous survey that separates perceived risk, actual exposure, trust and capacity. Discuss sampling bias and informed consent.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nCompare perception and capacity using a fictional example.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nDesign an anonymous survey that separates perceived risk, actual exposure, trust and capacity. Discuss sampling bias and informed consent.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Define",
+      "marks": 2,
+      "prompt": "Define risk perception in the context of climate change."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 6,
+      "prompt": "Explain three factors that may cause differences in climate risk perception."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-14-risk-perceptions/assets/7cce9c57525b0b8ba92bac37.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-14-risk-perceptions/assets/12097960e0ad2fa1daebd3b1.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1nKqT6Babt84MGGGICByH2gh_aONBlovPZBAcXzxaKR4",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "Science literacy and climate change risk perception: Dan Kahan (optional excerpt)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=LZah9G-7vxw",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-14-risk-perceptions/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Experience / information / values; Perceived risk → appraisal; Capacity mediates response",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "IPCC vulnerability and adaptation",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

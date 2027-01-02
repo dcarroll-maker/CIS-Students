@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "geo-climate-07-methane-permafrost",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "07 — Methane and permafrost feedback",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: methane release and feedback loops",
+  "sections": {
+    "background": "**Learning objective:** Explain methane sources and the causal mechanism linking permafrost thaw and warming.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** Why do methane and CO₂ require different but complementary responses?\n\n**Geographical concepts:** Process; power; place\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.3 strand 2: methane tasks\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Methane | CH₄ greenhouse gas |\n| Permafrost | ground at or below 0°C for at least two consecutive years |\n| Anaerobic decomposition | microbial breakdown without oxygen |\n| Lifetime | characteristic residence time |\n| Carbon sink | net carbon uptake |",
+    "starter": "## Engage — retrieve and predict\n\nList one natural and two human methane sources; distinguish methane from CO₂.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nRead the source pathways and video. Compare implications of cutting methane and CO₂; use the relevant shared reading in class if available, noting evidence and timescale.\n\n### Source evidence\n\nCompare source pathways, not unverified numerical estimates. IPCC AR6 identifies permafrost carbon feedback as a climate risk.\n\n| Source | Process | Origin |\n| --- | --- | --- |\n| Wetland | Anaerobic decay | Natural |\n| Cattle | Enteric fermentation | Human-associated |\n| Oil/gas | Leakage | Human-associated |\n| Thawing permafrost | Microbial decay | Climate feedback |\n\n**Source:** IPCC AR6 climate system: https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/\n\n## Explain — geographical understanding\n\n### Methane sources\n\nWetlands emit methane naturally. Human sources include fossil fuel extraction, livestock, rice cultivation and waste. Methane is radiatively effective and shorter-lived than CO₂; both contribute to warming. Cutting methane can slow near-term warming but cannot substitute for reducing long-lived CO₂.\n\n### Thaw feedback\n\nWarming thaws frozen soils and makes organic material available to microbes. Depending on conditions, decomposition produces CO₂ and methane; wetlands and waterlogged soils favour methane. Added greenhouse gases can amplify warming. This is a gradual and heterogeneous feedback, not a guaranteed sudden global methane burst.\n\n**Common misconception:** Thawing permafrost emits both CO₂ and methane; not all frozen carbon becomes methane.\n\n\n\n**Why does waterlogging favour methane?**\n\n:::answer Reveal formative response\nLow oxygen supports methane-producing microbes.\n:::\n\n\n**Why reduce CO₂ as well?**\n\n:::answer Reveal formative response\nLong-lived CO₂ accumulates and affects long-term warming.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nHand-draw the permafrost loop, then annotate oxygen availability and both gas products. Write a paragraph linking a livestock/fossil fuel source to human action.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Critically evaluate claims of abrupt ocean methane release; distinguish established feedback from speculative large sudden release.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nWrite one reason cutting methane today cannot replace CO₂ mitigation.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nCritically evaluate claims of abrupt ocean methane release; distinguish established feedback from speculative large sudden release.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Outline",
+      "marks": 2,
+      "prompt": "Outline one human source of methane."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how permafrost thaw can amplify climate warming."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-07-methane-permafrost/assets/509c2746b8181d8b3714a2fb.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-07-methane-permafrost/assets/18dc9f470987180df0eb542f.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1ZsScnFfQqiubX1GKN3hIVsYGdK6iZ1ysn_Um8jcl4yI",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "What’s the deal with methane?",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=O3aHhhE0E54",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-07-methane-permafrost/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Warming → thaw; Microbial decomposition → CO₂ and CH₄; Additional warming ↺",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "IPCC AR6 climate system",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-2/",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

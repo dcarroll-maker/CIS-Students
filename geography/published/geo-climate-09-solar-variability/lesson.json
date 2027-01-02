@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "geo-climate-09-solar-variability",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "09 — Solar radiation variations and sunspots",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: solar radiation variations",
+  "sections": {
+    "background": "**Learning objective:** Interpret solar and temperature trends and evaluate solar variability as a cause of modern warming.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** Can changes in the Sun explain recent climate warming?\n\n**Geographical concepts:** Process; scale\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.3 strand 3: solar graphs and Maunder Minimum\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Solar irradiance | incoming solar power per unit area |\n| Sunspot | cooler, magnetically active region of solar surface |\n| Solar cycle | approximately 11-year variation in activity |\n| Maunder Minimum | historical interval of markedly low sunspot counts |\n| Correlation | statistical association |",
+    "starter": "## Engage — retrieve and predict\n\nPredict whether identical rising temperature and sunspot trends would establish causation; explain.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nInspect NASA graph and annotate 1960–2020: pattern, quantified evidence read from axes, and anomaly/another point. Compare temperature and solar series; identify uncertainty.\n\n### Source evidence\n\nUse NASA’s observed series (solar energy received and temperature since 1880). Table summarises trend directions from the publisher, not annual values.\n\n| Variable | Pattern since mid-20th century |\n| --- | --- |\n| Solar energy | Cyclic variation; no sustained rise |\n| Global surface temperature | Overall rise with variation |\n\n**Source:** NASA solar attribution: https://science.nasa.gov/climate-change/faq/is-the-sun-causing-global-warming/\n\n## Explain — geographical understanding\n\n### Solar variability\n\nSunspots indicate magnetic activity. Despite being locally cooler, more active periods can have greater total irradiance due to bright features. The Sun varies naturally, including an approximate 11-year cycle.\n\n### Evidence and attribution\n\nNASA shows no sustained rise in incoming solar energy since the mid-20th century while average temperature rose. Natural drivers matter, but solar changes do not explain the recent long-term trend. The historical Maunder Minimum illustrates past variability; regional winter circulation and volcanic forcing complicate simple causal explanations.\n\n**Common misconception:** Sunspots are not a direct measure of terrestrial temperature; cycles do not establish attribution.\n\n\n\n**Approximate solar cycle duration?**\n\n:::answer Reveal formative response\n11 years.\n:::\n\n\n**Has incoming solar energy risen persistently since the 1950s?**\n\n:::answer Reveal formative response\nNo, according to NASA.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nHandwrite a PEA description of the graph; sketch two labelled trend curves and write a causal explanation explaining why modern warming cannot be attributed primarily to the Sun.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Research Maunder Minimum and atmospheric blocking using the shared reading, separating regional weather and global climate evidence.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nWrite one sentence of evidence and one limitation of correlation.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nResearch Maunder Minimum and atmospheric blocking using the shared reading, separating regional weather and global climate evidence.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Describe",
+      "marks": 3,
+      "prompt": "Describe the solar and global temperature trends in the NASA source."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain why modern global warming cannot be explained solely by sunspot activity."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-09-solar-variability/assets/1d7b1ef1e6ce04b2f9b117de.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-09-solar-variability/assets/e8a348f86ea29da5d6c49113.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1resk9Vz0OoV0swsTBG66FagJKXc4F3XGAMRtsyoOglc",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "NASA Video: The Solar Cycle",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=P2hN5M4g5bY",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-09-solar-variability/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Solar cycle ↔ periodic forcing; Temperature series → long-term rise; Compare trends, not isolated years",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "NASA solar attribution",
+      "type": "reading",
+      "url": "https://science.nasa.gov/climate-change/faq/is-the-sun-causing-global-warming/",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

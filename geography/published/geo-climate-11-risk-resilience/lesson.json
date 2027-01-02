@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "geo-climate-11-risk-resilience",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "11 — Climate risk, vulnerability and resilience",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities in exposure to risk and vulnerability",
+  "sections": {
+    "background": "**Learning objective:** Apply hazard, exposure, vulnerability and resilience to contrasting places.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** Why can the same climatic hazard produce very different outcomes?\n\n**Geographical concepts:** Place; process; possibilities\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.4 overview and definitions\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Hazard | potentially damaging physical event or trend |\n| Exposure | people/assets in harm’s way |\n| Sensitivity | degree affected |\n| Adaptive capacity | ability to adjust and cope |\n| Vulnerability | predisposition to adverse effects |\n| Risk | potential adverse consequences |",
+    "starter": "## Engage — retrieve and predict\n\nTwo places experience the same flood height. Predict why outcomes could differ.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nRead IPCC B.2 and distinguish the components of risk. In pairs annotate the two example households, explaining a causal pathway to different outcomes.\n\n### Source evidence\n\nIPCC AR6 WGII estimates 3.3–3.6 billion people live in highly vulnerable contexts. For a classroom scenario, compare two hypothetical households during a flood.\n\n| Hypothetical household | Exposure | Adaptive capacity |\n| --- | --- | --- |\n| A: low-lying informal housing | High | Limited savings, transport |\n| B: elevated reinforced home | Lower | Insurance, evacuation options |\n\n**Source:** IPCC AR6 WGII SPM B.2: https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/\n\n## Explain — geographical understanding\n\n### Risk framework\n\nClimate risk emerges from interacting hazards, exposure and vulnerability. Exposure differs from sensitivity and adaptive capacity. A hazard does not imply identical risk everywhere. Resilience includes capacity to cope, adapt and reorganise while retaining essential functions.\n\n### Shocks and stresses\n\nSudden storms or heatwaves interact with gradual sea-level rise, warming or economic stress. Vulnerability is dynamic, not a fixed ranking of nations. Improving warning, housing, infrastructure and social support can reduce risk even if hazard continues.\n\n**Common misconception:** Risk is not simply exposure; high exposure with strong adaptive capacity can have lower risk.\n\n\n\n**What is exposure?**\n\n:::answer Reveal formative response\nPresence of people/assets where harm can occur.\n:::\n\n\n**What is adaptive capacity?**\n\n:::answer Reveal formative response\nAbility to adjust and cope.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nSort scenario cards into hazard, exposure, sensitivity and adaptive capacity; write a risk chain and suggest two resilience measures. Draw a three-component risk diagram.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Explain why a single risk index may obscure inequalities within a city and how to disaggregate it.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nWrite hazard → exposed group → vulnerability → possible intervention.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nExplain why a single risk index may obscure inequalities within a city and how to disaggregate it.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Define",
+      "marks": 2,
+      "prompt": "Define climate vulnerability."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two reasons identical hazards produce different levels of risk."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-11-risk-resilience/assets/4176c2868e22157a9163da2b.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-11-risk-resilience/assets/0588433f581241ee86cb24b1.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/16WcaMfEecdQlQP-yrv67QGpRFudLVqv1BW3aX2tuByg",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "IPCC Climate Change 2022 impacts and vulnerability (selected excerpt)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=SDRxfuEvqGg",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-11-risk-resilience/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Hazard + exposure + vulnerability; Potential consequences; Adaptation changes risk",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "IPCC AR6 WGII SPM B.2",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

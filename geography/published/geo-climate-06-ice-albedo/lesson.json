@@ -1,0 +1,166 @@
+{
+  "schema": 1,
+  "id": "geo-climate-06-ice-albedo",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "06 — Terrestrial albedo and ice–albedo feedback",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: terrestrial albedo changes and feedback loops",
+  "sections": {
+    "background": "**Learning objective:** Explain how reflectivity changes climate and interpret seasonal albedo patterns.\n\n**Success criteria:** Accurately use the key terms; explain the relevant geographical mechanism using a labelled visual or evidence; complete the Paper 2 practice with appropriate depth.\n\n**Inquiry question:** Why does melting ice accelerate warming in the Arctic?\n\n**Geographical concepts:** Process; place\n\n**ATL:** Thinking (causal analysis and evaluation), communication (geographical evidence and argument), research (source literacy).\n\n**Shared sequence:** 2.3 strand 2: albedo tasks 1–3\n\n**Materials:** Printed activity pack, map/atlas where appropriate, writing materials. Device only for source investigation.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Albedo | fraction of incident solar radiation reflected |\n| Positive feedback | amplifies initial change |\n| Negative feedback | counteracts initial change |\n| Sea ice | frozen ocean water |\n| Arctic amplification | faster Arctic than global mean warming |",
+    "starter": "## Engage — retrieve and predict\n\nPredict which surface heats faster under equal illumination. Explain using the word reflect.\n\nWatch the linked publisher video or selected excerpt if accessible; record a point relevant to the inquiry question. Use the notes if unavailable.",
+    "acquire": "## Explore — geographical evidence\n\nInterpret the model: calculate extra absorbed energy when snow is replaced by dark water. Read NOAA and compare seasons: when is a reflectivity change most relevant?\n\n### Source evidence\n\nNOAA Arctic states fresh snow and snow-covered sea ice may reflect more than 80% of arriving sunlight. Compare with an explicitly illustrative dark-surface model.\n\n| Surface | Albedo used in model | Absorbed of 100 units |\n| --- | --- | --- |\n| Fresh snow | 0.80 | 20 |\n| Dark water (illustrative) | 0.10 | 90 |\n\n**Source:** NOAA Arctic amplification: https://arctic.noaa.gov/essays/why-is-the-arctic-so-sensitive-to-climate-change-and-why-do-we-care/\n\n## Explain — geographical understanding\n\n### Surface differences\n\nLight snow reflects much of incoming solar energy; darker ocean tends to absorb more. Albedo depends on snow condition, solar angle, cloud, surface and wavelength. Land-use change can also alter reflectivity.\n\n### Feedback and seasonality\n\nWarming melts snow and ice, lowering reflectivity and increasing absorbed solar energy when sunlight is available. That amplifies warming. Winter darkness limits this solar feedback; other processes contribute to Arctic amplification.\n\n**Common misconception:** Melting floating sea ice has little direct effect on sea level; land ice melt adds water to oceans.\n\n\n\n**Does lower albedo increase absorption?**\n\n:::answer Reveal formative response\nYes, with fixed incoming energy.\n:::\n\n\n**Is positive feedback beneficial by definition?**\n\n:::answer Reveal formative response\nNo; it amplifies change.\n:::\n",
+    "apply": "## Elaborate — non-screen activity\n\nDraw and annotate the full positive feedback loop on paper. Use 100 incoming units to show reflected and absorbed quantities; distinguish sea ice from land ice.\n\n**Support:** Use the vocabulary table and process model. Identify a relevant place, process and source fact before writing.\n\n**Core:** Complete the evidence investigation and handwritten task independently after discussion.\n\n**Challenge:** Explain why a simple equal-sunlight model cannot predict seasonal Arctic warming or isolate albedo from other feedbacks.\n\n### Geographical writing\n\nUse PEA for description (pattern, evidence, another point or anomaly). Use CER for explanation (claim, evidence, reasoning). For extended writing, compare, qualify and conclude. Apply these to the examination question below.",
+    "plenary": "## Evaluate — exit ticket\n\nDraw a four-arrow feedback loop and label the sign.\n\nCheck: did you use geographical terminology and evidence to explain a process or disparity?",
+    "homework": "Complete any unfinished Paper 2 practice independently. Your teacher will provide feedback. Self-check command term, precision, links and evidence; revise one paragraph.",
+    "further": "### Further learning\n\nExplain why a simple equal-sunlight model cannot predict seasonal Arctic warming or isolate albedo from other feedbacks.\n\nOptional: make a connection between the physical process, a contrasting place and a stakeholder decision."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 15
+    },
+    {
+      "key": "apply",
+      "minutes": 15
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Calculate",
+      "marks": 1,
+      "prompt": "Using the model calculate the increase in energy absorbed after snow is replaced by dark water."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain the ice–albedo positive feedback."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-06-ice-albedo/assets/b1783e8274b3bfdd53f79084.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-06-ice-albedo/assets/e075eaa85219061453480534.pdf",
+      "section": "background",
+      "source": "CIS original adapted material",
+      "licence": "Original student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1-5rUEitnDmKATNRdYCveutjHOzUr3wWNz7fzTMcNDxU",
+      "section": "background",
+      "source": "CIS original editable notes",
+      "licence": "CIS domain reader access; teacher edit master",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video",
+      "title": "Albedo effect on polar sea ice",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=d8ZeB8k9K_Y",
+      "section": "starter",
+      "source": "Publisher video or identified educational speaker",
+      "licence": "External video link; playback subject to availability",
+      "approved": true
+    },
+    {
+      "id": "process-model",
+      "title": "Geographical process model",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-06-ice-albedo/process.png",
+      "section": "acquire",
+      "source": "CIS original conceptual visual",
+      "licence": "Original student resource",
+      "approved": true,
+      "alt": "Warming → ice melt; Lower albedo → more absorption; More warming ↺",
+      "displayWidth": 100
+    },
+    {
+      "id": "source",
+      "title": "NOAA Arctic amplification",
+      "type": "reading",
+      "url": "https://arctic.noaa.gov/essays/why-is-the-arctic-so-sensitive-to-climate-change-and-why-do-we-care/",
+      "section": "acquire",
+      "source": "Publisher source",
+      "licence": "External publisher link",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Geography Paper 2 writing and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Writing Centre",
+      "licence": "Original student resource",
+      "approved": true
+    },
+    {
+      "id": "existing-albedo",
+      "title": "Additional albedo lesson",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/albedo-climate-feedbacks/",
+      "section": "further",
+      "source": "Existing CIS Geography lesson",
+      "licence": "Original student resource",
+      "approved": true
+    },
+    {
+      "id": "albedo-chart-png",
+      "title": "Absorption for equal incident energy",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-06-ice-albedo/albedo-chart.png",
+      "section": "acquire",
+      "source": "Illustrative model; snow reflectivity contextualised by NOAA Arctic",
+      "licence": "CIS chart; publisher data credited",
+      "approved": true,
+      "alt": "Absorption for equal incident energy: Fresh snow (model): 20 of 100 incoming units, Dark water (model): 90 of 100 incoming units",
+      "displayWidth": 100
+    },
+    {
+      "id": "albedo-chart-csv",
+      "title": "Download chart data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-06-ice-albedo/albedo-chart.csv",
+      "section": "acquire",
+      "source": "Illustrative model; snow reflectivity contextualised by NOAA Arctic",
+      "licence": "CIS chart; publisher data credited",
+      "approved": true
+    }
+  ],
+  "approved": true
+}
