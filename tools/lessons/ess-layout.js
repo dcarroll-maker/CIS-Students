@@ -1,5 +1,6 @@
 /* V5.20.0: student-only presentation enhancement, preserving rendered content and handlers. */
 (()=>{'use strict';
+ window.CISESSLayoutEnabled=true;
  const prior=CISLesson.render;
  CISLesson.render=(root,lesson,opts)=>{
   prior(root,lesson,opts);
