@@ -1,0 +1,3 @@
+# V5.23.0 — Geography climate pedagogical enhancement
+
+Nine original lesson URLs retained. Source-aligned disciplinary notes, structured paper investigations and differentiated outputs, progressive evidence and writing skills, seven-stage classroom presentations, large numbered locator maps and reworked printable packs. Corrects carbon-versus-CO₂ units in lesson 3 and clarifies the dimensionless reflected fraction. Previous version assets remain intact. Private teacher pack and alignment register not published. Sources and case examples retained from V5.22; no broad new syllabus area or new unsupported case data. Video playback and independent co-teacher review remain limitations.

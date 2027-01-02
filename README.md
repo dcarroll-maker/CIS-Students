@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.23.0 — Geography climate pedagogical enhancement
+
+Nine improved lessons, enlarged locator maps, structured off-screen investigations and seven-stage classroom presentations. [Lesson hub](https://dcarroll-maker.github.io/CIS-Students/geography/climate-lessons/) · [Changelog](GEOGRAPHY_V5230_CHANGELOG.md).
+
 ## V5.22.0 — Geography climate sequence redevelopment
 
 Nine consolidated and expanded lessons, source-linked evidence, notes, worksheets and Paper 2 practice. [Student climate sequence](https://dcarroll-maker.github.io/CIS-Students/geography/climate-lessons/) · [Changelog](GEOGRAPHY_V5220_CHANGELOG.md) · [Curriculum mapping](GEOGRAPHY_V5220_CURRICULUM_MAP.csv). All original lesson URLs retained as redirects.
