@@ -1,0 +1,4 @@
+NOAA Arctic notes very high snow reflectivity; dark-water value is illustrative. Equal incident energy = 100 model units, not an observed absolute flux.
+NOAA Arctic amplification https://arctic.noaa.gov/essays/why-is-the-arctic-so-sensitive-to-climate-change-and-why-do-we-care/
+IPCC AR6 chapter 7 https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/
+IPCC Atlas https://interactive-atlas.ipcc.ch/

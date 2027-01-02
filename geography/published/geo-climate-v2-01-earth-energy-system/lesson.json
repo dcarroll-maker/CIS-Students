@@ -1,0 +1,251 @@
+{
+  "schema": 1,
+  "id": "geo-climate-v2-01-earth-energy-system",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "01 — Earth’s climate system and energy budget",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance; Causes and consequences: climate system components (foundation)",
+  "sections": {
+    "background": "**Learning objective:** Explain how energy transfers and interactions between Earth’s spheres maintain and alter the climate system.\n\n**Success criteria:** Label the five spheres and the top-of-atmosphere boundary; calculate reflected/absorbed fractions; explain a cross-sphere causal chain and identify what a static budget cannot tell us.\n\n**Inquiry question:** How can a change in one sphere alter the energy balance of the whole planet?\n\n**Geographical concepts:** Process; scale; place.\n\n**ATL:** Thinking (causal analysis, evaluation), research (source literacy and data interpretation), communication (geographical argument).\n\n**Prepare:** printed classroom activities, evidence laboratory and exam practice; atlas, pens and a device for the publisher evidence where needed.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Insolation | incoming solar radiation |\n| Shortwave | predominantly solar electromagnetic radiation |\n| Longwave | infrared energy emitted by Earth and atmosphere |\n| Energy balance | incoming minus outgoing energy |\n| Albedo | fraction of incoming radiation reflected |\n| Atmosphere | envelope of gases |\n| Hydrosphere | liquid water system |\n| Cryosphere | frozen water, snow and permafrost |\n| Geosphere | solid Earth |\n| Biosphere | living organisms and ecosystems |",
+    "starter": "### Predict and discuss\n\nLook at the energy-flow diagram before reading. Which arrows cross the planet’s boundary? Which remain inside it? Predict how snow replacement by dark ocean affects the budget.\n\n### Watch with purpose\n\nWatch the video and sketch one incoming, one reflected and one outgoing arrow; identify a land or ocean process that can alter the balance.\n\nIf the video is unavailable, use the mechanism diagram and publisher text or the printed source lab.",
+    "acquire": "## Explore — evidence investigation\n\nIn groups allocate one sphere. Use the source and the map to identify a specific location and two transfers. Then reconstruct the energy budget from the evidence: calculate 100/340 × 100 and 240/340 × 100; mark all three arrows across the boundary. Compare the budget with one extra transfer that stays inside it.\n\n### Source evidence\n\n| Boundary flow | W/m² |\n| --- | --- |\n| Incoming solar | 340 |\n| Reflected solar | 100 |\n| Outgoing infrared | 240 |\n\n**Evidence and limitations:** Rounded global annual mean teaching values adapted from NASA CERES; not a precise current energy imbalance.\n\n## Explain — geographical knowledge\n\n### Boundaries, stocks and transfers\n\nThe climate system is open to energy exchange with space. A stock is energy or material held at a moment; a flow is a transfer per unit time. In the annual mean, energy flows at the top of the atmosphere are expressed in watts per square metre. Radiation is the transfer that crosses the vacuum. Latent and sensible heat move energy within the Earth system, so adding them to top-of-atmosphere outputs would double count. A slight positive net radiation imbalance increases stored energy, predominantly in the ocean.\n\n### The five interacting spheres\n\nAtmosphere transfers energy and water vapour; the hydrosphere stores and redistributes heat; the cryosphere alters reflectivity and water storage; the biosphere exchanges carbon and water; the lithosphere provides soils, terrain and volcanic inputs. A thawing frozen soil spans cryosphere and lithosphere. The categories are useful analytical boundaries, not independent compartments.\n\n### Spatial and temporal scale\n\nGlobal mean values hide seasonal and regional variation. The Arctic receives sunlight in summer but little or none in winter; oceans respond more slowly than land because of their high heat capacity and mixing. A global average does not describe the radiation balance of a single classroom, city, or day.\n\n### From balance to change\n\nA change in reflectivity or greenhouse gas abundance alters the balance. A forcing is a driver that changes net energy; a feedback is a response to a change that amplifies or counteracts it. Avoid treating every interaction as a feedback: the causal chain must return to the original variable.\n\n### Diagnose misconceptions\n\n**Misconception:** Greenhouse gases do not reflect all infrared radiation back to Earth; they absorb and re-emit it.\n\n**Misconception:** Spheres are analytical categories with overlapping boundaries; water in living organisms is not excluded from water cycling.\n\n### Retrieval and understanding\n\n\n**Which flows cross the Earth–space boundary?**\n\n:::answer Reveal formative response\nIncoming solar, reflected solar, outgoing thermal infrared.\n:::\n\n\n**What is 100 divided by 340 as a percentage?**\n\n:::answer Reveal formative response\n29.4%, approximately 29%.\n:::\n\n\n**Why is evaporation an internal transfer?**\n\n:::answer Reveal formative response\nIt transfers latent heat within the Earth system.\n:::\n\n\n**What makes the cryosphere distinct?**\n\n:::answer Reveal formative response\nFrozen water including snow, ice and frozen ground.\n:::\n\n\n**Why is zero in this rounded model not proof of exact equilibrium?**\n\n:::answer Reveal formative response\nRounding conceals small imbalances and energy storage.\n:::\n\n\n**What turns a causal chain into feedback?**\n\n:::answer Reveal formative response\nA consequence returns to influence the initial variable.\n:::\n",
+    "apply": "## Elaborate — work away from the screen\n\nCreate the original co-teacher Fig. 1 sphere poster: central labelled illustration, full what/where/when title, two outward or inward arrows showing actual transfers, one relationship to another group’s sphere. Gallery walk: leave one precise question and correct one arrow after feedback. Independently draw a complete planet energy budget on the worksheet.\n\n**Support:** Use the printed partially labelled budget and the sphere glossary; choose arrows from radiation, evaporation, runoff and carbon exchange.\n\n**Core:** complete the investigation and the written outcome using the evidence explicitly.\n\n**Challenge:** Design a two-panel before/after model for a change in cloud cover. Explain why the shortwave and longwave effects can differ and why net effect requires measurement.\n\n### CER paragraph practice\n\nExplain why melting Arctic sea ice affects more than one sphere.\n\n**Improve the weak response:** The ice melts and the climate changes because all the spheres are connected.\n\n- Claim: answer the question directly.\n- Evidence: select a precise dated source or place.\n- Reasoning: explain how it supports the claim.\n- Qualify: identify an important limitation or contrasting factor.\n\nWrite first, then compare with the exemplar.\n\n**Compare your paragraph with this formative exemplar**\n\n:::answer Reveal formative response\nClaim: melting Arctic sea ice alters both ocean and atmospheric energy exchanges. Evidence: fresh snow can reflect over 80% of arriving sunlight (NOAA); darker ocean reflects less. Reasoning: replacement increases absorbed solar energy when sunlight is available, warming the surface and further affecting sea ice. Qualification: the mechanism is seasonal, so reflectivity alone cannot explain all Arctic warming.\n:::\n",
+    "plenary": "### Exit ticket\n\nLabel three boundary arrows from memory and trace one cross-sphere interaction with a geographical example.\n\n**Self-check:** I can explain a mechanism, use appropriate evidence, and qualify my answer.",
+    "homework": "Complete selected exam questions from the exam-practice pack; use source data accurately. Revisit retrieval questions without notes and improve one answer using the CER checklist. Your teacher will provide formal feedback.",
+    "further": "### Further learning\n\nDesign a two-panel before/after model for a change in cloud cover. Explain why the shortwave and longwave effects can differ and why net effect requires measurement.\n\n**Source trail:**\n\n- NASA CERES energy budget\n- IPCC AR6 physical science energy budget\n\nThis sequence covers the shared causes and disparities materials; further consequences and broader response strands follow separately."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 17
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Describe",
+      "marks": 2,
+      "prompt": "Describe the difference between incoming shortwave and outgoing longwave radiation."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two processes that affect the amount of solar radiation absorbed by Earth."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how a change in the cryosphere can affect two other spheres."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-01-earth-energy-system/assets/5036df37bc65de8a1c1e74de.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-01-earth-energy-system/assets/8436bbda50653f3ed043eae3.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1fbhbjLNzmZtzOQLmQc2sxc77Q9jyuxCGT9O2caqlGKM/edit?usp=drivesdk",
+      "section": "background",
+      "source": "CIS original editable notes (CIS domain read-only)",
+      "licence": "CIS student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "evidence-laboratory",
+      "title": "Evidence Laboratory · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-01-earth-energy-system/assets/7487036edd98b500b3e4bede.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-01-earth-energy-system/assets/23a74623166297fccec5fd08.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "opening-visual",
+      "title": "Geographical locator map",
+      "type": "map",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-01-earth-energy-system/locator.png",
+      "section": "starter",
+      "source": "CIS map using existing course outlines",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Locator map marking Hong Kong, Arctic Ocean, Amazon, Antarctica",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "intro-video",
+      "title": "NASA eClips: Earth’s Energy Budget",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=zE3x2wjslt0",
+      "section": "starter",
+      "source": "Publisher video; content and publisher checked; regional playback not confirmed; official publisher video channel and title checked",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "mechanism",
+      "title": "Mechanism explained",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-01-earth-energy-system/mechanism.png",
+      "section": "acquire",
+      "source": "CIS original annotated model",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Conceptual model: Explain how energy transfers and interactions between Earth’s spheres maintain and alter the climate system.",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence visualisation",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-01-earth-energy-system/evidence.png",
+      "section": "acquire",
+      "source": "Rounded global annual mean teaching values adapted from NASA CERES; not a precise current energy imbalance.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Evidence: Boundary flow | W/m²; Incoming solar | 340; Reflected solar | 100; Outgoing infrared | 240",
+      "displayWidth": 100,
+      "afterBlock": 4
+    },
+    {
+      "id": "evidence-csv",
+      "title": "Download evidence data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-01-earth-energy-system/evidence.csv",
+      "section": "acquire",
+      "source": "Rounded global annual mean teaching values adapted from NASA CERES; not a precise current energy imbalance.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "data-provenance",
+      "title": "Evidence provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-01-earth-energy-system/evidence-provenance.txt",
+      "section": "further",
+      "source": "CIS source record",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Paper 2 writing guide and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Centre",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "secondary",
+      "title": "NASA: Earth energy budget animations",
+      "type": "video",
+      "url": "https://science.nasa.gov/svs/earths-energy-budget-animations-global-view-and-budget-breakout/",
+      "section": "further",
+      "source": "Publisher extension",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-0",
+      "title": "NASA CERES energy budget",
+      "type": "reading",
+      "url": "https://ceres.larc.nasa.gov/images/Earth_Energy_Budget_Diagram_Litho_Handout.pdf",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-1",
+      "title": "IPCC AR6 physical science energy budget",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "original-specialist-4",
+      "title": "Additional printable: Earth spheres poster planner · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-04-earth-spheres/assets/1938973cf821a4f95e3ebe91.pdf",
+      "section": "further",
+      "source": "Original adapted CIS classroom material",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video-publisher-page",
+      "title": "Introductory video — publisher page and context",
+      "type": "reading",
+      "url": "https://science.nasa.gov/learn/heat/resource/eclips-earths-energy-budget/",
+      "section": "further",
+      "source": "Original publisher page, alternative access",
+      "licence": "External source",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

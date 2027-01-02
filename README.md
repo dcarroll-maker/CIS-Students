@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.22.0 — Geography climate sequence redevelopment
+
+Nine consolidated and expanded lessons, source-linked evidence, notes, worksheets and Paper 2 practice. [Student climate sequence](https://dcarroll-maker.github.io/CIS-Students/geography/climate-lessons/) · [Changelog](GEOGRAPHY_V5220_CHANGELOG.md) · [Curriculum mapping](GEOGRAPHY_V5220_CURRICULUM_MAP.csv). All original lesson URLs retained as redirects.
+
 ## V5.21.0 — Geography shared climate lessons
 
 15 adapted Paper 2 SL/HL climate lessons, printable resources, editable CIS-domain notes, classroom mode and exam practice. [Student climate sequence](https://dcarroll-maker.github.io/CIS-Students/geography/climate-lessons/) · [Release notes](GEOGRAPHY_V5210_CHANGELOG.md) · [Curriculum mapping](GEOGRAPHY_V5210_CURRICULUM_MAP.csv). ESS V5.20.0 lesson content unchanged.
@@ -213,4 +217,5 @@ V5.17.2: release-versioned catalogue data and explicit existing Lake Erie visual
 
 ## V5.18.0 — SL Topic 5.1 Soil
 Five SL published lessons covering 5.1.1–5.1.14, with printable and editable resources, diagrams, provenance, source investigations, original examination practice and an interactive carbon stock model. [Release notes](ESS_SL_SOIL_V5180_CHANGELOG.md). [SL library](tools/lessons/?subject=ess&level=SL&q=soil).
+
 

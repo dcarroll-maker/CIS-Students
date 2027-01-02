@@ -1,0 +1,250 @@
+{
+  "schema": 1,
+  "id": "geo-climate-v2-02-redistribution-greenhouse",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "02 — Heat redistribution, greenhouse effect and radiative forcing",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance; Causes: natural greenhouse effect, enhanced greenhouse effect",
+  "sections": {
+    "background": "**Learning objective:** Explain geographical variations in energy receipt and redistribution, and distinguish natural from enhanced greenhouse warming.\n\n**Success criteria:** Use solar-angle evidence, annotate heat-transport routes, contrast natural and enhanced greenhouse effect, and interpret the sign and units of forcing.\n\n**Inquiry question:** Why are some places warmer than others, and why is Earth’s overall temperature rising?\n\n**Geographical concepts:** Place; process; scale; Process; power.\n\n**ATL:** Thinking (causal analysis, evaluation), research (source literacy and data interpretation), communication (geographical argument).\n\n**Prepare:** printed classroom activities, evidence laboratory and exam practice; atlas, pens and a device for the publisher evidence where needed.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Insolation | solar energy received |\n| Convection | transfer by movement of fluid |\n| Advection | horizontal transport by air or water |\n| Latitude | angular distance from equator |\n| Heat capacity | energy needed to raise temperature |\n| Greenhouse gas | gas that absorbs/emits infrared radiation |\n| Radiative forcing | change in Earth’s energy balance due to a driver |\n| Carbon dioxide | long-lived greenhouse gas |\n| Methane | greenhouse gas with shorter lifetime than CO₂ |\n| Aerosol | suspended particle or droplet |",
+    "starter": "### Predict and discuss\n\nPredict whether coastal and inland locations at the same latitude share the same climate. Compare the labelled latitude diagram with the greenhouse diagram: what is being moved in each?\n\n### Watch with purpose\n\nNote the wavelength entering and leaving Earth, then identify where the simplification in the animation can mislead (absorption and re-emission, not a solid barrier).\n\nIf the video is unavailable, use the mechanism diagram and publisher text or the printed source lab.",
+    "acquire": "## Explore — evidence investigation\n\nJigsaw: assign the original atmosphere structure, insolation, heat budget, albedo/aspect, atmospheric/ocean circulation, land–sea and altitude themes. Each group builds one diagram and one evidence statement, with a second member checking the mechanism. Use the angle data and map to explain redistribution; then compare natural and enhanced models. Complete the missing links in the greenhouse pathway.\n\n### Source evidence\n\n| Solar elevation | Relative horizontal beam area |\n| --- | --- |\n| 90° | 1.0 |\n| 60° | 1.15 |\n| 30° | 2.0 |\n| 15° | 3.86 |\n\n**Evidence and limitations:** Teaching geometry based on 1/sin(angle); no atmospheric attenuation, clouds or seasonal effects represented.\n\n## Explain — geographical knowledge\n\n### Why the tropics receive more energy\n\nA beam of fixed cross-section covers a greater horizontal area when the solar elevation is lower. The ideal ratio is 1/sin(angle); a 30° beam covers twice the area of a 90° beam. Longer atmospheric paths and seasonal day length complicate the real pattern. The model isolates solar angle and does not predict actual surface temperature.\n\n### Redistribution by air and ocean\n\nDifferential heating creates pressure gradients and circulation. Warm air can rise, cool and redistribute latent heat via condensation. Ocean currents move heat; mixing and storage moderate coastal climates. The Coriolis effect changes moving-air and water pathways, not the source of energy. Land surface, cloudiness, height and currents explain contrasts at a similar latitude.\n\n### Natural and enhanced greenhouse effect\n\nGreenhouse gases interact with infrared wavelengths, absorbing and emitting in all directions. The atmosphere radiates to space from different heights. Increasing gas concentrations can initially reduce energy escaping to space for a given surface temperature, leading to warming until outgoing energy increases. This is different from the meridional redistribution of energy already inside the system.\n\n### Radiative forcing and evidence\n\nEffective radiative forcing is measured in W/m². IPCC assessed net human forcing for 1750–2019 at +2.72 W/m² (likely range +1.96 to +3.48). A positive forcing tends to warm; a negative forcing tends to cool. This is a global change in energy flux, not a local temperature value or a surface energy budget.\n\n### Hong Kong as a local comparator\n\nHKO reports 24.3°C annual mean in 2025, 0.8°C above the 1991–2020 normal. Local annual conditions include weather variability and urban effects; the value alone is not evidence that any single mechanism accounts for the anomaly.\n\n### Diagnose misconceptions\n\n**Misconception:** Heat redistribution does not create energy; it moves it within the climate system.\n\n**Misconception:** The greenhouse effect is not the same mechanism as a glass greenhouse; it is radiative absorption and emission.\n\n### Retrieval and understanding\n\n\n**Why does low solar elevation spread energy?**\n\n:::answer Reveal formative response\nThe same beam illuminates a larger area.\n:::\n\n\n**What is the area ratio at 30°?**\n\n:::answer Reveal formative response\n2.0 relative to 90°.\n:::\n\n\n**Do ocean currents generate solar energy?**\n\n:::answer Reveal formative response\nNo, they transport stored heat.\n:::\n\n\n**What radiation does Earth emit?**\n\n:::answer Reveal formative response\nThermal infrared, mainly longwave.\n:::\n\n\n**What is positive radiative forcing?**\n\n:::answer Reveal formative response\nA positive change in net energy flux, tending to warm.\n:::\n\n\n**Why is water vapour often a feedback?**\n\n:::answer Reveal formative response\nWarmer air can contain more water vapour, altering radiation in response to warming.\n:::\n",
+    "apply": "## Elaborate — work away from the screen\n\nOn the printed world outline draw broad poleward heat transport arrows (schematic, not literal current paths). In pairs annotate two reasons actual climates differ from latitude alone. Independently write a concise opening paragraph contrasting incoming/outgoing radiation and greenhouse enhancement; avoid the ambiguous idea of permanently trapped radiation.\n\n**Support:** Use the angle model worked example and a three-step greenhouse scaffold: concentration → outgoing infrared change → energy imbalance/warming.\n\n**Core:** complete the investigation and the written outcome using the evidence explicitly.\n\n**Challenge:** Compare the 2025 Hong Kong anomaly with the global forcing estimate. Explain why °C and W/m² cannot be substituted or directly compared, and identify an appropriate observation for each.\n\n### CER paragraph practice\n\nExplain how an increase in atmospheric CO₂ can raise surface temperature.\n\n**Improve the weak response:** CO₂ lets shortwave in but reflects heat back, so it makes the planet hotter.\n\n- Claim: answer the question directly.\n- Evidence: select a precise dated source or place.\n- Reasoning: explain how it supports the claim.\n- Qualify: identify an important limitation or contrasting factor.\n\nWrite first, then compare with the exemplar.\n\n**Compare your paragraph with this formative exemplar**\n\n:::answer Reveal formative response\nClaim: added CO₂ changes infrared energy transfer. Evidence: IPCC estimated net anthropogenic forcing of +2.72 W/m² for 1750–2019. Reasoning: at the initial temperature, added gases reduce effective outgoing energy, so the system gains energy until warming increases emission. The cited value is net human forcing, not the contribution of CO₂ alone.\n:::\n",
+    "plenary": "### Exit ticket\n\nWrite a two-sentence contrast between redistribution and greenhouse forcing; add one geographical control of temperature.\n\n**Self-check:** I can explain a mechanism, use appropriate evidence, and qualify my answer.",
+    "homework": "Complete selected exam questions from the exam-practice pack; use source data accurately. Revisit retrieval questions without notes and improve one answer using the CER checklist. Your teacher will provide formal feedback.",
+    "further": "### Further learning\n\nCompare the 2025 Hong Kong anomaly with the global forcing estimate. Explain why °C and W/m² cannot be substituted or directly compared, and identify an appropriate observation for each.\n\n**Source trail:**\n\n- NASA radiative forcing animation\n- IPCC AR6 WG1 chapter 7\n- Hong Kong Observatory annual review 2025\n\nThis sequence covers the shared causes and disparities materials; further consequences and broader response strands follow separately."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 17
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain why solar energy receipt varies with latitude."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Suggest",
+      "marks": 4,
+      "prompt": "Suggest two reasons places at the same latitude may have different temperatures."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how additional atmospheric CO₂ can lead to higher global mean surface temperatures."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-02-redistribution-greenhouse/assets/80b2c78b2570d27851e8f118.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-02-redistribution-greenhouse/assets/1d987f158a6b79a863dde0e5.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1-X4nqqntEVaugygS3uILJL3F8LI8AtJJJhXJTaRMsG0/edit?usp=drivesdk",
+      "section": "background",
+      "source": "CIS original editable notes (CIS domain read-only)",
+      "licence": "CIS student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "evidence-laboratory",
+      "title": "Evidence Laboratory · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-02-redistribution-greenhouse/assets/10f923de275473c560d5fed2.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-02-redistribution-greenhouse/assets/4ce0c00c9d60df5d3dc04870.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "opening-visual",
+      "title": "Geographical locator map",
+      "type": "map",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-02-redistribution-greenhouse/locator.png",
+      "section": "starter",
+      "source": "CIS map using existing course outlines",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Locator map marking Hong Kong, Equator, North Atlantic, Arctic",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "intro-video",
+      "title": "NASA: What is the greenhouse effect?",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=SN5-DnOHQmE",
+      "section": "starter",
+      "source": "Publisher video; content and publisher checked; regional playback not confirmed; official publisher video channel and title checked",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "mechanism",
+      "title": "Mechanism explained",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-02-redistribution-greenhouse/mechanism.png",
+      "section": "acquire",
+      "source": "CIS original annotated model",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Conceptual model: Explain geographical variations in energy receipt and redistribution, and distinguish natural from enhanced greenhouse warming.",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence visualisation",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-02-redistribution-greenhouse/evidence.png",
+      "section": "acquire",
+      "source": "Teaching geometry based on 1/sin(angle); no atmospheric attenuation, clouds or seasonal effects represented.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Evidence: Solar elevation | Relative horizontal beam area; 90° | 1.0; 60° | 1.15; 30° | 2.0; 15° | 3.86",
+      "displayWidth": 100,
+      "afterBlock": 4
+    },
+    {
+      "id": "evidence-csv",
+      "title": "Download evidence data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-02-redistribution-greenhouse/evidence.csv",
+      "section": "acquire",
+      "source": "Teaching geometry based on 1/sin(angle); no atmospheric attenuation, clouds or seasonal effects represented.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "data-provenance",
+      "title": "Evidence provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-02-redistribution-greenhouse/evidence-provenance.txt",
+      "section": "further",
+      "source": "CIS source record",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Paper 2 writing guide and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Centre",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "secondary",
+      "title": "NASA: Ocean circulation absorbs carbon and heat",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=zauJQzti7FQ",
+      "section": "further",
+      "source": "Publisher extension",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-0",
+      "title": "NASA radiative forcing animation",
+      "type": "reading",
+      "url": "https://science.nasa.gov/svs/radiative-forcing/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-1",
+      "title": "IPCC AR6 WG1 chapter 7",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-2",
+      "title": "Hong Kong Observatory annual review 2025",
+      "type": "reading",
+      "url": "https://www.hko.gov.hk/en/abouthko/files/hko2025e_Final.pdf#page=2",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "video-publisher-page",
+      "title": "Introductory video — publisher page and context",
+      "type": "reading",
+      "url": "https://science.nasa.gov/kids/videos/video-what-is-the-greenhouse-effect/",
+      "section": "further",
+      "source": "Original publisher page, alternative access",
+      "licence": "External source",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

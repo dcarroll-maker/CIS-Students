@@ -427,107 +427,65 @@
     "syllabus": "Topic 5.1 – Soil | SL/HL 5.1.14"
   },
   {
-    "id": "geo-climate-01-energy-balance",
+    "id": "geo-climate-v2-01-earth-energy-system",
     "subject": "geography",
-    "title": "01 — The atmosphere and global energy balance",
+    "title": "01 — Earth’s climate system and energy budget",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance"
+    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance; Causes and consequences: climate system components (foundation)"
   },
   {
-    "id": "geo-climate-02-energy-redistribution",
+    "id": "geo-climate-v2-02-redistribution-greenhouse",
     "subject": "geography",
-    "title": "02 — Global energy redistribution and climate controls",
+    "title": "02 — Heat redistribution, greenhouse effect and radiative forcing",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance"
+    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: atmospheric system and energy balance; Causes: natural greenhouse effect, enhanced greenhouse effect"
   },
   {
-    "id": "geo-climate-03-greenhouse-effect",
+    "id": "geo-climate-v2-03-emissions-geography",
     "subject": "geography",
-    "title": "03 — The natural and enhanced greenhouse effect",
-    "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: natural greenhouse effect, enhanced greenhouse effect"
-  },
-  {
-    "id": "geo-climate-04-earth-spheres",
-    "subject": "geography",
-    "title": "04 — Earth’s spheres as an interconnected system",
-    "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes and consequences: climate system components (foundation)"
-  },
-  {
-    "id": "geo-climate-05-emissions-geography",
-    "subject": "geography",
-    "title": "05 — International variations in greenhouse gas emissions",
+    "title": "03 — Global greenhouse gas emissions: patterns and responsibility",
     "level": "SL/HL",
     "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: international variations in greenhouse gas sources and emissions"
   },
   {
-    "id": "geo-climate-06-ice-albedo",
+    "id": "geo-climate-v2-04-feedbacks-tipping",
     "subject": "geography",
-    "title": "06 — Terrestrial albedo and ice–albedo feedback",
+    "title": "04 — Albedo, methane, feedbacks and climate tipping points",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: terrestrial albedo changes and feedback loops"
+    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: terrestrial albedo changes and feedback loops; Causes: methane release and feedback loops; Causes: feedback loops; interconnected systems"
   },
   {
-    "id": "geo-climate-07-methane-permafrost",
+    "id": "geo-climate-v2-05-natural-drivers",
     "subject": "geography",
-    "title": "07 — Methane and permafrost feedback",
+    "title": "05 — Solar variability, volcanic aerosols and global dimming",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: methane release and feedback loops"
+    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: solar radiation variations; Causes: solar radiation variations including volcanic dimming"
   },
   {
-    "id": "geo-climate-08-feedback-tipping",
+    "id": "geo-climate-v2-06-risk-resilience",
     "subject": "geography",
-    "title": "08 — Climate feedback loops and tipping points",
-    "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: feedback loops; interconnected systems"
-  },
-  {
-    "id": "geo-climate-09-solar-variability",
-    "subject": "geography",
-    "title": "09 — Solar radiation variations and sunspots",
-    "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: solar radiation variations"
-  },
-  {
-    "id": "geo-climate-10-volcanic-dimming",
-    "subject": "geography",
-    "title": "10 — Global dimming and Mount Pinatubo",
-    "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: solar radiation variations including volcanic dimming"
-  },
-  {
-    "id": "geo-climate-11-risk-resilience",
-    "subject": "geography",
-    "title": "11 — Climate risk, vulnerability and resilience",
+    "title": "06 — Climate risk, vulnerability and resilience",
     "level": "SL/HL",
     "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities in exposure to risk and vulnerability"
   },
   {
-    "id": "geo-climate-12-place-wealth",
+    "id": "geo-climate-v2-07-place-wealth",
     "subject": "geography",
-    "title": "12 — Geographical and economic disparities in vulnerability",
+    "title": "07 — Geographical and economic disparities in climate vulnerability",
     "level": "SL/HL",
     "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities by location and wealth"
   },
   {
-    "id": "geo-climate-13-social-disparities",
+    "id": "geo-climate-v2-08-social-risk-perceptions",
     "subject": "geography",
-    "title": "13 — Social disparities: age, gender and education",
+    "title": "08 — Social inequalities, climate risk perception and response",
     "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities in exposure and social differences"
+    "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities in exposure and social differences; Responding: variations in risk perception"
   },
   {
-    "id": "geo-climate-14-risk-perceptions",
+    "id": "geo-climate-v2-09-synoptic-exam",
     "subject": "geography",
-    "title": "14 — Climate risk perception and response",
-    "level": "SL/HL",
-    "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: variations in risk perception"
-  },
-  {
-    "id": "geo-climate-15-climate-synthesis",
-    "subject": "geography",
-    "title": "15 — Climate processes and vulnerability: synoptic exam practice",
+    "title": "09 — Climate processes and vulnerability: synoptic geographical enquiry",
     "level": "SL/HL",
     "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes and disparities in exposure: consolidation of supplied strands"
   }

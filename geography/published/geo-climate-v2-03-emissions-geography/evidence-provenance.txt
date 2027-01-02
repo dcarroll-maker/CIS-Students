@@ -1,0 +1,4 @@
+Global Carbon Budget 2024 (Friedlingstein et al., 2025), 2023 values, section 3.1.3; selected regions, rounded; CO₂ only, not all greenhouse gases.
+Global Carbon Budget 2024, section 3.1.3 https://essd.copernicus.org/articles/17/965/2025/
+OWID emissions explorer https://ourworldindata.org/co2-and-greenhouse-gas-emissions
+OWID consumption-based emissions https://ourworldindata.org/consumption-based-co2-emissions

@@ -1,0 +1,4 @@
+NASA solar observations, USGS Pinatubo and IPCC AR6 WG1 chapter 7. Different units and periods; not values for a single comparative axis.
+NASA observed temperature and solar energy since 1880 https://science.nasa.gov/climate-change/faq/is-the-sun-causing-global-warming/
+USGS volcanic climate effects https://www.usgs.gov/programs/vhp/volcanoes-can-affect-climate
+IPCC physical drivers https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/

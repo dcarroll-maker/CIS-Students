@@ -1,0 +1,4 @@
+Teaching geometry based on 1/sin(angle); no atmospheric attenuation, clouds or seasonal effects represented.
+NASA radiative forcing animation https://science.nasa.gov/svs/radiative-forcing/
+IPCC AR6 WG1 chapter 7 https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/
+Hong Kong Observatory annual review 2025 https://www.hko.gov.hk/en/abouthko/files/hko2025e_Final.pdf#page=2

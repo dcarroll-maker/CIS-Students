@@ -1,0 +1,264 @@
+{
+  "schema": 1,
+  "id": "geo-climate-v2-07-place-wealth",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "07 — Geographical and economic disparities in climate vulnerability",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities by location and wealth",
+  "sections": {
+    "background": "**Learning objective:** Compare how location, development and adaptive capacity interact to produce contrasting climate vulnerability.\n\n**Success criteria:** Use mapped evidence and dates; compare Bangladesh and Hong Kong/Europe; explain two mechanisms; evaluate limitations of country-level indices.\n\n**Inquiry question:** Why are some coastal and tropical places especially vulnerable, while wealthy regions can also suffer severe impacts?\n\n**Geographical concepts:** Place; power; possibility.\n\n**ATL:** Thinking (causal analysis, evaluation), research (source literacy and data interpretation), communication (geographical argument).\n\n**Prepare:** printed classroom activities, evidence laboratory and exam practice; atlas, pens and a device for the publisher evidence where needed.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Low-lying coast | land near sea level |\n| Adaptive capacity | ability to adjust |\n| Social protection | support that reduces hardship |\n| Urban heat island | warmer built-up area relative to surroundings |\n| Disparity | unequal distribution of outcomes |",
+    "starter": "### Predict and discuss\n\nLocate Dhaka, Hong Kong and Paris on the same locator map. Predict the dominant hazard and whether income alone would reliably rank their vulnerability.\n\n### Watch with purpose\n\nIdentify a coastal hazard and an adaptation intervention; distinguish the role of geography from institutional and financial capacity.\n\nIf the video is unavailable, use the mechanism diagram and publisher text or the printed source lab.",
+    "acquire": "## Explore — evidence investigation\n\nUse the printed locator map, Bangladesh/Hong Kong evidence tables, and IPCC source. Record where, scale, period and metric. Calculate the southern Bangladesh heat-index change; compare possible exposure and adaptive capacity at both places without equating metrics. Use a world pattern source from the IPCC WGII SPM to identify two hotspots and one counterexample or limitation.\n\n### Source evidence\n\n| Location/indicator | Earlier value | Later value |\n| --- | --- | --- |\n| Southern Bangladesh heat index (°C) | 38.1 | 43.7 |\n| Hong Kong annual mean temperature (°C) | 23.5 | 24.3 |\n\n**Evidence and limitations:** World Bank figure 2.1, Bangladesh 1980 and 2023 three-year moving averages; Hong Kong HKO 1991–2020 normal vs 2025. Different variables and temporal scales; compare within each row only.\n\n## Explain — geographical knowledge\n\n### Location and hazard combinations\n\nLow-lying coasts and deltas can have exposure to surge, flooding and saltwater intrusion; tropical regions face heat and humidity, drought or cyclones depending on circulation and local geography. Mountain or elevated locations can face landslides, glacier change or water stress. Latitude is not a uniform vulnerability ranking; exposure is hazard-specific.\n\n### Bangladesh case study\n\nThe delta setting, coastal settlements and dependence on climate-sensitive livelihoods combine with differences in housing, income and infrastructure. Dhaka’s dense urban population faces heat and flood risks, but urban heat exposure is not the same as coastal surge. The World Bank reports southern Bangladesh average heat index of 43.7°C in 2023 versus 38.1°C in 1980 using three-year moving averages. Heat index incorporates humidity and temperature; do not treat it as air temperature.\n\n### Hong Kong and a contrasting wealthier region\n\nHong Kong combines exposed coastal infrastructure, dense development, slope hazards and heat with substantial institutional capacity. HKO recorded 53 very hot days and 54 hot nights in 2025; these are place-specific weather indicators, not a population-wide harm count. Wealth can finance adaptation but unequal housing quality, access to cooling and occupation can create internal disparities. European heat episodes likewise illustrate exposure and sensitivity in high-income settings; avoid transferring mortality estimates across different definitions or years.\n\n### Economic development and governance\n\nFinancial resources can fund forecasting, drainage, climate-resilient buildings, health services and insurance. Institutions, equity and access determine whether these resources benefit exposed groups. A poorer place with effective warnings and evacuation can reduce a particular risk; national income alone is an incomplete predictor.\n\n### Interpreting indices and maps\n\nA future vulnerability index combines indicators and weights; a historical climate risk index reports observed documented impacts over a defined period. They are not interchangeable. Absolute losses may be higher where more assets exist, while proportional losses can be greater in lower-income areas. Check years, denominators, hazard scope and omissions.\n\n### Diagnose misconceptions\n\n**Misconception:** Higher income can improve capacity but does not guarantee protection for everyone.\n\n### Retrieval and understanding\n\n\n**What is heat index?**\n\n:::answer Reveal formative response\nA combined temperature/humidity measure of perceived heat.\n:::\n\n\n**What is the change 43.7−38.1?**\n\n:::answer Reveal formative response\n5.6°C in the cited heat index.\n:::\n\n\n**Why is Dhaka not the same as coastal Bangladesh?**\n\n:::answer Reveal formative response\nDifferent location, hazards and spatial scale.\n:::\n\n\n**What do hot nights indicate?**\n\n:::answer Reveal formative response\nLimited nighttime cooling; not direct mortality.\n:::\n\n\n**Why distinguish absolute and proportional losses?**\n\n:::answer Reveal formative response\nThey answer different questions about scale and burden.\n:::\n\n\n**Why do country averages hide vulnerability?**\n\n:::answer Reveal formative response\nPeople and places within countries differ.\n:::\n",
+    "apply": "## Elaborate — work away from the screen\n\nComplete the original location-versus-wealth comparison grid: physical exposure, sensitive livelihoods, resources, institutional capacity, evidence and caveat. In groups argue whether location or development is more important for one hazard. Independently write a comparative paragraph using two places and one qualified judgement.\n\n**Support:** Use the map and sentence frame: both places…, however…, because…, evidence…, limitation…. Keep heat index and mean temperature labels separate.\n\n**Core:** complete the investigation and the written outcome using the evidence explicitly.\n\n**Challenge:** Design a fair comparison of heat vulnerability between two urban districts using age, occupancy, surface temperature, cooling access and health information. Identify spatial aggregation and privacy limitations; no actual individual records are needed.\n\n### CER paragraph practice\n\nExplain why economic wealth does not eliminate climate vulnerability.\n\n**Improve the weak response:** Bangladesh is poor so it is more vulnerable than Hong Kong.\n\n- Claim: answer the question directly.\n- Evidence: select a precise dated source or place.\n- Reasoning: explain how it supports the claim.\n- Qualify: identify an important limitation or contrasting factor.\n\nWrite first, then compare with the exemplar.\n\n**Compare your paragraph with this formative exemplar**\n\n:::answer Reveal formative response\nClaim: capacity matters, but place and social conditions mediate vulnerability. Evidence: southern Bangladesh heat index averaged 43.7°C in 2023 compared with 38.1°C in 1980; HKO recorded 54 hot nights in 2025. Reasoning: humid heat and nighttime recovery create different hazards; housing, occupation and accessible protection influence harm. Different indicators prevent a direct ranking.\n:::\n",
+    "plenary": "### Exit ticket\n\nWrite one factor for place and one for wealth, then show how they interact in one named example.\n\n**Self-check:** I can explain a mechanism, use appropriate evidence, and qualify my answer.",
+    "homework": "Complete selected exam questions from the exam-practice pack; use source data accurately. Revisit retrieval questions without notes and improve one answer using the CER checklist. Your teacher will provide formal feedback.",
+    "further": "### Further learning\n\nDesign a fair comparison of heat vulnerability between two urban districts using age, occupancy, surface temperature, cooling access and health information. Identify spatial aggregation and privacy limitations; no actual individual records are needed.\n\n**Source trail:**\n\n- World Bank Bangladesh heat evidence, figure 2.1\n- IPCC WGII SPM B.2\n- Hong Kong Observatory 2025 review\n- IPCC interactive atlas\n\nThis sequence covers the shared causes and disparities materials; further consequences and broader response strands follow separately."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 17
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Describe",
+      "marks": 3,
+      "prompt": "Describe the relationship between regional vulnerability and mortality shown in the IPCC evidence."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain why a high-income country may still experience severe climate impacts."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-07-place-wealth/assets/8947d7ca7ac2aba1e03e822f.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-07-place-wealth/assets/77bc49354a02abb6f51bf892.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1QSt2S75WAdMO2ZnuUSpqHsimR1qlqA6YXAOdip4OKow/edit?usp=drivesdk",
+      "section": "background",
+      "source": "CIS original editable notes (CIS domain read-only)",
+      "licence": "CIS student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "evidence-laboratory",
+      "title": "Evidence Laboratory · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-07-place-wealth/assets/e3625f34a46c19423b059f51.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-07-place-wealth/assets/0488379026edcfc48a4ab26b.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "opening-visual",
+      "title": "Geographical locator map",
+      "type": "map",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-07-place-wealth/locator.png",
+      "section": "starter",
+      "source": "CIS map using existing course outlines",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Locator map marking Dhaka, Southern Bangladesh, Hong Kong, Paris",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "intro-video",
+      "title": "World Bank: Bangladesh coastal resilience in a changing climate",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=H5dvTKrKckI",
+      "section": "starter",
+      "source": "Publisher video; content and publisher checked; regional playback not confirmed; official publisher video channel and title checked",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "mechanism",
+      "title": "Mechanism explained",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-07-place-wealth/mechanism.png",
+      "section": "acquire",
+      "source": "CIS original annotated model",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Conceptual model: Compare how location, development and adaptive capacity interact to produce contrasting climate vulnerability.",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence visualisation",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-07-place-wealth/evidence.png",
+      "section": "acquire",
+      "source": "World Bank figure 2.1, Bangladesh 1980 and 2023 three-year moving averages; Hong Kong HKO 1991–2020 normal vs 2025. Different variables and temporal scales; compare within each row only.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Evidence: Location/indicator | Earlier value | Later value; Southern Bangladesh heat index (°C) | 38.1 | 43.7; Hong Kong annual mean temperature (°C) | 23.5 | 24.3",
+      "displayWidth": 100,
+      "afterBlock": 4
+    },
+    {
+      "id": "evidence-csv",
+      "title": "Download evidence data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-07-place-wealth/evidence.csv",
+      "section": "acquire",
+      "source": "World Bank figure 2.1, Bangladesh 1980 and 2023 three-year moving averages; Hong Kong HKO 1991–2020 normal vs 2025. Different variables and temporal scales; compare within each row only.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "data-provenance",
+      "title": "Evidence provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-07-place-wealth/evidence-provenance.txt",
+      "section": "further",
+      "source": "CIS source record",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Paper 2 writing guide and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Centre",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "secondary",
+      "title": "IPCC WGII impacts and vulnerability film",
+      "type": "video",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/resources/presentations-and-multimedia/",
+      "section": "further",
+      "source": "Publisher extension",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-0",
+      "title": "World Bank Bangladesh heat evidence, figure 2.1",
+      "type": "reading",
+      "url": "https://documents1.worldbank.org/curated/en/099111024033034518/pdf/P168901-70ed6ce2-aaea-42b2-afab-8484b7b75125.pdf#page=40",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-1",
+      "title": "IPCC WGII SPM B.2",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-2",
+      "title": "Hong Kong Observatory 2025 review",
+      "type": "reading",
+      "url": "https://www.hko.gov.hk/en/abouthko/files/hko2025e_Final.pdf#page=2",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-3",
+      "title": "IPCC interactive atlas",
+      "type": "reading",
+      "url": "https://interactive-atlas.ipcc.ch/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "original-specialist-12",
+      "title": "Additional printable: Climate vulnerability place comparison · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-12-place-wealth/assets/d82f24c5dd7c659862a063f8.pdf",
+      "section": "further",
+      "source": "Original adapted CIS classroom material",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video-publisher-page",
+      "title": "Introductory video — publisher page and context",
+      "type": "reading",
+      "url": "https://www.worldbank.org/en/news/video/2022/09/12/bangladesh-enhancing-coastal-resilience-in-a-changing-climate",
+      "section": "further",
+      "source": "Original publisher page, alternative access",
+      "licence": "External source",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

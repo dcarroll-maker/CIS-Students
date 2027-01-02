@@ -1,0 +1,261 @@
+{
+  "schema": 1,
+  "id": "geo-climate-v2-04-feedbacks-tipping",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "04 — Albedo, methane, feedbacks and climate tipping points",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: terrestrial albedo changes and feedback loops; Causes: methane release and feedback loops; Causes: feedback loops; interconnected systems",
+  "sections": {
+    "background": "**Learning objective:** Analyse feedback mechanisms and evaluate the distinction between amplification and a climate tipping threshold.\n\n**Success criteria:** Calculate albedo differences; annotate ice and permafrost loops; group tipping elements by latitude; distinguish established mechanisms from uncertain thresholds.\n\n**Inquiry question:** When can a small initial change become self-amplifying, and why is a tipping point not the same as a feedback?\n\n**Geographical concepts:** Process; place; power; possibility.\n\n**ATL:** Thinking (causal analysis, evaluation), research (source literacy and data interpretation), communication (geographical argument).\n\n**Prepare:** printed classroom activities, evidence laboratory and exam practice; atlas, pens and a device for the publisher evidence where needed.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Albedo | fraction of incident solar radiation reflected |\n| Positive feedback | amplifies initial change |\n| Negative feedback | counteracts initial change |\n| Sea ice | frozen ocean water |\n| Arctic amplification | faster Arctic than global mean warming |\n| Methane | CH₄ greenhouse gas |\n| Permafrost | ground at or below 0°C for at least two consecutive years |\n| Anaerobic decomposition | microbial breakdown without oxygen |\n| Lifetime | characteristic residence time |\n| Carbon sink | net carbon uptake |\n| Feedback | response that modifies initial change |\n| Tipping point | threshold beyond which a system can reorganise substantially |\n| Threshold | boundary where behaviour changes |\n| Resilience | capacity to cope and maintain or recover function |\n| Uncertainty | limits to precision or knowledge |",
+    "starter": "### Predict and discuss\n\nCompare snow and dark water with equal incoming sunlight. Which absorbs more, and in which season would the comparison be misleading?\n\n### Watch with purpose\n\nIdentify the loop and the season when sunlight is available. Draw the missing returning arrow; explain why the loop is positive rather than beneficial.\n\nIf the video is unavailable, use the mechanism diagram and publisher text or the printed source lab.",
+    "acquire": "## Explore — evidence investigation\n\nUse albedo data to calculate absorption and change. Compare high-latitude seasons using the NOAA video and source. In small groups complete ice and methane feedback loops on transparent or paper cards, check arrow signs, then plot four tipping elements on the latitude map. Use the IPCC Atlas or linked source for one context, recording what is evidence versus hypothesis.\n\n### Source evidence\n\n| Surface model | Reflected units | Absorbed units |\n| --- | --- | --- |\n| Fresh snow | 80 | 20 |\n| Dark water | 10 | 90 |\n\n**Evidence and limitations:** NOAA Arctic notes very high snow reflectivity; dark-water value is illustrative. Equal incident energy = 100 model units, not an observed absolute flux.\n\n## Explain — geographical knowledge\n\n### Reflection and seasonal controls\n\nAlbedo is reflected divided by incident solar energy. Under identical 100-unit illumination, albedo 0.8 implies 20 units absorbed while 0.1 implies 90. The 70-unit difference is illustrative, not an observed annual flux. Snow condition, cloud, wavelength and solar angle alter reflectivity; the solar mechanism is reduced or absent in polar darkness.\n\n### Ice-albedo feedback\n\nAn initial warming reduces snow or ice area, revealing darker surfaces. Increased absorption contributes to further warming and more melting. Each arrow requires a mechanism and the return to warming closes the loop. Melting floating sea ice has little direct effect on mean sea level; land ice loss adds water to the ocean.\n\n### Methane, carbon and permafrost\n\nPermafrost is ground remaining at or below 0°C for two consecutive years. Thaw makes frozen organic matter available to microbes. Aerobic decay favours CO₂; saturated oxygen-limited conditions can produce CH₄. Added greenhouse gas can amplify warming. Emissions differ across soil types and water conditions; do not assume a sudden universal methane release. Human livestock, waste and fossil energy are distinct methane sources.\n\n### Positive versus negative feedback\n\nPositive amplifies a perturbation; negative counteracts it. Warmer surfaces emit more infrared to space, a stabilising response. Both kinds can operate simultaneously. A self-amplifying process does not imply runaway warming: other feedbacks, limits and physical constraints operate.\n\n### Tipping elements and place\n\nA tipping threshold may shift a system into a different state through self-reinforcing processes, sometimes with long-lasting consequences. Greenland and Antarctic ice sheets, Amazon rainforest and Atlantic overturning illustrate different systems and latitude ranges. Their thresholds, speeds and likelihoods are uncertain and not equivalent. A conceptual map indicates location, not the probability of tipping. Cross-system links are hypotheses requiring evidence, not proof of cascading collapse.\n\n### Diagnose misconceptions\n\n**Misconception:** Melting floating sea ice has little direct effect on sea level; land ice melt adds water to oceans.\n\n**Misconception:** Thawing permafrost emits both CO₂ and methane; not all frozen carbon becomes methane.\n\n**Misconception:** A positive feedback can amplify warming without causing runaway or a tipping point.\n\n### Retrieval and understanding\n\n\n**How much more is absorbed in the example?**\n\n:::answer Reveal formative response\n70 units per 100 incident.\n:::\n\n\n**Why does polar night limit solar feedback?**\n\n:::answer Reveal formative response\nLittle or no incoming sunlight.\n:::\n\n\n**Which process favours methane from thawed soils?**\n\n:::answer Reveal formative response\nMicrobial decay without oxygen.\n:::\n\n\n**What closes the loop?**\n\n:::answer Reveal formative response\nThe final effect increases the original warming.\n:::\n\n\n**What stabilising response follows warming?**\n\n:::answer Reveal formative response\nMore outgoing infrared radiation.\n:::\n\n\n**What is a tipping point?**\n\n:::answer Reveal formative response\nA threshold beyond which a large state change may become self-sustaining.\n:::\n",
+    "apply": "## Elaborate — work away from the screen\n\nComplete the feedback storyboard: two separate loops, an explicit initial driver and a stabilising example. Add the colleague’s methane pathway beside the ice loop. Annotate polar/subpolar, midlatitude and tropical zones, then place the selected systems. Write a three-column comparison of feedback, tipping threshold and uncertainty.\n\n**Support:** Use the 100-unit absorbed calculation and provided loop arrows; label changes with plus or minus rather than good/bad.\n\n**Core:** complete the investigation and the written outcome using the evidence explicitly.\n\n**Challenge:** Investigate a proposed connection between Amazon drought/forest change and remote atmospheric circulation; distinguish plausible teleconnection, evidence and uncertain tipping prediction. Do not equate spatial coincidence with causation.\n\n### CER paragraph practice\n\nExplain how reduced snow cover can amplify warming.\n\n**Improve the weak response:** Ice melts, so there is more warming and this is a tipping point.\n\n- Claim: answer the question directly.\n- Evidence: select a precise dated source or place.\n- Reasoning: explain how it supports the claim.\n- Qualify: identify an important limitation or contrasting factor.\n\nWrite first, then compare with the exemplar.\n\n**Compare your paragraph with this formative exemplar**\n\n:::answer Reveal formative response\nClaim: lower snow cover amplifies the initial warming where solar radiation is available. Evidence: in the equal-illumination model, absorbed energy increases from 20 to 90 units. Reasoning: reduced reflectivity raises absorbed energy and surface warming, which can further shrink snow cover. This demonstrates positive feedback, not proof of a tipping threshold.\n:::\n",
+    "plenary": "### Exit ticket\n\nDraw one complete feedback loop and identify one uncertainty in a tipping prediction.\n\n**Self-check:** I can explain a mechanism, use appropriate evidence, and qualify my answer.",
+    "homework": "Complete selected exam questions from the exam-practice pack; use source data accurately. Revisit retrieval questions without notes and improve one answer using the CER checklist. Your teacher will provide formal feedback.",
+    "further": "### Further learning\n\nInvestigate a proposed connection between Amazon drought/forest change and remote atmospheric circulation; distinguish plausible teleconnection, evidence and uncertain tipping prediction. Do not equate spatial coincidence with causation.\n\n**Source trail:**\n\n- NOAA Arctic amplification\n- IPCC AR6 chapter 7\n- IPCC Atlas\n\nThis sequence covers the shared causes and disparities materials; further consequences and broader response strands follow separately."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 17
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Calculate",
+      "marks": 1,
+      "prompt": "Using the model calculate the increase in energy absorbed after snow is replaced by dark water."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain the ice–albedo positive feedback."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two ways climate feedbacks can amplify an initial warming."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-04-feedbacks-tipping/assets/d466fcfd682c474df3079677.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-04-feedbacks-tipping/assets/b29a8f08af91fff2cc216a50.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1C1wkO6HkaOQzqVTHuW3uvog6qfDLhtvzUngRwLq9uXo/edit?usp=drivesdk",
+      "section": "background",
+      "source": "CIS original editable notes (CIS domain read-only)",
+      "licence": "CIS student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "evidence-laboratory",
+      "title": "Evidence Laboratory · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-04-feedbacks-tipping/assets/a5cabf08938547605b5ab34c.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-04-feedbacks-tipping/assets/0640cd6864cec3ffb3032352.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "opening-visual",
+      "title": "Geographical locator map",
+      "type": "map",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-04-feedbacks-tipping/locator.png",
+      "section": "starter",
+      "source": "CIS map using existing course outlines",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Locator map marking Greenland, Amazon, West Antarctica, North Atlantic overturning",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "intro-video",
+      "title": "NOAA: Explaining why climate change is amplified at the poles",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=Lq3-9wUUqWg",
+      "section": "starter",
+      "source": "Publisher video; content and publisher checked; regional playback not confirmed; official publisher video channel and title checked",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "mechanism",
+      "title": "Mechanism explained",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-04-feedbacks-tipping/mechanism.png",
+      "section": "acquire",
+      "source": "CIS original annotated model",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Conceptual model: Analyse feedback mechanisms and evaluate the distinction between amplification and a climate tipping threshold.",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence visualisation",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-04-feedbacks-tipping/evidence.png",
+      "section": "acquire",
+      "source": "NOAA Arctic notes very high snow reflectivity; dark-water value is illustrative. Equal incident energy = 100 model units, not an observed absolute flux.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Evidence: Surface model | Reflected units | Absorbed units; Fresh snow | 80 | 20; Dark water | 10 | 90",
+      "displayWidth": 100,
+      "afterBlock": 4
+    },
+    {
+      "id": "evidence-csv",
+      "title": "Download evidence data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-04-feedbacks-tipping/evidence.csv",
+      "section": "acquire",
+      "source": "NOAA Arctic notes very high snow reflectivity; dark-water value is illustrative. Equal incident energy = 100 model units, not an observed absolute flux.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "data-provenance",
+      "title": "Evidence provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-04-feedbacks-tipping/evidence-provenance.txt",
+      "section": "further",
+      "source": "CIS source record",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Paper 2 writing guide and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Centre",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "secondary",
+      "title": "NOAA Arctic amplification (reading)",
+      "type": "reading",
+      "url": "https://arctic.noaa.gov/essays/why-is-the-arctic-so-sensitive-to-climate-change-and-why-do-we-care/",
+      "section": "further",
+      "source": "Publisher extension",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-0",
+      "title": "NOAA Arctic amplification",
+      "type": "reading",
+      "url": "https://arctic.noaa.gov/essays/why-is-the-arctic-so-sensitive-to-climate-change-and-why-do-we-care/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-1",
+      "title": "IPCC AR6 chapter 7",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-2",
+      "title": "IPCC Atlas",
+      "type": "reading",
+      "url": "https://interactive-atlas.ipcc.ch/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "original-specialist-8",
+      "title": "Additional printable: Feedback and tipping point diagram planner · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-08-feedback-tipping/assets/326e5f5108a48832ca8cfc94.pdf",
+      "section": "further",
+      "source": "Original adapted CIS classroom material",
+      "licence": "Student-facing original material",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "video-publisher-page",
+      "title": "Introductory video — publisher page and context",
+      "type": "reading",
+      "url": "https://prod-01-alb-www-climate.woc.noaa.gov/news-features/videos/explaining-why-climate-change-amplified-poles",
+      "section": "further",
+      "source": "Original publisher page, alternative access",
+      "licence": "External source",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

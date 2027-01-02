@@ -1,0 +1,240 @@
+{
+  "schema": 1,
+  "id": "geo-climate-v2-05-natural-drivers",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "05 — Solar variability, volcanic aerosols and global dimming",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Causes: solar radiation variations; Causes: solar radiation variations including volcanic dimming",
+  "sections": {
+    "background": "**Learning objective:** Evaluate natural and anthropogenic changes to solar energy receipt and their significance for observed climate change.\n\n**Success criteria:** Describe cycles and trends using PEA; explain Pinatubo’s temporary cooling; distinguish surface dimming from a net global forcing; evaluate competing explanations.\n\n**Inquiry question:** If the Sun and volcanoes affect climate, why do they not explain the recent long-term warming trend?\n\n**Geographical concepts:** Process; scale; place.\n\n**ATL:** Thinking (causal analysis, evaluation), research (source literacy and data interpretation), communication (geographical argument).\n\n**Prepare:** printed classroom activities, evidence laboratory and exam practice; atlas, pens and a device for the publisher evidence where needed.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Solar irradiance | incoming solar power per unit area |\n| Sunspot | cooler, magnetically active region of solar surface |\n| Solar cycle | approximately 11-year variation in activity |\n| Maunder Minimum | historical interval of markedly low sunspot counts |\n| Correlation | statistical association |\n| Global dimming | reduced surface solar radiation |\n| Sulfate aerosol | reflective particles formed from sulfur gases |\n| Stratosphere | atmospheric layer above troposphere |\n| Radiative forcing | energy balance perturbation |\n| Brightening | increasing surface solar radiation |",
+    "starter": "### Predict and discuss\n\nPredict the difference between a short volcanic pulse, an approximately 11-year solar cycle and a persistent increase in greenhouse gases. Draw three expected trend shapes before seeing sources.\n\n### Watch with purpose\n\nObserve the aerosol distribution following the 1991 eruption. Describe its spread from the Philippines with latitude and direction, then explain the difference between aerosol distribution and surface cooling.\n\nIf the video is unavailable, use the mechanism diagram and publisher text or the printed source lab.",
+    "acquire": "## Explore — evidence investigation\n\nUse the actual NASA graph to describe 1960–present patterns in solar energy and temperature with PEA: direction, evidence or time interval, anomaly. Trace Pinatubo on the locator map and observe its global aerosol animation. Complete a three-column comparison (solar, volcanic, human aerosol): agent, timescale, mechanism, evidence and limitation.\n\n### Source evidence\n\n| Driver | Characteristic pattern |\n| --- | --- |\n| Solar | Approx. 11-year cycle; no net rise since 1950s |\n| Pinatubo | 1991 pulse; temporary cooling about 3 years |\n| Net anthropogenic forcing | +2.72 W/m² (1750–2019) |\n\n**Evidence and limitations:** NASA solar observations, USGS Pinatubo and IPCC AR6 WG1 chapter 7. Different units and periods; not values for a single comparative axis.\n\n## Explain — geographical knowledge\n\n### Natural variability and forcing\n\nSolar irradiance varies with activity; sunspots are dark but accompanying bright regions affect total solar output. The approximate 11-year cycle is not a continuous increase. The Maunder Minimum was a period of relatively low observed sunspot activity in the late seventeenth and early eighteenth centuries; regional temperature conditions had multiple causes. Atmospheric blocking can produce persistent regional weather without changing global solar input.\n\n### Evidence rather than correlation\n\nNASA compares solar energy and global surface temperature since 1880 using smoothed series. Solar irradiance has cyclic variation but no sustained increase since the 1950s, whereas global temperatures have risen. A plausible mechanism alone is insufficient for attribution: the magnitude, direction, timing and spatial fingerprints must match observations.\n\n### Pinatubo, Philippines, 1991\n\nSulfur dioxide reached the stratosphere and reacted to form sulfate droplets. Reflecting incoming sunlight increased the amount redirected to space, contributing to temporary surface cooling. USGS reports roughly 20 million metric tonnes of sulfur dioxide and cooling lasting around three years. The aerosol cloud spread far beyond the eruption location; removal and settling made the forcing temporary.\n\n### Global dimming and brightening\n\nSurface solar radiation can decrease when aerosol particles scatter or absorb sunlight and affect cloud droplets. Industrial pollution is geographically uneven; regulations may reduce reflecting aerosol pollution, allowing surface brightening. Some aerosols absorb energy and warm parts of the atmosphere. Dimming is not identical to global cooling because clouds, greenhouse gases and top-of-atmosphere changes also matter.\n\n### Compare natural and human influence\n\nNatural solar cycles and eruptions can explain some variability, and should not be ignored. Their timing and observed trends differ from increasing greenhouse gas forcing. Climate attribution weighs multiple drivers and uncertainty, rather than choosing a single factor from a pair of graphs.\n\n### Diagnose misconceptions\n\n**Misconception:** Sunspots are not a direct measure of terrestrial temperature; cycles do not establish attribution.\n\n**Misconception:** Volcanic ash alone does not explain multi-year cooling; stratospheric sulfate matters.\n\n### Retrieval and understanding\n\n\n**What is the approximate solar cycle length?**\n\n:::answer Reveal formative response\n11 years.\n:::\n\n\n**What does NASA report since the 1950s?**\n\n:::answer Reveal formative response\nNo sustained increase in solar energy receipt.\n:::\n\n\n**Which volcanic gas produces sulfate aerosol?**\n\n:::answer Reveal formative response\nSulfur dioxide.\n:::\n\n\n**Why is Pinatubo cooling temporary?**\n\n:::answer Reveal formative response\nAerosols are removed over time.\n:::\n\n\n**What is global dimming?**\n\n:::answer Reveal formative response\nReduced sunlight reaching the surface.\n:::\n\n\n**Can aerosols have opposite effects?**\n\n:::answer Reveal formative response\nYes, composition and cloud interactions matter.\n:::\n",
+    "apply": "## Elaborate — work away from the screen\n\nConstruct on paper a timeline showing the 1991 event and approximate three-year cooling period; distinguish a pulse from long-term trend. Write a source-based paragraph on why solar variability cannot account for recent warming, then use a causal chain to explain how reduced human aerosol emissions can cause regional brightening.\n\n**Support:** Use the trend comparison scaffold and the map; begin with driver → radiation → duration. Avoid estimating values that cannot be read from the source graph.\n\n**Core:** complete the investigation and the written outcome using the evidence explicitly.\n\n**Challenge:** Explain why a trend in surface irradiance can differ from the top-of-atmosphere energy balance. Identify one testable regional implication of aerosol reduction without claiming a universal response.\n\n### CER paragraph practice\n\nEvaluate the importance of volcanic activity as a cause of recent global temperature change.\n\n**Improve the weak response:** Volcanoes emit gases, so they cause global warming or global cooling.\n\n- Claim: answer the question directly.\n- Evidence: select a precise dated source or place.\n- Reasoning: explain how it supports the claim.\n- Qualify: identify an important limitation or contrasting factor.\n\nWrite first, then compare with the exemplar.\n\n**Compare your paragraph with this formative exemplar**\n\n:::answer Reveal formative response\nClaim: large explosive eruptions can cause substantial but temporary cooling. Evidence: USGS identifies roughly 20 million tonnes of SO₂ from Pinatubo in 1991 and a cooling influence for about three years. Reasoning: stratospheric sulfate particles redirect sunlight, then dissipate. The short pulse therefore explains variability around an event, not the sustained warming pattern.\n:::\n",
+    "plenary": "### Exit ticket\n\nWhich evidence best rejects solar change as the main recent warming driver? Explain one volcanic mechanism separately.\n\n**Self-check:** I can explain a mechanism, use appropriate evidence, and qualify my answer.",
+    "homework": "Complete selected exam questions from the exam-practice pack; use source data accurately. Revisit retrieval questions without notes and improve one answer using the CER checklist. Your teacher will provide formal feedback.",
+    "further": "### Further learning\n\nExplain why a trend in surface irradiance can differ from the top-of-atmosphere energy balance. Identify one testable regional implication of aerosol reduction without claiming a universal response.\n\n**Source trail:**\n\n- NASA observed temperature and solar energy since 1880\n- USGS volcanic climate effects\n- IPCC physical drivers\n\nThis sequence covers the shared causes and disparities materials; further consequences and broader response strands follow separately."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 17
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Describe",
+      "marks": 3,
+      "prompt": "Describe the solar and global temperature trends in the NASA source."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain why modern global warming cannot be explained solely by sunspot activity."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain how the 1991 Pinatubo eruption affected global energy balance."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-05-natural-drivers/assets/49fe74ca80611eafdeab53f7.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-05-natural-drivers/assets/e64790c3d6f14ce1b7204130.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1HANqiz8_9WU8iAx4wt6A6coPXwF4X8vMzmweWXEZAUw/edit?usp=drivesdk",
+      "section": "background",
+      "source": "CIS original editable notes (CIS domain read-only)",
+      "licence": "CIS student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "evidence-laboratory",
+      "title": "Evidence Laboratory · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-05-natural-drivers/assets/bfa6dbcb7b2c4c3998d66770.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-05-natural-drivers/assets/6a6bdae537445f7e5ea8831e.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "opening-visual",
+      "title": "Geographical locator map",
+      "type": "map",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-05-natural-drivers/locator.png",
+      "section": "starter",
+      "source": "CIS map using existing course outlines",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Locator map marking Pinatubo, Hong Kong, Central Europe",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "intro-video",
+      "title": "NASA SVS: Mt. Pinatubo aerosols",
+      "type": "video",
+      "url": "https://science.nasa.gov/svs/mt-pinatubo-aerosols/",
+      "section": "starter",
+      "source": "Publisher video; content and publisher checked; regional playback not confirmed",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "mechanism",
+      "title": "Mechanism explained",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-05-natural-drivers/mechanism.png",
+      "section": "acquire",
+      "source": "CIS original annotated model",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Conceptual model: Evaluate natural and anthropogenic changes to solar energy receipt and their significance for observed climate change.",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence visualisation",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-05-natural-drivers/evidence.png",
+      "section": "acquire",
+      "source": "NASA solar observations, USGS Pinatubo and IPCC AR6 WG1 chapter 7. Different units and periods; not values for a single comparative axis.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Evidence: Driver | Characteristic pattern; Solar | Approx. 11-year cycle; no net rise since 1950s; Pinatubo | 1991 pulse; temporary cooling about 3 years; Net anthropogenic forcing | +2.72 W/m² (1750–2019)",
+      "displayWidth": 100,
+      "afterBlock": 4
+    },
+    {
+      "id": "evidence-csv",
+      "title": "Download evidence data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-05-natural-drivers/evidence.csv",
+      "section": "acquire",
+      "source": "NASA solar observations, USGS Pinatubo and IPCC AR6 WG1 chapter 7. Different units and periods; not values for a single comparative axis.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "data-provenance",
+      "title": "Evidence provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-05-natural-drivers/evidence-provenance.txt",
+      "section": "further",
+      "source": "CIS source record",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Paper 2 writing guide and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Centre",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "secondary",
+      "title": "NASA: Why the Sun matters for Earth’s energy budget",
+      "type": "video",
+      "url": "https://science.nasa.gov/learn/heat/resource/why-does-the-sun-matter-for-earths-energy-budget-video/",
+      "section": "further",
+      "source": "Publisher extension",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-0",
+      "title": "NASA observed temperature and solar energy since 1880",
+      "type": "reading",
+      "url": "https://science.nasa.gov/climate-change/faq/is-the-sun-causing-global-warming/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-1",
+      "title": "USGS volcanic climate effects",
+      "type": "reading",
+      "url": "https://www.usgs.gov/programs/vhp/volcanoes-can-affect-climate",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-2",
+      "title": "IPCC physical drivers",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg1/chapter/chapter-7/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    }
+  ],
+  "approved": true
+}

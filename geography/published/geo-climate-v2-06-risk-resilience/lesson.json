@@ -1,0 +1,243 @@
+{
+  "schema": 1,
+  "id": "geo-climate-v2-06-risk-resilience",
+  "subject": "geography",
+  "level": "SL/HL",
+  "title": "06 — Climate risk, vulnerability and resilience",
+  "syllabus": "Paper 2 • Core Unit 2: Global climate – Responding: disparities in exposure to risk and vulnerability",
+  "sections": {
+    "background": "**Learning objective:** Apply hazard, exposure, sensitivity and adaptive capacity to explain why the same climatic hazard produces unequal outcomes.\n\n**Success criteria:** Distinguish the four concepts; use a scenario and source data to explain vulnerability; evaluate a risk reduction option without assuming wealth alone decides risk.\n\n**Inquiry question:** Why can two households experience the same flood but face very different risks?\n\n**Geographical concepts:** Place; process; possibility.\n\n**ATL:** Thinking (causal analysis, evaluation), research (source literacy and data interpretation), communication (geographical argument).\n\n**Prepare:** printed classroom activities, evidence laboratory and exam practice; atlas, pens and a device for the publisher evidence where needed.",
+    "notes": "### Key vocabulary\n\n| Term | Meaning |\n| --- | --- |\n| Hazard | potentially damaging physical event or trend |\n| Exposure | people/assets in harm’s way |\n| Sensitivity | degree affected |\n| Adaptive capacity | ability to adjust and cope |\n| Vulnerability | predisposition to adverse effects |\n| Risk | potential adverse consequences |",
+    "starter": "### Predict and discuss\n\nTwo homes face the same forecast rainfall: one is in an elevated apartment and one in a low-lying settlement. Predict differences in hazard, exposure, susceptibility and available responses.\n\n### Watch with purpose\n\nChoose the WGII trailer. Identify one hazard, one exposed group and one adaptive measure; classify each rather than using risk as a synonym for hazard.\n\nIf the video is unavailable, use the mechanism diagram and publisher text or the printed source lab.",
+    "acquire": "## Explore — evidence investigation\n\nUse the scenario cards and map to classify the evidence. In groups compare two fictional households exposed to the same rainfall; allocate hazard/exposure/sensitivity/capacity factors. Calculate the illustrative relative score using the supplied rubric and then explain why ordinal scores cannot predict actual loss. Compare with the IPCC aggregate evidence.\n\n### Source evidence\n\n| Hypothetical household | Exposure (1–3) | Sensitivity (1–3) | Capacity (1–3) |\n| --- | --- | --- | --- |\n| A low-lying informal home | 3 | 3 | 1 |\n| B elevated reinforced home | 1 | 2 | 3 |\n\n**Evidence and limitations:** Teaching scenario only; ordinal ratings established for discussion. Relative score exposure+sensitivity+(4−capacity) is not a validated risk prediction.\n\n## Explain — geographical knowledge\n\n### Hazard and risk\n\nA hazard is a potentially harmful physical event or trend, such as extreme heat or coastal inundation. Exposure refers to the presence of people, livelihoods and assets in affected areas. Vulnerability concerns propensity to suffer harm, shaped by sensitivity and capacity to cope or adapt. Risk emerges from interaction; hazard intensity is not itself a measure of harm.\n\n### Sensitivity and adaptive capacity\n\nA person’s health, housing, age, access to information and social networks influence sensitivity. Resources, insurance, transport, institutions, early warning and authority can influence adaptive capacity. These factors interact at multiple scales and are not fixed characteristics of social categories. Resilience includes absorbing, recovering and adapting while retaining essential functions.\n\n### Evidence of unequal outcomes\n\nIPCC estimated 3.3–3.6 billion people live in highly vulnerable contexts, reflecting intersecting development and governance constraints. Over 2010–2020, deaths associated with floods, drought and storms were 15 times higher in highly vulnerable regions than in regions assessed as very low vulnerability. These are aggregate comparisons, not individual probabilities or a ranking of every country.\n\n### Risk reduction and trade-offs\n\nAvoiding building in a floodplain lowers exposure; accessible warnings and resilient homes reduce potential harm; evacuation planning helps coping. A seawall can lower some exposure but may worsen risk elsewhere, encourage development or fail above design water levels. Adaptation is hazard- and place-specific; mitigation reduces future climate forcing.\n\n### Hong Kong comparison\n\nAn elevated high-rise, a low-lying coastal workplace and a poorly ventilated home face different hazard combinations. Use locally relevant hypothetical scenarios without claiming residential data about actual individuals. Different hazards can affect the same household simultaneously.\n\n### Diagnose misconceptions\n\n**Misconception:** Risk is not simply exposure; high exposure with strong adaptive capacity can have lower risk.\n\n### Retrieval and understanding\n\n\n**What is exposure?**\n\n:::answer Reveal formative response\nPeople/assets present where the hazard can affect them.\n:::\n\n\n**What is sensitivity?**\n\n:::answer Reveal formative response\nHow strongly a person or system may be affected.\n:::\n\n\n**What is adaptive capacity?**\n\n:::answer Reveal formative response\nAbility to adjust and reduce potential harm.\n:::\n\n\n**What is resilience?**\n\n:::answer Reveal formative response\nAbility to cope, recover and adapt while retaining essential functions.\n:::\n\n\n**Why is a regional ratio not individual risk?**\n\n:::answer Reveal formative response\nIt aggregates different contexts and events.\n:::\n\n\n**Does adaptation replace mitigation?**\n\n:::answer Reveal formative response\nNo; they address different aspects of risk.\n:::\n",
+    "apply": "## Elaborate — work away from the screen\n\nComplete a risk-reduction decision matrix. Choose two interventions with a fixed fictional budget of six tokens: warning/accessibility (2), elevated evacuation shelter (3), household grants (3), flood barrier (4). Justify selection for the two households, identify who benefits and one limitation; write an individual CER.\n\n**Support:** Use definitions and colour-coded cards; keep the hazard constant and change only one household factor first.\n\n**Core:** complete the investigation and the written outcome using the evidence explicitly.\n\n**Challenge:** Test a different hazard (heat or cyclone surge) using the same two households. Explain why the intervention ranking can reverse and how local participation might improve decisions.\n\n### CER paragraph practice\n\nExplain why a high-intensity hazard does not necessarily produce the greatest harm.\n\n**Improve the weak response:** A rich country is safe because it can pay for protection.\n\n- Claim: answer the question directly.\n- Evidence: select a precise dated source or place.\n- Reasoning: explain how it supports the claim.\n- Qualify: identify an important limitation or contrasting factor.\n\nWrite first, then compare with the exemplar.\n\n**Compare your paragraph with this formative exemplar**\n\n:::answer Reveal formative response\nClaim: harm depends on exposure and vulnerability as well as hazard. Evidence: IPCC reported a 15-fold contrast in mortality across highly vulnerable and very-low-vulnerability regions for selected hazards, 2010–2020. Reasoning: safe housing, warnings, access to evacuation and recovery resources can reduce harm, but location and inequality vary within wealthier regions too.\n:::\n",
+    "plenary": "### Exit ticket\n\nChoose one hazard and explain two distinct ways to reduce risk for a specified place.\n\n**Self-check:** I can explain a mechanism, use appropriate evidence, and qualify my answer.",
+    "homework": "Complete selected exam questions from the exam-practice pack; use source data accurately. Revisit retrieval questions without notes and improve one answer using the CER checklist. Your teacher will provide formal feedback.",
+    "further": "### Further learning\n\nTest a different hazard (heat or cyclone surge) using the same two households. Explain why the intervention ranking can reverse and how local participation might improve decisions.\n\n**Source trail:**\n\n- IPCC AR6 WGII SPM B.2\n- UNDRR terminology\n- Hong Kong Observatory review 2025\n\nThis sequence covers the shared causes and disparities materials; further consequences and broader response strands follow separately."
+  },
+  "sequence": [
+    {
+      "key": "starter",
+      "minutes": 5
+    },
+    {
+      "key": "acquire",
+      "minutes": 17
+    },
+    {
+      "key": "apply",
+      "minutes": 13
+    },
+    {
+      "key": "exam",
+      "minutes": 10
+    },
+    {
+      "key": "plenary",
+      "minutes": 5
+    }
+  ],
+  "questions": [
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Define",
+      "marks": 2,
+      "prompt": "Define climate vulnerability."
+    },
+    {
+      "paper": "Paper 2",
+      "level": "SL/HL",
+      "command": "Explain",
+      "marks": 4,
+      "prompt": "Explain two reasons identical hazards produce different levels of risk."
+    }
+  ],
+  "resources": [
+    {
+      "id": "student-notes",
+      "title": "Student Notes · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-06-risk-resilience/assets/19c02c27295e1f38966334a1.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "classroom-activities",
+      "title": "Classroom Activities · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-06-risk-resilience/assets/22cb9fb5096be43e276beedc.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "student-notes-doc",
+      "title": "Student notes · Google Doc",
+      "type": "document",
+      "url": "https://docs.google.com/document/d/1PF8M3vJuhNic05c5LfQ26AFb5HXoCuY7LbJE7_cZUZ0/edit?usp=drivesdk",
+      "section": "background",
+      "source": "CIS original editable notes (CIS domain read-only)",
+      "licence": "CIS student resource",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "evidence-laboratory",
+      "title": "Evidence Laboratory · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-06-risk-resilience/assets/32a0791eece71c1108a82047.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "exam-practice",
+      "title": "Exam Practice · A4 PDF",
+      "type": "pdf",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-06-risk-resilience/assets/b1cabafc72a51fa8a820b097.pdf",
+      "section": "background",
+      "source": "CIS original student pack",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "afterBlock": 0
+    },
+    {
+      "id": "opening-visual",
+      "title": "Geographical locator map",
+      "type": "map",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-06-risk-resilience/locator.png",
+      "section": "starter",
+      "source": "CIS map using existing course outlines",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Locator map marking Hong Kong, Dhaka, Netherlands",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "intro-video",
+      "title": "IPCC: Climate Change 2022 impacts, adaptation and vulnerability (trailer)",
+      "type": "video",
+      "url": "https://www.youtube.com/watch?v=25QlQVnL15M",
+      "section": "starter",
+      "source": "Publisher video; content and publisher checked; regional playback not confirmed; official publisher video channel and title checked",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "mechanism",
+      "title": "Mechanism explained",
+      "type": "diagram",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-06-risk-resilience/mechanism.png",
+      "section": "acquire",
+      "source": "CIS original annotated model",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Conceptual model: Apply hazard, exposure, sensitivity and adaptive capacity to explain why the same climatic hazard produces unequal outcomes.",
+      "displayWidth": 100,
+      "afterBlock": 1
+    },
+    {
+      "id": "evidence",
+      "title": "Evidence visualisation",
+      "type": "graph",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-06-risk-resilience/evidence.png",
+      "section": "acquire",
+      "source": "Teaching scenario only; ordinal ratings established for discussion. Relative score exposure+sensitivity+(4−capacity) is not a validated risk prediction.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true,
+      "alt": "Evidence: Hypothetical household | Exposure (1–3) | Sensitivity (1–3) | Capacity (1–3); A low-lying informal home | 3 | 3 | 1; B elevated reinforced home | 1 | 2 | 3",
+      "displayWidth": 100,
+      "afterBlock": 4
+    },
+    {
+      "id": "evidence-csv",
+      "title": "Download evidence data (CSV)",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-06-risk-resilience/evidence.csv",
+      "section": "acquire",
+      "source": "Teaching scenario only; ordinal ratings established for discussion. Relative score exposure+sensitivity+(4−capacity) is not a validated risk prediction.",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "data-provenance",
+      "title": "Evidence provenance and limitations",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/geography/published/geo-climate-v2-06-risk-resilience/evidence-provenance.txt",
+      "section": "further",
+      "source": "CIS source record",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "exam-centre",
+      "title": "Paper 2 writing guide and CER practice",
+      "type": "reading",
+      "url": "https://dcarroll-maker.github.io/CIS-Students/tools/study/exam-writing.html?subject=geography&paper=geo-2&view=cer",
+      "section": "apply",
+      "source": "CIS Exam Centre",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "secondary",
+      "title": "World Bank: Bangladesh coastal resilience",
+      "type": "video",
+      "url": "https://www.worldbank.org/en/news/video/2022/09/12/bangladesh-enhancing-coastal-resilience-in-a-changing-climate",
+      "section": "further",
+      "source": "Publisher extension",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-0",
+      "title": "IPCC AR6 WGII SPM B.2",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/chapter/summary-for-policymakers/",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-1",
+      "title": "UNDRR terminology",
+      "type": "reading",
+      "url": "https://www.undrr.org/terminology",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "source-2",
+      "title": "Hong Kong Observatory review 2025",
+      "type": "reading",
+      "url": "https://www.hko.gov.hk/en/abouthko/files/hko2025e_Final.pdf#page=2",
+      "section": "further",
+      "source": "Primary publisher source",
+      "licence": "CIS original or publisher link with attribution",
+      "approved": true
+    },
+    {
+      "id": "video-publisher-page",
+      "title": "Introductory video — publisher page and context",
+      "type": "reading",
+      "url": "https://www.ipcc.ch/report/ar6/wg2/resources/presentations-and-multimedia/",
+      "section": "further",
+      "source": "Original publisher page, alternative access",
+      "licence": "External source",
+      "approved": true
+    }
+  ],
+  "approved": true
+}
