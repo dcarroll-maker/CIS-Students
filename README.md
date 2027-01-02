@@ -1,5 +1,9 @@
 # CIS Students
 
+## V5.26.0 — Geography evidence and argument
+
+All 18 lessons extend academic content, evidence analysis, geographical writing and paired print/digital activities. [Changelog](GEOGRAPHY_V5260_CHANGELOG.md).
+
 ## V5.25.0 — Geography syllabus strands and dual-format workbooks
 
 All 18 published Geography lessons reviewed and labelled, with specific reading, homework, optional extension, geographical skills checks and matched printable/digital classroom workbooks. [Climate hub](https://dcarroll-maker.github.io/CIS-Students/geography/climate-lessons/) · [HL hub](https://dcarroll-maker.github.io/CIS-Students/geography/hl-development/) · [Changelog](GEOGRAPHY_V5250_CHANGELOG.md).
